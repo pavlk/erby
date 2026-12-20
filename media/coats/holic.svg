@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="580" viewBox="0 0 500 580">
+  <title>Coat of Arms of Holíč</title>
+  <path id="field" d="M500,330V0H0V330C0,468.071,111.929,580,250,580S500,468.071,500,330Z" fill="#0a66aa"/>
+  <g id="coa" fill="#fafafa">
+    <path d="M104,302V454H212V404a38,38,0,0,1,76,0v50H396V302Zm79,85H145V358a19,19,0,0,1,38,0Zm172,0H317V358a19,19,0,0,1,38,0Z"/>
+    <polygon points="404 296 370 155 360.113 196 278 196 250 80 222 196 139.887 196 130 155 96 296 404 296"/>
+    <g id="b">
+      <path id="a" d="M262,65a12,12,0,1,0-15.452,11.482A2.007,2.007,0,0,1,248,78.4V85h4V78.4a2.015,2.015,0,0,1,1.461-1.92A11.991,11.991,0,0,0,262,65Z"/>
+      <use xlink:href="#a" transform="rotate(-90 250 84)"/>
+      <use xlink:href="#a" transform="rotate(90 250 84)"/>
+    </g>
+    <use xlink:href="#b" x="-120" y="75"/>
+    <use xlink:href="#b" x="120" y="75"/>
+  </g>
+  <path id="border" d="M497,330V3H3V330C3,466.414,113.586,577,250,577S497,466.414,497,330Z" fill="none" stroke="#111" stroke-width="6"/>
+</svg>

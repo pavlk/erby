@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heraldický register — Erby slovenských miest a obcí</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="elm-app"></div>
+  <script src="app.js"></script>
+  <script>const saved = JSON.parse(localStorage.getItem("erby_quality_overrides") || "{}");
+  const app = Elm.Main.init({ node: document.getElementById("elm-app"), flags: saved });
+  app.ports.saveOverrides.subscribe(o => localStorage.setItem("erby_quality_overrides", JSON.stringify(o)));
+  app.ports.copyOverridesTsv.subscribe(t => { navigator.clipboard?.writeText(t); console.log(t); });</script>
+</body>
+</html>
+

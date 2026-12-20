@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="580" viewBox="0 0 500 580">
+  <defs>
+    <clipPath id="clip-path">
+      <use xlink:href="#border"/>
+    </clipPath>
+  </defs>
+  <title>Coat of Arms of Radzovce</title>
+  <g id="field" clip-path="url(#clip-path)" stroke="#111" stroke-width="4">
+    <rect width="500" height="580" fill="#111"/>
+    <path d="M0 0 500 580 500 0 0 0Z" fill="#199441"/>
+  </g>
+  <g id="coa" fill="#fafafa" stroke="#111" stroke-width="4">
+    <path d="M85,480c0-202,5-341,98-420,0,0-35,140-17,286l-16-1s-2,40-2,135Z"/>
+    <path d="M415,480c0-278-28-405-28-405S265,207,220,396l102,2s1,36,1,82Z"/>
+  </g>
+  <path id="border" d="M497,330V3H3V330C3,466.414,113.586,577,250,577S497,466.414,497,330Z" fill="none" stroke="#111" stroke-width="6"/>
+</svg>

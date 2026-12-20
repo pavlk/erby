@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="coa_strazske" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="580" viewBox="0 0 500 580">
+  <defs>
+    <g id="axe" fill="#fafafa" stroke="#111" stroke-miterlimit="10" stroke-width="3">
+      <path d="M236,46s8.745-12.7,14-52c5.255,39.3,14,52,14,52-7.149,8.511-7,44-7,44h3V520a10,10,0,0,1-20,0V90h3S243.149,54.511,236,46Z"/>
+      <path d="M216,81l6,7h8l8-9h21c9.915,0,16-3.489,16-12,0-3.827-2.611-6.612-5.164-8.424,4.453-8.438,10.633-23.742,12.525-46.434a88.036,88.036,0,0,1,0,163.716c-1.892-22.692-8.072-38-12.525-46.434,2.553-1.812,5.164-4.6,5.164-8.424,0-8.511-6.085-12-16-12H238l-8-9h-8l-6,7s-9.149-7.564-34-13C206.851,88.564,216,81,216,81Z"/>
+    </g>
+  </defs>
+  <title>Coat of Arms of Strážske</title>
+  <path id="field" d="M500,330V0H0V330C0,468.071,111.929,580,250,580S500,468.071,500,330Z" fill="#cc3026"/>
+  <g id="coa">
+    <g id="axe2">
+      <use xlink:href="#axe" transform="rotate(40 250 290)"/>
+    </g>
+    <use xlink:href="#axe2" transform="matrix(-1 0 0 1 500 0)"/>
+  </g>
+  <path id="border" d="M497,330V3H3V330C3,466.414,113.586,577,250,577S497,466.414,497,330Z" fill="none" stroke="#111" stroke-width="6"/>
+</svg>
