@@ -1,4 +1,5 @@
 @import url('https://googleapis.com');
+@import url("manual.css");
 
 :root {
   /* =========================================================
@@ -43,6 +44,8 @@
   --left-border-scale: scaleX(-1);
   --right-border-scale: scale(1);
   --map-border-scale: scale(1.045);
+
+  --right-arrow-offset-x: -50px; /* Negative pulls the right arrow to the left */
 
   /* Old Map & Left Content Position */
   --left-content-x: 13%;

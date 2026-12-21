@@ -9,13 +9,39 @@
   <link rel="stylesheet" href="components.css">
   <link rel="stylesheet" href="https://googleapis.com">
 </head>
+<button id="manual-btn" type="button" title="Informácie a návod" onclick="document.getElementById('manual-dialog').showModal()">
+  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+  </svg>
+</button>
+<dialog id="manual-dialog" onclick="if (event.target === this) this.close()">
+  <header>
+    <h2>Erby Slovenských Miest a Obcí</h2>
+    <button class="close-btn" type="button" onclick="this.closest('dialog').close()">×</button>
+  </header>
+  <ul>
+    <li><kbd class="notranslate">v</kbd> — zobraziť viac alebo menej miest a obcí</li>
+    <li><kbd class="notranslate">←</kbd> <kbd class="notranslate">→</kbd> — šípky na klávesnici pre ďalšie mesto</li>
+  </ul>
+</dialog>
 <body>
   <div id="elm-app"></div>
   <script src="app.js"></script>
   <script>const saved = JSON.parse(localStorage.getItem("erby_quality_overrides") || "{}");
-  const app = Elm.Main.init({ node: document.getElementById("elm-app"), flags: saved });
-  app.ports.saveOverrides.subscribe(o => localStorage.setItem("erby_quality_overrides", JSON.stringify(o)));
-  app.ports.copyOverridesTsv.subscribe(t => { navigator.clipboard?.writeText(t); console.log(t); });</script>
+   const app = Elm.Main.init({ node: document.getElementById("elm-app"), flags: saved });
+   app.ports.saveOverrides.subscribe(o => localStorage.setItem("erby_quality_overrides", JSON.stringify(o)));
+   app.ports.copyOverridesTsv.subscribe(t => { navigator.clipboard?.writeText(t); console.log(t); });
+  </script>
+<script>
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('#manual-btn')) {
+      e.stopPropagation();
+      document.getElementById('manual-dialog').showModal();
+    }
+  }, true);
+</script>
+
 <script>
   (function () {
     // 1. Default to the "new" theme on initial load (change to "old" if preferred)

@@ -784,11 +784,11 @@ function _Debug_crash_UNUSED(identifier, fact1, fact2, fact3, fact4)
 
 function _Debug_regionToString(region)
 {
-	if (region.af.Q === region.an.Q)
+	if (region.ad.O === region.al.O)
 	{
-		return 'on line ' + region.af.Q;
+		return 'on line ' + region.ad.O;
 	}
-	return 'on lines ' + region.af.Q + ' through ' + region.an.Q;
+	return 'on lines ' + region.ad.O + ' through ' + region.al.O;
 }
 
 
@@ -1861,9 +1861,9 @@ var _Platform_worker = F4(function(impl, flagDecoder, debugMetadata, args)
 	return _Platform_initialize(
 		flagDecoder,
 		args,
-		impl.a5,
+		impl.a4,
 		impl.by,
-		impl.bu,
+		impl.bv,
 		function() { return function() {} }
 	);
 });
@@ -2727,9 +2727,9 @@ var _VirtualDom_mapEventTuple = F2(function(func, tuple)
 var _VirtualDom_mapEventRecord = F2(function(func, record)
 {
 	return {
-		z: func(record.z),
-		ag: record.ag,
-		ad: record.ad
+		x: func(record.x),
+		ae: record.ae,
+		ab: record.ab
 	}
 });
 
@@ -2997,11 +2997,11 @@ function _VirtualDom_makeCallback(eventNode, initialHandler)
 		// 3 = Custom
 
 		var value = result.a;
-		var message = !tag ? value : tag < 3 ? value.a : value.z;
-		var stopPropagation = tag == 1 ? value.b : tag == 3 && value.ag;
+		var message = !tag ? value : tag < 3 ? value.a : value.x;
+		var stopPropagation = tag == 1 ? value.b : tag == 3 && value.ae;
 		var currentEventNode = (
 			stopPropagation && event.stopPropagation(),
-			(tag == 2 ? value.b : tag == 3 && value.ad) && event.preventDefault(),
+			(tag == 2 ? value.b : tag == 3 && value.ab) && event.preventDefault(),
 			eventNode
 		);
 		var tagger;
@@ -3951,9 +3951,9 @@ var _Browser_element = _Debugger_element || F4(function(impl, flagDecoder, debug
 	return _Platform_initialize(
 		flagDecoder,
 		args,
-		impl.a5,
+		impl.a4,
 		impl.by,
-		impl.bu,
+		impl.bv,
 		function(sendToApp, initialModel) {
 			var view = impl.bz;
 			/**/
@@ -3987,11 +3987,11 @@ var _Browser_document = _Debugger_document || F4(function(impl, flagDecoder, deb
 	return _Platform_initialize(
 		flagDecoder,
 		args,
-		impl.a5,
+		impl.a4,
 		impl.by,
-		impl.bu,
+		impl.bv,
 		function(sendToApp, initialModel) {
-			var divertHrefToApp = impl.ae && impl.ae(sendToApp)
+			var divertHrefToApp = impl.ac && impl.ac(sendToApp)
 			var view = impl.bz;
 			var title = _VirtualDom_doc.title;
 			var bodyNode = _VirtualDom_doc.body;
@@ -4000,7 +4000,7 @@ var _Browser_document = _Debugger_document || F4(function(impl, flagDecoder, deb
 			{
 				_VirtualDom_divertHrefToApp = divertHrefToApp;
 				var doc = view(model);
-				var nextNode = _VirtualDom_node('body')(_List_Nil)(doc.aV);
+				var nextNode = _VirtualDom_node('body')(_List_Nil)(doc.aU);
 				var patches = _VirtualDom_diff(currNode, nextNode);
 				bodyNode = _VirtualDom_applyPatches(bodyNode, currNode, patches, sendToApp);
 				currNode = nextNode;
@@ -4061,12 +4061,12 @@ function _Browser_makeAnimator(model, draw)
 
 function _Browser_application(impl)
 {
-	var onUrlChange = impl.bi;
-	var onUrlRequest = impl.bj;
+	var onUrlChange = impl.bj;
+	var onUrlRequest = impl.bk;
 	var key = function() { key.a(onUrlChange(_Browser_getUrl())); };
 
 	return _Browser_document({
-		ae: function(sendToApp)
+		ac: function(sendToApp)
 		{
 			key.a = sendToApp;
 			_Browser_window.addEventListener('popstate', key);
@@ -4082,9 +4082,9 @@ function _Browser_application(impl)
 					var next = $elm$url$Url$fromString(href).a;
 					sendToApp(onUrlRequest(
 						(next
-							&& curr.aC === next.aC
-							&& curr.at === next.at
-							&& curr.az.a === next.az.a
+							&& curr.aA === next.aA
+							&& curr.ar === next.ar
+							&& curr.ax.a === next.ax.a
 						)
 							? $elm$browser$Browser$Internal(next)
 							: $elm$browser$Browser$External(href)
@@ -4092,13 +4092,13 @@ function _Browser_application(impl)
 				}
 			});
 		},
-		a5: function(flags)
+		a4: function(flags)
 		{
-			return A3(impl.a5, flags, _Browser_getUrl(), key);
+			return A3(impl.a4, flags, _Browser_getUrl(), key);
 		},
 		bz: impl.bz,
 		by: impl.by,
-		bu: impl.bu
+		bv: impl.bv
 	});
 }
 
@@ -4164,17 +4164,17 @@ var _Browser_decodeEvent = F2(function(decoder, event)
 function _Browser_visibilityInfo()
 {
 	return (typeof _VirtualDom_doc.hidden !== 'undefined')
-		? { a2: 'hidden', aX: 'visibilitychange' }
+		? { a1: 'hidden', aW: 'visibilitychange' }
 		:
 	(typeof _VirtualDom_doc.mozHidden !== 'undefined')
-		? { a2: 'mozHidden', aX: 'mozvisibilitychange' }
+		? { a1: 'mozHidden', aW: 'mozvisibilitychange' }
 		:
 	(typeof _VirtualDom_doc.msHidden !== 'undefined')
-		? { a2: 'msHidden', aX: 'msvisibilitychange' }
+		? { a1: 'msHidden', aW: 'msvisibilitychange' }
 		:
 	(typeof _VirtualDom_doc.webkitHidden !== 'undefined')
-		? { a2: 'webkitHidden', aX: 'webkitvisibilitychange' }
-		: { a2: 'hidden', aX: 'visibilitychange' };
+		? { a1: 'webkitHidden', aW: 'webkitvisibilitychange' }
+		: { a1: 'hidden', aW: 'visibilitychange' };
 }
 
 
@@ -4255,12 +4255,12 @@ var _Browser_call = F2(function(functionName, id)
 function _Browser_getViewport()
 {
 	return {
-		aJ: _Browser_getScene(),
-		aO: {
-			aQ: _Browser_window.pageXOffset,
-			aR: _Browser_window.pageYOffset,
-			aP: _Browser_doc.documentElement.clientWidth,
-			as: _Browser_doc.documentElement.clientHeight
+		aH: _Browser_getScene(),
+		aN: {
+			aP: _Browser_window.pageXOffset,
+			aQ: _Browser_window.pageYOffset,
+			aO: _Browser_doc.documentElement.clientWidth,
+			aq: _Browser_doc.documentElement.clientHeight
 		}
 	};
 }
@@ -4270,8 +4270,8 @@ function _Browser_getScene()
 	var body = _Browser_doc.body;
 	var elem = _Browser_doc.documentElement;
 	return {
-		aP: Math.max(body.scrollWidth, body.offsetWidth, elem.scrollWidth, elem.offsetWidth, elem.clientWidth),
-		as: Math.max(body.scrollHeight, body.offsetHeight, elem.scrollHeight, elem.offsetHeight, elem.clientHeight)
+		aO: Math.max(body.scrollWidth, body.offsetWidth, elem.scrollWidth, elem.offsetWidth, elem.clientWidth),
+		aq: Math.max(body.scrollHeight, body.offsetHeight, elem.scrollHeight, elem.offsetHeight, elem.clientHeight)
 	};
 }
 
@@ -4294,15 +4294,15 @@ function _Browser_getViewportOf(id)
 	return _Browser_withNode(id, function(node)
 	{
 		return {
-			aJ: {
-				aP: node.scrollWidth,
-				as: node.scrollHeight
+			aH: {
+				aO: node.scrollWidth,
+				aq: node.scrollHeight
 			},
-			aO: {
-				aQ: node.scrollLeft,
-				aR: node.scrollTop,
-				aP: node.clientWidth,
-				as: node.clientHeight
+			aN: {
+				aP: node.scrollLeft,
+				aQ: node.scrollTop,
+				aO: node.clientWidth,
+				aq: node.clientHeight
 			}
 		};
 	});
@@ -4332,18 +4332,18 @@ function _Browser_getElement(id)
 		var x = _Browser_window.pageXOffset;
 		var y = _Browser_window.pageYOffset;
 		return {
-			aJ: _Browser_getScene(),
-			aO: {
-				aQ: x,
-				aR: y,
-				aP: _Browser_doc.documentElement.clientWidth,
-				as: _Browser_doc.documentElement.clientHeight
+			aH: _Browser_getScene(),
+			aN: {
+				aP: x,
+				aQ: y,
+				aO: _Browser_doc.documentElement.clientWidth,
+				aq: _Browser_doc.documentElement.clientHeight
 			},
-			aZ: {
-				aQ: x + rect.left,
-				aR: y + rect.top,
-				aP: rect.width,
-				as: rect.height
+			aY: {
+				aP: x + rect.left,
+				aQ: y + rect.top,
+				aO: rect.width,
+				aq: rect.height
 			}
 		};
 	});
@@ -4388,25 +4388,25 @@ var _Http_toTask = F3(function(router, toTask, request)
 	return _Scheduler_binding(function(callback)
 	{
 		function done(response) {
-			callback(toTask(request._.a(response)));
+			callback(toTask(request.Y.a(response)));
 		}
 
 		var xhr = new XMLHttpRequest();
 		xhr.addEventListener('error', function() { done($elm$http$Http$NetworkError_); });
 		xhr.addEventListener('timeout', function() { done($elm$http$Http$Timeout_); });
-		xhr.addEventListener('load', function() { done(_Http_toResponse(request._.b, xhr)); });
-		$elm$core$Maybe$isJust(request.aN) && _Http_track(router, xhr, request.aN.a);
+		xhr.addEventListener('load', function() { done(_Http_toResponse(request.Y.b, xhr)); });
+		$elm$core$Maybe$isJust(request.aM) && _Http_track(router, xhr, request.aM.a);
 
 		try {
-			xhr.open(request.ba, request.ah, true);
+			xhr.open(request.bb, request.af, true);
 		} catch (e) {
-			return done($elm$http$Http$BadUrl_(request.ah));
+			return done($elm$http$Http$BadUrl_(request.af));
 		}
 
 		_Http_configureRequest(xhr, request);
 
-		request.aV.a && xhr.setRequestHeader('Content-Type', request.aV.a);
-		xhr.send(request.aV.b);
+		request.aU.a && xhr.setRequestHeader('Content-Type', request.aU.a);
+		xhr.send(request.aU.b);
 
 		return function() { xhr.c = true; xhr.abort(); };
 	});
@@ -4417,13 +4417,13 @@ var _Http_toTask = F3(function(router, toTask, request)
 
 function _Http_configureRequest(xhr, request)
 {
-	for (var headers = request.ar; headers.b; headers = headers.b) // WHILE_CONS
+	for (var headers = request.ap; headers.b; headers = headers.b) // WHILE_CONS
 	{
 		xhr.setRequestHeader(headers.a.a, headers.a.b);
 	}
 	xhr.timeout = request.bw.a || 0;
-	xhr.responseType = request._.d;
-	xhr.withCredentials = request.aT;
+	xhr.responseType = request.Y.d;
+	xhr.withCredentials = request.aS;
 }
 
 
@@ -4444,10 +4444,10 @@ function _Http_toResponse(toBody, xhr)
 function _Http_toMetadata(xhr)
 {
 	return {
-		ah: xhr.responseURL,
-		br: xhr.status,
-		bs: xhr.statusText,
-		ar: _Http_parseHeaders(xhr.getAllResponseHeaders())
+		af: xhr.responseURL,
+		bs: xhr.status,
+		bt: xhr.statusText,
+		ap: _Http_parseHeaders(xhr.getAllResponseHeaders())
 	};
 }
 
@@ -4542,15 +4542,15 @@ function _Http_track(router, xhr, tracker)
 	xhr.upload.addEventListener('progress', function(event) {
 		if (xhr.c) { return; }
 		_Scheduler_rawSpawn(A2($elm$core$Platform$sendToSelf, router, _Utils_Tuple2(tracker, $elm$http$Http$Sending({
-			bp: event.loaded,
-			aK: event.total
+			bq: event.loaded,
+			aI: event.total
 		}))));
 	});
 	xhr.addEventListener('progress', function(event) {
 		if (xhr.c) { return; }
 		_Scheduler_rawSpawn(A2($elm$core$Platform$sendToSelf, router, _Utils_Tuple2(tracker, $elm$http$Http$Receiving({
-			bn: event.loaded,
-			aK: event.lengthComputable ? $elm$core$Maybe$Just(event.total) : $elm$core$Maybe$Nothing
+			bo: event.loaded,
+			aI: event.lengthComputable ? $elm$core$Maybe$Just(event.total) : $elm$core$Maybe$Nothing
 		}))));
 	});
 }
@@ -4579,8 +4579,8 @@ var _Regex_never = /.^/;
 var _Regex_fromStringWith = F2(function(options, string)
 {
 	var flags = 'g';
-	if (options.bb) { flags += 'm'; }
-	if (options.aW) { flags += 'i'; }
+	if (options.bc) { flags += 'm'; }
+	if (options.aV) { flags += 'i'; }
 
 	try
 	{
@@ -5090,25 +5090,25 @@ var $elm$core$Array$treeFromBuilder = F2(
 	});
 var $elm$core$Array$builderToArray = F2(
 	function (reverseNodeList, builder) {
-		if (!builder.h) {
+		if (!builder.f) {
 			return A4(
 				$elm$core$Array$Array_elm_builtin,
-				$elm$core$Elm$JsArray$length(builder.j),
+				$elm$core$Elm$JsArray$length(builder.h),
 				$elm$core$Array$shiftStep,
 				$elm$core$Elm$JsArray$empty,
-				builder.j);
+				builder.h);
 		} else {
-			var treeLen = builder.h * $elm$core$Array$branchFactor;
+			var treeLen = builder.f * $elm$core$Array$branchFactor;
 			var depth = $elm$core$Basics$floor(
 				A2($elm$core$Basics$logBase, $elm$core$Array$branchFactor, treeLen - 1));
-			var correctNodeList = reverseNodeList ? $elm$core$List$reverse(builder.k) : builder.k;
-			var tree = A2($elm$core$Array$treeFromBuilder, correctNodeList, builder.h);
+			var correctNodeList = reverseNodeList ? $elm$core$List$reverse(builder.i) : builder.i;
+			var tree = A2($elm$core$Array$treeFromBuilder, correctNodeList, builder.f);
 			return A4(
 				$elm$core$Array$Array_elm_builtin,
-				$elm$core$Elm$JsArray$length(builder.j) + treeLen,
+				$elm$core$Elm$JsArray$length(builder.h) + treeLen,
 				A2($elm$core$Basics$max, 5, depth * $elm$core$Array$shiftStep),
 				tree,
-				builder.j);
+				builder.h);
 		}
 	});
 var $elm$core$Basics$idiv = _Basics_idiv;
@@ -5121,7 +5121,7 @@ var $elm$core$Array$initializeHelp = F5(
 				return A2(
 					$elm$core$Array$builderToArray,
 					false,
-					{k: nodeList, h: (len / $elm$core$Array$branchFactor) | 0, j: tail});
+					{i: nodeList, f: (len / $elm$core$Array$branchFactor) | 0, h: tail});
 			} else {
 				var leaf = $elm$core$Array$Leaf(
 					A3($elm$core$Elm$JsArray$initialize, $elm$core$Array$branchFactor, fromIndex, fn));
@@ -5188,7 +5188,7 @@ var $elm$url$Url$Http = 0;
 var $elm$url$Url$Https = 1;
 var $elm$url$Url$Url = F6(
 	function (protocol, host, port_, path, query, fragment) {
-		return {aq: fragment, at: host, ax: path, az: port_, aC: protocol, aD: query};
+		return {ao: fragment, ar: host, av: path, ax: port_, aA: protocol, aB: query};
 	});
 var $elm$core$String$contains = _String_contains;
 var $elm$core$String$length = _String_length;
@@ -5521,7 +5521,7 @@ var $author$project$Types$normalizeSlovak = function (str) {
 		diacritics);
 };
 var $author$project$Main$placeRank = function (p) {
-	var _v0 = p.W;
+	var _v0 = p.U;
 	_v0$5:
 	while (true) {
 		if (!_v0.$) {
@@ -5546,25 +5546,25 @@ var $author$project$Main$placeRank = function (p) {
 	return 6;
 };
 var $author$project$Main$filteredPlaces = function (m) {
-	var q = $author$project$Types$normalizeSlovak(m.K);
-	var base = (m.I < 6) ? A2(
+	var q = $author$project$Types$normalizeSlovak(m.I);
+	var base = (m.G < 6) ? A2(
 		$elm$core$List$filter,
 		function (p) {
 			return _Utils_cmp(
 				$author$project$Main$placeRank(p),
-				m.I) < 1;
+				m.G) < 1;
 		},
-		m.v) : m.v;
+		m.t) : m.t;
 	return (q === '') ? base : A2(
 		$elm$core$List$filter,
 		function (p) {
 			return A2(
 				$elm$core$String$contains,
 				q,
-				$author$project$Types$normalizeSlovak(p.X)) || A2(
+				$author$project$Types$normalizeSlovak(p.V)) || A2(
 				$elm$core$String$contains,
 				q,
-				$author$project$Types$normalizeSlovak(p.aE));
+				$author$project$Types$normalizeSlovak(p.aC));
 		},
 		base);
 };
@@ -5581,7 +5581,7 @@ var $author$project$Types$Place = function (name) {
 										return function (fallbackDataUri) {
 											return function (idNositel) {
 												return function (coatQuality) {
-													return {W: coatQuality, a0: fallbackDataUri, ap: file, aa: flagFile, a: idNositel, a7: isTown, b: lat, a8: localPath, c: lon, X: name, aE: region, bv: tier, bA: wikiUrl};
+													return {U: coatQuality, a$: fallbackDataUri, an: file, Z: flagFile, a: idNositel, a6: isTown, a7: lat, a8: localPath, a9: lon, V: name, aC: region, aL: tier, bA: wikiUrl};
 												};
 											};
 										};
@@ -36176,10 +36176,10 @@ var $author$project$Types$isSvgCoat = function (p) {
 		$elm$core$String$endsWith,
 		'.svg',
 		$elm$core$String$toLower(
-			A2($elm$core$Maybe$withDefault, p.ap, p.a8)));
+			A2($elm$core$Maybe$withDefault, p.an, p.a8)));
 };
 var $author$project$Types$qualityRank = function (p) {
-	var _v0 = p.W;
+	var _v0 = p.U;
 	_v0$5:
 	while (true) {
 		if (!_v0.$) {
@@ -36212,8 +36212,8 @@ var $author$project$Types$comparePlacesByQuality = F2(
 		if (_v0 === 1) {
 			return A2(
 				$elm$core$Basics$compare,
-				$author$project$Types$normalizeSlovak(a.X),
-				$author$project$Types$normalizeSlovak(b.X));
+				$author$project$Types$normalizeSlovak(a.V),
+				$author$project$Types$normalizeSlovak(b.V));
 		} else {
 			var other = _v0;
 			return other;
@@ -36259,13 +36259,13 @@ var $author$project$Main$applyOverrides = F2(
 			A2(
 				$elm$core$List$map,
 				function (p) {
-					var _v0 = A2($elm$core$Dict$get, p.X, ovs);
+					var _v0 = A2($elm$core$Dict$get, p.V, ovs);
 					if (!_v0.$) {
 						if (_v0.a === 'missing') {
 							return _Utils_update(
 								p,
 								{
-									W: $elm$core$Maybe$Just('missing'),
+									U: $elm$core$Maybe$Just('missing'),
 									a8: $elm$core$Maybe$Nothing
 								});
 						} else {
@@ -36273,7 +36273,7 @@ var $author$project$Main$applyOverrides = F2(
 							return _Utils_update(
 								p,
 								{
-									W: $elm$core$Maybe$Just(q)
+									U: $elm$core$Maybe$Just(q)
 								});
 						}
 					} else {
@@ -36284,65 +36284,65 @@ var $author$project$Main$applyOverrides = F2(
 	});
 var $author$project$PreseededCities$city = function (c) {
 	return {
-		W: $elm$core$Maybe$Just('good'),
-		a0: $elm$core$Maybe$Nothing,
-		ap: c.ap,
-		aa: c.aa,
+		U: $elm$core$Maybe$Just('good'),
+		a$: $elm$core$Maybe$Nothing,
+		an: c.an,
+		Z: c.Z,
 		a: $elm$core$Maybe$Just(c.a),
-		a7: true,
-		b: c.b,
+		a6: true,
+		a7: c.a7,
 		a8: $elm$core$Maybe$Nothing,
-		c: c.c,
-		X: c.X,
-		aE: c.aE,
-		bv: $elm$core$Maybe$Just('city'),
-		bA: $elm$core$Maybe$Just('https://' + ('sk.wikipedia.org' + ('/wiki/' + c.d)))
+		a9: c.a9,
+		V: c.V,
+		aC: c.aC,
+		aL: $elm$core$Maybe$Just('city'),
+		bA: $elm$core$Maybe$Just('https://' + ('sk.wikipedia.org' + ('/wiki/' + c.b)))
 	};
 };
 var $author$project$PreseededCities$cities25 = _List_fromArray(
 	[
 		$author$project$PreseededCities$city(
-		{e: 'BA', ap: 'Coat of Arms of Bratislava.svg', aa: 'Flag of Bratislava.svg', a: 229, b: 48.1486, c: 17.1077, X: 'Bratislava', f: '#d32f2f', aE: 'Bratislavský kraj', g: '#ffffff', d: 'Bratislava'}),
+		{c: 'BA', an: 'Coat of Arms of Bratislava.svg', Z: 'Flag of Bratislava.svg', a: 229, a7: 48.1486, a9: 17.1077, V: 'Bratislava', d: '#d32f2f', aC: 'Bratislavský kraj', e: '#ffffff', b: 'Bratislava'}),
 		$author$project$PreseededCities$city(
-		{e: 'KE', ap: 'Coat of Arms of Košice.svg', aa: 'Flag of Košice.svg', a: 3250, b: 48.7164, c: 21.2611, X: 'Košice', f: '#1565c0', aE: 'Košický kraj', g: '#fbc02d', d: 'Košice'}),
+		{c: 'KE', an: 'Coat of Arms of Košice.svg', Z: 'Flag of Košice.svg', a: 3250, a7: 48.7164, a9: 21.2611, V: 'Košice', d: '#1565c0', aC: 'Košický kraj', e: '#fbc02d', b: 'Košice'}),
 		$author$project$PreseededCities$city(
-		{e: 'PO', ap: 'Coat of Arms of Prešov.svg', aa: 'Flag of Prešov.svg', a: 1938, b: 48.9984, c: 21.2339, X: 'Prešov', f: '#c62828', aE: 'Prešovský kraj', g: '#ffffff', d: 'Prešov'}),
+		{c: 'PO', an: 'Coat of Arms of Prešov.svg', Z: 'Flag of Prešov.svg', a: 1938, a7: 48.9984, a9: 21.2339, V: 'Prešov', d: '#c62828', aC: 'Prešovský kraj', e: '#ffffff', b: 'Prešov'}),
 		$author$project$PreseededCities$city(
-		{e: 'ZA', ap: 'Coat of Arms of Žilina.svg', aa: 'Flag of Žilina.svg', a: 2875, b: 49.2231, c: 18.7394, X: 'Žilina', f: '#2e7d32', aE: 'Žilinský kraj', g: '#fbc02d', d: 'Žilina'}),
+		{c: 'ZA', an: 'Coat of Arms of Žilina.svg', Z: 'Flag of Žilina.svg', a: 2875, a7: 49.2231, a9: 18.7394, V: 'Žilina', d: '#2e7d32', aC: 'Žilinský kraj', e: '#fbc02d', b: 'Žilina'}),
 		$author$project$PreseededCities$city(
-		{e: 'BB', ap: 'Coat of Arms of Banská Bystrica.svg', aa: 'Flag of Banská Bystrica.svg', a: 89, b: 48.7395, c: 19.1535, X: 'Banská Bystrica', f: '#c62828', aE: 'Banskobystrický kraj', g: '#ffffff', d: 'Banská Bystrica'}),
+		{c: 'BB', an: 'Coat of Arms of Banská Bystrica.svg', Z: 'Flag of Banská Bystrica.svg', a: 89, a7: 48.7395, a9: 19.1535, V: 'Banská Bystrica', d: '#c62828', aC: 'Banskobystrický kraj', e: '#ffffff', b: 'Banská Bystrica'}),
 		$author$project$PreseededCities$city(
-		{e: 'NR', ap: 'Coat of Arms of Nitra.svg', aa: 'Flag of Nitra.svg', a: 1621, b: 48.3069, c: 18.0864, X: 'Nitra', f: '#1565c0', aE: 'Nitriansky kraj', g: '#ffffff', d: 'Nitra'}),
+		{c: 'NR', an: 'Coat of Arms of Nitra.svg', Z: 'Flag of Nitra.svg', a: 1621, a7: 48.3069, a9: 18.0864, V: 'Nitra', d: '#1565c0', aC: 'Nitriansky kraj', e: '#ffffff', b: 'Nitra'}),
 		$author$project$PreseededCities$city(
-		{e: 'TT', ap: 'Coat of Arms of Trnava.svg', aa: 'Flag of Trnava.svg', a: 2539, b: 48.3774, c: 17.5872, X: 'Trnava', f: '#1565c0', aE: 'Trnavský kraj', g: '#fbc02d', d: 'Trnava'}),
+		{c: 'TT', an: 'Coat of Arms of Trnava.svg', Z: 'Flag of Trnava.svg', a: 2539, a7: 48.3774, a9: 17.5872, V: 'Trnava', d: '#1565c0', aC: 'Trnavský kraj', e: '#fbc02d', b: 'Trnava'}),
 		$author$project$PreseededCities$city(
-		{e: 'TN', ap: 'Coat of Arms of Trenčín.svg', aa: 'Flag of Trenčín.svg', a: 2517, b: 48.8945, c: 18.0444, X: 'Trenčín', f: '#c62828', aE: 'Trenčiansky kraj', g: '#ffffff', d: 'Trenčín'}),
+		{c: 'TN', an: 'Coat of Arms of Trenčín.svg', Z: 'Flag of Trenčín.svg', a: 2517, a7: 48.8945, a9: 18.0444, V: 'Trenčín', d: '#c62828', aC: 'Trenčiansky kraj', e: '#ffffff', b: 'Trenčín'}),
 		$author$project$PreseededCities$city(
-		{e: 'MT', ap: 'Coat of Arms of Martin.svg', aa: 'Flag of Martin.svg', a: 1432, b: 49.0636, c: 18.9214, X: 'Martin', f: '#1565c0', aE: 'Žilinský kraj', g: '#ffffff', d: 'Martin_(mesto_na_Slovensku)'}),
+		{c: 'MT', an: 'Coat of Arms of Martin.svg', Z: 'Flag of Martin.svg', a: 1432, a7: 49.0636, a9: 18.9214, V: 'Martin', d: '#1565c0', aC: 'Žilinský kraj', e: '#ffffff', b: 'Martin_(mesto_na_Slovensku)'}),
 		$author$project$PreseededCities$city(
-		{e: 'PP', ap: 'Coat of Arms of Poprad.svg', aa: 'Flag of Poprad.svg', a: 1892, b: 49.0614, c: 20.2979, X: 'Poprad', f: '#1565c0', aE: 'Prešovský kraj', g: '#ffffff', d: 'Poprad'}),
+		{c: 'PP', an: 'Coat of Arms of Poprad.svg', Z: 'Flag of Poprad.svg', a: 1892, a7: 49.0614, a9: 20.2979, V: 'Poprad', d: '#1565c0', aC: 'Prešovský kraj', e: '#ffffff', b: 'Poprad'}),
 		$author$project$PreseededCities$city(
-		{e: 'PD', ap: 'Coat of Arms of Prievidza.svg', aa: 'Flag of Prievidza.svg', a: 1945, b: 48.7745, c: 18.6275, X: 'Prievidza', f: '#1565c0', aE: 'Trenčiansky kraj', g: '#fbc02d', d: 'Prievidza'}),
+		{c: 'PD', an: 'Coat of Arms of Prievidza.svg', Z: 'Flag of Prievidza.svg', a: 1945, a7: 48.7745, a9: 18.6275, V: 'Prievidza', d: '#1565c0', aC: 'Trenčiansky kraj', e: '#fbc02d', b: 'Prievidza'}),
 		$author$project$PreseededCities$city(
-		{e: 'ZV', ap: 'Coat of Arms of Zvolen.svg', aa: 'Flag of Zvolen.svg', a: 2856, b: 48.5744, c: 19.1532, X: 'Zvolen', f: '#c62828', aE: 'Banskobystrický kraj', g: '#ffffff', d: 'Zvolen'}),
+		{c: 'ZV', an: 'Coat of Arms of Zvolen.svg', Z: 'Flag of Zvolen.svg', a: 2856, a7: 48.5744, a9: 19.1532, V: 'Zvolen', d: '#c62828', aC: 'Banskobystrický kraj', e: '#ffffff', b: 'Zvolen'}),
 		$author$project$PreseededCities$city(
-		{e: 'PB', ap: 'Coat of Arms of Považská Bystrica.svg', aa: 'Flag of Považská Bystrica.svg', a: 1906, b: 49.1215, c: 18.4217, X: 'Považská Bystrica', f: '#1565c0', aE: 'Trenčiansky kraj', g: '#ffffff', d: 'Považská Bystrica'}),
+		{c: 'PB', an: 'Coat of Arms of Považská Bystrica.svg', Z: 'Flag of Považská Bystrica.svg', a: 1906, a7: 49.1215, a9: 18.4217, V: 'Považská Bystrica', d: '#1565c0', aC: 'Trenčiansky kraj', e: '#ffffff', b: 'Považská Bystrica'}),
 		$author$project$PreseededCities$city(
-		{e: 'MI', ap: 'Coat of Arms of Michalovce.svg', aa: 'Flag of Michalovce.svg', a: 1471, b: 48.7543, c: 21.9195, X: 'Michalovce', f: '#1565c0', aE: 'Košický kraj', g: '#fbc02d', d: 'Michalovce'}),
+		{c: 'MI', an: 'Coat of Arms of Michalovce.svg', Z: 'Flag of Michalovce.svg', a: 1471, a7: 48.7543, a9: 21.9195, V: 'Michalovce', d: '#1565c0', aC: 'Košický kraj', e: '#fbc02d', b: 'Michalovce'}),
 		$author$project$PreseededCities$city(
-		{e: 'NZ', ap: 'Coat of Arms of Nové Zámky.svg', aa: 'Flag of Nové Zámky.svg', a: 1665, b: 47.9854, c: 18.1619, X: 'Nové Zámky', f: '#c62828', aE: 'Nitriansky kraj', g: '#ffffff', d: 'Nové Zámky'}),
+		{c: 'NZ', an: 'Coat of Arms of Nové Zámky.svg', Z: 'Flag of Nové Zámky.svg', a: 1665, a7: 47.9854, a9: 18.1619, V: 'Nové Zámky', d: '#c62828', aC: 'Nitriansky kraj', e: '#ffffff', b: 'Nové Zámky'}),
 		$author$project$PreseededCities$city(
-		{e: 'KN', ap: 'Coat of Arms of Komárno.svg', aa: 'Flag of Komárno.svg', a: 1094, b: 47.7636, c: 18.1226, X: 'Komárno', f: '#c62828', aE: 'Nitriansky kraj', g: '#fbc02d', d: 'Komárno'}),
+		{c: 'KN', an: 'Coat of Arms of Komárno.svg', Z: 'Flag of Komárno.svg', a: 1094, a7: 47.7636, a9: 18.1226, V: 'Komárno', d: '#c62828', aC: 'Nitriansky kraj', e: '#fbc02d', b: 'Komárno'}),
 		$author$project$PreseededCities$city(
-		{e: 'LV', ap: 'Coat of Arms of Levice.svg', aa: 'Flag of Léva (1941).svg', a: 1272, b: 48.2156, c: 18.6071, X: 'Levice', f: '#c62828', aE: 'Nitriansky kraj', g: '#ffffff', d: 'Levice_(Slovensko)'}),
+		{c: 'LV', an: 'Coat of Arms of Levice.svg', Z: 'Flag of Léva (1941).svg', a: 1272, a7: 48.2156, a9: 18.6071, V: 'Levice', d: '#c62828', aC: 'Nitriansky kraj', e: '#ffffff', b: 'Levice_(Slovensko)'}),
 		$author$project$PreseededCities$city(
-		{e: 'BJ', ap: 'Coat of Arms of Bardejov.svg', aa: 'Flag of Bardejov.svg', a: 105, b: 49.2918, c: 21.2727, X: 'Bardejov', f: '#1565c0', aE: 'Prešovský kraj', g: '#fbc02d', d: 'Bardejov'}),
+		{c: 'BJ', an: 'Coat of Arms of Bardejov.svg', Z: 'Flag of Bardejov.svg', a: 105, a7: 49.2918, a9: 21.2727, V: 'Bardejov', d: '#1565c0', aC: 'Prešovský kraj', e: '#fbc02d', b: 'Bardejov'}),
 		$author$project$PreseededCities$city(
-		{e: 'LM', ap: 'Coat of Arms of Liptovský Mikuláš.svg', aa: 'Flag of Liptovský Mikuláš.svg', a: 1308, b: 49.0806, c: 19.6222, X: 'Liptovský Mikuláš', f: '#1565c0', aE: 'Žilinský kraj', g: '#ffffff', d: 'Liptovský Mikuláš'}),
+		{c: 'LM', an: 'Coat of Arms of Liptovský Mikuláš.svg', Z: 'Flag of Liptovský Mikuláš.svg', a: 1308, a7: 49.0806, a9: 19.6222, V: 'Liptovský Mikuláš', d: '#1565c0', aC: 'Žilinský kraj', e: '#ffffff', b: 'Liptovský Mikuláš'}),
 		$author$project$PreseededCities$city(
-		{e: 'RK', ap: 'Coat of Arms of Ružomberok.svg', aa: 'Flag of Ružomberok.svg', a: 2075, b: 49.0748, c: 19.3075, X: 'Ružomberok', f: '#c62828', aE: 'Žilinský kraj', g: '#ffffff', d: 'Ružomberok'}),
+		{c: 'RK', an: 'Coat of Arms of Ružomberok.svg', Z: 'Flag of Ružomberok.svg', a: 2075, a7: 49.0748, a9: 19.3075, V: 'Ružomberok', d: '#c62828', aC: 'Žilinský kraj', e: '#ffffff', b: 'Ružomberok'}),
 		$author$project$PreseededCities$city(
-		{e: 'TO', ap: 'Coat of Arms of Topoľčany.svg', aa: 'Flag of Topoľčany.svg', a: 2495, b: 48.5636, c: 18.1671, X: 'Topoľčany', f: '#c62828', aE: 'Nitriansky kraj', g: '#fbc02d', d: 'Topoľčany'})
+		{c: 'TO', an: 'Coat of Arms of Topoľčany.svg', Z: 'Flag of Topoľčany.svg', a: 2495, a7: 48.5636, a9: 18.1671, V: 'Topoľčany', d: '#c62828', aC: 'Nitriansky kraj', e: '#fbc02d', b: 'Topoľčany'})
 	]);
 var $elm$json$Json$Decode$decodeValue = _Json_run;
 var $author$project$Types$defaultPlace = $author$project$Types$Place('Bratislava')('Bratislavský kraj')(48.1486)(17.1077)('Coat of Arms of Bratislava.svg')('Flag of Bratislava.svg')($elm$core$Maybe$Nothing)(true)(
@@ -36480,9 +36480,9 @@ var $elm$json$Json$Decode$dict = function (decoder) {
 };
 var $elm$core$Set$Set_elm_builtin = $elm$core$Basics$identity;
 var $elm$core$Set$empty = $elm$core$Dict$empty;
-var $author$project$Registry$empty = {O: $elm$core$Dict$empty, bl: _List_Nil};
+var $author$project$Registry$empty = {M: $elm$core$Dict$empty, bm: _List_Nil};
 var $author$project$Registry$tierRank = function (p) {
-	var _v0 = p.bv;
+	var _v0 = p.aL;
 	_v0$2:
 	while (true) {
 		if (!_v0.$) {
@@ -36498,7 +36498,7 @@ var $author$project$Registry$tierRank = function (p) {
 			break _v0$2;
 		}
 	}
-	return p.a7 ? 0 : 2;
+	return p.a6 ? 0 : 2;
 };
 var $elm$core$Dict$values = function (dict) {
 	return A3(
@@ -36515,10 +36515,10 @@ var $author$project$Registry$mergePlaces = F2(
 		var step = F2(
 			function (p, acc) {
 				var key = $elm$core$String$toLower(
-					$elm$core$String$trim(p.X));
+					$elm$core$String$trim(p.V));
 				return A3($elm$core$Dict$insert, key, p, acc);
 			});
-		var updatedDict = A3($elm$core$List$foldl, step, reg.O, incoming);
+		var updatedDict = A3($elm$core$List$foldl, step, reg.M, incoming);
 		var sorted = A2(
 			$elm$core$List$sortWith,
 			F2(
@@ -36528,14 +36528,14 @@ var $author$project$Registry$mergePlaces = F2(
 						$author$project$Registry$tierRank(a),
 						$author$project$Registry$tierRank(b));
 					if (_v0 === 1) {
-						return A2($elm$core$Basics$compare, a.X, b.X);
+						return A2($elm$core$Basics$compare, a.V, b.V);
 					} else {
 						var ord = _v0;
 						return ord;
 					}
 				}),
 			$elm$core$Dict$values(updatedDict));
-		return {O: updatedDict, bl: sorted};
+		return {M: updatedDict, bm: sorted};
 	});
 var $author$project$Registry$fromPlaces = function (places) {
 	return A2($author$project$Registry$mergePlaces, places, $author$project$Registry$empty);
@@ -36724,27 +36724,27 @@ var $author$project$DiscoveryRules$homepageUrls = F2(
 		}
 	});
 var $author$project$DiscoveryRules$wikiTitleCandidates = function (t) {
-	var v = A2($elm$core$String$startsWith, 'Okres ', t.aE) ? _List_fromArray(
+	var v = A2($elm$core$String$startsWith, 'Okres ', t.aC) ? _List_fromArray(
 		[
-			t.X + (' (' + ($elm$core$String$toLower(t.aE) + ')'))
+			t.V + (' (' + ($elm$core$String$toLower(t.aC) + ')'))
 		]) : _List_Nil;
 	return $author$project$DiscoveryRules$dedupe(
 		_Utils_ap(
 			v,
 			_List_fromArray(
-				[t.X])));
+				[t.V])));
 };
 var $author$project$DiscoveryRules$coatPlan = function (t) {
 	var cap = $author$project$DiscoveryRules$capitalize(
-		$author$project$Types$normalizeSlovak(t.X));
+		$author$project$Types$normalizeSlovak(t.V));
 	var commons = _Utils_ap(
-		$author$project$DiscoveryRules$cleanFile(t.ap),
+		$author$project$DiscoveryRules$cleanFile(t.an),
 		_List_fromArray(
-			['Coat of Arms of ' + (t.X + '.svg'), 'Coat of arms of ' + (t.X + '.svg'), 'Coat of Arms of ' + (t.X + '.png'), 'Coat of arms of ' + (t.X + '.png'), 'Coat of arms of ' + (t.X + ', Slovakia.svg'), 'Coa Slovakia Town ' + (cap + '.svg'), 'Coa Slovakia Village ' + (cap + '.svg'), 'SVK ' + (t.X + ' COA.svg'), 'SVK ' + (t.X + ' COA.png'), 'Erb ' + (t.X + '.svg'), 'Erb ' + (t.X + '.png'), t.X + ' erb.svg', t.X + ' erb.png']));
+			['Coat of Arms of ' + (t.V + '.svg'), 'Coat of arms of ' + (t.V + '.svg'), 'Coat of Arms of ' + (t.V + '.png'), 'Coat of arms of ' + (t.V + '.png'), 'Coat of arms of ' + (t.V + ', Slovakia.svg'), 'Coa Slovakia Town ' + (cap + '.svg'), 'Coa Slovakia Village ' + (cap + '.svg'), 'SVK ' + (t.V + ' COA.svg'), 'SVK ' + (t.V + ' COA.png'), 'Erb ' + (t.V + '.svg'), 'Erb ' + (t.V + '.png'), t.V + ' erb.svg', t.V + ' erb.png']));
 	return {
-		al: $author$project$DiscoveryRules$dedupe(commons),
-		Z: A2($author$project$DiscoveryRules$homepageUrls, 'coa', t.bq),
-		ai: $author$project$DiscoveryRules$wikiTitleCandidates(t)
+		aj: $author$project$DiscoveryRules$dedupe(commons),
+		X: A2($author$project$DiscoveryRules$homepageUrls, 'coa', t.br),
+		ag: $author$project$DiscoveryRules$wikiTitleCandidates(t)
 	};
 };
 var $elm$json$Json$Decode$andThen = _Json_andThen;
@@ -37203,7 +37203,7 @@ var $elm$http$Http$resolve = F2(
 			case 3:
 				var metadata = response.a;
 				return $elm$core$Result$Err(
-					$elm$http$Http$BadStatus(metadata.br));
+					$elm$http$Http$BadStatus(metadata.bs));
 			default:
 				var body = response.b;
 				return A2(
@@ -37250,7 +37250,7 @@ var $elm$http$Http$Request = function (a) {
 };
 var $elm$http$Http$State = F2(
 	function (reqs, subs) {
-		return {aG: reqs, aL: subs};
+		return {aE: reqs, aJ: subs};
 	});
 var $elm$http$Http$init = $elm$core$Task$succeed(
 	A2($elm$http$Http$State, $elm$core$Dict$empty, _List_Nil));
@@ -37294,7 +37294,7 @@ var $elm$http$Http$updateReqs = F3(
 					return A2(
 						$elm$core$Task$andThen,
 						function (pid) {
-							var _v4 = req.aN;
+							var _v4 = req.aM;
 							if (_v4.$ === 1) {
 								return A3($elm$http$Http$updateReqs, router, otherCmds, reqs);
 							} else {
@@ -37324,7 +37324,7 @@ var $elm$http$Http$onEffects = F4(
 				return $elm$core$Task$succeed(
 					A2($elm$http$Http$State, reqs, subs));
 			},
-			A3($elm$http$Http$updateReqs, router, cmds, state.aG));
+			A3($elm$http$Http$updateReqs, router, cmds, state.aE));
 	});
 var $elm$http$Http$maybeSend = F4(
 	function (router, desiredTracker, progress, _v0) {
@@ -37349,7 +37349,7 @@ var $elm$http$Http$onSelfMsg = F3(
 				A2(
 					$elm$core$List$filterMap,
 					A3($elm$http$Http$maybeSend, router, tracker, progress),
-					state.aL)));
+					state.aJ)));
 	});
 var $elm$http$Http$Cancel = function (a) {
 	return {$: 0, a: a};
@@ -37363,14 +37363,14 @@ var $elm$http$Http$cmdMap = F2(
 			var r = cmd.a;
 			return $elm$http$Http$Request(
 				{
-					aT: r.aT,
-					aV: r.aV,
-					_: A2(_Http_mapExpect, func, r._),
-					ar: r.ar,
-					ba: r.ba,
+					aS: r.aS,
+					aU: r.aU,
+					Y: A2(_Http_mapExpect, func, r.Y),
+					ap: r.ap,
+					bb: r.bb,
 					bw: r.bw,
-					aN: r.aN,
-					ah: r.ah
+					aM: r.aM,
+					af: r.af
 				});
 		}
 	});
@@ -37393,11 +37393,11 @@ var $elm$http$Http$subscription = _Platform_leaf('Http');
 var $elm$http$Http$request = function (r) {
 	return $elm$http$Http$command(
 		$elm$http$Http$Request(
-			{aT: false, aV: r.aV, _: r._, ar: r.ar, ba: r.ba, bw: r.bw, aN: r.aN, ah: r.ah}));
+			{aS: false, aU: r.aU, Y: r.Y, ap: r.ap, bb: r.bb, bw: r.bw, aM: r.aM, af: r.af}));
 };
 var $elm$http$Http$get = function (r) {
 	return $elm$http$Http$request(
-		{aV: $elm$http$Http$emptyBody, _: r._, ar: _List_Nil, ba: 'GET', bw: $elm$core$Maybe$Nothing, aN: $elm$core$Maybe$Nothing, ah: r.ah});
+		{aU: $elm$http$Http$emptyBody, Y: r.Y, ap: _List_Nil, bb: 'GET', bw: $elm$core$Maybe$Nothing, aM: $elm$core$Maybe$Nothing, af: r.af});
 };
 var $elm$json$Json$Decode$index = _Json_decodeIndex;
 var $elm$json$Json$Decode$oneOf = _Json_oneOf;
@@ -37425,7 +37425,7 @@ var $author$project$Api$commonsBatchQuery = F2(
 			A2($elm$core$String$join, '|', titles))));
 		return $elm$http$Http$get(
 			{
-				_: A2(
+				Y: A2(
 					$elm$http$Http$expectJson,
 					toMsg,
 					A2(
@@ -37448,11 +37448,11 @@ var $author$project$Api$commonsBatchQuery = F2(
 							_List_fromArray(
 								['query', 'pages']),
 							$elm$json$Json$Decode$dict($author$project$Api$pageImageUrlDecoder)))),
-				ah: url
+				af: url
 			});
 	});
 var $author$project$Api$toTarget = function (p) {
-	return {ap: p.ap, aa: p.aa, X: p.X, aE: p.aE, bq: $elm$core$Maybe$Nothing};
+	return {an: p.an, Z: p.Z, V: p.V, aC: p.aC, br: $elm$core$Maybe$Nothing};
 };
 var $author$project$Api$fetchCoatFromCommons = F2(
 	function (toMsg, p) {
@@ -37463,7 +37463,7 @@ var $author$project$Api$fetchCoatFromCommons = F2(
 			function (f) {
 				return 'File:' + f;
 			},
-			plan.al);
+			plan.aj);
 		return A2($author$project$Api$commonsBatchQuery, toMsg, titles);
 	});
 var $elm$core$Basics$neq = _Utils_notEqual;
@@ -37486,15 +37486,15 @@ var $author$project$DiscoveryRules$flagPlan = function (t) {
 		$elm$core$String$replace,
 		' ',
 		'-',
-		$author$project$Types$normalizeSlovak(t.X));
+		$author$project$Types$normalizeSlovak(t.V));
 	var commons = _Utils_ap(
-		$author$project$DiscoveryRules$cleanFile(t.aa),
+		$author$project$DiscoveryRules$cleanFile(t.Z),
 		_List_fromArray(
-			['Flag of ' + (t.X + '.svg'), 'Flag of ' + (t.X + '.png'), t.X + ('-' + (slug + '-flag.svg')), 'Vlajka ' + (t.X + '.svg'), 'Vlajka ' + (t.X + '.png')]));
+			['Flag of ' + (t.V + '.svg'), 'Flag of ' + (t.V + '.png'), t.V + ('-' + (slug + '-flag.svg')), 'Vlajka ' + (t.V + '.svg'), 'Vlajka ' + (t.V + '.png')]));
 	return {
-		al: $author$project$DiscoveryRules$dedupe(commons),
-		Z: A2($author$project$DiscoveryRules$homepageUrls, 'flag', t.bq),
-		ai: $author$project$DiscoveryRules$wikiTitleCandidates(t)
+		aj: $author$project$DiscoveryRules$dedupe(commons),
+		X: A2($author$project$DiscoveryRules$homepageUrls, 'flag', t.br),
+		ag: $author$project$DiscoveryRules$wikiTitleCandidates(t)
 	};
 };
 var $author$project$Api$fetchFlag = F2(
@@ -37506,7 +37506,7 @@ var $author$project$Api$fetchFlag = F2(
 			function (f) {
 				return 'File:' + f;
 			},
-			plan.al);
+			plan.aj);
 		return A2($author$project$Api$commonsBatchQuery, toMsg, titles);
 	});
 var $elm$core$List$drop = F2(
@@ -37532,7 +37532,7 @@ var $elm$core$List$drop = F2(
 	});
 var $author$project$Types$WikiInfo = F2(
 	function (pageUrl, intro) {
-		return {a6: intro, bm: pageUrl};
+		return {a5: intro, bn: pageUrl};
 	});
 var $author$project$Api$wikiSummaryDecoder = A3(
 	$elm$json$Json$Decode$map2,
@@ -37559,8 +37559,8 @@ var $author$project$Api$fetchWikiByTitle = F2(
 			A3($elm$core$String$replace, ' ', '_', title))));
 		return $elm$http$Http$get(
 			{
-				_: A2($elm$http$Http$expectJson, toMsg, $author$project$Api$wikiSummaryDecoder),
-				ah: url
+				Y: A2($elm$http$Http$expectJson, toMsg, $author$project$Api$wikiSummaryDecoder),
+				af: url
 			});
 	});
 var $elm$url$Url$percentDecode = _Url_percentDecode;
@@ -37572,7 +37572,7 @@ var $author$project$Api$fetchWikiSummary = F2(
 				var u = _v0.a;
 				return A2(
 					$elm$core$Maybe$withDefault,
-					p.X,
+					p.V,
 					A2(
 						$elm$core$Maybe$andThen,
 						$elm$url$Url$percentDecode,
@@ -37582,7 +37582,7 @@ var $author$project$Api$fetchWikiSummary = F2(
 								1,
 								A2($elm$core$String$split, '/wiki/', u)))));
 			} else {
-				return p.X;
+				return p.V;
 			}
 		}();
 		return A2($author$project$Api$fetchWikiByTitle, toMsg, slug);
@@ -37599,17 +37599,17 @@ var $elm$core$Dict$member = F2(
 var $elm$core$Platform$Cmd$none = $elm$core$Platform$Cmd$batch(_List_Nil);
 var $author$project$Media$loadSelectedMedia = F5(
 	function (gotErb, gotFlag, gotWiki, p, model) {
-		var wikiCmd = A2($elm$core$Dict$member, p.X, model.C) ? $elm$core$Platform$Cmd$none : A2($author$project$Api$fetchWikiSummary, gotWiki, p);
+		var wikiCmd = A2($elm$core$Dict$member, p.V, model.A) ? $elm$core$Platform$Cmd$none : A2($author$project$Api$fetchWikiSummary, gotWiki, p);
 		var _v0 = function () {
-			var _v1 = A2($elm$core$Dict$get, p.X, model.q);
+			var _v1 = A2($elm$core$Dict$get, p.V, model.o);
 			_v1$2:
 			while (true) {
 				if (!_v1.$) {
 					switch (_v1.a.$) {
 						case 1:
-							return _Utils_Tuple2(model.q, $elm$core$Platform$Cmd$none);
+							return _Utils_Tuple2(model.o, $elm$core$Platform$Cmd$none);
 						case 2:
-							return _Utils_Tuple2(model.q, $elm$core$Platform$Cmd$none);
+							return _Utils_Tuple2(model.o, $elm$core$Platform$Cmd$none);
 						default:
 							break _v1$2;
 					}
@@ -37618,18 +37618,18 @@ var $author$project$Media$loadSelectedMedia = F5(
 				}
 			}
 			return _Utils_Tuple2(
-				A3($elm$core$Dict$insert, p.X, $author$project$Types$Loading, model.q),
+				A3($elm$core$Dict$insert, p.V, $author$project$Types$Loading, model.o),
 				A2($author$project$Api$fetchFlag, gotFlag, p));
 		}();
 		var flagCache = _v0.a;
 		var flagCmd = _v0.b;
 		var _v2 = function () {
-			var _v3 = A2($elm$core$Dict$get, p.X, model.n);
+			var _v3 = A2($elm$core$Dict$get, p.V, model.l);
 			if ((!_v3.$) && (_v3.a.$ === 1)) {
-				return _Utils_Tuple2(model.n, $elm$core$Platform$Cmd$none);
+				return _Utils_Tuple2(model.l, $elm$core$Platform$Cmd$none);
 			} else {
 				return _Utils_Tuple2(
-					A3($elm$core$Dict$insert, p.X, $author$project$Types$Loading, model.n),
+					A3($elm$core$Dict$insert, p.V, $author$project$Types$Loading, model.l),
 					A2($author$project$Api$fetchCoatOfArms, gotErb, p));
 			}
 		}();
@@ -37638,7 +37638,7 @@ var $author$project$Media$loadSelectedMedia = F5(
 		return _Utils_Tuple2(
 			_Utils_update(
 				model,
-				{n: erbCache, q: flagCache, w: p}),
+				{l: erbCache, o: flagCache, u: p}),
 			$elm$core$Platform$Cmd$batch(
 				_List_fromArray(
 					[erbCmd, flagCmd, wikiCmd])));
@@ -37647,9 +37647,9 @@ var $author$project$Main$selectPlace = F2(
 	function (p, model) {
 		return A5(
 			$author$project$Media$loadSelectedMedia,
-			$author$project$Main$GotErb(p.X),
-			$author$project$Main$GotFlag(p.X),
-			A2($author$project$Main$GotWiki, p.X, true),
+			$author$project$Main$GotErb(p.V),
+			$author$project$Main$GotFlag(p.V),
+			A2($author$project$Main$GotWiki, p.V, true),
 			p,
 			model);
 	});
@@ -37676,7 +37676,7 @@ var $author$project$Main$init = function (flags) {
 		A2(
 			$author$project$Registry$mergePlaces,
 			$author$project$PreseededCities$cities25,
-			$author$project$Registry$fromPlaces($author$project$AllPlaces$allPlaces)).bl);
+			$author$project$Registry$fromPlaces($author$project$AllPlaces$allPlaces)).bm);
 	var sel = A2(
 		$elm$core$Maybe$withDefault,
 		A2(
@@ -37687,10 +37687,10 @@ var $author$project$Main$init = function (flags) {
 			A2(
 				$elm$core$List$filter,
 				function (p) {
-					return p.X === 'Banská Bystrica';
+					return p.V === 'Banská Bystrica';
 				},
 				places)));
-	var baseModel = {n: $elm$core$Dict$empty, q: $elm$core$Dict$empty, P: $elm$core$Maybe$Nothing, I: 2, J: false, R: ovs, v: places, K: '', w: sel, Y: $elm$core$Set$empty, C: $elm$core$Dict$empty};
+	var baseModel = {l: $elm$core$Dict$empty, o: $elm$core$Dict$empty, N: $elm$core$Maybe$Nothing, G: 2, H: false, P: ovs, t: places, I: '', u: sel, W: $elm$core$Set$empty, A: $elm$core$Dict$empty};
 	return A2($author$project$Main$selectPlace, sel, baseModel);
 };
 var $author$project$Main$CopyOverrides = {$: 7};
@@ -37749,7 +37749,7 @@ var $elm$browser$Browser$Events$MySub = F3(
 	});
 var $elm$browser$Browser$Events$State = F2(
 	function (subs, pids) {
-		return {ay: pids, aL: subs};
+		return {aw: pids, aJ: subs};
 	});
 var $elm$browser$Browser$Events$init = $elm$core$Task$succeed(
 	A2($elm$browser$Browser$Events$State, _List_Nil, $elm$core$Dict$empty));
@@ -37857,7 +37857,7 @@ var $elm$core$Dict$merge = F6(
 	});
 var $elm$browser$Browser$Events$Event = F2(
 	function (key, event) {
-		return {ao: event, au: key};
+		return {am: event, as: key};
 	});
 var $elm$browser$Browser$Events$spawn = F3(
 	function (router, key, _v0) {
@@ -37931,7 +37931,7 @@ var $elm$browser$Browser$Events$onEffects = F3(
 			stepLeft,
 			stepBoth,
 			stepRight,
-			state.ay,
+			state.aw,
 			$elm$core$Dict$fromList(newSubs),
 			_Utils_Tuple3(_List_Nil, $elm$core$Dict$empty, _List_Nil));
 		var deadPids = _v0.a;
@@ -37959,8 +37959,8 @@ var $elm$browser$Browser$Events$onEffects = F3(
 	});
 var $elm$browser$Browser$Events$onSelfMsg = F3(
 	function (router, _v0, state) {
-		var key = _v0.au;
-		var event = _v0.ao;
+		var key = _v0.as;
+		var event = _v0.am;
 		var toMessage = function (_v2) {
 			var subKey = _v2.a;
 			var _v3 = _v2.b;
@@ -37969,7 +37969,7 @@ var $elm$browser$Browser$Events$onSelfMsg = F3(
 			var decoder = _v3.c;
 			return _Utils_eq(subKey, key) ? A2(_Browser_decodeEvent, decoder, event) : $elm$core$Maybe$Nothing;
 		};
-		var messages = A2($elm$core$List$filterMap, toMessage, state.aL);
+		var messages = A2($elm$core$List$filterMap, toMessage, state.aJ);
 		return A2(
 			$elm$core$Task$andThen,
 			function (_v1) {
@@ -38045,7 +38045,7 @@ var $author$project$Media$findPlaceByName = F2(
 			A2(
 				$elm$core$List$filter,
 				function (p) {
-					return _Utils_eq(p.X, name);
+					return _Utils_eq(p.V, name);
 				},
 				places));
 	});
@@ -38054,7 +38054,7 @@ var $author$project$Media$fallbackErbStatus = F2(
 		var _v0 = A2(
 			$elm$core$Maybe$andThen,
 			function ($) {
-				return $.a0;
+				return $.a$;
 			},
 			A2($author$project$Media$findPlaceByName, name, places));
 		if (!_v0.$) {
@@ -38067,23 +38067,23 @@ var $author$project$Media$fallbackErbStatus = F2(
 var $author$project$Media$handleInfoboxErr = F2(
 	function (name, model) {
 		var nextFlagCache = _Utils_eq(
-			A2($elm$core$Dict$get, name, model.q),
+			A2($elm$core$Dict$get, name, model.o),
 			$elm$core$Maybe$Just($author$project$Types$Loading)) ? A3(
 			$elm$core$Dict$insert,
 			name,
 			$author$project$Types$Failed('Vlajka nie je k dispozícii'),
-			model.q) : model.q;
+			model.o) : model.o;
 		var nextErbCache = _Utils_eq(
-			A2($elm$core$Dict$get, name, model.n),
+			A2($elm$core$Dict$get, name, model.l),
 			$elm$core$Maybe$Just($author$project$Types$Loading)) ? A3(
 			$elm$core$Dict$insert,
 			name,
-			A2($author$project$Media$fallbackErbStatus, name, model.v),
-			model.n) : model.n;
+			A2($author$project$Media$fallbackErbStatus, name, model.t),
+			model.l) : model.l;
 		return _Utils_Tuple2(
 			_Utils_update(
 				model,
-				{n: nextErbCache, q: nextFlagCache}),
+				{l: nextErbCache, o: nextFlagCache}),
 			$elm$core$Platform$Cmd$none);
 	});
 var $author$project$Api$fetchCommonsFile = F2(
@@ -38097,20 +38097,20 @@ var $author$project$Api$fetchCommonsFile = F2(
 	});
 var $author$project$Media$handleInfoboxOk = F5(
 	function (gotErb, gotFlag, name, _v0, model) {
-		var erbFile = _v0.a_;
-		var flagFile = _v0.aa;
+		var erbFile = _v0.aZ;
+		var flagFile = _v0.Z;
 		var needsFlag = _Utils_eq(
-			A2($elm$core$Dict$get, name, model.q),
+			A2($elm$core$Dict$get, name, model.o),
 			$elm$core$Maybe$Just($author$project$Types$Loading));
 		var needsErb = _Utils_eq(
-			A2($elm$core$Dict$get, name, model.n),
+			A2($elm$core$Dict$get, name, model.l),
 			$elm$core$Maybe$Just($author$project$Types$Loading));
 		var _v1 = function () {
 			if (needsFlag) {
 				if (!flagFile.$) {
 					var f = flagFile.a;
 					return _Utils_Tuple2(
-						model.q,
+						model.o,
 						A2($author$project$Api$fetchCommonsFile, gotFlag, f));
 				} else {
 					return _Utils_Tuple2(
@@ -38118,11 +38118,11 @@ var $author$project$Media$handleInfoboxOk = F5(
 							$elm$core$Dict$insert,
 							name,
 							$author$project$Types$Failed('Vlajka nie je k dispozícii'),
-							model.q),
+							model.o),
 						$elm$core$Platform$Cmd$none);
 				}
 			} else {
-				return _Utils_Tuple2(model.q, $elm$core$Platform$Cmd$none);
+				return _Utils_Tuple2(model.o, $elm$core$Platform$Cmd$none);
 			}
 		}();
 		var nextFlagCache = _v1.a;
@@ -38132,19 +38132,19 @@ var $author$project$Media$handleInfoboxOk = F5(
 				if (!erbFile.$) {
 					var f = erbFile.a;
 					return _Utils_Tuple2(
-						model.n,
+						model.l,
 						A2($author$project$Api$fetchCommonsFile, gotErb, f));
 				} else {
 					return _Utils_Tuple2(
 						A3(
 							$elm$core$Dict$insert,
 							name,
-							A2($author$project$Media$fallbackErbStatus, name, model.v),
-							model.n),
+							A2($author$project$Media$fallbackErbStatus, name, model.t),
+							model.l),
 						$elm$core$Platform$Cmd$none);
 				}
 			} else {
-				return _Utils_Tuple2(model.n, $elm$core$Platform$Cmd$none);
+				return _Utils_Tuple2(model.l, $elm$core$Platform$Cmd$none);
 			}
 		}();
 		var nextErbCache = _v3.a;
@@ -38152,14 +38152,14 @@ var $author$project$Media$handleInfoboxOk = F5(
 		return _Utils_Tuple2(
 			_Utils_update(
 				model,
-				{n: nextErbCache, q: nextFlagCache}),
+				{l: nextErbCache, o: nextFlagCache}),
 			$elm$core$Platform$Cmd$batch(
 				_List_fromArray(
 					[erbCmd, flagCmd])));
 	});
 var $author$project$Types$isSamePlace = F2(
 	function (a, b) {
-		return _Utils_eq(a.X, b.X) && _Utils_eq(a.b, b.b);
+		return _Utils_eq(a.V, b.V) && _Utils_eq(a.a7, b.a7);
 	});
 var $elm$core$Set$member = F2(
 	function (key, _v0) {
@@ -38203,7 +38203,7 @@ var $author$project$Api$fetchInfoboxMedia = F2(
 			A3($elm$core$String$replace, ' ', '_', pageTitle))));
 		return $elm$http$Http$get(
 			{
-				_: A2(
+				Y: A2(
 					$elm$http$Http$expectJson,
 					toMsg,
 					A2(
@@ -38213,14 +38213,14 @@ var $author$project$Api$fetchInfoboxMedia = F2(
 								A2($elm$core$List$filter, $author$project$DiscoveryRules$isFlagFilename, imgs));
 							var erbFile = $elm$core$List$head(
 								A2($elm$core$List$filter, $author$project$DiscoveryRules$isCoatFilename, imgs));
-							return {a_: erbFile, aa: flagFile};
+							return {aZ: erbFile, Z: flagFile};
 						},
 						A2(
 							$elm$json$Json$Decode$at,
 							_List_fromArray(
 								['parse', 'images']),
 							$elm$json$Json$Decode$list($elm$json$Json$Decode$string)))),
-				ah: url
+				af: url
 			});
 	});
 var $elm$core$Set$insert = F2(
@@ -38230,7 +38230,7 @@ var $elm$core$Set$insert = F2(
 	});
 var $author$project$Media$triggerInfoboxLookup = F3(
 	function (gotInfobox, name, model) {
-		if (A2($elm$core$Set$member, name, model.Y)) {
+		if (A2($elm$core$Set$member, name, model.W)) {
 			return _Utils_Tuple2(model, $elm$core$Platform$Cmd$none);
 		} else {
 			var title = A2(
@@ -38243,17 +38243,17 @@ var $author$project$Media$triggerInfoboxLookup = F3(
 							A2(
 								$elm$core$List$drop,
 								1,
-								A2($elm$core$String$split, '/wiki/', info.bm)));
+								A2($elm$core$String$split, '/wiki/', info.bn)));
 					},
 					A2(
 						$elm$core$Maybe$andThen,
 						$elm$core$Basics$identity,
-						A2($elm$core$Dict$get, name, model.C))));
+						A2($elm$core$Dict$get, name, model.A))));
 			return _Utils_Tuple2(
 				_Utils_update(
 					model,
 					{
-						Y: A2($elm$core$Set$insert, name, model.Y)
+						W: A2($elm$core$Set$insert, name, model.W)
 					}),
 				A2($author$project$Api$fetchInfoboxMedia, gotInfobox, title));
 		}
@@ -38279,7 +38279,7 @@ var $author$project$Main$update = F2(
 								$elm$core$List$filter,
 								function (_v2) {
 									var p = _v2.b;
-									return A2($author$project$Types$isSamePlace, model.w, p);
+									return A2($author$project$Types$isSamePlace, model.u, p);
 								},
 								A2($elm$core$List$indexedMap, $elm$core$Tuple$pair, list)))));
 				var nextIdx = (!n) ? 0 : A2($elm$core$Basics$modBy, n, curIdx + delta);
@@ -38296,24 +38296,24 @@ var $author$project$Main$update = F2(
 				return _Utils_Tuple2(
 					_Utils_update(
 						model,
-						{P: h}),
+						{N: h}),
 					$elm$core$Platform$Cmd$none);
 			case 3:
 				var q = msg.a;
 				return _Utils_Tuple2(
 					_Utils_update(
 						model,
-						{K: q}),
+						{I: q}),
 					$elm$core$Platform$Cmd$none);
 			case 4:
 				return _Utils_Tuple2(
 					_Utils_update(
 						model,
-						{J: !model.J}),
+						{H: !model.H}),
 					$elm$core$Platform$Cmd$none);
 			case 5:
 				var nextTier = function () {
-					var _v4 = model.I;
+					var _v4 = model.G;
 					switch (_v4) {
 						case 2:
 							return 3;
@@ -38329,9 +38329,9 @@ var $author$project$Main$update = F2(
 				}();
 				var m2 = _Utils_update(
 					model,
-					{I: nextTier});
+					{G: nextTier});
 				if (_Utils_cmp(
-					$author$project$Main$placeRank(m2.w),
+					$author$project$Main$placeRank(m2.u),
 					nextTier) > 0) {
 					var _v3 = $elm$core$List$head(
 						$author$project$Main$filteredPlaces(m2));
@@ -38346,13 +38346,13 @@ var $author$project$Main$update = F2(
 				}
 			case 6:
 				var q = msg.a;
-				var sel = model.w;
+				var sel = model.u;
 				var oldList = $author$project$Main$filteredPlaces(model);
-				var newOvs = A3($elm$core$Dict$insert, model.w.X, q, model.R);
-				var newPlaces = A2($author$project$Main$applyOverrides, newOvs, model.v);
+				var newOvs = A3($elm$core$Dict$insert, model.u.V, q, model.P);
+				var newPlaces = A2($author$project$Main$applyOverrides, newOvs, model.t);
 				var m2 = _Utils_update(
 					model,
-					{R: newOvs, v: newPlaces});
+					{P: newOvs, t: newPlaces});
 				var newList = $author$project$Main$filteredPlaces(m2);
 				var curIdx = A2(
 					$elm$core$Maybe$withDefault,
@@ -38365,7 +38365,7 @@ var $author$project$Main$update = F2(
 								$elm$core$List$filter,
 								function (_v6) {
 									var p = _v6.b;
-									return A2($author$project$Types$isSamePlace, model.w, p);
+									return A2($author$project$Types$isSamePlace, model.u, p);
 								},
 								A2($elm$core$List$indexedMap, $elm$core$Tuple$pair, oldList)))));
 				var nextSel = A2(
@@ -38373,7 +38373,7 @@ var $author$project$Main$update = F2(
 					_Utils_update(
 						sel,
 						{
-							W: $elm$core$Maybe$Just(q)
+							U: $elm$core$Maybe$Just(q)
 						}),
 					$elm$core$List$head(
 						A2(
@@ -38409,7 +38409,7 @@ var $author$project$Main$update = F2(
 							var v = _v7.b;
 							return k + ('\t' + v);
 						},
-						$elm$core$Dict$toList(model.R)));
+						$elm$core$Dict$toList(model.P)));
 				return _Utils_Tuple2(
 					model,
 					$author$project$Main$copyOverridesTsv(tsv));
@@ -38421,24 +38421,24 @@ var $author$project$Main$update = F2(
 						_Utils_update(
 							model,
 							{
-								n: A3(
+								l: A3(
 									$elm$core$Dict$insert,
 									name,
 									$author$project$Types$Loaded(url),
-									model.n)
+									model.l)
 							}),
 						$elm$core$Platform$Cmd$none);
 				} else {
 					var name = msg.a;
-					return A2($elm$core$Set$member, name, model.Y) ? _Utils_Tuple2(
+					return A2($elm$core$Set$member, name, model.W) ? _Utils_Tuple2(
 						_Utils_update(
 							model,
 							{
-								n: A3(
+								l: A3(
 									$elm$core$Dict$insert,
 									name,
-									A2($author$project$Media$fallbackErbStatus, name, model.v),
-									model.n)
+									A2($author$project$Media$fallbackErbStatus, name, model.t),
+									model.l)
 							}),
 						$elm$core$Platform$Cmd$none) : A3(
 						$author$project$Media$triggerInfoboxLookup,
@@ -38454,24 +38454,24 @@ var $author$project$Main$update = F2(
 						_Utils_update(
 							model,
 							{
-								q: A3(
+								o: A3(
 									$elm$core$Dict$insert,
 									name,
 									$author$project$Types$Loaded(url),
-									model.q)
+									model.o)
 							}),
 						$elm$core$Platform$Cmd$none);
 				} else {
 					var name = msg.a;
-					return A2($elm$core$Set$member, name, model.Y) ? _Utils_Tuple2(
+					return A2($elm$core$Set$member, name, model.W) ? _Utils_Tuple2(
 						_Utils_update(
 							model,
 							{
-								q: A3(
+								o: A3(
 									$elm$core$Dict$insert,
 									name,
 									$author$project$Types$Failed('Vlajka nie je k dispozícii'),
-									model.q)
+									model.o)
 							}),
 						$elm$core$Platform$Cmd$none) : A3(
 						$author$project$Media$triggerInfoboxLookup,
@@ -38502,11 +38502,11 @@ var $author$project$Main$update = F2(
 						_Utils_update(
 							model,
 							{
-								n: A3(
+								l: A3(
 									$elm$core$Dict$insert,
 									name,
 									$author$project$Types$Loaded(url),
-									model.n)
+									model.l)
 							}),
 						$elm$core$Platform$Cmd$none);
 				} else {
@@ -38515,11 +38515,11 @@ var $author$project$Main$update = F2(
 						_Utils_update(
 							model,
 							{
-								n: A3(
+								l: A3(
 									$elm$core$Dict$insert,
 									name,
-									A2($author$project$Media$fallbackErbStatus, name, model.v),
-									model.n)
+									A2($author$project$Media$fallbackErbStatus, name, model.t),
+									model.l)
 							}),
 						$elm$core$Platform$Cmd$none);
 				}
@@ -38531,11 +38531,11 @@ var $author$project$Main$update = F2(
 						_Utils_update(
 							model,
 							{
-								q: A3(
+								o: A3(
 									$elm$core$Dict$insert,
 									name,
 									$author$project$Types$Loaded(url),
-									model.q)
+									model.o)
 							}),
 						$elm$core$Platform$Cmd$none);
 				} else {
@@ -38544,11 +38544,11 @@ var $author$project$Main$update = F2(
 						_Utils_update(
 							model,
 							{
-								q: A3(
+								o: A3(
 									$elm$core$Dict$insert,
 									name,
 									$author$project$Types$Failed('Vlajka nie je k dispozícii'),
-									model.q)
+									model.o)
 							}),
 						$elm$core$Platform$Cmd$none);
 				}
@@ -38560,11 +38560,11 @@ var $author$project$Main$update = F2(
 						_Utils_update(
 							model,
 							{
-								C: A3(
+								A: A3(
 									$elm$core$Dict$insert,
 									name,
 									$elm$core$Maybe$Just(info),
-									model.C)
+									model.A)
 							}),
 						$elm$core$Platform$Cmd$none);
 				} else {
@@ -38573,16 +38573,16 @@ var $author$project$Main$update = F2(
 					var maybeDistrict = canRetryDistrict ? A2(
 						$elm$core$Maybe$andThen,
 						function (p) {
-							return A2($elm$core$String$startsWith, 'Okres ', p.aE) ? $elm$core$Maybe$Just(
-								p.X + (' (' + ($elm$core$String$toLower(p.aE) + ')'))) : $elm$core$Maybe$Nothing;
+							return A2($elm$core$String$startsWith, 'Okres ', p.aC) ? $elm$core$Maybe$Just(
+								p.V + (' (' + ($elm$core$String$toLower(p.aC) + ')'))) : $elm$core$Maybe$Nothing;
 						},
 						$elm$core$List$head(
 							A2(
 								$elm$core$List$filter,
 								function (p) {
-									return _Utils_eq(p.X, name);
+									return _Utils_eq(p.V, name);
 								},
-								model.v))) : $elm$core$Maybe$Nothing;
+								model.t))) : $elm$core$Maybe$Nothing;
 					if (!maybeDistrict.$) {
 						var districtTitle = maybeDistrict.a;
 						return _Utils_Tuple2(
@@ -38596,7 +38596,7 @@ var $author$project$Main$update = F2(
 							_Utils_update(
 								model,
 								{
-									C: A3($elm$core$Dict$insert, name, $elm$core$Maybe$Nothing, model.C)
+									A: A3($elm$core$Dict$insert, name, $elm$core$Maybe$Nothing, model.A)
 								}),
 							$elm$core$Platform$Cmd$none);
 					}
@@ -38673,37 +38673,42 @@ var $elm$virtual_dom$VirtualDom$text = _VirtualDom_text;
 var $elm$html$Html$text = $elm$virtual_dom$VirtualDom$text;
 var $elm$html$Html$Attributes$title = $elm$html$Html$Attributes$stringProperty('title');
 var $author$project$View$viewCoat = function (state) {
-	var _v0 = A2($elm$core$Dict$get, state.w.X, state.n);
+	var _v0 = A2($elm$core$Dict$get, state.u.V, state.l);
 	_v0$2:
 	while (true) {
 		if (!_v0.$) {
 			switch (_v0.a.$) {
 				case 1:
 					var url = _v0.a.a;
-					var imgAttrs = state.J ? _List_fromArray(
-						[
-							$elm$html$Html$Attributes$src(url),
-							$elm$html$Html$Attributes$alt('Erb: ' + state.w.X),
-							A2($elm$html$Html$Attributes$attribute, 'referrerpolicy', 'no-referrer'),
-							$elm$html$Html$Events$onDoubleClick(state.bh),
-							$elm$html$Html$Attributes$title('Dvojklik: prispôsobiť veľkosť'),
-							A2($elm$html$Html$Attributes$style, 'width', 'auto'),
-							A2($elm$html$Html$Attributes$style, 'height', 'auto'),
-							A2($elm$html$Html$Attributes$style, 'max-width', 'none'),
-							A2($elm$html$Html$Attributes$style, 'max-height', 'none'),
-							A2($elm$html$Html$Attributes$style, 'image-rendering', 'pixelated'),
-							A2($elm$html$Html$Attributes$style, 'cursor', 'zoom-out')
-						]) : _List_fromArray(
-						[
-							$elm$html$Html$Attributes$src(url),
-							$elm$html$Html$Attributes$class('erb-img-scaled'),
-							$elm$html$Html$Attributes$alt('Erb: ' + state.w.X),
-							A2($elm$html$Html$Attributes$attribute, 'referrerpolicy', 'no-referrer'),
-							$elm$html$Html$Events$onDoubleClick(state.bh),
-							$elm$html$Html$Attributes$title('Dvojklik: pôvodné 1:1 rozlíšenie'),
-							A2($elm$html$Html$Attributes$style, 'cursor', 'zoom-in')
-						]);
-					return A2($elm$html$Html$img, imgAttrs, _List_Nil);
+					return state.H ? A2(
+						$elm$html$Html$img,
+						_List_fromArray(
+							[
+								$elm$html$Html$Attributes$src(url),
+								$elm$html$Html$Attributes$alt('Erb: ' + state.u.V),
+								A2($elm$html$Html$Attributes$attribute, 'referrerpolicy', 'no-referrer'),
+								$elm$html$Html$Events$onDoubleClick(state.bi),
+								$elm$html$Html$Attributes$title('Dvojklik: prispôsobiť veľkosť'),
+								A2($elm$html$Html$Attributes$style, 'width', 'auto'),
+								A2($elm$html$Html$Attributes$style, 'height', 'auto'),
+								A2($elm$html$Html$Attributes$style, 'max-width', 'none'),
+								A2($elm$html$Html$Attributes$style, 'max-height', 'none'),
+								A2($elm$html$Html$Attributes$style, 'image-rendering', 'pixelated'),
+								A2($elm$html$Html$Attributes$style, 'cursor', 'zoom-out')
+							]),
+						_List_Nil) : A2(
+						$elm$html$Html$img,
+						_List_fromArray(
+							[
+								$elm$html$Html$Attributes$src(url),
+								$elm$html$Html$Attributes$class('erb-img-scaled'),
+								$elm$html$Html$Attributes$alt('Erb: ' + state.u.V),
+								A2($elm$html$Html$Attributes$attribute, 'referrerpolicy', 'no-referrer'),
+								$elm$html$Html$Events$onDoubleClick(state.bi),
+								$elm$html$Html$Attributes$title('Dvojklik: pôvodné 1:1 rozlíšenie'),
+								A2($elm$html$Html$Attributes$style, 'cursor', 'zoom-in')
+							]),
+						_List_Nil);
 				case 2:
 					return $elm$html$Html$text('');
 				default:
@@ -38727,13 +38732,13 @@ var $author$project$View$viewCoat = function (state) {
 var $elm$html$Html$p = _VirtualDom_node('p');
 var $elm$regex$Regex$Match = F4(
 	function (match, index, number, submatches) {
-		return {a4: index, a9: match, bc: number, bt: submatches};
+		return {a3: index, ba: match, bd: number, bu: submatches};
 	});
 var $elm$regex$Regex$fromStringWith = _Regex_fromStringWith;
 var $elm$regex$Regex$fromString = function (string) {
 	return A2(
 		$elm$regex$Regex$fromStringWith,
-		{aW: false, bb: false},
+		{aV: false, bc: false},
 		string);
 };
 var $elm$regex$Regex$replace = _Regex_replaceAtMost(_Regex_infinity);
@@ -38749,7 +38754,7 @@ var $author$project$Types$stripLeadingTownName = F2(
 						$elm$regex$Regex$replace,
 						re,
 						function (m) {
-							return '\\' + m.a9;
+							return '\\' + m.ba;
 						},
 						$elm$core$String$trim(town));
 				},
@@ -38772,7 +38777,7 @@ var $author$project$Types$stripLeadingTownName = F2(
 					},
 					A2(
 						$elm$regex$Regex$fromStringWith,
-						{aW: true, bb: false},
+						{aV: true, bc: false},
 						'^' + (escaped + '\\s*(?:\\([^)]*\\)\\s*)?(?:je|sú|bol|bola)?\\s*')))));
 		var _v0 = $elm$core$String$uncons(stripped);
 		if (!_v0.$) {
@@ -38799,7 +38804,7 @@ var $elm$svg$Svg$svg = $elm$svg$Svg$trustedNode('svg');
 var $elm$svg$Svg$Attributes$viewBox = _VirtualDom_attribute('viewBox');
 var $elm$svg$Svg$Attributes$width = _VirtualDom_attribute('width');
 var $author$project$View$viewFlag = function (state) {
-	var _v0 = A2($elm$core$Dict$get, state.w.X, state.q);
+	var _v0 = A2($elm$core$Dict$get, state.u.V, state.o);
 	_v0$2:
 	while (true) {
 		if (!_v0.$) {
@@ -38811,7 +38816,7 @@ var $author$project$View$viewFlag = function (state) {
 						_List_fromArray(
 							[
 								$elm$html$Html$Attributes$src(url),
-								$elm$html$Html$Attributes$alt('Vlajka — ' + state.w.X),
+								$elm$html$Html$Attributes$alt('Vlajka — ' + state.u.V),
 								A2($elm$html$Html$Attributes$attribute, 'referrerpolicy', 'no-referrer')
 							]),
 						_List_Nil);
@@ -38864,12 +38869,12 @@ var $author$project$View$viewErbFlagPanel = function (state) {
 		A2(
 			$elm$core$Maybe$map,
 			function (info) {
-				return A2($author$project$Types$stripLeadingTownName, info.a6, state.w.X);
+				return A2($author$project$Types$stripLeadingTownName, info.a5, state.u.V);
 			},
 			A2(
 				$elm$core$Maybe$andThen,
 				$elm$core$Basics$identity,
-				A2($elm$core$Dict$get, state.w.X, state.C))));
+				A2($elm$core$Dict$get, state.u.V, state.A))));
 	return A2(
 		$elm$html$Html$div,
 		_List_fromArray(
@@ -38918,6 +38923,54 @@ var $author$project$View$viewErbFlagPanel = function (state) {
 					]))
 			]));
 };
+var $elm$html$Html$button = _VirtualDom_node('button');
+var $elm$html$Html$Attributes$id = $elm$html$Html$Attributes$stringProperty('id');
+var $elm$svg$Svg$Attributes$strokeLinecap = _VirtualDom_attribute('stroke-linecap');
+var $elm$svg$Svg$Attributes$strokeLinejoin = _VirtualDom_attribute('stroke-linejoin');
+var $elm$html$Html$Attributes$type_ = $elm$html$Html$Attributes$stringProperty('type');
+var $author$project$MapLayer$viewManualButton = A2(
+	$elm$html$Html$button,
+	_List_fromArray(
+		[
+			$elm$html$Html$Attributes$id('manual-btn'),
+			$elm$html$Html$Attributes$type_('button'),
+			$elm$html$Html$Attributes$title('Informácie a návod'),
+			A2($elm$html$Html$Attributes$attribute, 'onmousedown', 'event.preventDefault(); event.stopPropagation();'),
+			A2($elm$html$Html$Attributes$attribute, 'onclick', 'event.stopPropagation(); this.blur(); document.getElementById(\'manual-dialog\').showModal();')
+		]),
+	_List_fromArray(
+		[
+			A2(
+			$elm$svg$Svg$svg,
+			_List_fromArray(
+				[
+					$elm$svg$Svg$Attributes$viewBox('0 0 24 24'),
+					$elm$svg$Svg$Attributes$width('13'),
+					$elm$svg$Svg$Attributes$height('13'),
+					$elm$svg$Svg$Attributes$fill('none'),
+					$elm$svg$Svg$Attributes$stroke('currentColor'),
+					$elm$svg$Svg$Attributes$strokeWidth('2.2'),
+					$elm$svg$Svg$Attributes$strokeLinecap('round'),
+					$elm$svg$Svg$Attributes$strokeLinejoin('round')
+				]),
+			_List_fromArray(
+				[
+					A2(
+					$elm$svg$Svg$path,
+					_List_fromArray(
+						[
+							$elm$svg$Svg$Attributes$d('M4 19.5A2.5 2.5 0 0 1 6.5 17H20')
+						]),
+					_List_Nil),
+					A2(
+					$elm$svg$Svg$path,
+					_List_fromArray(
+						[
+							$elm$svg$Svg$Attributes$d('M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z')
+						]),
+					_List_Nil)
+				]))
+		]));
 var $elm$core$String$fromFloat = _String_fromNumber;
 var $elm$svg$Svg$g = $elm$svg$Svg$trustedNode('g');
 var $elm$virtual_dom$VirtualDom$lazy5 = _VirtualDom_lazy5;
@@ -38950,25 +39003,24 @@ var $elm$svg$Svg$Events$onMouseOver = function (msg) {
 };
 var $elm$svg$Svg$Attributes$pointerEvents = _VirtualDom_attribute('pointer-events');
 var $elm$svg$Svg$Attributes$r = _VirtualDom_attribute('r');
-var $author$project$View$renderPinGroup = F5(
-	function (onSelect, onHover, selected, isTownLayer, places) {
+var $author$project$MapLayer$renderPinGroup = F5(
+	function (onSelect, onHover, selected, _v0, places) {
 		return A2(
 			$elm$svg$Svg$g,
 			_List_Nil,
 			A2(
 				$elm$core$List$map,
 				function (p) {
-					var isSelected = A2($author$project$Types$isSamePlace, selected, p);
-					var _v0 = isSelected ? _Utils_Tuple2('6.5', 'town-dot active') : ((_Utils_eq(
-						p.bv,
-						$elm$core$Maybe$Just('city')) || p.a7) ? _Utils_Tuple2('4.2', 'town-dot') : (_Utils_eq(
-						p.bv,
+					var _v1 = A2($author$project$Types$isSamePlace, selected, p) ? _Utils_Tuple2('6.5', 'town-dot active') : ((_Utils_eq(
+						p.aL,
+						$elm$core$Maybe$Just('city')) || p.a6) ? _Utils_Tuple2('4.2', 'town-dot') : (_Utils_eq(
+						p.aL,
 						$elm$core$Maybe$Just('town')) ? _Utils_Tuple2('3.0', 'secondary-town-dot') : _Utils_Tuple2('1.0', 'village-dot')));
-					var visR = _v0.a;
-					var dotClass = _v0.b;
-					var _v1 = A2($author$project$Types$projectCoords, p.b, p.c);
-					var cx = _v1.a;
-					var cy = _v1.b;
+					var visR = _v1.a;
+					var dotClass = _v1.b;
+					var _v2 = A2($author$project$Types$projectCoords, p.a7, p.a9);
+					var cx = _v2.a;
+					var cy = _v2.b;
 					return A2(
 						$elm$svg$Svg$g,
 						_List_Nil,
@@ -39020,12 +39072,12 @@ var $elm$svg$Svg$Attributes$y = _VirtualDom_attribute('y');
 var $author$project$View$viewMap = F3(
 	function (state, towns, villages) {
 		var svgLabel = F4(
-			function (cls, _v3, dy, txt) {
-				var x = _v3.a;
-				var y = _v3.b;
-				var isRightEdge = x > 820;
-				var offsetX = isRightEdge ? (-12) : 12;
-				var anchor = isRightEdge ? 'end' : 'start';
+			function (cls, _v4, dy, txt) {
+				var x = _v4.a;
+				var y = _v4.b;
+				var _v3 = (x > 820) ? _Utils_Tuple2(-12, 'end') : _Utils_Tuple2(12, 'start');
+				var offsetX = _v3.a;
+				var anchor = _v3.b;
 				return A2(
 					$elm$svg$Svg$text_,
 					_List_fromArray(
@@ -39042,12 +39094,6 @@ var $author$project$View$viewMap = F3(
 							$elm$svg$Svg$text(txt)
 						]));
 			});
-		var selectedLabel = A4(
-			svgLabel,
-			'town-label',
-			A2($author$project$Types$projectCoords, state.w.b, state.w.c),
-			8,
-			state.w.X);
 		var perms = A2(
 			$elm$core$List$map,
 			function (_v2) {
@@ -39067,7 +39113,7 @@ var $author$project$View$viewMap = F3(
 					var n = _v1.a;
 					return !_Utils_eq(
 						$author$project$Types$normalizeSlovak(n),
-						$author$project$Types$normalizeSlovak(state.w.X));
+						$author$project$Types$normalizeSlovak(state.u.V));
 				},
 				_List_fromArray(
 					[
@@ -39086,17 +39132,17 @@ var $author$project$View$viewMap = F3(
 						_Utils_Tuple3('Košice', 48.7164, 21.2611)
 					])));
 		var hoverEl = function () {
-			var _v0 = state.P;
+			var _v0 = state.N;
 			if (!_v0.$) {
 				var h = _v0.a;
-				return A2($author$project$Types$isSamePlace, state.w, h) ? _List_Nil : _List_fromArray(
+				return A2($author$project$Types$isSamePlace, state.u, h) ? _List_Nil : _List_fromArray(
 					[
 						A4(
 						svgLabel,
 						'hover-town-label',
-						A2($author$project$Types$projectCoords, h.b, h.c),
+						A2($author$project$Types$projectCoords, h.a7, h.a9),
 						-10,
-						h.X)
+						h.V)
 					]);
 			} else {
 				return _List_Nil;
@@ -39137,8 +39183,8 @@ var $author$project$View$viewMap = F3(
 								]),
 							_List_fromArray(
 								[
-									A6($elm$svg$Svg$Lazy$lazy5, $author$project$View$renderPinGroup, state.bf, state.bd, state.w, false, villages),
-									A6($elm$svg$Svg$Lazy$lazy5, $author$project$View$renderPinGroup, state.bf, state.bd, state.w, true, towns),
+									A6($elm$svg$Svg$Lazy$lazy5, $author$project$MapLayer$renderPinGroup, state.bg, state.be, state.u, false, villages),
+									A6($elm$svg$Svg$Lazy$lazy5, $author$project$MapLayer$renderPinGroup, state.bg, state.be, state.u, true, towns),
 									A2(
 									$elm$svg$Svg$g,
 									_List_Nil,
@@ -39147,7 +39193,14 @@ var $author$project$View$viewMap = F3(
 										_Utils_ap(
 											hoverEl,
 											_List_fromArray(
-												[selectedLabel]))))
+												[
+													A4(
+													svgLabel,
+													'town-label',
+													A2($author$project$Types$projectCoords, state.u.a7, state.u.a9),
+													8,
+													state.u.V)
+												]))))
 								]))
 						]))
 				]));
@@ -39202,10 +39255,10 @@ var $elm$html$Html$Events$onInput = function (tagger) {
 			A2($elm$json$Json$Decode$map, tagger, $elm$html$Html$Events$targetValue)));
 };
 var $author$project$Types$placeKind = function (p) {
-	return (p.a7 || (_Utils_eq(
-		p.bv,
+	return (p.a6 || (_Utils_eq(
+		p.aL,
 		$elm$core$Maybe$Just('town')) || _Utils_eq(
-		p.bv,
+		p.aL,
 		$elm$core$Maybe$Just('city')))) ? 'Mesto' : 'Obec';
 };
 var $elm$html$Html$Attributes$placeholder = $elm$html$Html$Attributes$stringProperty('placeholder');
@@ -39336,7 +39389,6 @@ var $elm$core$List$take = F2(
 	function (n, list) {
 		return A3($elm$core$List$takeFast, 0, n, list);
 	});
-var $elm$html$Html$Attributes$type_ = $elm$html$Html$Attributes$stringProperty('type');
 var $elm$html$Html$ul = _VirtualDom_node('ul');
 var $elm$html$Html$Attributes$value = $elm$html$Html$Attributes$stringProperty('value');
 var $author$project$View$viewSearch = function (state) {
@@ -39348,11 +39400,12 @@ var $author$project$View$viewSearch = function (state) {
 				$elm$html$Html$Attributes$classList(
 				_List_fromArray(
 					[
-						_Utils_Tuple2('has-query', state.K !== '')
+						_Utils_Tuple2('has-query', state.I !== '')
 					]))
 			]),
 		_List_fromArray(
 			[
+				$author$project$MapLayer$viewManualButton,
 				A2(
 				$elm$html$Html$input,
 				_List_fromArray(
@@ -39360,8 +39413,8 @@ var $author$project$View$viewSearch = function (state) {
 						$elm$html$Html$Attributes$type_('text'),
 						$elm$html$Html$Attributes$class('search-box'),
 						$elm$html$Html$Attributes$placeholder('Hľadať ...'),
-						$elm$html$Html$Attributes$value(state.K),
-						$elm$html$Html$Events$onInput(state.be)
+						$elm$html$Html$Attributes$value(state.I),
+						$elm$html$Html$Events$onInput(state.bf)
 					]),
 				_List_Nil),
 				A2(
@@ -39382,10 +39435,10 @@ var $author$project$View$viewSearch = function (state) {
 										[
 											_Utils_Tuple2(
 											'active',
-											A2($author$project$Types$isSamePlace, state.w, i))
+											A2($author$project$Types$isSamePlace, state.u, i))
 										])),
 									$elm$html$Html$Events$onClick(
-									state.bf(i))
+									state.bg(i))
 								]),
 							_List_fromArray(
 								[
@@ -39394,7 +39447,7 @@ var $author$project$View$viewSearch = function (state) {
 									_List_Nil,
 									_List_fromArray(
 										[
-											$elm$html$Html$text(i.X)
+											$elm$html$Html$text(i.V)
 										])),
 									A2(
 									$elm$html$Html$small,
@@ -39402,15 +39455,14 @@ var $author$project$View$viewSearch = function (state) {
 									_List_fromArray(
 										[
 											$elm$html$Html$text(
-											$author$project$Types$placeKind(i) + (' • ' + i.aE))
+											$author$project$Types$placeKind(i) + (' • ' + i.aC))
 										]))
 								]));
 					},
-					A2($elm$core$List$take, 80, state.a1)))
+					A2($elm$core$List$take, 80, state.a0)))
 			]));
 };
 var $elm$html$Html$a = _VirtualDom_node('a');
-var $elm$html$Html$button = _VirtualDom_node('button');
 var $elm$html$Html$h2 = _VirtualDom_node('h2');
 var $elm$html$Html$Attributes$href = function (url) {
 	return A2(
@@ -39421,18 +39473,21 @@ var $elm$html$Html$Attributes$href = function (url) {
 var $elm$html$Html$Attributes$rel = _VirtualDom_attribute('rel');
 var $elm$html$Html$Attributes$target = $elm$html$Html$Attributes$stringProperty('target');
 var $author$project$View$viewTitleNav = function (state) {
-	var wikiUrl = function (fetched) {
-		return (!_Utils_eq(fetched, $elm$core$Maybe$Nothing)) ? fetched : state.w.bA;
+	var wikiUrl = function (u) {
+		return (u !== '') ? $elm$core$Maybe$Just(u) : state.u.bA;
 	}(
 		A2(
-			$elm$core$Maybe$map,
-			function ($) {
-				return $.bm;
-			},
+			$elm$core$Maybe$withDefault,
+			'',
 			A2(
-				$elm$core$Maybe$andThen,
-				$elm$core$Basics$identity,
-				A2($elm$core$Dict$get, state.w.X, state.C))));
+				$elm$core$Maybe$map,
+				function ($) {
+					return $.bn;
+				},
+				A2(
+					$elm$core$Maybe$andThen,
+					$elm$core$Basics$identity,
+					A2($elm$core$Dict$get, state.u.V, state.A)))));
 	return A2(
 		$elm$html$Html$div,
 		_List_fromArray(
@@ -39449,7 +39504,7 @@ var $author$project$View$viewTitleNav = function (state) {
 						$elm$html$Html$Attributes$class('nav-arrow-btn nav-arrow-prev'),
 						$elm$html$Html$Attributes$title('Predchádzajúce mesto / obec (←)'),
 						$elm$html$Html$Events$onClick(
-						state.bg(-1))
+						state.bh(-1))
 					]),
 				_List_fromArray(
 					[
@@ -39482,14 +39537,14 @@ var $author$project$View$viewTitleNav = function (state) {
 												$elm$html$Html$Attributes$href(url),
 												$elm$html$Html$Attributes$target('_blank'),
 												$elm$html$Html$Attributes$rel('noopener noreferrer'),
-												$elm$html$Html$Attributes$title('Otvoriť ' + (state.w.X + ' na Wikipédii'))
+												$elm$html$Html$Attributes$title('Otvoriť ' + (state.u.V + ' na Wikipédii'))
 											]),
 										_List_fromArray(
 											[
-												$elm$html$Html$text(state.w.X)
+												$elm$html$Html$text(state.u.V)
 											]));
 								} else {
-									return $elm$html$Html$text(state.w.X);
+									return $elm$html$Html$text(state.u.V);
 								}
 							}()
 							])),
@@ -39502,7 +39557,7 @@ var $author$project$View$viewTitleNav = function (state) {
 						_List_fromArray(
 							[
 								$elm$html$Html$text(
-								$author$project$Types$placeKind(state.w) + (' • ' + state.w.aE))
+								$author$project$Types$placeKind(state.u) + (' • ' + state.u.aC))
 							]))
 					])),
 				A2(
@@ -39513,7 +39568,7 @@ var $author$project$View$viewTitleNav = function (state) {
 						$elm$html$Html$Attributes$class('nav-arrow-btn nav-arrow-next'),
 						$elm$html$Html$Attributes$title('Nasledujúce mesto / obec (→)'),
 						$elm$html$Html$Events$onClick(
-						state.bg(1))
+						state.bh(1))
 					]),
 				_List_fromArray(
 					[
@@ -39525,13 +39580,13 @@ var $author$project$View$view = function (state) {
 	var _v0 = A2(
 		$elm$core$List$partition,
 		function (p) {
-			return p.a7 || (_Utils_eq(
-				p.bv,
+			return p.a6 || (_Utils_eq(
+				p.aL,
 				$elm$core$Maybe$Just('city')) || _Utils_eq(
-				p.bv,
+				p.aL,
 				$elm$core$Maybe$Just('town')));
 		},
-		state.a1);
+		state.a0);
 	var towns = _v0.a;
 	var villages = _v0.b;
 	return A2(
@@ -39553,6 +39608,7 @@ var $author$project$View$view = function (state) {
 						A3($author$project$View$viewMap, state, towns, villages),
 						$author$project$View$viewTitleNav(state),
 						$author$project$View$viewErbFlagPanel(state),
+						$author$project$MapLayer$viewManualButton,
 						$author$project$View$viewSearch(state)
 					])),
 				A2(
@@ -39578,25 +39634,25 @@ var $author$project$View$view = function (state) {
 };
 var $author$project$Main$main = $elm$browser$Browser$element(
 	{
-		a5: $author$project$Main$init,
-		bu: $author$project$Main$subscriptions,
+		a4: $author$project$Main$init,
+		bv: $author$project$Main$subscriptions,
 		by: $author$project$Main$update,
 		bz: function (m) {
 			return $author$project$View$view(
 				{
-					n: m.n,
-					a1: $author$project$Main$filteredPlaces(m),
-					q: m.q,
-					P: m.P,
-					J: m.J,
-					bd: $author$project$Main$Hover,
-					be: $author$project$Main$Search,
-					bf: $author$project$Main$Select,
-					bg: $author$project$Main$Step,
-					bh: $author$project$Main$ToggleNativeCoatSize,
-					K: m.K,
-					w: m.w,
-					C: m.C
+					l: m.l,
+					a0: $author$project$Main$filteredPlaces(m),
+					o: m.o,
+					N: m.N,
+					H: m.H,
+					be: $author$project$Main$Hover,
+					bf: $author$project$Main$Search,
+					bg: $author$project$Main$Select,
+					bh: $author$project$Main$Step,
+					bi: $author$project$Main$ToggleNativeCoatSize,
+					I: m.I,
+					u: m.u,
+					A: m.A
 				});
 		}
 	});

@@ -1,0 +1,118 @@
+/* Book Icon Button — anchored directly to the left of .list-panel */
+#manual-btn {
+  position: absolute;
+  left: -34px;
+  top: -1.5px;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #fef3c7, #d97706 65%, #78350f);
+  border: 1.5px solid #451a03;
+  color: #451a03;
+  box-shadow: 0 2px 4px rgba(44, 24, 16, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+#manual-btn:hover {
+  transform: scale(1.12);
+  filter: brightness(1.08);
+}
+
+/* Prevent clicking or tabbing to #manual-btn from expanding the search bar */
+.list-panel:has(#manual-btn:focus):not(.has-query) {
+  width: 24px !important;
+  height: 24px !important;
+  border-radius: 50% !important;
+  background: radial-gradient(circle at 30% 30%, #fef3c7, #d97706 65%, #78350f) !important;
+  border: 1.5px solid #451a03 !important;
+  box-shadow: 0 2px 4px rgba(44, 24, 16, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.6) !important;
+}
+
+.list-panel:has(#manual-btn:focus):not(.has-query)::before,
+.list-panel:has(#manual-btn:focus):not(.has-query)::after {
+  display: block !important;
+}
+
+.list-panel:has(#manual-btn:focus):not(.has-query) .search-box {
+  opacity: 0 !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+}
+
+.list-panel:has(#manual-btn:focus):not(.has-query) .town-list {
+  display: none !important;
+}
+
+/* Manual Pop-up Modal */
+#manual-dialog {
+  margin: auto;
+  width: min(440px, 90vw);
+  padding: 18px 22px;
+  border: 3px double #78350f;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #faf1de, #f3e4c3);
+  color: #2c1810;
+  font-family: 'MedievalSharp', Georgia, serif;
+  box-shadow: inset 0 0 12px rgba(120, 53, 15, 0.18), 0 16px 36px rgba(44, 24, 16, 0.45);
+}
+
+#manual-dialog::backdrop {
+  background: rgba(28, 15, 8, 0.55);
+}
+
+#manual-dialog header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+  border-bottom: 1px dashed rgba(120, 53, 15, 0.35);
+}
+
+#manual-dialog h2 {
+  margin: 0;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 1.1rem;
+  color: var(--navy, #0b2d5b);
+}
+
+#manual-dialog .close-btn {
+  border: none;
+  background: transparent;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: #7c5832;
+  cursor: pointer;
+}
+
+#manual-dialog .close-btn:hover {
+  color: #7f1d1d;
+}
+
+#manual-dialog ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.94rem;
+}
+
+#manual-dialog kbd {
+  display: inline-block;
+  padding: 2px 6px;
+  border: 1px solid #92400e;
+  border-radius: 4px;
+  background: #fcf6e8;
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #451a03;
+}
+
