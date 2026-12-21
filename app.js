@@ -10093,7 +10093,7 @@ var $author$project$AllPlaces$allPlaces = _List_fromArray(
 		'',
 		$elm$core$Maybe$Just('village'),
 		$elm$core$Maybe$Just('media/coats/dobra-niva.png'),
-		$elm$core$Maybe$Just('low')),
+		$elm$core$Maybe$Just('good')),
 		A9(
 		$author$project$AllPlaces$p,
 		'Kolta',
