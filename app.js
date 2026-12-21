@@ -14437,8 +14437,8 @@ var $author$project$AllPlaces$allPlaces = _List_fromArray(
 		'',
 		'Divin-lucenec-flag.svg',
 		$elm$core$Maybe$Just('village'),
-		$elm$core$Maybe$Nothing,
-		$elm$core$Maybe$Just('missing')),
+		$elm$core$Maybe$Just('media/coats/divin.png'),
+		$elm$core$Maybe$Just('medium')),
 		A9(
 		$author$project$AllPlaces$p,
 		'Jahodná',
