@@ -36334,8 +36334,6 @@ var $author$project$PreseededCities$cities25 = _List_fromArray(
 		$author$project$PreseededCities$city(
 		{e: 'KN', ap: 'Coat of Arms of Komárno.svg', aa: 'Flag of Komárno.svg', a: 1094, b: 47.7636, c: 18.1226, X: 'Komárno', f: '#c62828', aE: 'Nitriansky kraj', g: '#fbc02d', d: 'Komárno'}),
 		$author$project$PreseededCities$city(
-		{e: 'HE', ap: 'Coat of Arms of Humenné.svg', aa: 'Flag of Humenné.svg', a: 771, b: 48.9371, c: 21.9163, X: 'Humenné', f: '#1565c0', aE: 'Prešovský kraj', g: '#ffffff', d: 'Humenné'}),
-		$author$project$PreseededCities$city(
 		{e: 'LV', ap: 'Coat of Arms of Levice.svg', aa: 'Flag of Léva (1941).svg', a: 1272, b: 48.2156, c: 18.6071, X: 'Levice', f: '#c62828', aE: 'Nitriansky kraj', g: '#ffffff', d: 'Levice_(Slovensko)'}),
 		$author$project$PreseededCities$city(
 		{e: 'BJ', ap: 'Coat of Arms of Bardejov.svg', aa: 'Flag of Bardejov.svg', a: 105, b: 49.2918, c: 21.2727, X: 'Bardejov', f: '#1565c0', aE: 'Prešovský kraj', g: '#fbc02d', d: 'Bardejov'}),
