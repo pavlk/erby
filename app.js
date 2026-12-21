@@ -36340,8 +36340,6 @@ var $author$project$PreseededCities$cities25 = _List_fromArray(
 		$author$project$PreseededCities$city(
 		{e: 'LM', ap: 'Coat of Arms of Liptovský Mikuláš.svg', aa: 'Flag of Liptovský Mikuláš.svg', a: 1308, b: 49.0806, c: 19.6222, X: 'Liptovský Mikuláš', f: '#1565c0', aE: 'Žilinský kraj', g: '#ffffff', d: 'Liptovský Mikuláš'}),
 		$author$project$PreseededCities$city(
-		{e: 'LC', ap: 'Coat of Arms of Lučenec.svg', aa: 'Lucenec-lucenec-flag.svg', a: 1344, b: 48.3325, c: 19.6671, X: 'Lučenec', f: '#1565c0', aE: 'Banskobystrický kraj', g: '#fbc02d', d: 'Lučenec'}),
-		$author$project$PreseededCities$city(
 		{e: 'RK', ap: 'Coat of Arms of Ružomberok.svg', aa: 'Flag of Ružomberok.svg', a: 2075, b: 49.0748, c: 19.3075, X: 'Ružomberok', f: '#c62828', aE: 'Žilinský kraj', g: '#ffffff', d: 'Ružomberok'}),
 		$author$project$PreseededCities$city(
 		{e: 'TO', ap: 'Coat of Arms of Topoľčany.svg', aa: 'Flag of Topoľčany.svg', a: 2495, b: 48.5636, c: 18.1671, X: 'Topoľčany', f: '#c62828', aE: 'Nitriansky kraj', g: '#fbc02d', d: 'Topoľčany'})
