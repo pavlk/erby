@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heraldický register — Erby slovenských miest a obcí</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="https://googleapis.com">
+</head>
+<body>
+  <div id="elm-app"></div>
+  <script src="app.js"></script>
+  <script>const saved = JSON.parse(localStorage.getItem("erby_quality_overrides") || "{}");
+  const app = Elm.Main.init({ node: document.getElementById("elm-app"), flags: saved });
+  app.ports.saveOverrides.subscribe(o => localStorage.setItem("erby_quality_overrides", JSON.stringify(o)));
+  app.ports.copyOverridesTsv.subscribe(t => { navigator.clipboard?.writeText(t); console.log(t); });</script>
+<script>
+  (function () {
+    // 1. Default to the "new" theme on initial load (change to "old" if preferred)
+    const root = document.documentElement;
+    if (!root.dataset.theme) {
+      root.dataset.theme = "new";
+    }
+
+    // 2. Toggle theme when pressing 't' (unless typing in an input/textarea)
+    window.addEventListener("keydown", function (e) {
+      const tag = document.activeElement && document.activeElement.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || e.ctrlKey || e.metaKey || e.altKey) {
+        return;
+      }
+      if (e.key.toLowerCase() === "t") {
+        root.dataset.theme = root.dataset.theme === "new" ? "old" : "new";
+      }
+    });
+
+    // 3. Ensure the 'v' key filter starts on "1-3" once the app mounts
+    window.addEventListener("DOMContentLoaded", function () {
+      // If your 'v' key filter is stored in localStorage or a data attribute, set it here:
+      if (!localStorage.getItem("filterMode")) {
+        localStorage.setItem("filterMode", "1-3");
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
+
