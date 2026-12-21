@@ -2727,7 +2727,7 @@ var _VirtualDom_mapEventTuple = F2(function(func, tuple)
 var _VirtualDom_mapEventRecord = F2(function(func, record)
 {
 	return {
-		A: func(record.A),
+		z: func(record.z),
 		ag: record.ag,
 		ad: record.ad
 	}
@@ -2997,7 +2997,7 @@ function _VirtualDom_makeCallback(eventNode, initialHandler)
 		// 3 = Custom
 
 		var value = result.a;
-		var message = !tag ? value : tag < 3 ? value.a : value.A;
+		var message = !tag ? value : tag < 3 ? value.a : value.z;
 		var stopPropagation = tag == 1 ? value.b : tag == 3 && value.ag;
 		var currentEventNode = (
 			stopPropagation && event.stopPropagation(),
@@ -5547,12 +5547,12 @@ var $author$project$Main$placeRank = function (p) {
 };
 var $author$project$Main$filteredPlaces = function (m) {
 	var q = $author$project$Types$normalizeSlovak(m.K);
-	var base = (m.z < 6) ? A2(
+	var base = (m.I < 6) ? A2(
 		$elm$core$List$filter,
 		function (p) {
 			return _Utils_cmp(
 				$author$project$Main$placeRank(p),
-				m.z) < 1;
+				m.I) < 1;
 		},
 		m.v) : m.v;
 	return (q === '') ? base : A2(
@@ -37599,7 +37599,7 @@ var $elm$core$Dict$member = F2(
 var $elm$core$Platform$Cmd$none = $elm$core$Platform$Cmd$batch(_List_Nil);
 var $author$project$Media$loadSelectedMedia = F5(
 	function (gotErb, gotFlag, gotWiki, p, model) {
-		var wikiCmd = A2($elm$core$Dict$member, p.X, model.D) ? $elm$core$Platform$Cmd$none : A2($author$project$Api$fetchWikiSummary, gotWiki, p);
+		var wikiCmd = A2($elm$core$Dict$member, p.X, model.C) ? $elm$core$Platform$Cmd$none : A2($author$project$Api$fetchWikiSummary, gotWiki, p);
 		var _v0 = function () {
 			var _v1 = A2($elm$core$Dict$get, p.X, model.q);
 			_v1$2:
@@ -37690,7 +37690,7 @@ var $author$project$Main$init = function (flags) {
 					return p.X === 'Banská Bystrica';
 				},
 				places)));
-	var baseModel = {n: $elm$core$Dict$empty, q: $elm$core$Dict$empty, P: $elm$core$Maybe$Nothing, z: 3, J: false, R: ovs, v: places, K: '', w: sel, Y: $elm$core$Set$empty, D: $elm$core$Dict$empty};
+	var baseModel = {n: $elm$core$Dict$empty, q: $elm$core$Dict$empty, P: $elm$core$Maybe$Nothing, I: 2, J: false, R: ovs, v: places, K: '', w: sel, Y: $elm$core$Set$empty, C: $elm$core$Dict$empty};
 	return A2($author$project$Main$selectPlace, sel, baseModel);
 };
 var $author$project$Main$CopyOverrides = {$: 7};
@@ -38248,7 +38248,7 @@ var $author$project$Media$triggerInfoboxLookup = F3(
 					A2(
 						$elm$core$Maybe$andThen,
 						$elm$core$Basics$identity,
-						A2($elm$core$Dict$get, name, model.D))));
+						A2($elm$core$Dict$get, name, model.C))));
 			return _Utils_Tuple2(
 				_Utils_update(
 					model,
@@ -38312,10 +38312,24 @@ var $author$project$Main$update = F2(
 						{J: !model.J}),
 					$elm$core$Platform$Cmd$none);
 			case 5:
-				var nextTier = (model.z === 3) ? 4 : ((model.z === 4) ? 5 : ((model.z === 5) ? 6 : 3));
+				var nextTier = function () {
+					var _v4 = model.I;
+					switch (_v4) {
+						case 2:
+							return 3;
+						case 3:
+							return 4;
+						case 4:
+							return 5;
+						case 5:
+							return 6;
+						default:
+							return 2;
+					}
+				}();
 				var m2 = _Utils_update(
 					model,
-					{z: nextTier});
+					{I: nextTier});
 				if (_Utils_cmp(
 					$author$project$Main$placeRank(m2.w),
 					nextTier) > 0) {
@@ -38349,8 +38363,8 @@ var $author$project$Main$update = F2(
 						$elm$core$List$head(
 							A2(
 								$elm$core$List$filter,
-								function (_v5) {
-									var p = _v5.b;
+								function (_v6) {
+									var p = _v6.b;
 									return A2($author$project$Types$isSamePlace, model.w, p);
 								},
 								A2($elm$core$List$indexedMap, $elm$core$Tuple$pair, oldList)))));
@@ -38372,9 +38386,9 @@ var $author$project$Main$update = F2(
 									0,
 									$elm$core$List$length(newList) - 1)),
 							newList)));
-				var _v4 = A2($author$project$Main$selectPlace, nextSel, m2);
-				var m3 = _v4.a;
-				var cmd = _v4.b;
+				var _v5 = A2($author$project$Main$selectPlace, nextSel, m2);
+				var m3 = _v5.a;
+				var cmd = _v5.b;
 				return _Utils_Tuple2(
 					m3,
 					$elm$core$Platform$Cmd$batch(
@@ -38390,9 +38404,9 @@ var $author$project$Main$update = F2(
 					'\n',
 					A2(
 						$elm$core$List$map,
-						function (_v6) {
-							var k = _v6.a;
-							var v = _v6.b;
+						function (_v7) {
+							var k = _v7.a;
+							var v = _v7.b;
 							return k + ('\t' + v);
 						},
 						$elm$core$Dict$toList(model.R)));
@@ -38546,11 +38560,11 @@ var $author$project$Main$update = F2(
 						_Utils_update(
 							model,
 							{
-								D: A3(
+								C: A3(
 									$elm$core$Dict$insert,
 									name,
 									$elm$core$Maybe$Just(info),
-									model.D)
+									model.C)
 							}),
 						$elm$core$Platform$Cmd$none);
 				} else {
@@ -38582,7 +38596,7 @@ var $author$project$Main$update = F2(
 							_Utils_update(
 								model,
 								{
-									D: A3($elm$core$Dict$insert, name, $elm$core$Maybe$Nothing, model.D)
+									C: A3($elm$core$Dict$insert, name, $elm$core$Maybe$Nothing, model.C)
 								}),
 							$elm$core$Platform$Cmd$none);
 					}
@@ -38855,7 +38869,7 @@ var $author$project$View$viewErbFlagPanel = function (state) {
 			A2(
 				$elm$core$Maybe$andThen,
 				$elm$core$Basics$identity,
-				A2($elm$core$Dict$get, state.w.X, state.D))));
+				A2($elm$core$Dict$get, state.w.X, state.C))));
 	return A2(
 		$elm$html$Html$div,
 		_List_fromArray(
@@ -39418,7 +39432,7 @@ var $author$project$View$viewTitleNav = function (state) {
 			A2(
 				$elm$core$Maybe$andThen,
 				$elm$core$Basics$identity,
-				A2($elm$core$Dict$get, state.w.X, state.D))));
+				A2($elm$core$Dict$get, state.w.X, state.C))));
 	return A2(
 		$elm$html$Html$div,
 		_List_fromArray(
@@ -39582,7 +39596,7 @@ var $author$project$Main$main = $elm$browser$Browser$element(
 					bh: $author$project$Main$ToggleNativeCoatSize,
 					K: m.K,
 					w: m.w,
-					D: m.D
+					C: m.C
 				});
 		}
 	});
