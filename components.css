@@ -1,0 +1,206 @@
+/* 2. Row 2: Arrows & Town Title */
+.title-nav-row { display: contents; }
+
+.title-nav-row .nav-arrow-btn:first-child {
+  grid-area: 2 / 2;
+  justify-self: end;
+  left: 0;
+  transform: translateX(var(--title-row-x, 0px)) scaleX(-1);
+}
+.title-nav-row .nav-arrow-btn:first-child:hover {
+  transform: translateX(var(--title-row-x, 0px)) scaleX(-1) scale(1.12);
+}
+
+.title-nav-row .nav-arrow-btn:last-child {
+  grid-area: 2 / 4;
+  justify-self: start;
+  left: 0;
+  transform: translateX(calc(var(--title-row-x, 0px) + var(--right-arrow-offset-x, 0px)));
+}
+.title-nav-row .nav-arrow-btn:last-child:hover {
+  transform: translateX(calc(var(--title-row-x, 0px) + var(--right-arrow-offset-x, 0px))) scale(1.12);
+}
+
+.selected-title-panel {
+  grid-area: 2 / 3;
+  left: 0;
+  min-width: 0;
+  max-width: 240px;
+  text-align: center;
+  padding: 2px 6px;
+  transform: translateX(var(--title-row-x, 0px));
+}
+
+.nav-arrow-btn {
+  width: 48px;
+  height: 36px;
+  border: none;
+  font-size: 0;
+  color: transparent;
+  cursor: pointer;
+  background: var(--arrow-img) center / contain no-repeat;
+  filter: brightness(1.1) contrast(1.06);
+  mix-blend-mode: multiply;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.nav-arrow-btn:hover { transform: scale(1.12); filter: brightness(1.15) drop-shadow(0 3px 5px rgba(185, 28, 28, 0.45)); }
+
+.town-name, .town-title, .town-region { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.town-name, .town-title {
+  font: 700 clamp(1rem, 3.6vw, 1.35rem)/1.25 'Cinzel', Georgia, serif;
+  color: var(--navy);
+}
+.town-title a.town-wiki-link { color: inherit; text-underline-offset: 3px; }
+.town-title a.town-wiki-link:hover { color: #b91c1c; }
+.town-region { font-size: 0.86rem; color: var(--muted); }
+
+/* 3. Row 3: Description Text & Municipal Flag */
+.erb-flag-panel {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  align-self: start;
+  height: 96px;
+  width: 88%;
+  margin-left: calc(6% + var(--left-content-x, 13%) + var(--details-offset-x, 4%));
+  margin-right: calc(6% - var(--left-content-x, 13%) - var(--details-offset-x, 4%));
+  display: grid;
+  grid-template-columns: 1.5fr 0.9fr;
+  gap: 8px;
+}
+
+.erb-details-col { padding: 0 5%; }
+
+.town-wiki-intro {
+  font-size: 0.84rem;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+  max-height: 5.4em;
+}
+
+.flag-display-col { padding-left: 5%; height: 90px; margin-top: -2px; }
+.flag-frame { height: 100%; display: flex; align-items: flex-start; }
+.flag-frame img { max-width: 48%; max-height: 76px; object-fit: contain; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.14)); }
+.flag-missing, .status-msg { color: var(--muted); font-size: 0.84rem; }
+.flag-loading { padding-top: 12px; color: var(--muted); }
+.hourglass-icon { animation: hourglass-flip 2.2s ease-in-out infinite; }
+@keyframes hourglass-flip {
+  0%, 40% { transform: rotate(0deg); }
+  50%, 90% { transform: rotate(180deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* 4. Row 4: Small Magnifying Glass Icon BELOW Description Text (expands downward on click) */
+.list-panel {
+  grid-column: 1 / -1;
+  grid-row: 4;
+  align-self: start;
+  justify-self: start;
+  position: relative;
+  left: var(--search-icon-x, 49%);
+  top: var(--search-icon-y, -4px);
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  z-index: 50;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #fef3c7, #d97706 65%, #78350f);
+  border: 1.5px solid #451a03;
+  box-shadow: 0 2px 4px rgba(44, 24, 16, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  transition: width 0.2s ease, height 0.2s ease, left 0.2s ease, border-radius 0.2s ease;
+}
+
+.list-panel::before,
+.list-panel::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+.list-panel::before {
+  width: 9px;
+  height: 9px;
+  top: 4px;
+  left: 4px;
+  border: 2px solid #451a03;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.85), rgba(254, 243, 199, 0.2));
+}
+
+.list-panel::after {
+  width: 7px;
+  height: 2.5px;
+  top: 14px;
+  left: 11px;
+  background: linear-gradient(90deg, #451a03, #92400e);
+  border-radius: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.search-box {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font: 0.92rem 'MedievalSharp', Georgia, serif;
+  color: #2c1810;
+}
+.search-box::placeholder { color: #7c5832; font-style: italic; opacity: 0.85; }
+
+.list-panel:is(:focus-within, .has-query) {
+  width: 280px;
+  height: 34px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #f3e5c8, #fcf6e8 50%, #ebd8b3);
+  border: 3px double #78350f;
+  box-shadow: inset 0 0 8px rgba(120, 53, 15, 0.22), 0 6px 16px rgba(44, 24, 16, 0.38);
+}
+
+.list-panel:is(:focus-within, .has-query)::before,
+.list-panel:is(:focus-within, .has-query)::after { display: none; }
+.list-panel:is(:focus-within, .has-query) .search-box { opacity: 1; padding: 4px 12px; cursor: text; outline: none; }
+.list-panel:is(:focus-within, .has-query) .town-list { display: block; }
+
+.town-list {
+  display: none;
+  position: absolute;
+  left: -3px;
+  right: -3px;
+  top: calc(100% + 2px);
+  bottom: auto;
+  list-style: none;
+  max-height: 155px;
+  overflow-y: auto;
+  background: linear-gradient(180deg, #faf1de, #f3e4c3);
+  border: 3px double #78350f;
+  border-top: 1px solid #b48a54;
+  border-radius: 0 0 4px 4px;
+  box-shadow: inset 0 0 12px rgba(120, 53, 15, 0.16), 0 8px 18px rgba(44, 24, 16, 0.32);
+  scrollbar-width: thin;
+  scrollbar-color: #92400e #efe0c2;
+}
+
+.town-list li {
+  height: 31px;
+  padding: 0 10px;
+  border-bottom: 1px dashed rgba(120, 53, 15, 0.28);
+  cursor: pointer;
+  font-size: 0.88rem;
+  color: #2c1810;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.town-list li:last-child { border-bottom: none; }
+.town-list li:hover { background: rgba(217, 119, 6, 0.18); color: #7f1d1d; }
+.town-list li.active { background: rgba(153, 27, 27, 0.14); color: #7f1d1d; font-weight: 700; }
+.town-list small { color: #7c5832; font-size: 0.76rem; }
+

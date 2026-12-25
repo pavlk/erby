@@ -1,114 +1,214 @@
 #!/usr/bin/env bash
 set -euo pipefail
+ISO2="${ISO2:-sk}"
 
-if [[ "${1:-}" == "--overrides" ]]; then
-  python3 -c '
-import os, signal, collections; signal.signal(signal.SIGPIPE, signal.SIG_DFL)
-if not os.path.exists("quality_overrides.tsv"):
-    print("No quality_overrides.tsv found (press 0 in UI then run ./go --embed).")
-    raise SystemExit(0)
-rows = [l.rstrip("\r\n").split("\t") for l in open("quality_overrides.tsv", encoding="utf-8") if "\t" in l]
-order = {"good": 1, "medium": 2, "low": 3, "verylow": 4, "noisy": 5, "missing": 6}
-rows.sort(key=lambda r: (order.get(r[1], 9), r[0]))
-cnt = collections.Counter(r[1] for r in rows)
-print(f"Total overrides: {len(rows)}  " + "  ".join(f"{k}={cnt[k]}" for k in order if cnt[k]))
-print("-" * 50)
-for name, q in rows:
-    print(f"[{order.get(q, "?")}] {q:<8} | {name}")
-'
-  exit 0
-fi
+case "${1:-}" in
+  --run)
+    ./go --dist
+    echo "Serving ./dist at http://localhost:8000/ (frozen erby) and http://localhost:8000/coats/ (multi-country)"
+    node -e '
+      const http = require("http"), fs = require("fs"), path = require("path");
+      const mime = { ".html": "text/html", ".js": "application/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".jpg": "image/jpeg", ".png": "image/png" };
+      http.createServer((req, res) => {
+        if (req.url.split("?")[0] === "/coats") { res.writeHead(301, { Location: "/coats/" + (req.url.includes("?") ? "?" + req.url.split("?")[1] : "") }); return res.end(); }
+        const u = decodeURIComponent(req.url.split("?")[0]);
+        let f = path.join("dist", u.endsWith("/") ? u + "index.html" : u);
+        if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, "index.html");
+        if (!fs.existsSync(f)) { res.writeHead(404); return res.end("Not found"); }
+        res.writeHead(200, { "Content-Type": mime[path.extname(f)] || "application/octet-stream" });
+        fs.createReadStream(f).pipe(res);
+      }).listen(8000);
+    '
+    ;;
+  --compile)
+    node scripts/bake_overrides.mjs all
+    node scripts/learn_weights.mjs
+    elm make src/Main.elm --optimize --output=app.js
+    ;;
+  --dist)
+    ./go --compile
+    rm -rf dist && mkdir -p dist/coats
+    cp -a releases/sk-v1/. dist/
+    cp -f coats.html dist/coats/index.html
+    cp -f app.js *.css dist/coats/ 2>/dev/null || true
+    cp -rf countries data media dist/coats/
+    echo "Built dual bundle in ./dist (root=frozen erby, /coats=multi-country)"
+    ;;
+  --deploy)
+    ./go --dist
+    touch dist/.nojekyll
+    REMOTE=$(git remote get-url origin)
+    [[ -d .gh-pages-cache/.git ]] || { rm -rf .gh-pages-cache; git clone --branch gh-pages --single-branch "$REMOTE" .gh-pages-cache 2>/dev/null || { mkdir -p .gh-pages-cache && git -C .gh-pages-cache init -b gh-pages; }; }
+    rsync -a --delete --exclude='.git' dist/ .gh-pages-cache/
+    (cd .gh-pages-cache && git add -A && { git diff --cached --quiet && echo "No changes." || { git commit -m "Deploy site" && git push "$REMOTE" gh-pages; }; })
+    ;;
+  --embed)
+    [[ -f "$HOME/Downloads/quality_overrides_${ISO2}.tsv" ]] && mv -f "$HOME/Downloads/quality_overrides_${ISO2}.tsv" "data/${ISO2}/quality_overrides.tsv"
+    ./go --compile
+    ;;
+  --check)
+    node scripts/discover/runner.mjs --country "$ISO2" --check "${2:-}"
+    ;;
+  --global-stats)
+    node -e '
+      const fs = require("fs");
+      const index = JSON.parse(fs.readFileSync("countries/index.json", "utf8"));
+      const rows = [];
+      for (const c of index) {
+        const pf = `data/${c.iso2}/places.json`;
+        if (!fs.existsSync(pf)) continue;
+        const places = JSON.parse(fs.readFileSync(pf, "utf8"));
+        const cnt = { good: 0, medium: 0, low: 0, verylow: 0, noisy: 0, missing: 0, alts: 0 };
+        for (const p of places) {
+          const q = p.coatQuality || "missing";
+          cnt[q] = (cnt[q] || 0) + 1;
+          cnt.alts += Array.isArray(p.alternatives) ? p.alternatives.length : 0;
+        }
+        rows.push({ name: c.enName || c.name, total: places.length, ...cnt });
+      }
+      rows.sort((a, b) => b.good - a.good || b.total - a.total || a.name.localeCompare(b.name));
+      console.log("Country".padEnd(32) + " | Total |  Good | Good% | Med | Low | Missing |  Alts");
+      console.log("-".repeat(86));
+      let sumTotal = 0, sumGood = 0, sumAlts = 0;
+      for (const r of rows) {
+        sumTotal += r.total; sumGood += r.good; sumAlts += r.alts;
+        const pct = r.total ? ((r.good * 100) / r.total).toFixed(0) + "%" : "0%";
+        console.log(r.name.slice(0, 32).padEnd(32) + " | " + String(r.total).padStart(5) + " | " + String(r.good).padStart(5) + " | " + pct.padStart(5) + " | " + String(r.medium).padStart(3) + " | " + String(r.low).padStart(3) + " | " + String(r.missing).padStart(7) + " | " + String(r.alts).padStart(5));
+      }
+      console.log("-".repeat(86));
+      console.log("TOTAL (" + rows.length + " countries)".padEnd(32) + " | " + String(sumTotal).padStart(5) + " | " + String(sumGood).padStart(5) + " |       |     |     |         | " + String(sumAlts).padStart(5));
+    '
+    ;;
+  --stats)
+    node -e '
+      const fs = require("fs"), iso2 = process.argv[1];
+      const places = JSON.parse(fs.readFileSync(`data/${iso2}/places.json`, "utf8"));
+      const cnt = {}, alts = {};
+      let totalAlts = 0;
+      for (const p of places) {
+        const q = p.coatQuality || "missing";
+        const a = Array.isArray(p.alternatives) ? p.alternatives.length : 0;
+        cnt[q] = (cnt[q] || 0) + 1;
+        alts[q] = (alts[q] || 0) + a;
+        totalAlts += a;
+      }
+      console.log("Tier         | Count |  Alts");
+      console.log("-".repeat(28));
+      ["good", "medium", "low", "verylow", "noisy", "missing"].forEach((k, i) => console.log(`[${i + 1}] ${k.padEnd(8)} | ${String(cnt[k] || 0).padStart(5)} | ${String(alts[k] || 0).padStart(5)}`));
+      console.log("-".repeat(28));
+      console.log(`Total (${iso2})   | ${String(places.length).padStart(5)} | ${String(totalAlts).padStart(5)}`);
+    ' "$ISO2"
+    ;;
+  --clean-alts)
+    find data -path "*/media/coats/*.alt*" -type f -delete -print
+    node -e '
+      const fs = require("fs");
+      for (const d of fs.readdirSync("data")) {
+        const pf = "data/" + d + "/places.json";
+        if (!fs.existsSync(pf)) continue;
+        const places = JSON.parse(fs.readFileSync(pf, "utf8"));
+        for (const p of places) p.alternatives = [];
+        fs.writeFileSync(pf, JSON.stringify(places, null, 2));
+      }
+      console.log("Cleared alternatives in all data/*/places.json");
+    '
+    ;;
+  --world)
+    (cd scripts/discover && elm make src/Main.elm --optimize --output=elm.js >/dev/null)
+    node -e '
+      const fs = require("fs");
+      const { spawnSync } = require("child_process");
+      const priorityIso = ["sk", "ch", "de", "at", "cz", "pl"];
+      const rawIndex = JSON.parse(fs.readFileSync("countries/index.json", "utf8"))
+        .filter(c => c.iso2 && fs.existsSync(`countries/${c.iso2.toLowerCase()}.json`));
 
-if [[ "${1:-}" == "--embedded" ]]; then
-  python3 - "${2:-}" << 'PY'
-import re, sys, signal, collections; signal.signal(signal.SIGPIPE, signal.SIG_DFL)
+      const rankCountry = (c) => {
+        const iso = c.iso2.toLowerCase();
+        const pIdx = priorityIso.indexOf(iso);
+        if (pIdx >= 0) return [0, pIdx, c.enName || iso];
+        if ((c.continent || "").toLowerCase() === "europe") return [1, 0, c.enName || iso];
+        return [2, 0, c.enName || iso];
+      };
 
-filt = sys.argv[1].lower()
-order = {"good": 1, "medium": 2, "low": 3, "verylow": 4, "noisy": 5, "missing": 6}
-rows = []
+      const index = rawIndex.sort((a, b) => {
+        const ra = rankCountry(a), rb = rankCountry(b);
+        return ra[0] - rb[0] || ra[1] - rb[1] || ra[2].localeCompare(rb[2]);
+      });
 
-for l in open("src/AllPlaces.elm", encoding="utf-8"):
-    if ", p \"" not in l:
-        continue
-    name = l.split("\"")[1]
-    m = re.search(r"\((Just \"(good|medium|low|verylow|noisy|missing)\"|Nothing)\)\s*$", l)
-    q = m.group(2) if m and m.group(2) else "missing"
-    cm = re.search(r"\(Just \"(media/coats/[^\"]+)\"\)", l)
-    loc = cm.group(1) if cm else "-"
-    rows.append((order[q], q, name, loc))
+      const total = index.length;
+      const start = Date.now();
+      let processed = 0;
 
-cnt = collections.Counter(r[1] for r in rows)
-print("Embedded totals: " + "  ".join(f"[{order[k]}] {k}={cnt[k]}" for k in order))
-print("-" * 65)
+      const fmtTime = (sec) => {
+        const h = Math.floor(sec / 3600);
+        const m = Math.floor((sec % 3600) / 60);
+        const s = sec % 60;
+        return h > 0
+          ? `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`
+          : `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+      };
 
-shown = [r for r in sorted(rows) if not filt or filt in (r[1], str(r[0]))]
-for rk, q, name, loc in shown:
-    print(f"[{rk}] {q:<8} | {name:<28} | {loc}")
-PY
-  exit 0
-fi
+      const countGood = () => {
+        let g = 0;
+        for (const c of index) {
+          const pf = `data/${c.iso2.toLowerCase()}/places.json`;
+          if (!fs.existsSync(pf)) continue;
+          try {
+            for (const p of JSON.parse(fs.readFileSync(pf, "utf8"))) {
+              if (p.coatQuality === "good") g++;
+            }
+          } catch {}
+        }
+        return g;
+      };
 
-if [[ "${1:-}" == "--embed" ]]; then
-  if [[ -f "$HOME/Downloads/quality_overrides.tsv" ]]; then
-    mv -f "$HOME/Downloads/quality_overrides.tsv" quality_overrides.tsv
-  else
-    CLIP=$(wl-paste 2>/dev/null || xclip -o -selection clipboard 2>/dev/null || xsel -ob 2>/dev/null || python3 -c "import tkinter as tk; r=tk.Tk(); r.withdraw(); print(r.clipboard_get())" 2>/dev/null || true)
-    if [[ -n "$CLIP" ]]; then
-      printf '%s\n' "$CLIP" > quality_overrides.tsv
-    fi
-  fi
-  python3 scripts/bake_overrides.py
-  elm make src/Main.elm --optimize --output=app.js
-  exit 0
-fi
+      const renderWorldBar = (done, currentName) => {
+        const pct = total > 0 ? Math.floor((done * 100) / total) : 100;
+        const filled = Math.floor((pct * 30) / 100);
+        const elapsedSec = Math.floor((Date.now() - start) / 1000);
+        const etaSec = processed > 0 && done < total
+          ? Math.round((elapsedSec / processed) * (total - done))
+          : 0;
+        const etaStr = processed > 0 ? fmtTime(etaSec) : "--:--";
+        const goodTotal = countGood();
+        process.stdout.write(
+          `\n[WORLD] [${"#".repeat(filled)}${"-".repeat(30 - filled)}] ${String(pct).padStart(3)}% (${done}/${total}) | elapsed ${fmtTime(elapsedSec)} | ETA ${etaStr} | good coats: ${goodTotal} | next: ${currentName}\n`
+        );
+      };
 
-if [[ "${1:-}" == "--deploy" ]]; then
-  ./go --dist
-  cp -f dist/erby.html dist/index.html
-  touch dist/.nojekyll
-  REMOTE=$(git remote get-url origin)
-  (
-    cd dist
-    git init -b gh-pages
-    git add -A
-    git commit -m "Deploy site"
-    git push -f "$REMOTE" gh-pages
-    rm -rf .git
-  )
-  echo "Deployed to gh-pages!"
-  exit 0
-fi
+      for (let i = 0; i < total; i++) {
+        const c = index[i];
+        const iso2 = c.iso2.toLowerCase();
+        const placesFile = `data/${iso2}/places.json`;
+        let existingCount = 0;
+        if (fs.existsSync(placesFile)) {
+          try { existingCount = JSON.parse(fs.readFileSync(placesFile, "utf8")).length; } catch {}
+        }
+        // Skip only if already upgraded past the old 100-place cap
+        if (existingCount > 105) continue;
 
-if [[ "${1:-}" == "--dist" ]]; then
-  python3 scripts/bake_overrides.py
-  elm make src/Main.elm --optimize --output=app.js
-  rm -rf dist && mkdir -p dist
-  cp -f erby.html app.js dist/
-  cp -f *.css dist/ 2>/dev/null || true
-  cp -rf media dist/
-  echo "Built clean deployment bundle in ./dist ($(du -sh dist | cut -f1))"
-  exit 0
-fi
+        renderWorldBar(i, `${c.enName || c.name} (${iso2}) [${c.continent}]`);
+        spawnSync("node", ["scripts/discover/runner.mjs", "--country", iso2, "--refresh"], { stdio: "inherit" });
 
-if [[ "${1:-}" == "--compile" ]]; then
-  python3 scripts/bake_overrides.py
-  elm make src/Main.elm --optimize --output=app.js
-  exit 0
-fi
+        // Live-sync updated country into dist/coats so browser sees new coats immediately
+        if (fs.existsSync("dist/coats") && fs.existsSync(`data/${iso2}`)) {
+          fs.cpSync(`data/${iso2}`, `dist/coats/data/${iso2}`, { recursive: true });
+          fs.copyFileSync(`countries/${iso2}.json`, `dist/coats/countries/${iso2}.json`);
+        }
 
-if [[ "${1:-}" == "--check" ]]; then
-  node scripts/discover/runner.mjs --check "${2:-}"
-  exit 0
-fi
-
-if [[ "${1:-}" == "--stats" ]]; then
-  (cd scripts/discover && elm make src/Main.elm --optimize --output=elm.js >/dev/null)
-  node scripts/discover/runner.mjs --offline
-  python3 scripts/bake_overrides.py
-  exit 0
-fi
-
-(cd scripts/discover && elm make src/Main.elm --optimize --output=elm.js >/dev/null)
-node scripts/discover/runner.mjs "$@"
-python3 scripts/bake_overrides.py
-elm make src/Main.elm --optimize --output=app.js
+        processed++;
+        spawnSync("sleep", ["1.5"]);
+      }
+      renderWorldBar(total, "DONE");
+    '
+    ./go --dist
+    ;;
+  --offline|--slow|--refresh)
+    (cd scripts/discover && elm make src/Main.elm --optimize --output=elm.js >/dev/null)
+    node scripts/discover/runner.mjs "$@"
+    ./go --compile
+    ;;
+  *)
+    echo "Usage: [ISO2=sk] ./go <--run|--compile|--dist|--deploy|--embed|--check|--stats|--offline|--slow|--refresh>"
+    ;;
+esac

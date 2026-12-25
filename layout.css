@@ -1,0 +1,212 @@
+html, body { background-color: #ffffff; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #elm-app {
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'MedievalSharp', Georgia, serif;
+  color: var(--text);
+  background: #ffffff;
+}
+
+.layout {
+  height: 100%;
+  zoom: 1.03;
+  padding: var(--layout-padding, 14px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  overflow: hidden;
+}
+
+/* Left Panel */
+.left-col {
+  position: relative;
+  height: 100%; /* Ensures .left-col::before spans the exact same height as .erb-stage */
+  min-height: 0;
+  display: grid;
+  grid-template: auto 52px 96px auto / 1.3fr 48px 340px 48px 0.1fr;
+  align-content: start;
+  align-items: center;
+  gap: 10px 6px;
+  padding: 36px 76px 24px 14px;
+  overflow: visible;
+}
+
+.left-col::before {
+  content: "";
+  display: var(--show-left-border, block);
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+  left: var(--left-border-left, 6%);
+  background: var(--left-border-img) center / 100% 100% no-repeat;
+  filter: brightness(1.22) contrast(1.15);
+  opacity: var(--border-opacity, 0.72);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 0;
+  transform-origin: top center;
+  transform: var(--left-border-scale, scaleX(-1));
+}
+
+.left-col > * { position: relative; }
+
+/* 1. Row 1: Map & Border */
+.map-panel {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  position: relative;
+  width: var(--map-panel-width, 94%);
+  aspect-ratio: var(--map-panel-aspect, auto);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 26px 28px;
+  margin-top: calc(var(--left-content-y, 12vh) - 4vh);
+  margin-bottom: var(--lower-rows-y, -2vh);
+  margin-left: calc(var(--left-content-x, 13%) + var(--map-offset-x, -3.5%));
+  margin-right: calc(-1 * (var(--left-content-x, 13%) + var(--map-offset-x, -3.5%)));
+
+}
+
+.map-panel::after {
+  content: "";
+  position: absolute;
+  top: -3%;
+  bottom: 14%;
+  left: 9%;
+  right: 9%;
+  filter: grayscale(100%) brightness(1.38) contrast(1.22);
+  opacity: 0.34;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 3;
+  transform: none;
+  background: var(--map-border-img) center / 106% 106% no-repeat;
+  -webkit-mask-image: radial-gradient(ellipse 84% 82% at 50% 50%, #000 55%, transparent 92%);
+  mask-image: radial-gradient(ellipse 84% 82% at 50% 50%, #000 55%, transparent 92%);
+}
+
+.map-wrapper {
+  position: relative;
+  width: var(--map-inner-width, 81.6%);
+  margin: var(--map-inner-margin, 3% auto 6%);
+  aspect-ratio: 1032.3127 / 532.83154;
+  overflow: visible;
+}
+
+.map-wrapper .base-map, .map-wrapper svg.pin-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.map-wrapper .base-map {
+  user-select: none;
+  opacity: 1;
+  mix-blend-mode: multiply;
+  filter: grayscale(100%) brightness(1.08) contrast(1.16);
+}
+
+.map-wrapper svg.pin-overlay { pointer-events: none; z-index: 2; }
+.pin-hit-target { fill: transparent; cursor: pointer; pointer-events: all; }
+.pin-hit-target:hover + circle { fill: #dc2626; r: 6; }
+
+.town-dot, .secondary-town-dot, .village-dot, .discovered-dot { pointer-events: none; }
+.town-dot { fill: #1d4ed8; stroke: #fff; stroke-width: 1.8; }
+.secondary-town-dot { fill: #2563eb; fill-opacity: 0.92; stroke: #fff; stroke-width: 1.3; }
+.village-dot, .discovered-dot { fill: #0f172a; fill-opacity: 0.85; }
+.town-dot.active, .secondary-town-dot.active, .village-dot.active, .discovered-dot.active {
+  fill: #dc2626;
+  stroke: #fef08a;
+  stroke-width: 3;
+}
+
+.town-label, .permanent-town-label, .hover-town-label {
+  pointer-events: none;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-linejoin: round;
+  font-family: 'Cinzel', Georgia, serif;
+}
+.town-label { font: 700 24px 'Cinzel', Georgia, serif; fill: #0f172a; stroke-width: 4.5px; }
+.permanent-town-label { font: 600 18px 'Cinzel', Georgia, serif; fill: var(--text); stroke-width: 3.5px; opacity: 0.92; }
+.hover-town-label { font: 700 20px 'Cinzel', Georgia, serif; fill: var(--navy); stroke-width: 4px; }
+
+/* 5. Right-Hand Coat of Arms Stage */
+.erb-stage, .erb-frame, .erb-frame a.erb-registry-link {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.erb-stage { position: relative; padding: var(--stage-padding, 8px); }
+.erb-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--right-border-img) center / 100% 100% no-repeat;
+  filter: brightness(1.22) contrast(1.15);
+  opacity: var(--border-opacity, 0.72);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  transform-origin: top center;
+  transform: var(--right-border-scale, scaleX(-1));
+}
+
+.erb-frame {
+  box-sizing: border-box;
+  padding: var(--coat-safe-top, 21.5%) var(--coat-safe-right, 24%) var(--coat-safe-bottom, 18.5%) var(--coat-safe-left, 15%);
+}
+
+.erb-frame img.erb-img-scaled, .erb-stage img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  mix-blend-mode: multiply;
+  filter: contrast(1.03) brightness(1.02);
+}
+
+.info-panel { display: none; }
+
+
+.breadcrumb-bar {
+  position: absolute;
+  top: calc(var(--left-content-y, 17vh) + 2.0vh);
+  left: calc(40% + var(--map-offset-x, 6%) - 7%);
+  transform: translateX(-50%);
+  z-index: 50;
+  white-space: nowrap;
+}
+
+:root[data-level="europe"] .town-label { font: 700 17px 'Cinzel', Georgia, serif !important; stroke-width: 3.2px !important; }
+:root[data-level="europe"] .permanent-town-label { font: 600 13.5px 'Cinzel', Georgia, serif !important; stroke-width: 2.5px !important; }
+:root[data-level="europe"] .hover-town-label { font: 700 15.5px 'Cinzel', Georgia, serif !important; stroke-width: 3px !important; }
+
+:root:not([data-level="country"]) .permanent-town-label { display: none !important; }
+:root:not([data-level="country"]) .pin-overlay circle { display: none !important; }
+.country-poly-layer { pointer-events: all; }
+.country-poly { fill: rgba(255, 255, 255, 0.001); stroke: transparent; cursor: pointer; pointer-events: all !important; transition: fill 0.12s ease, stroke 0.12s ease; }
+.country-poly.selected { fill: #3b82f6; fill-opacity: 0.22; stroke: #1d4ed8; stroke-width: 1.6; }
+.country-poly:hover, .country-poly.hovered { fill: #2563eb !important; fill-opacity: 0.48 !important; stroke: #1d4ed8 !important; stroke-width: 2 !important; }
+
+.map-panel { pointer-events: none; }
+.map-wrapper { pointer-events: auto; }
+.map-wrapper svg.country-poly-svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: visiblePainted; }
+.title-nav-row .nav-arrow-btn, .selected-title-panel { position: relative; z-index: 45 !important; pointer-events: auto !important; }
+.nav-arrow-btn { cursor: pointer !important; }
+.erb-flag-panel, .list-panel { pointer-events: none; }
+.erb-details-col, .flag-display-col, .search-box, .town-list, #manual-btn { pointer-events: auto; }
