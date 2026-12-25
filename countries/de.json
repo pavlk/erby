@@ -64,5 +64,12 @@
     "de",
     "en"
   ],
-  "iso3": "DEU"
+  "iso3": "DEU",
+  "coatPrefixes": [
+    "DEU_{place}_COA",
+    "Wappen_{place}",
+    "Wappen_der_Stadt_{place}",
+    "Wappen_der_Gemeinde_{place}"
+  ],
+  "coatSearchTerm": "Wappen DEU COA"
 }

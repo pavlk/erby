@@ -21,8 +21,8 @@ case "${1:-}" in
     '
     ;;
   --compile)
-    node scripts/bake_overrides.mjs all
-    node scripts/learn_weights.mjs
+    (cd scripts/discover && elm make src/Main.elm --optimize --output=elm.js >/dev/null)
+    node scripts/discover/runner.mjs --country "$ISO2" --offline >/dev/null
     elm make src/Main.elm --optimize --output=app.js
     ;;
   --dist)
@@ -229,7 +229,7 @@ case "${1:-}" in
     ;;
   --offline|--slow|--refresh)
     (cd scripts/discover && elm make src/Main.elm --optimize --output=elm.js >/dev/null)
-    node scripts/discover/runner.mjs "$@"
+    node scripts/discover/runner.mjs --country "$ISO2" "$@" ${LIMIT:+--limit "$LIMIT"}
     ./go --compile
     ;;
   *)

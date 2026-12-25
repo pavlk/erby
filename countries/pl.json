@@ -64,5 +64,11 @@
     "pl",
     "en"
   ],
-  "iso3": "POL"
+  "iso3": "POL",
+  "coatPrefixes": [
+    "POL_{place}_COA",
+    "Herb_{place}",
+    "POL_gmina_{place}_COA"
+  ],
+  "coatSearchTerm": "Herb POL COA"
 }

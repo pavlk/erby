@@ -61,5 +61,12 @@
     "cs",
     "en"
   ],
-  "iso3": "CZE"
+  "iso3": "CZE",
+  "coatPrefixes": [
+    "CoA_CZ_{place}",
+    "CZE_{place}_COA",
+    "{place}_CoA",
+    "Znak_{place}"
+  ],
+  "coatSearchTerm": "znak CoA CZ"
 }
