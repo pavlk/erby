@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" height="274" width="213" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs><mask id="a"><path fill="#fff" d="m1.5 1.5h210v109h-210"/></mask></defs>
+<path fill="#fff" d="m1.5 1.5h210v109h-210"/>
+<path fill="#08e" d="m1.5 110.5h210v36c0 55-70 115-105 125-35-10-105-70-105-125z"/>
+<g stroke="#fff">
+<g id="b">
+<path id="c" stroke-width="1.6" fill="none" d="m66.5 212.5 71-181 73-29-31 74-146 68-13 54 46 14m-33-68-31-34 31-34m77 23h-8l-6.5 7v9l5 9h11m3-36h-17l-11.5 13v18.6l9.1 17.9h21.8m3.1-62.5h-28l-17.4 19.8v29.3l14.9 28.2h33m2.5-91.3h-38l-25 28v41l21 39h46m2-123h-50l-33 37v54l27 52h62m0-158h-62l-42 45v68l33 68h80m-40 58-40-58m40-210-31 29"/>
+<use xlink:href="#c" transform="matrix(-1,0,0,1,213,0)"/>
+</g>
+</g>
+<use xlink:href="#b" mask="url(#a)" stroke="#08e"/>
+<path d="m211.5 1.5v145c0 55-70 115-105 125-35-10-105-70-105-125v-145z" stroke="#08e" stroke-width="2.6" fill="none"/>
+</svg>

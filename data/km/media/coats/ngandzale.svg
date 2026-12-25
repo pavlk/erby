@@ -1,0 +1,59 @@
+<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="d">
+      <stop offset="0" stop-color="#ffc61e"/>
+      <stop offset=".204" stop-color="#ffc61e"/>
+      <stop offset=".268" stop-color="#fff"/>
+      <stop offset=".475" stop-color="#fff"/>
+      <stop offset=".534" stop-color="#ce1126"/>
+      <stop offset=".773" stop-color="#ce1126"/>
+      <stop offset=".83" stop-color="#3a75c4"/>
+      <stop offset="1" stop-color="#3a75c4"/>
+    </linearGradient>
+    <linearGradient x1="87.397" y1="141.973" x2="240.947" y2="141.973" id="a" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.567692,0,0,1.567692,-129.3706,-94.56783)">
+      <stop offset="0" stop-color="#fff" stop-opacity=".667"/>
+      <stop offset=".241" stop-color="#d7d7d7" stop-opacity=".219"/>
+      <stop offset=".459" stop-color="#4d4d4d" stop-opacity="0"/>
+      <stop offset=".719" stop-color="#fff" stop-opacity=".51"/>
+      <stop offset=".874" stop-color="#f2f2f2" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".624"/>
+    </linearGradient>
+    <linearGradient x1="87.397" y1="141.973" x2="269.333" y2="141.973" id="f" xlink:href="#a" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.567692,0,0,1.567692,-129.3714,-94.56962)"/>
+    <linearGradient gradientTransform="matrix(1.567692,0,0,1.567692,-69.82581,15.22741)" gradientUnits="userSpaceOnUse" id="b" y2="112.305" x2="126.189" y1="39.618" x1="126.189">
+      <stop offset="0" stop-color="#c200be"/>
+      <stop offset=".195" stop-color="#c200be"/>
+      <stop offset=".315" stop-color="#1000ae"/>
+      <stop offset=".73" stop-color="#1000ae"/>
+      <stop offset=".857" stop-color="#00dab6"/>
+      <stop offset="1" stop-color="#00dab6"/>
+    </linearGradient>
+    <linearGradient id="c">
+      <stop offset="0" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white" stop-opacity=".361"/>
+    </linearGradient>
+    <linearGradient id="e">
+      <stop offset="0" stop-color="#002aff"/>
+      <stop offset="1" stop-color="#cf142b"/>
+    </linearGradient>
+    <linearGradient xlink:href="#a" id="h" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.567692,0,0,1.567692,-129.3714,-94.56962)" x1="87.397" y1="141.973" x2="269.333" y2="141.973"/>
+    <linearGradient xlink:href="#d" id="g" x1="123.677" y1="56.316" x2="128" y2="204.255" gradientUnits="userSpaceOnUse"/>
+  </defs>
+  <g/>
+  <path d="M248.36 206.96c-80.24-42.452-160.48 51.377-240.72 8.925V48.631C87.982 90.163 169.345-2.03 248.36 40.115V206.96z" fill="url(#f)"/>
+  <polyline points="0 256 0 0 256 0 256 256" fill="none"/>
+  <path d="M248.36 32.472C167.273-10.43 86.184 85.849 5.096 40.005 2.281 38.417 0 39.213 0 42.03v171.94c0 2.811 2.281 6.58 5.095 8.165 81.936 46.325 163.874-52.464 245.81-6.14 2.814 1.587 5.095.793 5.095-2.024V42.03c0-2.811-2.281-6.578-5.095-8.166-.848-.479-1.696-.943-2.544-1.392z" fill="#4d4d4d"/>
+  <path d="M248.36 37.567c0 1.854-14.891-10.205-37.309-11.054-22.416-2.352-52.355 6.506-82.452 15.426C98.502 50.84 68.251 59.83 45.21 57.5 22.17 56.646 6.343 44.472 5.095 45.1v171.941c1.235-.802 16.907 11.481 39.798 12.395 22.89 2.4 52.999-6.569 83.107-15.507 30.11-8.93 60.219-17.857 83.108-15.438 22.89.933 38.563 13.21 39.797 12.41V38.958c-1.274-.722-2.544-1.392-2.544-1.392z" fill="url(#g)"/>
+  <path d="M248.36 206.96c-80.24-42.452-160.478 51.376-240.717 8.927V49.041c80.239 42.45 160.479-51.379 240.718-8.926V206.96z" fill="#ffc61e"/>
+  <path d="M203.199 72.916c-65.195-.74-130.406 51.875-195.6 18.045v43.514c80.24 42.855 158.01-49.595 240.8-10.38V83.62c-15.045-7.808-30.155-10.532-45.2-10.703z" fill="#fff"/>
+  <path d="M203.199 157.157c-65.195-.74-130.406 53.696-195.6 19.866 0 13.516-.986 24.421-.986 38.349 79.724 43.885 161.547-50.989 241.786-8.13 0-13.881.364-26.275.364-39.748-15.045-7.807-30.52-10.167-45.564-10.337z" fill="#3a75c4"/>
+  <path d="M203.287 113.976c-65.194-.74-130.405 53.697-195.6 19.867v43.514c80.24 42.855 151.088-47.773 240.8-10.38v-43.391c-15.045-7.808-30.155-9.439-45.2-9.61z" fill="#ce1126"/>
+  <g transform="translate(0,256)"/>
+  <polyline points="0 256 0 0 256 0 256 256" transform="translate(0,256)" fill="none"/>
+  <path d="M5.076 44.96c37.933 60.518 77.234 76.59 125.92 83.916-45.307 64.403-92.09 81.586-125.87 88.14L5.076 44.96z" fill="#3d8e33" fill-rule="evenodd"/>
+  <g transform="matrix(0.9369129,0.1653053,0,0.9369129,520.17987,107.17197)">
+    <path d="M-465.735 129.635c0 21.957-17.8 39.756-39.756 39.756-21.957 0-39.757-17.8-39.757-39.756 0-21.957 17.8-39.757 39.757-39.757 21.957 0 39.756 17.8 39.756 39.757z" fill="#fff"/>
+    <path d="M-448.065 129.635c0 21.957-17.8 39.756-39.757 39.756-21.957 0-39.756-17.8-39.756-39.756 0-21.957 17.8-39.757 39.756-39.757 21.957 0 39.757 17.8 39.757 39.757z" fill="#3d8e33"/>
+    <path d="M-503.658 155.815h5.35l1.652-5.087 1.652 5.087h5.35l-4.328 3.144 1.653 5.087-4.327-3.143-4.327 3.143 1.652-5.087-4.327-3.144zM-503.658 98.905h5.35l1.652-5.088 1.652 5.088h5.35l-4.328 3.143 1.653 5.088-4.327-3.144-4.327 3.144 1.652-5.088-4.327-3.143zM-503.658 117.875h5.35l1.652-5.088 1.652 5.088h5.35l-4.328 3.144 1.653 5.087-4.327-3.144-4.327 3.144 1.652-5.087-4.327-3.144zM-503.658 136.845h5.35l1.652-5.087 1.652 5.087h5.35l-4.328 3.144 1.653 5.087-4.327-3.144-4.327 3.144 1.652-5.087-4.327-3.144z" fill="#fff" fill-rule="evenodd"/>
+  </g>
+  <path d="M248.36 206.96c-80.24-42.452-160.48 51.377-240.72 8.925V49.04c80.24 42.45 160.48-51.378 240.72-8.925V206.96z" fill="url(#h)"/>
+</svg>

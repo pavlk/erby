@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink= "http://www.w3.org/1999/xlink" width="1002" height="1102">
+	<desc>
+		Coat of arms of City of Gloucester: Or, three chevrones between ten torteaux, three, three, three, one, all gules. Granted in 1652 after being mentioned in 1623.
+	</desc>
+	<defs>
+		
+		<clipPath id="byEscutcheon">
+			<path d="M0,0 h1000 v440 C1000,900 750,1000 500,1100 C250,1000 0,900 0,440 Z" />
+		</clipPath>
+	</defs>
+	<g transform="translate(1,1)">
+		<path id="escutcheon" d="M0,0 h1000 v440 C1000,900 750,1000 500,1100 C250,1000 0,900 0,440 Z"  fill="gold" stroke="#D4AF37" stroke-width="2" />
+		
+		<g fill="red" clip-path="url(#byEscutcheon)" >
+			<path d="M0,500 L500,200 L1000,500 V600 L500,300 L0,600 Z"   />
+			<path d="M0,500 L500,200 L1000,500 V600 L500,300 L0,600 Z"   transform="translate(0,300)" />
+			<path d="M0,500 L500,200 L1000,500 V600 L500,300 L0,600 Z"   transform="translate(0,600)" />
+		</g>
+		<g fill="red" >
+			<circle r="50" cx="500" cy="100" />
+			<circle r="50" cx="200" cy="200" />
+			<circle r="50" cx="800" cy="200" />
+			
+			<circle r="50" cx="500" cy="400" />
+			<circle r="50" cx="250" cy="550" />
+			<circle r="50" cx="750" cy="550" />
+			
+			<circle r="50" cx="500" cy="700" />
+			<circle r="50" cx="330" cy="800" />
+			<circle r="50" cx="670" cy="800" />
+			
+			<circle r="50" cx="500" cy="1000" />
+		</g>
+		<path  d="M0,0 h1000 v440 C1000,900 750,1000 500,1100 C250,1000 0,900 0,440 Z"  fill="none"  />
+	</g>
+</svg>
