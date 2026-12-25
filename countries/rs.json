@@ -1,0 +1,45 @@
+{
+  "iso2": "rs",
+  "name": "Serbia",
+  "enName": "Serbia",
+  "continent": "europe",
+  "lat": 43.95,
+  "lon": 20.933333333,
+  "wikiLang": "sr",
+  "defaultCity": "Belgrade",
+  "maxPlaces": 2500,
+  "mapSvg": "data/rs/map.svg",
+  "viewBox": "0 0 405 533",
+  "bounds": {
+    "minLon": 18.6054,
+    "spanLon": 4.6104,
+    "maxLat": 46.3857,
+    "spanLat": 4.351
+  },
+  "countryQid": "Q403",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Belgrade",
+      "lat": 44.817777777,
+      "lon": 20.456944444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "sr",
+    "en"
+  ]
+}

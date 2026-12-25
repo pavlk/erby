@@ -1,0 +1,45 @@
+{
+  "iso2": "cr",
+  "name": "Costa Rica",
+  "enName": "Costa Rica",
+  "continent": "north-america",
+  "lat": 10,
+  "lon": -84,
+  "wikiLang": "es",
+  "defaultCity": "San José",
+  "maxPlaces": 2500,
+  "mapSvg": "data/cr/map.svg",
+  "viewBox": "0 0 431 533",
+  "bounds": {
+    "minLon": -87.3352,
+    "spanLon": 5.1389,
+    "maxLat": 11.5056,
+    "spanLat": 6.2924
+  },
+  "countryQid": "Q800",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "San José",
+      "lat": 9.932738888,
+      "lon": -84.079613888
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ]
+}

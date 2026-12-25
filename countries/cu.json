@@ -1,0 +1,45 @@
+{
+  "iso2": "cu",
+  "name": "Cuba",
+  "enName": "Cuba",
+  "continent": "north-america",
+  "lat": 22,
+  "lon": -79.5,
+  "wikiLang": "es",
+  "defaultCity": "Havana",
+  "maxPlaces": 2500,
+  "mapSvg": "data/cu/map.svg",
+  "viewBox": "0 0 1200 533",
+  "bounds": {
+    "minLon": -85.7302,
+    "spanLon": 12.3698,
+    "maxLat": 23.674,
+    "spanLat": 4.2304
+  },
+  "countryQid": "Q241",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Havana",
+      "lat": 23.136666666,
+      "lon": -82.358888888
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "mz",
+  "name": "Mozambique",
+  "enName": "Mozambique",
+  "continent": "africa",
+  "lat": -19,
+  "lon": 35,
+  "wikiLang": "pt",
+  "defaultCity": "Maputo",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mz/map.svg",
+  "viewBox": "0 0 330 533",
+  "bounds": {
+    "minLon": 29.675,
+    "spanLon": 11.9165,
+    "maxLat": -9.4954,
+    "spanLat": 18.2553
+  },
+  "countryQid": "Q1029",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Maputo",
+      "lat": -25.968888888,
+      "lon": 32.573333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "pt",
+    "en"
+  ]
+}

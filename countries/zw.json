@@ -1,0 +1,45 @@
+{
+  "iso2": "zw",
+  "name": "Zimbabwe",
+  "enName": "Zimbabwe",
+  "continent": "africa",
+  "lat": -19,
+  "lon": 30,
+  "wikiLang": "ny",
+  "defaultCity": "Harare",
+  "maxPlaces": 2500,
+  "mapSvg": "data/zw/map.svg",
+  "viewBox": "0 0 580 533",
+  "bounds": {
+    "minLon": 24.8457,
+    "spanLon": 8.6142,
+    "maxLat": -15.2785,
+    "spanLat": 7.4859
+  },
+  "countryQid": "Q954",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Harare",
+      "lat": -17.829166666,
+      "lon": 31.052222222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ny",
+    "en"
+  ]
+}

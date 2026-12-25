@@ -13,7 +13,7 @@
 
   --nav-row-width: 70%;
   --border-opacity: 0.99;
-  --bg-tint: rgba(246, 239, 224, 0.72);
+  --bg-tint: #ffffff;
   --bg-contrast: 1.05;
   --bg-brightness: 1.05;
   --search-top: 11.5vh;
@@ -25,7 +25,8 @@
   --search-icon-x: 30%;
   --search-icon-y: -15px;
 
-  --page-bg-img: url("media/img/stone-wall.jpg");
+  --page-bg-img: none;
+  background-color: #ffffff;
   --arrow-img: url("media/img/arrow1.jpg");
 
   /* =========================================================
@@ -43,7 +44,7 @@
   /* Old Border Scaling & Flipping */
   --left-border-scale: scaleX(-1);
   --right-border-scale: scale(1);
-  --map-border-scale: scale(1.045);
+  --map-border-scale: scale(0.836);
 
   --right-arrow-offset-x: -50px; /* Negative pulls the right arrow to the left */
 
@@ -52,8 +53,8 @@
   --left-content-y: 12vh;
   --map-offset-x: -13.5%;
   --map-panel-width: 94%;
-  --map-inner-width: 81.6%;
-  --map-inner-margin: 3% auto 6%;
+  --map-inner-width: 94.6%;
+  --map-inner-margin: -6.5% auto 5.5%;
 
   /* Old Coat of Arms Size & Position */
   --coat-size: 70%;
@@ -67,9 +68,10 @@
    - To use OLD frames: change to :root.off {
    ========================================================= */
 :root[data-theme="new"] {
-  --left-border-img: url("media/img/frame_2-v2.jpg");
-  --right-border-img: url("media/img/frame_1-v2.jpg");
-  --map-border-img: url("media/img/frame_3-v2.jpg");
+  --left-border-img: url("media/img/frame_3-v2b.jpg");
+  --right-border-img: url("media/img/frame_3-v2b.jpg");
+   --map-border-img: url("media/img/scroll3.png");
+  /* --map-border-img: url("media/img/frame_1-v2b.jpg"); */
 
   /* Edge-to-Edge & Zero Center Gap Overrides */
   --layout-padding: 0px;
@@ -77,8 +79,8 @@
   --stage-padding: 0px;
 
   /* New Border Scaling (expands past white card margin to touch edges & center) */
-  --left-border-scale: translateY(2px) scale(1.07, 1.065);
-  --right-border-scale: scale(1.07, 1.05);
+  --left-border-scale: translateY(-2.5%) scale(1.07, 1.10);
+  --right-border-scale: translateY(-2.5%) scale(-1.07, 1.10);
   --map-border-scale: scale(1.0, 1.1);
 
   /* Title & Arrows Position Overrides (New Frames Only — use pixels) */
@@ -87,18 +89,18 @@
 
   --details-offset-x: 0%; /* Applies ONLY when data-theme="new" */
 /* Pulls arrows, title, description, flag & search icon UP closer to the map */
-  --lower-rows-y: -2vh; /* Try -3vh to -7vh depending on how close you want them */
+  --lower-rows-y: -7.5vh; /* Try -3vh to -7vh depending on how close you want them */
 
   /* New Map & Left Content Position */
   --left-content-x: 10%;
-  --left-content-y: 10vh;
-  --map-offset-x: 1%;
+  --left-content-y: 17.5vh;
+  --map-offset-x: 6%;
   --map-panel-aspect: 800 / 561;
-  --map-border-scale: scale(1.0);
-  --map-panel-width: 89%;
+  --map-border-scale: scale(0.882, 0.765);
+  --map-panel-width: 93.5%;
   /* Zoom & Move Map Data WITHOUT breaking mix-blend-mode: multiply */
-  --map-inner-width: 94%;              /* Increase % to zoom in (was 84%) */
-  --map-inner-margin: -0% auto 8%;     /* Negative top margin moves map UP; positive bottom margin keeps spacing */
+  --map-inner-width: 94.6%;              /* Increase % to zoom in (was 84%) */
+  --map-inner-margin: -6.5% auto 5.5%;     /* Negative top margin moves map UP; positive bottom margin keeps spacing */
 
 
   /* Zoom & Move Map Data (Slovakia + Pins) Inside the Frame */

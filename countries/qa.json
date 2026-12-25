@@ -1,0 +1,45 @@
+{
+  "iso2": "qa",
+  "name": "Qatar",
+  "enName": "Qatar",
+  "continent": "asia",
+  "lat": 25.269535,
+  "lon": 51.212767,
+  "wikiLang": "ar",
+  "defaultCity": "Doha",
+  "maxPlaces": 2500,
+  "mapSvg": "data/qa/map.svg",
+  "viewBox": "0 0 508 533",
+  "bounds": {
+    "minLon": 50.464,
+    "spanLon": 2.2776,
+    "maxLat": 26.5311,
+    "spanLat": 2.1584
+  },
+  "countryQid": "Q846",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Doha",
+      "lat": 25.286111111,
+      "lon": 51.529444444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

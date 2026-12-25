@@ -1,0 +1,45 @@
+{
+  "iso2": "ir",
+  "name": "Iran",
+  "enName": "Iran",
+  "continent": "asia",
+  "lat": 32,
+  "lon": 53,
+  "wikiLang": "fa",
+  "defaultCity": "Tehran",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ir/map.svg",
+  "viewBox": "0 0 582 533",
+  "bounds": {
+    "minLon": 43.0668,
+    "spanLon": 21.2315,
+    "maxLat": 40.5298,
+    "spanLat": 16.4409
+  },
+  "countryQid": "Q794",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Tehran",
+      "lat": 35.688888888,
+      "lon": 51.389722222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fa",
+    "en"
+  ]
+}

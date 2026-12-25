@@ -1,0 +1,45 @@
+{
+  "iso2": "cf",
+  "name": "Central African Republic",
+  "enName": "Central African Republic",
+  "continent": "africa",
+  "lat": 6.7,
+  "lon": 20.9,
+  "wikiLang": "sg",
+  "defaultCity": "Bangui",
+  "maxPlaces": 2500,
+  "mapSvg": "data/cf/map.svg",
+  "viewBox": "0 0 787 533",
+  "bounds": {
+    "minLon": 13.7623,
+    "spanLon": 14.3569,
+    "maxLat": 11.4403,
+    "spanLat": 9.6563
+  },
+  "countryQid": "Q929",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Bangui",
+      "lat": 4.37325,
+      "lon": 18.562833333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "sg",
+    "en"
+  ]
+}

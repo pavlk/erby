@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" 
+width="732" height="855" viewBox="-366 0 732 855" id="coa_batnovice_cz">
+<desc id="en">Coat of Arms of Batňovice (CZ)</desc>
+<defs>
+<clipPath id="orez_stitem">
+	<path id="stit" d="M 0,4 h 362 l -1.5,518.25 c -0.6,207.3 -168.9,328.75 -360.5,328.75 c -191.6,0 -360.5,-121.45 -360.5,-328.75 l -1.5,-518.25 z" />
+</clipPath>
+<g id="ostrve" fill="#000000" stroke="#000000" stroke-width="0px">
+	<path id="pulostrve" d="M -1,0 L 22,0 L 22,64 L 65,35 L 76,66 L 22,112 L 22,142 L 73,116 L 86,147 L 22,190 L 22,372 L 75,347 L 94,374 L 22,418 L 22,468 L -1,468 z" />
+	<use xlink:href="#pulostrve" transform="scale(-1,1)"/>
+</g>
+</defs>
+<use xlink:href="#stit" fill="#fee202" stroke="none" />
+<use xlink:href="#ostrve" transform="translate(0,265) rotate(47) translate(0,-263)" />
+<use xlink:href="#ostrve" transform="translate(0,265) rotate(-47) translate(0,-263)" />
+<circle r="372" cy="855" fill="#008000" stroke="#000000" stroke-width="3px" clip-path="url(#orez_stitem)" />
+<use xlink:href="#stit" fill="none" stroke="#000000" stroke-width="6px" />
+</svg>
+

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="500" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <path d="m0 0h800v500h-800z" fill="#fff"/>
+ <path d="m0 0h800v166.67h-800z" fill="#74acdf"/>
+ <path d="m0 333.33h800v166.67h-800z" fill="#4a7a14"/>
+ <g id="c">
+  <g id="b">
+   <path id="a" d="m413.57 182.42-6.4436 13.571 6.4436 13.571-13.571-6.4436-13.571 6.4436 6.4436-13.571-6.4436-13.571 13.571 6.4436z" fill="#f6b40e"/>
+   <use transform="matrix(.67397 0 0 .67397 168.6 79.718)" xlink:href="#a"/>
+  </g>
+  <use transform="rotate(90 400 250)" xlink:href="#b"/>
+ </g>
+ <use transform="rotate(180 400 250)" xlink:href="#c"/>
+</svg>

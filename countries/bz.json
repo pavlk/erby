@@ -1,0 +1,44 @@
+{
+  "iso2": "bz",
+  "name": "Belize",
+  "enName": "Belize",
+  "continent": "north-america",
+  "lat": 17.066666666,
+  "lon": -88.7,
+  "wikiLang": "en",
+  "defaultCity": "Belmopan",
+  "maxPlaces": 2500,
+  "mapSvg": "data/bz/map.svg",
+  "viewBox": "0 0 381 533",
+  "bounds": {
+    "minLon": -89.3251,
+    "spanLon": 2.1461,
+    "maxLat": 18.6245,
+    "spanLat": 2.8673
+  },
+  "countryQid": "Q242",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Belmopan",
+      "lat": 17.25,
+      "lon": -88.7675
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

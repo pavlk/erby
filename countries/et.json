@@ -1,0 +1,45 @@
+{
+  "iso2": "et",
+  "name": "Ethiopia",
+  "enName": "Ethiopia",
+  "continent": "africa",
+  "lat": 9,
+  "lon": 40,
+  "wikiLang": "am",
+  "defaultCity": "Addis Ababa",
+  "maxPlaces": 2500,
+  "mapSvg": "data/et/map.svg",
+  "viewBox": "0 0 686 533",
+  "bounds": {
+    "minLon": 32.2483,
+    "spanLon": 16.4833,
+    "maxLat": 15.4692,
+    "spanLat": 12.6466
+  },
+  "countryQid": "Q115",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Addis Ababa",
+      "lat": 9.035833333,
+      "lon": 38.7525
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "am",
+    "en"
+  ]
+}

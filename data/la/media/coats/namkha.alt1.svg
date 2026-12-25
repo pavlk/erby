@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" width="300" height="300" viewBox="-150 -150 300 300" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" stroke="#540">
+  <defs>
+    <clipPath id="m">
+      <path d="M0-110c-60.751,0-110,49.249-110,110c0,60.752,49.249,110,110,110S110,60.752,110,0S60.751-110,0-110z M0,42c-23.196,0-42-18.805-42-42c0-23.196,18.804-42,42-42c23.195,0,42,18.804,42,42C42,23.195,23.196,42,0,42z"/>
+    </clipPath>
+    <g id="r">
+      <circle cy="-139.35855" r="7.5" fill="url(#z)" stroke-width="2.2"/>
+      <path d="m0-144.7 5.2,5.2 -5.2,5.2 -5.2-5.2z" fill="none" stroke-width="1.25"/>
+    </g>
+    <radialGradient id="z" cx="0" cy="-139.35855" r="7.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffec9f" offset="0"/>
+      <stop stop-color="#ffd83b" offset="1"/>
+    </radialGradient>
+    <path id="a" d="m0-140v280h-140l280-280z"/>
+    <path id="b" stroke-width="2" transform="rotate(-22.5)" d="m0,0 -28-67.5 c0,0 17-10 28-10 c11,0 28,10 28,10z m0,0 -28,67.5 c0,0 17,10 28,10 c11,0 28-10 28-10z"/>
+    <path id="c" fill="#fc0" stroke-width="2" d="M-9.463-33.077H10v5.331c0,6.286-1.652,14.889,0,20.953C10.621-4.512,14,0,14,0s-3.382,5.024-4,7.497c-1.467,5.865,0,14.107,0,20.154v5.426H-9.463v-5.073c0-6.364,1.847-15.123,0-21.213 C-10.175,4.446-14,0-14,0s3.825-4.448,4.537-6.793c1.886-6.218,0-15.161,0-21.658V-33.077z"/>
+    <path id="d" d="m311.82748,189.78274 c 0,1.70565 -1.33892,6.83387 -4.4989,10.13382 -1.57999,1.64998 -6.70375,3.84362 -9.58381,4.23608 -2.88006,0.39246 -5.74235-0.25308 -7.25131-0.71994 -3.00318-0.92917 -8.99788-8.2727 -8.86006-9.76853 0.008-0.0881 -1.55056-3.02104 -1.99516-6.41035 -0.44383-3.38333 0.22608-7.22279 0.61688-7.62022 0.33718-0.3429 2.43248-7.37485 3.44651-5.03835 0.56956,1.31238 -0.18432,6.47361 0.13916,9.57188 0.21838,2.09157 1.57313,5.25072 3.63952,7.29206 2.06639,2.04133 4.8444,2.96486 6.38295,2.87472 3.0771-0.18027 5.03109-4.38082 5.08943-4.55117 1.36926-3.99812 2.88395-6.1799 6.43739-6.1799 3.55345,0 6.4374,2.7686 6.4374,6.1799z"/>
+    <path id="e" d="m307.312,190.7553 c 0,1.70565 -0.71369,3.4646 -3.87367,6.76455 -1.57999,1.64998 -5.73118,2.90578 -8.61124,3.29824 -2.88006,0.39246 -6.22864-0.01 -7.7376-0.47679 -3.00318-0.92917 -5.59387-5.18131 -5.45605-6.67714 0.008-0.0881 -1.55056-3.02104 -1.99516-6.41035 -0.44383-3.38333 0.22608-7.22279 0.61688-7.62022 0.33718-0.3429 2.43248-7.37485 3.44651-5.03835 0.56956,1.31238 -0.18432,6.47361 0.13916,9.57188 0.21838,2.09157 1.57313,5.25072 3.63952,7.29206 2.06639,2.04133 4.8444,2.96486 6.38295,2.87472 3.0771-0.18027 5.03109-4.38082 5.08943-4.55117 1.36926-3.99812 2.15846-5.96063 5.63849-5.24206 3.00172,0.61981 2.83378,4.50051 2.72078,6.21463z"/>
+  </defs>
+  <g id="middle" transform="matrix(2 0 0 2 -599.2 -339.3)">
+    <g transform="translate(-.4086 -15.350366)" stroke-width=".75">
+      <use xlink:href="#d" fill="#87cdde"/>
+      <use xlink:href="#e" fill="#d40000"/>
+      <g transform="matrix(-.4707126 .8822866 -.8822866 -.4707126 604.64563 7.9332518)">
+        <use xlink:href="#d" fill="#f55"/>
+        <use xlink:href="#e" fill="#fd5"/>
+      </g>
+      <g transform="matrix(-.4620174 -.8868709 .8868709 -.4620174 273.84212 536.69935)">
+        <use xlink:href="#d" fill="#fea"/>
+        <use xlink:href="#e" fill="#00aad4"/>
+      </g>
+    </g>
+  </g>
+  <g clip-path="url(#m)">
+    <use xlink:href="#a" fill="#00aad4"/>
+    <use xlink:href="#a" fill="#71c837" transform="rotate(45)"/>
+    <use xlink:href="#a" fill="#d40000" transform="rotate(90)"/>
+    <use xlink:href="#a" fill="#fd5" transform="rotate(135)"/>
+    <use xlink:href="#b" fill="#fea"/>
+    <use xlink:href="#b" fill="#87CDDE" transform="rotate(45)"/>
+    <use xlink:href="#b" fill="#AADE87" transform="rotate(90)"/>
+    <use xlink:href="#b" fill="#f55" transform="rotate(135)"/>
+  </g>
+  <g id="set">
+    <use xlink:href="#r"/>
+    <use xlink:href="#r" x="-7.7" y="13.4"/>
+    <use xlink:href="#r" x="7.7" y="13.4"/>
+    <use xlink:href="#r" y="13.4" transform="rotate(45)"/>
+    <use xlink:href="#c" y="-74"/>
+    <use xlink:href="#c" y="-74" transform="rotate(45)"/>
+    <path id="f" d="m0-80.5 6.4,6.4 -6.4,6.4 -6.4-6.4z" fill="#ffe680" stroke-width="1.7"/>
+    <use xlink:href="#f" transform="rotate(45)"/>
+  </g>
+  <use xlink:href="#set" transform="rotate(90)"/>
+  <use xlink:href="#set" transform="rotate(180)"/>
+  <use xlink:href="#set" transform="rotate(270)"/>
+  <circle r="110" stroke-width="18"/>
+  <circle r="110" stroke="#fc0" stroke-width="13"/>
+  <circle r="110" stroke-width="2"/>
+  <circle r="42" stroke-width="11"/>
+  <circle r="42" stroke="#fc0" stroke-width="8"/>
+  <circle r="42" stroke-width="1.5"/>
+</svg>

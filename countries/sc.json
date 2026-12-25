@@ -1,0 +1,45 @@
+{
+  "iso2": "sc",
+  "name": "Seychelles",
+  "enName": "Seychelles",
+  "continent": "africa",
+  "lat": -7.1,
+  "lon": 52.766667,
+  "wikiLang": "fr",
+  "defaultCity": "Victoria",
+  "maxPlaces": 2500,
+  "mapSvg": "data/sc/map.svg",
+  "viewBox": "0 0 798 533",
+  "bounds": {
+    "minLon": 45.4746,
+    "spanLon": 11.5347,
+    "maxLat": -3.1644,
+    "spanLat": 7.6482
+  },
+  "countryQid": "Q1042",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Victoria",
+      "lat": -4.623611111,
+      "lon": 55.454444444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ]
+}

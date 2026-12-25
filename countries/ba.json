@@ -1,0 +1,45 @@
+{
+  "iso2": "ba",
+  "name": "Bosnia and Herzegovina",
+  "enName": "Bosnia and Herzegovina",
+  "continent": "europe",
+  "lat": 44,
+  "lon": 18,
+  "wikiLang": "hr",
+  "defaultCity": "Sarajevo",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ba/map.svg",
+  "viewBox": "0 0 550 533",
+  "bounds": {
+    "minLon": 15.534,
+    "spanLon": 4.2841,
+    "maxLat": 45.4125,
+    "spanLat": 2.9932
+  },
+  "countryQid": "Q225",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Sarajevo",
+      "lat": 43.856388888,
+      "lon": 18.413055555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "hr",
+    "en"
+  ]
+}

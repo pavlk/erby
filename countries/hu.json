@@ -1,0 +1,46 @@
+{
+  "iso2": "hu",
+  "name": "Hungary",
+  "enName": "Hungary",
+  "continent": "europe",
+  "lat": 47,
+  "lon": 19,
+  "wikiLang": "hu",
+  "defaultCity": "Budapest",
+  "maxPlaces": 2500,
+  "mapSvg": "data/hu/map.svg",
+  "viewBox": "0 0 863 533",
+  "bounds": {
+    "minLon": 15.7747,
+    "spanLon": 7.4608,
+    "maxLat": 48.7275,
+    "spanLat": 3.1328
+  },
+  "countryQid": "Q28",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Budapest",
+      "lat": 47.498333333,
+      "lon": 19.040833333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "hu",
+    "en"
+  ],
+  "iso3": "HUN"
+}

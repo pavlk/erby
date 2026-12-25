@@ -1,0 +1,45 @@
+{
+  "iso2": "au",
+  "name": "Australia",
+  "enName": "Australia",
+  "continent": "oceania",
+  "lat": -25,
+  "lon": 133,
+  "wikiLang": "en",
+  "defaultCity": "Canberra",
+  "maxPlaces": 2500,
+  "mapSvg": "data/au/map.svg",
+  "viewBox": "0 0 565 533",
+  "bounds": {
+    "minLon": 110.6414,
+    "spanLon": 45.2829,
+    "maxLat": -7.6304,
+    "spanLat": 38.1644
+  },
+  "countryQid": "Q408",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Canberra",
+      "lat": -35.293055555,
+      "lon": 149.126944444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ],
+  "iso3": "AUS"
+}

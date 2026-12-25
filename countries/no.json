@@ -1,0 +1,46 @@
+{
+  "iso2": "no",
+  "name": "Norway",
+  "enName": "Norway",
+  "continent": "europe",
+  "lat": 59.933333333,
+  "lon": 10.683333333,
+  "wikiLang": "nn",
+  "defaultCity": "Oslo",
+  "maxPlaces": 2500,
+  "mapSvg": "data/no/map.svg",
+  "viewBox": "0 0 351 533",
+  "bounds": {
+    "minLon": 2.704,
+    "spanLon": 30.4371,
+    "maxLat": 75.562,
+    "spanLat": 18.6452
+  },
+  "countryQid": "Q20",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Oslo",
+      "lat": 59.913333333,
+      "lon": 10.738888888
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "nn",
+    "en"
+  ],
+  "iso3": "NOR"
+}

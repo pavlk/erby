@@ -1,0 +1,44 @@
+{
+  "iso2": "cw",
+  "name": "Curaçao",
+  "enName": "Curaçao",
+  "continent": "north-america",
+  "lat": 12.2,
+  "lon": -69,
+  "wikiLang": "en",
+  "defaultCity": "Willemstad",
+  "maxPlaces": 2500,
+  "mapSvg": "data/cw/map.svg",
+  "viewBox": "0 0 600 533",
+  "bounds": {
+    "minLon": -71,
+    "spanLon": 4,
+    "maxLat": 14.2,
+    "spanLat": 4
+  },
+  "countryQid": "Q25279",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Willemstad",
+      "lat": 12.108,
+      "lon": -68.935
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "gi",
+  "name": "Gibraltar",
+  "enName": "Gibraltar",
+  "continent": "europe",
+  "lat": 36.14,
+  "lon": -5.35,
+  "wikiLang": "en-gb",
+  "defaultCity": "Gibraltar",
+  "maxPlaces": 2500,
+  "mapSvg": "data/gi/map.svg",
+  "viewBox": "0 0 489 533",
+  "bounds": {
+    "minLon": -5.39,
+    "spanLon": 0.1186,
+    "maxLat": 36.1596,
+    "spanLat": 0.1045
+  },
+  "countryQid": "Q1410",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Gibraltar",
+      "lat": 36.14,
+      "lon": -5.35
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en-gb",
+    "en"
+  ]
+}

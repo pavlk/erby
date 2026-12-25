@@ -1,0 +1,45 @@
+{
+  "iso2": "tw",
+  "name": "Taiwan",
+  "enName": "Taiwan",
+  "continent": "asia",
+  "lat": 24,
+  "lon": 121,
+  "wikiLang": "tao",
+  "defaultCity": "Taipei",
+  "maxPlaces": 2500,
+  "mapSvg": "data/tw/map.svg",
+  "viewBox": "0 0 253 533",
+  "bounds": {
+    "minLon": 113.8838,
+    "spanLon": 8.8447,
+    "maxLat": 27.2385,
+    "spanLat": 17.714
+  },
+  "countryQid": "Q865",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Taipei",
+      "lat": 25.0375,
+      "lon": 121.5625
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "tao",
+    "en"
+  ]
+}

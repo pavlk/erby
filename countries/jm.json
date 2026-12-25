@@ -1,0 +1,45 @@
+{
+  "iso2": "jm",
+  "name": "Jamaica",
+  "enName": "Jamaica",
+  "continent": "north-america",
+  "lat": 18.18,
+  "lon": -77.4,
+  "wikiLang": "jam",
+  "defaultCity": "Kingston",
+  "maxPlaces": 2500,
+  "mapSvg": "data/jm/map.svg",
+  "viewBox": "0 0 675 533",
+  "bounds": {
+    "minLon": -78.7187,
+    "spanLon": 3.0895,
+    "maxLat": 18.8213,
+    "spanLat": 2.3241
+  },
+  "countryQid": "Q766",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Kingston",
+      "lat": 17.971388888,
+      "lon": -76.793055555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "jam",
+    "en"
+  ]
+}

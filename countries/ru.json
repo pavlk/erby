@@ -1,0 +1,46 @@
+{
+  "iso2": "ru",
+  "name": "Russia",
+  "enName": "Russia",
+  "continent": "asia",
+  "lat": 66.416666666,
+  "lon": 94.25,
+  "wikiLang": "ru",
+  "defaultCity": "Moscow",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ru/map.svg",
+  "viewBox": "0 0 975 533",
+  "bounds": {
+    "minLon": 18.762,
+    "spanLon": 168.916,
+    "maxLat": 83.4878,
+    "spanLat": 44.3171
+  },
+  "countryQid": "Q159",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Moscow",
+      "lat": 55.750555555,
+      "lon": 37.6175
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ru",
+    "en"
+  ],
+  "iso3": "RUS"
+}

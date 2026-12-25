@@ -1,0 +1,45 @@
+{
+  "iso2": "gt",
+  "name": "Guatemala",
+  "enName": "Guatemala",
+  "continent": "north-america",
+  "lat": 15.5,
+  "lon": -90.25,
+  "wikiLang": "es",
+  "defaultCity": "Guatemala City",
+  "maxPlaces": 2500,
+  "mapSvg": "data/gt/map.svg",
+  "viewBox": "0 0 501 533",
+  "bounds": {
+    "minLon": -92.5724,
+    "spanLon": 4.5666,
+    "maxLat": 18.0282,
+    "spanLat": 4.6774
+  },
+  "countryQid": "Q774",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Guatemala City",
+      "lat": 14.641666666,
+      "lon": -90.513333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ]
+}

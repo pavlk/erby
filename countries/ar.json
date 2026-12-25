@@ -1,0 +1,46 @@
+{
+  "iso2": "ar",
+  "name": "Argentina",
+  "enName": "Argentina",
+  "continent": "south-america",
+  "lat": -34,
+  "lon": -64,
+  "wikiLang": "es",
+  "defaultCity": "Buenos Aires",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ar/map.svg",
+  "viewBox": "0 0 249 533",
+  "bounds": {
+    "minLon": -74.5567,
+    "spanLon": 21.9154,
+    "maxLat": -20.1103,
+    "spanLat": 36.7529
+  },
+  "countryQid": "Q414",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Buenos Aires",
+      "lat": -34.599722222,
+      "lon": -58.381944444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ],
+  "iso3": "ARG"
+}

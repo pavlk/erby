@@ -1,0 +1,45 @@
+{
+  "iso2": "ni",
+  "name": "Nicaragua",
+  "enName": "Nicaragua",
+  "continent": "north-america",
+  "lat": 13,
+  "lon": -85,
+  "wikiLang": "es",
+  "defaultCity": "Managua",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ni/map.svg",
+  "viewBox": "0 0 641 533",
+  "bounds": {
+    "minLon": -88.1662,
+    "spanLon": 5.9483,
+    "maxLat": 15.3094,
+    "spanLat": 4.8211
+  },
+  "countryQid": "Q811",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Managua",
+      "lat": 12.154680555,
+      "lon": -86.273725
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ]
+}

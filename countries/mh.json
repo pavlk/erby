@@ -1,0 +1,45 @@
+{
+  "iso2": "mh",
+  "name": "Marshall Islands",
+  "enName": "Marshall Islands",
+  "continent": "oceania",
+  "lat": 9.82,
+  "lon": 169.29,
+  "wikiLang": "mh",
+  "defaultCity": "Majuro",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mh/map.svg",
+  "viewBox": "0 0 587 533",
+  "bounds": {
+    "minLon": 160.0021,
+    "spanLon": 12.9587,
+    "maxLat": 15.4422,
+    "spanLat": 11.5996
+  },
+  "countryQid": "Q709",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Majuro",
+      "lat": 7.0918,
+      "lon": 171.3802
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "mh",
+    "en"
+  ]
+}

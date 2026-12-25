@@ -1,0 +1,46 @@
+{
+  "iso2": "kr",
+  "name": "South Korea",
+  "enName": "South Korea",
+  "continent": "asia",
+  "lat": 36,
+  "lon": 128,
+  "wikiLang": "ko",
+  "defaultCity": "Seoul",
+  "maxPlaces": 2500,
+  "mapSvg": "data/kr/map.svg",
+  "viewBox": "0 0 587 533",
+  "bounds": {
+    "minLon": 123.9852,
+    "spanLon": 8.526,
+    "maxLat": 38.9031,
+    "spanLat": 6.278
+  },
+  "countryQid": "Q884",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Seoul",
+      "lat": 37.56,
+      "lon": 126.99
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ko",
+    "en"
+  ],
+  "iso3": "KOR"
+}

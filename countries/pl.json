@@ -1,0 +1,74 @@
+{
+  "iso2": "pl",
+  "name": "Polska",
+  "enName": "Poland",
+  "continent": "europe",
+  "lat": 51.919,
+  "lon": 19.145,
+  "wikiLang": "pl",
+  "defaultCity": "Warszawa",
+  "mapSvg": "data/pl/map.svg",
+  "viewBox": "0 0 565 533",
+  "bounds": {
+    "minLon": 14,
+    "spanLon": 10.3,
+    "maxLat": 54.9,
+    "spanLat": 6
+  },
+  "countryQid": "Q36",
+  "districtQid": "Q247073",
+  "typeQids": [
+    "Q15334",
+    "Q515"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "Miasto",
+    "village": "Gmina",
+    "searchPlaceholder": "Szukaj ...",
+    "loadingCoat": "Ładowanie herbu...",
+    "missingFlag": "Brak flagi"
+  },
+  "pins": [
+    {
+      "name": "Warszawa",
+      "lat": 52.2297,
+      "lon": 21.0122
+    },
+    {
+      "name": "Kraków",
+      "lat": 50.0647,
+      "lon": 19.945
+    },
+    {
+      "name": "Wrocław",
+      "lat": 51.1079,
+      "lon": 17.0385
+    },
+    {
+      "name": "Gdańsk",
+      "lat": 54.352,
+      "lon": 18.6466
+    },
+    {
+      "name": "Poznań",
+      "lat": 52.4064,
+      "lon": 16.9252
+    }
+  ],
+  "maxPlaces": 2500,
+  "targetGood": 1000,
+  "wikiLangs": [
+    "pl",
+    "en"
+  ],
+  "iso3": "POL",
+  "coatPrefixes": [
+    "POL_{place}_COA",
+    "Herb_{place}",
+    "POL_gmina_{place}_COA"
+  ],
+  "coatSearchTerm": "Herb POL COA"
+}

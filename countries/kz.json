@@ -1,0 +1,45 @@
+{
+  "iso2": "kz",
+  "name": "Kazakhstan",
+  "enName": "Kazakhstan",
+  "continent": "asia",
+  "lat": 48,
+  "lon": 68,
+  "wikiLang": "kk",
+  "defaultCity": "Astana",
+  "maxPlaces": 2500,
+  "mapSvg": "data/kz/map.svg",
+  "viewBox": "0 0 979 533",
+  "bounds": {
+    "minLon": 44.4521,
+    "spanLon": 44.9047,
+    "maxLat": 56.1868,
+    "spanLat": 16.3618
+  },
+  "countryQid": "Q232",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Astana",
+      "lat": 51.133333333,
+      "lon": 71.433333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "kk",
+    "en"
+  ]
+}

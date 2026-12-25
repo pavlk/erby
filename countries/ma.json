@@ -1,0 +1,45 @@
+{
+  "iso2": "ma",
+  "name": "Morocco",
+  "enName": "Morocco",
+  "continent": "africa",
+  "lat": 32,
+  "lon": -6,
+  "wikiLang": "ar",
+  "defaultCity": "Rabat",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ma/map.svg",
+  "viewBox": "0 0 518 533",
+  "bounds": {
+    "minLon": -18.0571,
+    "spanLon": 17.8704,
+    "maxLat": 36.7297,
+    "spanLat": 16.1295
+  },
+  "countryQid": "Q1028",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Rabat",
+      "lat": 34.021111111,
+      "lon": -6.841388888
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

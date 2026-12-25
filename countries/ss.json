@@ -1,0 +1,44 @@
+{
+  "iso2": "ss",
+  "name": "South Sudan",
+  "enName": "South Sudan",
+  "continent": "africa",
+  "lat": 7,
+  "lon": 30,
+  "wikiLang": "en",
+  "defaultCity": "Juba",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ss/map.svg",
+  "viewBox": "0 0 755 533",
+  "bounds": {
+    "minLon": 22.8227,
+    "spanLon": 13.7513,
+    "maxLat": 12.6738,
+    "spanLat": 9.622
+  },
+  "countryQid": "Q958",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Juba",
+      "lat": 4.853888888,
+      "lon": 31.5825
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

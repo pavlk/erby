@@ -1,0 +1,46 @@
+{
+  "iso2": "se",
+  "name": "Sweden",
+  "enName": "Sweden",
+  "continent": "europe",
+  "lat": 61,
+  "lon": 15,
+  "wikiLang": "sv",
+  "defaultCity": "Stockholm",
+  "maxPlaces": 2500,
+  "mapSvg": "data/se/map.svg",
+  "viewBox": "0 0 244 533",
+  "bounds": {
+    "minLon": 9.9143,
+    "spanLon": 14.9426,
+    "maxLat": 69.7411,
+    "spanLat": 15.2969
+  },
+  "countryQid": "Q34",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Stockholm",
+      "lat": 59.329444444,
+      "lon": 18.068611111
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "sv",
+    "en"
+  ],
+  "iso3": "SWE"
+}

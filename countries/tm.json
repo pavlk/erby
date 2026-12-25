@@ -1,0 +1,45 @@
+{
+  "iso2": "tm",
+  "name": "Turkmenistan",
+  "enName": "Turkmenistan",
+  "continent": "asia",
+  "lat": 39,
+  "lon": 60,
+  "wikiLang": "tk",
+  "defaultCity": "Ashgabat",
+  "maxPlaces": 2500,
+  "mapSvg": "data/tm/map.svg",
+  "viewBox": "0 0 780 533",
+  "bounds": {
+    "minLon": 51.5423,
+    "spanLon": 15.8861,
+    "maxLat": 43.1832,
+    "spanLat": 8.4376
+  },
+  "countryQid": "Q874",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Ashgabat",
+      "lat": 37.95,
+      "lon": 58.383333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "tk",
+    "en"
+  ]
+}

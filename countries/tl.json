@@ -1,0 +1,45 @@
+{
+  "iso2": "tl",
+  "name": "Timor-Leste",
+  "enName": "Timor-Leste",
+  "continent": "asia",
+  "lat": -8.966667,
+  "lon": 125.75,
+  "wikiLang": "tet",
+  "defaultCity": "Dili",
+  "maxPlaces": 2500,
+  "mapSvg": "data/tl/map.svg",
+  "viewBox": "0 0 1200 533",
+  "bounds": {
+    "minLon": 123.8807,
+    "spanLon": 3.8366,
+    "maxLat": -8.0389,
+    "spanLat": 1.642
+  },
+  "countryQid": "Q574",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Dili",
+      "lat": -8.553611111,
+      "lon": 125.578333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "tet",
+    "en"
+  ]
+}

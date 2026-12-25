@@ -1,0 +1,45 @@
+{
+  "iso2": "al",
+  "name": "Albania",
+  "enName": "Albania",
+  "continent": "europe",
+  "lat": 41,
+  "lon": 20,
+  "wikiLang": "sq",
+  "defaultCity": "Tirana",
+  "maxPlaces": 2500,
+  "mapSvg": "data/al/map.svg",
+  "viewBox": "0 0 274 533",
+  "bounds": {
+    "minLon": 18.8982,
+    "spanLon": 2.262,
+    "maxLat": 42.8065,
+    "spanLat": 3.3169
+  },
+  "countryQid": "Q222",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Tirana",
+      "lat": 41.328333333,
+      "lon": 19.818055555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "sq",
+    "en"
+  ]
+}

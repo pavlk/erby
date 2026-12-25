@@ -1,0 +1,45 @@
+{
+  "iso2": "vn",
+  "name": "Vietnam",
+  "enName": "Vietnam",
+  "continent": "asia",
+  "lat": 16,
+  "lon": 108,
+  "wikiLang": "vi",
+  "defaultCity": "Hanoi",
+  "maxPlaces": 2500,
+  "mapSvg": "data/vn/map.svg",
+  "viewBox": "0 0 416 533",
+  "bounds": {
+    "minLon": 101.5082,
+    "spanLon": 13.9847,
+    "maxLat": 24.1764,
+    "spanLat": 17.2425
+  },
+  "countryQid": "Q881",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Hanoi",
+      "lat": 21.0245,
+      "lon": 105.84117
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "vi",
+    "en"
+  ]
+}

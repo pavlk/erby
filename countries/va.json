@@ -1,0 +1,45 @@
+{
+  "iso2": "va",
+  "name": "Vatican City",
+  "enName": "Vatican City",
+  "continent": "europe",
+  "lat": 41.904,
+  "lon": 12.453,
+  "wikiLang": "it",
+  "defaultCity": "Vatican City",
+  "maxPlaces": 2500,
+  "mapSvg": "data/va/map.svg",
+  "viewBox": "0 0 213 533",
+  "bounds": {
+    "minLon": 12.4543,
+    "spanLon": 0.0042,
+    "maxLat": 41.9077,
+    "spanLat": 0.0079
+  },
+  "countryQid": "Q237",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Vatican City",
+      "lat": 41.904,
+      "lon": 12.453
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "it",
+    "en"
+  ]
+}

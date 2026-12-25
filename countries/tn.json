@@ -1,0 +1,45 @@
+{
+  "iso2": "tn",
+  "name": "Tunisia",
+  "enName": "Tunisia",
+  "continent": "africa",
+  "lat": 34,
+  "lon": 10,
+  "wikiLang": "ar",
+  "defaultCity": "Tunis",
+  "maxPlaces": 2500,
+  "mapSvg": "data/tn/map.svg",
+  "viewBox": "0 0 256 533",
+  "bounds": {
+    "minLon": 7.3068,
+    "spanLon": 4.7883,
+    "maxLat": 38.129,
+    "spanLat": 8.2761
+  },
+  "countryQid": "Q948",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Tunis",
+      "lat": 36.800833333,
+      "lon": 10.18
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

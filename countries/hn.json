@@ -1,0 +1,45 @@
+{
+  "iso2": "hn",
+  "name": "Honduras",
+  "enName": "Honduras",
+  "continent": "north-america",
+  "lat": 14.633333,
+  "lon": -86.816667,
+  "wikiLang": "es",
+  "defaultCity": "Tegucigalpa",
+  "maxPlaces": 2500,
+  "mapSvg": "data/hn/map.svg",
+  "viewBox": "0 0 795 533",
+  "bounds": {
+    "minLon": -89.7147,
+    "spanLon": 7.8918,
+    "maxLat": 17.8515,
+    "spanLat": 5.1025
+  },
+  "countryQid": "Q783",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Tegucigalpa",
+      "lat": 14.105783333,
+      "lon": -87.204705555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ]
+}

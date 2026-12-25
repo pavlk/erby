@@ -1,0 +1,45 @@
+{
+  "iso2": "mt",
+  "name": "Malta",
+  "enName": "Malta",
+  "continent": "europe",
+  "lat": 35.9,
+  "lon": 14.4,
+  "wikiLang": "mt",
+  "defaultCity": "Valletta",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mt/map.svg",
+  "viewBox": "0 0 572 533",
+  "bounds": {
+    "minLon": 13.8919,
+    "spanLon": 0.9706,
+    "maxLat": 36.2993,
+    "spanLat": 0.7321
+  },
+  "countryQid": "Q233",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Valletta",
+      "lat": 35.897777777,
+      "lon": 14.5125
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "mt",
+    "en"
+  ]
+}

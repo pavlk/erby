@@ -1,0 +1,45 @@
+{
+  "iso2": "ke",
+  "name": "Kenya",
+  "enName": "Kenya",
+  "continent": "africa",
+  "lat": 0.1,
+  "lon": 38,
+  "wikiLang": "sw",
+  "defaultCity": "Nairobi",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ke/map.svg",
+  "viewBox": "0 0 448 533",
+  "bounds": {
+    "minLon": 33.5098,
+    "spanLon": 8.7968,
+    "maxLat": 5.0956,
+    "spanLat": 10.4631
+  },
+  "countryQid": "Q114",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Nairobi",
+      "lat": -1.286388888,
+      "lon": 36.817222222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "sw",
+    "en"
+  ]
+}

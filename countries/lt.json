@@ -1,0 +1,45 @@
+{
+  "iso2": "lt",
+  "name": "Lithuania",
+  "enName": "Lithuania",
+  "continent": "europe",
+  "lat": 55.2,
+  "lon": 24,
+  "wikiLang": "lt",
+  "defaultCity": "Vilnius",
+  "maxPlaces": 2500,
+  "mapSvg": "data/lt/map.svg",
+  "viewBox": "0 0 737 533",
+  "bounds": {
+    "minLon": 20.3467,
+    "spanLon": 6.7978,
+    "maxLat": 56.5781,
+    "spanLat": 2.809
+  },
+  "countryQid": "Q37",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Vilnius",
+      "lat": 54.687222222,
+      "lon": 25.28
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "lt",
+    "en"
+  ]
+}

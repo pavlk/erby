@@ -1,0 +1,45 @@
+{
+  "iso2": "mk",
+  "name": "North Macedonia",
+  "enName": "North Macedonia",
+  "continent": "europe",
+  "lat": 41.65,
+  "lon": 21.716667,
+  "wikiLang": "sq",
+  "defaultCity": "Skopje",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mk/map.svg",
+  "viewBox": "0 0 675 533",
+  "bounds": {
+    "minLon": 20.3275,
+    "spanLon": 2.8348,
+    "maxLat": 42.45,
+    "spanLat": 1.6736
+  },
+  "countryQid": "Q221",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Skopje",
+      "lat": 41.996111111,
+      "lon": 21.431666666
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "sq",
+    "en"
+  ]
+}

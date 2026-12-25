@@ -1,0 +1,45 @@
+{
+  "iso2": "ye",
+  "name": "Yemen",
+  "enName": "Yemen",
+  "continent": "asia",
+  "lat": 15.5,
+  "lon": 48,
+  "wikiLang": "ar",
+  "defaultCity": "Aden",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ye/map.svg",
+  "viewBox": "0 0 951 533",
+  "bounds": {
+    "minLon": 40.952,
+    "spanLon": 14.4374,
+    "maxLat": 19.3544,
+    "spanLat": 7.7969
+  },
+  "countryQid": "Q805",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Aden",
+      "lat": 12.8,
+      "lon": 45.033333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

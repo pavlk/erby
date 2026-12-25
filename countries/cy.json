@@ -1,0 +1,45 @@
+{
+  "iso2": "cy",
+  "name": "Cyprus",
+  "enName": "Cyprus",
+  "continent": "europe",
+  "lat": 35,
+  "lon": 33,
+  "wikiLang": "el",
+  "defaultCity": "Nicosia",
+  "maxPlaces": 2500,
+  "mapSvg": "data/cy/map.svg",
+  "viewBox": "0 0 837 533",
+  "bounds": {
+    "minLon": 31.8813,
+    "spanLon": 3.1112,
+    "maxLat": 35.9854,
+    "spanLat": 1.62
+  },
+  "countryQid": "Q229",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Nicosia",
+      "lat": 35.1725,
+      "lon": 33.365
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "el",
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "kw",
+  "name": "Kuwait",
+  "enName": "Kuwait",
+  "continent": "asia",
+  "lat": 29.166667,
+  "lon": 47.6,
+  "wikiLang": "ar",
+  "defaultCity": "Kuwait City",
+  "maxPlaces": 2500,
+  "mapSvg": "data/kw/map.svg",
+  "viewBox": "0 0 722 533",
+  "bounds": {
+    "minLon": 46.4301,
+    "spanLon": 2.6972,
+    "maxLat": 30.1825,
+    "spanLat": 1.7371
+  },
+  "countryQid": "Q817",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Kuwait City",
+      "lat": 29.375,
+      "lon": 47.98
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

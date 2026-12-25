@@ -1,0 +1,45 @@
+{
+  "iso2": "mm",
+  "name": "Myanmar",
+  "enName": "Myanmar",
+  "continent": "asia",
+  "lat": 22,
+  "lon": 96,
+  "wikiLang": "my",
+  "defaultCity": "Naypyidaw",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mm/map.svg",
+  "viewBox": "0 0 238 533",
+  "bounds": {
+    "minLon": 91.7231,
+    "spanLon": 9.8969,
+    "maxLat": 29.497,
+    "spanLat": 20.9219
+  },
+  "countryQid": "Q836",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Naypyidaw",
+      "lat": 19.7475,
+      "lon": 96.115
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "my",
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "uz",
+  "name": "Uzbekistan",
+  "enName": "Uzbekistan",
+  "continent": "asia",
+  "lat": 41,
+  "lon": 66,
+  "wikiLang": "kaa",
+  "defaultCity": "Tashkent",
+  "maxPlaces": 2500,
+  "mapSvg": "data/uz/map.svg",
+  "viewBox": "0 0 819 533",
+  "bounds": {
+    "minLon": 55.1377,
+    "spanLon": 18.9378,
+    "maxLat": 46.0111,
+    "spanLat": 9.2494
+  },
+  "countryQid": "Q265",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Tashkent",
+      "lat": 41.311111111,
+      "lon": 69.279722222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "kaa",
+    "en"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "iso2": "fr",
+  "name": "France",
+  "enName": "France",
+  "continent": "europe",
+  "lat": 47,
+  "lon": 2,
+  "wikiLang": "fr",
+  "defaultCity": "Paris",
+  "maxPlaces": 2500,
+  "mapSvg": "data/fr/map.svg",
+  "viewBox": "0 0 560 533",
+  "bounds": {
+    "minLon": -6.2158,
+    "spanLon": 16.808,
+    "maxLat": 51.8072,
+    "spanLat": 11.0483
+  },
+  "countryQid": "Q142",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Paris",
+      "lat": 48.856666666,
+      "lon": 2.352222222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ],
+  "iso3": "FRA",
+  "coatPrefixes": [
+    "Blason_ville_fr_{place}",
+    "Blason_{place}",
+    "FRA_{place}_COA"
+  ],
+  "coatSearchTerm": "Blason ville fr"
+}

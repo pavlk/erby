@@ -1,0 +1,46 @@
+{
+  "iso2": "ro",
+  "name": "Romania",
+  "enName": "Romania",
+  "continent": "europe",
+  "lat": 46,
+  "lon": 25,
+  "wikiLang": "ro",
+  "defaultCity": "Bucharest",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ro/map.svg",
+  "viewBox": "0 0 781 533",
+  "bounds": {
+    "minLon": 19.7728,
+    "spanLon": 10.7618,
+    "maxLat": 48.4942,
+    "spanLat": 5.1076
+  },
+  "countryQid": "Q218",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Bucharest",
+      "lat": 44.413361111,
+      "lon": 26.097777777
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ro",
+    "en"
+  ],
+  "iso3": "ROU"
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "ps",
+  "name": "Palestine",
+  "enName": "Palestine",
+  "continent": "asia",
+  "lat": 32,
+  "lon": 35.25,
+  "wikiLang": "ar",
+  "defaultCity": "Ramallah",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ps/map.svg",
+  "viewBox": "0 0 600 533",
+  "bounds": {
+    "minLon": 33.25,
+    "spanLon": 4,
+    "maxLat": 34,
+    "spanLat": 4
+  },
+  "countryQid": "Q219060",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Ramallah",
+      "lat": 31.896944444,
+      "lon": 35.201666666
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

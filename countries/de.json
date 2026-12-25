@@ -1,0 +1,75 @@
+{
+  "iso2": "de",
+  "name": "Deutschland",
+  "enName": "Germany",
+  "continent": "europe",
+  "lat": 51.165,
+  "lon": 10.451,
+  "wikiLang": "de",
+  "defaultCity": "Berlin",
+  "mapSvg": "data/de/map.svg",
+  "viewBox": "0 0 398 533",
+  "bounds": {
+    "minLon": 5.8,
+    "spanLon": 9.4,
+    "maxLat": 55.1,
+    "spanLat": 7.9
+  },
+  "countryQid": "Q183",
+  "districtQid": "Q106658",
+  "typeQids": [
+    "Q262166",
+    "Q515"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "Stadt",
+    "village": "Gemeinde",
+    "searchPlaceholder": "Suchen ...",
+    "loadingCoat": "Wappen wird geladen...",
+    "missingFlag": "Keine Flagge verfügbar"
+  },
+  "pins": [
+    {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.405
+    },
+    {
+      "name": "Hamburg",
+      "lat": 53.5511,
+      "lon": 9.9937
+    },
+    {
+      "name": "München",
+      "lat": 48.1351,
+      "lon": 11.582
+    },
+    {
+      "name": "Köln",
+      "lat": 50.9375,
+      "lon": 6.9603
+    },
+    {
+      "name": "Frankfurt am Main",
+      "lat": 50.1109,
+      "lon": 8.6821
+    }
+  ],
+  "maxPlaces": 2500,
+  "targetGood": 1000,
+  "wikiLangs": [
+    "de",
+    "en"
+  ],
+  "iso3": "DEU",
+  "coatPrefixes": [
+    "DEU_{place}_COA",
+    "Wappen_{place}",
+    "Wappen_der_Stadt_{place}",
+    "Wappen_der_Gemeinde_{place}"
+  ],
+  "coatSearchTerm": "Wappen DEU COA"
+}

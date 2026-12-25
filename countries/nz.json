@@ -1,0 +1,45 @@
+{
+  "iso2": "nz",
+  "name": "New Zealand",
+  "enName": "New Zealand",
+  "continent": "oceania",
+  "lat": -41.2,
+  "lon": 174,
+  "wikiLang": "en",
+  "defaultCity": "Wellington",
+  "maxPlaces": 2500,
+  "mapSvg": "data/nz/map.svg",
+  "viewBox": "0 0 283 533",
+  "bounds": {
+    "minLon": 164.8628,
+    "spanLon": 15.1921,
+    "maxLat": -32.9864,
+    "spanLat": 20.7795
+  },
+  "countryQid": "Q664",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Wellington",
+      "lat": -41.288888888,
+      "lon": 174.777222222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ],
+  "iso3": "NZL"
+}

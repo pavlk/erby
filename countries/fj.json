@@ -1,0 +1,45 @@
+{
+  "iso2": "fj",
+  "name": "Fiji",
+  "enName": "Fiji",
+  "continent": "oceania",
+  "lat": -18,
+  "lon": 178,
+  "wikiLang": "fj",
+  "defaultCity": "Suva",
+  "maxPlaces": 2500,
+  "mapSvg": "data/fj/map.svg",
+  "viewBox": "0 0 294 533",
+  "bounds": {
+    "minLon": 174.1426,
+    "spanLon": 6.1364,
+    "maxLat": -11.7773,
+    "spanLat": 10.6502
+  },
+  "countryQid": "Q712",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Suva",
+      "lat": -18.126666666,
+      "lon": 178.44
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fj",
+    "en"
+  ]
+}

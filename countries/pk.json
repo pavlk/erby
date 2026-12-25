@@ -1,0 +1,44 @@
+{
+  "iso2": "pk",
+  "name": "Pakistan",
+  "enName": "Pakistan",
+  "continent": "asia",
+  "lat": 30,
+  "lon": 71,
+  "wikiLang": "en",
+  "defaultCity": "Islamabad",
+  "maxPlaces": 2500,
+  "mapSvg": "data/pk/map.svg",
+  "viewBox": "0 0 548 533",
+  "bounds": {
+    "minLon": 60.0605,
+    "spanLon": 17.8723,
+    "maxLat": 37.7745,
+    "spanLat": 15.0232
+  },
+  "countryQid": "Q843",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Islamabad",
+      "lat": 33.698888888,
+      "lon": 73.036944444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

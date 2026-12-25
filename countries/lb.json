@@ -1,0 +1,45 @@
+{
+  "iso2": "lb",
+  "name": "Lebanon",
+  "enName": "Lebanon",
+  "continent": "asia",
+  "lat": 33.833333,
+  "lon": 35.766667,
+  "wikiLang": "ar",
+  "defaultCity": "Beirut",
+  "maxPlaces": 2500,
+  "mapSvg": "data/lb/map.svg",
+  "viewBox": "0 0 471 533",
+  "bounds": {
+    "minLon": 34.7954,
+    "spanLon": 1.9167,
+    "maxLat": 34.7739,
+    "spanLat": 1.799
+  },
+  "countryQid": "Q822",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Beirut",
+      "lat": 33.886944444,
+      "lon": 35.513055555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

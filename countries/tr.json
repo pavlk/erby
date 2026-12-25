@@ -1,0 +1,46 @@
+{
+  "iso2": "tr",
+  "name": "Turkey",
+  "enName": "Turkey",
+  "continent": "asia",
+  "lat": 39,
+  "lon": 36,
+  "wikiLang": "tr",
+  "defaultCity": "Ankara",
+  "maxPlaces": 2500,
+  "mapSvg": "data/tr/map.svg",
+  "viewBox": "0 0 1200 533",
+  "bounds": {
+    "minLon": 24.6031,
+    "spanLon": 21.1766,
+    "maxLat": 42.6216,
+    "spanLat": 7.1402
+  },
+  "countryQid": "Q43",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Ankara",
+      "lat": 39.93576,
+      "lon": 32.83869
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "tr",
+    "en"
+  ],
+  "iso3": "TUR"
+}

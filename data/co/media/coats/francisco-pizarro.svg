@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<svg height="48" width="48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<radialGradient id="a" cx="30.3" cy="13.4" gradientUnits="userSpaceOnUse" r="45.6">
+<stop offset="0" stop-color="#ff7802"/>
+<stop offset="1" stop-color="#ff8700"/>
+</radialGradient>
+<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="-.36" x2="59.1" y1="29.2" y2="29.2">
+<stop offset="0" stop-color="#fff"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="c" cx="31.75" cy="19.97" gradientUnits="userSpaceOnUse" r="24.5">
+<stop offset="0" stop-color="#fff"/>
+<stop offset="1" stop-color="#dfdfdf"/>
+</radialGradient>
+<radialGradient id="d" cx="25.25" cy="39.75" gradientTransform="matrix(1 0 0 .333 0 26.5)" gradientUnits="userSpaceOnUse" r="17.25">
+<stop offset="0"/>
+<stop offset="1" stop-opacity="0"/>
+</radialGradient>
+<path d="m42.5 39.75a17.25 5.75 0 1 1 -34.5 0 17.25 5.75 0 1 1 34.5 0z" fill="url(#d)" opacity=".65" transform="matrix(1.159 0 0 1.507 -3.78 -22.16)"/>
+<path d="m58.4 29.21a29.01 29.01 0 1 1 -58.02 0 29.01 29.01 0 1 1 58.02 0z" fill="url(#a)" stroke="#d65d19" stroke-width="1.5" transform="matrix(.671 0 0 .671 5.22 3.42)"/>
+<path d="m50.38 29.32a18.62 18.62 0 1 1 -37.25 0 18.62 18.62 0 1 1 37.25 0z" fill="url(#c)" transform="matrix(.781 0 0 .781 .17 -.15)"/>
+<path d="m58.4 29.21a29.01 29.01 0 1 1 -58.02 0 29.01 29.01 0 1 1 58.02 0z" fill="none" opacity=".4" stroke="url(#b)" stroke-width="1.6" transform="matrix(.629 0 0 .629 6.46 4.64)"/>
+<g stroke="#d65d19">
+<g stroke-linejoin="bevel" fill="none">
+<path d="m26.26 15.33l8.25-2.43m-18.86 5.55l8.34-2.45m.22-3.94l.56 2.3" stroke-width="1.3"/>
+<path d="m25.1 16.87v15.33" stroke-width="1.2"/>
+<ellipse cx="25.1" cy="15.53" rx="1.29" ry="1.42" stroke-linejoin="round" stroke-width="1.3"/>
+<path d="m13.16 25.9l2.8-7.8 2.8 7.8" stroke-width=".9"/>
+<path d="m31.28 20.89l2.8-7.8 2.8 7.8" stroke-width=".9"/>
+<path d="m30.75 32.4h-11.31" stroke-width="1.2"/>
+</g>
+<g fill="#d65d19">
+<path d="m20.01 25.51a4.05 4.45 0 0 1 -2.02 3.85 4.05 4.45 0 0 1 -4.05 0 4.05 4.45 0 0 1 -2.02-3.85"/>
+<path d="m38.13 20.5a4.05 4.45 0 0 1 -2.02 3.85 4.05 4.45 0 0 1 -4.05 0 4.05 4.45 0 0 1 -2.02-3.85"/>
+</g>
+</g>
+</svg>

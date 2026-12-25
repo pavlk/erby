@@ -1,0 +1,45 @@
+{
+  "iso2": "kg",
+  "name": "Kyrgyzstan",
+  "enName": "Kyrgyzstan",
+  "continent": "asia",
+  "lat": 41,
+  "lon": 75,
+  "wikiLang": "ky",
+  "defaultCity": "Bishkek",
+  "maxPlaces": 2500,
+  "mapSvg": "data/kg/map.svg",
+  "viewBox": "0 0 1072 533",
+  "bounds": {
+    "minLon": 68.7188,
+    "spanLon": 12.0152,
+    "maxLat": 43.4711,
+    "spanLat": 4.4931
+  },
+  "countryQid": "Q813",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Bishkek",
+      "lat": 42.866666666,
+      "lon": 74.566666666
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ky",
+    "en"
+  ]
+}

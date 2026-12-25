@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="theme.css">
   <link rel="stylesheet" href="layout.css">
   <link rel="stylesheet" href="components.css">
-  <link rel="stylesheet" href="https://googleapis.com">
+  
 </head>
 <button id="manual-btn" type="button" title="Informácie a návod" onclick="document.getElementById('manual-dialog').showModal()">
   <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -27,12 +27,211 @@
 </dialog>
 <body>
   <div id="elm-app"></div>
+  <script src="scripts/edit_bridge.js"></script>
   <script src="app.js"></script>
-  <script>const saved = JSON.parse(localStorage.getItem("erby_quality_overrides") || "{}");
-   const app = Elm.Main.init({ node: document.getElementById("elm-app"), flags: saved });
-   app.ports.saveOverrides.subscribe(o => localStorage.setItem("erby_quality_overrides", JSON.stringify(o)));
-   app.ports.copyOverridesTsv.subscribe(t => { navigator.clipboard?.writeText(t); console.log(t); });
-  </script>
+  <script>
+(async function () {
+  const qs = new URLSearchParams(location.search);
+  const level = (qs.get("level") || (qs.get("country") ? "country" : "world")).toLowerCase();
+  document.documentElement.dataset.level = level;
+  const iso2 = (qs.get("country") || "sk").toLowerCase().replace(/[^a-z]/g, "");
+  const index = await fetch("countries/index.json").then(r => r.json());
+  const fsExistsFallback = (p) => p; const node = document.getElementById("elm-app");
+  const continentMeta = {
+      "europe": {
+          "name": "Europe",
+          "defaultCity": "Switzerland",
+          "viewBox": "0 0 630 533",
+          "bounds": {
+              "minLon": -24,
+              "spanLon": 72,
+              "maxLat": 71,
+              "spanLat": 37.5
+          }
+      },
+      "asia": {
+          "name": "Asia",
+          "defaultCity": "Japan",
+          "viewBox": "0 0 901 533",
+          "bounds": {
+              "minLon": 25,
+              "spanLon": 125,
+              "maxLat": 56,
+              "spanLat": 67
+          }
+      },
+      "africa": {
+          "name": "Africa",
+          "defaultCity": "Egypt",
+          "viewBox": "0 0 518 533",
+          "bounds": {
+              "minLon": -19,
+              "spanLon": 72,
+              "maxLat": 38,
+              "spanLat": 74
+          }
+      },
+      "north-america": {
+          "name": "North America",
+          "defaultCity": "Canada",
+          "viewBox": "0 0 698 533",
+          "bounds": {
+              "minLon": -170,
+              "spanLon": 118,
+              "maxLat": 74,
+              "spanLat": 67
+          }
+      },
+      "south-america": {
+          "name": "South America",
+          "defaultCity": "Brazil",
+          "viewBox": "0 0 360 533",
+          "bounds": {
+              "minLon": -83,
+              "spanLon": 50,
+              "maxLat": 14,
+              "spanLat": 70
+          }
+      },
+      "oceania": {
+          "name": "Oceania",
+          "defaultCity": "Australia",
+          "viewBox": "0 0 682 533",
+          "bounds": {
+              "minLon": 110,
+              "spanLon": 70,
+              "maxLat": 2,
+              "spanLat": 50
+          }
+      }
+  };
+
+  function mountInteractivePolys(app, config, mode, items) {
+    fetch(config.mapSvg).then(r => r.text()).then(svgTxt => {
+      const doc = new DOMParser().parseFromString(svgTxt, "image/svg+xml");
+      const polys = [...doc.querySelectorAll("path[data-iso]")];
+      const ensureLayer = () => {
+        const wrapper = document.querySelector(".map-wrapper");
+        if (!wrapper) return;
+        const selTitle = document.querySelector(".town-title")?.textContent?.trim() || "";
+        let polySvg = wrapper.querySelector("svg.country-poly-svg");
+        if (!polySvg) {
+          polySvg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+          polySvg.setAttribute("class", "country-poly-svg");
+          polySvg.setAttribute("viewBox", config.viewBox);
+          polySvg.setAttribute("preserveAspectRatio", "xMidYMid meet");
+          const hoverLabel = document.createElementNS("http://www.w3.org/2000/svg", "text");
+          hoverLabel.setAttribute("class", "hover-town-label");
+          hoverLabel.setAttribute("text-anchor", "middle");
+          hoverLabel.style.pointerEvents = "none";
+          hoverLabel.style.display = "none";
+          const allClones = [];
+          for (const p of polys) {
+            const clone = document.createElementNS("http://www.w3.org/2000/svg", "path");
+            const iso = p.getAttribute("data-iso");
+            const cid = p.getAttribute("data-continent");
+            const labelName = p.getAttribute("data-name");
+            const groupKey = iso;
+            clone.setAttribute("class", "country-poly");
+            clone.setAttribute("data-iso", iso || "");
+            clone.setAttribute("data-group", groupKey || "");
+            clone.setAttribute("data-name", labelName || "");
+            clone.setAttribute("d", p.getAttribute("d"));
+            clone.addEventListener("mouseenter", () => {
+              allClones.forEach(c => c.classList.toggle("hovered", c.getAttribute("data-group") === groupKey));
+            });
+            clone.addEventListener("mousemove", e => {
+              const pt = polySvg.createSVGPoint();
+              pt.x = e.clientX; pt.y = e.clientY;
+              const ctm = polySvg.getScreenCTM();
+              if (ctm) {
+                const svgP = pt.matrixTransform(ctm.inverse());
+                hoverLabel.setAttribute("x", svgP.x.toFixed(1));
+                hoverLabel.setAttribute("y", (svgP.y - 12).toFixed(1));
+                hoverLabel.textContent = labelName;
+                hoverLabel.style.display = "";
+              }
+            });
+            clone.addEventListener("mouseleave", () => {
+              allClones.forEach(c => c.classList.remove("hovered"));
+              hoverLabel.style.display = "none";
+            });
+            clone.addEventListener("click", e => {
+              e.stopPropagation();
+              const targetName = items.find(c => c.iso2 === iso)?.enName || labelName;
+              if (app.ports && app.ports.selectByName && targetName) app.ports.selectByName.send(targetName);
+              setTimeout(ensureLayer, 30);
+            });
+            clone.addEventListener("dblclick", () => {
+              if ((mode === "world" || mode === "continent") && iso) location.search = `?country=${iso}`;
+            });
+            allClones.push(clone);
+            polySvg.appendChild(clone);
+          }
+          polySvg.appendChild(hoverLabel);
+          wrapper.appendChild(polySvg);
+        }
+        polySvg.querySelectorAll(".country-poly").forEach(el => {
+          el.classList.toggle("selected", el.getAttribute("data-name") === selTitle);
+        });
+      };
+      setInterval(ensureLayer, 200);
+    }).catch(() => {});
+  }
+
+  if (level === "world") {
+    const list = [...index].sort((a, b) => (a.enName || "").localeCompare(b.enName || ""));
+    const config = { iso2: "world", name: "World", wikiLang: "en", defaultCity: list.find(c => c.iso2 === "sk")?.enName || list[0]?.enName || "", mapSvg: "data/meta/world.svg", viewBox: "0 0 1032 533", bounds: { minLon: -168, spanLon: 360, maxLat: 84, spanLat: 140 }, labels: { town: "Country", village: "Territory", searchPlaceholder: "Filter countries...", loadingCoat: "Loading...", missingFlag: "No flag" }, pins: list.map(c => ({ name: c.enName, lat: c.lat, lon: c.lon })) };
+    const places = list.map(c => ({ name: c.enName, region: c.name, lat: c.lat, lon: c.lon, file: c.localCoat || c.coatFile || `Coat of arms of ${c.enName}.svg`, flagFile: c.localFlag || c.flagFile || `Flag of ${c.enName}.svg`, tier: "city", localPath: c.localCoat || null, coatQuality: "good", iso2: c.iso2 }));
+    const app = Elm.Main.init({ node, flags: { config, places, overrides: {} } });
+    mountInteractivePolys(app, config, "world", list);
+    document.addEventListener("dblclick", e => {
+      const hit = list.find(c => document.querySelector(".town-title")?.textContent?.trim() === c.enName);
+      if (hit && e.target.closest(".map-panel, .town-list")) location.search = `?country=${hit.iso2}`;
+    });
+    return;
+  }
+  if (continentMeta[level]) {
+    const meta = continentMeta[level];
+    const list = index.filter(c => (c.continent || "europe").toLowerCase().replace(/\s+/g, "-") === level).map(c => (level === "europe" && c.iso2 === "is") ? { ...c, lon: c.lon + 14, lat: c.lat + 2.5 } : c);
+    const svgPath = fsExistsFallback(`data/meta/${level}.svg`);
+    const config = { iso2: level, name: meta.name, continent: level, wikiLang: "en", defaultCity: list.find(c => c.enName === meta.defaultCity)?.enName || list[0]?.enName || "", mapSvg: svgPath, viewBox: meta.viewBox || "0 0 1032 533", bounds: meta.bounds, labels: { town: "Country", village: "Territory", searchPlaceholder: "Filter countries...", loadingCoat: "Loading...", missingFlag: "No flag" }, pins: list.map(c => ({ name: c.enName, lat: c.lat, lon: c.lon })) };
+    const places = list.map(c => ({ name: c.enName, region: c.name, lat: c.lat, lon: c.lon, file: c.localCoat || c.coatFile || `Coat of arms of ${c.enName}.svg`, flagFile: c.localFlag || c.flagFile || `Flag of ${c.enName}.svg`, tier: "city", localPath: c.localCoat || null, coatQuality: "good", iso2: c.iso2 }));
+    const app = Elm.Main.init({ node, flags: { config, places, overrides: {} } });
+    mountInteractivePolys(app, config, "continent", list);
+    document.addEventListener("dblclick", e => {
+      const hit = list.find(c => document.querySelector(".town-title")?.textContent?.trim() === c.enName);
+      if (hit && e.target.closest(".map-panel, .town-list")) location.search = `?country=${hit.iso2}`;
+    });
+    return;
+  }
+  if (level === "europe") {
+    const list = index.filter(c => c.continent === "europe");
+    const config = { iso2: "europe", name: "Europe", wikiLang: "en", defaultCity: "Switzerland", mapSvg: "data/meta/europe.svg", viewBox: "0 0 1032 533", bounds: {"minLon":4,"spanLon":22,"maxLat":56,"spanLat":11}, labels: { town: "Country", village: "Territory", searchPlaceholder: "Filter countries...", loadingCoat: "Loading...", missingFlag: "No flag" }, pins: list.map(c => ({ name: c.enName, lat: c.lat, lon: c.lon })) };
+    const places = list.map(c => ({ name: c.enName, region: c.name, lat: c.lat, lon: c.lon, file: `Coat of arms of ${c.enName}.svg`, flagFile: `Flag of ${c.enName}.svg`, tier: "city", localPath: null, coatQuality: "good", iso2: c.iso2 }));
+    Elm.Main.init({ node, flags: { config, places, overrides: {} } });
+    document.addEventListener("dblclick", e => {
+      const hit = list.find(c => document.querySelector(".town-title")?.textContent?.trim() === c.enName);
+      if (hit && e.target.closest(".map-panel, .town-list")) location.search = `?country=${hit.iso2}`;
+    });
+    return;
+  }
+  document.documentElement.dataset.level = level;
+  const key = `erby_quality_overrides_${iso2}`;
+  const fetchJson = async (u) => { const r = await fetch(u); if (!r.ok) throw new Error(`Missing ${u} (run ./go --refresh --country ${iso2})`); return r.json(); };
+  const [config, places] = await Promise.all([fetchJson(`countries/${iso2}.json`), fetchJson(`data/${iso2}/places.json`)]);
+  if (!config.continent) config.continent = index.find(c => c.iso2 === iso2)?.continent || "europe";
+  let overrides = {}; try { overrides = JSON.parse(localStorage.getItem(key) || "{}"); } catch {}
+  const { editMode } = window.initCoatEditBridge ? { editMode: ["localhost", "127.0.0.1"].includes(location.hostname) && qs.get("edit") !== "0" || qs.get("edit") === "1" } : { editMode: false };
+  const app = Elm.Main.init({ node, flags: { config, places, overrides, editMode } });
+  if (window.initCoatEditBridge) window.initCoatEditBridge(app, iso2);
+  if (app.ports?.saveOverrides) app.ports.saveOverrides.subscribe(o => localStorage.setItem(key, JSON.stringify(o)));
+  if (app.ports?.copyOverridesTsv) app.ports.copyOverridesTsv.subscribe(tsv => {
+    navigator.clipboard?.writeText(tsv).catch(() => {});
+    Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([tsv], { type: "text/tab-separated-values" })), download: `quality_overrides_${iso2}.tsv` }).click();
+  });
+})();
+</script>
 <script>
   document.addEventListener('click', (e) => {
     if (e.target.closest('#manual-btn')) {

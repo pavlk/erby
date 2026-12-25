@@ -1,0 +1,45 @@
+{
+  "iso2": "ve",
+  "name": "Venezuela",
+  "enName": "Venezuela",
+  "continent": "south-america",
+  "lat": 8,
+  "lon": -67,
+  "wikiLang": "es",
+  "defaultCity": "Caracas",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ve/map.svg",
+  "viewBox": "0 0 469 533",
+  "bounds": {
+    "minLon": -74.0261,
+    "spanLon": 14.9342,
+    "maxLat": 16.6792,
+    "spanLat": 16.7952
+  },
+  "countryQid": "Q717",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Caracas",
+      "lat": 10.506111111,
+      "lon": -66.914444444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ]
+}

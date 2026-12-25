@@ -1,0 +1,44 @@
+{
+  "iso2": "zm",
+  "name": "Zambia",
+  "enName": "Zambia",
+  "continent": "africa",
+  "lat": -14,
+  "lon": 28,
+  "wikiLang": "en",
+  "defaultCity": "Lusaka",
+  "maxPlaces": 2500,
+  "mapSvg": "data/zm/map.svg",
+  "viewBox": "0 0 620 533",
+  "bounds": {
+    "minLon": 21.4136,
+    "spanLon": 12.8808,
+    "maxLat": -7.7849,
+    "spanLat": 10.7814
+  },
+  "countryQid": "Q953",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Lusaka",
+      "lat": -15.416666666,
+      "lon": 28.283333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

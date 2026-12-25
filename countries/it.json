@@ -1,0 +1,52 @@
+{
+  "iso2": "it",
+  "name": "Italy",
+  "enName": "Italy",
+  "continent": "europe",
+  "lat": 42.5,
+  "lon": 12.5,
+  "wikiLang": "it",
+  "defaultCity": "Rome",
+  "maxPlaces": 2500,
+  "mapSvg": "data/it/map.svg",
+  "viewBox": "0 0 413 533",
+  "bounds": {
+    "minLon": 6.0195,
+    "spanLon": 13.3711,
+    "maxLat": 47.6822,
+    "spanLat": 12.9801
+  },
+  "countryQid": "Q38",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Rome",
+      "lat": 41.893055555,
+      "lon": 12.482777777
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "it",
+    "en"
+  ],
+  "iso3": "ITA",
+  "coatPrefixes": [
+    "{place}-Stemma",
+    "Stemma_{place}",
+    "ITA_{place}_COA"
+  ],
+  "coatSearchTerm": "Stemma comune"
+}

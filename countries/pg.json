@@ -1,0 +1,45 @@
+{
+  "iso2": "pg",
+  "name": "Papua New Guinea",
+  "enName": "Papua New Guinea",
+  "continent": "oceania",
+  "lat": -6.3,
+  "lon": 147,
+  "wikiLang": "tpi",
+  "defaultCity": "Port Moresby",
+  "maxPlaces": 2500,
+  "mapSvg": "data/pg/map.svg",
+  "viewBox": "0 0 884 533",
+  "bounds": {
+    "minLon": 139.8991,
+    "spanLon": 20.7369,
+    "maxLat": 0.0076,
+    "spanLat": 12.428
+  },
+  "countryQid": "Q691",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Port Moresby",
+      "lat": -9.478888888,
+      "lon": 147.149444444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "tpi",
+    "en"
+  ]
+}

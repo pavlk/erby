@@ -1,0 +1,45 @@
+{
+  "iso2": "th",
+  "name": "Thailand",
+  "enName": "Thailand",
+  "continent": "asia",
+  "lat": 14,
+  "lon": 101,
+  "wikiLang": "th",
+  "defaultCity": "Bangkok",
+  "maxPlaces": 2500,
+  "mapSvg": "data/th/map.svg",
+  "viewBox": "0 0 290 533",
+  "bounds": {
+    "minLon": 96.9293,
+    "spanLon": 9.12,
+    "maxLat": 21.2074,
+    "spanLat": 16.3365
+  },
+  "countryQid": "Q869",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Bangkok",
+      "lat": 13.75,
+      "lon": 100.516666666
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "th",
+    "en"
+  ]
+}

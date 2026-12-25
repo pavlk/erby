@@ -1,0 +1,72 @@
+{
+  "iso2": "cz",
+  "name": "Česko",
+  "enName": "Czech Republic",
+  "continent": "europe",
+  "lat": 49.817,
+  "lon": 15.473,
+  "wikiLang": "cs",
+  "defaultCity": "Praha",
+  "mapSvg": "data/cz/map.svg",
+  "viewBox": "0 0 926 533",
+  "bounds": {
+    "minLon": 12,
+    "spanLon": 7,
+    "maxLat": 51.1,
+    "spanLat": 2.6
+  },
+  "countryQid": "Q213",
+  "districtQid": "Q548611",
+  "typeQids": [
+    "Q5153359",
+    "Q515",
+    "Q3957"
+  ],
+  "townQids": [
+    "Q515",
+    "Q3957"
+  ],
+  "labels": {
+    "town": "Město",
+    "village": "Obec",
+    "searchPlaceholder": "Hledat ...",
+    "loadingCoat": "Načítám znak...",
+    "missingFlag": "Vlajka není k dispozici"
+  },
+  "pins": [
+    {
+      "name": "Praha",
+      "lat": 50.0755,
+      "lon": 14.4378
+    },
+    {
+      "name": "Brno",
+      "lat": 49.1951,
+      "lon": 16.6068
+    },
+    {
+      "name": "Ostrava",
+      "lat": 49.8209,
+      "lon": 18.2625
+    },
+    {
+      "name": "Plzeň",
+      "lat": 49.7384,
+      "lon": 13.3736
+    }
+  ],
+  "maxPlaces": 2500,
+  "targetGood": 1000,
+  "wikiLangs": [
+    "cs",
+    "en"
+  ],
+  "iso3": "CZE",
+  "coatPrefixes": [
+    "CoA_CZ_{place}",
+    "CZE_{place}_COA",
+    "{place}_CoA",
+    "Znak_{place}"
+  ],
+  "coatSearchTerm": "znak CoA CZ"
+}

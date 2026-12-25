@@ -1,0 +1,45 @@
+{
+  "iso2": "lk",
+  "name": "Sri Lanka",
+  "enName": "Sri Lanka",
+  "continent": "asia",
+  "lat": 7,
+  "lon": 81,
+  "wikiLang": "ta",
+  "defaultCity": "Colombo",
+  "maxPlaces": 2500,
+  "mapSvg": "data/lk/map.svg",
+  "viewBox": "0 0 327 533",
+  "bounds": {
+    "minLon": 79.289,
+    "spanLon": 2.9248,
+    "maxLat": 10.2309,
+    "spanLat": 4.7267
+  },
+  "countryQid": "Q854",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Colombo",
+      "lat": 6.926666666,
+      "lon": 79.860555555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ta",
+    "en"
+  ]
+}

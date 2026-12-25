@@ -1,0 +1,45 @@
+{
+  "iso2": "mg",
+  "name": "Madagascar",
+  "enName": "Madagascar",
+  "continent": "africa",
+  "lat": -20,
+  "lon": 47,
+  "wikiLang": "fr",
+  "defaultCity": "Antananarivo",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mg/map.svg",
+  "viewBox": "0 0 277 533",
+  "bounds": {
+    "minLon": 42.583,
+    "spanLon": 8.4701,
+    "maxLat": -11.0486,
+    "spanLat": 15.4361
+  },
+  "countryQid": "Q1019",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Antananarivo",
+      "lat": -18.91,
+      "lon": 47.525
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "so",
+  "name": "Somalia",
+  "enName": "Somalia",
+  "continent": "africa",
+  "lat": 6,
+  "lon": 47,
+  "wikiLang": "so",
+  "defaultCity": "Mogadishu",
+  "maxPlaces": 2500,
+  "mapSvg": "data/so/map.svg",
+  "viewBox": "0 0 403 533",
+  "bounds": {
+    "minLon": 40.4587,
+    "spanLon": 11.6695,
+    "maxLat": 12.8839,
+    "spanLat": 15.3865
+  },
+  "countryQid": "Q1045",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Mogadishu",
+      "lat": 2.039166666,
+      "lon": 45.341944444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "so",
+    "en"
+  ]
+}

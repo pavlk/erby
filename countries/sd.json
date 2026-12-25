@@ -1,0 +1,44 @@
+{
+  "iso2": "sd",
+  "name": "Sudan",
+  "enName": "Sudan",
+  "continent": "africa",
+  "lat": 15,
+  "lon": 32,
+  "wikiLang": "en",
+  "defaultCity": "Khartoum",
+  "maxPlaces": 2500,
+  "mapSvg": "data/sd/map.svg",
+  "viewBox": "0 0 665 533",
+  "bounds": {
+    "minLon": 20.9526,
+    "spanLon": 18.9605,
+    "maxLat": 22.6657,
+    "spanLat": 14.6444
+  },
+  "countryQid": "Q1049",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Khartoum",
+      "lat": 15.60308,
+      "lon": 32.52654
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

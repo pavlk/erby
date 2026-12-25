@@ -1,0 +1,45 @@
+{
+  "iso2": "ad",
+  "name": "Andorra",
+  "enName": "Andorra",
+  "continent": "europe",
+  "lat": 42.5425,
+  "lon": 1.6,
+  "wikiLang": "ca",
+  "defaultCity": "Andorra la Vella",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ad/map.svg",
+  "viewBox": "0 0 679 533",
+  "bounds": {
+    "minLon": 1.3889,
+    "spanLon": 0.4167,
+    "maxLat": 42.6626,
+    "spanLat": 0.2409
+  },
+  "countryQid": "Q228",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Andorra la Vella",
+      "lat": 42.507222222,
+      "lon": 1.522222222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ca",
+    "en"
+  ]
+}

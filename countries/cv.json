@@ -1,0 +1,45 @@
+{
+  "iso2": "cv",
+  "name": "Cape Verde",
+  "enName": "Cape Verde",
+  "continent": "africa",
+  "lat": 15.3,
+  "lon": -23.7,
+  "wikiLang": "pt",
+  "defaultCity": "Praia",
+  "maxPlaces": 2500,
+  "mapSvg": "data/cv/map.svg",
+  "viewBox": "0 0 570 533",
+  "bounds": {
+    "minLon": -25.7289,
+    "spanLon": 3.427,
+    "maxLat": 17.5471,
+    "spanLat": 3.0805
+  },
+  "countryQid": "Q1011",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Praia",
+      "lat": 14.917719444,
+      "lon": -23.509155555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "pt",
+    "en"
+  ]
+}

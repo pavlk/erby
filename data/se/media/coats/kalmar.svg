@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2048 2400">
+<path id="black" d="M 0 0 H 2048 V 1800 C 2048 2032,1984 2185 1536 2264 C 1280 2309.14,1024 2320 1024 2400 C 1024 2320,768 2309.14 512 2264 C 64 2185,0 2032 0 1800 Z"/>
+<path id="bg" fill="#fff" d="M 18 1734 V 18 H 2030 V 1734 L 1024 2222 Z"/>
+<path id="topbot" fill="#b4182a" d="M 376 194 H 580 V 410 H 740 V 194 H 944 V 410 H 1104 V 194 H 1308 V 410 H 1468 V 194 H 1672 V 604 H 376 Z M 456 1612 H 1592 L 1655.592 1820 H 392.408 Z"/>
+<path id="mid" fill="#b4182a" transform="translate(590 632)" d="M 0 0 H 203 V 172 H 0 Z M 226 0 H 642 V 172 H 226 Z M 665 0 H 868 V 172 H 665 Z M 0 196 H 868 V 368 H 0 Z"/>
+<use xlink:href="#mid" transform="translate(0 392)"/>
+<use xlink:href="#mid" transform="translate(0 784)"/>
+<path id="sea" fill="#1552a0" d="M 18 1734 C 106.38568 1734, 181.11432 1818 269.5 1818 S 432.61432 1734 521 1734 S 684.11432,1818 772.5 1818 S 935.61432 1734 1024 1734 S 1187.1143 1818 1275.5 1818 S 1438.6143 1734 1527 1734 S 1689.7724 1818 1778 1818 S 1941.4562 1734 2030 1734 V 1789.4531 C 2030 2017.375,1967.125 2167.6855 1527 2245.2969 C 1275.5 2289.6434 1024 2300.3125 1024 2378.9063 C 1024 2300.3125 772.5 2289.6434 521 2245.2969 C 80.875 2167.6855 18 2017.375 18 1789.4531 Z"/>
+<path id="star" fill="#b4182a" d="M 50 994 L 229.52539 1020.9492 L 295.95117 852 L 362.37695 1020.9492 L 541.90234 994 L 428.80078 1136 L 541.90234 1278 L 362.37695 1251.0508 L 295.95117 1420 L 229.52539 1251.0508 L 50 1278 L 163.10156 1136 Z"/>
+<use xlink:href="#star" transform="translate(2048 0) scale(-1,1)"/>
+<path id="wave" style="fill:none;stroke:#fff;stroke-width:12" d="M 269.5 1812 C 357.88568 1812, 432.61432 1728 521 1728 S 684.11432,1812 772.5 1812 S 935.61432 1728 1024 1728 S 1187.1143 1812 1275.5 1812 S 1438.6143 1728 1527 1728 S 1689.7724 1812 1778 1812"/>
+<path id="door1" fill="#fff" d="M 884 1342 H 1164 V 1604 H 884 Z"/>
+<circle id="circle1" fill="#fff" r="140" cx="1024" cy="1342"/>
+<path id="door2" fill="#b4182a" d="M 936 1604 H 902 V 1342 H 1146 V 1604 H 1112 V 1428 Z"/>
+<circle id="circle2" fill="#b4182a" r="122" cx="1024" cy="1342"/>
+<path id="door3" fill="#f9cb13" d="M 936 1342 H 1112 V 1604 H 936 Z"/>
+<circle id="circle3" fill="#f9cb13" r="88" cx="1024" cy="1342"/>
+<circle id="circleW1" fill="#fff" r="106" cx="942" cy="910"/>
+<circle id="circleW2" fill="#fff" r="106" cx="1024" cy="825"/>
+<circle id="circleW3" fill="#fff" r="106" cx="1024" cy="995"/>
+<circle id="circleW4" fill="#fff" r="106" cx="1106" cy="910"/>
+<circle id="circleR1" fill="#b4182a" r="90" cx="942" cy="910"/>
+<circle id="circleR2" fill="#b4182a" r="90" cx="1024" cy="825"/>
+<circle id="circleR3" fill="#b4182a" r="90" cx="1024" cy="995"/>
+<circle id="circleR4" fill="#b4182a" r="90" cx="1106" cy="910"/>
+<circle id="circleY1" fill="#f9cb13" r="60" cx="942" cy="910"/>
+<circle id="circleY2" fill="#f9cb13" r="60" cx="1024" cy="825"/>
+<circle id="circleY3" fill="#f9cb13" r="60" cx="1024" cy="995"/>
+<circle id="circleY4" fill="#f9cb13" r="60" cx="1106" cy="910"/>
+<path id="rect" fill="#f9cb13" d="M 983 868 H 1065 V 953 H 983 Z"/>
+</svg>

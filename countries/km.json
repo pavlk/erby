@@ -1,0 +1,45 @@
+{
+  "iso2": "km",
+  "name": "Comoros",
+  "enName": "Comoros",
+  "continent": "africa",
+  "lat": -12.3,
+  "lon": 43.7,
+  "wikiLang": "fr",
+  "defaultCity": "Moroni",
+  "maxPlaces": 2500,
+  "mapSvg": "data/km/map.svg",
+  "viewBox": "0 0 617 533",
+  "bounds": {
+    "minLon": 42.7189,
+    "spanLon": 2.3615,
+    "maxLat": -11.0815,
+    "spanLat": 1.9946
+  },
+  "countryQid": "Q970",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Moroni",
+      "lat": -11.703611111,
+      "lon": 43.253611111
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ]
+}

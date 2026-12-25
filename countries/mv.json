@@ -1,0 +1,45 @@
+{
+  "iso2": "mv",
+  "name": "Maldives",
+  "enName": "Maldives",
+  "continent": "asia",
+  "lat": 4.18,
+  "lon": 73.51,
+  "wikiLang": "dv",
+  "defaultCity": "Malé",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mv/map.svg",
+  "viewBox": "0 0 180 533",
+  "bounds": {
+    "minLon": 72.2747,
+    "spanLon": 1.7761,
+    "maxLat": 7.7167,
+    "spanLat": 9.0343
+  },
+  "countryQid": "Q826",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Malé",
+      "lat": 4.175,
+      "lon": 73.508333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "dv",
+    "en"
+  ]
+}

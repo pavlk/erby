@@ -1,0 +1,45 @@
+{
+  "iso2": "kh",
+  "name": "Cambodia",
+  "enName": "Cambodia",
+  "continent": "asia",
+  "lat": 12.5,
+  "lon": 105,
+  "wikiLang": "km",
+  "defaultCity": "Phnom Penh",
+  "maxPlaces": 2500,
+  "mapSvg": "data/kh/map.svg",
+  "viewBox": "0 0 523 533",
+  "bounds": {
+    "minLon": 102.069,
+    "spanLon": 5.8271,
+    "maxLat": 14.9507,
+    "spanLat": 5.8034
+  },
+  "countryQid": "Q424",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Phnom Penh",
+      "lat": 11.569583333,
+      "lon": 104.921027777
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "km",
+    "en"
+  ]
+}

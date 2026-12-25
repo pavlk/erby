@@ -1,0 +1,45 @@
+{
+  "iso2": "pa",
+  "name": "Panama",
+  "enName": "Panama",
+  "continent": "north-america",
+  "lat": 8.616667,
+  "lon": -80.366667,
+  "wikiLang": "es",
+  "defaultCity": "Panama City",
+  "maxPlaces": 2500,
+  "mapSvg": "data/pa/map.svg",
+  "viewBox": "0 0 1096 533",
+  "bounds": {
+    "minLon": -83.3465,
+    "spanLon": 6.4826,
+    "maxLat": 9.9823,
+    "spanLat": 3.1194
+  },
+  "countryQid": "Q804",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Panama City",
+      "lat": 8.971111111,
+      "lon": -79.534722222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ]
+}

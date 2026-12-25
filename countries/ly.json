@@ -1,0 +1,45 @@
+{
+  "iso2": "ly",
+  "name": "Libya",
+  "enName": "Libya",
+  "continent": "africa",
+  "lat": 27,
+  "lon": 17,
+  "wikiLang": "ar",
+  "defaultCity": "Tripoli",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ly/map.svg",
+  "viewBox": "0 0 551 533",
+  "bounds": {
+    "minLon": 8.5918,
+    "spanLon": 17.5846,
+    "maxLat": 34.0473,
+    "spanLat": 15.2401
+  },
+  "countryQid": "Q1016",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Tripoli",
+      "lat": 32.8875,
+      "lon": 13.1875
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

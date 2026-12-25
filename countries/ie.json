@@ -1,0 +1,46 @@
+{
+  "iso2": "ie",
+  "name": "Republic of Ireland",
+  "enName": "Republic of Ireland",
+  "continent": "europe",
+  "lat": 53,
+  "lon": -8,
+  "wikiLang": "ga",
+  "defaultCity": "Dublin",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ie/map.svg",
+  "viewBox": "0 0 385 533",
+  "bounds": {
+    "minLon": -11.281,
+    "spanLon": 5.8881,
+    "maxLat": 55.8546,
+    "spanLat": 4.8532
+  },
+  "countryQid": "Q27",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Dublin",
+      "lat": 53.349722222,
+      "lon": -6.260277777
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en",
+    "ga"
+  ],
+  "iso3": "IRL"
+}
