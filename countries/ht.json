@@ -1,0 +1,45 @@
+{
+  "iso2": "ht",
+  "name": "Haiti",
+  "enName": "Haiti",
+  "continent": "north-america",
+  "lat": 19,
+  "lon": -72.8,
+  "wikiLang": "fr",
+  "defaultCity": "Port-au-Prince",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ht/map.svg",
+  "viewBox": "0 0 739 533",
+  "bounds": {
+    "minLon": -75.4193,
+    "spanLon": 3.9784,
+    "maxLat": 20.4141,
+    "spanLat": 2.7122
+  },
+  "countryQid": "Q790",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Port-au-Prince",
+      "lat": 18.546944444,
+      "lon": -72.340277777
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ]
+}

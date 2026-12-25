@@ -1,0 +1,45 @@
+{
+  "iso2": "mw",
+  "name": "Malawi",
+  "enName": "Malawi",
+  "continent": "africa",
+  "lat": -13,
+  "lon": 34,
+  "wikiLang": "tum",
+  "defaultCity": "Lilongwe",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mw/map.svg",
+  "viewBox": "0 0 217 533",
+  "bounds": {
+    "minLon": 32.5095,
+    "spanLon": 3.5714,
+    "maxLat": -8.9805,
+    "spanLat": 8.5319
+  },
+  "countryQid": "Q1020",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Lilongwe",
+      "lat": -13.986388888,
+      "lon": 33.768055555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "tum",
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "ls",
+  "name": "Lesotho",
+  "enName": "Lesotho",
+  "continent": "africa",
+  "lat": -29.55,
+  "lon": 28.25,
+  "wikiLang": "st",
+  "defaultCity": "Maseru",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ls/map.svg",
+  "viewBox": "0 0 537 533",
+  "bounds": {
+    "minLon": 26.8892,
+    "spanLon": 2.6888,
+    "maxLat": -28.4652,
+    "spanLat": 2.3182
+  },
+  "countryQid": "Q1013",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Maseru",
+      "lat": -29.31,
+      "lon": 27.48
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "st",
+    "en"
+  ]
+}

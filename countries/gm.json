@@ -1,0 +1,44 @@
+{
+  "iso2": "gm",
+  "name": "The Gambia",
+  "enName": "The Gambia",
+  "continent": "africa",
+  "lat": 13.5,
+  "lon": -15.5,
+  "wikiLang": "en",
+  "defaultCity": "Banjul",
+  "maxPlaces": 2500,
+  "mapSvg": "data/gm/map.svg",
+  "viewBox": "0 0 1200 533",
+  "bounds": {
+    "minLon": -17.1836,
+    "spanLon": 3.5471,
+    "maxLat": 13.8638,
+    "spanLat": 0.8464
+  },
+  "countryQid": "Q1005",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Banjul",
+      "lat": 13.453055555,
+      "lon": -16.5775
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "iso2": "ug",
+  "name": "Uganda",
+  "enName": "Uganda",
+  "continent": "africa",
+  "lat": 1.28,
+  "lon": 32.39,
+  "wikiLang": "en",
+  "defaultCity": "Kampala",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ug/map.svg",
+  "viewBox": "0 0 506 533",
+  "bounds": {
+    "minLon": 29.3021,
+    "spanLon": 5.9696,
+    "maxLat": 4.5199,
+    "spanLat": 6.288
+  },
+  "countryQid": "Q1036",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Kampala",
+      "lat": 0.313611111,
+      "lon": 32.581111111
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "ee",
+  "name": "Estonia",
+  "enName": "Estonia",
+  "continent": "europe",
+  "lat": 59,
+  "lon": 26,
+  "wikiLang": "et",
+  "defaultCity": "Tallinn",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ee/map.svg",
+  "viewBox": "0 0 778 533",
+  "bounds": {
+    "minLon": 21.0413,
+    "spanLon": 7.5092,
+    "maxLat": 60.0598,
+    "spanLat": 2.6719
+  },
+  "countryQid": "Q191",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Tallinn",
+      "lat": 59.437222222,
+      "lon": 24.745
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "et",
+    "en"
+  ]
+}

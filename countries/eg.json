@@ -1,0 +1,45 @@
+{
+  "iso2": "eg",
+  "name": "Egypt",
+  "enName": "Egypt",
+  "continent": "africa",
+  "lat": 27,
+  "lon": 29,
+  "wikiLang": "ar",
+  "defaultCity": "Cairo",
+  "maxPlaces": 2500,
+  "mapSvg": "data/eg/map.svg",
+  "viewBox": "0 0 602 533",
+  "bounds": {
+    "minLon": 24.0268,
+    "spanLon": 13.7081,
+    "maxLat": 32.3247,
+    "spanLat": 10.8164
+  },
+  "countryQid": "Q79",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Cairo",
+      "lat": 30.044444444,
+      "lon": 31.235833333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "iso2": "ca",
+  "name": "Canada",
+  "enName": "Canada",
+  "continent": "north-america",
+  "lat": 56,
+  "lon": -109,
+  "wikiLang": "en",
+  "defaultCity": "Ottawa",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ca/map.svg",
+  "viewBox": "0 0 524 533",
+  "bounds": {
+    "minLon": -145.4365,
+    "spanLon": 97.5418,
+    "maxLat": 85.402,
+    "spanLat": 45.8076
+  },
+  "countryQid": "Q16",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Ottawa",
+      "lat": 45.424722222,
+      "lon": -75.695
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en",
+    "fr"
+  ],
+  "iso3": "CAN"
+}

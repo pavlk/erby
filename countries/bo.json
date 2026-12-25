@@ -1,0 +1,45 @@
+{
+  "iso2": "bo",
+  "name": "Bolivia",
+  "enName": "Bolivia",
+  "continent": "south-america",
+  "lat": -17.056869611,
+  "lon": -64.991228611,
+  "wikiLang": "gn",
+  "defaultCity": "Sucre",
+  "maxPlaces": 2500,
+  "mapSvg": "data/bo/map.svg",
+  "viewBox": "0 0 472 533",
+  "bounds": {
+    "minLon": -70.2546,
+    "spanLon": 13.4112,
+    "maxLat": -9.0075,
+    "spanLat": 14.5523
+  },
+  "countryQid": "Q750",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Sucre",
+      "lat": -19.0475,
+      "lon": -65.26
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "gn",
+    "en"
+  ]
+}

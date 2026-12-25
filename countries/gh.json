@@ -1,0 +1,44 @@
+{
+  "iso2": "gh",
+  "name": "Ghana",
+  "enName": "Ghana",
+  "continent": "africa",
+  "lat": 7.9465,
+  "lon": -1.0232,
+  "wikiLang": "en",
+  "defaultCity": "Accra",
+  "maxPlaces": 2500,
+  "mapSvg": "data/gh/map.svg",
+  "viewBox": "0 0 361 533",
+  "bounds": {
+    "minLon": -3.4875,
+    "spanLon": 4.9875,
+    "maxLat": 11.5065,
+    "spanLat": 7.2956
+  },
+  "countryQid": "Q117",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Accra",
+      "lat": 5.55602,
+      "lon": -0.1969
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

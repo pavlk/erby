@@ -1,0 +1,44 @@
+{
+  "iso2": "bw",
+  "name": "Botswana",
+  "enName": "Botswana",
+  "continent": "africa",
+  "lat": -22.2,
+  "lon": 23.7,
+  "wikiLang": "en",
+  "defaultCity": "Gaborone",
+  "maxPlaces": 2500,
+  "mapSvg": "data/bw/map.svg",
+  "viewBox": "0 0 507 533",
+  "bounds": {
+    "minLon": 19.5301,
+    "spanLon": 10.3172,
+    "maxLat": -17.3218,
+    "spanLat": 10.0416
+  },
+  "countryQid": "Q963",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Gaborone",
+      "lat": -24.656944444,
+      "lon": 25.908611111
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

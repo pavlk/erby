@@ -1,0 +1,44 @@
+{
+  "iso2": "sl",
+  "name": "Sierra Leone",
+  "enName": "Sierra Leone",
+  "continent": "africa",
+  "lat": 8.5,
+  "lon": -12.1,
+  "wikiLang": "en",
+  "defaultCity": "Freetown",
+  "maxPlaces": 2500,
+  "mapSvg": "data/sl/map.svg",
+  "viewBox": "0 0 525 533",
+  "bounds": {
+    "minLon": -13.6618,
+    "spanLon": 3.5515,
+    "maxLat": 10.1622,
+    "spanLat": 3.5695
+  },
+  "countryQid": "Q1044",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Freetown",
+      "lat": 8.487222222,
+      "lon": -13.235555555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

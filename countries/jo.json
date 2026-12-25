@@ -1,0 +1,45 @@
+{
+  "iso2": "jo",
+  "name": "Jordan",
+  "enName": "Jordan",
+  "continent": "asia",
+  "lat": 31.2,
+  "lon": 36.5,
+  "wikiLang": "ar",
+  "defaultCity": "Amman",
+  "maxPlaces": 2500,
+  "mapSvg": "data/jo/map.svg",
+  "viewBox": "0 0 480 533",
+  "bounds": {
+    "minLon": 34.6637,
+    "spanLon": 4.857,
+    "maxLat": 33.5829,
+    "spanLat": 4.609
+  },
+  "countryQid": "Q810",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Amman",
+      "lat": 31.930983,
+      "lon": 35.926084
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

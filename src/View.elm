@@ -1,180 +1,94 @@
 module View exposing (view)
 
+import Chessboard
 import Dict exposing (Dict)
 import Html exposing (..)
 import Html.Attributes as Attr exposing (class, href, placeholder, src, target, title, type_, value)
-import Html.Events exposing (onClick, onDoubleClick, onInput)
+import Html.Events exposing (onClick, onDoubleClick, onInput, preventDefaultOn)
+import Json.Decode as D
+import MapLayer exposing (renderPinGroup, viewManualButton)
 import Svg
 import Svg.Attributes as SA
-import Svg.Events as SE
 import Svg.Lazy
 import Types exposing (..)
 
 type alias ViewState msg =
-    { selected : Place
-    , hovered : Maybe Place
-    , searchQuery : String
-    , erbCache : Dict String ImageStatus
-    , flagCache : Dict String ImageStatus
-    , wikiCache : Dict String (Maybe WikiInfo)
-    , filtered : List Place
-    , nativeCoatSize : Bool
-    , onSelect : Place -> msg
-    , onStep : Int -> msg
-    , onHover : Maybe Place -> msg
-    , onSearch : String -> msg
-    , onToggleNativeCoat : msg
+    { config : CountryConfig, selected : Place, hovered : Maybe Place, searchQuery : String
+    , erbCache : Dict String ImageStatus, flagCache : Dict String ImageStatus, wikiCache : Dict String (Maybe WikiInfo)
+    , filtered : List Place, nativeCoatSize : Bool, showChessboard : Bool
+    , onSelect : Place -> msg, onStep : Int -> msg, onHover : Maybe Place -> msg, onSearch : String -> msg, onToggleNativeCoat : msg, onToggleChessboard : msg, onSelectAlternativeFile : String -> msg
     }
+
+continentLabel : String -> String
+continentLabel slug =
+    case String.toLower slug of
+        "europe" -> "Europe"
+        "asia" -> "Asia"
+        "africa" -> "Africa"
+        "north-america" -> "North America"
+        "south-america" -> "South America"
+        "oceania" -> "Oceania"
+        other -> other
+
+viewBreadcrumb : CountryConfig -> Html msg
+viewBreadcrumb cfg =
+    let
+        contSlug =
+            if cfg.continent == "" then "europe" else String.toLower cfg.continent
+
+        isWorld =
+            cfg.iso2 == "world"
+
+        isContinent =
+            List.member cfg.iso2 [ "europe", "asia", "africa", "north-america", "south-america", "oceania" ]
+    in
+    div [ class "breadcrumb-bar", Attr.style "position" "absolute", Attr.style "z-index" "50", Attr.style "display" "flex", Attr.style "gap" "6px", Attr.style "font-size" "13px", Attr.style "background" "rgba(246,239,224,0.88)", Attr.style "padding" "4px 10px", Attr.style "border-radius" "6px", Attr.style "box-shadow" "0 1px 4px rgba(0,0,0,0.15)" ]
+        ([ a [ href "?level=world", Attr.style "color" "inherit", Attr.style "text-decoration" "none" ] [ text "World" ] ]
+            ++ (if isWorld then
+                    []
+                else if isContinent then
+                    [ text "›", span [ Attr.style "font-weight" "600" ] [ text cfg.name ] ]
+                else
+                    [ text "›"
+                    , a [ href ("?level=" ++ contSlug), Attr.style "color" "inherit", Attr.style "text-decoration" "none" ] [ text (continentLabel contSlug) ]
+                    , text "›"
+                    , span [ Attr.style "font-weight" "600" ] [ text cfg.name ]
+                    ]
+               )
+        )
 
 view : ViewState msg -> Html msg
 view state =
-    let
-        ( towns, villages ) =
-            List.partition (\p -> p.isTown || p.tier == Just "city" || p.tier == Just "town") state.filtered
+    let ( towns, villages ) = List.partition (\p -> p.isTown || p.tier == Just "city" || p.tier == Just "town") state.filtered
     in
     main_ [ class "layout" ]
-        [ section [ class "left-col" ]
-            [ viewMap state towns villages
-            , viewTitleNav state
-            , viewErbFlagPanel state
-            , viewSearch state
-            ]
-        , section [ class "erb-stage" ]
-            [ div [ class "erb-frame" ] [ viewCoat state ]
-            ]
+        [ section [ class "left-col" ] [ viewBreadcrumb state.config, viewMap state towns villages, viewTitleNav state, viewErbFlagPanel state, viewSearch state ]
+        , section [ class "erb-stage" ] [ div [ class "erb-frame", onDoubleClick state.onToggleChessboard ] [ if state.showChessboard then Chessboard.viewChessboard { nativeCoatSize = state.nativeCoatSize, onToggleNativeCoat = state.onToggleNativeCoat, baseMediaUrl = "data/" ++ state.config.iso2 ++ "/media/coats", activeFile = (state.selected.localPath |> Maybe.andThen (\lp -> String.split "/" lp |> List.reverse |> List.head) |> Maybe.withDefault state.selected.file), alternatives = effectiveAlternatives state.selected, onSelectFile = state.onSelectAlternativeFile, onClose = state.onToggleChessboard } else viewCoat state ] ]
         ]
-
-renderPinGroup : (Place -> msg) -> (Maybe Place -> msg) -> Place -> Bool -> List Place -> Svg.Svg msg
-renderPinGroup onSelect onHover selected isTownLayer places =
-    Svg.g []
-        (List.map
-            (\p ->
-                let
-                    ( cx, cy ) =
-                        projectCoords p.lat p.lon
-
-                    isSelected =
-                        isSamePlace selected p
-
-                    ( visR, dotClass ) =
-                        if isSelected then
-                            ( "6.5", "town-dot active" )
-
-                        else if p.tier == Just "city" || p.isTown then
-                            ( "4.2", "town-dot" )
-
-                        else if p.tier == Just "town" then
-                            ( "3.0", "secondary-town-dot" )
-
-                        else
-                            ( "1.0", "village-dot" )
-                in
-                Svg.g []
-                    [ Svg.circle
-                        [ SA.cx (String.fromFloat cx)
-                        , SA.cy (String.fromFloat cy)
-                        , SA.r "5.5"
-                        , SA.fill "transparent"
-                        , SA.pointerEvents "all"
-                        , SA.class "pin-hit-target"
-                        , SE.onClick (onSelect p)
-                        , SE.onMouseOver (onHover (Just p))
-                        , SE.onMouseOut (onHover Nothing)
-                        ]
-                        []
-                    , Svg.circle
-                        [ SA.cx (String.fromFloat cx)
-                        , SA.cy (String.fromFloat cy)
-                        , SA.r visR
-                        , SA.pointerEvents "none"
-                        , SA.class dotClass
-                        ]
-                        []
-                    ]
-            )
-            places
-        )
-
 
 viewMap : ViewState msg -> List Place -> List Place -> Html msg
 viewMap state towns villages =
     let
-        svgLabel : String -> ( Float, Float ) -> Float -> String -> Svg.Svg msg
+        b = state.config.bounds
         svgLabel cls ( x, y ) dy txt =
-            let
-                isRightEdge =
-                    x > 820
-
-                offsetX =
-                    if isRightEdge then
-                        -12
-
-                    else
-                        12
-
-                anchor =
-                    if isRightEdge then
-                        "end"
-
-                    else
-                        "start"
-            in
-            Svg.text_
-                [ SA.x (String.fromFloat (x + offsetX))
-                , SA.y (String.fromFloat (y + dy))
-                , SA.textAnchor anchor
-                , SA.class cls
-                ]
-                [ Svg.text txt ]
-
-        perms : List (Svg.Svg msg)
+            let ( ox, anc ) = if x > b.vbW * 0.8 then ( -12, "end" ) else ( 12, "start" )
+            in Svg.text_ [ SA.x (String.fromFloat (x + ox)), SA.y (String.fromFloat (y + dy)), SA.textAnchor anc, SA.class cls ] [ Svg.text txt ]
         perms =
-            [ ( "Bratislava", 48.1486, 17.1077 )
-            , ( "Trnava", 48.3774, 17.5883 )
-            , ( "Trenčín", 48.8945, 18.0444 )
-            , ( "Štúrovo", 47.7949, 18.7175 )
-            , ( "Levice", 48.2156, 18.6071 )
-            , ( "Žilina", 49.2231, 18.7394 )
-            , ( "Zvolen", 48.5744, 19.1532 )
-            , ( "Banská Bystrica", 48.7395, 19.1535 )
-            , ( "Ružomberok", 49.0748, 19.3075 )
-            , ( "Lučenec", 48.3325, 19.6671 )
-            , ( "Poprad", 49.0614, 20.2979 )
-            , ( "Prešov", 48.9984, 21.2339 )
-            , ( "Bardejov", 49.2918, 21.2727 )
-            , ( "Košice", 48.7164, 21.2611 )
-            ]
-                |> List.filter (\( n, _, _ ) -> normalizeSlovak n /= normalizeSlovak state.selected.name)
-                |> List.map (\( n, lat, lon ) -> svgLabel "permanent-town-label" (projectCoords lat lon) 6 n)
-
-        hoverEl : List (Svg.Svg msg)
+            state.config.pins
+                |> List.filter (\p -> normalizeText p.name /= normalizeText state.selected.name)
+                |> List.map (\p -> svgLabel "permanent-town-label" (projectCoords b p.lat p.lon) 6 p.name)
         hoverEl =
             case state.hovered of
-                Just h ->
-                    if isSamePlace state.selected h then
-                        []
-
-                    else
-                        [ svgLabel "hover-town-label" (projectCoords h.lat h.lon) -10 h.name ]
-
-                Nothing ->
-                    []
-
-        selectedLabel : Svg.Svg msg
-        selectedLabel =
-            svgLabel "town-label" (projectCoords state.selected.lat state.selected.lon) 8 state.selected.name
+                Just h -> if isSamePlace state.selected h then [] else [ svgLabel "hover-town-label" (projectCoords b h.lat h.lon) -10 h.name ]
+                Nothing -> []
     in
     div [ class "panel map-panel" ]
         [ div [ class "map-wrapper" ]
-            [ img [ class "base-map", src "slovakia.svg", Attr.alt "Mapa Slovenska" ] []
-            , Svg.svg
-                [ SA.class "pin-overlay"
-                , SA.viewBox "0 0 1032.3127 532.83154"
-                , SA.preserveAspectRatio "xMidYMid meet"
-                ]
-                [ Svg.Lazy.lazy5 renderPinGroup state.onSelect state.onHover state.selected False villages
-                , Svg.Lazy.lazy5 renderPinGroup state.onSelect state.onHover state.selected True towns
-                , Svg.g [] (perms ++ hoverEl ++ [ selectedLabel ])
+            [ img [ class "base-map", src state.config.mapSvg, Attr.alt state.config.name ] []
+            , Svg.svg [ SA.class "pin-overlay", SA.viewBox state.config.viewBox, SA.preserveAspectRatio "xMidYMid meet" ]
+                [ Svg.Lazy.lazy6 renderPinGroup b state.onSelect state.onHover state.selected False villages
+                , Svg.Lazy.lazy6 renderPinGroup b state.onSelect state.onHover state.selected True towns
+                , Svg.g [] (perms ++ hoverEl ++ [ svgLabel "town-label" (projectCoords b state.selected.lat state.selected.lon) 8 state.selected.name ])
                 ]
             ]
         ]
@@ -183,130 +97,48 @@ viewTitleNav : ViewState msg -> Html msg
 viewTitleNav state =
     let
         wikiUrl =
-            Dict.get state.selected.name state.wikiCache
-                |> Maybe.andThen identity
-                |> Maybe.map .pageUrl
-                |> (\fetched ->
-                        if fetched /= Nothing then
-                            fetched
-
-                        else
-                            state.selected.wikiUrl
-                   )
+            Dict.get state.selected.name state.wikiCache |> Maybe.andThen identity |> Maybe.map .pageUrl |> Maybe.withDefault ""
+                |> (\u -> if u /= "" then Just u else state.selected.wikiUrl)
     in
     div [ class "title-nav-row" ]
-        [ button
-            [ type_ "button"
-            , class "nav-arrow-btn nav-arrow-prev"
-            , title "Predchádzajúce mesto / obec (←)"
-            , onClick (state.onStep -1)
-            ]
-            [ text "←" ]
+        [ button [ type_ "button", class "nav-arrow-btn nav-arrow-prev", title "Previous (←)", onClick (state.onStep -1) ] [ text "←" ]
         , div [ class "panel selected-title-panel" ]
             [ h2 [ class "town-title" ]
                 [ case wikiUrl of
-                    Just url ->
-                        a
-                            [ class "town-wiki-link"
-                            , href url
-                            , target "_blank"
-                            , Attr.rel "noopener noreferrer"
-                            , title ("Otvoriť " ++ state.selected.name ++ " na Wikipédii")
-                            ]
-                            [ text state.selected.name ]
-
-                    Nothing ->
-                        text state.selected.name
+                    Just url -> a [ class "town-wiki-link", href url, target "_blank", Attr.rel "noopener noreferrer" ] [ text state.selected.name ]
+                    Nothing -> text state.selected.name
                 ]
-            , p [ class "town-region" ] [ text (placeKind state.selected ++ " • " ++ state.selected.region) ]
+            , p [ class "town-region" ] [ text (placeKind state.config.labels state.selected ++ " • " ++ state.selected.region) ]
             ]
-        , button
-            [ type_ "button"
-            , class "nav-arrow-btn nav-arrow-next"
-            , title "Nasledujúce mesto / obec (→)"
-            , onClick (state.onStep 1)
-            ]
-            [ text "→" ]
+        , button [ type_ "button", class "nav-arrow-btn nav-arrow-next", title "Next (→)", onClick (state.onStep 1) ] [ text "→" ]
         ]
 
 viewErbFlagPanel : ViewState msg -> Html msg
 viewErbFlagPanel state =
-    let
-        introText =
-            Dict.get state.selected.name state.wikiCache
-                |> Maybe.andThen identity
-                |> Maybe.map (\info -> stripLeadingTownName info.intro state.selected.name)
-                |> Maybe.withDefault ""
-    in
-    div [ class "panel erb-flag-panel" ]
-        [ div [ class "erb-details-col" ] [ p [ class "town-wiki-intro" ] [ text introText ] ]
-        , div [ class "flag-display-col" ] [ div [ class "flag-frame" ] [ viewFlag state ] ]
-        ]
+    let introText = Dict.get state.selected.name state.wikiCache |> Maybe.andThen identity |> Maybe.map (\i -> stripLeadingTownName i.intro state.selected.name) |> Maybe.withDefault ""
+    in div [ class "panel erb-flag-panel" ] [ div [ class "erb-details-col" ] [ p [ class "town-wiki-intro" ] [ text introText ] ], div [ class "flag-display-col" ] [ div [ class "flag-frame" ] [ viewFlag state ] ] ]
 
 viewFlag : ViewState msg -> Html msg
 viewFlag state =
     case Dict.get state.selected.name state.flagCache of
-        Just (Loaded url) ->
-            img [ src url, Attr.alt ("Vlajka — " ++ state.selected.name), Attr.attribute "referrerpolicy" "no-referrer" ] []
-
-        Just (Failed _) ->
-            text ""
-
-        _ ->
-            div [ class "flag-loading", title "Hľadám vlajku..." ]
-                [ Svg.svg [ SA.class "hourglass-icon", SA.viewBox "0 0 24 24", SA.width "28", SA.height "28", SA.fill "none", SA.stroke "currentColor", SA.strokeWidth "1.8" ]
-                    [ Svg.path [ SA.d "M5 22h14M5 2h14M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" ] [] ]
-                ]
+        Just (Loaded url) -> img [ src url, Attr.alt state.selected.name, Attr.attribute "referrerpolicy" "no-referrer" ] []
+        Just (Failed _) -> text ""
+        _ -> div [ class "flag-loading" ] [ Svg.svg [ SA.class "hourglass-icon", SA.viewBox "0 0 24 24", SA.width "28", SA.height "28", SA.fill "none", SA.stroke "currentColor", SA.strokeWidth "1.8" ] [ Svg.path [ SA.d "M5 22h14M5 2h14M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" ] [] ] ]
 
 viewSearch : ViewState msg -> Html msg
 viewSearch state =
     div [ class "panel list-panel", Attr.classList [ ( "has-query", state.searchQuery /= "" ) ] ]
-        [ input [ type_ "text", class "search-box", placeholder "Hľadať ...", value state.searchQuery, onInput state.onSearch ] []
+        [ viewManualButton
+        , input [ type_ "text", class "search-box", placeholder state.config.labels.searchPlaceholder, value state.searchQuery, onInput state.onSearch ] []
         , ul [ class "town-list" ]
-            (List.take 80 state.filtered
-                |> List.map
-                    (\i ->
-                        li [ Attr.classList [ ( "active", isSamePlace state.selected i ) ], onClick (state.onSelect i) ]
-                            [ span [] [ text i.name ]
-                            , small [] [ text (placeKind i ++ " • " ++ i.region) ]
-                            ]
-                    )
-            )
+            (List.take 80 state.filtered |> List.map (\i -> li [ Attr.classList [ ( "active", isSamePlace state.selected i ) ], preventDefaultOn "mousedown" (D.succeed ( state.onSelect i, True )) ] [ span [] [ text i.name ], small [] [ text (placeKind state.config.labels i ++ " • " ++ i.region) ] ]))
         ]
 
 viewCoat : ViewState msg -> Html msg
 viewCoat state =
     case Dict.get state.selected.name state.erbCache of
         Just (Loaded url) ->
-            let
-                imgAttrs =
-                    if state.nativeCoatSize then
-                        [ src url
-                        , Attr.alt ("Erb: " ++ state.selected.name)
-                        , Attr.attribute "referrerpolicy" "no-referrer"
-                        , onDoubleClick state.onToggleNativeCoat
-                        , Attr.title "Dvojklik: prispôsobiť veľkosť"
-                        , Attr.style "width" "auto"
-                        , Attr.style "height" "auto"
-                        , Attr.style "max-width" "none"
-                        , Attr.style "max-height" "none"
-                        , Attr.style "image-rendering" "pixelated"
-                        , Attr.style "cursor" "zoom-out"
-                        ]
-
-                    else
-                        [ src url
-                        , class "erb-img-scaled"
-                        , Attr.alt ("Erb: " ++ state.selected.name)
-                        , Attr.attribute "referrerpolicy" "no-referrer"
-                        , onDoubleClick state.onToggleNativeCoat
-                        , Attr.title "Dvojklik: pôvodné 1:1 rozlíšenie"
-                        , Attr.style "cursor" "zoom-in"
-                        ]
-            in
-            img imgAttrs []
-
-        Just (Failed _) ->
-            text ""
-        _ ->
-            span [ class "status-msg" ] [ text "Načítavam erb..." ]
+            if state.nativeCoatSize then img [ src url, Attr.alt state.selected.name, Attr.attribute "referrerpolicy" "no-referrer", Attr.style "width" "auto", Attr.style "height" "auto", Attr.style "max-width" "none", Attr.style "max-height" "none", Attr.style "image-rendering" "pixelated", Attr.style "cursor" "zoom-out" ] []
+            else img [ src url, class "erb-img-scaled", Attr.alt state.selected.name, Attr.attribute "referrerpolicy" "no-referrer", Attr.style "cursor" "zoom-in" ] []
+        Just (Failed _) -> text ""
+        _ -> span [ class "status-msg" ] [ text state.config.labels.loadingCoat ]

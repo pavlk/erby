@@ -1,0 +1,45 @@
+{
+  "iso2": "rw",
+  "name": "Rwanda",
+  "enName": "Rwanda",
+  "continent": "africa",
+  "lat": -2,
+  "lon": 30,
+  "wikiLang": "sw",
+  "defaultCity": "Kigali",
+  "maxPlaces": 2500,
+  "mapSvg": "data/rw/map.svg",
+  "viewBox": "0 0 601 533",
+  "bounds": {
+    "minLon": 28.7838,
+    "spanLon": 2.216,
+    "maxLat": -0.9638,
+    "spanLat": 1.9653
+  },
+  "countryQid": "Q1037",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Kigali",
+      "lat": -1.9525,
+      "lon": 30.115
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "sw",
+    "en"
+  ]
+}

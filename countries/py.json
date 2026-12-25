@@ -1,0 +1,45 @@
+{
+  "iso2": "py",
+  "name": "Paraguay",
+  "enName": "Paraguay",
+  "continent": "south-america",
+  "lat": -23.5,
+  "lon": -58,
+  "wikiLang": "es",
+  "defaultCity": "Asunción",
+  "maxPlaces": 2500,
+  "mapSvg": "data/py/map.svg",
+  "viewBox": "0 0 492 533",
+  "bounds": {
+    "minLon": -63.0525,
+    "spanLon": 9.2124,
+    "maxLat": -18.8717,
+    "spanLat": 9.1505
+  },
+  "countryQid": "Q733",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Asunción",
+      "lat": -25.28,
+      "lon": -57.634444444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ]
+}

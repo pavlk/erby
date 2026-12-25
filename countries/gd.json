@@ -1,0 +1,44 @@
+{
+  "iso2": "gd",
+  "name": "Grenada",
+  "enName": "Grenada",
+  "continent": "north-america",
+  "lat": 12.1,
+  "lon": -61.7,
+  "wikiLang": "en",
+  "defaultCity": "St. George's",
+  "maxPlaces": 2500,
+  "mapSvg": "data/gd/map.svg",
+  "viewBox": "0 0 499 533",
+  "bounds": {
+    "minLon": -62.0472,
+    "spanLon": 0.8775,
+    "maxLat": 12.6514,
+    "spanLat": 0.9171
+  },
+  "countryQid": "Q769",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "St. George's",
+      "lat": 12.0525,
+      "lon": -61.753055555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

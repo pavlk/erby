@@ -1,0 +1,45 @@
+{
+  "iso2": "li",
+  "name": "Liechtenstein",
+  "enName": "Liechtenstein",
+  "continent": "europe",
+  "lat": 47.145,
+  "lon": 9.553889,
+  "wikiLang": "de",
+  "defaultCity": "Vaduz",
+  "maxPlaces": 2500,
+  "mapSvg": "data/li/map.svg",
+  "viewBox": "0 0 283 533",
+  "bounds": {
+    "minLon": 9.4636,
+    "spanLon": 0.178,
+    "maxLat": 47.2809,
+    "spanLat": 0.228
+  },
+  "countryQid": "Q347",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Vaduz",
+      "lat": 47.140555555,
+      "lon": 9.522222222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "de",
+    "en"
+  ]
+}

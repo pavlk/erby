@@ -1,0 +1,45 @@
+{
+  "iso2": "sy",
+  "name": "Syria",
+  "enName": "Syria",
+  "continent": "asia",
+  "lat": 35.216667,
+  "lon": 38.583333,
+  "wikiLang": "ar",
+  "defaultCity": "Damascus",
+  "maxPlaces": 2500,
+  "mapSvg": "data/sy/map.svg",
+  "viewBox": "0 0 603 533",
+  "bounds": {
+    "minLon": 35.1266,
+    "spanLon": 7.5869,
+    "maxLat": 37.5689,
+    "spanLat": 5.5074
+  },
+  "countryQid": "Q858",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Damascus",
+      "lat": 33.513,
+      "lon": 36.292
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "iso2": "jp",
+  "name": "Japan",
+  "enName": "Japan",
+  "continent": "asia",
+  "lat": 35,
+  "lon": 136,
+  "wikiLang": "ja",
+  "defaultCity": "Tokyo",
+  "maxPlaces": 2500,
+  "mapSvg": "data/jp/map.svg",
+  "viewBox": "0 0 407 533",
+  "bounds": {
+    "minLon": 121.5541,
+    "spanLon": 25.522,
+    "maxLat": 46.986,
+    "spanLat": 28.0463
+  },
+  "countryQid": "Q17",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Tokyo",
+      "lat": 35.689444444,
+      "lon": 139.691666666
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ja",
+    "en"
+  ],
+  "iso3": "JPN"
+}

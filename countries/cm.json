@@ -1,0 +1,45 @@
+{
+  "iso2": "cm",
+  "name": "Cameroon",
+  "enName": "Cameroon",
+  "continent": "africa",
+  "lat": 5.133333333,
+  "lon": 12.65,
+  "wikiLang": "fr",
+  "defaultCity": "Yaoundé",
+  "maxPlaces": 2500,
+  "mapSvg": "data/cm/map.svg",
+  "viewBox": "0 0 361 533",
+  "bounds": {
+    "minLon": 7.9918,
+    "spanLon": 8.5897,
+    "maxLat": 13.6546,
+    "spanLat": 12.5668
+  },
+  "countryQid": "Q1009",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Yaoundé",
+      "lat": 3.857777777,
+      "lon": 11.518055555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "iso2": "ph",
+  "name": "Philippines",
+  "enName": "Philippines",
+  "continent": "asia",
+  "lat": 12,
+  "lon": 123,
+  "wikiLang": "en",
+  "defaultCity": "Manila",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ph/map.svg",
+  "viewBox": "0 0 389 533",
+  "bounds": {
+    "minLon": 113.4662,
+    "spanLon": 13.9507,
+    "maxLat": 22.1542,
+    "spanLat": 18.6171
+  },
+  "countryQid": "Q928",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Manila",
+      "lat": 14.595833333,
+      "lon": 120.977222222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

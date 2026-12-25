@@ -1,0 +1,45 @@
+{
+  "iso2": "mr",
+  "name": "Mauritania",
+  "enName": "Mauritania",
+  "continent": "africa",
+  "lat": 21,
+  "lon": -11,
+  "wikiLang": "ar",
+  "defaultCity": "Nouakchott",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mr/map.svg",
+  "viewBox": "0 0 490 533",
+  "bounds": {
+    "minLon": -17.8583,
+    "spanLon": 13.6452,
+    "maxLat": 27.9437,
+    "spanLat": 13.8524
+  },
+  "countryQid": "Q1025",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Nouakchott",
+      "lat": 18.08581,
+      "lon": -15.9785
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

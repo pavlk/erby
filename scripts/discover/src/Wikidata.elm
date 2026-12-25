@@ -42,7 +42,9 @@ stripLit : String -> String
 stripLit s =
     let
         t = String.trim s
-        noLang = if String.endsWith "@sk" t then String.dropRight 3 t else t
+        noLang = case String.split "@" t of
+            lbl :: _ :: [] -> lbl
+            _ -> t
     in
     if String.startsWith "\"" noLang && String.endsWith "\"" noLang then String.slice 1 -1 noLang else noLang
 
@@ -52,7 +54,7 @@ cleanRegion raw =
         d = stripLit raw
         stripped = if String.startsWith "Okres " d || String.startsWith "okres " d then String.dropLeft 6 d else d
     in
-    if String.isEmpty stripped then "Slovensko" else "Okres " ++ stripped
+    if String.isEmpty stripped then "" else stripped
 
 parsePoint : String -> Maybe ( Float, Float )
 parsePoint raw =

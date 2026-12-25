@@ -1,202 +1,222 @@
-module DiscoveryRules exposing (CandidatePlan, Target, coatPlan, extractCoatFromWikiHtml, extractFlagFromWikiHtml, flagPlan, isCoatFilename, isFlagFilename)
-
-import Types
-import Url
-
+module DiscoveryRules exposing
+    ( CandidatePlan, RegistryLookup, Target
+    , coatPlan, flagPlan, isCoatFilename, isFlagFilename
+    )
 
 type alias Target =
     { name : String, region : String, file : String, flagFile : String, site : Maybe String }
 
+type alias RegistryLookup =
+    { id : String, entryUrl : String, resultsUrl : String, query : String }
 
 type alias CandidatePlan =
-    { commonsFiles : List String, wikiTitles : List String, directUrls : List String }
-
+    { commonsFiles : List String
+    , localWikiFiles : List String
+    , wikiTitles : List String
+    , wikiSite : Maybe String
+    , directUrls : List String
+    , registryLookups : List RegistryLookup
+    }
 
 coatPlan : Target -> CandidatePlan
 coatPlan t =
     let
-        cap =
-            capitalize (Types.normalizeSlovak t.name)
-
-        commons =
-            cleanFile t.file
-                ++ [ "Coat of Arms of " ++ t.name ++ ".svg", "Coat of arms of " ++ t.name ++ ".svg"
-                   , "Coat of Arms of " ++ t.name ++ ".png", "Coat of arms of " ++ t.name ++ ".png"
-                   , "Coat of arms of " ++ t.name ++ ", Slovakia.svg"
-                   , "Coa Slovakia Town " ++ cap ++ ".svg", "Coa Slovakia Village " ++ cap ++ ".svg"
-                   , "SVK " ++ t.name ++ " COA.svg", "SVK " ++ t.name ++ " COA.png"
-                   , "Erb " ++ t.name ++ ".svg", "Erb " ++ t.name ++ ".png", t.name ++ " erb.svg", t.name ++ " erb.png"
-                   ]
+        names = dedupe [ t.name, stripAccents t.name ]
+        regions = if String.trim t.region == "" then [] else dedupe [ t.region, stripAccents t.region ]
+        countries = inferCountries t.region t.site
+        scoped =
+            List.concatMap
+                (\n -> List.concatMap (\r -> (n ++ ", " ++ r) :: List.map (\c -> n ++ ", " ++ r ++ ", " ++ c) countries) regions)
+                names
+        allNames = dedupe (names ++ scoped)
+        prefixes =
+            [ "Coat of Arms of ", "Coat of arms of ", "Coat of arms of the City of "
+            , "Seal of ", "Seal of the City of ", "Seal of the Town of "
+            , "Emblem of ", "Logo of ", "Escudo de ", "Escudo de Armas de ", "Escudo de armas de "
+            , "Blason de ", "Armoiries de ", "Stemma di ", "Brasão de ", "Wappen ", "Herb ", "Znak ", "Erb ", "Grb "
+            ]
+        suffixes =
+            [ " seal", " Seal", " city seal", " logo", " Logo", " city logo", " City Logo"
+            , " coat of arms", " Coat of Arms", " Belediyesinin logosu", " Belediyesi logosu", " Belediyesi logo"
+            ]
+        generated =
+            List.concatMap
+                (\n ->
+                    List.concatMap
+                        (\ext ->
+                            List.map (\p -> p ++ n ++ ext) prefixes
+                                ++ List.map (\s -> n ++ s ++ ext) suffixes
+                                ++ [ "City of " ++ n ++ " seal" ++ ext, "City of " ++ n ++ " logo" ++ ext, "AUT_" ++ String.replace " " "_" n ++ "_COA" ++ ext, "Wappen_at_" ++ String.toLower (String.replace " " "_" n) ++ ext ]
+                        )
+                        [ ".svg", ".png", ".jpg" ]
+                )
+                allNames
+        bare = List.concatMap (\n -> [ n ++ ".svg", n ++ ".png" ]) names
+        files = dedupe (cleanFile t.file ++ generated ++ bare)
     in
-    { commonsFiles = dedupe commons, wikiTitles = wikiTitleCandidates t, directUrls = homepageUrls "coa" t.site }
-
+    { commonsFiles = files
+    , localWikiFiles = files
+    , wikiTitles = dedupe (t.name :: scoped)
+    , wikiSite = t.site
+    , directUrls = []
+    , registryLookups = skLookups t
+    }
 
 flagPlan : Target -> CandidatePlan
 flagPlan t =
     let
-        slug =
-            Types.normalizeSlovak t.name |> String.replace " " "-"
-
-        commons =
-            cleanFile t.flagFile
-                ++ [ "Flag of " ++ t.name ++ ".svg", "Flag of " ++ t.name ++ ".png", t.name ++ "-" ++ slug ++ "-flag.svg", "Vlajka " ++ t.name ++ ".svg", "Vlajka " ++ t.name ++ ".png" ]
+        names = dedupe [ t.name, stripAccents t.name ]
+        regions = if String.trim t.region == "" then [] else dedupe [ t.region, stripAccents t.region ]
+        scoped = List.concatMap (\n -> List.map (\r -> n ++ ", " ++ r) regions) names
+        allNames = dedupe (names ++ scoped)
+        generated =
+            List.concatMap
+                (\n ->
+                    [ "Flag of " ++ n ++ ".svg", "Flag of " ++ n ++ ".png"
+                    , "Bandera de " ++ n ++ ".svg", "Bandera de " ++ n ++ ".png"
+                    , "Drapeau de " ++ n ++ ".svg", "Vlajka " ++ n ++ ".svg"
+                    ]
+                )
+                allNames
+        files = dedupe (cleanFile t.flagFile ++ generated)
     in
-    { commonsFiles = dedupe commons, wikiTitles = wikiTitleCandidates t, directUrls = homepageUrls "flag" t.site }
+    { commonsFiles = files
+    , localWikiFiles = files
+    , wikiTitles = dedupe (t.name :: scoped)
+    , wikiSite = t.site
+    , directUrls = []
+    , registryLookups = skLookups t
+    }
 
-
-wikiTitleCandidates : Target -> List String
-wikiTitleCandidates t =
+skLookups : Target -> List RegistryLookup
+skLookups t =
     let
-        v =
-            if String.startsWith "Okres " t.region then
-                [ t.name ++ " (" ++ String.toLower t.region ++ ")" ]
-
-            else
-                []
+        r = String.toLower (stripAccents t.region)
+        s = String.toLower (Maybe.withDefault "" t.site)
     in
-    dedupe (v ++ [ t.name ])
-
-
-homepageUrls : String -> Maybe String -> List String
-homepageUrls kind maybeSite =
-    case maybeSite |> Maybe.map extractOrigin |> Maybe.andThen (\o -> if o == "" then Nothing else Just o) of
-        Nothing ->
-            []
-
-        Just origin ->
-            let
-                host =
-                    origin |> String.replace "https://" "" |> String.replace "http://" ""
-
-                bare =
-                    if String.startsWith "www." host then String.dropLeft 4 host else host
-
-                slug =
-                    String.split "." bare |> List.head |> Maybe.withDefault bare
-
-                lego =
-                    List.map (\h -> origin ++ "/skins/" ++ h ++ "_lego2/images/") [ host, bare, slug ]
-            in
-            if kind == "coa" then
-                List.concatMap (\p -> [ p ++ "crest.svg", p ++ "crest.png" ]) lego
-                    ++ [ origin ++ "/skins/" ++ slug ++ "_lego/images/crest.png", origin ++ "/images/erb.svg", origin ++ "/images/erb.png", origin ++ "/images/crest.svg", origin ++ "/images/crest.png" ]
-
-            else
-                [ origin ++ "/skins/" ++ host ++ "_lego2/images/flag.svg", origin ++ "/skins/" ++ host ++ "_lego2/images/flag.png", origin ++ "/images/vlajka.svg", origin ++ "/images/vlajka.png" ]
-
-
-
--- HTML LOCATION-BASED DISCOVERY
-
-
-extractCoatFromWikiHtml : String -> Maybe String
-extractCoatFromWikiHtml =
-    extractFileBeforeLabel [ "Znak", "Erb" ]
-
-
-extractFlagFromWikiHtml : String -> Maybe String
-extractFlagFromWikiHtml =
-    extractFileBeforeLabel [ "Vlajka" ]
-
-
-extractFileBeforeLabel : List String -> String -> Maybe String
-extractFileBeforeLabel labels html =
-    html
-        |> String.split "<td"
-        |> List.filterMap
-            (\raw ->
-                let
-                    cell =
-                        String.split "</td>" raw |> List.head |> Maybe.withDefault ""
-
-                    norm =
-                        cell |> String.replace "\n" " " |> String.replace "\t" " "
-                in
-                if List.any (\l -> List.any (\p -> String.contains p norm) [ ">" ++ l ++ "<", "> " ++ l ++ " <", ">" ++ l ++ " <", "> " ++ l ++ "<" ]) labels then
-                    extractLastWikiFile cell
-
-                else
-                    Nothing
-            )
-        |> List.head
-
-
-extractLastWikiFile : String -> Maybe String
-extractLastWikiFile cell =
-    let
-        clean s =
-            let
-                t =
-                    (Url.percentDecode s |> Maybe.withDefault s) |> String.replace "_" " " |> String.trim
-            in
-            if t == "" || isIgnoredWikiAsset (String.toLower t) then Nothing else Just t
-
-        fromMarker m =
-            case List.reverse (String.split m cell) of
-                after :: _ :: _ ->
-                    after |> String.split "\"" |> List.head |> Maybe.andThen (String.split "&" >> List.head) |> Maybe.andThen clean
-
-                _ ->
-                    Nothing
-
-        fromThumb =
-            case String.split "/thumb/" cell of
-                _ :: after :: _ ->
-                    case String.split "/" after of
-                        _ :: _ :: name :: _ ->
-                            clean name
-
-                        _ ->
-                            Nothing
-
-                _ ->
-                    Nothing
-    in
-    ([ "Súbor:", "S%C3%BAbor:", "File:" ] |> List.filterMap fromMarker |> List.head)
-        |> (\res -> if res == Nothing then fromThumb else res)
-
-
-
--- FILENAME FALLBACK & HELPERS
-
+    if String.contains "slovak" r || String.contains "slovensk" r || r == "sk" || String.endsWith "kraj" r || String.startsWith "sk." s then
+        [ { id = "sk-heraldreg", entryUrl = "https://minv.sk", resultsUrl = "https://minv.sk", query = t.name } ]
+    else
+        []
 
 isCoatFilename : String -> Bool
 isCoatFilename f =
     let l = String.toLower f in
-    not (isIgnoredWikiAsset l) && List.any (\k -> String.contains k l) [ "coat_of_arms", "coat of arms", "coa", "erb", "znak", "crest" ]
-
+    not (isIgnored l) && List.any (\k -> String.contains k l)
+        [ "coat_of_arms", "coat of arms", "coa", "seal", "emblem", "escudo", "blason", "armoiries"
+        , "stemma", "brasao", "brasão", "erb", "znak", "wappen", "herb", "grb", "cimer", "arma", "logo", "amblem"
+        ]
 
 isFlagFilename : String -> Bool
 isFlagFilename f =
     let l = String.toLower f in
-    not (isIgnoredWikiAsset l) && (String.contains "flag" l || String.contains "vlajka" l)
+    not (isIgnored l) && List.any (\k -> String.contains k l)
+        [ "flag", "vlajka", "flagge", "flaga", "bandera", "drapeau", "bandiera", "bandeira", "bayrak", "zastava" ]
 
+isIgnored : String -> Bool
+isIgnored l =
+    List.any (\k -> String.contains k l)
+        [ "relief_map", "location_map", "red_pog", "commons-logo", "wiki", "disambig"
+        , "gnome-globe", "ambox", "oojs_ui", "pictogram", "increase", "decrease", "steady", "question_book"
+        ]
 
-isIgnoredWikiAsset : String -> Bool
-isIgnoredWikiAsset l =
-    List.any (\k -> String.contains k l) [ "flag_of_slovakia", "relief_map", "red_pog", "commons-logo", "disambig", "gnome-globe" ]
+inferCountries : String -> Maybe String -> List String
+inferCountries region site =
+    let
+        r = String.toLower (stripAccents region)
+        s = String.toLower (Maybe.withDefault "" site)
+    in
+    if List.member r [ "nuevo leon", "guanajuato", "sinaloa", "jalisco", "mexico", "estado de mexico", "puebla", "veracruz", "yucatan", "chihuahua", "sonora", "baja california" ] || String.startsWith "es." s then
+        [ "México", "Mexico" ]
+    else if List.member r [ "ontario", "quebec", "british columbia", "alberta", "manitoba", "saskatchewan", "nova scotia", "new brunswick" ] then
+        [ "Canada" ]
+    else if String.startsWith "tr." s then
+        [ "Turkey", "Türkiye" ]
+    else
+        []
 
+stripAccents : String -> String
+stripAccents =
+    String.map
+        (\c ->
+            case c of
+                'á' -> 'a'
+                'à' -> 'a'
+                'ä' -> 'a'
+                'â' -> 'a'
+                'Á' -> 'A'
+                'À' -> 'A'
+                'Ä' -> 'A'
+                'é' -> 'e'
+                'è' -> 'e'
+                'ë' -> 'e'
+                'ê' -> 'e'
+                'É' -> 'E'
+                'È' -> 'E'
+                'Ë' -> 'E'
+                'í' -> 'i'
+                'ì' -> 'i'
+                'ï' -> 'i'
+                'î' -> 'i'
+                'Í' -> 'I'
+                'Ì' -> 'I'
+                'Ï' -> 'I'
+                'ı' -> 'i'
+                'İ' -> 'I'
+                'ó' -> 'o'
+                'ò' -> 'o'
+                'ö' -> 'o'
+                'ô' -> 'o'
+                'Ó' -> 'O'
+                'Ò' -> 'O'
+                'Ö' -> 'O'
+                'ú' -> 'u'
+                'ù' -> 'u'
+                'ü' -> 'u'
+                'û' -> 'u'
+                'Ú' -> 'U'
+                'Ù' -> 'U'
+                'Ü' -> 'U'
+                'ñ' -> 'n'
+                'Ñ' -> 'N'
+                'ç' -> 'c'
+                'Ç' -> 'C'
+                'ğ' -> 'g'
+                'Ğ' -> 'G'
+                'ş' -> 's'
+                'Ş' -> 'S'
+                'č' -> 'c'
+                'Č' -> 'C'
+                'ď' -> 'd'
+                'Ď' -> 'D'
+                'ĺ' -> 'l'
+                'Ĺ' -> 'L'
+                'ľ' -> 'l'
+                'Ľ' -> 'L'
+                'ň' -> 'n'
+                'Ň' -> 'N'
+                'ŕ' -> 'r'
+                'Ŕ' -> 'R'
+                'š' -> 's'
+                'Š' -> 'S'
+                'ť' -> 't'
+                'Ť' -> 'T'
+                'ý' -> 'y'
+                'Ý' -> 'Y'
+                'ž' -> 'z'
+                'Ž' -> 'Z'
+                _ -> c
+        )
 
 cleanFile : String -> List String
 cleanFile f =
+    let
+        strip p s = if String.startsWith p s then String.dropLeft (String.length p) s else s
+    in
     case String.trim f of
         "" -> []
-        t -> [ if String.startsWith "File:" t then String.dropLeft 5 t else t ]
-
-
-extractOrigin : String -> String
-extractOrigin url =
-    case String.split "/" url of
-        p :: "" :: h :: _ -> if p == "http:" || p == "https:" then p ++ "//" ++ h else ""
-        _ -> ""
-
-
-capitalize : String -> String
-capitalize s =
-    String.uncons s |> Maybe.map (\( c, r ) -> String.cons (Char.toUpper c) r) |> Maybe.withDefault s
-
+        t -> [ t |> strip "File:" |> strip "Archivo:" |> strip "Dosya:" |> strip "Fichier:" |> strip "Datei:" |> strip "Plik:" |> strip "Súbor:" |> strip "Файл:" ]
 
 dedupe : List String -> List String
 dedupe =
     List.foldl (\x acc -> if List.member x acc then acc else acc ++ [ x ]) []
-

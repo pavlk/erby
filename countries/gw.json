@@ -1,0 +1,45 @@
+{
+  "iso2": "gw",
+  "name": "Guinea-Bissau",
+  "enName": "Guinea-Bissau",
+  "continent": "africa",
+  "lat": 12,
+  "lon": -15,
+  "wikiLang": "pt",
+  "defaultCity": "Bissau",
+  "maxPlaces": 2500,
+  "mapSvg": "data/gw/map.svg",
+  "viewBox": "0 0 843 533",
+  "bounds": {
+    "minLon": -17.0605,
+    "spanLon": 3.587,
+    "maxLat": 12.787,
+    "spanLat": 2.2213
+  },
+  "countryQid": "Q1007",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Bissau",
+      "lat": 11.86,
+      "lon": -15.583333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "pt",
+    "en"
+  ]
+}

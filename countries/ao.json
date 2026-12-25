@@ -1,0 +1,45 @@
+{
+  "iso2": "ao",
+  "name": "Angola",
+  "enName": "Angola",
+  "continent": "africa",
+  "lat": -12.35,
+  "lon": 17.35,
+  "wikiLang": "pt",
+  "defaultCity": "Luanda",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ao/map.svg",
+  "viewBox": "0 0 482 533",
+  "bounds": {
+    "minLon": 10.8296,
+    "spanLon": 13.8893,
+    "maxLat": -3.6611,
+    "spanLat": 15.0629
+  },
+  "countryQid": "Q916",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Luanda",
+      "lat": -8.815,
+      "lon": 13.23
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "pt",
+    "en"
+  ]
+}

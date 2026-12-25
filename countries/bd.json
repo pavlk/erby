@@ -1,0 +1,45 @@
+{
+  "iso2": "bd",
+  "name": "Bangladesh",
+  "enName": "Bangladesh",
+  "continent": "asia",
+  "lat": 24.016666666,
+  "lon": 89.866666666,
+  "wikiLang": "bn",
+  "defaultCity": "Dhaka",
+  "maxPlaces": 2500,
+  "mapSvg": "data/bd/map.svg",
+  "viewBox": "0 0 365 533",
+  "bounds": {
+    "minLon": 87.7743,
+    "spanLon": 5.1392,
+    "maxLat": 26.9486,
+    "spanLat": 6.882
+  },
+  "countryQid": "Q902",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Dhaka",
+      "lat": 23.728888888,
+      "lon": 90.394444444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "bn",
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "kp",
+  "name": "North Korea",
+  "enName": "North Korea",
+  "continent": "asia",
+  "lat": 40,
+  "lon": 127,
+  "wikiLang": "ko-kp",
+  "defaultCity": "Pyongyang",
+  "maxPlaces": 2500,
+  "mapSvg": "data/kp/map.svg",
+  "viewBox": "0 0 507 533",
+  "bounds": {
+    "minLon": 123.7874,
+    "spanLon": 7.4368,
+    "maxLat": 43.276,
+    "spanLat": 5.9608
+  },
+  "countryQid": "Q423",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Pyongyang",
+      "lat": 39.016666666,
+      "lon": 125.7475
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ko-kp",
+    "en"
+  ]
+}

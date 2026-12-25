@@ -1,0 +1,45 @@
+{
+  "iso2": "np",
+  "name": "Nepal",
+  "enName": "Nepal",
+  "continent": "asia",
+  "lat": 28,
+  "lon": 84,
+  "wikiLang": "ne",
+  "defaultCity": "Kathmandu",
+  "maxPlaces": 2500,
+  "mapSvg": "data/np/map.svg",
+  "viewBox": "0 0 931 533",
+  "bounds": {
+    "minLon": 79.6502,
+    "spanLon": 8.9524,
+    "maxLat": 30.6498,
+    "spanLat": 4.5069
+  },
+  "countryQid": "Q837",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Kathmandu",
+      "lat": 27.71,
+      "lon": 85.32
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ne",
+    "en"
+  ]
+}

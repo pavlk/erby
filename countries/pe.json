@@ -1,0 +1,45 @@
+{
+  "iso2": "pe",
+  "name": "Peru",
+  "enName": "Peru",
+  "continent": "south-america",
+  "lat": -9.4,
+  "lon": -76,
+  "wikiLang": "qu",
+  "defaultCity": "Lima",
+  "maxPlaces": 2500,
+  "mapSvg": "data/pe/map.svg",
+  "viewBox": "0 0 416 533",
+  "bounds": {
+    "minLon": -85.4348,
+    "spanLon": 17.582,
+    "maxLat": 0.9687,
+    "spanLat": 22.1751
+  },
+  "countryQid": "Q419",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Lima",
+      "lat": -12.06,
+      "lon": -77.0375
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "qu",
+    "en"
+  ]
+}

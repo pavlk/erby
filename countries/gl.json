@@ -1,0 +1,45 @@
+{
+  "iso2": "gl",
+  "name": "Greenland",
+  "enName": "Greenland",
+  "continent": "north-america",
+  "lat": 72,
+  "lon": -40,
+  "wikiLang": "kl",
+  "defaultCity": "Nuuk",
+  "maxPlaces": 2500,
+  "mapSvg": "data/gl/map.svg",
+  "viewBox": "0 0 440 533",
+  "bounds": {
+    "minLon": -77.3298,
+    "spanLon": 70.5058,
+    "maxLat": 85.0926,
+    "spanLat": 26.7921
+  },
+  "countryQid": "Q223",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Nuuk",
+      "lat": 64.175,
+      "lon": -51.733333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "kl",
+    "en"
+  ]
+}

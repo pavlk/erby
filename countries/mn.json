@@ -1,0 +1,45 @@
+{
+  "iso2": "mn",
+  "name": "Mongolia",
+  "enName": "Mongolia",
+  "continent": "asia",
+  "lat": 46,
+  "lon": 105,
+  "wikiLang": "mn",
+  "defaultCity": "Ulaanbaatar",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mn/map.svg",
+  "viewBox": "0 0 1110 533",
+  "bounds": {
+    "minLon": 86.1249,
+    "spanLon": 35.4141,
+    "maxLat": 52.6758,
+    "spanLat": 11.6242
+  },
+  "countryQid": "Q711",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Ulaanbaatar",
+      "lat": 47.921357,
+      "lon": 106.905515
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "mn",
+    "en"
+  ]
+}

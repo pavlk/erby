@@ -1,0 +1,45 @@
+{
+  "iso2": "co",
+  "name": "Colombia",
+  "enName": "Colombia",
+  "continent": "south-america",
+  "lat": 4,
+  "lon": -73.25,
+  "wikiLang": "es",
+  "defaultCity": "Bogotá",
+  "maxPlaces": 2500,
+  "mapSvg": "data/co/map.svg",
+  "viewBox": "0 0 399 533",
+  "bounds": {
+    "minLon": -82.888,
+    "spanLon": 16.8005,
+    "maxLat": 17.063,
+    "spanLat": 22.2962
+  },
+  "countryQid": "Q739",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Bogotá",
+      "lat": 4.60971,
+      "lon": -74.08175
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ]
+}

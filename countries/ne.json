@@ -1,0 +1,45 @@
+{
+  "iso2": "ne",
+  "name": "Niger",
+  "enName": "Niger",
+  "continent": "africa",
+  "lat": 17,
+  "lon": 10,
+  "wikiLang": "ha",
+  "defaultCity": "Niamey",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ne/map.svg",
+  "viewBox": "0 0 680 533",
+  "bounds": {
+    "minLon": -0.6224,
+    "spanLon": 17.4105,
+    "maxLat": 24.1083,
+    "spanLat": 13.0059
+  },
+  "countryQid": "Q1032",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Niamey",
+      "lat": 13.515,
+      "lon": 2.1175
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ha",
+    "en"
+  ]
+}

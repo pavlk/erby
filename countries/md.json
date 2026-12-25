@@ -1,0 +1,45 @@
+{
+  "iso2": "md",
+  "name": "Moldova",
+  "enName": "Moldova",
+  "continent": "europe",
+  "lat": 47.25,
+  "lon": 28.516667,
+  "wikiLang": "ro",
+  "defaultCity": "Chișinău",
+  "maxPlaces": 2500,
+  "mapSvg": "data/md/map.svg",
+  "viewBox": "0 0 427 533",
+  "bounds": {
+    "minLon": 26.439,
+    "spanLon": 3.902,
+    "maxLat": 48.6423,
+    "spanLat": 3.3193
+  },
+  "countryQid": "Q217",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Chișinău",
+      "lat": 47.022777777,
+      "lon": 28.835277777
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ro",
+    "en"
+  ]
+}

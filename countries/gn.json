@@ -1,0 +1,45 @@
+{
+  "iso2": "gn",
+  "name": "Guinea",
+  "enName": "Guinea",
+  "continent": "africa",
+  "lat": 10,
+  "lon": -11,
+  "wikiLang": "fr",
+  "defaultCity": "Conakry",
+  "maxPlaces": 2500,
+  "mapSvg": "data/gn/map.svg",
+  "viewBox": "0 0 758 533",
+  "bounds": {
+    "minLon": -15.958,
+    "spanLon": 8.7162,
+    "maxLat": 12.9499,
+    "spanLat": 6.0335
+  },
+  "countryQid": "Q1006",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Conakry",
+      "lat": 9.509166666,
+      "lon": -13.712222222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ]
+}

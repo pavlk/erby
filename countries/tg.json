@@ -1,0 +1,45 @@
+{
+  "iso2": "tg",
+  "name": "Togo",
+  "enName": "Togo",
+  "continent": "africa",
+  "lat": 8.25,
+  "lon": 1.183333,
+  "wikiLang": "fr",
+  "defaultCity": "Lomé",
+  "maxPlaces": 2500,
+  "mapSvg": "data/tg/map.svg",
+  "viewBox": "0 0 197 533",
+  "bounds": {
+    "minLon": -0.2335,
+    "spanLon": 2.1395,
+    "maxLat": 11.4002,
+    "spanLat": 5.7343
+  },
+  "countryQid": "Q945",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Lomé",
+      "lat": 6.13,
+      "lon": 1.215833333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ]
+}

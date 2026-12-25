@@ -1,0 +1,45 @@
+{
+  "iso2": "ge",
+  "name": "Georgia",
+  "enName": "Georgia",
+  "continent": "europe",
+  "lat": 42,
+  "lon": 44,
+  "wikiLang": "ka",
+  "defaultCity": "Tbilisi",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ge/map.svg",
+  "viewBox": "0 0 1067 533",
+  "bounds": {
+    "minLon": 39.5419,
+    "spanLon": 7.5373,
+    "maxLat": 43.7127,
+    "spanLat": 2.7842
+  },
+  "countryQid": "Q230",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Tbilisi",
+      "lat": 41.7225,
+      "lon": 44.7925
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ka",
+    "en"
+  ]
+}

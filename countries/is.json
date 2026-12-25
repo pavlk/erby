@@ -1,0 +1,45 @@
+{
+  "iso2": "is",
+  "name": "Iceland",
+  "enName": "Iceland",
+  "continent": "europe",
+  "lat": 65,
+  "lon": -19,
+  "wikiLang": "is",
+  "defaultCity": "Reykjavík",
+  "maxPlaces": 2500,
+  "mapSvg": "data/is/map.svg",
+  "viewBox": "0 0 640 533",
+  "bounds": {
+    "minLon": -25.6239,
+    "spanLon": 13.4288,
+    "maxLat": 67.5661,
+    "spanLat": 4.6888
+  },
+  "countryQid": "Q189",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Reykjavík",
+      "lat": 64.1475,
+      "lon": -21.935
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "is",
+    "en"
+  ]
+}

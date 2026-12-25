@@ -1,0 +1,45 @@
+{
+  "iso2": "ml",
+  "name": "Mali",
+  "enName": "Mali",
+  "continent": "africa",
+  "lat": 17,
+  "lon": -4,
+  "wikiLang": "ff",
+  "defaultCity": "Bamako",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ml/map.svg",
+  "viewBox": "0 0 565 533",
+  "bounds": {
+    "minLon": -13.0656,
+    "spanLon": 18.1577,
+    "maxLat": 25.7425,
+    "spanLat": 16.3342
+  },
+  "countryQid": "Q912",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Bamako",
+      "lat": 12.645833333,
+      "lon": -7.992222222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ff",
+    "en"
+  ]
+}

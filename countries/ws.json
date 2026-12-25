@@ -1,0 +1,45 @@
+{
+  "iso2": "ws",
+  "name": "Samoa",
+  "enName": "Samoa",
+  "continent": "oceania",
+  "lat": -13.745,
+  "lon": -172.2175,
+  "wikiLang": "sm",
+  "defaultCity": "Apia",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ws/map.svg",
+  "viewBox": "0 0 927 533",
+  "bounds": {
+    "minLon": -173.0998,
+    "spanLon": 1.9939,
+    "maxLat": -13.2099,
+    "spanLat": 1.1132
+  },
+  "countryQid": "Q683",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Apia",
+      "lat": -13.833333333,
+      "lon": -171.833333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "sm",
+    "en"
+  ]
+}

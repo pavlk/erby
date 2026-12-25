@@ -1,0 +1,45 @@
+{
+  "iso2": "bi",
+  "name": "Burundi",
+  "enName": "Burundi",
+  "continent": "africa",
+  "lat": -3.666667,
+  "lon": 29.816667,
+  "wikiLang": "rn",
+  "defaultCity": "Gitega",
+  "maxPlaces": 2500,
+  "mapSvg": "data/bi/map.svg",
+  "viewBox": "0 0 458 533",
+  "bounds": {
+    "minLon": 28.9083,
+    "spanLon": 2.034,
+    "maxLat": -2.2107,
+    "spanLat": 2.3656
+  },
+  "countryQid": "Q967",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Gitega",
+      "lat": -3.428333333,
+      "lon": 29.925
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "rn",
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "sm",
+  "name": "San Marino",
+  "enName": "San Marino",
+  "continent": "europe",
+  "lat": 43.933333333,
+  "lon": 12.466666666,
+  "wikiLang": "it",
+  "defaultCity": "San Marino",
+  "maxPlaces": 2500,
+  "mapSvg": "data/sm/map.svg",
+  "viewBox": "0 0 465 533",
+  "bounds": {
+    "minLon": 12.3968,
+    "spanLon": 0.1239,
+    "maxLat": 43.9942,
+    "spanLat": 0.1023
+  },
+  "countryQid": "Q238",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "San Marino",
+      "lat": 43.932011111,
+      "lon": 12.44845
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "it",
+    "en"
+  ]
+}

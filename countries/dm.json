@@ -1,0 +1,44 @@
+{
+  "iso2": "dm",
+  "name": "Dominica",
+  "enName": "Dominica",
+  "continent": "north-america",
+  "lat": 15.416667,
+  "lon": -61.333333,
+  "wikiLang": "en",
+  "defaultCity": "Roseau",
+  "maxPlaces": 2500,
+  "mapSvg": "data/dm/map.svg",
+  "viewBox": "0 0 429 533",
+  "bounds": {
+    "minLon": -61.7194,
+    "spanLon": 0.7156,
+    "maxLat": 15.8262,
+    "spanLat": 0.8577
+  },
+  "countryQid": "Q784",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Roseau",
+      "lat": 15.3,
+      "lon": -61.383333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="580" viewBox="0 0 500 580">
+  <defs>
+    <clipPath id="clip-path">
+      <use xlink:href="#border"/>
+    </clipPath>
+  </defs>
+  <title>Coat of Arms of Hvozdnica</title>
+  <path id="field" d="M0,0V330C0,468.07,111.93,580,250,580S500,468.07,500,330V0Z" fill="#cc3026"/>
+  <g id="coa" clip-path="url(#clip-path)" fill="#fafafa" stroke="#111" stroke-width="3">
+    <rect x="217.5" y="3" width="65" height="420" fill="#fdda2a"/>
+    <path d="M20,154v64H99a83.37,83.37,0,0,1-18,51c38.5-9.5,53-51,53-51a83.37,83.37,0,0,1-18,51c38.5-9.5,53-51,53-51a83.37,83.37,0,0,1-18,51c38.5-9.5,53-51,53-51a83.37,83.37,0,0,1-18,51c38.5-9.5,53-51,53-51a83.37,83.37,0,0,1-18,51c38.5-9.5,53-51,53-51a83.37,83.37,0,0,1-18,51c38.5-9.5,53-51,53-51a83.37,83.37,0,0,1-18,51c38.5-9.5,53-51,53-51a83.37,83.37,0,0,1-18,51c38.5-9.5,53-51,53-51a83.37,83.37,0,0,1-18,51c38.5-9.5,53-51,53-51h66V154Z"/>
+    <rect y="423" width="500" height="154"/>
+    <rect id="bar" y="445" width="500" height="22" fill="#0a66aa"/>
+    <use xlink:href="#bar" y="44"/>
+    <use xlink:href="#bar" y="88"/>
+  </g>
+  <path id="border" d="M497,330V3H3V330C3,466.41,113.59,577,250,577S497,466.41,497,330Z" fill="none" stroke="#111" stroke-width="6"/>
+</svg>

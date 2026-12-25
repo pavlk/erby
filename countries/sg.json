@@ -1,0 +1,47 @@
+{
+  "iso2": "sg",
+  "name": "Singapore",
+  "enName": "Singapore",
+  "continent": "asia",
+  "lat": 1.3,
+  "lon": 103.8,
+  "wikiLang": "ta",
+  "defaultCity": "Singapore",
+  "maxPlaces": 2500,
+  "mapSvg": "data/sg/map.svg",
+  "viewBox": "0 0 1200 533",
+  "bounds": {
+    "minLon": 103.5153,
+    "spanLon": 1.1062,
+    "maxLat": 1.5337,
+    "spanLat": 0.4265
+  },
+  "countryQid": "Q334",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Singapore",
+      "lat": 1.3,
+      "lon": 103.8
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en",
+    "ms",
+    "zh",
+    "ta"
+  ]
+}

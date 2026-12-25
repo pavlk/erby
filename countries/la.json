@@ -1,0 +1,45 @@
+{
+  "iso2": "la",
+  "name": "Laos",
+  "enName": "Laos",
+  "continent": "asia",
+  "lat": 18.2,
+  "lon": 104.1,
+  "wikiLang": "lo",
+  "defaultCity": "Vientiane",
+  "maxPlaces": 2500,
+  "mapSvg": "data/la/map.svg",
+  "viewBox": "0 0 444 533",
+  "bounds": {
+    "minLon": 99.7069,
+    "spanLon": 8.3036,
+    "maxLat": 22.9386,
+    "spanLat": 9.4589
+  },
+  "countryQid": "Q819",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Vientiane",
+      "lat": 17.98,
+      "lon": 102.63
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "lo",
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "gr",
+  "name": "Greece",
+  "enName": "Greece",
+  "continent": "europe",
+  "lat": 38.5,
+  "lon": 23,
+  "wikiLang": "el",
+  "defaultCity": "Athens",
+  "maxPlaces": 2500,
+  "mapSvg": "data/gr/map.svg",
+  "viewBox": "0 0 630 533",
+  "bounds": {
+    "minLon": 18.5842,
+    "spanLon": 11.6282,
+    "maxLat": 42.0967,
+    "spanLat": 7.7244
+  },
+  "countryQid": "Q41",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Athens",
+      "lat": 37.984166666,
+      "lon": 23.728055555
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "el",
+    "en"
+  ]
+}

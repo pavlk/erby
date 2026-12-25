@@ -1,0 +1,71 @@
+{
+  "iso2": "ch",
+  "name": "Schweiz",
+  "enName": "Switzerland",
+  "continent": "europe",
+  "lat": 46.818,
+  "lon": 8.227,
+  "wikiLang": "de",
+  "defaultCity": "Bern",
+  "mapSvg": "data/ch/map.svg",
+  "viewBox": "0 0 813 533",
+  "bounds": {
+    "minLon": 5.8,
+    "spanLon": 4.9,
+    "maxLat": 47.9,
+    "spanLat": 2.2
+  },
+  "countryQid": "Q39",
+  "districtQid": "Q23058",
+  "typeQids": [
+    "Q70208",
+    "Q515"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "Stadt",
+    "village": "Gemeinde",
+    "searchPlaceholder": "Suchen ...",
+    "loadingCoat": "Wappen wird geladen...",
+    "missingFlag": "Keine Flagge verfügbar"
+  },
+  "pins": [
+    {
+      "name": "Zürich",
+      "lat": 47.3769,
+      "lon": 8.5417
+    },
+    {
+      "name": "Genève",
+      "lat": 46.2044,
+      "lon": 6.1432
+    },
+    {
+      "name": "Basel",
+      "lat": 47.5596,
+      "lon": 7.5886
+    },
+    {
+      "name": "Bern",
+      "lat": 46.948,
+      "lon": 7.4474
+    },
+    {
+      "name": "Lausanne",
+      "lat": 46.5197,
+      "lon": 6.6323
+    }
+  ],
+  "maxPlaces": 2500,
+  "wikiLangs": [
+    "de",
+    "fr",
+    "it",
+    "rm",
+    "en"
+  ],
+  "targetGood": 1000,
+  "iso3": "CHE"
+}

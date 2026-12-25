@@ -1,0 +1,45 @@
+{
+  "iso2": "ci",
+  "name": "Ivory Coast",
+  "enName": "Ivory Coast",
+  "continent": "africa",
+  "lat": 8,
+  "lon": -6,
+  "wikiLang": "fr",
+  "defaultCity": "Yamoussoukro",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ci/map.svg",
+  "viewBox": "0 0 491 533",
+  "bounds": {
+    "minLon": -8.9069,
+    "spanLon": 6.7194,
+    "maxLat": 11.0691,
+    "spanLat": 7.2358
+  },
+  "countryQid": "Q1008",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Yamoussoukro",
+      "lat": 6.816111111,
+      "lon": -5.274166666
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "iso2": "dk",
+  "name": "Denmark",
+  "enName": "Denmark",
+  "continent": "europe",
+  "lat": 56,
+  "lon": 10,
+  "wikiLang": "da",
+  "defaultCity": "Copenhagen",
+  "maxPlaces": 2500,
+  "mapSvg": "data/dk/map.svg",
+  "viewBox": "0 0 665 533",
+  "bounds": {
+    "minLon": 7.3236,
+    "spanLon": 8.6178,
+    "maxLat": 58.1199,
+    "spanLat": 3.8429
+  },
+  "countryQid": "Q35",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Copenhagen",
+      "lat": 55.676111111,
+      "lon": 12.568888888
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "da",
+    "en"
+  ],
+  "iso3": "DNK"
+}

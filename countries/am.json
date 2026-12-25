@@ -1,0 +1,45 @@
+{
+  "iso2": "am",
+  "name": "Armenia",
+  "enName": "Armenia",
+  "continent": "asia",
+  "lat": 40.383333,
+  "lon": 44.95,
+  "wikiLang": "hy",
+  "defaultCity": "Yerevan",
+  "maxPlaces": 2500,
+  "mapSvg": "data/am/map.svg",
+  "viewBox": "0 0 529 533",
+  "bounds": {
+    "minLon": 43.2878,
+    "spanLon": 3.5048,
+    "maxLat": 41.423,
+    "spanLat": 2.7012
+  },
+  "countryQid": "Q399",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Yerevan",
+      "lat": 40.181388888,
+      "lon": 44.514444444
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "hy",
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "sr",
+  "name": "Suriname",
+  "enName": "Suriname",
+  "continent": "south-america",
+  "lat": 4,
+  "lon": -56,
+  "wikiLang": "nl",
+  "defaultCity": "Paramaribo",
+  "maxPlaces": 2500,
+  "mapSvg": "data/sr/map.svg",
+  "viewBox": "0 0 513 533",
+  "bounds": {
+    "minLon": -58.2817,
+    "spanLon": 4.6322,
+    "maxLat": 6.4246,
+    "spanLat": 4.7975
+  },
+  "countryQid": "Q730",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Paramaribo",
+      "lat": 5.866666666,
+      "lon": -55.166666666
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "nl",
+    "en"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso2": "ga",
+  "name": "Gabon",
+  "enName": "Gabon",
+  "continent": "africa",
+  "lat": -0.683330555,
+  "lon": 11.5,
+  "wikiLang": "fr",
+  "defaultCity": "Libreville",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ga/map.svg",
+  "viewBox": "0 0 500 533",
+  "bounds": {
+    "minLon": 8.1988,
+    "spanLon": 6.6317,
+    "maxLat": 2.6405,
+    "spanLat": 7.0728
+  },
+  "countryQid": "Q1000",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Libreville",
+      "lat": 0.407777777,
+      "lon": 9.440277777
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ]
+}

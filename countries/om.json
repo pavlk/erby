@@ -1,0 +1,45 @@
+{
+  "iso2": "om",
+  "name": "Oman",
+  "enName": "Oman",
+  "continent": "asia",
+  "lat": 21,
+  "lon": 57,
+  "wikiLang": "ar",
+  "defaultCity": "Muscat",
+  "maxPlaces": 2500,
+  "mapSvg": "data/om/map.svg",
+  "viewBox": "0 0 390 533",
+  "bounds": {
+    "minLon": 51.5973,
+    "spanLon": 8.86,
+    "maxLat": 27.2146,
+    "spanLat": 11.2615
+  },
+  "countryQid": "Q842",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Muscat",
+      "lat": 23.613888888,
+      "lon": 58.592222222
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

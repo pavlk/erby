@@ -1,0 +1,45 @@
+{
+  "iso2": "nr",
+  "name": "Nauru",
+  "enName": "Nauru",
+  "continent": "oceania",
+  "lat": -0.5275,
+  "lon": 166.935,
+  "wikiLang": "na",
+  "defaultCity": "Yaren District",
+  "maxPlaces": 2500,
+  "mapSvg": "data/nr/map.svg",
+  "viewBox": "0 0 533 533",
+  "bounds": {
+    "minLon": 166.6882,
+    "spanLon": 0.4943,
+    "maxLat": -0.2809,
+    "spanLat": 0.4943
+  },
+  "countryQid": "Q697",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Yaren District",
+      "lat": -0.5477,
+      "lon": 166.920867
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "na",
+    "en"
+  ]
+}

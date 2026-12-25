@@ -1,0 +1,45 @@
+{
+  "iso2": "mx",
+  "name": "Mexico",
+  "enName": "Mexico",
+  "continent": "north-america",
+  "lat": 23,
+  "lon": -102,
+  "wikiLang": "es",
+  "defaultCity": "Mexico City",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mx/map.svg",
+  "viewBox": "0 0 855 533",
+  "bounds": {
+    "minLon": -120.2045,
+    "spanLon": 35.3165,
+    "maxLat": 33.6356,
+    "spanLat": 20.1713
+  },
+  "countryQid": "Q96",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Mexico City",
+      "lat": 19.353773,
+      "lon": -99.13589
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "es",
+    "en"
+  ]
+}

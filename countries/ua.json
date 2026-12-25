@@ -1,0 +1,46 @@
+{
+  "iso2": "ua",
+  "name": "Ukraine",
+  "enName": "Ukraine",
+  "continent": "europe",
+  "lat": 49,
+  "lon": 32,
+  "wikiLang": "uk",
+  "defaultCity": "Kyiv",
+  "maxPlaces": 2500,
+  "mapSvg": "data/ua/map.svg",
+  "viewBox": "0 0 783 533",
+  "bounds": {
+    "minLon": 21.2325,
+    "spanLon": 19.8998,
+    "maxLat": 52.7895,
+    "spanLat": 9.0138
+  },
+  "countryQid": "Q212",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Kyiv",
+      "lat": 50.45,
+      "lon": 30.523611111
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "uk",
+    "en"
+  ],
+  "iso3": "UKR"
+}

@@ -1,0 +1,44 @@
+{
+  "iso2": "vc",
+  "name": "Saint Vincent and the Grenadines",
+  "enName": "Saint Vincent and the Grenadines",
+  "continent": "north-america",
+  "lat": 13.25,
+  "lon": -61.2,
+  "wikiLang": "en",
+  "defaultCity": "Kingstown",
+  "maxPlaces": 2500,
+  "mapSvg": "data/vc/map.svg",
+  "viewBox": "0 0 329 533",
+  "bounds": {
+    "minLon": -61.7021,
+    "spanLon": 0.8259,
+    "maxLat": 13.6433,
+    "spanLat": 1.3042
+  },
+  "countryQid": "Q757",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Kingstown",
+      "lat": 13.15527,
+      "lon": -61.22742
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

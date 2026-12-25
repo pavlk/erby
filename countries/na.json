@@ -1,0 +1,44 @@
+{
+  "iso2": "na",
+  "name": "Namibia",
+  "enName": "Namibia",
+  "continent": "africa",
+  "lat": -23,
+  "lon": 17,
+  "wikiLang": "en",
+  "defaultCity": "Windhoek",
+  "maxPlaces": 2500,
+  "mapSvg": "data/na/map.svg",
+  "viewBox": "0 0 562 533",
+  "bounds": {
+    "minLon": 10.8414,
+    "spanLon": 15.1071,
+    "maxLat": -16.3636,
+    "spanLat": 13.1982
+  },
+  "countryQid": "Q1030",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Windhoek",
+      "lat": -22.57,
+      "lon": 17.083611111
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ]
+}

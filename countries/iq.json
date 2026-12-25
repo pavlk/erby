@@ -1,0 +1,45 @@
+{
+  "iso2": "iq",
+  "name": "Iraq",
+  "enName": "Iraq",
+  "continent": "asia",
+  "lat": 33,
+  "lon": 43,
+  "wikiLang": "ku",
+  "defaultCity": "Baghdad",
+  "maxPlaces": 2500,
+  "mapSvg": "data/iq/map.svg",
+  "viewBox": "0 0 553 533",
+  "bounds": {
+    "minLon": 38.2774,
+    "spanLon": 11.3352,
+    "maxLat": 37.7957,
+    "spanLat": 9.1399
+  },
+  "countryQid": "Q796",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Baghdad",
+      "lat": 33.315277777,
+      "lon": 44.366111111
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ku",
+    "en"
+  ]
+}

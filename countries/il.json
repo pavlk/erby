@@ -1,0 +1,45 @@
+{
+  "iso2": "il",
+  "name": "Israel",
+  "enName": "Israel",
+  "continent": "asia",
+  "lat": 31,
+  "lon": 35,
+  "wikiLang": "he",
+  "defaultCity": "Jerusalem",
+  "maxPlaces": 2500,
+  "mapSvg": "data/il/map.svg",
+  "viewBox": "0 0 191 533",
+  "bounds": {
+    "minLon": 34.1861,
+    "spanLon": 1.7903,
+    "maxLat": 33.5231,
+    "spanLat": 4.2635
+  },
+  "countryQid": "Q801",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Jerusalem",
+      "lat": 31.776679,
+      "lon": 35.234156
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "he",
+    "en"
+  ]
+}

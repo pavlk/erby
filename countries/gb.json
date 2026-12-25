@@ -1,0 +1,45 @@
+{
+  "iso2": "gb",
+  "name": "United Kingdom",
+  "enName": "United Kingdom",
+  "continent": "europe",
+  "lat": 54.6,
+  "lon": -2,
+  "wikiLang": "en",
+  "defaultCity": "London",
+  "maxPlaces": 2500,
+  "mapSvg": "data/gb/map.svg",
+  "viewBox": "0 0 430 533",
+  "bounds": {
+    "minLon": -14.8208,
+    "spanLon": 17.7171,
+    "maxLat": 61.6083,
+    "spanLat": 12.4806
+  },
+  "countryQid": "Q145",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "London",
+      "lat": 51.507222222,
+      "lon": -0.1275
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en"
+  ],
+  "iso3": "GBR"
+}

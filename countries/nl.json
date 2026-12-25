@@ -1,0 +1,46 @@
+{
+  "iso2": "nl",
+  "name": "Kingdom of the Netherlands",
+  "enName": "Kingdom of the Netherlands",
+  "continent": "europe",
+  "lat": 52.366666666,
+  "lon": 4.883333333,
+  "wikiLang": "nl",
+  "defaultCity": "Amsterdam",
+  "maxPlaces": 2500,
+  "mapSvg": "data/nl/map.svg",
+  "viewBox": "0 0 451 533",
+  "bounds": {
+    "minLon": 2.874,
+    "spanLon": 4.5503,
+    "maxLat": 53.8985,
+    "spanLat": 3.294
+  },
+  "countryQid": "Q29999",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Amsterdam",
+      "lat": 52.366666666,
+      "lon": 4.883333333
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "nl",
+    "en"
+  ],
+  "iso3": "NLD"
+}

@@ -1,0 +1,46 @@
+{
+  "iso2": "us",
+  "name": "United States",
+  "enName": "United States",
+  "continent": "north-america",
+  "lat": 39.828175,
+  "lon": -98.5795,
+  "wikiLang": "en",
+  "defaultCity": "Washington, D.C.",
+  "maxPlaces": 2500,
+  "mapSvg": "data/us/map.svg",
+  "viewBox": "0 0 988 533",
+  "bounds": {
+    "minLon": -127.994,
+    "spanLon": 64.0185,
+    "maxLat": 50.6411,
+    "spanLat": 27.6451
+  },
+  "countryQid": "Q30",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Washington, D.C.",
+      "lat": 38.895,
+      "lon": -77.036666666
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "en",
+    "ch"
+  ],
+  "iso3": "USA"
+}

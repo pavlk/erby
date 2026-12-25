@@ -1,0 +1,45 @@
+{
+  "iso2": "mu",
+  "name": "Mauritius",
+  "enName": "Mauritius",
+  "continent": "africa",
+  "lat": -20.2,
+  "lon": 57.5,
+  "wikiLang": "fr",
+  "defaultCity": "Port Louis",
+  "maxPlaces": 2500,
+  "mapSvg": "data/mu/map.svg",
+  "viewBox": "0 0 357 533",
+  "bounds": {
+    "minLon": 56.015,
+    "spanLon": 8.0654,
+    "maxLat": -9.6247,
+    "spanLat": 11.6182
+  },
+  "countryQid": "Q1027",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Port Louis",
+      "lat": -20.161944444,
+      "lon": 57.498888888
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "fr",
+    "en"
+  ]
+}

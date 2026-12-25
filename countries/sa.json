@@ -1,0 +1,45 @@
+{
+  "iso2": "sa",
+  "name": "Saudi Arabia",
+  "enName": "Saudi Arabia",
+  "continent": "asia",
+  "lat": 23.716667,
+  "lon": 44.116667,
+  "wikiLang": "ar",
+  "defaultCity": "Riyadh",
+  "maxPlaces": 2500,
+  "mapSvg": "data/sa/map.svg",
+  "viewBox": "0 0 650 533",
+  "bounds": {
+    "minLon": 33.3967,
+    "spanLon": 23.3305,
+    "maxLat": 32.9475,
+    "spanLat": 17.4507
+  },
+  "countryQid": "Q851",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Riyadh",
+      "lat": 24.638333333,
+      "lon": 46.715
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}

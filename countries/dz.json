@@ -1,0 +1,45 @@
+{
+  "iso2": "dz",
+  "name": "Algeria",
+  "enName": "Algeria",
+  "continent": "africa",
+  "lat": 28,
+  "lon": 1,
+  "wikiLang": "ar",
+  "defaultCity": "Algiers",
+  "maxPlaces": 2500,
+  "mapSvg": "data/dz/map.svg",
+  "viewBox": "0 0 530 533",
+  "bounds": {
+    "minLon": -9.6999,
+    "spanLon": 22.7304,
+    "maxLat": 38.2126,
+    "spanLat": 20.1609
+  },
+  "countryQid": "Q262",
+  "typeQids": [
+    "Q486972"
+  ],
+  "townQids": [
+    "Q515"
+  ],
+  "labels": {
+    "town": "City",
+    "village": "Municipality",
+    "searchPlaceholder": "Search...",
+    "loadingCoat": "Loading coat of arms...",
+    "missingFlag": "Flag unavailable"
+  },
+  "pins": [
+    {
+      "name": "Algiers",
+      "lat": 36.776388888,
+      "lon": 3.058611111
+    }
+  ],
+  "targetGood": 1000,
+  "wikiLangs": [
+    "ar",
+    "en"
+  ]
+}
