@@ -15,7 +15,7 @@ localFileApiUrl lang file =
 
 commonsFileApiUrl : String -> String
 commonsFileApiUrl file =
-    "https://wikimedia.org:" ++ encTitle file ++ "&prop=imageinfo&iiprop=url%7Csize&format=json"
+    "https://" ++ String.join "." [ "commons", "wikimedia", "org" ] ++ "/w/api.php?action=query&titles=File:" ++ encTitle file ++ "&prop=imageinfo&iiprop=url%7Csize&format=json"
 
 prefixApiUrls : String -> String -> List String -> Learn.Weights -> PlaceNorm -> List String
 prefixApiUrls iso2 iso3 cfgPrefixes weights place =
@@ -29,18 +29,31 @@ prefixApiUrls iso2 iso3 cfgPrefixes weights place =
             List.map (\tpl -> tpl |> String.replace "{place}" slugUnder |> String.replace "{place_lower}" (String.toLower slugUnder)) cfgPrefixes
         defaults =
             (if String.isEmpty iso3 then [] else [ String.toUpper iso3 ++ "_" ++ slugUnder ])
-                ++ [ "Coat_of_Arms_of_" ++ slugUnder, "Wappen_" ++ slugUnder, "Blason_" ++ slugUnder, "Herb_" ++ slugUnder, "Stemma_" ++ slugUnder ]
+                ++ [ "Coat_of_Arms_of_" ++ slugUnder, slugUnder ++ "_" ]
         uniquePrefs =
             (configured ++ learnedPrefs ++ defaults)
                 |> List.foldl (\x acc -> if List.member x acc then acc else acc ++ [ x ]) []
-                |> List.take 5
+                |> List.take 4
+        prefixUrls =
+            List.map (\p -> "https://wikimedia.org" ++ encTitle p ++ "&ailimit=6&format=json") uniquePrefs
+        searchQ =
+            "\"" ++ place.name ++ "\" (COA OR coat OR arms OR wappen OR blason OR herb OR escudo OR stemma OR crest OR gerb OR vapp OR grb OR cimer)"
+        searchUrl =
+            "https://wikimedia.org" ++ encTitle searchQ
     in
-    List.map (\p -> "https://wikimedia.org" ++ encTitle p ++ "&ailimit=5&format=json") uniquePrefs
+    prefixUrls ++ [ searchUrl ]
 
 decodeAllImages : String -> List String
 decodeAllImages jsonBody =
-    D.decodeString (D.at [ "query", "allimages" ] (D.list (D.field "name" D.string))) jsonBody
-        |> Result.withDefault []
+    let
+        allImgs = D.decodeString (D.at [ "query", "allimages" ] (D.list (D.field "name" D.string))) jsonBody |> Result.withDefault []
+        searchImgs =
+            D.decodeString (D.at [ "query", "search" ] (D.list (D.field "title" D.string))) jsonBody
+                |> Result.withDefault []
+                |> List.map (\t -> if String.startsWith "File:" t then String.dropLeft 5 t else t)
+    in
+    (allImgs ++ searchImgs)
+        |> List.filter (matchesKind Coat)
         |> List.filter (not << isIgnored)
 
 decodeImageInfo : Int -> String -> Maybe Candidate
@@ -57,12 +70,7 @@ decodeImageInfo minScore jsonBody =
 
 apiUrls : String -> PlaceNorm -> List String
 apiUrls lang place =
-    let
-        base = "https://" ++ lang ++ ".wikipedia.org/w/api.php?action=parse&prop=images%7Ctext&redirects=1&format=json&page="
-        atStates = [ "Niederösterreich", "Oberösterreich", "Steiermark", "Tirol", "Kärnten", "Salzburg", "Vorarlberg", "Burgenland" ]
-        titles = if lang == "de" then place.name :: List.map (\st -> place.name ++ " (" ++ st ++ ")") atStates else [ place.name ]
-    in
-    List.map (\t -> base ++ encTitle t) titles
+    [ "https://" ++ lang ++ ".wikipedia.org/w/api.php?action=parse&prop=images%7Ctext&redirects=1&format=json&page=" ++ encTitle place.name ]
 
 extractCandidates : MediaKind -> String -> List String
 extractCandidates kind jsonBody =
@@ -108,7 +116,7 @@ hasHeraldicToken fn =
     let
         toks = fn |> String.toLower |> String.map (\c -> if Char.isAlphaNum c then c else ' ') |> String.words
         shortKeys = [ "coa", "erb", "grb" ]
-        longKeys = [ "coat", "znak", "crest", "wappen", "herb", "blason", "escudo", "stemma", "arma", "gerb", "vapen", "vaakun" ]
+        longKeys = [ "coat", "znak", "crest", "wappen", "herb", "blason", "escudo", "stemma", "arma", "gerb", "vapen", "vaakun", "vapp", "erbonis", "herbas", "brasao", "brasão", "cimer", "címer" ]
     in
     List.any (\k -> List.member k toks) shortKeys || List.any (\k -> String.contains k (String.toLower fn)) longKeys
 

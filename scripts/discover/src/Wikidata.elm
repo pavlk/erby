@@ -1,34 +1,51 @@
 module Wikidata exposing (normalizeRawTsv, slugify)
 
 import Dict
-import Set
 import Types exposing (PlaceNorm)
 
 normalizeRawTsv : String -> List PlaceNorm
 normalizeRawTsv raw =
-    raw |> String.lines |> List.drop 1 |> List.foldl step ( Set.empty, [] ) |> Tuple.second |> List.reverse
+    raw
+        |> String.lines
+        |> List.drop 1
+        |> List.foldl step Dict.empty
+        |> Dict.values
+        |> List.sortBy (\p -> ( if p.tier == "town" then 0 else 1, if String.isEmpty p.coaFile then 1 else 0, p.name ))
 
-step : String -> ( Set.Set String, List PlaceNorm ) -> ( Set.Set String, List PlaceNorm )
-step line ( seen, acc ) =
+mergePlace : PlaceNorm -> PlaceNorm -> PlaceNorm
+mergePlace newer older =
+    { older
+
+        | tier = if newer.tier == "town" || older.tier == "town" then "town" else "village"
+        , region = if String.isEmpty older.region then newer.region else older.region
+        , coaFile = if String.isEmpty older.coaFile then newer.coaFile else older.coaFile
+        , flagFile = if String.isEmpty older.flagFile then newer.flagFile else older.flagFile
+        , site = if String.isEmpty older.site then newer.site else older.site
+    }
+
+step : String -> Dict.Dict String PlaceNorm -> Dict.Dict String PlaceNorm
+step line acc =
     case String.split "\t" line of
         rawName :: rawCoord :: rawDist :: rawTown :: rest ->
             let
                 name = stripLit rawName
                 ( cRaw, fRaw, sRaw ) = extractTail rest
             in
-            if String.isEmpty name || Set.member name seen then
-                ( seen, acc )
+            if String.isEmpty name then
+                acc
             else
                 case parsePoint rawCoord of
-                    Nothing -> ( seen, acc )
+                    Nothing -> acc
                     Just ( lat, lon ) ->
-                        ( Set.insert name seen
-                        , { name = name, slug = slugify name, region = cleanRegion rawDist
-                          , lat = lat, lon = lon, tier = if String.contains "1" rawTown then "town" else "village"
-                          , coaFile = cleanWikiFile cRaw, flagFile = cleanWikiFile fRaw, site = cleanSite sRaw
-                          } :: acc
-                        )
-        _ -> ( seen, acc )
+                        let
+                            item =
+                                { name = name, slug = slugify name, region = cleanRegion rawDist
+                                , lat = lat, lon = lon, tier = if String.contains "1" rawTown then "town" else "village"
+                                , coaFile = cleanWikiFile cRaw, flagFile = cleanWikiFile fRaw, site = cleanSite sRaw
+                                }
+                        in
+                        Dict.update name (\prev -> Just (Maybe.map (mergePlace item) prev |> Maybe.withDefault item)) acc
+        _ -> acc
 
 extractTail : List String -> ( String, String, String )
 extractTail list =
