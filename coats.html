@@ -179,12 +179,37 @@
     }).catch(() => {});
   }
 
+
+  function installNeighborPreloader(places) {
+    const seen = new Set();
+    const preload = (url) => {
+      if (!url || seen.has(url) || (!url.startsWith("data/") && !url.startsWith("media/"))) return;
+      seen.add(url);
+      const im = new Image();
+      im.src = url;
+    };
+    let lastTitle = "";
+    setInterval(() => {
+      const title = document.querySelector(".town-title")?.textContent?.trim() || "";
+      if (!title || title === lastTitle) return;
+      lastTitle = title;
+      const idx = places.findIndex(p => p.name === title);
+      if (idx < 0 || !places.length) return;
+      for (const delta of [-2, -1, 1, 2]) {
+        const nb = places[(idx + delta + places.length) % places.length];
+        if (nb) { preload(nb.localPath); preload(nb.flagFile); }
+      }
+    }, 150);
+  }
+
   if (level === "world") {
     const list = [...index].sort((a, b) => (a.enName || "").localeCompare(b.enName || ""));
     const config = { iso2: "world", name: "World", wikiLang: "en", defaultCity: list.find(c => c.iso2 === "sk")?.enName || list[0]?.enName || "", mapSvg: "data/meta/world.svg", viewBox: "0 0 1032 533", bounds: { minLon: -168, spanLon: 360, maxLat: 84, spanLat: 140 }, labels: { town: "Country", village: "Territory", searchPlaceholder: "Filter countries...", loadingCoat: "Loading...", missingFlag: "No flag" }, pins: list.map(c => ({ name: c.enName, lat: c.lat, lon: c.lon })) };
     const places = list.map(c => ({ name: c.enName, region: c.name, lat: c.lat, lon: c.lon, file: c.localCoat || c.coatFile || `Coat of arms of ${c.enName}.svg`, flagFile: c.localFlag || c.flagFile || `Flag of ${c.enName}.svg`, tier: "city", localPath: c.localCoat || null, coatQuality: "good", iso2: c.iso2 }));
-    const app = Elm.Main.init({ node, flags: { config, places, overrides: {} } });
+    const app = const app = Elm.Main.init({ node, flags: { config, places, overrides: {} } });
+    installNeighborPreloader(places);
     mountInteractivePolys(app, config, "world", list);
+    installNeighborPreloader(places);
     document.addEventListener("dblclick", e => {
       const hit = list.find(c => document.querySelector(".town-title")?.textContent?.trim() === c.enName);
       if (hit && e.target.closest(".map-panel, .town-list")) location.search = `?country=${hit.iso2}`;
@@ -199,6 +224,7 @@
     const places = list.map(c => ({ name: c.enName, region: c.name, lat: c.lat, lon: c.lon, file: c.localCoat || c.coatFile || `Coat of arms of ${c.enName}.svg`, flagFile: c.localFlag || c.flagFile || `Flag of ${c.enName}.svg`, tier: "city", localPath: c.localCoat || null, coatQuality: "good", iso2: c.iso2 }));
     const app = Elm.Main.init({ node, flags: { config, places, overrides: {} } });
     mountInteractivePolys(app, config, "continent", list);
+    installNeighborPreloader(places);
     document.addEventListener("dblclick", e => {
       const hit = list.find(c => document.querySelector(".town-title")?.textContent?.trim() === c.enName);
       if (hit && e.target.closest(".map-panel, .town-list")) location.search = `?country=${hit.iso2}`;
