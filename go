@@ -27,12 +27,12 @@ case "${1:-}" in
     ;;
   --dist)
     ./go --compile
-    rm -rf dist && mkdir -p dist/coats
-    cp -a releases/sk-v1/. dist/
-    cp -f coats.html dist/coats/index.html
-    cp -f app.js *.css dist/coats/ 2>/dev/null || true
-    cp -rf countries data media dist/coats/
-    echo "Built dual bundle in ./dist (root=frozen erby, /coats=multi-country)"
+    rm -rf dist && mkdir -p dist
+    cp -f coats.html dist/index.html
+    cp -f coats.html dist/coats.html
+    cp -f app.js *.css dist/ 2>/dev/null || true
+    cp -rf countries data media dist/
+    echo "Built world coats bundle in ./dist (root = coats world page)"
     ;;
   --deploy)
     ./go --dist
