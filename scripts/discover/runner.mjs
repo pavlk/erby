@@ -100,7 +100,7 @@ if (args.has("--refresh") || !fs.existsSync(rawTsvPath)) {
 const app = Elm.Main.init({ flags: {
   refresh: args.has("--refresh"), offline: args.has("--offline"), slow: args.has("--slow"), wikiLang: cfg.wikiLang, wikiLangs: Array.from(new Set([...(cfg.wikiLangs || [cfg.wikiLang || "en"]), "en"])), targetGood: cfg.targetGood || (iso2 === "sk" ? 3000 : 1000),
   rawTsv: fs.readFileSync(rawTsvPath, "utf8").replace(/(?:%[0-9A-Fa-f]{2})+/g, (m) => { try { return decodeURIComponent(m); } catch { return m; } }),
-  overridesTsv: fs.existsSync(`${dataDir}/overrides.tsv`) ? fs.readFileSync(`${dataDir}/overrides.tsv`, "utf8") : "",
+  overridesTsv: fs.existsSync(`${dataDir}/quality_overrides.tsv`) ? fs.readFileSync(`${dataDir}/quality_overrides.tsv`, "utf8") : "",
   existingCache: [...await scanCache(`${dataDir}/media/coats`, "coa"), ...await scanCache(`${dataDir}/media/flags`, "flag")]
 }});
 
@@ -108,7 +108,7 @@ app.ports.sendCommand.subscribe(async cmd => {
   if (cmd.type === "finish") {
     fs.writeFileSync(`${dataDir}/media_audit.tsv`, cmd.auditTsv);
     const places = JSON.parse(cmd.placesJson);
-    if (!args.has("--offline")) {
+    {
       const coatsDir = `${dataDir}/media/coats`;
       const diskFiles = fs.readdirSync(coatsDir);
       let idx = 0;
@@ -117,20 +117,21 @@ app.ports.sendCommand.subscribe(async cmd => {
           const p = places[idx++];
           const slug = p.localPath ? path.parse(p.localPath).name : p.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
           const cachedAlts = diskFiles.filter(f => f.startsWith(`${slug}.alt`)).sort();
-          if (!args.has("--refresh") && cachedAlts.length > 0) {
+          if ((args.has("--offline") || !args.has("--refresh")) && cachedAlts.length > 0) {
             const mainF = p.localPath ? path.basename(p.localPath) : "";
             p.alternatives = [...(mainF ? [{ file: mainF, commons: p.file, sources: ["cached"] }] : []), ...cachedAlts.map(f => ({ file: f, commons: f, sources: ["cached"] }))];
             continue;
           }
+          if (args.has("--offline")) continue;
           let qid = p.qid || "";
           if (!qid) {
             const sr = await fetchTimed(`https://wikidata.org{encodeURIComponent(p.name)}&language=${cfg.wikiLang || "en"}&limit=2&format=json`, 2500);
             try { qid = JSON.parse(sr.buf.toString()).search?.[0]?.id || ""; } catch {}
           }
-          const cands = await discoverAllCoatCandidates({ placeName: p.name, localLang: cfg.wikiLang, iso3: cfg.iso3 || (iso2 === "sk" ? "SVK" : ""), wikidataId: qid, iso2 });
+          const cands = await discoverAllCoatCandidates({ placeName: p.name, localLang: cfg.wikiLang, iso3: cfg.iso3 || "", wikidataId: qid, iso2, countryCfg: cfg });
           if (cands.length) console.log("[ALT-CANDS]", p.name, cands.slice(0, 3).map(c => `${c.commons}(${c.score})`));
           p.alternatives = await downloadAlternativeCoats(coatsDir, slug, cands, fetchTimed, cfg.wikiLang || "en");
-          if (p.alternatives.length > 0 && p.coatQuality !== "good") {
+          if (p.alternatives.length > 0 && (!p.localPath || p.coatQuality === "missing" || p.coatQuality === "noisy" || p.coatQuality === "verylow")) {
             p.localPath = `${coatsDir}/${p.alternatives[0].file}`;
             p.file = p.alternatives[0].commons;
             p.coatQuality = "good";

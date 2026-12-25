@@ -79,6 +79,30 @@ case "${1:-}" in
       console.log("TOTAL (" + rows.length + " countries)".padEnd(32) + " | " + String(sumTotal).padStart(5) + " | " + String(sumGood).padStart(5) + " |       |     |     |         | " + String(sumAlts).padStart(5));
     '
     ;;
+  --live-stats)
+    node -e '
+      const fs = require("fs"), iso2 = process.argv[1];
+      const count = (dir) => {
+        if (!fs.existsSync(dir)) return { slugs: 0, svg: 0, jpg: 0, alt: 0, recent10m: 0 };
+        const now = Date.now(), files = fs.readdirSync(dir), slugs = new Set();
+        let svg = 0, jpg = 0, alt = 0, recent10m = 0;
+        for (const f of files) {
+          if (f.startsWith(".")) continue;
+          if (f.includes(".alt")) { alt++; continue; }
+          slugs.add(f.replace(/\.v\d+\.[^.]+$/, "").replace(/\.[^.]+$/, ""));
+          if (f.endsWith(".svg")) svg++;
+          else if (f.endsWith(".jpg")) jpg++;
+          if (now - fs.statSync(dir + "/" + f).mtimeMs < 600000) recent10m++;
+        }
+        return { slugs: slugs.size, svg, jpg, alt, recent10m };
+      };
+      const raw = fs.existsSync(`data/${iso2}/wikidata_raw.tsv`) ? fs.readFileSync(`data/${iso2}/wikidata_raw.tsv`, "utf8").trim().split("\n").length - 1 : 0;
+      const c = count(`data/${iso2}/media/coats`), f = count(`data/${iso2}/media/flags`);
+      console.log(`[${iso2.toUpperCase()} LIVE] SPARQL rows: ${raw}`);
+      console.log(`Coats: ${c.slugs} places (${c.svg} svg, ${c.jpg} jpg) | ${c.alt} alts | ${c.recent10m} downloaded in last 10m`);
+      console.log(`Flags: ${f.slugs} places (${f.svg} svg, ${f.jpg} jpg) | ${f.alt} alts | ${f.recent10m} downloaded in last 10m`);
+    ' "$ISO2"
+    ;;
   --stats)
     node -e '
       const fs = require("fs"), iso2 = process.argv[1];

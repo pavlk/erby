@@ -7,6 +7,7 @@ const FILE_PREFIX = /^(?:File|Файл|Датотека|Slika|Soubor|Súbor|Plik
 export function normalizeCommonsFilename(raw) {
   if (!raw) return null;
   let s = decodeURIComponent(String(raw).trim());
+  if (/^https?:\/\/ives\.minv\.sk\//i.test(s)) return s;
   const m = s.match(/#\/media\/(.+)$/);
   if (m) s = m[1];
   s = s.replace(/^https?:\/\/commons\.wikimedia\.org\/wiki\//i, "").replace(FILE_PREFIX, "").replace(/\s+/g, "_");
@@ -22,7 +23,11 @@ export function scoreCandidate(filename, sources = [], iso3 = "", placeName = ""
     "map", "location", "locator", "karte", "mapa", "harita", "districts",
     "blank", "disambig", "commons-logo", "wikimedia", "wikidata", "wikivoyage", "wikisource",
     "question_book", "red_pog", "oojs_ui", "nuvola_", "ambox", "edit-ltr", "cc_by", "arrow",
-    "monument", "church", "ratusz", "rathaus", "station", "panorama", "coat_of_arms_of_none"
+    "monument", "church", "ratusz", "rathaus", "station", "panorama", "coat_of_arms_of_none",
+    "zastupitelstvo", "linka_", "city_parts", "banner", "imperial_coat", "transsylvanian",
+    "uni_", "university", "univerzita", "divadlo", "theatre", "kunsthalle", "pancierovy",
+    "jazierko", "centrum_z_neba", "city_center", "main_street", "cropped", "zamok", "zámok",
+    "hrad", "rivero", "tree_of_partnership", "slavia", "slávia", "braun_hogenberg", "(landkreis_"
   ];
   if (bad.some(t => lower.includes(t))) return -200;
 
@@ -33,23 +38,30 @@ export function scoreCandidate(filename, sources = [], iso3 = "", placeName = ""
   if (iso3 && upper.startsWith(`${iso3.toUpperCase()}_`) && upper.includes("_COA.")) score += 80;
   else if (/^[A-Z]{3}_.+_COA\.SVG$/i.test(filename)) score += 65;
 
-  const heraldic = ["_coa", "coa_", "wappen", "vapen", "herb", "erb", "crest", "coat_of_arms", "escudo", "blason", "stemma", "arma"];
+  const heraldic = ["_coa", "coa_", "wappen", "vapen", "herb", "erb", "crest", "coat_of_arms", "escudo", "blason", "stemma", "arma", "znak", "gerb"];
   if (heraldic.some(t => lower.includes(t))) score += 45;
 
   const logos = ["_logosu", "_logo", "belediyesi", "_emblem", "_seal", "armasi", "arması", "amblem"];
-  if (logos.some(t => lower.includes(t))) score += 50;
+  if (logos.some(t => lower.includes(t))) score += 15;
 
   if (placeName) {
     const cleanPlace = placeName.toLowerCase().replace(/İ/g, "i").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, "_");
     const cleanFile = lower.replace(/İ/g, "i").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-    if (cleanPlace.length >= 3 && cleanFile.includes(cleanPlace)) score += 45;
+    if (cleanPlace.length >= 3 && cleanFile.includes(cleanPlace)) {
+      score += 45;
+      if (new RegExp(`(?:bei|am|an_der|im|ob|pod|nad)_${cleanPlace}`).test(cleanFile)) score -= 120;
+    }
   }
 
   const uniq = new Set(sources);
-  if (uniq.has("wikidata-P94")) score += 50;
-  if (uniq.has("wikidata-P154")) score += 45;
+  if (uniq.has("wikidata-P94")) score += 85;
+  if (uniq.has("wikidata-P154")) score += 15;
   if (uniq.has("muni-wiki")) score += 30;
+  if (uniq.has("commons-prefix")) score += 35;
+  if (uniq.has("commons-search")) score += 20;
+  if (uniq.has("sk-heraldreg")) score += 55;
   if (uniq.size >= 2) score += 15;
+
   const buckets = [LEARNED.global, LEARNED.byIso?.[iso2.toLowerCase()]].filter(Boolean);
   const ext = lower.split(".").pop() || "";
   const pref = (lower.match(/^([a-z]{2,12}_(?:[a-z]{2,6}_)?)/) || [])[1] || "";
@@ -61,7 +73,7 @@ export function scoreCandidate(filename, sources = [], iso3 = "", placeName = ""
   return score;
 }
 
-export async function discoverAllCoatCandidates({ placeName, localLang, iso3, wikidataId, iso2 = "" }) {
+export async function discoverAllCoatCandidates({ placeName, localLang, iso3, wikidataId, iso2 = "", countryCfg = null }) {
   const map = new Map();
   const add = (raw, src) => {
     const norm = normalizeCommonsFilename(raw);
@@ -85,9 +97,10 @@ export async function discoverAllCoatCandidates({ placeName, localLang, iso3, wi
   const wikis = [];
   if (localLang && localLang !== "en") {
     wikis.push({ lang: localLang, title: localTitle, tag: `${localLang}wiki` });
-    if (localLang === "tr" && !/belediyesi/i.test(localTitle)) {
-      wikis.push({ lang: "tr", title: `${localTitle} Büyükşehir Belediyesi`, tag: "muni-wiki" });
-      wikis.push({ lang: "tr", title: `${localTitle} Belediyesi`, tag: "muni-wiki" });
+    for (const suffix of countryCfg?.muniWikiSuffixes || (localLang === "tr" ? ["Büyükşehir Belediyesi", "Belediyesi"] : [])) {
+      if (!localTitle.toLowerCase().includes(suffix.toLowerCase())) {
+        wikis.push({ lang: localLang, title: `${localTitle} ${suffix}`, tag: "muni-wiki" });
+      }
     }
   }
   wikis.push({ lang: "en", title: enTitle, tag: "enwiki" });
@@ -96,12 +109,8 @@ export async function discoverAllCoatCandidates({ placeName, localLang, iso3, wi
     try {
       const htmlUrl = `https://${lang}.wikipedia.org/api/rest_v1/page/html/${encodeURIComponent(title.replace(/\s+/g, "_"))}`;
       const html = await fetch(htmlUrl, { headers: HEADERS }).then(r => r.ok ? r.text() : "");
-      for (const m of html.matchAll(/href="[^"]*#\/media\/([^"]+)"/g)) {
-        add(m[1], tag);
-      }
-      for (const m of html.matchAll(/\/wikipedia\/[a-z]+\/thumb\/[^/]+\/[^/]+\/([^/"]+\.(?:svg|png|jpe?g))/gi)) {
-        add(m[1], tag);
-      }
+      for (const m of html.matchAll(/href="[^"]*#\/media\/([^"]+)"/g)) add(m[1], tag);
+      for (const m of html.matchAll(/\/wikipedia\/[a-z]+\/thumb\/[^/]+\/[^/]+\/([^/"]+\.(?:svg|png|jpe?g))/gi)) add(m[1], tag);
     } catch {}
     try {
       const api = `https://${lang}.wikipedia.org/w/api.php?action=query&titles=${encodeURIComponent(title)}&prop=images&imlimit=500&redirects=1&format=json&origin=*`;
@@ -112,17 +121,40 @@ export async function discoverAllCoatCandidates({ placeName, localLang, iso3, wi
     } catch {}
   }));
 
-  if (iso3 && placeName) {
+  if (placeName) {
     try {
       const ascii = placeName.replace(/İ/g, "I").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-      const prefix = `${iso3.toUpperCase()}_${ascii.replace(/\s+/g, "_")}`;
-      const cm = `https://wikimedia.org{encodeURIComponent(prefix)}&ailimit=10&format=json&origin=*`;
-      const d = await fetch(cm, { headers: HEADERS }).then(r => r.json());
-      for (const it of d?.query?.allimages || []) add(it.name, "commons-prefix");
-      if (iso3.toUpperCase() === "AUT") {
-        const wAt = `Wappen_at_${ascii.toLowerCase().replace(/\s+/g, "_")}`;
-        const d2 = await fetch(`https://wikimedia.org{encodeURIComponent(wAt)}&ailimit=5&format=json&origin=*`, { headers: HEADERS }).then(r => r.json());
-        for (const it of d2?.query?.allimages || []) add(it.name, "commons-prefix");
+      const slugUnder = ascii.replace(/\s+/g, "_");
+      const learnedPrefs = Object.entries(LEARNED.byIso?.[iso2.toLowerCase()]?.prefixes || {})
+        .filter(([, w]) => w > 0)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 3)
+        .map(([p]) => `${p}${slugUnder}`);
+
+      const prefixes = Array.from(new Set([
+        ...(iso3 ? [`${iso3.toUpperCase()}_${slugUnder}`] : []),
+        ...(countryCfg?.coatPrefixes || []).map(tpl => tpl.replace("{place}", slugUnder).replace("{place_lower}", slugUnder.toLowerCase())),
+        ...learnedPrefs,
+        `Coat_of_Arms_of_${slugUnder}`,
+        `Wappen_${slugUnder}`,
+        `Blason_${slugUnder}`,
+        `Stemma_${slugUnder}`,
+        `Herb_${slugUnder}`,
+        `Escudo_${slugUnder}`
+      ]));
+
+      for (const prefix of prefixes.slice(0, 6)) {
+        const cm = `https://wikimedia.org{encodeURIComponent(prefix)}&ailimit=5&format=json&origin=*`;
+        const d = await fetch(cm, { headers: HEADERS }).then(r => r.json());
+        for (const it of d?.query?.allimages || []) add(it.name, "commons-prefix");
+        if (map.size >= 6) break;
+      }
+
+      if (map.size < 3) {
+        const term = countryCfg?.coatSearchTerm || "coat of arms wappen blason herb stemma escudo";
+        const sq = `https://wikimedia.org{encodeURIComponent(`${term} ${placeName}`)}&format=json&origin=*`;
+        const sd = await fetch(sq, { headers: HEADERS }).then(r => r.json());
+        for (const it of sd?.query?.search || []) add(it.title, "commons-search");
       }
     } catch {}
   }
@@ -130,6 +162,7 @@ export async function discoverAllCoatCandidates({ placeName, localLang, iso3, wi
   if (iso3?.toUpperCase() === "SVK") {
     for (const u of await fetchSlovakHeraldry(placeName)) add(u, "sk-heraldreg");
   }
+
   return Array.from(map.entries())
     .map(([commons, srcs]) => {
       const sources = Array.from(srcs);
@@ -140,10 +173,9 @@ export async function discoverAllCoatCandidates({ placeName, localLang, iso3, wi
     .slice(0, 9);
 }
 
-
 export async function fetchSlovakHeraldry(placeName) {
   try {
-    const base = "https://ives.minv.sk/heraldreg/";
+    const base = "https://minv.sk";
     const page1 = await fetch(base, { headers: HEADERS });
     if (!page1.ok) return [];
     const cookie = (page1.headers.get("set-cookie") || "").split(";")[0];
@@ -167,13 +199,13 @@ export async function fetchSlovakHeraldry(placeName) {
     });
     if (!res2.ok) return [];
     const html2 = await res2.text();
-    const detailRel = html2.match(/href=["']([^"']*wp_detail\.aspx\?ID=\d+[^"']*)["']/i)?.[1];
+    const detailRel = html2.match(/href=["']([^"']*(?:wp_detail\.aspx\?ID=\d+|detail\?id_nositel=\d+)[^"']*)["']/i)?.[1];
     const targetHtml = detailRel
       ? await fetch(new URL(detailRel, base).href, { headers: { ...HEADERS, ...(cookie ? { Cookie: cookie } : {}) } }).then(r => r.ok ? r.text() : "")
       : html2;
 
     return [...targetHtml.matchAll(/<img[^>]+src=["']([^"']+\.(?:png|jpg|jpeg|gif|svg))["']/gi)]
       .map(m => new URL(m[1], base).href)
-      .filter(u => !/logominv|pecathrsrm|banner|icon/i.test(u));
+      .filter(u => !/logominv|pecathrsrm|banner|icon|VLAJKY/i.test(u));
   } catch { return []; }
 }

@@ -1,3 +1,5 @@
+import { execFileSync } from "node:child_process";
+import os from "node:os";
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -5,8 +7,40 @@ import { createRequire } from "node:module";
 
 const req = createRequire(import.meta.url);
 let sharp = null;
-try { sharp = req("sharp"); } catch { try { sharp = req("../../node_modules/sharp"); } catch {} }
+for (const p of ["sharp", path.resolve("node_modules/sharp"), path.resolve("scripts/discover/node_modules/sharp")]) {
+  try { sharp = req(p); if (sharp) break; } catch {}
+}
+if (!sharp) console.warn("[WARN] sharp module not loaded; raster sanitization disabled");
 const MAX_PX = 800;
+
+function sanitizeWithSips(srcBuf) {
+  const tmpIn = path.join(os.tmpdir(), `erby_${process.pid}_${Date.now()}_${Math.random().toString(36).slice(2)}.img`);
+  const tmpOut = tmpIn + ".jpg";
+  try {
+    fs.writeFileSync(tmpIn, srcBuf);
+    execFileSync("sips", ["-s", "format", "jpeg", "-s", "formatOptions", "85", "-Z", String(MAX_PX), tmpIn, "--out", tmpOut], { stdio: "ignore" });
+    if (!fs.existsSync(tmpOut)) return null;
+    const out = fs.readFileSync(tmpOut);
+    return out.length > 32 ? { buf: out, ext: "jpg" } : null;
+  } catch { return null; }
+  finally { try { fs.unlinkSync(tmpIn); } catch {} try { fs.unlinkSync(tmpOut); } catch {} }
+}
+
+function measureWithSips(buf) {
+  const tmpIn = path.join(os.tmpdir(), `erby_m_${process.pid}_${Date.now()}_${Math.random().toString(36).slice(2)}`);
+  try {
+    fs.writeFileSync(tmpIn, buf);
+    const out = execFileSync("sips", ["-g", "pixelWidth", "-g", "pixelHeight", tmpIn], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
+    const w = Number((out.match(/pixelWidth:\s*(\d+)/) || [])[1] || 0);
+    const h = Number((out.match(/pixelHeight:\s*(\d+)/) || [])[1] || 0);
+    if (!w || !h) return { score: 0, dim: "0x0", ext: "" };
+    const aspect = w / h;
+    if (aspect > 1.35 || aspect < 0.68) return { score: 1, dim: "100x10", ext: "jpg" };
+    return { score: w * h, dim: `${w}x${h}`, ext: "jpg" };
+  } catch { return { score: 0, dim: "0x0", ext: "" }; }
+  finally { try { fs.unlinkSync(tmpIn); } catch {} }
+}
+
 
 async function scoreHeraldry(buf, origW, origH) {
   const aspect = origW / Math.max(1, origH);
@@ -40,7 +74,7 @@ async function scoreHeraldry(buf, origW, origH) {
 }
 
 export async function sanitizeMedia(buf, isSvg) {
-  if (!buf || buf.length < 16 || !sharp) return null;
+  if (!buf || buf.length < 16) return null;
   try {
     let src = buf;
     if (isSvg) {
@@ -50,6 +84,7 @@ export async function sanitizeMedia(buf, isSvg) {
       if (!m) return null;
       src = Buffer.from(m[1].replace(/\s+/g, ""), "base64");
     }
+    if (!sharp) return sanitizeWithSips(src);
     const img = sharp(src), m = await img.metadata();
     if (!m.width || !m.height) return null;
     const out = await img.resize(MAX_PX, MAX_PX, { fit: "inside", withoutEnlargement: true }).flatten({ background: "#ffffff" }).jpeg({ quality: 85, mozjpeg: true }).toBuffer();
@@ -67,7 +102,7 @@ export async function measureBuffer(buf) {
     const { conf } = await scoreHeraldry(buf, 500, 500);
     return conf < 0.45 ? { score: 1, dim: "100x10", ext: "svg" } : { score: 100000000, dim: "SVG", ext: "svg" };
   }
-  if (!sharp) return { score: 0, dim: "0x0", ext: "" };
+  if (!sharp) return measureWithSips(buf);
   try {
     const m = await sharp(buf).metadata();
     if (!m.width || !m.height) return { score: 0, dim: "0x0", ext: "" };
@@ -82,10 +117,11 @@ export function saveWithBackup(targetDir, slug, ext, buf) {
   for (const f of fs.readdirSync(targetDir)) {
     if (!f.startsWith(`${slug}.`) || /\.v\d+\./.test(f)) continue;
     const oldPath = path.join(targetDir, f);
-    if (f.endsWith(".jpg") || f.endsWith(".png")) {
+    const ext = path.extname(f).toLowerCase();
+    if (ext === ".jpg" || ext === ".png" || ext === ".svg") {
       let v = 1;
-      while (fs.existsSync(path.join(targetDir, `${slug}.v${v}.jpg`))) v++;
-      fs.renameSync(oldPath, path.join(targetDir, `${slug}.v${v}.jpg`));
+      while (fs.existsSync(path.join(targetDir, `${slug}.v${v}${ext}`))) v++;
+      fs.renameSync(oldPath, path.join(targetDir, `${slug}.v${v}${ext}`));
     } else { fs.unlinkSync(oldPath); }
   }
   const filePath = path.join(targetDir, `${slug}.${ext}`);
@@ -96,35 +132,52 @@ export function saveWithBackup(targetDir, slug, ext, buf) {
 export const scanCache = async (d, k) => (await Promise.all(
   fs.readdirSync(d).filter(f => !/\.v\d+\./.test(f)).map(async f => {
     let p = path.join(d, f), b = fs.readFileSync(p), sl = path.parse(f).name;
-    const c = await sanitizeMedia(b, f.endsWith(".svg"));
-    if (!c) { fs.unlinkSync(p); return { score: 0 }; }
-    if (c.ext !== path.extname(f).slice(1)) { p = saveWithBackup(d, sl, c.ext, c.buf); b = c.buf; }
+    // Already-cached files do not need re-sanitization or deletion
+    
     const m = await measureBuffer(b);
-    if (m.score <= 0) { fs.unlinkSync(p); return { score: 0 }; }
+    if (m.score <= 0) return { score: 0 };
     return { kind: k, slug: sl, path: p, dim: m.dim, score: Math.round(m.score) };
   })
 )).filter(x => x.score > 0);
 
 export async function downloadAlternativeCoats(coatsDir, slug, candidates, fetchFn, localLang = "en") {
   const alts = [], seenHashes = new Set();
-  for (let i = 0; i < Math.min(9, candidates.length); i++) {
-    const c = candidates[i];
-    const encoded = encodeURIComponent(c.commons);
-    const urls = [
-      "https://wikimedia.org" + encoded,
-      ...(localLang && localLang !== "en" ? ["https://" + localLang + ".wikipedia.org/wiki/Special:FilePath/" + encoded] : []),
-      "https://wikipedia.org" + encoded
-    ];
-    let r = null, usedUrl = urls[0];
-    for (const u of urls) {
-      usedUrl = u;
-      r = await fetchFn(u, 8000);
-      if (r && r.buf && !/html|text/i.test(r.ct)) break;
-      r = null;
-    }
-    if (!r) { console.log("[ALT-SKIP-FETCH]", slug, c.commons, usedUrl); continue; }
+  const sliced = candidates.slice(0, 9);
+  const directUrls = new Map();
+  const wikiFiles = sliced.filter(c => !/^https?:\/\//i.test(c.commons)).map(c => c.commons);
+
+  for (const host of ["commons.wikimedia.org", ...(localLang && localLang !== "en" ? [`${localLang}.wikipedia.org`] : []), "en.wikipedia.org"]) {
+    const missing = wikiFiles.filter(f => !directUrls.has(f));
+    if (!missing.length) break;
+    const titles = missing.map(f => "File:" + f.replace(/_/g, " ")).join("|");
+    const api = `https://${host}/w/api.php?action=query&titles=${encodeURIComponent(titles)}&prop=imageinfo&iiprop=url&format=json&origin=*`;
+    const res = await fetchFn(api, 6000);
+    if (!res || !res.buf) continue;
+    try {
+      const json = JSON.parse(res.buf.toString("utf8"));
+      const normMap = new Map();
+      for (const n of json?.query?.normalized || []) normMap.set(n.to, n.from);
+      for (const p of Object.values(json?.query?.pages || {})) {
+        const u = p?.imageinfo?.[0]?.url;
+        if (!u) continue;
+        const origTitle = normMap.get(p.title) || p.title;
+        const cleanNorm = origTitle.replace(/^[^:]+:/, "").replace(/\s+/g, "_").toLowerCase();
+        for (const orig of missing) {
+          if (orig.replace(/\s+/g, "_").toLowerCase() === cleanNorm) directUrls.set(orig, u);
+        }
+      }
+    } catch {}
+  }
+
+  for (let i = 0; i < sliced.length; i++) {
+    const c = sliced[i];
+    const url = /^https?:\/\//i.test(c.commons)
+      ? c.commons
+      : (directUrls.get(c.commons) || `https://wikimedia.org{encodeURIComponent(c.commons)}`);
+    const r = await fetchFn(url, 8000);
+    if (!r || !r.buf || /html|text/i.test(r.ct)) { console.log("[ALT-SKIP-FETCH]", slug, c.commons, url, r?.ct || "no-res"); continue; }
     const s = await sanitizeMedia(r.buf, /<svg/i.test(r.buf.subarray(0, 512).toString("utf8")));
-    if (!s) continue;
+    if (!s) { console.log("[ALT-SKIP-SANITIZE]", slug, c.commons); continue; }
     const meas = await measureBuffer(s.buf);
     if (meas.score <= 0) { console.log("[ALT-SKIP-SCORE]", slug, c.commons, meas); continue; }
     const h = crypto.createHash("sha1").update(s.buf).digest("hex");
