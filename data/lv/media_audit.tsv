@@ -1,24 +1,461 @@
 name	region	lat	lon	tier	coa_file	coa_url	coa_dim	flag_file	flag_url	flag_dim
-Cēsis	Latvia	57.313055555	25.274722222	town	Cesis COA.svg	data/lv/media/coats/c-sis.svg	SVG	Cesis flag.svg	data/lv/media/flags/c-sis.svg	SVG
-Sigulda	Latvia	57.153888888	24.854444444	town	Coat of Arms of Sigulda.svg	data/lv/media/coats/sigulda.svg	SVG	Flag of Sigulda.svg	data/lv/media/flags/sigulda.svg	SVG
-Amatciems	Latvia	57.220555555	25.301388888	village		data/lv/media/coats/amatciems.svg	SVG		data/lv/media/flags/amatciems.svg	SVG
-Apšuriņķis	Latvia	56.723611111	25.994444444	village		data/lv/media/coats/apsuri-is.svg	SVG		data/lv/media/flags/apsuri-is.jpg	285x342
-Endžeļi (ciems)	Latvia	56.5328	26.3161	village		data/lv/media/coats/endze-i-ciems.svg	SVG		data/lv/media/flags/endze-i-ciems.svg	SVG
-Kazradži	Latvia	56.55888889	27.08666667	village		data/lv/media/coats/kazradzi.svg	SVG		data/lv/media/flags/kazradzi.svg	SVG
-Mežrozes	Latvia	56.379444444	24.985	village		data/lv/media/coats/mezrozes.svg	SVG		data/lv/media/flags/mezrozes.svg	SVG
+Cēsis	Cēsu novads	57.313055555	25.274722222	town	Cesis COA.svg	data/lv/media/coats/c-sis.svg	SVG	Cesis flag.svg	data/lv/media/flags/c-sis.svg	SVG
+Sigulda	Siguldas novads	57.153888888	24.854444444	town	Coat of Arms of Sigulda.svg	data/lv/media/coats/sigulda.svg	SVG	Flag of Sigulda.svg	data/lv/media/flags/sigulda.svg	SVG
+Amatciems	Drabešu pagasts	57.220555555	25.301388888	village		data/lv/media/coats/amatciems.svg	SVG		data/lv/media/flags/amatciems.svg	SVG
+Apšuriņķis	Kalsnavas pagasts	56.723611111	25.994444444	village		data/lv/media/coats/apsuri-is.svg	SVG		data/lv/media/flags/apsuri-is.jpg	285x342
+Endžeļi (ciems)	Mežāres pagasts	56.5328	26.3161	village		data/lv/media/coats/endze-i-ciems.svg	SVG		data/lv/media/flags/endze-i-ciems.svg	SVG
+Kazradži	Kantinieku pagasts	56.55888889	27.08666667	village		data/lv/media/coats/kazradzi.svg	SVG		data/lv/media/flags/kazradzi.svg	SVG
+Mežrozes	Mazzalves pagasts	56.379444444	24.985	village		data/lv/media/coats/mezrozes.svg	SVG		data/lv/media/flags/mezrozes.svg	SVG
 Mārtiņsala	Latvia	56.84166667	24.32777778	village		data/lv/media/coats/m-rti-sala.svg	SVG		data/lv/media/flags/m-rti-sala.svg	SVG
-Pauļuki	Latvia	56.8417	24.7394	village		data/lv/media/coats/pau-uki.svg	SVG		data/lv/media/flags/pau-uki.svg	SVG
-Rundāle	Latvia	56.42667	23.98528	village		data/lv/media/coats/rund-le.svg	SVG		data/lv/media/flags/rund-le.svg	SVG
-Sudrabkalni	Latvia	56.433333333	25.050833333	village		data/lv/media/coats/sudrabkalni.svg	SVG		data/lv/media/flags/sudrabkalni.svg	SVG
-Vecliepāja	Latvia	56.5	21.01666667	village		data/lv/media/coats/vecliep-ja.svg	SVG		data/lv/media/flags/vecliep-ja.svg	SVG
-Velnciems	Latvia	56.530833333	21.027777777	village		data/lv/media/coats/velnciems.svg	SVG		data/lv/media/flags/velnciems.svg	SVG
-Ķikas	Latvia	56.3925	24.954166666	village		data/lv/media/coats/ikas.svg	SVG		data/lv/media/flags/ikas.svg	SVG
-Arone	Latvia	55.9375	26.41555556	village		data/lv/media/coats/arone.jpg	648x800		data/lv/media/flags/arone.jpg	648x800
-Mangaļsala	Latvia	57.05	24.06666667	village		data/lv/media/coats/manga-sala.jpg	432x216		data/lv/media/flags/manga-sala.jpg	432x216
+Pauļuki	Ogresgala pagasts	56.8417	24.7394	village		data/lv/media/coats/pau-uki.svg	SVG		data/lv/media/flags/pau-uki.svg	SVG
+Rundāle	Rundāles novads	56.42667	23.98528	village		data/lv/media/coats/rund-le.svg	SVG		data/lv/media/flags/rund-le.svg	SVG
+Sudrabkalni	Mazzalves pagasts	56.433333333	25.050833333	village		data/lv/media/coats/sudrabkalni.svg	SVG		data/lv/media/flags/sudrabkalni.svg	SVG
+Vecliepāja	Liepāja	56.5	21.01666667	village		data/lv/media/coats/vecliep-ja.svg	SVG		data/lv/media/flags/vecliep-ja.svg	SVG
+Velnciems	Liepāja	56.530833333	21.027777777	village		data/lv/media/coats/velnciems.svg	SVG		data/lv/media/flags/velnciems.svg	SVG
+Ķikas	Mazzalves pagasts	56.3925	24.954166666	village		data/lv/media/coats/ikas.svg	SVG		data/lv/media/flags/ikas.svg	SVG
+Alūksnes novads	Latvija	57.3833	27.1	village	Alūksne novads COA.svg	data/lv/media/coats/al-ksnes-novads.jpg	800x800	Alūksnes novada karogs.svg		0x0
+Arone	Sventes pagasts	55.9397	26.4139	village		data/lv/media/coats/arone.jpg	648x800		data/lv/media/flags/arone.jpg	648x800
+Dienvidkurzemes novads	Latvija	56.55	21.15	village	Dienvidkurzemes novada ģerbonis.svg	data/lv/media/coats/dienvidkurzemes-novads.jpg	800x800	Dienvidkurzemes novada karogs.svg		0x0
+Ilūkste	Ilūkstes rajons	55.978055555	26.296666666	village	Coat of Arms of Ilūkste.svg	data/lv/media/coats/il-kste.jpg	675x800			0x0
+Ilūkstes novads	Latvija	55.98333333	26.3	village	LVA Ilūkstes novads COA.png	data/lv/media/coats/il-kstes-novads.jpg	675x800	LVA Ilūkstes novads flag.png		0x0
+Jelgavas novads	Latvija	56.6525	23.72277778	village	Jelgavas novads COA.svg	data/lv/media/coats/jelgavas-novads.jpg	800x451	Jelgavas novada karogs.svg		0x0
+Jūrmala	Latvija	56.9665	23.722111111	village	Coat of Arms of Jūrmala.svg	data/lv/media/coats/j-rmala.jpg	800x800	Flag of Jurmala.svg		0x0
+Maltas pagasts	Rēzeknes novads	56.31503863	27.18877594	village	LVA Maltas pagasts COA.png	data/lv/media/coats/maltas-pagasts.jpg	665x800			0x0
+Mērsraga novads	Latvija	57.333333333	23.116666666	village	Mērsraga novads COA.png	data/lv/media/coats/m-rsraga-novads.jpg	655x800	Mērsraga novads Flag.png		0x0
+Rīga	Latvija	56.9475	24.106944444	village	Greater Coat of Arms of Riga - for display.svg	data/lv/media/coats/r-ga.jpg	570x800	Flag of Riga.svg		0x0
+Stradu pagasts	Gulbenes novads	57.111111111	26.8525	village	Stradu pagasts COA.svg	data/lv/media/coats/stradu-pagasts.jpg	800x800			0x0
+Mangaļsala	Ziemeļu rajons	57.05	24.06666667	village		data/lv/media/coats/manga-sala.jpg	432x216		data/lv/media/flags/manga-sala.jpg	432x216
 Šķirāni	Latvia	56.33666667	24.44027778	village		data/lv/media/coats/s-ir-ni.jpg	409x495		data/lv/media/flags/s-ir-ni.svg	SVG
-Apšukolns	Latvia	56.075833333	26.076666666	village			0x0			0x0
-Bungas	Latvia	56.2486	27.3449	village			0x0			0x0
+Ķemeri	Jūrmala	56.93833334	23.48944445	town			0x0			0x0
+Abavas pagasts	Talsu novads	57.06312318	22.51509676	village	Abavas pagasta ģerbonis.svg		0x0			0x0
+Abragciems	Engures pagasts	57.20277778	23.20305556	village	LVA Engures pagasts COA.png		0x0			0x0
+Abrenes apriņķis	Latvija	57.064125	27.919681	village	Abrenes apriņķa ģerbonis.svg		0x0			0x0
+Aglonas novads	Latvija	56.126132	27.014265	village	Aglonas novads COA.svg		0x0	Aglona novads Flag.png		0x0
+Ainaži	Limbažu novads	57.863611111	24.358611111	village	Ainazi COA.svg		0x0	LVA Ainaži flag.png		0x0
+Aizkraukle	Aizkraukles novads	56.600833333	25.255	village	Aizkraukle COA.svg		0x0	Aizkraukle flag.svg		0x0
+Aizkraukles novads	Latvija	56.604166666	25.253888888	village	Aizkraukles novads COA.svg		0x0			0x0
+Aizkraukles rajons	Latvijas PSR	56.65	25.25	village	Aizkraukles rajons COA.png		0x0			0x0
+Aizpute	Dienvidkurzemes novads	56.721111111	21.601666666	village	Aizpute COA.svg		0x0	LVA Aizpute flag.png		0x0
+Aizputes novads	Latvija	56.716667	21.6	village	Aizputes novads COA.svg		0x0	Flag of Aizpute Municipality.svg		0x0
+Aknīste	Jēkabpils novads	56.162222222	25.741111111	village	Akniste COA.svg		0x0			0x0
+Allažu pagasts	Siguldas novads	57.04836367	24.78765882	village	Allažu pagasta ģerbonis.svg		0x0			0x0
+Aloja	Limbažu novads	57.766944444	24.882777777	village	Coat of Arms of Aloja.svg		0x0	Flag of Aloja.svg		0x0
+Alojas novads	Latvija	57.782222222	24.83	village	Alojas novads COA.svg		0x0			0x0
+Alsunga	Alsungas pagasts	56.980277777	21.566666666	village	Alsungas novads COA.svg		0x0			0x0
+Alsungas novads	Latvija	56.981666666	21.566944444	village	Alsungas novads COA.svg		0x0			0x0
+Alsungas pagasts	Kuldīgas novads	56.975	21.555277777	village	Alsungas pagasta ģerbonis.svg		0x0			0x0
+Alūksne	Alūksnes novads	57.423888888	27.050277777	village	Aluksne COA.svg		0x0	Aluksne flag.svg		0x0
+Amatas novads	Latvija	57.2	25.15	village	LVA Amatas novads COA.png		0x0			0x0
+Ances pagasts	Ventspils novads	57.52557856	22.04841378	village	Ances pagasta ģerbonis.svg		0x0			0x0
+Ape	Smiltenes novads	57.539166666	26.692777777	village	Ape COA.svg		0x0			0x0
+Apes novads	Latvija	57.4667	26.6167	village	LVA Apes novads COA.png		0x0			0x0
+Apvienotā Baltijas hercogiste	Latvia	56.948888888	24.106388888	village	Baltic coat of arms.svg		0x0	United Baltic Duchy flag.svg		0x0
+Apšukolns	Bebrenes pagasts	56.075833333	26.076666666	village			0x0			0x0
+Aronas pagasts	Madonas novads	56.90539903	26.09660043	village	Aronas pagasta ģerbonis.svg		0x0			0x0
+Auce	Dobeles novads	56.461111111	22.894166666	village	Auce COA.svg		0x0			0x0
+Auces novads	Latvija	56.5	22.95	village	Auces novads COA.png		0x0	Flag of Auces novads.png		0x0
+Augšdaugavas novads	Latvija	55.916666666	26.5	village	Augšdaugavas novada ģerbonis.svg		0x0	Flag of Augšdaugava Municipality.svg		0x0
+Babītes novads	Latvija	56.888888888	23.766111111	village	Babītes novads COA.svg		0x0	Babītes novads Flag.png		0x0
+Babītes pagasts	Mārupes novads	56.89547768	23.8179183	village	Babītes pagasta ģerbonis.svg		0x0			0x0
+Baldone	Ķekavas novads	56.7425	24.390833333	village	Baldone COA.svg		0x0	BaldonesPilsetasKarogs2.jpg		0x0
+Baldones novads	Latvija	56.73333333	24.38333333	village	Baldones novads COA.svg		0x0	Flag of Baldone municipality.png		0x0
+Balgales pagasts	Talsu novads	57.18271175	22.87429858	village	Balgales pagasta ģerbonis.svg		0x0	Balgale parish flag.png		0x0
+Baloži	Ķekavas novads	56.875	24.119444444	village	Coat of Arms of Baloži.svg		0x0	Flag of Baloži.svg		0x0
+Baltinavas novads	Latvija	56.95	27.65	village	Baltinavas novads COA.svg		0x0	Baltinavas novads Flag.png		0x0
+Balvi	Balvu novads	57.129166666	27.266666666	village	Coat of Arms of Balvi.svg		0x0	Flag of Balvi.svg		0x0
+Balvu novads	Latvija	57.13333333	27.25	village	Balvu novads COA.svg		0x0	Flag of Balvu novads.png		0x0
+Barkavas pagasts	Madonas novads	56.7314909	26.59411729	village	Barkavas pagasta ģerbonis.svg		0x0			0x0
+Bauska	Bauskas novads	56.406666666	24.1875	village	Bauska COA.svg		0x0	Bauska flag.svg		0x0
+Bauskas novads	Latvija	56.41666667	24.28333333	village	LVA Bauskas novads COA.png		0x0	Flag of Bauskas novads.png		0x0
+Bauskas rajons	Latvija	56.4	24.183333333	village	Bauskas rajona ģerbonis.svg		0x0			0x0
+Beverīnas novads	Latvija	57.5	25.45	village	COA of Beverīnas novads.PNG		0x0	Beverīnas novada karogs.png		0x0
+Birzgales pagasts	Ogres novads	56.631388888	24.752777777	village	Birzgales pagasta ģerbonis.svg		0x0			0x0
+Bishopric of Samland	Latvia	54.706389	20.511667	village	Herb diecezji sambijskiej.svg		0x0			0x0
+Brantu pagasts	Smiltenes novads	57.37603856	25.79835571	village	Brantu pagasta ģerbonis.svg		0x0			0x0
+Braslavas pagasts	Limbažu novads	57.73906426	25.01899371	village	LVA Braslavas pagasts COA.png		0x0			0x0
+Brocēni	Saldus novads	56.683333333	22.566388888	village	Coat of Arms of Brocēni.svg		0x0	Brocēnu pilsētas karogs.png		0x0
+Brocēnu novads	Latvija	56.73333333	22.65	village	Brocēnu novads COA.svg		0x0	BROCENU NOVADA KAROGS.png		0x0
+Brunavas pagasts	Bauskas novads	56.30831176	24.43179613	village	LVA Brunavas pagasts COA.png		0x0			0x0
+Brīvzemnieku pagasts	Limbažu novads	57.6696938	24.95466863	village	LVA Brīvzemnieku pagasts COA.png		0x0			0x0
+Bungas	Mākoņkalna pagasts	56.2519	27.348	village			0x0			0x0
+Burtnieku novads	Latvija	57.694722222	25.275	village	Burtnieku novads COA.svg		0x0	Flag of Burtnieki Municipality.svg		0x0
+Bārbeles pagasts	Bauskas novads	56.4628334	24.61132094	village	Bārbeles pagasta ģerbonis.svg		0x0			0x0
+Bēnes pagasts	Dobeles novads	56.45843079	23.06967759	village	Bēnes pagasta ģerbonis.svg		0x0	Bēnes pagasta karogs.svg		0x0
+Bērzaunes pagasts	Madonas novads	56.82982931	25.98741514	village	Bērzaunes pagasta ģerbonis.svg		0x0			0x0
+Carnikavas novads	Latvija	57.11666667	24.23333333	village	Carnikavas novads COA since 2015.png		0x0	LVA Carnikavas novads flag.png		0x0
+Carnikavas pagasts	Ādažu novads	57.11666667	24.23333333	village	Carnikavas pagasts COA.svg		0x0			0x0
+Cenu pagasts	Jelgavas novads	56.69985437	23.85465956	village	Cenu pagasts COA.svg		0x0			0x0
+Ceraukste	Ceraukstes pagasts	56.36027778	24.28944444	village	LVA Ceraukstes pagasts COA.png		0x0			0x0
+Ceraukstes pagasts	Bauskas novads	56.37166669	24.2964635	village	Ceraukstes pagasta ģerbonis.svg		0x0			0x0
+Cesvaine	Madonas novads	56.968333333	26.306666666	village	Coat of Arms of Cesvaine.svg		0x0	Flag of Cesvaine.png		0x0
+Ciblas novads	Latvija	56.55	27.883333333	village	Ciblas novads COA.png		0x0	Flag of Ciblas novads.png		0x0
+Codes pagasts	Bauskas novads	56.46983256	24.20778322	village	Codes pagasta ģerbonis.svg		0x0			0x0
+Cēres pagasts	Tukuma novads	57.107222222	22.869444444	village	Cēres pagasta ģerbonis.svg		0x0			0x0
+Cēsu novads	Latvija	57.26666667	25.38333333	village	LVA Cēsu novads COA.png		0x0			0x0
+Cēsu rajons	Latvia	57.316666666	25.266666666	village	Cēsu rajona ģerbonis.svg		0x0			0x0
+Cēsu vaivadija	Pārdaugavas hercogiste	57.3093	25.2728	village	POL Inflanty IRP COA.svg		0x0			0x0
+Dagda	Krāslavas novads	56.094722222	27.536944444	village	Coat of Arms of Dagda.svg		0x0	Flag of Dagda.svg		0x0
+Dagdas novads	Latvija	56.166666666	27.666666666	village	Dagdas novads COA.png		0x0	Flag of Dagdas novads.png		0x0
+Daugavpils	Latvija	55.871388888	26.516111111	village	Coat of arms of Daugavpils.svg		0x0	Flag of Daugavpils.svg		0x0
+Daugavpils novads	Latvija	55.883333333	26.7	village	Daugavpils municipality COA.png		0x0	Flag of Daugavpils Municipality.png		0x0
+Daugavpils rajons	Latvia	55.883333333	26.533333333	village	Daugavpils rajona ģerbonis.svg		0x0			0x0
+Daugmales pagasts	Ķekavas novads	56.816666666	24.416666666	village	Daugmales pagasta ģerbonis.svg		0x0			0x0
+Degoles pagasts	Tukuma novads	56.87653187	23.13862471	village	Degoles pagasta ģerbonis.svg		0x0			0x0
+Demenes pagasts	Augšdaugavas novads	55.73547097	26.59242459	village	Demenes pagasta ģerbonis.svg		0x0	LVA Demenes pagasts flag.png		0x0
+Dikļu pagasts	Valmieras novads	57.58172863	25.05188618	village	Dikļu pagasta ģerbonis.svg		0x0			0x0
+Dobele	Dobeles novads	56.625833333	23.281111111	village	Dobele COA.svg		0x0	Dobele flag.svg		0x0
+Dobeles novads	Latvija	56.65	23.23333333	village	LVA Dobeles novads COA.png		0x0	LVA Dobeles novads flag.png		0x0
+Drustu pagasts	Smiltenes novads	57.24323087	25.89235725	village	Drustu pagasta ģerbonis.svg		0x0			0x0
+Dundagas novads	Latvija	57.51666667	22.35	village	Dundagas novads COA.svg		0x0	Flag of Dundaga Municipality.jpg		0x0
+Dundagas pagasts	Talsu novads	57.5395433	22.38523394	village	Dundagas pagasts COA.svg		0x0			0x0
+Durbe	Dienvidkurzemes novads	56.588333333	21.368888888	village	Durbe COA.svg		0x0	Durbe flag.svg		0x0
+Durbes novads	Latvija	56.61666667	21.36666667	village	Durbes novads COA.svg		0x0	Durbes novada karogs.png		0x0
+Dzelzavas pagasts	Madonas novads	56.99361663	26.47428964	village	Dzelzavas pagasta ģerbonis.svg		0x0			0x0
+Dzērbenes pagasts	Cēsu novads	57.21997216	25.66512191	village	Dzērbenes pagasta ģerbonis.svg		0x0			0x0
+Dāviņu pagasts	Bauskas novads	56.50128032	24.35586068	village	Dāviņu pagasta ģerbonis.svg		0x0			0x0
+Džūkstes pagasts	Tukuma novads	56.78994631	23.31348747	village	Džūkstes pagasts COA.svg		0x0			0x0
+Elejas pagasts	Jelgavas novads	56.42086472	23.70470507	village	Elejas pagasta ģerbonis.svg		0x0			0x0
+Engures novads	Latvija	56.955	23.33805556	village	Engures novads COA.png		0x0	Engures novads Flag.png		0x0
+Engures pagasts	Tukuma novads	57.16847823	23.19105213	village	Engures pagasta ģerbonis.svg		0x0			0x0
 Ennisile	Latvia	57.2	24.595	village			0x0			0x0
-Grāveri	Latvia	56.33194444	26.17777778	village			0x0		data/lv/media/flags/gr-veri.svg	SVG
-Mežciems	Latvia	56.9681452	24.2360846	village			0x0			0x0
-Ķīšupe	Latvia	57.274722222	24.4475	village			0x0			0x0
+Gailīšu pagasts	Bauskas novads	56.31744372	24.21351726	village	Gailīšu pagasta ģerbonis.svg		0x0			0x0
+Garkalnes novads	Latvija	57.0475	24.420555555	village	LVA Garkalnes novads COA.png		0x0	Flag of Garkalne Municipality.svg		0x0
+Gaujienas pagasts	Smiltenes novads	57.51306335	26.42247681	village	Gaujienas pagasta ģerbonis.svg		0x0			0x0
+Grobiņa	Dienvidkurzemes novads	56.5375	21.1675	village	Grobina COA.svg		0x0	Flag of Grobiņa.png		0x0
+Grobiņas novads	Latvija	56.533333333	21.15	village	Grobiņas novads COA.svg		0x0	Grobiņas novada karogs.svg		0x0
+Grāveri	Jersikas pagasts	56.33194444	26.17777778	village			0x0		data/lv/media/flags/gr-veri.svg	SVG
+Grīva	Daugavpils	55.85916667	26.52083333	village	Griva COA.svg		0x0			0x0
+Gudenieku pagasts	Kuldīgas novads	56.88735925	21.61946886	village	Gudenieku pagasta ģerbonis.svg		0x0			0x0
+Gulbene	Gulbenes novads	57.175	26.756388888	village	Coat of Arms of Gulbene.svg		0x0	Flag of Gulbene.svg		0x0
+Gulbenes novads	Latvija	57.18194444	26.76388889	village	LVA Gulbenes novads COA.png		0x0	LVA Gulbenes novads flag.png		0x0
+Iecava	Bauskas novads	56.6	24.2	village	Iecavas pilsētas ģerbonis.svg		0x0	Flag of Iecava.png		0x0
+Iecavas novads	Latvija	56.58333333	24.18333333	village	Iecavas novads COA.svg		0x0	Flag of Iecavas novads.png		0x0
+Ikšķile	Ogres novads	56.836666666	24.496388888	village	Coat of Arms of Ikšķile.svg		0x0	Flag of Ikšķile.svg		0x0
+Ikšķiles novads	Latvija	56.833333333	24.483333333	village	Coat of Arms of Ikšķiles novads.svg		0x0	Ikšķiles novada karogs.png		0x0
+Ilzenes pagasts	Alūksnes novads	57.38385728	26.67929061	village	Ilzenes pagasta ģerbonis.svg		0x0			0x0
+Inešu pagasts	Cēsu novads	57.00963652	25.8247958	village	LVA Inešu pagasts COA.png		0x0			0x0
+Inčukalna novads	Latvija	57.083333333	24.683333333	village	Inčukalna-novads-COA.png		0x0	Flag of Inčukalna novads.png		0x0
+Inčukalna pagasts	Siguldas novads	57.1022148	24.65829296	village	Inčukalna pagasta ģerbonis.svg		0x0			0x0
+Irlavas pagasts	Tukuma novads	56.853758	22.99243011	village	Irlavas pagasta ģerbonis.svg		0x0			0x0
+Jauncode	Codes pagasts	56.41805556	24.195	village	LVA Codes pagasts COA.png		0x0			0x0
+Jaungulbenes pagasts	Gulbenes novads	57.077222222	26.628888888	village	Jaungulbenes pagasta ģerbonis.png		0x0			0x0
+Jaunjelgava	Aizkraukles novads	56.6175	25.081388888	village	Jaunjelgava COA.svg		0x0			0x0
+Jaunjelgavas novads	Latvija	56.514806	25.30426	village	LVA Jaunjelgavas novads COA.png		0x0	Jaunjelgavas novads Flag.png		0x0
+Jaunlutriņu pagasts	Saldus novads	56.80450463	22.35016582	village	LVA Jaunlutriņu pagasts COA.png		0x0			0x0
+Jaunpiebalgas novads	Latvija	57.17666667	26.03527778	village	Jaunpiebalgas novads COA.png		0x0	Flag of Jaunpiebalgas novads.png		0x0
+Jaunpiebalgas pagasts	Cēsu novads	57.14507327	26.02327003	village	Jaunpiebalgas pagasts COA.svg		0x0			0x0
+Jaunpils novads	Latvija	56.73333333	23.0175	village	LVA Jaunpils novads COA.png		0x0	Jaunpils novads Flag.png		0x0
+Jaunpils pagasts	Tukuma novads	56.74697063	22.96769427	village	Jaunpils pagasts COA.svg		0x0			0x0
+Jaunsātu pagasts	Tukuma novads	56.96143689	22.9137347	village	Jaunsātu pagasta ģerbonis.svg		0x0			0x0
+Jelgava	Latvija	56.652222222	23.724444444	village	Jelgava COA great.svg		0x0	Jelgava flag.svg		0x0
+Jersikas pagasts	Līvānu novads	56.27231049	26.24484963	village	Jersikas pagasts COA.png		0x0			0x0
+Jeru pagasts	Valmieras novads	57.83912178	25.33756424	village	LVA Jeru pagasts COA.png		0x0			0x0
+Jumpravas pagasts	Ogres novads	56.675555555	24.9725	village	LVA Jumpravas pagasts COA.png		0x0			0x0
+Jēkabpils	Jēkabpils novads	56.4975	25.866388888	village	Coat of Arms of Jēkabpils.svg		0x0	Jēkabpils flag.svg		0x0
+Jēkabpils novads	Latvija	56.310555555	25.925277777	village	LVA Jēkabpils novads COA.png		0x0	Jēkabpils novads flag.png		0x0
+Jēkabpils rajons	Latvijas PSR	56.5	25.85	village	Jēkabpils rajona ģerbonis.svg		0x0			0x0
+Jūrkalnes pagasts	Ventspils novads	57.02010721	21.43579323	village	LVA Jūrkalnes pagasts COA.png		0x0			0x0
+Kabiles pagasts	Kuldīgas novads	56.96000041	22.35391399	village	Kabiles pagasta ģerbonis.svg		0x0			0x0
+Kaives pagasts	Cēsu novads	57.02541863	25.61091532	village	LVA Kaives pagasts COA.png		0x0			0x0
+Kalnciema pagasts	Jelgavas novads	56.78822459	23.60370229	village	Coat of Arms of Kalnciems.svg		0x0	Flag of Kalnciems.svg		0x0
+Kalnciems	Kalnciema pagasts	56.800555555	23.609722222	village	Coat of Arms of Kalnciems.svg		0x0	Flag of Kalnciems.svg		0x0
+Kalsnavas pagasts	Madonas novads	56.73076687	25.93848501	village	LVA Kalsnavas pagasts COA.png		0x0			0x0
+Kalupes pagasts	Augšdaugavas novads	56.08652111	26.54822757	village	LVA Kalupes pagasts COA.png		0x0			0x0
+Kandava	Tukuma novads	57.036388888	22.776111111	village	Kandava COA.svg		0x0	Kandavas pilsētas karogs.png		0x0
+Kandavas novads	Latvija	57.041388888	22.773055555	village	Kandavas novads COA.png		0x0	Kandavas novads Flag.png		0x0
+Kandavas pagasts	Tukuma novads	57.036388888	22.776111111	village	Kandavas pagasta ģerbonis.svg		0x0			0x0
+Katvaru pagasts	Limbažu novads	57.58688208	24.81205045	village	LVA Katvaru pagasts COA.png		0x0			0x0
+Kaunatas pagasts	Rēzeknes novads	56.30785841	27.59113182	village	LVA Kaunatas pagasts COA.png		0x0			0x0
+Kazdangas pagasts	Dienvidkurzemes novads	56.70440321	21.70234095	village	LVA Kazdangas pagasts COA.png		0x0			0x0
+Klidziņa	Skrīveru pagasts	56.62472222	25.08527778	village	LVA Skrīveru novads COA.png		0x0			0x0
+Kocēnu novads	Latvija	57.52027778	25.33805556	village	Kocēnu novads COA.png		0x0	Flag of Kocēnu novads.png		0x0
+Koknese	Aizkraukles novads	56.65	25.433333333	village	Kokneses ģerbonis.png		0x0	KoknesesPilsetasKarogs3.jpg		0x0
+Kokneses novads	Latvija	56.65	25.43333333	village	Kokneses novads COA.svg		0x0	Kokneses novada karogs.svg		0x0
+Kokneses pagasts	Aizkraukles novads	56.66504545	25.42532337	village	Kokneses pagasts COA.svg		0x0	LVA Kokneses pagasts flag.png		0x0
+Kolkas pagasts	Talsu novads	57.689444444	22.404444444	village	Kolkas pagasts COA.svg		0x0	Kolkas pagasta karogs.svg		0x0
+Krapes pagasts	Ogres novads	56.73758176	25.19693342	village	LVA Krapes pagasts COA.png		0x0			0x0
+Krimuldas novads	Latvija	57.21472222	24.77055556	village	Krimuldas novads COA.png		0x0	Flag of Krimuldas novads.png		0x0
+Krimuldas pagasts	Siguldas novads	57.21290101	24.79475931	village	LVA Krimuldas pagasts COA.png		0x0			0x0
+Krimūnu pagasts	Dobeles novads	56.56615693	23.39829824	village	LVA Krimūnu pagasts COA.png		0x0			0x0
+Krustpils	Krustpils pagasts	56.5117	25.8589	village	Krustpils COA.svg		0x0			0x0
+Krustpils novads	Latvija	56.544166666	26.096111111	village	Krustpils novads COA.png		0x0	Flag of Krustpils novads.png		0x0
+Krustpils pagasts	Jēkabpils novads	56.56845951	25.82766583	village	Krustpils pagasts COA.png		0x0			0x0
+Krāslava	Krāslavas novads	55.895555555	27.164444444	village	Coat of Arms of Krāslava.svg		0x0			0x0
+Krāslavas novads	Latvija	55.9	27.16666667	village	Krāslavas novads COA.png		0x0	Krāslavas novads Flag.png		0x0
+Kuldīga	Kuldīgas novads	56.967222222	21.97	village	Kuldiga COA.svg		0x0	Flag of Kuldīga.svg		0x0
+Kuldīgas novads	Latvija	56.96666667	21.96666667	village	Kuldīgas novads COA.png		0x0			0x0
+Kurmenes pagasts	Bauskas novads	56.46252379	24.84001051	village	Kurmenes pagasta ģerbonis.svg		0x0			0x0
+Kurmāles pagasts	Kuldīgas novads	56.90971487	21.85467041	village	LVA Kurmāles pagasts COA.png		0x0			0x0
+Kurzeme	Latvija	57	22	village	Coat of arms of Kurzeme.svg		0x0	Flag of Courland (state).svg		0x0
+Kurzemes bīskapija	Latvia	57.2172	21.7028	village	Piltene gerb.png		0x0			0x0
+Kārsava	Ludzas novads	56.786666666	27.673888888	village	Karsava COA.svg		0x0			0x0
+Kārsavas novads	Latvija	56.78388889	27.68472222	village	Kārsavas novads COA.svg		0x0	Flag of Kārsavas novads.png		0x0
+Kārķu pagasts	Valkas novads	57.8204722	25.62057419	village	Kārķu pagasts COA.png		0x0			0x0
+Laidu pagasts	Kuldīgas novads	56.75146588	21.84101683	village	LVA Laidu pagasts COA.png		0x0			0x0
+Laidzes pagasts	Talsu novads	57.29280147	22.63795449	village	LVA Laidzes pagasts COA.png		0x0	Laidze parish flag.png		0x0
+Lapmežciema pagasts	Tukuma novads	57.00460169	23.4650011	village	LVA Lapmežciema pagasts COA.png		0x0			0x0
+Latgale	Latvija	56.5225	27.0324	village	Coat of arms of Latgale.svg		0x0	Official flag of Latgale.svg		0x0
+Latvija	Latvia	57	25	village	Coat of arms of Latvia.svg		0x0	Flag of Latvia.svg		0x0
+Latvijas Republikas Kultūras ministrija	Rīga	56.955833333	24.111138888	village	Coat of arms of Latvia.svg		0x0			0x0
+Lauberes pagasts	Ogres novads	56.83760069	25.01506471	village	Lauberes pagasta ģerbonis.svg		0x0			0x0
+Laucienes pagasts	Talsu apriņķis	57.24378776	22.8299325	village	LVA Laucienes pagasts COA.png		0x0	Lauciene parish flag.png		0x0
+Launkalnes pagasts	Smiltenes novads	57.3442043	25.93137707	village	Launkalnes pagasta ģerbonis.JPG		0x0			0x0
+Lejasciema pagasts	Gulbenes novads	57.29896361	26.50454337	village	Coat of Arms Lejasciems.svg		0x0			0x0
+Lejasciems	Lejasciema pagasts	57.278611111	26.575277777	village	Coat of Arms Lejasciems.svg		0x0			0x0
+Lestenes pagasts	Tukuma novads	56.78068162	23.13627526	village	Lestenes pagasta ģerbonis.svg		0x0			0x0
+Lielvārde	Ogres novads	56.7175	24.810555555	village	Lielvarde COA.svg		0x0			0x0
+Lielvārdes novads	Latvija	56.7225	24.805	village	LVA Lielvārdes novads COA.png		0x0	Flag of Lielvārdes novads.png		0x0
+Liepupes pagasts	Limbažu novads	57.48448407	24.46259331	village	Coat of Arms of Liepupes pagasts.svg		0x0			0x0
+Liepāja	Latvija	56.508333333	21.011111111	village	Coat of Arms of Liepāja.svg		0x0	Flag of Liepāja.svg		0x0
+Liezēres pagasts	Madonas novads	57.01848984	26.03417184	village	COA of Liezēres pagasts.PNG		0x0			0x0
+Limbaži	Limbažu novads	57.514722222	24.713055555	village	Limbazi COA.svg		0x0	Bandera Limbazi.png		0x0
+Limbažu novads	Latvija	57.51666667	24.71666667	village	Limbažu novads COA.png		0x0			0x0
+Limbažu pagasts	Limbažu novads	57.4657189	24.69156497	village	LVA Limbažu pagasts COA.png		0x0			0x0
+Limbažu rajons	Rīgas apgabals	57.516666666	24.716666666	village	Limbažu rajona ģerbonis.svg		0x0			0x0
+Litenes pagasts	Gulbenes novads	57.183333333	27.033333333	village	LVA Litenes pagasts COA.png		0x0			0x0
+Lizuma pagasts	Gulbenes novads	57.197777777	26.351111111	village	Lizuma pagasta ģerbonis.svg		0x0			0x0
+Lubes pagasts	Talsu novads	57.454166666	22.648888888	village	Lubes pagasta ģerbonis.svg		0x0			0x0
+Lubāna	Madonas novads	56.901666666	26.722777777	village	Coat of Arms of Lubāna.svg		0x0	Flag of Lubāna.svg		0x0
+Lubānas novads	Latvija	56.9	26.716666666	village	Lubānas novads COA.svg		0x0	Lubānas novads Flag.svg		0x0
+Ludza	Ludzas novads	56.543888888	27.721111111	village	Ludza COA.svg		0x0			0x0
+Ludzas novads	Latvija	56.55	27.71666667	village	LVA Ludzas novads COA.png		0x0	Ludzas-novads-Flag.png		0x0
+Lutriņu pagasts	Saldus novads	56.7384686	22.33606836	village	LVA Lutriņu pagasts COA.png		0x0			0x0
+Lēdmanes pagasts	Ogres novads	56.7675	25	village	Lēdmanes pagasta ģerbonis.svg		0x0			0x0
+Lēdurgas pagasts	Siguldas novads	57.32192356	24.77906722	village	LVA Lēdurgas pagasts COA.png		0x0			0x0
+Lībagu pagasts	Talsu novads	57.176234	22.56238804	village	LVA Lībagu pagasts COA.png		0x0	Lībagi parish flag.png		0x0
+Līgatne	Cēsu novads	57.233611111	25.039722222	village	Ligatne COA.svg		0x0			0x0
+Līvbērzes pagasts	Jelgavas novads	56.70611898	23.56432814	village	Līvbērzes pagasts COA.png		0x0			0x0
+Līvāni	Līvānu novads	56.353888888	26.176111111	village	Livani COA.svg		0x0	LVA Līvāni flag.png		0x0
+Līvānu novads	Latvija	56.366666666	26.333333333	village	LVA Līvānu novads COA.png		0x0	Flag of Līvānu novads.png		0x0
+Madlienas pagasts	Ogres novads	56.81368934	25.19581656	village	LVA Madlienas pagasts COA.png		0x0			0x0
+Madona	Madonas novads	56.854166666	26.220555555	village	Coat of Arms of Madona.svg		0x0	Flag of Madona.svg		0x0
+Madonas novads	Latvija	56.85	26.21666667	village	LVA Madonas novads COA.png		0x0			0x0
+Madonas rajons	Latvia	56.85	26.216666666	village	Madonas rajona ģerbonis.svg		0x0			0x0
+Matkules pagasts	Tukuma novads	56.980555555	22.549166666	village	Matkules pagasta ģerbonis.svg		0x0			0x0
+Mazozolu pagasts	Ogres novads	56.91894747	25.46066653	village	LVA Mazozolu pagasts COA.png		0x0			0x0
+Mazsalaca	Valmieras novads	57.866666666	25.05	village	Mazsalaca COA.svg		0x0			0x0
+Mazsalacas novads	Latvija	57.86666667	25.05	village	Mazsalacas novads COA.svg		0x0			0x0
+Medumu pagasts	Augšdaugavas novads	55.77122431	26.35802761	village	LVA Medumu pagasts COA.png		0x0			0x0
+Mežciems	Rīga	56.9681452	24.2360846	village			0x0			0x0
+Mežotnes pagasts	Bauskas novads	56.47166256	24.10294824	village	COA of Mežotne parish.png		0x0			0x0
+Mores pagasts	Siguldas novads	57.07486954	25.06321785	village	LVA Mores pagasts COA.png		0x0			0x0
+Mālpils novads	Latvija	57.01055556	24.95972222	village	LVA Mālpils novads COA.png		0x0			0x0
+Mālpils pagasts	Siguldas novads	57.010555555	24.959722222	village	Mālpils pagasta ģerbonis.svg		0x0			0x0
+Mārcienas pagasts	Madonas novads	56.77347983	26.10251886	village	LVA Mārcienas pagasts COA.png		0x0			0x0
+Mārupe	Mārupes novads	56.906944444	24.0575	village	Mārupes pilsētas ģerbonis.svg		0x0			0x0
+Mārupes novads	Latvija	56.90694444	24.05833333	village	Mārupes novada ģerbonis.svg		0x0	Mārupes novada karogs.svg		0x0
+Mērsraga pagasts	Talsu novads	57.325	23.040277777	village	Mērsraga pagasta ģerbonis.svg		0x0			0x0
+Mētrienas pagasts	Madonas novads	56.68472219	26.35516784	village	Mētrienas pagasts COA.png		0x0			0x0
+Naujenes pagasts	Augšdaugavas novads	55.92809313	26.74565399	village	LVA Naujenes pagasts COA.png		0x0	LVA Naujenes pagasts flag.png		0x0
+Naukšēnu novads	Latvija	57.88388889	25.45555556	village	Naukšēnu novads COA.svg		0x0	Naukšēnu novads Flag.png		0x0
+Neretas novads	Latvija	56.20444444	25.30777778	village	Neretas novads COA.svg		0x0	Neretas novada karogs.png		0x0
+Neretas pagasts	Aizkraukles novads	56.22078492	25.31606197	village	Nereta COA.png		0x0			0x0
+Novadnieku pagasts	Saldus novads	56.6106817	22.4086259	village	Novadnieku pagasts COA.png		0x0			0x0
+Nīcas pagasts	Dienvidkurzemes novads	56.317459	21.07311483	village	Nīcas pagasta ģerbonis.svg		0x0			0x0
+Nīkrāces pagasts	Kuldīgas novads	56.56118418	21.92982515	village	Nīkrāces pagasts COA.png		0x0			0x0
+Ogre	Ogres novads	56.816944444	24.604722222	village	Coat of Arms of Ogre.svg		0x0	Flag of Ogre.svg		0x0
+Ogres novads	Latvija	56.846111111	25.0525	village	Ogres novads COA.png		0x0	Ogres novads Flag.png		0x0
+Ogres rajons	Vidzeme	56.818611111	24.605555555	village	Ogres rajona ģerbonis.svg		0x0			0x0
+Ogresgala pagasts	Ogres novads	56.80688576	24.72262153	village	Ogresgala pagasta ģerbonis.png		0x0			0x0
+Olaine	Olaines novads	56.784444444	23.936944444	village	Olaine COA.svg		0x0	Flag of Olaine.png		0x0
+Olaines novads	Latvija	56.772222222	24.001944444	village	Olaines novads COA.png		0x0	Olaines novads Flag.png		0x0
+Otaņķu pagasts	Dienvidkurzemes novads	56.40841601	21.12309763	village	Otaņķu pagasta ģerbonis.svg		0x0			0x0
+Ozolnieku novads	Latvija	56.690833333	23.788055555	village	Ozolnieku novada ģerbonis.png		0x0	Ozolnieku novada karogs.png		0x0
+Ošupes pagasts	Madonas novads	56.81582434	26.77072974	village	Ošupes pagasts COA.png		0x0			0x0
+Padures pagasts	Kuldīgas novads	57.03595247	21.86445652	village	Padures pagasts COA.png		0x0			0x0
+Pelču pagasts	Kuldīgas novads	56.90626309	22.00153434	village	Pelču pagasta ģerbonis.svg		0x0			0x0
+Piltene	Ventspils novads	57.225555555	21.676111111	village	Piltene COA.svg		0x0	LVA Piltene flag.png		0x0
+Popes pagasts	Ventspils novads	57.42745659	21.87532129	village	LVA Popes pagasts COA.png		0x0			0x0
+Preiļi	Preiļu novads	56.294166666	26.724722222	village	Coat of Arms of Preiļi.svg		0x0			0x0
+Preiļu novads	Latvija	56.3	26.716666666	village	Preiļu novads COA.png		0x0	Flag of Preiļu novads.png		0x0
+Priekule	Dienvidkurzemes novads	56.447222222	21.593333333	village	Coat of Arms of Priekule.svg		0x0	Flag of Priekules novads.png		0x0
+Priekules novads	Latvija	56.45	21.58333333	village	LVA Priekules novads COA.png		0x0	Flag of Priekules novads.png		0x0
+Priekuļu novads	Latvija	57.31416667	25.35972222	village	Priekuļu novads COA.svg		0x0	Priekuļu novada karogs.png		0x0
+Puzes pagasts	Ventspils novads	57.36425532	22.1060709	village	Puzes pagasts COA.png		0x0			0x0
+Pāles pagasts	Limbažu novads	57.69478512	24.71552277	village	LVA Pāles pagasts COA.png		0x0			0x0
+Pārgaujas novads	Latvija	57.37083333	25.03083333	village	Pārgaujas novads COA.svg		0x0	Flag of Pārgaujas novads.png		0x0
+Pāvilosta	Dienvidkurzemes novads	56.887777777	21.184166666	village	Coat of Arms of Pāvilosta.svg		0x0	Flag of Pāvilosta.svg		0x0
+Pāvilostas novads	Latvija	56.88333333	21.16666667	village	Pāvilostas novads COA.svg		0x0			0x0
+Pļaviņas	Aizkraukles novads	56.616111111	25.721666666	village	Plavinas COA.svg		0x0	LVA Pļaviņas flag.png		0x0
+Pļaviņu novads	Latvija	56.6	25.71666667	village	Pļaviņu novads COA.svg		0x0	Flag of Pļaviņu novads.png		0x0
+Pūres pagasts	Tukuma novads	57.05148494	22.93003784	village	LVA Pūres pagasts COA.png		0x0			0x0
+Q111153378	Aronas pagasts	56.932	26.18	village			0x0			0x0
+Q12666010	Latvia	56.05555556	26.31666667	village			0x0			0x0
+Q31867160	Latvia	56.55	21.01667	village			0x0			0x0
+Raiskuma pagasts	Cēsu novads	57.311666666	25.148333333	village	LVA Raiskuma pagasts COA.png		0x0	LVA Raiskuma pagasts flag.png		0x0
+Rankas pagasts	Gulbenes novads	57.211666666	26.186388888	village	COA of Rankas pagasts.png		0x0			0x0
+Raunas novads	Latvija	57.33222222	25.60972222	village	LVA Raunas novads COA.png		0x0	Flag of Raunas novads.png		0x0
+Raunas pagasts	Smiltenes novads	57.34177376	25.64094271	village	Raunas pagasts COA.svg		0x0			0x0
+Raņķu pagasts	Kuldīgas novads	56.76179499	21.98522666	village	Raņķu pagasta ģerbonis.svg		0x0			0x0
+Rembates pagasts	Ogres novads	56.7806885	24.82737046	village	Rembates pagasts COA.png		0x0			0x0
+Rendas pagasts	Kuldīgas novads	57.05969643	22.2176902	village	Rendas pagasta ģerbonis.svg		0x0			0x0
+Riebiņu novads	Latvija	56.341388888	26.801111111	village	LVA Riebiņu novads COA.png		0x0	LVA Riebiņu novads flag.png		0x0
+Rojas novads	Latvija	57.5	22.8	village	Rojas novads COA.svg		0x0	Rojas pagasta karogs.svg		0x0
+Rojas pagasts	Talsu novads	57.508333333	22.809166666	village	Rojas pagasts COA.svg		0x0	Rojas pagasta karogs.svg		0x0
+Ropažu novads	Latvija	56.971944444	24.631666666	village	Ropažu novada ģerbonis.svg		0x0	Ropažu novada karogs.svg		0x0
+Rubenes pagasts	Jēkabpils novads	56.1662083	26.00979905	village	LVA Rubenes pagasts COA.png		0x0			0x0
+Rucavas novads	Latvija	56.15916667	21.16194444	village	Rucavas-novads-COA.png		0x0	Rucavas novada karogs.png		0x0
+Rudbāržu pagasts	Kuldīgas novads	56.65380151	21.87906516	village	Rudbāržu pagasta ģerbonis.svg		0x0			0x0
+Rugāju novads	Latvija	57.00083333	27.12972222	village	Rugāju novads COA.svg		0x0			0x0
+Rugāju pagasts	Balvu novads	57.01808949	27.09641943	village	Rugāju pagasts COA.svg		0x0			0x0
+Rumbas pagasts	Kuldīgas novads	56.99579103	22.05705122	village	Rumbas pagasta ģerbonis.svg		0x0			0x0
+Rundāles novads	Latvija	56.42	24.00972222	village	LVA Rundāles novads COA.png		0x0	Rundāles novads Flag.png		0x0
+Rundāles pagasts	Bauskas novads	56.39714584	24.03669519	village	LVA Rundāles pagasts COA.png		0x0			0x0
+Rēzekne	Latvija	56.506666666	27.330833333	village	Coat of Arms of Rēzekne.svg		0x0	Flag of Rēzekne.svg		0x0
+Rēzeknes novads	Latvija	56.483333333	27.216666666	village	Coat of Arms of Rēzeknes novads.svg		0x0	Flag of Rēzeknes novads.svg		0x0
+Rēzeknes rajons	Latvijas PSR	56.509313888	27.337588888	village	Rēzeknes rajona ģerbonis.svg		0x0			0x0
+Rīgas Jūrmala	Rīgas apriņķis	56.96805556	23.77027778	village	Rīgas Jūrmalas ģerbonis.svg		0x0			0x0
+Rīgas rajons	Latvijas PSR	56.948889	24.106389	village	Rīgas rajona ģerbonis.svg		0x0			0x0
+Rūjiena	Valmieras novads	57.896944444	25.326111111	village	Rujiena COA.svg		0x0	LVA Rūjiena flag.png		0x0
+Rūjienas novads	Latvija	57.88333333	25.33333333	village	Rūjienas novads COA.svg		0x0	Flag of Rūjienas novads.png		0x0
+Sabile	Talsu novads	57.045833333	22.572777777	village	Sabile COA.svg		0x0			0x0
+Salacgrīva	Limbažu novads	57.749444444	24.358611111	village	Salacgriva COA.svg		0x0	Flag of Salacgrīva.svg		0x0
+Salacgrīvas novads	Latvija	57.768055555	24.363055555	village	Coat of Arms of Salacgrīvas novads.svg		0x0	Flag of Salacgrīvas novads.png		0x0
+Salas novads	Latvija	56.50416667	25.76222222	village	Salas novads COA.png		0x0	Salas novada karogs apstiprinaatais.png		0x0
+Salas pagasts	Mārupes novads	56.91836739	23.65357007	village	Salas pagasts (Vidzeme) COA.png		0x0			0x0
+Salaspils	Salaspils novads	56.861388888	24.35	village	Salaspils COA.svg		0x0			0x0
+Salaspils novads	Latvija	56.851666666	24.350555555	village	Salaspils novads COA.svg		0x0	Flag of Salaspils Municipality.jpg		0x0
+Saldus	Saldus novads	56.666666666	22.493611111	village	Saldus COA.svg		0x0	Bandera Saldus.png		0x0
+Saldus novads	Latvija	56.66666667	22.5	village	Saldus novads COA.svg		0x0	Flag of Saldus novads.svg		0x0
+Salgales pagasts	Jelgavas novads	56.61319802	23.99388266	village	Salgales pagasts COA.png		0x0			0x0
+Saulkrasti	Saulkrastu novads	57.263611111	24.416388888	village	Coat of Arms of Saulkrasti.svg		0x0	Flag of Saulkrasti.svg		0x0
+Saulkrastu novads	Latvija	57.25	24.41666667	village	LVA Saulkrastu novads COA 2010-2021.png		0x0	Flag of Saulkrastu novads 2010-2021.png		0x0
+Seda	Valmieras novads	57.650555555	25.751111111	village	Seda COA.svg		0x0			0x0
+Selonija	Rīga	57.605825	24.20133889	village	Selonija.PNG		0x0			0x0
+Sesavas pagasts	Jelgavas novads	56.411944444	23.803055555	village	LVA Sesavas pagasts COA.png		0x0			0x0
+Siguldas novads	Latvija	57.15	24.86666667	village	Siguldas novads COA.png		0x0	Siguldas novads Flag.png		0x0
+Siguldas pagasts	Siguldas novads	57.14367287	24.9211911	village	LVA Siguldas pagasts COA.png		0x0			0x0
+Skaistkalnes pagasts	Bauskas novads	56.3772563	24.57207291	village	LVA Skaistkalnes pagasts COA.png		0x0			0x0
+Skangaļi	Platones pagasts	56.4977	23.7458	village			0x0			0x0
+Skrudalienas pagasts	Augšdaugavas novads	55.76258491	26.74059091	village	Skrudalienas pagasta ģerbonis.png		0x0	Skrudalienas pagasta karogs.png		0x0
+Skrunda	Kuldīgas novads	56.675555555	22.016388888	village	Coat of Arms of Skrunda.svg		0x0	Flag of Skrunda.svg		0x0
+Skrundas novads	Latvija	56.66666667	22	village	LVA Skrundas novads COA.png		0x0	Flag of Skrundas novads.png		0x0
+Skrīveru novads	Latvija	56.64666667	25.12222222	village	LVA Skrīveru novads COA.png		0x0			0x0
+Skujenes pagasts	Cēsu novads	57.08676458	25.47451826	village	LVA Skujenes pagasts COA.png		0x0	Skujene parish flag.png		0x0
+Skultes pagasts	Limbažu novads	57.37222016	24.50985286	village	LVA Skultes pagasts COA.png		0x0			0x0
+Slampes pagasts	Tukuma novads	56.88120108	23.31098521	village	Slampes pagasta ģerbonis.svg		0x0			0x0
+Slapatas	Svētes pagasts	56.6062	23.6723	village			0x0			0x0
+Sloka	Jūrmala	56.943611111	23.619722222	village	Sloka COA.svg		0x0			0x0
+Smiltene	Smiltenes novads	57.424166666	25.906388888	village	Coat of Arms of Smiltene.svg		0x0	Flag of Smiltene.svg		0x0
+Smiltenes novads	Latvija	57.43333333	25.9	village	LVA Smiltenes novads COA.png		0x0	Smiltenes novads Flag.png		0x0
+Smiltenes pagasts	Smiltenes novads	57.45802717	25.87600556	village	Smiltenes pagasts COA.png		0x0			0x0
+Smārdes pagasts	Tukuma novads	56.97634811	23.3066514	village	Smārdes pagasts COA.svg		0x0			0x0
+Snēpeles pagasts	Kuldīgas novads	56.84354925	21.94667506	village	LVA Snēpeles pagasts COA.png		0x0			0x0
+Staburaga pagasts	Aizkraukles novads	56.54270679	25.5166374	village	Staburaga pagasts COA.svg		0x0			0x0
+Staicele	Limbažu novads	57.835555555	24.7475	village	Staicele COA.svg		0x0	Staiceles karogs.gif		0x0
+Stalbes pagasts	Cēsu novads	57.42133984	25.03707455	village	LVA Stalbes pagasts COA.png		0x0			0x0
+Stelpes pagasts	Bauskas novads	56.52464001	24.51006288	village	Stelpes pagasta ģerbonis.svg		0x0			0x0
+Stende	Talsu novads	57.145	22.534722222	village	Stende COA.svg		0x0	Stende town flag.png		0x0
+Stopiņu novads	Latvija	56.940833333	24.286111111	village	LVA Stopiņu novads COA.png		0x0	Flag of Stopiņu novads.svg		0x0
+Stopiņu pagasts	Ropažu novads	56.940833333	24.286111111	village	Stopiņu pagasta ģerbonis.svg		0x0	Flag of Stopiņu novads.svg		0x0
+Straupes pagasts	Cēsu novads	57.32636056	24.96394926	village	LVA Straupes pagasts COA.png		0x0	LVA Straupes pagasts flag.png		0x0
+Strazdes pagasts	Talsu novads	57.13926852	22.75552751	village	Strazdes pagasta ģerbonis.png		0x0			0x0
+Strenči	Valmieras novads	57.627222222	25.685	village	Strenci gerb.png		0x0			0x0
+Strenču novads	Latvija	57.6167	25.6833	village	Strenču novads COA.svg		0x0	Strenču novads Flag.png		0x0
+Stāmerienas pagasts	Gulbenes novads	57.24595753	26.93812829	village	Stāmerienas pagasts COA.svg		0x0			0x0
+Subate	Augšdaugavas novads	56.003611111	25.905555555	village	Subate COA.svg		0x0			0x0
+Suntažu pagasts	Ogres novads	56.89143818	24.88543238	village	LVA Suntažu pagasts COA.png		0x0			0x0
+Sventes pagasts	Augšdaugavas novads	55.9095779	26.3522995	village	COA of Sventes pagasts.png		0x0			0x0
+Sējas novads	Latvija	57.152777777	24.644444444	village	Sējas novads COA.png		0x0	Flag of Sējas novads.svg		0x0
+Sēlija	Latvia	56	26	village	Coat of arms of Sēlija.svg		0x0	Sēlijas karogs.svg		0x0
+Sēmes pagasts	Tukuma novads	57.06387746	23.11339293	village	LVA Sēmes pagasts COA.png		0x0			0x0
+Talsi	Talsu novads	57.244722222	22.588888888	village	Coat of Arms of Talsi.svg		0x0	Flag of Talsi.svg		0x0
+Talsu novads	Latvija	57.25	22.6	village	LVA Talsu novads COA 2010-2021.png		0x0	Flag of Talsi Municipality 2010-2021.png		0x0
+Talsu rajons	Latvijas PSR	57.25	22.6	village	Talsu rajona ģerbonis.svg		0x0			0x0
+Taurenes pagasts	Cēsu novads	57.13836017	25.66666052	village	LVA Taurenes pagasts COA.png		0x0			0x0
+Taurupes pagasts	Ogres novads	56.90360026	25.31875729	village	LVA Taurupes pagasts COA.png		0x0			0x0
+Tirzas pagasts	Gulbenes novads	57.141111111	26.425555555	village	Tirzas pagasts COA.png		0x0			0x0
+Tomes pagasts	Ogres novads	56.74181957	24.62247266	village	Tomes pagasts COA.png		0x0			0x0
+Trikātas pagasts	Valmieras novads	57.54749863	25.69911697	village	Trikātas pagasts COA.png		0x0			0x0
+Tukuma novads	Latvija	56.9667	23.15	village	LVA Tukuma novads COA.png		0x0	Flag of Tukuma novads.png		0x0
+Tukuma rajons	Latvijas PSR	56.966666666	23.15	village	Tukuma rajona ģerbonis.svg		0x0			0x0
+Tukums	Tukuma novads	56.9687895	23.15352	village	Coat of Arms of Tukums.svg		0x0	Flag of Tukums.svg		0x0
+Tumes pagasts	Tukuma novads	56.95972028	23.06729201	village	LVA Tumes pagasts COA.png		0x0			0x0
+Turlavas pagasts	Kuldīgas novads	56.82808479	21.74309876	village	LVA Turlavas pagasts COA.png		0x0	LVA Turlavas pagasts flag.png		0x0
+Tārgales pagasts	Ventspils novads	57.4551071	21.79009201	village	LVA Tārgales pagasts COA.png		0x0			0x0
+Tērvetes novads	Latvija	56.479444444	23.389722222	village	Tērvetes novads COA.png		0x0	Tērvetes-novads-Flag.png		0x0
+Tērvetes pagasts	Dobeles novads	56.4766095	23.34097546	village	Tērvetes pagasta ģerbonis.svg		0x0			0x0
+Ugāles pagasts	Ventspils novads	57.23814763	21.9698874	village	LVA Ugāles pagasts COA.png		0x0			0x0
+Umurgas pagasts	Limbažu novads	57.5039332	24.91079721	village	LVA Umurgas pagasts COA.png		0x0			0x0
+Usmas pagasts	Ventspils novads	57.22369779	22.1593175	village	Usmas pagasts COA.png		0x0			0x0
+Uzkurēnu Juri	Elejas pagasts	56.427	23.745	village			0x0			0x0
+Užavas pagasts	Ventspils novads	57.19505044	21.46552953	village	LVA Užavas pagasts COA.png		0x0			0x0
+Vaives pagasts	Cēsu novads	57.23340146	25.43226858	village	LVA Vaives pagasts COA.png		0x0	LVA Vaives pagasts flag.png		0x0
+Vaiņodes novads	Latvija	56.4183	21.8522	village	Vaiņodes novads COA.svg		0x0			0x0
+Valdemārpils	Talsu novads	57.370555555	22.591944444	village	Coat of Arms of Valdemārpils.svg		0x0	Valdemārpils flag.svg		0x0
+Valdgales pagasts	Talsu novads	57.35186404	22.40765244	village	Coat of Arms of Valdgales pagasts.svg		0x0	Valdgale parish flag.png		0x0
+Valka	Valkas novads	57.775277777	26.021388888	village	Coat of Arms of Valka.svg		0x0	Flag of Valka.svg		0x0
+Valkas novads	Latvija	57.767777777	25.946944444	village	Valkas novads COA.svg		0x0	Flag of Valkas novads.png		0x0
+Valkas pagasts	Valkas novads	57.751944444	26.016388888	village	Valkas pagasts COA.png		0x0			0x0
+Valkas rajons	Rīgas apgabals	57.775	26.01	village	Valkas rajona ģerbonis.svg		0x0			0x0
+Valles pagasts	Bauskas novads	56.52071216	24.8126708	village	LVA Valles pagasts COA.png		0x0			0x0
+Valmiera	Valmieras novads	57.538055555	25.423055555	village	COA LV Valmiera.svg		0x0	Valmiera flag.svg		0x0
+Valmieras novads	Latvija	57.55	25.45	village	Valmieras novada ģerbonis.svg		0x0	Valmieras novada karogs.svg		0x0
+Valmieras rajons	Rīgas apgabals	57.55	25.4	village	Valmieras apriņķa ģerbonis.svg		0x0			0x0
+Vandzenes pagasts	Talsu novads	57.3361792	22.82484848	village	Vandzenes pagasta ģerbonis.svg		0x0	Vandzenes pagasta karogs.svg		0x0
+Vangaži	Ropažu novads	57.091944444	24.548611111	village	Vangazi COA.svg		0x0			0x0
+Varakļāni	Madonas novads	56.607777777	26.755	village	Varaklani COA.svg		0x0			0x0
+Varakļānu novads	Latvija	56.6	26.75	village	Varakļānu novads COA.svg		0x0			0x0
+Vecpiebalgas novads	Latvija	57.0619	25.8108	village	Vecpiebalgas novads COA.svg		0x0	Flag of Vecpiebalga Municipality.png		0x0
+Vecpiebalgas pagasts	Cēsu novads	57.07770965	25.78516974	village	LVA Vecpiebalgas pagasts COA.png		0x0			0x0
+Vecsaules pagasts	Bauskas novads	56.41896035	24.42061141	village	Vecsaules pagasta ģerbonis.svg		0x0			0x0
+Vecumnieku novads	Latvija	56.6064	24.5222	village	Vecumnieku novads COA.svg		0x0	Flag of Vecumnieku novads.svg		0x0
+Vecumnieku pagasts	Bauskas novads	56.62054417	24.50539271	village	LVA Vecumnieku pagasts COA.png		0x0			0x0
+Ventspils	Latvija	57.389722222	21.564444444	village	LVA Ventspils COA.svg		0x0	Flag of Ventspils.svg		0x0
+Ventspils novads	Latvija	57.316666666	21.633333333	village	Ventspils novads COA.svg		0x0	Ventspils novada karogs.svg		0x0
+Ventspils rajons	Kurzeme	57.416666666	21.533333333	village	Ventspils rajona ģerbonis.svg		0x0			0x0
+Veselavas pagasts	Cēsu novads	57.26845353	25.53410778	village	LVA Veselavas pagasts COA.png		0x0			0x0
+Vestienas pagasts	Madonas novads	56.8664264	25.84976233	village	LVA Vestienas pagasts COA.png		0x0			0x0
+Vidrižu pagasts	Limbažu novads	57.31589186	24.64785918	village	Vidrižu pagasts COA.svg		0x0			0x0
+Vidzeme	Latvija	57.25	25.5	village	Coat of arms of Vidzeme.svg		0x0			0x0
+Viesatu pagasts	Tukuma novads	56.8156504	22.8650606	village	Viesatu pagasta ģerbonis.svg		0x0			0x0
+Viesturi	Platones pagasts	56.5075	23.767	village			0x0			0x0
+Viesīte	Jēkabpils novads	56.345277777	25.556944444	village	Viesite COA.svg		0x0	LVA Viesīte flag.png		0x0
+Vijciema pagasts	Valkas novads	57.59848489	26.00863197	village	Vijciema pagasta ģerbonis.svg		0x0			0x0
+Vilces pagasts	Jelgavas novads	56.421944444	23.545833333	village	Vilces pagasts COA.png		0x0			0x0
+Virbu pagasts	Talsu novads	57.12961611	22.63236005	village	Virbu pagasta ģerbonis.svg		0x0			0x0
+Vircavas pagasts	Jelgavas novads	56.52372345	23.82961404	village	LVA Vircavas pagasts COA.png		0x0			0x0
+Viļaka	Balvu novads	57.184166666	27.672222222	village	Viļakas pilsētas ģerbonis.svg		0x0	Flag of Viļaka.png		0x0
+Viļakas novads	Latvija	57.1667	27.6667	village	Viļakas novads COA.svg		0x0	Flag of Viļakas novads.png		0x0
+Viļāni	Rēzeknes novads	56.552777777	26.925277777	village	Coat of Arms of Viļāni.svg		0x0	Flag of Viļāni.svg		0x0
+Viļānu novads	Latvija	56.6667	26.9167	village	Viļānu novads COA.svg		0x0	Flag of Viļānu novads.png		0x0
+Viļķenes pagasts	Limbažu novads	57.605	24.604166666	village	LVA Viļķenes pagasts COA.png		0x0	LVA Viļķenes pagasts flag.png		0x0
+Višķu pagasts	Augšdaugavas novads	56.06855798	26.79180063	village	LVA Višķu pagasts COA.png		0x0			0x0
+Vānes pagasts	Tukuma novads	56.904722222	22.598055555	village	Vānes pagasta ģerbonis.svg		0x0			0x0
+Vārkavas novads	Latvija	56.275	26.658333333	village	Vārkavas novads COA.svg		0x0	Flag of Vārkavas novads.png		0x0
+Vārves pagasts	Ventspils novads	57.28553314	21.54052992	village	Vārves pagasts COA.png		0x0			0x0
+Vēži	Platones pagasts	56.5058	23.7001	village			0x0			0x0
+Zantes pagasts	Tukuma novads	56.836388888	22.738888888	village	Zantes pagasta ģerbonis.svg		0x0			0x0
+Zemgale	Latvija	56.6667	23.5	village	Coat of arms of Zemgale.svg		0x0	Official flag of Zemgale.svg		0x0
+Zemgales reģions	Latvija	56.5	23.5	village	Coat of arms of Zemgale.svg		0x0	Official flag of Zemgale.svg		0x0
+Zemītes pagasts	Tukuma novads	56.928333333	22.794444444	village	Zemītes pagasta ģerbonis.svg		0x0			0x0
+Zentenes pagasts	Tukuma novads	57.15955599	23.0364294	village	Zentenes pagasta ģerbonis.svg		0x0			0x0
+Zilupe	Ludzas novads	56.385555555	28.1225	village	Zilupe COA.svg		0x0			0x0
+Zilupes novads	Latvija	56.3873	28.1212	village	Zilupes novads COA.svg		0x0			0x0
+Ziru pagasts	Ventspils novads	57.13906158	21.61042175	village	Ziru pagasts COA.png		0x0			0x0
+Zirņu pagasts	Saldus novads	56.67414767	22.25246716	village	LVA Zirņu pagasts COA.png		0x0			0x0
+Zlēku pagasts	Ventspils novads	57.13447599	21.86813105	village	Zlēku pagasts COA.png		0x0			0x0
+Zosēnu pagasts	Cēsu novads	57.16376344	25.84075252	village	LVA Zosēnu pagasts COA.png		0x0			0x0
+Zvārtavas pagasts	Valkas novads	57.58993099	26.2186039	village	Zvārtavas pagasta ģerbonis.svg		0x0			0x0
+Ādažu novads	Latvija	57.066666666	24.333333333	village	Ādažu novads COA 2012-2021.svg		0x0	Ādažu novads Flag.png		0x0
+Ādažu pagasts	Ādažu novads	57.066666666	24.333333333	village	Ādažu pagasts COA.svg		0x0			0x0
+Ārlavas pagasts	Talsu novads	57.38195872	22.67434137	village	Ārlavas pagasta ģerbonis.svg		0x0			0x0
+Ēdoles pagasts	Kuldīgas novads	57.05094095	21.684387	village	Ēdoles pagasta ģerbonis.svg		0x0			0x0
+Ērgļu novads	Latvija	56.8975	25.6375	village	LVA Ērgļu novads COA.png		0x0	Ērgļu novads Flag.png		0x0
+Ērgļu pagasts	Madonas novads	56.91907601	25.60786506	village	Ērgļu pagasta ģerbonis.svg		0x0			0x0
+Ērģemes pagasts	Valkas novads	57.81920053	25.77932609	village	Ērģemes pagasta ģerbonis.svg		0x0			0x0
+Ēveles draudzes novads	Latvia	57.69305556	25.55552778	village			0x0			0x0
+Ģibuļu pagasts	Talsu novads	57.20792958	22.37759875	village	Ģibuļu pagasta ģerbonis.svg		0x0	Ģibuļi parish flag.png		0x0
+Īslīces pagasts	Bauskas novads	56.33093288	24.11441213	village	Īslīces pagasta ģerbonis.svg		0x0			0x0
+Īvandes pagasts	Kuldīgas novads	56.96986142	21.78392756	village	Īvandes pagasta ģerbonis.svg		0x0			0x0
+Īves pagasts	Talsu novads	57.4380549	22.52052539	village	Īves pagasta ģerbonis.svg		0x0			0x0
+Ķeguma novads	Latvija	56.733333333	24.7	village	Ķeguma novads COA.png		0x0			0x0
+Ķegums	Ogres novads	56.744444444	24.721388888	village	Kegums COA.svg		0x0			0x0
+Ķeipenes pagasts	Ogres novads	56.90663797	25.14117018	village	LVA Ķeipenes pagasts COA.png		0x0	LVA Ķeipenes pagasts flag.png		0x0
+Ķekava	Ķekavas pagasts	56.82662	24.23	village	Ķekavas pilsētas ģerbonis.svg		0x0	KekavasPilsetasKarogs2.jpg		0x0
+Ķekavas novads	Latvija	56.798055555	24.226388888	village	Ķekavas novada ģerbonis.svg		0x0	Ķekavas novada karogs.svg		0x0
+Ķekavas pagasts	Ķekavas novads	56.828611111	24.239722222	village	LVA Ķekavas pagasts COA.png		0x0			0x0
+Ķīšupe	Saulkrastu pagasts	57.274722222	24.4475	village			0x0			0x0
+Ķūļciema pagasts	Talsu novads	57.242777777	23.0125	village	Ķūļciema pagasta ģerbonis.png		0x0			0x0
+Ļaudona	Ļaudonas pagasts	56.7	26.18333333	village	LVA Ļaudonas pagasts COA.png		0x0			0x0
+Ļaudonas pagasts	Madonas novads	56.69132083	26.16599804	village	LVA Ļaudonas pagasts COA.png		0x0	LVA Ļaudonas pagasts flag.png		0x0
