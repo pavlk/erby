@@ -519,11 +519,11 @@ function _Debug_crash_UNUSED(identifier, fact1, fact2, fact3, fact4)
 
 function _Debug_regionToString(region)
 {
-	if (region.ao.K === region.aB.K)
+	if (region.ap.K === region.aD.K)
 	{
-		return 'on line ' + region.ao.K;
+		return 'on line ' + region.ap.K;
 	}
-	return 'on lines ' + region.ao.K + ' through ' + region.aB.K;
+	return 'on lines ' + region.ap.K + ' through ' + region.aD.K;
 }
 
 
@@ -1861,9 +1861,9 @@ var _Platform_worker = F4(function(impl, flagDecoder, debugMetadata, args)
 	return _Platform_initialize(
 		flagDecoder,
 		args,
-		impl.bD,
-		impl.ce,
-		impl.cb,
+		impl.bG,
+		impl.cj,
+		impl.cg,
 		function() { return function() {} }
 	);
 });
@@ -2728,8 +2728,8 @@ var _VirtualDom_mapEventRecord = F2(function(func, record)
 {
 	return {
 		t: func(record.t),
-		ap: record.ap,
-		ah: record.ah
+		aq: record.aq,
+		ak: record.ak
 	}
 });
 
@@ -2998,10 +2998,10 @@ function _VirtualDom_makeCallback(eventNode, initialHandler)
 
 		var value = result.a;
 		var message = !tag ? value : tag < 3 ? value.a : value.t;
-		var stopPropagation = tag == 1 ? value.b : tag == 3 && value.ap;
+		var stopPropagation = tag == 1 ? value.b : tag == 3 && value.aq;
 		var currentEventNode = (
 			stopPropagation && event.stopPropagation(),
-			(tag == 2 ? value.b : tag == 3 && value.ah) && event.preventDefault(),
+			(tag == 2 ? value.b : tag == 3 && value.ak) && event.preventDefault(),
 			eventNode
 		);
 		var tagger;
@@ -3951,11 +3951,11 @@ var _Browser_element = _Debugger_element || F4(function(impl, flagDecoder, debug
 	return _Platform_initialize(
 		flagDecoder,
 		args,
-		impl.bD,
-		impl.ce,
-		impl.cb,
+		impl.bG,
+		impl.cj,
+		impl.cg,
 		function(sendToApp, initialModel) {
-			var view = impl.cf;
+			var view = impl.ck;
 			/**/
 			var domNode = args['node'];
 			//*/
@@ -3987,12 +3987,12 @@ var _Browser_document = _Debugger_document || F4(function(impl, flagDecoder, deb
 	return _Platform_initialize(
 		flagDecoder,
 		args,
-		impl.bD,
-		impl.ce,
-		impl.cb,
+		impl.bG,
+		impl.cj,
+		impl.cg,
 		function(sendToApp, initialModel) {
-			var divertHrefToApp = impl.ak && impl.ak(sendToApp)
-			var view = impl.cf;
+			var divertHrefToApp = impl.am && impl.am(sendToApp)
+			var view = impl.ck;
 			var title = _VirtualDom_doc.title;
 			var bodyNode = _VirtualDom_doc.body;
 			var currNode = _VirtualDom_virtualize(bodyNode);
@@ -4000,12 +4000,12 @@ var _Browser_document = _Debugger_document || F4(function(impl, flagDecoder, deb
 			{
 				_VirtualDom_divertHrefToApp = divertHrefToApp;
 				var doc = view(model);
-				var nextNode = _VirtualDom_node('body')(_List_Nil)(doc.bm);
+				var nextNode = _VirtualDom_node('body')(_List_Nil)(doc.bp);
 				var patches = _VirtualDom_diff(currNode, nextNode);
 				bodyNode = _VirtualDom_applyPatches(bodyNode, currNode, patches, sendToApp);
 				currNode = nextNode;
 				_VirtualDom_divertHrefToApp = 0;
-				(title !== doc.cd) && (_VirtualDom_doc.title = title = doc.cd);
+				(title !== doc.ci) && (_VirtualDom_doc.title = title = doc.ci);
 			});
 		}
 	);
@@ -4061,12 +4061,12 @@ function _Browser_makeAnimator(model, draw)
 
 function _Browser_application(impl)
 {
-	var onUrlChange = impl.b_;
-	var onUrlRequest = impl.b$;
+	var onUrlChange = impl.b2;
+	var onUrlRequest = impl.b3;
 	var key = function() { key.a(onUrlChange(_Browser_getUrl())); };
 
 	return _Browser_document({
-		ak: function(sendToApp)
+		am: function(sendToApp)
 		{
 			key.a = sendToApp;
 			_Browser_window.addEventListener('popstate', key);
@@ -4082,9 +4082,9 @@ function _Browser_application(impl)
 					var next = $elm$url$Url$fromString(href).a;
 					sendToApp(onUrlRequest(
 						(next
-							&& curr.aY === next.aY
-							&& curr.aI === next.aI
-							&& curr.aV.a === next.aV.a
+							&& curr.a_ === next.a_
+							&& curr.aK === next.aK
+							&& curr.aX.a === next.aX.a
 						)
 							? $elm$browser$Browser$Internal(next)
 							: $elm$browser$Browser$External(href)
@@ -4092,13 +4092,13 @@ function _Browser_application(impl)
 				}
 			});
 		},
-		bD: function(flags)
+		bG: function(flags)
 		{
-			return A3(impl.bD, flags, _Browser_getUrl(), key);
+			return A3(impl.bG, flags, _Browser_getUrl(), key);
 		},
-		cf: impl.cf,
-		ce: impl.ce,
-		cb: impl.cb
+		ck: impl.ck,
+		cj: impl.cj,
+		cg: impl.cg
 	});
 }
 
@@ -4164,17 +4164,17 @@ var _Browser_decodeEvent = F2(function(decoder, event)
 function _Browser_visibilityInfo()
 {
 	return (typeof _VirtualDom_doc.hidden !== 'undefined')
-		? { bz: 'hidden', bo: 'visibilitychange' }
+		? { bC: 'hidden', br: 'visibilitychange' }
 		:
 	(typeof _VirtualDom_doc.mozHidden !== 'undefined')
-		? { bz: 'mozHidden', bo: 'mozvisibilitychange' }
+		? { bC: 'mozHidden', br: 'mozvisibilitychange' }
 		:
 	(typeof _VirtualDom_doc.msHidden !== 'undefined')
-		? { bz: 'msHidden', bo: 'msvisibilitychange' }
+		? { bC: 'msHidden', br: 'msvisibilitychange' }
 		:
 	(typeof _VirtualDom_doc.webkitHidden !== 'undefined')
-		? { bz: 'webkitHidden', bo: 'webkitvisibilitychange' }
-		: { bz: 'hidden', bo: 'visibilitychange' };
+		? { bC: 'webkitHidden', br: 'webkitvisibilitychange' }
+		: { bC: 'hidden', br: 'visibilitychange' };
 }
 
 
@@ -4255,12 +4255,12 @@ var _Browser_call = F2(function(functionName, id)
 function _Browser_getViewport()
 {
 	return {
-		a4: _Browser_getScene(),
-		bc: {
-			bf: _Browser_window.pageXOffset,
-			bg: _Browser_window.pageYOffset,
-			bd: _Browser_doc.documentElement.clientWidth,
-			aH: _Browser_doc.documentElement.clientHeight
+		a6: _Browser_getScene(),
+		bf: {
+			bi: _Browser_window.pageXOffset,
+			bj: _Browser_window.pageYOffset,
+			bg: _Browser_doc.documentElement.clientWidth,
+			aJ: _Browser_doc.documentElement.clientHeight
 		}
 	};
 }
@@ -4270,8 +4270,8 @@ function _Browser_getScene()
 	var body = _Browser_doc.body;
 	var elem = _Browser_doc.documentElement;
 	return {
-		bd: Math.max(body.scrollWidth, body.offsetWidth, elem.scrollWidth, elem.offsetWidth, elem.clientWidth),
-		aH: Math.max(body.scrollHeight, body.offsetHeight, elem.scrollHeight, elem.offsetHeight, elem.clientHeight)
+		bg: Math.max(body.scrollWidth, body.offsetWidth, elem.scrollWidth, elem.offsetWidth, elem.clientWidth),
+		aJ: Math.max(body.scrollHeight, body.offsetHeight, elem.scrollHeight, elem.offsetHeight, elem.clientHeight)
 	};
 }
 
@@ -4294,15 +4294,15 @@ function _Browser_getViewportOf(id)
 	return _Browser_withNode(id, function(node)
 	{
 		return {
-			a4: {
-				bd: node.scrollWidth,
-				aH: node.scrollHeight
+			a6: {
+				bg: node.scrollWidth,
+				aJ: node.scrollHeight
 			},
-			bc: {
-				bf: node.scrollLeft,
-				bg: node.scrollTop,
-				bd: node.clientWidth,
-				aH: node.clientHeight
+			bf: {
+				bi: node.scrollLeft,
+				bj: node.scrollTop,
+				bg: node.clientWidth,
+				aJ: node.clientHeight
 			}
 		};
 	});
@@ -4332,18 +4332,18 @@ function _Browser_getElement(id)
 		var x = _Browser_window.pageXOffset;
 		var y = _Browser_window.pageYOffset;
 		return {
-			a4: _Browser_getScene(),
-			bc: {
-				bf: x,
-				bg: y,
-				bd: _Browser_doc.documentElement.clientWidth,
-				aH: _Browser_doc.documentElement.clientHeight
+			a6: _Browser_getScene(),
+			bf: {
+				bi: x,
+				bj: y,
+				bg: _Browser_doc.documentElement.clientWidth,
+				aJ: _Browser_doc.documentElement.clientHeight
 			},
-			bu: {
-				bf: x + rect.left,
-				bg: y + rect.top,
-				bd: rect.width,
-				aH: rect.height
+			bx: {
+				bi: x + rect.left,
+				bj: y + rect.top,
+				bg: rect.width,
+				aJ: rect.height
 			}
 		};
 	});
@@ -4388,25 +4388,25 @@ var _Http_toTask = F3(function(router, toTask, request)
 	return _Scheduler_binding(function(callback)
 	{
 		function done(response) {
-			callback(toTask(request.aa.a(response)));
+			callback(toTask(request.ad.a(response)));
 		}
 
 		var xhr = new XMLHttpRequest();
 		xhr.addEventListener('error', function() { done($elm$http$Http$NetworkError_); });
 		xhr.addEventListener('timeout', function() { done($elm$http$Http$Timeout_); });
-		xhr.addEventListener('load', function() { done(_Http_toResponse(request.aa.b, xhr)); });
-		$elm$core$Maybe$isJust(request.bb) && _Http_track(router, xhr, request.bb.a);
+		xhr.addEventListener('load', function() { done(_Http_toResponse(request.ad.b, xhr)); });
+		$elm$core$Maybe$isJust(request.be) && _Http_track(router, xhr, request.be.a);
 
 		try {
-			xhr.open(request.bL, request.as, true);
+			xhr.open(request.bO, request.as, true);
 		} catch (e) {
 			return done($elm$http$Http$BadUrl_(request.as));
 		}
 
 		_Http_configureRequest(xhr, request);
 
-		request.bm.a && xhr.setRequestHeader('Content-Type', request.bm.a);
-		xhr.send(request.bm.b);
+		request.bp.a && xhr.setRequestHeader('Content-Type', request.bp.a);
+		xhr.send(request.bp.b);
 
 		return function() { xhr.c = true; xhr.abort(); };
 	});
@@ -4417,13 +4417,13 @@ var _Http_toTask = F3(function(router, toTask, request)
 
 function _Http_configureRequest(xhr, request)
 {
-	for (var headers = request.aG; headers.b; headers = headers.b) // WHILE_CONS
+	for (var headers = request.aI; headers.b; headers = headers.b) // WHILE_CONS
 	{
 		xhr.setRequestHeader(headers.a.a, headers.a.b);
 	}
-	xhr.timeout = request.cc.a || 0;
-	xhr.responseType = request.aa.d;
-	xhr.withCredentials = request.bj;
+	xhr.timeout = request.ch.a || 0;
+	xhr.responseType = request.ad.d;
+	xhr.withCredentials = request.bm;
 }
 
 
@@ -4445,9 +4445,9 @@ function _Http_toMetadata(xhr)
 {
 	return {
 		as: xhr.responseURL,
-		b8: xhr.status,
-		b9: xhr.statusText,
-		aG: _Http_parseHeaders(xhr.getAllResponseHeaders())
+		cd: xhr.status,
+		ce: xhr.statusText,
+		aI: _Http_parseHeaders(xhr.getAllResponseHeaders())
 	};
 }
 
@@ -4542,15 +4542,15 @@ function _Http_track(router, xhr, tracker)
 	xhr.upload.addEventListener('progress', function(event) {
 		if (xhr.c) { return; }
 		_Scheduler_rawSpawn(A2($elm$core$Platform$sendToSelf, router, _Utils_Tuple2(tracker, $elm$http$Http$Sending({
-			b6: event.loaded,
-			a6: event.total
+			ca: event.loaded,
+			a9: event.total
 		}))));
 	});
 	xhr.addEventListener('progress', function(event) {
 		if (xhr.c) { return; }
 		_Scheduler_rawSpawn(A2($elm$core$Platform$sendToSelf, router, _Utils_Tuple2(tracker, $elm$http$Http$Receiving({
-			b2: event.loaded,
-			a6: event.lengthComputable ? $elm$core$Maybe$Just(event.total) : $elm$core$Maybe$Nothing
+			b6: event.loaded,
+			a9: event.lengthComputable ? $elm$core$Maybe$Just(event.total) : $elm$core$Maybe$Nothing
 		}))));
 	});
 }
@@ -4579,8 +4579,8 @@ var _Regex_never = /.^/;
 var _Regex_fromStringWith = F2(function(options, string)
 {
 	var flags = 'g';
-	if (options.bM) { flags += 'm'; }
-	if (options.bn) { flags += 'i'; }
+	if (options.bP) { flags += 'm'; }
+	if (options.bq) { flags += 'i'; }
 
 	try
 	{
@@ -5108,7 +5108,7 @@ var $elm$core$Array$treeFromBuilder = F2(
 	});
 var $elm$core$Array$builderToArray = F2(
 	function (reverseNodeList, builder) {
-		if (!builder.a) {
+		if (!builder.b) {
 			return A4(
 				$elm$core$Array$Array_elm_builtin,
 				$elm$core$Elm$JsArray$length(builder.d),
@@ -5116,11 +5116,11 @@ var $elm$core$Array$builderToArray = F2(
 				$elm$core$Elm$JsArray$empty,
 				builder.d);
 		} else {
-			var treeLen = builder.a * $elm$core$Array$branchFactor;
+			var treeLen = builder.b * $elm$core$Array$branchFactor;
 			var depth = $elm$core$Basics$floor(
 				A2($elm$core$Basics$logBase, $elm$core$Array$branchFactor, treeLen - 1));
 			var correctNodeList = reverseNodeList ? $elm$core$List$reverse(builder.e) : builder.e;
-			var tree = A2($elm$core$Array$treeFromBuilder, correctNodeList, builder.a);
+			var tree = A2($elm$core$Array$treeFromBuilder, correctNodeList, builder.b);
 			return A4(
 				$elm$core$Array$Array_elm_builtin,
 				$elm$core$Elm$JsArray$length(builder.d) + treeLen,
@@ -5139,7 +5139,7 @@ var $elm$core$Array$initializeHelp = F5(
 				return A2(
 					$elm$core$Array$builderToArray,
 					false,
-					{e: nodeList, a: (len / $elm$core$Array$branchFactor) | 0, d: tail});
+					{e: nodeList, b: (len / $elm$core$Array$branchFactor) | 0, d: tail});
 			} else {
 				var leaf = $elm$core$Array$Leaf(
 					A3($elm$core$Elm$JsArray$initialize, $elm$core$Array$branchFactor, fromIndex, fn));
@@ -5367,7 +5367,7 @@ var $elm$url$Url$Http = 0;
 var $elm$url$Url$Https = 1;
 var $elm$url$Url$Url = F6(
 	function (protocol, host, port_, path, query, fragment) {
-		return {aF: fragment, aI: host, aS: path, aV: port_, aY: protocol, aZ: query};
+		return {aH: fragment, aK: host, aU: path, aX: port_, a_: protocol, a$: query};
 	});
 var $elm$core$String$contains = _String_contains;
 var $elm$core$String$length = _String_length;
@@ -5686,15 +5686,15 @@ var $author$project$Filter$placeRank = function (p) {
 	return 6;
 };
 var $author$project$Filter$filteredPlaces = function (m) {
-	var q = $author$project$Types$normalizeText(m.b5);
-	var base = (m.aO < 6) ? A2(
+	var q = $author$project$Types$normalizeText(m.b9);
+	var base = (m.aQ < 6) ? A2(
 		$elm$core$List$filter,
 		function (p) {
 			return _Utils_cmp(
 				$author$project$Filter$placeRank(p),
-				m.aO) < 1;
+				m.aQ) < 1;
 		},
-		m.aU) : m.aU;
+		m.aW) : m.aW;
 	return (q === '') ? base : A2(
 		$elm$core$List$filter,
 		function (p) {
@@ -5704,7 +5704,7 @@ var $author$project$Filter$filteredPlaces = function (m) {
 				$author$project$Types$normalizeText(p.S)) || A2(
 				$elm$core$String$contains,
 				q,
-				$author$project$Types$normalizeText(p.a_));
+				$author$project$Types$normalizeText(p.a0));
 		},
 		base);
 };
@@ -5739,7 +5739,7 @@ var $author$project$Types$qualityRank = function (p) {
 						$elm$core$String$endsWith,
 						'.svg',
 						$elm$core$String$toLower(
-							A2($elm$core$Maybe$withDefault, p.aE, p.bI))) ? 0 : 1;
+							A2($elm$core$Maybe$withDefault, p.aG, p.bL))) ? 0 : 1;
 				case 'medium':
 					return 2;
 				case 'low':
@@ -5818,17 +5818,28 @@ var $author$project$Filter$applyOverrides = F2(
 					function (h) {
 						return (h === '') ? $elm$core$Maybe$Nothing : A2($elm$core$Dict$get, '@hash:' + h, ovs);
 					},
-					p.bp);
+					p.bs);
 				if (!_v2.$) {
 					var hq = _v2.a;
 					return $elm$core$Maybe$Just(hq);
 				} else {
-					return A2(
+					var _v3 = A2(
 						$elm$core$Maybe$andThen,
-						function (r) {
-							return A2($elm$core$Dict$get, '@rule:' + r, ovs);
+						function (sr) {
+							return A2($elm$core$Dict$get, '@shape-rule:' + sr, ovs);
 						},
-						p.b4);
+						p.cb);
+					if (!_v3.$) {
+						var sq = _v3.a;
+						return $elm$core$Maybe$Just(sq);
+					} else {
+						return A2(
+							$elm$core$Maybe$andThen,
+							function (r) {
+								return A2($elm$core$Dict$get, '@rule:' + r, ovs);
+							},
+							p.b8);
+					}
 				}
 			}
 		};
@@ -5845,7 +5856,7 @@ var $author$project$Filter$applyOverrides = F2(
 								p,
 								{
 									R: $elm$core$Maybe$Just('missing'),
-									bI: $elm$core$Maybe$Nothing
+									bL: $elm$core$Maybe$Nothing
 								});
 						} else {
 							var q = _v0.a;
@@ -5863,16 +5874,16 @@ var $author$project$Filter$applyOverrides = F2(
 	});
 var $elm$json$Json$Decode$decodeValue = _Json_run;
 var $author$project$Types$defaultConfig = {
-	Q: {ac: 49.8, ae: 16.6, am: 2.2, an: 6.4, U: 532.83154, V: 1032.3127},
-	Y: 'europe',
-	bs: 'Banská Bystrica',
-	bG: 'sk',
-	aL: {aM: 'Načítavam erb...', aP: 'Vlajka nie je k dispozícii', a5: 'Hľadať ...', ar: 'Mesto', au: 'Obec'},
-	aN: 'data/sk/map.svg',
+	Q: {af: 49.8, ah: 16.6, an: 2.2, ao: 6.4, X: 532.83154, Y: 1032.3127},
+	aa: 'europe',
+	bv: 'Banská Bystrica',
+	bJ: 'sk',
+	aN: {aO: 'Načítavam erb...', aR: 'Vlajka nie je k dispozícii', a7: 'Hľadať ...', ar: 'Mesto', au: 'Obec'},
+	aP: 'data/sk/map.svg',
 	S: 'Slovensko',
-	ag: _List_Nil,
+	aj: _List_Nil,
 	at: '0 0 1032.3127 532.83154',
-	be: 'sk'
+	bh: 'sk'
 };
 var $author$project$Types$Place = function (name) {
 	return function (region) {
@@ -5888,9 +5899,13 @@ var $author$project$Types$Place = function (name) {
 											return function (idNositel) {
 												return function (coatQuality) {
 													return function (rule) {
-														return function (contentHash) {
-															return function (alternatives) {
-																return {ay: alternatives, R: coatQuality, bp: contentHash, bx: fallbackDataUri, aE: file, E: flagFile, bA: idNositel, bF: isTown, bH: lat, bI: localPath, bJ: lon, S: name, a_: region, b4: rule, aq: tier, cg: wikiUrl};
+														return function (shape) {
+															return function (shapeRule) {
+																return function (contentHash) {
+																	return function (alternatives) {
+																		return {ay: alternatives, R: coatQuality, bs: contentHash, bA: fallbackDataUri, aG: file, E: flagFile, bD: idNositel, bI: isTown, bK: lat, bL: localPath, bM: lon, S: name, a0: region, b8: rule, a8: shape, cb: shapeRule, V: tier, cl: wikiUrl};
+																	};
+																};
 															};
 														};
 													};
@@ -5909,18 +5924,18 @@ var $author$project$Types$Place = function (name) {
 };
 var $author$project$Types$defaultPlace = $author$project$Types$Place('Bratislava')('Bratislavský kraj')(48.1486)(17.1077)('Coat of Arms of Bratislava.svg')('Flag of Bratislava.svg')($elm$core$Maybe$Nothing)(true)(
 	$elm$core$Maybe$Just('city'))($elm$core$Maybe$Nothing)($elm$core$Maybe$Nothing)($elm$core$Maybe$Nothing)(
-	$elm$core$Maybe$Just('good'))($elm$core$Maybe$Nothing)($elm$core$Maybe$Nothing)(_List_Nil);
+	$elm$core$Maybe$Just('good'))($elm$core$Maybe$Nothing)($elm$core$Maybe$Nothing)($elm$core$Maybe$Nothing)($elm$core$Maybe$Nothing)(_List_Nil);
 var $elm$core$Dict$RBEmpty_elm_builtin = {$: -2};
 var $elm$core$Dict$empty = $elm$core$Dict$RBEmpty_elm_builtin;
 var $elm$core$Set$Set_elm_builtin = $elm$core$Basics$identity;
 var $elm$core$Set$empty = $elm$core$Dict$empty;
 var $author$project$Types$Flags = F3(
 	function (config, places, overrides) {
-		return {m: config, p: overrides, aU: places};
+		return {m: config, p: overrides, aW: places};
 	});
 var $author$project$Types$Bounds = F6(
 	function (minLon, spanLon, maxLat, spanLat, vbW, vbH) {
-		return {ac: maxLat, ae: minLon, am: spanLat, an: spanLon, U: vbH, V: vbW};
+		return {af: maxLat, ah: minLon, an: spanLat, ao: spanLon, X: vbH, Y: vbW};
 	});
 var $author$project$Types$CountryConfig = function (iso2) {
 	return function (name) {
@@ -5932,7 +5947,7 @@ var $author$project$Types$CountryConfig = function (iso2) {
 							return function (bounds) {
 								return function (labels) {
 									return function (pins) {
-										return {Q: bounds, Y: continent, bs: defaultCity, bG: iso2, aL: labels, aN: mapSvg, S: name, ag: pins, at: viewBox, be: wikiLang};
+										return {Q: bounds, aa: continent, bv: defaultCity, bJ: iso2, aN: labels, aP: mapSvg, S: name, aj: pins, at: viewBox, bh: wikiLang};
 									};
 								};
 							};
@@ -5945,11 +5960,11 @@ var $author$project$Types$CountryConfig = function (iso2) {
 };
 var $author$project$Types$CountryLabels = F5(
 	function (town, village, searchPlaceholder, loadingCoat, missingFlag) {
-		return {aM: loadingCoat, aP: missingFlag, a5: searchPlaceholder, ar: town, au: village};
+		return {aO: loadingCoat, aR: missingFlag, a7: searchPlaceholder, ar: town, au: village};
 	});
 var $author$project$Types$Pin = F3(
 	function (name, lat, lon) {
-		return {bH: lat, bJ: lon, S: name};
+		return {bK: lat, bM: lon, S: name};
 	});
 var $elm$core$List$maybeCons = F3(
 	function (f, mx, xs) {
@@ -6018,9 +6033,9 @@ var $author$project$Types$configDecoder = A2(
 							{
 								Q: _Utils_update(
 									b0,
-									{U: h, V: w}),
-								Y: A2($elm$core$Maybe$withDefault, 'europe', cont),
-								ag: ps
+									{X: h, Y: w}),
+								aa: A2($elm$core$Maybe$withDefault, 'europe', cont),
+								aj: ps
 							});
 					},
 					$elm$json$Json$Decode$maybe(
@@ -6202,7 +6217,7 @@ var $elm$json$Json$Decode$dict = function (decoder) {
 };
 var $author$project$Chessboard$AlternativeCoat = F3(
 	function (file, commons, sources) {
-		return {W: commons, aE: file, a7: sources};
+		return {Z: commons, aG: file, ba: sources};
 	});
 var $elm$core$Basics$composeR = F3(
 	function (f, g, x) {
@@ -6266,7 +6281,7 @@ var $author$project$Types$placeDecoder = A2(
 					$elm$json$Json$Decode$map,
 					fn,
 					$elm$json$Json$Decode$maybe(
-						A2($elm$json$Json$Decode$field, 'rule', $elm$json$Json$Decode$string)));
+						A2($elm$json$Json$Decode$field, 'shapeRule', $elm$json$Json$Decode$string)));
 			},
 			A2(
 				$elm$json$Json$Decode$andThen,
@@ -6274,32 +6289,50 @@ var $author$project$Types$placeDecoder = A2(
 					return A2(
 						$elm$json$Json$Decode$map,
 						fn,
-						A2(
-							$elm$json$Json$Decode$field,
-							'coatQuality',
-							$elm$json$Json$Decode$nullable($elm$json$Json$Decode$string)));
+						$elm$json$Json$Decode$maybe(
+							A2($elm$json$Json$Decode$field, 'shape', $elm$json$Json$Decode$string)));
 				},
-				A9(
-					$elm$json$Json$Decode$map8,
-					F8(
-						function (n, r, lat, lon, f, ff, t, loc) {
-							return F4(
-								function (q, rule, cHash, alts) {
-									return $author$project$Types$Place(n)(r)(lat)(lon)(f)(ff)($elm$core$Maybe$Nothing)((t === 'city') || (t === 'town'))(
-										$elm$core$Maybe$Just(t))(loc)($elm$core$Maybe$Nothing)($elm$core$Maybe$Nothing)(q)(rule)(cHash)(alts);
-								});
-						}),
-					A2($elm$json$Json$Decode$field, 'name', $elm$json$Json$Decode$string),
-					A2($elm$json$Json$Decode$field, 'region', $elm$json$Json$Decode$string),
-					A2($elm$json$Json$Decode$field, 'lat', $elm$json$Json$Decode$float),
-					A2($elm$json$Json$Decode$field, 'lon', $elm$json$Json$Decode$float),
-					A2($elm$json$Json$Decode$field, 'file', $elm$json$Json$Decode$string),
-					A2($elm$json$Json$Decode$field, 'flagFile', $elm$json$Json$Decode$string),
-					A2($elm$json$Json$Decode$field, 'tier', $elm$json$Json$Decode$string),
+				A2(
+					$elm$json$Json$Decode$andThen,
+					function (fn) {
+						return A2(
+							$elm$json$Json$Decode$map,
+							fn,
+							$elm$json$Json$Decode$maybe(
+								A2($elm$json$Json$Decode$field, 'rule', $elm$json$Json$Decode$string)));
+					},
 					A2(
-						$elm$json$Json$Decode$field,
-						'localPath',
-						$elm$json$Json$Decode$nullable($elm$json$Json$Decode$string)))))));
+						$elm$json$Json$Decode$andThen,
+						function (fn) {
+							return A2(
+								$elm$json$Json$Decode$map,
+								fn,
+								A2(
+									$elm$json$Json$Decode$field,
+									'coatQuality',
+									$elm$json$Json$Decode$nullable($elm$json$Json$Decode$string)));
+						},
+						A9(
+							$elm$json$Json$Decode$map8,
+							F8(
+								function (n, r, lat, lon, f, ff, t, loc) {
+									return F6(
+										function (q, rule, shape, shapeRule, cHash, alts) {
+											return $author$project$Types$Place(n)(r)(lat)(lon)(f)(ff)($elm$core$Maybe$Nothing)((t === 'city') || (t === 'town'))(
+												$elm$core$Maybe$Just(t))(loc)($elm$core$Maybe$Nothing)($elm$core$Maybe$Nothing)(q)(rule)(shape)(shapeRule)(cHash)(alts);
+										});
+								}),
+							A2($elm$json$Json$Decode$field, 'name', $elm$json$Json$Decode$string),
+							A2($elm$json$Json$Decode$field, 'region', $elm$json$Json$Decode$string),
+							A2($elm$json$Json$Decode$field, 'lat', $elm$json$Json$Decode$float),
+							A2($elm$json$Json$Decode$field, 'lon', $elm$json$Json$Decode$float),
+							A2($elm$json$Json$Decode$field, 'file', $elm$json$Json$Decode$string),
+							A2($elm$json$Json$Decode$field, 'flagFile', $elm$json$Json$Decode$string),
+							A2($elm$json$Json$Decode$field, 'tier', $elm$json$Json$Decode$string),
+							A2(
+								$elm$json$Json$Decode$field,
+								'localPath',
+								$elm$json$Json$Decode$nullable($elm$json$Json$Decode$string)))))))));
 var $author$project$Types$flagsDecoder = A4(
 	$elm$json$Json$Decode$map3,
 	$author$project$Types$Flags,
@@ -6560,22 +6593,22 @@ var $author$project$DiscoveryRules$inferCountries = F2(
 	});
 var $author$project$DiscoveryRules$skLookups = function (t) {
 	var s = $elm$core$String$toLower(
-		A2($elm$core$Maybe$withDefault, '', t.b7));
+		A2($elm$core$Maybe$withDefault, '', t.cc));
 	var r = $elm$core$String$toLower(
-		$author$project$DiscoveryRules$stripAccents(t.a_));
+		$author$project$DiscoveryRules$stripAccents(t.a0));
 	return (A2($elm$core$String$contains, 'slovak', r) || (A2($elm$core$String$contains, 'slovensk', r) || ((r === 'sk') || (A2($elm$core$String$endsWith, 'kraj', r) || A2($elm$core$String$startsWith, 'sk.', s))))) ? _List_fromArray(
 		[
-			{aC: 'https://minv.sk', aJ: 'sk-heraldreg', aZ: t.S, a3: 'https://minv.sk'}
+			{aE: 'https://minv.sk', aL: 'sk-heraldreg', a$: t.S, a5: 'https://minv.sk'}
 		]) : _List_Nil;
 };
 var $author$project$DiscoveryRules$coatPlan = function (t) {
 	var suffixes = _List_fromArray(
 		[' seal', ' Seal', ' city seal', ' logo', ' Logo', ' city logo', ' City Logo', ' coat of arms', ' Coat of Arms', ' Belediyesinin logosu', ' Belediyesi logosu', ' Belediyesi logo']);
-	var regions = ($elm$core$String$trim(t.a_) === '') ? _List_Nil : $author$project$DiscoveryRules$dedupe(
+	var regions = ($elm$core$String$trim(t.a0) === '') ? _List_Nil : $author$project$DiscoveryRules$dedupe(
 		_List_fromArray(
 			[
-				t.a_,
-				$author$project$DiscoveryRules$stripAccents(t.a_)
+				t.a0,
+				$author$project$DiscoveryRules$stripAccents(t.a0)
 			]));
 	var prefixes = _List_fromArray(
 		['Coat of Arms of ', 'Coat of arms of ', 'Coat of arms of the City of ', 'Seal of ', 'Seal of the City of ', 'Seal of the Town of ', 'Emblem of ', 'Logo of ', 'Escudo de ', 'Escudo de Armas de ', 'Escudo de armas de ', 'Blason de ', 'Armoiries de ', 'Stemma di ', 'Brasão de ', 'Wappen ', 'Herb ', 'Znak ', 'Erb ', 'Grb ']);
@@ -6585,7 +6618,7 @@ var $author$project$DiscoveryRules$coatPlan = function (t) {
 				t.S,
 				$author$project$DiscoveryRules$stripAccents(t.S)
 			]));
-	var countries = A2($author$project$DiscoveryRules$inferCountries, t.a_, t.b7);
+	var countries = A2($author$project$DiscoveryRules$inferCountries, t.a0, t.cc);
 	var scoped = A2(
 		$elm$core$List$concatMap,
 		function (n) {
@@ -6653,14 +6686,14 @@ var $author$project$DiscoveryRules$coatPlan = function (t) {
 		allNames);
 	var files = $author$project$DiscoveryRules$dedupe(
 		_Utils_ap(
-			$author$project$DiscoveryRules$cleanFile(t.aE),
+			$author$project$DiscoveryRules$cleanFile(t.aG),
 			_Utils_ap(generated, bare)));
 	return {
-		X: files,
-		Z: _List_Nil,
-		ab: files,
-		ai: $author$project$DiscoveryRules$skLookups(t),
-		av: t.b7,
+		_: files,
+		ab: _List_Nil,
+		ae: files,
+		al: $author$project$DiscoveryRules$skLookups(t),
+		av: t.cc,
 		aw: $author$project$DiscoveryRules$dedupe(
 			A2($elm$core$List$cons, t.S, scoped))
 	};
@@ -7110,7 +7143,7 @@ var $elm$http$Http$resolve = F2(
 			case 3:
 				var metadata = response.a;
 				return $elm$core$Result$Err(
-					$elm$http$Http$BadStatus(metadata.b8));
+					$elm$http$Http$BadStatus(metadata.cd));
 			default:
 				var body = response.b;
 				return A2(
@@ -7138,7 +7171,7 @@ var $elm$http$Http$Request = function (a) {
 };
 var $elm$http$Http$State = F2(
 	function (reqs, subs) {
-		return {a0: reqs, a9: subs};
+		return {a2: reqs, bc: subs};
 	});
 var $elm$http$Http$init = $elm$core$Task$succeed(
 	A2($elm$http$Http$State, $elm$core$Dict$empty, _List_Nil));
@@ -7182,7 +7215,7 @@ var $elm$http$Http$updateReqs = F3(
 					return A2(
 						$elm$core$Task$andThen,
 						function (pid) {
-							var _v4 = req.bb;
+							var _v4 = req.be;
 							if (_v4.$ === 1) {
 								return A3($elm$http$Http$updateReqs, router, otherCmds, reqs);
 							} else {
@@ -7212,7 +7245,7 @@ var $elm$http$Http$onEffects = F4(
 				return $elm$core$Task$succeed(
 					A2($elm$http$Http$State, reqs, subs));
 			},
-			A3($elm$http$Http$updateReqs, router, cmds, state.a0));
+			A3($elm$http$Http$updateReqs, router, cmds, state.a2));
 	});
 var $elm$http$Http$maybeSend = F4(
 	function (router, desiredTracker, progress, _v0) {
@@ -7237,7 +7270,7 @@ var $elm$http$Http$onSelfMsg = F3(
 				A2(
 					$elm$core$List$filterMap,
 					A3($elm$http$Http$maybeSend, router, tracker, progress),
-					state.a9)));
+					state.bc)));
 	});
 var $elm$http$Http$Cancel = function (a) {
 	return {$: 0, a: a};
@@ -7251,13 +7284,13 @@ var $elm$http$Http$cmdMap = F2(
 			var r = cmd.a;
 			return $elm$http$Http$Request(
 				{
-					bj: r.bj,
 					bm: r.bm,
-					aa: A2(_Http_mapExpect, func, r.aa),
-					aG: r.aG,
-					bL: r.bL,
-					cc: r.cc,
-					bb: r.bb,
+					bp: r.bp,
+					ad: A2(_Http_mapExpect, func, r.ad),
+					aI: r.aI,
+					bO: r.bO,
+					ch: r.ch,
+					be: r.be,
 					as: r.as
 				});
 		}
@@ -7281,11 +7314,11 @@ var $elm$http$Http$subscription = _Platform_leaf('Http');
 var $elm$http$Http$request = function (r) {
 	return $elm$http$Http$command(
 		$elm$http$Http$Request(
-			{bj: false, bm: r.bm, aa: r.aa, aG: r.aG, bL: r.bL, cc: r.cc, bb: r.bb, as: r.as}));
+			{bm: false, bp: r.bp, ad: r.ad, aI: r.aI, bO: r.bO, ch: r.ch, be: r.be, as: r.as}));
 };
 var $elm$http$Http$get = function (r) {
 	return $elm$http$Http$request(
-		{bm: $elm$http$Http$emptyBody, aa: r.aa, aG: _List_Nil, bL: 'GET', cc: $elm$core$Maybe$Nothing, bb: $elm$core$Maybe$Nothing, as: r.as});
+		{bp: $elm$http$Http$emptyBody, ad: r.ad, aI: _List_Nil, bO: 'GET', ch: $elm$core$Maybe$Nothing, be: $elm$core$Maybe$Nothing, as: r.as});
 };
 var $elm$json$Json$Decode$index = _Json_decodeIndex;
 var $elm$url$Url$percentEncode = _Url_percentEncode;
@@ -7321,7 +7354,7 @@ var $author$project$Api$commonsBatchQuery = F2(
 				]));
 		return $elm$http$Http$get(
 			{
-				aa: A2(
+				ad: A2(
 					$elm$http$Http$expectJson,
 					toMsg,
 					A2(
@@ -7349,11 +7382,11 @@ var $author$project$Api$commonsBatchQuery = F2(
 	});
 var $elm$core$Basics$neq = _Utils_notEqual;
 var $author$project$Api$toTarget = function (p) {
-	return {aE: p.aE, E: p.E, S: p.S, a_: p.a_, b7: $elm$core$Maybe$Nothing};
+	return {aG: p.aG, E: p.E, S: p.S, a0: p.a0, cc: $elm$core$Maybe$Nothing};
 };
 var $author$project$Api$fetchCoatOfArms = F2(
 	function (toMsg, p) {
-		var _v0 = p.bI;
+		var _v0 = p.bL;
 		if (!_v0.$) {
 			var u = _v0.a;
 			return (u !== '') ? A2(
@@ -7367,7 +7400,7 @@ var $author$project$Api$fetchCoatOfArms = F2(
 					$elm$core$List$map,
 					$elm$core$Basics$append('File:'),
 					$author$project$DiscoveryRules$coatPlan(
-						$author$project$Api$toTarget(p)).X));
+						$author$project$Api$toTarget(p))._));
 		} else {
 			return A2(
 				$author$project$Api$commonsBatchQuery,
@@ -7376,15 +7409,15 @@ var $author$project$Api$fetchCoatOfArms = F2(
 					$elm$core$List$map,
 					$elm$core$Basics$append('File:'),
 					$author$project$DiscoveryRules$coatPlan(
-						$author$project$Api$toTarget(p)).X));
+						$author$project$Api$toTarget(p))._));
 		}
 	});
 var $author$project$DiscoveryRules$flagPlan = function (t) {
-	var regions = ($elm$core$String$trim(t.a_) === '') ? _List_Nil : $author$project$DiscoveryRules$dedupe(
+	var regions = ($elm$core$String$trim(t.a0) === '') ? _List_Nil : $author$project$DiscoveryRules$dedupe(
 		_List_fromArray(
 			[
-				t.a_,
-				$author$project$DiscoveryRules$stripAccents(t.a_)
+				t.a0,
+				$author$project$DiscoveryRules$stripAccents(t.a0)
 			]));
 	var names = $author$project$DiscoveryRules$dedupe(
 		_List_fromArray(
@@ -7417,11 +7450,11 @@ var $author$project$DiscoveryRules$flagPlan = function (t) {
 			$author$project$DiscoveryRules$cleanFile(t.E),
 			generated));
 	return {
-		X: files,
-		Z: _List_Nil,
-		ab: files,
-		ai: $author$project$DiscoveryRules$skLookups(t),
-		av: t.b7,
+		_: files,
+		ab: _List_Nil,
+		ae: files,
+		al: $author$project$DiscoveryRules$skLookups(t),
+		av: t.cc,
 		aw: $author$project$DiscoveryRules$dedupe(
 			A2($elm$core$List$cons, t.S, scoped))
 	};
@@ -7439,7 +7472,7 @@ var $author$project$Api$fetchFlag = F2(
 				$elm$core$List$map,
 				$elm$core$Basics$append('File:'),
 				$author$project$DiscoveryRules$flagPlan(
-					$author$project$Api$toTarget(p)).X));
+					$author$project$Api$toTarget(p))._));
 	});
 var $elm$core$List$drop = F2(
 	function (n, list) {
@@ -7464,13 +7497,13 @@ var $elm$core$List$drop = F2(
 	});
 var $author$project$Types$WikiInfo = F2(
 	function (pageUrl, intro) {
-		return {bE: intro, b1: pageUrl};
+		return {bH: intro, b5: pageUrl};
 	});
 var $author$project$Api$fetchWikiByTitle = F3(
 	function (lang, toMsg, title) {
 		return $elm$http$Http$get(
 			{
-				aa: A2(
+				ad: A2(
 					$elm$http$Http$expectJson,
 					toMsg,
 					A3(
@@ -7500,7 +7533,7 @@ var $elm$url$Url$percentDecode = _Url_percentDecode;
 var $author$project$Api$fetchWikiSummary = F3(
 	function (lang, toMsg, p) {
 		var slug = function () {
-			var _v0 = p.cg;
+			var _v0 = p.cl;
 			if (!_v0.$) {
 				var u = _v0.a;
 				return A2(
@@ -7532,7 +7565,7 @@ var $elm$core$Dict$member = F2(
 var $elm$core$Platform$Cmd$none = $elm$core$Platform$Cmd$batch(_List_Nil);
 var $author$project$Media$loadSelectedMedia = F5(
 	function (gotErb, gotFlag, gotWiki, p, model) {
-		var wikiCmd = A2($elm$core$Dict$member, p.S, model.x) ? $elm$core$Platform$Cmd$none : A3($author$project$Api$fetchWikiSummary, model.m.be, gotWiki, p);
+		var wikiCmd = A2($elm$core$Dict$member, p.S, model.x) ? $elm$core$Platform$Cmd$none : A3($author$project$Api$fetchWikiSummary, model.m.bh, gotWiki, p);
 		var _v0 = function () {
 			var _v1 = A2($elm$core$Dict$get, p.S, model.k);
 			_v1$2:
@@ -7571,7 +7604,7 @@ var $author$project$Media$loadSelectedMedia = F5(
 		return _Utils_Tuple2(
 			_Utils_update(
 				model,
-				{g: erbCache, k: flagCache, b: p}),
+				{g: erbCache, k: flagCache, a: p}),
 			$elm$core$Platform$Cmd$batch(
 				_List_fromArray(
 					[erbCmd, flagCmd, wikiCmd])));
@@ -7598,9 +7631,9 @@ var $elm$core$Result$withDefault = F2(
 var $author$project$Main$init = function (rawFlags) {
 	var decoded = A2(
 		$elm$core$Result$withDefault,
-		{m: $author$project$Types$defaultConfig, p: $elm$core$Dict$empty, aU: _List_Nil},
+		{m: $author$project$Types$defaultConfig, p: $elm$core$Dict$empty, aW: _List_Nil},
 		A2($elm$json$Json$Decode$decodeValue, $author$project$Types$flagsDecoder, rawFlags));
-	var places = A2($author$project$Filter$applyOverrides, decoded.p, decoded.aU);
+	var places = A2($author$project$Filter$applyOverrides, decoded.p, decoded.aW);
 	var sel = A2(
 		$elm$core$Maybe$withDefault,
 		A2(
@@ -7611,7 +7644,7 @@ var $author$project$Main$init = function (rawFlags) {
 			A2(
 				$elm$core$List$filter,
 				function (p) {
-					return _Utils_eq(p.S, decoded.m.bs);
+					return _Utils_eq(p.S, decoded.m.bv);
 				},
 				places)));
 	return A2(
@@ -7619,7 +7652,7 @@ var $author$project$Main$init = function (rawFlags) {
 		sel,
 		{
 			m: decoded.m,
-			_: A2(
+			ac: A2(
 				$elm$core$Result$withDefault,
 				false,
 				A2(
@@ -7629,15 +7662,15 @@ var $author$project$Main$init = function (rawFlags) {
 			g: $elm$core$Dict$empty,
 			k: $elm$core$Dict$empty,
 			J: $elm$core$Maybe$Nothing,
-			aO: 2,
-			bN: false,
+			aQ: 2,
+			bQ: false,
 			p: decoded.p,
-			aU: places,
+			aW: places,
 			B: $elm$core$Maybe$Nothing,
-			b5: '',
-			b: sel,
+			b9: '',
+			a: sel,
 			v: false,
-			T: $elm$core$Set$empty,
+			W: $elm$core$Set$empty,
 			O: $elm$core$Maybe$Nothing,
 			x: $elm$core$Dict$empty
 		});
@@ -7660,14 +7693,14 @@ var $author$project$Filter$keyDecoder = function (msgs) {
 				$elm$core$Maybe$Just('INPUT')) || _Utils_eq(
 				tag,
 				$elm$core$Maybe$Just('TEXTAREA'))) ? $elm$json$Json$Decode$fail('ignore') : ((key === 'ArrowLeft') ? $elm$json$Json$Decode$succeed(
-				msgs.a8(-1)) : ((key === 'ArrowRight') ? $elm$json$Json$Decode$succeed(
-				msgs.a8(1)) : ((key === '1') ? $elm$json$Json$Decode$succeed(
+				msgs.bb(-1)) : ((key === 'ArrowRight') ? $elm$json$Json$Decode$succeed(
+				msgs.bb(1)) : ((key === '1') ? $elm$json$Json$Decode$succeed(
 				msgs.F('good')) : ((key === '2') ? $elm$json$Json$Decode$succeed(
 				msgs.F('medium')) : ((key === '3') ? $elm$json$Json$Decode$succeed(
 				msgs.F('low')) : ((key === '4') ? $elm$json$Json$Decode$succeed(
 				msgs.F('verylow')) : ((key === '5') ? $elm$json$Json$Decode$succeed(
 				msgs.F('noisy')) : ((key === '6') ? $elm$json$Json$Decode$succeed(
-				msgs.F('missing')) : ((key === '0') ? $elm$json$Json$Decode$succeed(msgs.bq) : (((key === 'v') || (key === 'V')) ? $elm$json$Json$Decode$succeed(msgs.br) : $elm$json$Json$Decode$fail('other')))))))))));
+				msgs.F('missing')) : ((key === '0') ? $elm$json$Json$Decode$succeed(msgs.bt) : (((key === 'v') || (key === 'V')) ? $elm$json$Json$Decode$succeed(msgs.bu) : $elm$json$Json$Decode$fail('other')))))))))));
 		},
 		A3(
 			$elm$json$Json$Decode$map2,
@@ -7687,7 +7720,7 @@ var $elm$browser$Browser$Events$MySub = F3(
 	});
 var $elm$browser$Browser$Events$State = F2(
 	function (subs, pids) {
-		return {aT: pids, a9: subs};
+		return {aV: pids, bc: subs};
 	});
 var $elm$browser$Browser$Events$init = $elm$core$Task$succeed(
 	A2($elm$browser$Browser$Events$State, _List_Nil, $elm$core$Dict$empty));
@@ -7795,7 +7828,7 @@ var $elm$core$Dict$merge = F6(
 	});
 var $elm$browser$Browser$Events$Event = F2(
 	function (key, event) {
-		return {aD: event, aK: key};
+		return {aF: event, aM: key};
 	});
 var $elm$browser$Browser$Events$spawn = F3(
 	function (router, key, _v0) {
@@ -7869,7 +7902,7 @@ var $elm$browser$Browser$Events$onEffects = F3(
 			stepLeft,
 			stepBoth,
 			stepRight,
-			state.aT,
+			state.aV,
 			$elm$core$Dict$fromList(newSubs),
 			_Utils_Tuple3(_List_Nil, $elm$core$Dict$empty, _List_Nil));
 		var deadPids = _v0.a;
@@ -7897,8 +7930,8 @@ var $elm$browser$Browser$Events$onEffects = F3(
 	});
 var $elm$browser$Browser$Events$onSelfMsg = F3(
 	function (router, _v0, state) {
-		var key = _v0.aK;
-		var event = _v0.aD;
+		var key = _v0.aM;
+		var event = _v0.aF;
 		var toMessage = function (_v2) {
 			var subKey = _v2.a;
 			var _v3 = _v2.b;
@@ -7907,7 +7940,7 @@ var $elm$browser$Browser$Events$onSelfMsg = F3(
 			var decoder = _v3.c;
 			return _Utils_eq(subKey, key) ? A2(_Browser_decodeEvent, decoder, event) : $elm$core$Maybe$Nothing;
 		};
-		var messages = A2($elm$core$List$filterMap, toMessage, state.a9);
+		var messages = A2($elm$core$List$filterMap, toMessage, state.bc);
 		return A2(
 			$elm$core$Task$andThen,
 			function (_v1) {
@@ -7986,7 +8019,7 @@ var $author$project$Types$effectiveAlternatives = function (p) {
 	if ($elm$core$List$isEmpty(p.ay)) {
 		var f = A2(
 			$elm$core$Maybe$withDefault,
-			p.aE,
+			p.aG,
 			A2(
 				$elm$core$Maybe$andThen,
 				function (lp) {
@@ -7994,13 +8027,13 @@ var $author$project$Types$effectiveAlternatives = function (p) {
 						$elm$core$List$reverse(
 							A2($elm$core$String$split, '/', lp)));
 				},
-				p.bI));
+				p.bL));
 		return _List_fromArray(
 			[
 				{
-				W: p.aE,
-				aE: f,
-				a7: _List_fromArray(
+				Z: p.aG,
+				aG: f,
+				ba: _List_fromArray(
 					['current'])
 			}
 			]);
@@ -8029,7 +8062,7 @@ var $author$project$Media$fallbackErbStatus = F2(
 				A2(
 					$elm$core$Maybe$andThen,
 					function ($) {
-						return $.bx;
+						return $.bA;
 					},
 					$elm$core$List$head(
 						A2(
@@ -8046,14 +8079,14 @@ var $author$project$Media$handleInfoboxErr = F2(
 			$elm$core$Maybe$Just($author$project$Types$Loading)) ? A3(
 			$elm$core$Dict$insert,
 			name,
-			$author$project$Types$Failed(model.m.aL.aP),
+			$author$project$Types$Failed(model.m.aN.aR),
 			model.k) : model.k;
 		var nextErb = _Utils_eq(
 			A2($elm$core$Dict$get, name, model.g),
 			$elm$core$Maybe$Just($author$project$Types$Loading)) ? A3(
 			$elm$core$Dict$insert,
 			name,
-			A2($author$project$Media$fallbackErbStatus, name, model.aU),
+			A2($author$project$Media$fallbackErbStatus, name, model.aW),
 			model.g) : model.g;
 		return _Utils_Tuple2(
 			_Utils_update(
@@ -8073,7 +8106,7 @@ var $author$project$Api$fetchCommonsFile = F2(
 	});
 var $author$project$Media$handleInfoboxOk = F5(
 	function (gotErb, gotFlag, name, _v0, model) {
-		var erbFile = _v0.bv;
+		var erbFile = _v0.by;
 		var flagFile = _v0.E;
 		var _v1 = function () {
 			if (_Utils_eq(
@@ -8089,7 +8122,7 @@ var $author$project$Media$handleInfoboxOk = F5(
 						A3(
 							$elm$core$Dict$insert,
 							name,
-							$author$project$Types$Failed(model.m.aL.aP),
+							$author$project$Types$Failed(model.m.aN.aR),
 							model.k),
 						$elm$core$Platform$Cmd$none);
 				}
@@ -8113,7 +8146,7 @@ var $author$project$Media$handleInfoboxOk = F5(
 						A3(
 							$elm$core$Dict$insert,
 							name,
-							A2($author$project$Media$fallbackErbStatus, name, model.aU),
+							A2($author$project$Media$fallbackErbStatus, name, model.aW),
 							model.g),
 						$elm$core$Platform$Cmd$none);
 				}
@@ -8184,26 +8217,26 @@ var $author$project$Main$saveOverride = _Platform_outgoingPort(
 				[
 					_Utils_Tuple2(
 					'id',
-					$elm$json$Json$Encode$string($.aJ)),
+					$elm$json$Json$Encode$string($.aL)),
 					_Utils_Tuple2(
 					'selectedCoat',
 					function ($) {
 						return A3($elm$core$Maybe$destruct, $elm$json$Json$Encode$null, $elm$json$Json$Encode$string, $);
-					}($.aj)),
+					}($.T)),
 					_Utils_Tuple2(
 					'slug',
-					$elm$json$Json$Encode$string($.al)),
+					$elm$json$Json$Encode$string($.U)),
 					_Utils_Tuple2(
 					'tier',
 					function ($) {
 						return A3($elm$core$Maybe$destruct, $elm$json$Json$Encode$null, $elm$json$Json$Encode$int, $);
-					}($.aq))
+					}($.V))
 				]));
 	});
 var $author$project$Main$saveOverrides = _Platform_outgoingPort('saveOverrides', $elm$core$Basics$identity);
 var $author$project$Types$isSamePlace = F2(
 	function (a, b) {
-		return _Utils_eq(a.S, b.S) && _Utils_eq(a.bH, b.bH);
+		return _Utils_eq(a.S, b.S) && _Utils_eq(a.bK, b.bK);
 	});
 var $author$project$Filter$indexOfPlace = F2(
 	function (target, list) {
@@ -8265,6 +8298,22 @@ var $author$project$Filter$stepPlace = F3(
 					list));
 		}
 	});
+var $author$project$Main$tierNumber = function (q) {
+	switch (q) {
+		case 'good':
+			return 1;
+		case 'medium':
+			return 2;
+		case 'low':
+			return 3;
+		case 'verylow':
+			return 4;
+		case 'noisy':
+			return 5;
+		default:
+			return 6;
+	}
+};
 var $author$project$DiscoveryRules$isIgnored = function (l) {
 	return A2(
 		$elm$core$List$any,
@@ -8298,14 +8347,14 @@ var $author$project$Api$fetchInfoboxMedia = F3(
 	function (lang, toMsg, pageTitle) {
 		return $elm$http$Http$get(
 			{
-				aa: A2(
+				ad: A2(
 					$elm$http$Http$expectJson,
 					toMsg,
 					A2(
 						$elm$json$Json$Decode$map,
 						function (imgs) {
 							return {
-								bv: $elm$core$List$head(
+								by: $elm$core$List$head(
 									A2($elm$core$List$filter, $author$project$DiscoveryRules$isCoatFilename, imgs)),
 								E: $elm$core$List$head(
 									A2($elm$core$List$filter, $author$project$DiscoveryRules$isFlagFilename, imgs))
@@ -8327,7 +8376,7 @@ var $elm$core$Set$insert = F2(
 	});
 var $author$project$Media$triggerInfoboxLookup = F3(
 	function (gotInfobox, name, model) {
-		if (A2($elm$core$Set$member, name, model.T)) {
+		if (A2($elm$core$Set$member, name, model.W)) {
 			return _Utils_Tuple2(model, $elm$core$Platform$Cmd$none);
 		} else {
 			var title = A2(
@@ -8340,7 +8389,7 @@ var $author$project$Media$triggerInfoboxLookup = F3(
 							A2(
 								$elm$core$List$drop,
 								1,
-								A2($elm$core$String$split, '/wiki/', i.b1)));
+								A2($elm$core$String$split, '/wiki/', i.b5)));
 					},
 					A2(
 						$elm$core$Maybe$andThen,
@@ -8350,9 +8399,9 @@ var $author$project$Media$triggerInfoboxLookup = F3(
 				_Utils_update(
 					model,
 					{
-						T: A2($elm$core$Set$insert, name, model.T)
+						W: A2($elm$core$Set$insert, name, model.W)
 					}),
-				A3($author$project$Api$fetchInfoboxMedia, model.m.be, gotInfobox, title));
+				A3($author$project$Api$fetchInfoboxMedia, model.m.bh, gotInfobox, title));
 		}
 	});
 var $author$project$Main$update = F2(
@@ -8367,7 +8416,7 @@ var $author$project$Main$update = F2(
 						p,
 						_Utils_update(
 							model,
-							{b5: ''}));
+							{b9: ''}));
 				case 1:
 					var name = msg.a;
 					return A2(
@@ -8381,7 +8430,7 @@ var $author$project$Main$update = F2(
 									p,
 									_Utils_update(
 										model,
-										{b5: ''}));
+										{b9: ''}));
 							},
 							$elm$core$List$head(
 								A2(
@@ -8389,7 +8438,7 @@ var $author$project$Main$update = F2(
 									function (p) {
 										return _Utils_eq(p.S, name);
 									},
-									model.aU))));
+									model.aW))));
 				case 2:
 					var delta = msg.a;
 					return A2(
@@ -8403,7 +8452,7 @@ var $author$project$Main$update = F2(
 							A3(
 								$author$project$Filter$stepPlace,
 								delta,
-								model.b,
+								model.a,
 								$author$project$Filter$filteredPlaces(model))));
 				case 3:
 					var h = msg.a;
@@ -8417,23 +8466,23 @@ var $author$project$Main$update = F2(
 					return _Utils_Tuple2(
 						_Utils_update(
 							model,
-							{b5: q}),
+							{b9: q}),
 						$elm$core$Platform$Cmd$none);
 				case 5:
 					return _Utils_Tuple2(
 						_Utils_update(
 							model,
-							{bN: !model.bN}),
+							{bQ: !model.bQ}),
 						$elm$core$Platform$Cmd$none);
 				case 6:
 					var m2 = _Utils_update(
 						model,
 						{
-							aO: $author$project$Filter$nextMaxTier(model.aO)
+							aQ: $author$project$Filter$nextMaxTier(model.aQ)
 						});
 					return (_Utils_cmp(
-						$author$project$Filter$placeRank(m2.b),
-						m2.aO) > 0) ? A2(
+						$author$project$Filter$placeRank(m2.a),
+						m2.aQ) > 0) ? A2(
 						$elm$core$Maybe$withDefault,
 						_Utils_Tuple2(m2, $elm$core$Platform$Cmd$none),
 						A2(
@@ -8451,42 +8500,42 @@ var $author$project$Main$update = F2(
 						$elm$core$Platform$Cmd$none);
 				case 9:
 					var fileName = msg.a;
-					var url = 'data/' + (model.m.bG + ('/media/coats/' + fileName));
+					var url = 'data/' + (model.m.bJ + ('/media/coats/' + fileName));
 					var slug = A3(
 						$elm$core$String$replace,
 						' ',
 						'-',
-						$author$project$Types$normalizeText(model.b.S));
-					var oldSel = model.b;
+						$author$project$Types$normalizeText(model.a.S));
+					var oldSel = model.a;
 					var newSel = _Utils_update(
 						oldSel,
 						{
-							bI: $elm$core$Maybe$Just(url)
+							bL: $elm$core$Maybe$Just(url)
 						});
 					var newPlaces = A2(
 						$elm$core$List$map,
 						function (pl) {
 							return _Utils_eq(pl.S, oldSel.S) ? newSel : pl;
 						},
-						model.aU);
+						model.aW);
 					return _Utils_Tuple2(
 						_Utils_update(
 							model,
 							{
 								g: A3(
 									$elm$core$Dict$insert,
-									model.b.S,
+									model.a.S,
 									$author$project$Types$Loaded(url),
 									model.g),
-								aU: newPlaces,
-								b: newSel
+								aW: newPlaces,
+								a: newSel
 							}),
 						$author$project$Main$saveOverride(
 							{
-								aJ: model.b.S,
-								aj: $elm$core$Maybe$Just(fileName),
-								al: slug,
-								aq: $elm$core$Maybe$Nothing
+								aL: model.a.S,
+								T: $elm$core$Maybe$Just(fileName),
+								U: slug,
+								V: $elm$core$Maybe$Nothing
 							}));
 				case 8:
 					var action = msg.a;
@@ -8494,7 +8543,7 @@ var $author$project$Main$update = F2(
 						$elm$core$String$replace,
 						' ',
 						'-',
-						$author$project$Types$normalizeText(model.b.S));
+						$author$project$Types$normalizeText(model.a.S));
 					switch (action.$) {
 						case 2:
 							return _Utils_Tuple2(
@@ -8508,10 +8557,10 @@ var $author$project$Main$update = F2(
 								A2(
 									$elm$core$List$drop,
 									idx,
-									$author$project$Types$effectiveAlternatives(model.b)));
+									$author$project$Types$effectiveAlternatives(model.a)));
 							if (!_v2.$) {
 								var alt = _v2.a;
-								var $temp$msg = $author$project$Main$SelectAlternativeFile(alt.aE),
+								var $temp$msg = $author$project$Main$SelectAlternativeFile(alt.aG),
 									$temp$model = model;
 								msg = $temp$msg;
 								model = $temp$model;
@@ -8525,20 +8574,20 @@ var $author$project$Main$update = F2(
 								model,
 								$author$project$Main$saveOverride(
 									{
-										aJ: model.b.S,
-										aj: $elm$core$Maybe$Nothing,
-										al: slug,
-										aq: $elm$core$Maybe$Just(tier)
+										aL: model.a.S,
+										T: $elm$core$Maybe$Nothing,
+										U: slug,
+										V: $elm$core$Maybe$Just(tier)
 									}));
 						default:
 							return _Utils_Tuple2(model, $elm$core$Platform$Cmd$none);
 					}
 				case 10:
 					var q = msg.a;
-					var withPlace = A3($elm$core$Dict$insert, model.b.S, q, model.p);
+					var withPlace = A3($elm$core$Dict$insert, model.a.S, q, model.p);
 					var withHash = function () {
 						if ((q === 'noisy') || (q === 'missing')) {
-							var _v6 = model.b.bp;
+							var _v6 = model.a.bs;
 							if (!_v6.$) {
 								var h = _v6.a;
 								return (h !== '') ? A3($elm$core$Dict$insert, '@hash:' + h, q, withPlace) : withPlace;
@@ -8549,16 +8598,34 @@ var $author$project$Main$update = F2(
 							return withPlace;
 						}
 					}();
-					var newOvs = function () {
-						var _v5 = model.b.b4;
-						if (!_v5.$) {
-							var r = _v5.a;
-							return (r !== '') ? A3($elm$core$Dict$insert, '@rule:' + r, q, withHash) : withHash;
+					var withShape = function () {
+						if ((q === 'good') && _Utils_eq(
+							model.a.a8,
+							$elm$core$Maybe$Just('shield'))) {
+							var _v5 = model.a.cb;
+							if (!_v5.$) {
+								var sr = _v5.a;
+								return (sr !== '') ? A3($elm$core$Dict$insert, '@shape-rule:' + sr, 'good', withHash) : withHash;
+							} else {
+								return withHash;
+							}
 						} else {
 							return withHash;
 						}
 					}();
-					var newPlaces = A2($author$project$Filter$applyOverrides, newOvs, model.aU);
+					var toastLabel = ((q === 'good') && _Utils_eq(
+						model.a.a8,
+						$elm$core$Maybe$Just('shield'))) ? A2($elm$core$Maybe$withDefault, '', model.a.cb) : A2($elm$core$Maybe$withDefault, '', model.a.b8);
+					var newOvs = function () {
+						var _v4 = model.a.b8;
+						if (!_v4.$) {
+							var r = _v4.a;
+							return (r !== '') ? A3($elm$core$Dict$insert, '@rule:' + r, q, withShape) : withShape;
+						} else {
+							return withShape;
+						}
+					}();
+					var newPlaces = A2($author$project$Filter$applyOverrides, newOvs, model.aW);
 					var affected = $elm$core$List$length(
 						A2(
 							$elm$core$List$filter,
@@ -8569,23 +8636,15 @@ var $author$project$Main$update = F2(
 									function (a, b) {
 										return !_Utils_eq(a.R, b.R);
 									}),
-								model.aU,
+								model.aW,
 								newPlaces)));
-					var toast = function () {
-						var _v4 = model.b.b4;
-						if (!_v4.$) {
-							var r = _v4.a;
-							return ((r !== '') && (affected > 1)) ? $elm$core$Maybe$Just(
-								'Rule ' + (r + (' -> ' + (q + (' (' + ($elm$core$String$fromInt(affected) + ' places)')))))) : $elm$core$Maybe$Nothing;
-						} else {
-							return $elm$core$Maybe$Nothing;
-						}
-					}();
+					var toast = ((toastLabel !== '') && (affected > 1)) ? $elm$core$Maybe$Just(
+						toastLabel + (' -> ' + (q + (' (' + ($elm$core$String$fromInt(affected) + ' places)'))))) : $elm$core$Maybe$Nothing;
 					var m2 = _Utils_update(
 						model,
 						{
 							p: newOvs,
-							aU: newPlaces,
+							aW: newPlaces,
 							B: toast,
 							O: $elm$core$Maybe$Just(model.p)
 						});
@@ -8594,7 +8653,7 @@ var $author$project$Main$update = F2(
 						A4(
 							$author$project$Filter$selectAfterQuality,
 							q,
-							model.b,
+							model.a,
 							$author$project$Filter$filteredPlaces(model),
 							$author$project$Filter$filteredPlaces(m2)),
 						m2);
@@ -8607,7 +8666,19 @@ var $author$project$Main$update = F2(
 								[
 									cmd,
 									$author$project$Main$saveOverrides(
-									A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$string, newOvs))
+									A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$string, newOvs)),
+									$author$project$Main$saveOverride(
+									{
+										aL: model.a.S,
+										T: $elm$core$Maybe$Nothing,
+										U: A3(
+											$elm$core$String$replace,
+											' ',
+											'-',
+											$author$project$Types$normalizeText(model.a.S)),
+										V: $elm$core$Maybe$Just(
+											$author$project$Main$tierNumber(q))
+									})
 								])));
 				case 11:
 					var _v7 = model.O;
@@ -8617,7 +8688,7 @@ var $author$project$Main$update = F2(
 							model,
 							{
 								p: prev,
-								aU: A2($author$project$Filter$applyOverrides, prev, model.aU),
+								aW: A2($author$project$Filter$applyOverrides, prev, model.aW),
 								B: $elm$core$Maybe$Nothing,
 								O: $elm$core$Maybe$Nothing
 							});
@@ -8656,14 +8727,14 @@ var $author$project$Main$update = F2(
 							$elm$core$Platform$Cmd$none);
 					} else {
 						var name = msg.a;
-						return A2($elm$core$Set$member, name, model.T) ? _Utils_Tuple2(
+						return A2($elm$core$Set$member, name, model.W) ? _Utils_Tuple2(
 							_Utils_update(
 								model,
 								{
 									g: A3(
 										$elm$core$Dict$insert,
 										name,
-										A2($author$project$Media$fallbackErbStatus, name, model.aU),
+										A2($author$project$Media$fallbackErbStatus, name, model.aW),
 										model.g)
 								}),
 							$elm$core$Platform$Cmd$none) : A3(
@@ -8689,14 +8760,14 @@ var $author$project$Main$update = F2(
 							$elm$core$Platform$Cmd$none);
 					} else {
 						var name = msg.a;
-						return A2($elm$core$Set$member, name, model.T) ? _Utils_Tuple2(
+						return A2($elm$core$Set$member, name, model.W) ? _Utils_Tuple2(
 							_Utils_update(
 								model,
 								{
 									k: A3(
 										$elm$core$Dict$insert,
 										name,
-										$author$project$Types$Failed(model.m.aL.aP),
+										$author$project$Types$Failed(model.m.aN.aR),
 										model.k)
 								}),
 							$elm$core$Platform$Cmd$none) : A3(
@@ -8744,7 +8815,7 @@ var $author$project$Main$update = F2(
 									g: A3(
 										$elm$core$Dict$insert,
 										name,
-										A2($author$project$Media$fallbackErbStatus, name, model.aU),
+										A2($author$project$Media$fallbackErbStatus, name, model.aW),
 										model.g)
 								}),
 							$elm$core$Platform$Cmd$none);
@@ -8773,7 +8844,7 @@ var $author$project$Main$update = F2(
 									k: A3(
 										$elm$core$Dict$insert,
 										name,
-										$author$project$Types$Failed(model.m.aL.aP),
+										$author$project$Types$Failed(model.m.aN.aR),
 										model.k)
 								}),
 							$elm$core$Platform$Cmd$none);
@@ -8886,13 +8957,13 @@ var $elm$html$Html$Attributes$style = $elm$virtual_dom$VirtualDom$style;
 var $elm$virtual_dom$VirtualDom$text = _VirtualDom_text;
 var $elm$html$Html$text = $elm$virtual_dom$VirtualDom$text;
 var $author$project$View$viewBreadcrumb = function (cfg) {
-	var isWorld = cfg.bG === 'world';
+	var isWorld = cfg.bJ === 'world';
 	var isContinent = A2(
 		$elm$core$List$member,
-		cfg.bG,
+		cfg.bJ,
 		_List_fromArray(
 			['europe', 'asia', 'africa', 'north-america', 'south-america', 'oceania']));
-	var contSlug = (cfg.Y === '') ? 'europe' : $elm$core$String$toLower(cfg.Y);
+	var contSlug = (cfg.aa === '') ? 'europe' : $elm$core$String$toLower(cfg.aa);
 	return A2(
 		$elm$html$Html$div,
 		_List_fromArray(
@@ -9046,7 +9117,7 @@ var $author$project$Chessboard$viewSelectionDot = function (isSelected) {
 var $author$project$Chessboard$viewTile = F4(
 	function (cfg, cols, idx, altCoat) {
 		var row = (idx / cols) | 0;
-		var isSelected = _Utils_eq(altCoat.aE, cfg.bi);
+		var isSelected = _Utils_eq(altCoat.aG, cfg.bl);
 		var col = A2($elm$core$Basics$modBy, cols, idx);
 		var isDarkSquare = A2($elm$core$Basics$modBy, 2, row + col) === 1;
 		var borderStyle = isSelected ? '3px solid #2563eb' : '1px solid #94a3b8';
@@ -9060,10 +9131,10 @@ var $author$project$Chessboard$viewTile = F4(
 					'click',
 					$elm$json$Json$Decode$succeed(
 						_Utils_Tuple2(
-							cfg.bV(altCoat.aE),
+							cfg.bY(altCoat.aG),
 							true))),
 					$elm$html$Html$Attributes$title(
-					altCoat.W + (' (' + (A2($elm$core$String$join, ', ', altCoat.a7) + ')'))),
+					altCoat.Z + (' (' + (A2($elm$core$String$join, ', ', altCoat.ba) + ')'))),
 					A2($elm$html$Html$Attributes$style, 'position', 'relative'),
 					A2($elm$html$Html$Attributes$style, 'aspect-ratio', '1 / 1'),
 					A2($elm$html$Html$Attributes$style, 'background-color', bgColor),
@@ -9110,8 +9181,8 @@ var $author$project$Chessboard$viewTile = F4(
 					$elm$html$Html$img,
 					_List_fromArray(
 						[
-							$elm$html$Html$Attributes$src(cfg.bl + ('/' + altCoat.aE)),
-							$elm$html$Html$Attributes$alt(altCoat.W),
+							$elm$html$Html$Attributes$src(cfg.bo + ('/' + altCoat.aG)),
+							$elm$html$Html$Attributes$alt(altCoat.Z),
 							A2($elm$html$Html$Attributes$style, 'max-width', '100%'),
 							A2($elm$html$Html$Attributes$style, 'max-height', '100%'),
 							A2($elm$html$Html$Attributes$style, 'object-fit', 'contain'),
@@ -9164,8 +9235,60 @@ var $author$project$Chessboard$viewChessboard = function (cfg) {
 								_List_Nil,
 								_List_fromArray(
 									[
-										$elm$html$Html$text('Click a tile or press Number (1–9) to set default coat • Esc to close')
+										$elm$html$Html$text(
+										'Quality: ' + ($elm$core$String$toUpper(cfg.aA) + ((cfg.aB !== '') ? (' • Shape: ' + cfg.aB) : '')))
 									])),
+								A2(
+								$elm$html$Html$div,
+								_List_fromArray(
+									[
+										A2($elm$html$Html$Attributes$style, 'display', 'inline-flex'),
+										A2($elm$html$Html$Attributes$style, 'gap', '4px'),
+										A2($elm$html$Html$Attributes$style, 'flex-wrap', 'wrap')
+									]),
+								A2(
+									$elm$core$List$map,
+									function (_v0) {
+										var idx = _v0.a;
+										var q = _v0.b;
+										var lbl = _v0.c;
+										var active = _Utils_eq(cfg.aA, q);
+										return A2(
+											$elm$html$Html$button,
+											_List_fromArray(
+												[
+													$elm$html$Html$Attributes$type_('button'),
+													$elm$html$Html$Events$onClick(
+													cfg.bZ(q)),
+													A2(
+													$elm$html$Html$Attributes$style,
+													'background',
+													active ? '#2563eb' : '#262a33'),
+													A2($elm$html$Html$Attributes$style, 'color', '#fff'),
+													A2(
+													$elm$html$Html$Attributes$style,
+													'border',
+													active ? '1px solid #60a5fa' : '1px solid #374151'),
+													A2($elm$html$Html$Attributes$style, 'border-radius', '5px'),
+													A2($elm$html$Html$Attributes$style, 'padding', '2px 7px'),
+													A2($elm$html$Html$Attributes$style, 'font-size', '11px'),
+													A2($elm$html$Html$Attributes$style, 'cursor', 'pointer')
+												]),
+											_List_fromArray(
+												[
+													$elm$html$Html$text(
+													$elm$core$String$fromInt(idx) + (':' + lbl))
+												]));
+									},
+									_List_fromArray(
+										[
+											_Utils_Tuple3(1, 'good', 'Good'),
+											_Utils_Tuple3(2, 'medium', 'Med'),
+											_Utils_Tuple3(3, 'low', 'Low'),
+											_Utils_Tuple3(4, 'verylow', 'VLow'),
+											_Utils_Tuple3(5, 'noisy', 'Noisy'),
+											_Utils_Tuple3(6, 'missing', 'Miss')
+										]))),
 								A2(
 								$elm$html$Html$label,
 								_List_fromArray(
@@ -9186,8 +9309,8 @@ var $author$project$Chessboard$viewChessboard = function (cfg) {
 										_List_fromArray(
 											[
 												$elm$html$Html$Attributes$type_('checkbox'),
-												$elm$html$Html$Attributes$checked(cfg.bN),
-												$elm$html$Html$Events$onClick(cfg.bY),
+												$elm$html$Html$Attributes$checked(cfg.bQ),
+												$elm$html$Html$Events$onClick(cfg.b0),
 												A2($elm$html$Html$Attributes$style, 'cursor', 'pointer')
 											]),
 										_List_Nil),
@@ -9198,7 +9321,7 @@ var $author$project$Chessboard$viewChessboard = function (cfg) {
 						$elm$html$Html$button,
 						_List_fromArray(
 							[
-								$elm$html$Html$Events$onClick(cfg.bP),
+								$elm$html$Html$Events$onClick(cfg.bS),
 								A2($elm$html$Html$Attributes$style, 'background', '#374151'),
 								A2($elm$html$Html$Attributes$style, 'color', '#fff'),
 								A2($elm$html$Html$Attributes$style, 'border', 'none'),
@@ -9237,19 +9360,19 @@ var $elm$virtual_dom$VirtualDom$attribute = F2(
 	});
 var $elm$html$Html$Attributes$attribute = $elm$virtual_dom$VirtualDom$attribute;
 var $author$project$View$viewCoat = function (state) {
-	var _v0 = A2($elm$core$Dict$get, state.b.S, state.g);
+	var _v0 = A2($elm$core$Dict$get, state.a.S, state.g);
 	_v0$2:
 	while (true) {
 		if (!_v0.$) {
 			switch (_v0.a.$) {
 				case 1:
 					var url = _v0.a.a;
-					return state.bN ? A2(
+					return state.bQ ? A2(
 						$elm$html$Html$img,
 						_List_fromArray(
 							[
 								$elm$html$Html$Attributes$src(url),
-								$elm$html$Html$Attributes$alt(state.b.S),
+								$elm$html$Html$Attributes$alt(state.a.S),
 								A2($elm$html$Html$Attributes$attribute, 'referrerpolicy', 'no-referrer'),
 								A2($elm$html$Html$Attributes$style, 'width', 'auto'),
 								A2($elm$html$Html$Attributes$style, 'height', 'auto'),
@@ -9264,7 +9387,7 @@ var $author$project$View$viewCoat = function (state) {
 							[
 								$elm$html$Html$Attributes$src(url),
 								$elm$html$Html$Attributes$class('erb-img-scaled'),
-								$elm$html$Html$Attributes$alt(state.b.S),
+								$elm$html$Html$Attributes$alt(state.a.S),
 								A2($elm$html$Html$Attributes$attribute, 'referrerpolicy', 'no-referrer'),
 								A2($elm$html$Html$Attributes$style, 'cursor', 'zoom-in')
 							]),
@@ -9286,20 +9409,20 @@ var $author$project$View$viewCoat = function (state) {
 			]),
 		_List_fromArray(
 			[
-				$elm$html$Html$text(state.m.aL.aM)
+				$elm$html$Html$text(state.m.aN.aO)
 			]));
 };
 var $elm$html$Html$p = _VirtualDom_node('p');
 var $elm$core$String$cons = _String_cons;
 var $elm$regex$Regex$Match = F4(
 	function (match, index, number, submatches) {
-		return {bC: index, bK: match, bO: number, ca: submatches};
+		return {bF: index, bN: match, bR: number, cf: submatches};
 	});
 var $elm$regex$Regex$fromStringWith = _Regex_fromStringWith;
 var $elm$regex$Regex$fromString = function (string) {
 	return A2(
 		$elm$regex$Regex$fromStringWith,
-		{bn: false, bM: false},
+		{bq: false, bP: false},
 		string);
 };
 var $elm$regex$Regex$replace = _Regex_replaceAtMost(_Regex_infinity);
@@ -9316,7 +9439,7 @@ var $author$project$Types$stripLeadingTownName = F2(
 						$elm$regex$Regex$replace,
 						re,
 						function (m) {
-							return '\\' + m.bK;
+							return '\\' + m.bN;
 						},
 						$elm$core$String$trim(town));
 				},
@@ -9339,7 +9462,7 @@ var $author$project$Types$stripLeadingTownName = F2(
 					},
 					A2(
 						$elm$regex$Regex$fromStringWith,
-						{bn: true, bM: false},
+						{bq: true, bP: false},
 						'^' + (esc + '\\s*(?:\\([^)]*\\)\\s*)?(?:je|sú|bol|bola)?\\s*')))));
 		var _v0 = $elm$core$String$uncons(stripped);
 		if (!_v0.$) {
@@ -9366,7 +9489,7 @@ var $elm$svg$Svg$svg = $elm$svg$Svg$trustedNode('svg');
 var $elm$svg$Svg$Attributes$viewBox = _VirtualDom_attribute('viewBox');
 var $elm$svg$Svg$Attributes$width = _VirtualDom_attribute('width');
 var $author$project$View$viewFlag = function (state) {
-	var _v0 = A2($elm$core$Dict$get, state.b.S, state.k);
+	var _v0 = A2($elm$core$Dict$get, state.a.S, state.k);
 	_v0$2:
 	while (true) {
 		if (!_v0.$) {
@@ -9378,7 +9501,7 @@ var $author$project$View$viewFlag = function (state) {
 						_List_fromArray(
 							[
 								$elm$html$Html$Attributes$src(url),
-								$elm$html$Html$Attributes$alt(state.b.S),
+								$elm$html$Html$Attributes$alt(state.a.S),
 								A2($elm$html$Html$Attributes$attribute, 'referrerpolicy', 'no-referrer')
 							]),
 						_List_Nil);
@@ -9430,12 +9553,12 @@ var $author$project$View$viewErbFlagPanel = function (state) {
 		A2(
 			$elm$core$Maybe$map,
 			function (i) {
-				return A2($author$project$Types$stripLeadingTownName, i.bE, state.b.S);
+				return A2($author$project$Types$stripLeadingTownName, i.bH, state.a.S);
 			},
 			A2(
 				$elm$core$Maybe$andThen,
 				$elm$core$Basics$identity,
-				A2($elm$core$Dict$get, state.b.S, state.x))));
+				A2($elm$core$Dict$get, state.a.S, state.x))));
 	return A2(
 		$elm$html$Html$div,
 		_List_fromArray(
@@ -9491,7 +9614,7 @@ var $elm$svg$Svg$Lazy$lazy6 = $elm$virtual_dom$VirtualDom$lazy6;
 var $elm$svg$Svg$Attributes$preserveAspectRatio = _VirtualDom_attribute('preserveAspectRatio');
 var $author$project$Types$projectCoords = F3(
 	function (b, lat, lon) {
-		return _Utils_Tuple2(((lon - b.ae) / b.an) * b.V, ((b.ac - lat) / b.am) * b.U);
+		return _Utils_Tuple2(((lon - b.ah) / b.ao) * b.Y, ((b.af - lat) / b.an) * b.X);
 	});
 var $elm$svg$Svg$circle = $elm$svg$Svg$trustedNode('circle');
 var $elm$svg$Svg$Attributes$cx = _VirtualDom_attribute('cx');
@@ -9525,13 +9648,13 @@ var $author$project$MapLayer$renderPinGroup = F6(
 				$elm$core$List$map,
 				function (p) {
 					var _v1 = A2($author$project$Types$isSamePlace, selected, p) ? _Utils_Tuple2('6.5', 'town-dot active') : ((_Utils_eq(
-						p.aq,
-						$elm$core$Maybe$Just('city')) || p.bF) ? _Utils_Tuple2('4.2', 'town-dot') : (_Utils_eq(
-						p.aq,
+						p.V,
+						$elm$core$Maybe$Just('city')) || p.bI) ? _Utils_Tuple2('4.2', 'town-dot') : (_Utils_eq(
+						p.V,
 						$elm$core$Maybe$Just('town')) ? _Utils_Tuple2('3.0', 'secondary-town-dot') : _Utils_Tuple2('1.0', 'village-dot')));
 					var visR = _v1.a;
 					var dotClass = _v1.b;
-					var _v2 = A3($author$project$Types$projectCoords, bounds, p.bH, p.bJ);
+					var _v2 = A3($author$project$Types$projectCoords, bounds, p.bK, p.bM);
 					var cx = _v2.a;
 					var cy = _v2.b;
 					return A2(
@@ -9589,7 +9712,7 @@ var $author$project$View$viewMap = F3(
 			function (cls, _v2, dy, txt) {
 				var x = _v2.a;
 				var y = _v2.b;
-				var _v1 = (_Utils_cmp(x, b.V * 0.8) > 0) ? _Utils_Tuple2(-12, 'end') : _Utils_Tuple2(12, 'start');
+				var _v1 = (_Utils_cmp(x, b.Y * 0.8) > 0) ? _Utils_Tuple2(-12, 'end') : _Utils_Tuple2(12, 'start');
 				var ox = _v1.a;
 				var anc = _v1.b;
 				return A2(
@@ -9612,12 +9735,12 @@ var $author$project$View$viewMap = F3(
 			var _v0 = state.J;
 			if (!_v0.$) {
 				var h = _v0.a;
-				return A2($author$project$Types$isSamePlace, state.b, h) ? _List_Nil : _List_fromArray(
+				return A2($author$project$Types$isSamePlace, state.a, h) ? _List_Nil : _List_fromArray(
 					[
 						A4(
 						svgLabel,
 						'hover-town-label',
-						A3($author$project$Types$projectCoords, b, h.bH, h.bJ),
+						A3($author$project$Types$projectCoords, b, h.bK, h.bM),
 						-10,
 						h.S)
 					]);
@@ -9631,7 +9754,7 @@ var $author$project$View$viewMap = F3(
 				return A4(
 					svgLabel,
 					'permanent-town-label',
-					A3($author$project$Types$projectCoords, b, p.bH, p.bJ),
+					A3($author$project$Types$projectCoords, b, p.bK, p.bM),
 					6,
 					p.S);
 			},
@@ -9640,9 +9763,9 @@ var $author$project$View$viewMap = F3(
 				function (p) {
 					return !_Utils_eq(
 						$author$project$Types$normalizeText(p.S),
-						$author$project$Types$normalizeText(state.b.S));
+						$author$project$Types$normalizeText(state.a.S));
 				},
-				state.m.ag));
+				state.m.aj));
 		return A2(
 			$elm$html$Html$div,
 			_List_fromArray(
@@ -9664,7 +9787,7 @@ var $author$project$View$viewMap = F3(
 							_List_fromArray(
 								[
 									$elm$html$Html$Attributes$class('base-map'),
-									$elm$html$Html$Attributes$src(state.m.aN),
+									$elm$html$Html$Attributes$src(state.m.aP),
 									$elm$html$Html$Attributes$alt(state.m.S)
 								]),
 							_List_Nil),
@@ -9678,8 +9801,8 @@ var $author$project$View$viewMap = F3(
 								]),
 							_List_fromArray(
 								[
-									A7($elm$svg$Svg$Lazy$lazy6, $author$project$MapLayer$renderPinGroup, b, state.bT, state.bR, state.b, false, villages),
-									A7($elm$svg$Svg$Lazy$lazy6, $author$project$MapLayer$renderPinGroup, b, state.bT, state.bR, state.b, true, towns),
+									A7($elm$svg$Svg$Lazy$lazy6, $author$project$MapLayer$renderPinGroup, b, state.bW, state.bU, state.a, false, villages),
+									A7($elm$svg$Svg$Lazy$lazy6, $author$project$MapLayer$renderPinGroup, b, state.bW, state.bU, state.a, true, towns),
 									A2(
 									$elm$svg$Svg$g,
 									_List_Nil,
@@ -9692,9 +9815,9 @@ var $author$project$View$viewMap = F3(
 													A4(
 													svgLabel,
 													'town-label',
-													A3($author$project$Types$projectCoords, b, state.b.bH, state.b.bJ),
+													A3($author$project$Types$projectCoords, b, state.a.bK, state.a.bM),
 													8,
-													state.b.S)
+													state.a.S)
 												]))))
 								]))
 						]))
@@ -9736,7 +9859,7 @@ var $author$project$View$viewRuleToast = function (state) {
 					_List_fromArray(
 						[
 							$elm$html$Html$Attributes$type_('button'),
-							$elm$html$Html$Events$onClick(state.bZ),
+							$elm$html$Html$Events$onClick(state.b1),
 							A2($elm$html$Html$Attributes$style, 'background', '#d97706'),
 							A2($elm$html$Html$Attributes$style, 'color', '#fff'),
 							A2($elm$html$Html$Attributes$style, 'border', 'none'),
@@ -9754,7 +9877,7 @@ var $author$project$View$viewRuleToast = function (state) {
 					_List_fromArray(
 						[
 							$elm$html$Html$Attributes$type_('button'),
-							$elm$html$Html$Events$onClick(state.bQ),
+							$elm$html$Html$Events$onClick(state.bT),
 							A2($elm$html$Html$Attributes$style, 'background', 'transparent'),
 							A2($elm$html$Html$Attributes$style, 'color', '#ccc'),
 							A2($elm$html$Html$Attributes$style, 'border', 'none'),
@@ -9803,10 +9926,10 @@ var $elm$html$Html$Events$onInput = function (tagger) {
 };
 var $author$project$Types$placeKind = F2(
 	function (lbl, p) {
-		return (p.bF || (_Utils_eq(
-			p.aq,
+		return (p.bI || (_Utils_eq(
+			p.V,
 			$elm$core$Maybe$Just('town')) || _Utils_eq(
-			p.aq,
+			p.V,
 			$elm$core$Maybe$Just('city')))) ? lbl.ar : lbl.au;
 	});
 var $elm$html$Html$Attributes$placeholder = $elm$html$Html$Attributes$stringProperty('placeholder');
@@ -10004,7 +10127,7 @@ var $author$project$View$viewSearch = function (state) {
 				$elm$html$Html$Attributes$classList(
 				_List_fromArray(
 					[
-						_Utils_Tuple2('has-query', state.b5 !== '')
+						_Utils_Tuple2('has-query', state.b9 !== '')
 					]))
 			]),
 		_List_fromArray(
@@ -10016,9 +10139,9 @@ var $author$project$View$viewSearch = function (state) {
 					[
 						$elm$html$Html$Attributes$type_('text'),
 						$elm$html$Html$Attributes$class('search-box'),
-						$elm$html$Html$Attributes$placeholder(state.m.aL.a5),
-						$elm$html$Html$Attributes$value(state.b5),
-						$elm$html$Html$Events$onInput(state.bS)
+						$elm$html$Html$Attributes$placeholder(state.m.aN.a7),
+						$elm$html$Html$Attributes$value(state.b9),
+						$elm$html$Html$Events$onInput(state.bV)
 					]),
 				_List_Nil),
 				A2(
@@ -10039,14 +10162,14 @@ var $author$project$View$viewSearch = function (state) {
 										[
 											_Utils_Tuple2(
 											'active',
-											A2($author$project$Types$isSamePlace, state.b, i))
+											A2($author$project$Types$isSamePlace, state.a, i))
 										])),
 									A2(
 									$elm$html$Html$Events$preventDefaultOn,
 									'mousedown',
 									$elm$json$Json$Decode$succeed(
 										_Utils_Tuple2(
-											state.bT(i),
+											state.bW(i),
 											true)))
 								]),
 							_List_fromArray(
@@ -10064,11 +10187,11 @@ var $author$project$View$viewSearch = function (state) {
 									_List_fromArray(
 										[
 											$elm$html$Html$text(
-											A2($author$project$Types$placeKind, state.m.aL, i) + (' • ' + i.a_))
+											A2($author$project$Types$placeKind, state.m.aN, i) + (' • ' + i.a0))
 										]))
 								]));
 					},
-					A2($elm$core$List$take, 80, state.by)))
+					A2($elm$core$List$take, 80, state.bB)))
 			]));
 };
 var $elm$html$Html$h2 = _VirtualDom_node('h2');
@@ -10076,7 +10199,7 @@ var $elm$html$Html$Attributes$rel = _VirtualDom_attribute('rel');
 var $elm$html$Html$Attributes$target = $elm$html$Html$Attributes$stringProperty('target');
 var $author$project$View$viewTitleNav = function (state) {
 	var wikiUrl = function (u) {
-		return (u !== '') ? $elm$core$Maybe$Just(u) : state.b.cg;
+		return (u !== '') ? $elm$core$Maybe$Just(u) : state.a.cl;
 	}(
 		A2(
 			$elm$core$Maybe$withDefault,
@@ -10084,12 +10207,12 @@ var $author$project$View$viewTitleNav = function (state) {
 			A2(
 				$elm$core$Maybe$map,
 				function ($) {
-					return $.b1;
+					return $.b5;
 				},
 				A2(
 					$elm$core$Maybe$andThen,
 					$elm$core$Basics$identity,
-					A2($elm$core$Dict$get, state.b.S, state.x)))));
+					A2($elm$core$Dict$get, state.a.S, state.x)))));
 	return A2(
 		$elm$html$Html$div,
 		_List_fromArray(
@@ -10106,7 +10229,7 @@ var $author$project$View$viewTitleNav = function (state) {
 						$elm$html$Html$Attributes$class('nav-arrow-btn nav-arrow-prev'),
 						$elm$html$Html$Attributes$title('Previous (←)'),
 						$elm$html$Html$Events$onClick(
-						state.bW(-1))
+						state.b_(-1))
 					]),
 				_List_fromArray(
 					[
@@ -10142,10 +10265,10 @@ var $author$project$View$viewTitleNav = function (state) {
 											]),
 										_List_fromArray(
 											[
-												$elm$html$Html$text(state.b.S)
+												$elm$html$Html$text(state.a.S)
 											]));
 								} else {
-									return $elm$html$Html$text(state.b.S);
+									return $elm$html$Html$text(state.a.S);
 								}
 							}()
 							])),
@@ -10158,7 +10281,7 @@ var $author$project$View$viewTitleNav = function (state) {
 						_List_fromArray(
 							[
 								$elm$html$Html$text(
-								A2($author$project$Types$placeKind, state.m.aL, state.b) + (' • ' + state.b.a_))
+								A2($author$project$Types$placeKind, state.m.aN, state.a) + (' • ' + state.a.a0))
 							]))
 					])),
 				A2(
@@ -10169,7 +10292,7 @@ var $author$project$View$viewTitleNav = function (state) {
 						$elm$html$Html$Attributes$class('nav-arrow-btn nav-arrow-next'),
 						$elm$html$Html$Attributes$title('Next (→)'),
 						$elm$html$Html$Events$onClick(
-						state.bW(1))
+						state.b_(1))
 					]),
 				_List_fromArray(
 					[
@@ -10181,13 +10304,13 @@ var $author$project$View$view = function (state) {
 	var _v0 = A2(
 		$elm$core$List$partition,
 		function (p) {
-			return p.bF || (_Utils_eq(
-				p.aq,
+			return p.bI || (_Utils_eq(
+				p.V,
 				$elm$core$Maybe$Just('city')) || _Utils_eq(
-				p.aq,
+				p.V,
 				$elm$core$Maybe$Just('town')));
 		},
-		state.by);
+		state.bB);
 	var towns = _v0.a;
 	var villages = _v0.b;
 	return A2(
@@ -10226,15 +10349,15 @@ var $author$project$View$view = function (state) {
 						_List_fromArray(
 							[
 								$elm$html$Html$Attributes$class('erb-frame'),
-								$elm$html$Html$Events$onDoubleClick(state.bX)
+								$elm$html$Html$Events$onDoubleClick(state.b$)
 							]),
 						_List_fromArray(
 							[
 								state.v ? $author$project$Chessboard$viewChessboard(
 								{
-									bi: A2(
+									bl: A2(
 										$elm$core$Maybe$withDefault,
-										state.b.aE,
+										state.a.aG,
 										A2(
 											$elm$core$Maybe$andThen,
 											function (lp) {
@@ -10242,13 +10365,16 @@ var $author$project$View$view = function (state) {
 													$elm$core$List$reverse(
 														A2($elm$core$String$split, '/', lp)));
 											},
-											state.b.bI)),
-									ay: $author$project$Types$effectiveAlternatives(state.b),
-									bl: 'data/' + (state.m.bG + '/media/coats'),
-									bN: state.bN,
-									bP: state.bX,
-									bV: state.bU,
-									bY: state.bY
+											state.a.bL)),
+									ay: $author$project$Types$effectiveAlternatives(state.a),
+									bo: 'data/' + (state.m.bJ + '/media/coats'),
+									aA: A2($elm$core$Maybe$withDefault, 'missing', state.a.R),
+									aB: A2($elm$core$Maybe$withDefault, '', state.a.a8),
+									bQ: state.bQ,
+									bS: state.b$,
+									bY: state.bX,
+									bZ: state.bZ,
+									b0: state.b0
 								}) : $author$project$View$viewCoat(state)
 							]))
 					]))
@@ -10256,8 +10382,8 @@ var $author$project$View$view = function (state) {
 };
 var $author$project$Main$main = $elm$browser$Browser$element(
 	{
-		bD: $author$project$Main$init,
-		cb: function (m) {
+		bG: $author$project$Main$init,
+		cg: function (m) {
 			return $elm$core$Platform$Sub$batch(
 				_List_fromArray(
 					[
@@ -10271,35 +10397,36 @@ var $author$project$Main$main = $elm$browser$Browser$element(
 										return _Utils_eq(a, $author$project$Chessboard$NoKeyAction) ? $elm$json$Json$Decode$fail('') : $elm$json$Json$Decode$succeed(
 											$author$project$Main$ChessboardKey(a));
 									},
-									A2($author$project$Chessboard$decodeKeyAction, m.v, m._)),
+									A2($author$project$Chessboard$decodeKeyAction, m.v, m.ac)),
 									$author$project$Filter$keyDecoder(
-									{bq: $author$project$Main$CopyOverrides, br: $author$project$Main$CycleMaxTier, F: $author$project$Main$SetQuality, a8: $author$project$Main$Step})
+									{bt: $author$project$Main$CopyOverrides, bu: $author$project$Main$CycleMaxTier, F: $author$project$Main$SetQuality, bb: $author$project$Main$Step})
 								]))),
 						$author$project$Main$selectByName($author$project$Main$SelectByName)
 					]));
 		},
-		ce: $author$project$Main$update,
-		cf: function (m) {
+		cj: $author$project$Main$update,
+		ck: function (m) {
 			return $author$project$View$view(
 				{
 					m: m.m,
 					g: m.g,
-					by: $author$project$Filter$filteredPlaces(m),
+					bB: $author$project$Filter$filteredPlaces(m),
 					k: m.k,
 					J: m.J,
-					bN: m.bN,
-					bQ: $author$project$Main$DismissToast,
-					bR: $author$project$Main$Hover,
-					bS: $author$project$Main$Search,
-					bT: $author$project$Main$Select,
-					bU: $author$project$Main$SelectAlternativeFile,
-					bW: $author$project$Main$Step,
-					bX: $author$project$Main$ToggleChessboard,
-					bY: $author$project$Main$ToggleNativeCoatSize,
-					bZ: $author$project$Main$UndoRulePropagation,
+					bQ: m.bQ,
+					bT: $author$project$Main$DismissToast,
+					bU: $author$project$Main$Hover,
+					bV: $author$project$Main$Search,
+					bW: $author$project$Main$Select,
+					bX: $author$project$Main$SelectAlternativeFile,
+					bZ: $author$project$Main$SetQuality,
+					b_: $author$project$Main$Step,
+					b$: $author$project$Main$ToggleChessboard,
+					b0: $author$project$Main$ToggleNativeCoatSize,
+					b1: $author$project$Main$UndoRulePropagation,
 					B: m.B,
-					b5: m.b5,
-					b: m.b,
+					b9: m.b9,
+					a: m.a,
 					v: m.v,
 					x: m.x
 				});
