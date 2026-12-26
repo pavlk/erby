@@ -48,7 +48,6 @@
       "bakı_": -3,
       "bakı_ağ_": 6,
       "baltoji_voke_": -3,
-      "bandeira_": -3,
       "bandera_de_": -6,
       "bankə_": -3,
       "basarat_kəndi_": 6,
@@ -65,7 +64,6 @@
       "blason_ville_": -3,
       "blue_": -30,
       "blue_0080ff_": -6,
-      "brasão_": -3,
       "brooklyn_museum_": 6,
       "broom_": -3,
       "brosen_": -18,
@@ -632,15 +630,14 @@
       "shapes": {}
     },
     "br": {
-      "prefixes": {
-        "bandeira_": -6,
-        "brasão_": -6
-      },
+      "prefixes": {},
       "exts": {
-        "jpg": -12,
-        "svg": -6
+        "jpg": -40,
+        "svg": -40
       },
-      "shapes": {}
+      "shapes": {
+        "shield": -40
+      }
     },
     "bs": {
       "prefixes": {},
@@ -669,8 +666,14 @@
     },
     "ca": {
       "prefixes": {},
-      "exts": {},
-      "shapes": {}
+      "exts": {
+        "jpg": -24,
+        "svg": -40
+      },
+      "shapes": {
+        "shield": -40,
+        "square": -12
+      }
     },
     "cd": {
       "prefixes": {},
@@ -852,7 +855,9 @@
         "jpg": -40,
         "svg": -40
       },
-      "shapes": {}
+      "shapes": {
+        "shield": -40
+      }
     },
     "eg": {
       "prefixes": {},
@@ -866,8 +871,13 @@
     },
     "es": {
       "prefixes": {},
-      "exts": {},
-      "shapes": {}
+      "exts": {
+        "jpg": -24,
+        "svg": -40
+      },
+      "shapes": {
+        "shield": -40
+      }
     },
     "et": {
       "prefixes": {},
@@ -1070,8 +1080,12 @@
     },
     "it": {
       "prefixes": {},
-      "exts": {},
-      "shapes": {}
+      "exts": {
+        "svg": -40
+      },
+      "shapes": {
+        "shield": -40
+      }
     },
     "jm": {
       "prefixes": {
@@ -1232,9 +1246,13 @@
     "lv": {
       "prefixes": {},
       "exts": {
-        "jpg": -18
+        "jpg": -40,
+        "svg": -40
       },
-      "shapes": {}
+      "shapes": {
+        "shield": -40,
+        "square": -12
+      }
     },
     "ly": {
       "prefixes": {},
@@ -1532,8 +1550,13 @@
     },
     "ro": {
       "prefixes": {},
-      "exts": {},
-      "shapes": {}
+      "exts": {
+        "jpg": -40,
+        "svg": -30
+      },
+      "shapes": {
+        "shield": -40
+      }
     },
     "rs": {
       "prefixes": {},

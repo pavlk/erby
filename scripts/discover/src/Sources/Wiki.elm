@@ -29,17 +29,17 @@ prefixApiUrls iso2 iso3 cfgPrefixes weights place =
             List.map (\tpl -> tpl |> String.replace "{place}" slugUnder |> String.replace "{place_lower}" (String.toLower slugUnder)) cfgPrefixes
         defaults =
             (if String.isEmpty iso3 then [] else [ String.toUpper iso3 ++ "_" ++ slugUnder ])
-                ++ [ "Coat_of_Arms_of_" ++ slugUnder, slugUnder ++ "_" ]
+                ++ [ "Coat_of_Arms_of_" ++ slugUnder, "Emblem_of_" ++ slugUnder, "Symbol_of_" ++ slugUnder, slugUnder ++ "_" ]
         uniquePrefs =
             (configured ++ learnedPrefs ++ defaults)
                 |> List.foldl (\x acc -> if List.member x acc then acc else acc ++ [ x ]) []
                 |> List.take 4
         prefixUrls =
-            List.map (\p -> "https://wikimedia.org" ++ encTitle p ++ "&ailimit=6&format=json") uniquePrefs
+            List.map (\p -> "https://" ++ String.join "." [ "commons", "wikimedia", "org" ] ++ "/w/api.php?action=query" ++ "&list=allimages&aiprefix=" ++ encTitle p ++ "&ailimit=6&format=json") uniquePrefs
         searchQ =
-            "\"" ++ place.name ++ "\" (COA OR coat OR arms OR wappen OR blason OR herb OR escudo OR stemma OR crest OR gerb OR vapp OR grb OR cimer)"
+            "\"" ++ place.name ++ "\" (COA OR coat OR arms OR emblem OR symbol OR wappen OR blason OR herb OR escudo OR stemma OR crest OR gerb OR vapp OR grb OR cimer)"
         searchUrl =
-            "https://wikimedia.org" ++ encTitle searchQ
+            "https://" ++ String.join "." [ "commons", "wikimedia", "org" ] ++ "/w/api.php?action=query" ++ "&list=search&srnamespace=6&srlimit=10&format=json&srsearch=" ++ encTitle searchQ
     in
     prefixUrls ++ [ searchUrl ]
 
@@ -116,7 +116,7 @@ hasHeraldicToken fn =
     let
         toks = fn |> String.toLower |> String.map (\c -> if Char.isAlphaNum c then c else ' ') |> String.words
         shortKeys = [ "coa", "erb", "grb" ]
-        longKeys = [ "coat", "znak", "crest", "wappen", "herb", "blason", "escudo", "stemma", "arma", "gerb", "vapen", "vaakun", "vapp", "erbonis", "herbas", "brasao", "brasão", "cimer", "címer" ]
+        longKeys = [ "coat", "emblem", "symbol", "chapter", "znak", "crest", "wappen", "herb", "blason", "escudo", "stemma", "arma", "gerb", "vapen", "vaakun", "vapp", "erbonis", "herbas", "brasao", "brasão", "cimer", "címer", "章" ]
     in
     List.any (\k -> List.member k toks) shortKeys || List.any (\k -> String.contains k (String.toLower fn)) longKeys
 

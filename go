@@ -49,6 +49,39 @@ case "${1:-}" in
   --check)
     node scripts/discover/runner.mjs --country "$ISO2" --check "${2:-}"
     ;;
+  --eval)
+    node -e '
+      const fs = require("fs");
+      const index = JSON.parse(fs.readFileSync("countries/index.json", "utf8"));
+      const rows = [];
+      for (const c of index) {
+        const pf = `data/${c.iso2}/places.json`;
+        if (!fs.existsSync(pf)) continue;
+        const places = JSON.parse(fs.readFileSync(pf, "utf8"));
+        const ovFile = `data/${c.iso2}/quality_overrides.tsv`;
+        const hasOv = fs.existsSync(ovFile) && fs.readFileSync(ovFile, "utf8").trim().length > 0;
+        const good = places.filter(p => p.coatQuality === "good").length;
+        if (!hasOv && good < 5) continue;
+        const withMedia = places.filter(p => p.localPath);
+        const towns = places.filter(p => p.tier === "town" || p.tier === "city");
+        const goodTowns = towns.filter(p => p.coatQuality === "good").length;
+        const pAt1 = withMedia.length ? (good / withMedia.length) * 100 : 0;
+        const recall = places.length ? (good / places.length) * 100 : 0;
+        const townPct = towns.length ? (goodTowns / towns.length) * 100 : 0;
+        rows.push({ name: c.enName || c.name, total: places.length, good, pAt1, recall, towns: towns.length, townPct });
+      }
+      rows.sort((a, b) => b.good - a.good);
+      console.log("Country".padEnd(26) + " | Total |  Good | Prec@1 | Recall | Towns | TownGood%");
+      console.log("-".repeat(78));
+      let mP1 = 0, mRec = 0;
+      for (const r of rows) {
+        mP1 += r.pAt1; mRec += r.recall;
+        console.log(r.name.slice(0, 26).padEnd(26) + " | " + String(r.total).padStart(5) + " | " + String(r.good).padStart(5) + " | " + (r.pAt1.toFixed(1) + "%").padStart(6) + " | " + (r.recall.toFixed(1) + "%").padStart(6) + " | " + String(r.towns).padStart(5) + " | " + (r.townPct.toFixed(1) + "%").padStart(9));
+      }
+      console.log("-".repeat(78));
+      console.log(`Macro Avg (${rows.length} countries)   |       |       | ${(rows.length ? mP1 / rows.length : 0).toFixed(1).padStart(5)}% | ${(rows.length ? mRec / rows.length : 0).toFixed(1).padStart(5)}% |       |`);
+    '
+    ;;
   --global-stats)
     node -e '
       const fs = require("fs");

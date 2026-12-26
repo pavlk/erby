@@ -158,7 +158,7 @@ function loadTrainingData() {
     const ovFile = `data/${iso}/quality_overrides.tsv`;
     const overrides = fs.existsSync(ovFile) ? fs.readFileSync(ovFile, "utf8").split(/\r?\n/).filter(l => l.includes("\t")).map(l => { const [name, quality] = l.split("\t"); return { name: name || "", quality: quality || "" }; }) : [];
     const places = JSON.parse(fs.readFileSync(`data/${iso}/places.json`, "utf8")).map(p => ({
-      name: p.name || "", quality: p.coatQuality || "missing", file: p.file || "", shape: p.shape || "",
+      name: p.name || "", quality: p.coatQuality || "missing", file: p.file || "", shape: p.shape || "", source: (p.rule || "").split("|")[0].replace("src:", ""),
       alternatives: Array.isArray(p.alternatives) ? p.alternatives.map(a => a.commons || a.file || "") : []
     }));
     return { iso2: iso, overrides, places };
