@@ -16,7 +16,7 @@ type alias ViewState msg =
     { config : CountryConfig, selected : Place, hovered : Maybe Place, searchQuery : String
     , erbCache : Dict String ImageStatus, flagCache : Dict String ImageStatus, wikiCache : Dict String (Maybe WikiInfo)
     , filtered : List Place, nativeCoatSize : Bool, showChessboard : Bool
-    , onSelect : Place -> msg, onStep : Int -> msg, onHover : Maybe Place -> msg, onSearch : String -> msg, onToggleNativeCoat : msg, onToggleChessboard : msg, onSelectAlternativeFile : String -> msg
+    , onSelect : Place -> msg, onStep : Int -> msg, onHover : Maybe Place -> msg, onSearch : String -> msg, onToggleNativeCoat : msg, onToggleChessboard : msg, onSelectAlternativeFile : String -> msg, onSetQuality : String -> msg, ruleToast : Maybe String, onUndoRule : msg, onDismissToast : msg
     }
 
 continentLabel : String -> String
@@ -57,13 +57,24 @@ viewBreadcrumb cfg =
                )
         )
 
+viewRuleToast : ViewState msg -> Html msg
+viewRuleToast state =
+    case state.ruleToast of
+        Just msg ->
+            div [ Attr.style "position" "fixed", Attr.style "bottom" "14px", Attr.style "left" "14px", Attr.style "z-index" "90", Attr.style "display" "flex", Attr.style "align-items" "center", Attr.style "gap" "8px", Attr.style "background" "#2c241b", Attr.style "color" "#f6efe0", Attr.style "padding" "8px 12px", Attr.style "border-radius" "8px", Attr.style "font-size" "12px", Attr.style "box-shadow" "0 4px 14px rgba(0,0,0,0.28)" ]
+                [ span [] [ text msg ]
+                , button [ type_ "button", onClick state.onUndoRule, Attr.style "background" "#d97706", Attr.style "color" "#fff", Attr.style "border" "none", Attr.style "border-radius" "5px", Attr.style "padding" "3px 8px", Attr.style "cursor" "pointer", Attr.style "font-weight" "600" ] [ text "Undo" ]
+                , button [ type_ "button", onClick state.onDismissToast, Attr.style "background" "transparent", Attr.style "color" "#ccc", Attr.style "border" "none", Attr.style "cursor" "pointer" ] [ text "✕" ]
+                ]
+        Nothing -> text ""
+
 view : ViewState msg -> Html msg
 view state =
     let ( towns, villages ) = List.partition (\p -> p.isTown || p.tier == Just "city" || p.tier == Just "town") state.filtered
     in
     main_ [ class "layout" ]
-        [ section [ class "left-col" ] [ viewBreadcrumb state.config, viewMap state towns villages, viewTitleNav state, viewErbFlagPanel state, viewSearch state ]
-        , section [ class "erb-stage" ] [ div [ class "erb-frame", onDoubleClick state.onToggleChessboard ] [ if state.showChessboard then Chessboard.viewChessboard { nativeCoatSize = state.nativeCoatSize, onToggleNativeCoat = state.onToggleNativeCoat, baseMediaUrl = "data/" ++ state.config.iso2 ++ "/media/coats", activeFile = (state.selected.localPath |> Maybe.andThen (\lp -> String.split "/" lp |> List.reverse |> List.head) |> Maybe.withDefault state.selected.file), alternatives = effectiveAlternatives state.selected, onSelectFile = state.onSelectAlternativeFile, onClose = state.onToggleChessboard } else viewCoat state ] ]
+        [ section [ class "left-col" ] [ viewBreadcrumb state.config, viewRuleToast state, viewMap state towns villages, viewTitleNav state, viewErbFlagPanel state, viewSearch state ]
+        , section [ class "erb-stage" ] [ div [ class "erb-frame", onDoubleClick state.onToggleChessboard ] [ if state.showChessboard then Chessboard.viewChessboard { nativeCoatSize = state.nativeCoatSize, onToggleNativeCoat = state.onToggleNativeCoat, baseMediaUrl = "data/" ++ state.config.iso2 ++ "/media/coats", activeFile = (state.selected.localPath |> Maybe.andThen (\lp -> String.split "/" lp |> List.reverse |> List.head) |> Maybe.withDefault state.selected.file), alternatives = effectiveAlternatives state.selected, currentQuality = Maybe.withDefault "missing" state.selected.coatQuality, currentShape = Maybe.withDefault "" state.selected.shape, onSetQuality = state.onSetQuality, onSelectFile = state.onSelectAlternativeFile, onClose = state.onToggleChessboard } else viewCoat state ] ]
         ]
 
 viewMap : ViewState msg -> List Place -> List Place -> Html msg

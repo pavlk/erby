@@ -24,7 +24,7 @@ type alias SampleItem =
 
 type alias CountrySample =
     { iso2 : String
-    , overrides : List ( String, String )
+    , overrides : List { name : String, quality : String }
     , places : List { name : String, quality : String, file : String, alternatives : List String }
     }
 
@@ -109,7 +109,7 @@ train countries =
     let
         stepCountry c acc =
             let
-                ovDict = Dict.fromList c.overrides
+                ovDict = List.map (\o -> ( o.name, o.quality )) c.overrides |> Dict.fromList
                 stepPlace p ( gB, iB ) =
                     let
                         ovStatus =

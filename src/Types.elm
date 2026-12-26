@@ -20,7 +20,7 @@ type alias CountryConfig =
 type alias Place =
     { name : String, region : String, lat : Float, lon : Float, file : String, flagFile : String
     , wikiUrl : Maybe String, isTown : Bool, tier : Maybe String, localPath : Maybe String
-    , fallbackDataUri : Maybe String, idNositel : Maybe Int, coatQuality : Maybe String, alternatives : List AlternativeCoat
+    , fallbackDataUri : Maybe String, idNositel : Maybe Int, coatQuality : Maybe String, rule : Maybe String, shape : Maybe String, shapeRule : Maybe String, contentHash : Maybe String, alternatives : List AlternativeCoat
     }
 
 type alias Flags = { config : CountryConfig, places : List Place, overrides : Dict String String }
@@ -38,7 +38,7 @@ defaultConfig =
 
 defaultPlace : Place
 defaultPlace =
-    Place "Bratislava" "Bratislavský kraj" 48.1486 17.1077 "Coat of Arms of Bratislava.svg" "Flag of Bratislava.svg" Nothing True (Just "city") Nothing Nothing Nothing (Just "good") []
+    Place "Bratislava" "Bratislavský kraj" 48.1486 17.1077 "Coat of Arms of Bratislava.svg" "Flag of Bratislava.svg" Nothing True (Just "city") Nothing Nothing Nothing (Just "good") Nothing Nothing Nothing Nothing []
 
 flagsDecoder : D.Decoder Flags
 flagsDecoder =
@@ -67,12 +67,12 @@ configDecoder =
 
 placeDecoder : D.Decoder Place
 placeDecoder =
-    D.map8 (\n r lat lon f ff t loc -> \q alts -> Place n r lat lon f ff Nothing (t == "city" || t == "town") (Just t) loc Nothing Nothing q alts)
+    D.map8 (\n r lat lon f ff t loc -> \q rule shape shapeRule cHash alts -> Place n r lat lon f ff Nothing (t == "city" || t == "town") (Just t) loc Nothing Nothing q rule shape shapeRule cHash alts)
         (D.field "name" D.string) (D.field "region" D.string) (D.field "lat" D.float) (D.field "lon" D.float)
         (D.field "file" D.string) (D.field "flagFile" D.string) (D.field "tier" D.string)
         (D.field "localPath" (D.nullable D.string))
 
-        |> D.andThen (\fn -> D.field "coatQuality" (D.nullable D.string) |> D.map fn) |> D.andThen (\fn -> D.maybe (D.field "alternatives" (D.list (D.map3 AlternativeCoat (D.field "file" D.string) (D.maybe (D.field "commons" D.string) |> D.map (Maybe.withDefault "")) (D.maybe (D.field "sources" (D.list D.string)) |> D.map (Maybe.withDefault []))))) |> D.map (Maybe.withDefault [] >> fn))
+        |> D.andThen (\fn -> D.field "coatQuality" (D.nullable D.string) |> D.map fn) |> D.andThen (\fn -> D.maybe (D.field "rule" D.string) |> D.map fn) |> D.andThen (\fn -> D.maybe (D.field "shape" D.string) |> D.map fn) |> D.andThen (\fn -> D.maybe (D.field "shapeRule" D.string) |> D.map fn) |> D.andThen (\fn -> D.maybe (D.field "contentHash" D.string) |> D.map fn) |> D.andThen (\fn -> D.maybe (D.field "alternatives" (D.list (D.map3 AlternativeCoat (D.field "file" D.string) (D.maybe (D.field "commons" D.string) |> D.map (Maybe.withDefault "")) (D.maybe (D.field "sources" (D.list D.string)) |> D.map (Maybe.withDefault []))))) |> D.map (Maybe.withDefault [] >> fn))
 
 qualityRank : Place -> Int
 qualityRank p =

@@ -26,19 +26,19 @@ main =
         { init = init
         , update = update
         , subscriptions = \m -> Sub.batch [ Browser.Events.onKeyDown (D.oneOf [ Chessboard.decodeKeyAction m.showChessboard m.editMode |> D.andThen (\a -> if a == NoKeyAction then D.fail "" else D.succeed (ChessboardKey a)), keyDecoder { step = Step, setQuality = SetQuality, copyOverrides = CopyOverrides, cycleMaxTier = CycleMaxTier } ]), selectByName SelectByName ]
-        , view = \m -> View.view { config = m.config, selected = m.selected, hovered = m.hovered, searchQuery = m.searchQuery, erbCache = m.erbCache, flagCache = m.flagCache, wikiCache = m.wikiCache, filtered = filteredPlaces m, nativeCoatSize = m.nativeCoatSize, showChessboard = m.showChessboard, onToggleChessboard = ToggleChessboard, onSelectAlternativeFile = SelectAlternativeFile, onSelect = Select, onStep = Step, onHover = Hover, onSearch = Search, onToggleNativeCoat = ToggleNativeCoatSize }
+        , view = \m -> View.view { config = m.config, selected = m.selected, hovered = m.hovered, searchQuery = m.searchQuery, erbCache = m.erbCache, flagCache = m.flagCache, wikiCache = m.wikiCache, filtered = filteredPlaces m, nativeCoatSize = m.nativeCoatSize, showChessboard = m.showChessboard, onToggleChessboard = ToggleChessboard, onSelectAlternativeFile = SelectAlternativeFile, onSelect = Select, onStep = Step, onHover = Hover, onSearch = Search, onToggleNativeCoat = ToggleNativeCoatSize, onSetQuality = SetQuality, ruleToast = m.ruleToast, onUndoRule = UndoRulePropagation, onDismissToast = DismissToast }
         }
 
 type alias Model =
     { config : CountryConfig, places : List Place, selected : Place, hovered : Maybe Place, searchQuery : String
     , erbCache : Dict String ImageStatus, flagCache : Dict String ImageStatus, wikiCache : Dict String (Maybe WikiInfo)
-    , triedInfobox : Set String, nativeCoatSize : Bool, maxTier : Int, overrides : Dict String String, showChessboard : Bool, editMode : Bool
+    , triedInfobox : Set String, nativeCoatSize : Bool, maxTier : Int, overrides : Dict String String, undoOverrides : Maybe (Dict String String), ruleToast : Maybe String, showChessboard : Bool, editMode : Bool
     }
 
 type Msg
     = Select Place | SelectByName String | Step Int | Hover (Maybe Place) | Search String | ToggleNativeCoatSize | CycleMaxTier | ToggleChessboard | ChessboardKey KeyAction | SelectAlternativeFile String
 
-    | SetQuality String | CopyOverrides | GotErb String (Result Http.Error String) | GotFlag String (Result Http.Error String)
+    | SetQuality String | UndoRulePropagation | DismissToast | CopyOverrides | GotErb String (Result Http.Error String) | GotFlag String (Result Http.Error String)
     | GotWiki String Bool (Result Http.Error WikiInfo) | GotInfoboxMedia String (Result Http.Error { erbFile : Maybe String, flagFile : Maybe String })
     | GotResolvedInfoboxErb String (Result Http.Error String) | GotResolvedInfoboxFlag String (Result Http.Error String)
 
@@ -49,7 +49,7 @@ init rawFlags =
         places = applyOverrides decoded.overrides decoded.places
         sel = List.filter (\p -> p.name == decoded.config.defaultCity) places |> List.head |> Maybe.withDefault (List.head places |> Maybe.withDefault defaultPlace)
     in
-    selectPlace sel { config = decoded.config, places = places, selected = sel, hovered = Nothing, searchQuery = "", erbCache = Dict.empty, flagCache = Dict.empty, wikiCache = Dict.empty, triedInfobox = Set.empty, nativeCoatSize = False, maxTier = 2, overrides = decoded.overrides, showChessboard = False, editMode = (D.decodeValue (D.field "editMode" D.bool) rawFlags |> Result.withDefault False) }
+    selectPlace sel { config = decoded.config, places = places, selected = sel, hovered = Nothing, searchQuery = "", erbCache = Dict.empty, flagCache = Dict.empty, wikiCache = Dict.empty, triedInfobox = Set.empty, nativeCoatSize = False, maxTier = 2, overrides = decoded.overrides, undoOverrides = Nothing, ruleToast = Nothing, showChessboard = False, editMode = (D.decodeValue (D.field "editMode" D.bool) rawFlags |> Result.withDefault False) }
 
 selectPlace : Place -> Model -> ( Model, Cmd Msg )
 selectPlace p model = Media.loadSelectedMedia (GotErb p.name) (GotFlag p.name) (GotWiki p.name True) p model
@@ -91,10 +91,46 @@ update msg model =
                 SetQualityTier tier -> ( model, saveOverride { id = model.selected.name, slug = slug, tier = Just tier, selectedCoat = Nothing } )
                 NoKeyAction -> ( model, Cmd.none )
         SetQuality q ->
-            let newOvs = Dict.insert model.selected.name q model.overrides
-                m2 = { model | places = applyOverrides newOvs model.places, overrides = newOvs }
+            let
+                withPlace = Dict.insert model.selected.name q model.overrides
+                withHash =
+                    if q == "noisy" || q == "missing" then
+                        case model.selected.contentHash of
+                            Just h -> if h /= "" then Dict.insert ("@hash:" ++ h) q withPlace else withPlace
+                            Nothing -> withPlace
+                    else withPlace
+                withShape =
+                    if q == "good" && model.selected.shape == Just "shield" then
+                        case model.selected.shapeRule of
+                            Just sr -> if sr /= "" then Dict.insert ("@shape-rule:" ++ sr) "good" withHash else withHash
+                            Nothing -> withHash
+                    else withHash
+                newOvs =
+                    case model.selected.rule of
+                        Just r -> if r /= "" then Dict.insert ("@rule:" ++ r) q withShape else withShape
+                        Nothing -> withShape
+                newPlaces = applyOverrides newOvs model.places
+                affected = List.length (List.filter identity (List.map2 (\a b -> a.coatQuality /= b.coatQuality) model.places newPlaces))
+                toastLabel =
+                    if q == "good" && model.selected.shape == Just "shield" then
+                        Maybe.withDefault "" model.selected.shapeRule
+                    else
+                        Maybe.withDefault "" model.selected.rule
+                toast =
+                    if toastLabel /= "" && affected > 1 then
+                        Just (toastLabel ++ " -> " ++ q ++ " (" ++ String.fromInt affected ++ " places)")
+                    else
+                        Nothing
+                m2 = { model | places = newPlaces, overrides = newOvs, undoOverrides = Just model.overrides, ruleToast = toast }
                 ( m3, cmd ) = selectPlace (selectAfterQuality q model.selected (filteredPlaces model) (filteredPlaces m2)) m2
-            in ( m3, Cmd.batch [ cmd, saveOverrides (E.dict identity E.string newOvs) ] )
+            in ( m3, Cmd.batch [ cmd, saveOverrides (E.dict identity E.string newOvs), saveOverride { id = model.selected.name, slug = normalizeText model.selected.name |> String.replace " " "-", tier = Just (tierNumber q), selectedCoat = Nothing } ] )
+        UndoRulePropagation ->
+            case model.undoOverrides of
+                Just prev ->
+                    let m2 = { model | places = applyOverrides prev model.places, overrides = prev, undoOverrides = Nothing, ruleToast = Nothing }
+                    in ( m2, saveOverrides (E.dict identity E.string prev) )
+                Nothing -> ( model, Cmd.none )
+        DismissToast -> ( { model | ruleToast = Nothing }, Cmd.none )
         CopyOverrides -> ( model, copyOverridesTsv (overridesToTsv model.overrides) )
         GotErb name (Ok url) -> ( { model | erbCache = Dict.insert name (Loaded url) model.erbCache }, Cmd.none )
         GotErb name (Err _) -> if Set.member name model.triedInfobox then ( { model | erbCache = Dict.insert name (Media.fallbackErbStatus name model.places) model.erbCache }, Cmd.none ) else Media.triggerInfoboxLookup (GotInfoboxMedia name) name model
@@ -109,3 +145,13 @@ update msg model =
         GotWiki name _ (Ok info) -> ( { model | wikiCache = Dict.insert name (Just info) model.wikiCache }, Cmd.none )
         GotWiki name _ (Err _) ->
             ( { model | wikiCache = Dict.insert name Nothing model.wikiCache }, Cmd.none )
+
+tierNumber : String -> Int
+tierNumber q =
+    case q of
+        "good" -> 1
+        "medium" -> 2
+        "low" -> 3
+        "verylow" -> 4
+        "noisy" -> 5
+        _ -> 6

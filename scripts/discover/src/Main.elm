@@ -19,7 +19,7 @@ type Stage
     = CheckDirect (List String)
     | CheckWikiApi (List String)
     | CheckPrefixApi (List String)
-    | CheckWikiFiles (List String)
+    | CheckWikiFiles (List ( String, String ))
     | CheckHomepage
     | CheckHomepageUrls (List String)
 
@@ -132,6 +132,7 @@ fillPool cmds model =
                         { path = Maybe.withDefault "" (Maybe.map .path cached)
                         , dim = Maybe.withDefault "0x0" (Maybe.map .dim cached)
                         , score = Maybe.withDefault 0 (Maybe.map .score cached)
+                        , contentHash = Maybe.withDefault "" (Maybe.map .contentHash cached)
                         }
                     existingAlts = if kind == Coat then Dict.get p.slug model.altCache |> Maybe.withDefault [] else []
                     wfile = if kind == Coat then p.coaFile else p.flagFile
@@ -190,6 +191,13 @@ completeJob : String -> Job -> Model -> ( Model, Cmd Msg )
 completeJob jid job model =
     fillPool [] (recordResult job.place job.kind job.best job.alts { model | jobs = Dict.remove jid model.jobs })
 
+
+expandFileUrls : List String -> List String -> List ( String, String )
+expandFileUrls langs files =
+    List.concatMap
+        (\fn -> ( fn, Wiki.commonsFileApiUrl fn ) :: List.map (\l -> ( fn, Wiki.localFileApiUrl l fn )) langs)
+        files
+
 stepJob : String -> Job -> Model -> ( Model, Cmd Msg )
 stepJob jid job model =
     if job.kind == Flag && job.best.score >= 100000000 then
@@ -215,18 +223,18 @@ stepJob jid job model =
                 if job.kind == Coat then
                     stepJob jid { job | stage = CheckPrefixApi (Wiki.prefixApiUrls model.iso2 model.iso3 model.coatPrefixes model.weights job.place) } model
                 else
-                    stepJob jid { job | stage = CheckWikiFiles (List.take 3 job.rawFiles) } model
+                    stepJob jid { job | stage = CheckWikiFiles (expandFileUrls model.wikiLangs (List.take 3 job.rawFiles)) } model
 
             CheckPrefixApi (pu :: rest) ->
                 ( { model | jobs = Dict.insert jid { job | stage = CheckPrefixApi rest } model.jobs }, fetchCmd "text" jid pu 0 model )
 
             CheckPrefixApi [] ->
                 let ranked = Wiki.rankFiles model.iso2 model.iso3 model.weights job.place job.rawFiles
-                in stepJob jid { job | stage = CheckWikiFiles ranked } model
+                in stepJob jid { job | stage = CheckWikiFiles (expandFileUrls model.wikiLangs ranked) } model
 
-            CheckWikiFiles (fn :: rest) ->
+            CheckWikiFiles (( fn, apiUrl ) :: rest) ->
                 let nextJob = { job | stage = CheckWikiFiles rest, currentFile = fn }
-                in ( { model | jobs = Dict.insert jid nextJob model.jobs }, fetchCmd "text" jid (Wiki.commonsFileApiUrl fn) (List.length job.alts) model )
+                in ( { model | jobs = Dict.insert jid nextJob model.jobs }, fetchCmd "text" jid apiUrl (List.length job.alts) model )
 
             CheckWikiFiles [] ->
                 if job.best.score > 0 || String.isEmpty job.place.site then
@@ -295,6 +303,7 @@ update (Event val) model =
                         sc = D.decodeValue (D.field "score" D.int) val |> Result.withDefault 0
                         p = D.decodeValue (D.field "path" D.string) val |> Result.withDefault ""
                         dim = D.decodeValue (D.field "dim" D.string) val |> Result.withDefault "0x0"
+                        cHash = D.decodeValue (D.field "contentHash" D.string) val |> Result.withDefault ""
                         fname = String.split "/" p |> List.reverse |> List.head |> Maybe.withDefault ""
                         nextAlts =
                             if job.kind == Coat && sc > 0 && not (String.isEmpty fname) && not (List.any (\a -> a.file == fname) job.alts) then
@@ -303,7 +312,7 @@ update (Event val) model =
                                 job.alts
                         best =
                             if sc > job.best.score then
-                                { path = p, dim = dim, score = sc }
+                                { path = p, dim = dim, score = sc, contentHash = cHash }
                             else
                                 job.best
                     in

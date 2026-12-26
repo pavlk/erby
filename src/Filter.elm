@@ -19,7 +19,19 @@ nextMaxTier t = if t >= 2 && t < 6 then t + 1 else 2
 
 applyOverrides : Dict String String -> List Place -> List Place
 applyOverrides ovs list =
-    List.map (\p -> case Dict.get p.name ovs of
+    let
+        lookup p =
+            case Dict.get p.name ovs of
+                Just q -> Just q
+                Nothing ->
+                    case p.contentHash |> Maybe.andThen (\h -> if h == "" then Nothing else Dict.get ("@hash:" ++ h) ovs) of
+                        Just hq -> Just hq
+                        Nothing ->
+                            case p.shapeRule |> Maybe.andThen (\sr -> Dict.get ("@shape-rule:" ++ sr) ovs) of
+                                Just sq -> Just sq
+                                Nothing -> p.rule |> Maybe.andThen (\r -> Dict.get ("@rule:" ++ r) ovs)
+    in
+    List.map (\p -> case lookup p of
         Just "missing" -> { p | coatQuality = Just "missing", localPath = Nothing }
         Just q -> { p | coatQuality = Just q }
         Nothing -> p

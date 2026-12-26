@@ -85,6 +85,9 @@ viewChessboard :
     , alternatives : List AlternativeCoat
     , nativeCoatSize : Bool
     , onToggleNativeCoat : msg
+    , currentQuality : String
+    , currentShape : String
+    , onSetQuality : String -> msg
     , onSelectFile : String -> msg
     , onClose : msg
     }
@@ -120,7 +123,23 @@ viewChessboard cfg =
                 , style "gap" "14px"
                 , style "flex-wrap" "wrap"
                 ]
-                [ span [] [ text "Click a tile or press Number (1–9) to set default coat • Esc to close" ]
+                [ span [] [ text ("Quality: " ++ String.toUpper cfg.currentQuality ++ (if cfg.currentShape /= "" then " • Shape: " ++ cfg.currentShape else "")) ]
+                , Html.div [ style "display" "inline-flex", style "gap" "4px", style "flex-wrap" "wrap" ]
+                    (List.map (\( idx, q, lbl ) ->
+                        let active = cfg.currentQuality == q in
+                        Html.button
+                            [ type_ "button"
+                            , onClick (cfg.onSetQuality q)
+                            , style "background" (if active then "#2563eb" else "#262a33")
+                            , style "color" "#fff"
+                            , style "border" (if active then "1px solid #60a5fa" else "1px solid #374151")
+                            , style "border-radius" "5px"
+                            , style "padding" "2px 7px"
+                            , style "font-size" "11px"
+                            , style "cursor" "pointer"
+                            ]
+                            [ text (String.fromInt idx ++ ":" ++ lbl) ]
+                    ) [ ( 1, "good", "Good" ), ( 2, "medium", "Med" ), ( 3, "low", "Low" ), ( 4, "verylow", "VLow" ), ( 5, "noisy", "Noisy" ), ( 6, "missing", "Miss" ) ])
                 , Html.label
                     [ style "display" "inline-flex"
                     , style "align-items" "center"
@@ -161,19 +180,7 @@ viewChessboard cfg =
         ]
 
 
-viewTile :
-    { baseMediaUrl : String
-    , activeFile : String
-    , alternatives : List AlternativeCoat
-    , nativeCoatSize : Bool
-    , onToggleNativeCoat : msg
-    , onSelectFile : String -> msg
-    , onClose : msg
-    }
-    -> Int
-    -> Int
-    -> AlternativeCoat
-    -> Html msg
+viewTile : { cfg | baseMediaUrl : String, activeFile : String, onSelectFile : String -> msg } -> Int -> Int -> AlternativeCoat -> Html msg
 viewTile cfg cols idx altCoat =
     let
         row =

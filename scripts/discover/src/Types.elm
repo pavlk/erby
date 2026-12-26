@@ -13,12 +13,12 @@ type alias Flags =
     }
 
 type alias CachedFile =
-    { kind : String, slug : String, file : String, path : String, dim : String, score : Int, isAlt : Bool }
+    { kind : String, slug : String, file : String, path : String, dim : String, score : Int, isAlt : Bool, contentHash : String }
 
 type alias PlaceNorm =
     { name : String, slug : String, region : String, lat : Float, lon : Float, tier : String, coaFile : String, flagFile : String, site : String }
 
 type alias AltFile = { file : String, commons : String }
 type alias Candidate = { source : String, url : String }
-type alias MediaResult = { path : String, dim : String, score : Int }
+type alias MediaResult = { path : String, dim : String, score : Int, contentHash : String }
 type alias AuditRow = { place : PlaceNorm, coa : MediaResult, flag : MediaResult, alternatives : List AltFile }
