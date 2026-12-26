@@ -4065,7 +4065,7 @@ var $author$project$Main$recordResult = F5(
 		var _v0 = A2(
 			$elm$core$Maybe$withDefault,
 			_Utils_Tuple2($elm$core$Maybe$Nothing, $elm$core$Maybe$Nothing),
-			A2($elm$core$Dict$get, p.i, model.u));
+			A2($elm$core$Dict$get, p.i, model.t));
 		var coa = _v0.a;
 		var flag = _v0.b;
 		var prevScore = A2(
@@ -4082,7 +4082,7 @@ var $author$project$Main$recordResult = F5(
 				coa));
 		var isNewGood = (!kind) && ((res.c >= 360000) && (prevScore < 360000));
 		var nextGood = model.H + (isNewGood ? 1 : 0);
-		var nextPending = (_Utils_cmp(nextGood, model.r) > -1) ? _List_Nil : model.q;
+		var nextPending = (_Utils_cmp(nextGood, model.v) > -1) ? _List_Nil : model.q;
 		var updated = (!kind) ? _Utils_Tuple2(
 			$elm$core$Maybe$Just(
 				_Utils_Tuple2(res, alts)),
@@ -4095,7 +4095,7 @@ var $author$project$Main$recordResult = F5(
 				A: model.A + 1,
 				H: nextGood,
 				q: nextPending,
-				u: A3($elm$core$Dict$insert, p.i, updated, model.u)
+				t: A3($elm$core$Dict$insert, p.i, updated, model.t)
 			});
 	});
 var $elm$core$Dict$getMin = function (dict) {
@@ -4542,7 +4542,7 @@ var $author$project$Main$fillPool = F2(
 					var kind = _v7.b;
 					var rest = _v6.b;
 					var wfile = (!kind) ? p.ae : p.ah;
-					var overLimit = (model.t > 0) && (_Utils_cmp(model.v, model.t) > -1);
+					var overLimit = (model.s > 0) && (_Utils_cmp(model.u, model.s) > -1);
 					var kStr = (!kind) ? 'coa' : 'flag';
 					var jid = p.i + (':' + kStr);
 					var existingAlts = (!kind) ? A2(
@@ -4620,14 +4620,14 @@ var $author$project$Main$fillPool = F2(
 						model = $temp$model;
 						continue fillPool;
 					} else {
-						var nextStarted = (!kind) ? (model.v + 1) : model.v;
+						var nextStarted = (!kind) ? (model.u + 1) : model.u;
 						var _v8 = A3(
 							$author$project$Main$stepJob,
 							jid,
 							job,
 							_Utils_update(
 								model,
-								{q: rest, v: nextStarted}));
+								{q: rest, u: nextStarted}));
 						var mNext = _v8.a;
 						var cmd = _v8.b;
 						var $temp$cmds = A2($elm$core$List$cons, cmd, cmds),
@@ -4642,38 +4642,35 @@ var $author$project$Main$fillPool = F2(
 							return (r.L.c >= 100000000) ? 0 : ((r.L.c >= 360000) ? 1 : ((r.L.c >= 90000) ? 2 : ((r.L.c >= 22500) ? 3 : ((r.L.c > 1) ? 4 : ((r.L.c === 1) ? 5 : 6)))));
 						};
 						var ordered = A2(
-							$elm$core$List$take,
-							model.r,
+							$elm$core$List$sortBy,
+							function (r) {
+								return _Utils_Tuple3(
+									rankRow(r),
+									(r.k.R === 'town') ? 0 : 1,
+									r.k.al);
+							},
 							A2(
-								$elm$core$List$sortBy,
-								function (r) {
-									return _Utils_Tuple3(
-										rankRow(r),
-										(r.k.R === 'town') ? 0 : 1,
-										r.k.al);
+								$elm$core$List$filterMap,
+								function (p) {
+									return A2(
+										$elm$core$Maybe$andThen,
+										function (_v9) {
+											var c = _v9.a;
+											var f = _v9.b;
+											return A3(
+												$elm$core$Maybe$map2,
+												F2(
+													function (_v10, flag) {
+														var coa = _v10.a;
+														var alts = _v10.b;
+														return {ad: alts, L: coa, N: flag, k: p};
+													}),
+												c,
+												f);
+										},
+										A2($elm$core$Dict$get, p.i, model.t));
 								},
-								A2(
-									$elm$core$List$filterMap,
-									function (p) {
-										return A2(
-											$elm$core$Maybe$andThen,
-											function (_v9) {
-												var c = _v9.a;
-												var f = _v9.b;
-												return A3(
-													$elm$core$Maybe$map2,
-													F2(
-														function (_v10, flag) {
-															var coa = _v10.a;
-															var alts = _v10.b;
-															return {ad: alts, L: coa, N: flag, k: p};
-														}),
-													c,
-													f);
-											},
-											A2($elm$core$Dict$get, p.i, model.u));
-									},
-									model.X)));
+								model.X));
 						return _Utils_Tuple2(
 							model,
 							$author$project$Main$sendCommand(
@@ -4792,7 +4789,7 @@ var $author$project$Main$stepJob = F3(
 										job,
 										{
 											f: $author$project$Main$CheckPrefixApi(
-												A5($author$project$Sources$Wiki$prefixApiUrls, model.V, model.s, model.x, model.F, job.k))
+												A5($author$project$Sources$Wiki$prefixApiUrls, model.V, model.r, model.x, model.F, job.k))
 										}),
 										$temp$model = model;
 									jid = $temp$jid;
@@ -4835,7 +4832,7 @@ var $author$project$Main$stepJob = F3(
 										}),
 									A5($author$project$Main$fetchCmd, 'text', jid, pu, 0, model));
 							} else {
-								var ranked = A5($author$project$Sources$Wiki$rankFiles, model.V, model.s, model.F, job.k, job.p);
+								var ranked = A5($author$project$Sources$Wiki$rankFiles, model.V, model.r, model.F, job.k, job.p);
 								var $temp$jid = jid,
 									$temp$job = _Utils_update(
 									job,
@@ -5511,18 +5508,18 @@ var $author$project$Main$init = function (flags) {
 			A: 0,
 			H: 0,
 			V: flags.V,
-			s: flags.s,
+			r: flags.r,
 			a: $elm$core$Dict$empty,
-			t: flags.t,
+			s: flags.s,
 			I: $author$project$Codegen$parseNameOverrides(flags.O),
 			C: flags.C,
 			W: $author$project$Overrides$parseOverrides(flags.O),
 			q: queue,
 			X: places,
-			u: $elm$core$Dict$empty,
+			t: $elm$core$Dict$empty,
 			E: flags.E,
-			v: 0,
-			r: (flags.r > 0) ? flags.r : 1000,
+			u: 0,
+			v: (flags.v > 0) ? flags.v : 1000,
 			F: $author$project$Learn$train(flags._),
 			w: langs
 		});
@@ -6046,7 +6043,7 @@ _Platform_export({'Main':{'init':$author$project$Main$main(
 																												$elm$json$Json$Decode$andThen,
 																												function (coatPrefixes) {
 																													return $elm$json$Json$Decode$succeed(
-																														{x: coatPrefixes, M: existingCache, V: iso2, s: iso3, t: limit, C: offline, O: overridesTsv, Z: rawTsv, am: refresh, E: slow, r: targetGood, _: trainingData, ac: wikiLang, w: wikiLangs});
+																														{x: coatPrefixes, M: existingCache, V: iso2, r: iso3, s: limit, C: offline, O: overridesTsv, Z: rawTsv, am: refresh, E: slow, v: targetGood, _: trainingData, ac: wikiLang, w: wikiLangs});
 																												},
 																												A2(
 																													$elm$json$Json$Decode$field,

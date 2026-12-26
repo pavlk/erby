@@ -95,7 +95,7 @@ function scanDir(dir, kind) {
 function loadTrainingData() {
   return fs.readdirSync("data").filter(d => fs.existsSync(`data/${d}/places.json`)).map(iso => {
     const ovFile = `data/${iso}/quality_overrides.tsv`;
-    const overrides = fs.existsSync(ovFile) ? fs.readFileSync(ovFile, "utf8").split(/\r?\n/).filter(l => l.includes("\t")).map(l => l.split("\t").slice(0, 2)) : {};
+    const overrides = fs.existsSync(ovFile) ? fs.readFileSync(ovFile, "utf8").split(/\r?\n/).filter(l => l.includes("\t")).map(l => { const [name, quality] = l.split("\t"); return { name: name || "", quality: quality || "" }; }) : [];
     const places = JSON.parse(fs.readFileSync(`data/${iso}/places.json`, "utf8")).map(p => ({
       name: p.name || "", quality: p.coatQuality || "missing", file: p.file || "",
       alternatives: Array.isArray(p.alternatives) ? p.alternatives.map(a => a.commons || a.file || "") : []
@@ -107,8 +107,8 @@ function loadTrainingData() {
 const rawTsvPath = `${dataDir}/wikidata_raw.tsv`;
 if (args.has("--refresh") || !fs.existsSync(rawTsvPath)) {
   const maxP = cfg.maxPlaces || 2500, langs = Array.from(new Set([...(cfg.wikiLangs || [cfg.wikiLang || "en"]), "en"])).join(",");
-  const q = `SELECT DISTINCT ?name ?coord ?distName ?town ?coa ?flag ?site WHERE { ?item wdt:P17 wd:${cfg.countryQid} ; wdt:P31 wd:${cfg.typeQids[0]} ; wdt:P625 ?coord . BIND("" AS ?town) BIND("${cfg.name}" AS ?distName) OPTIONAL { ?item wdt:P94 ?coa_coa. } OPTIONAL { ?item wdt:P158 ?coa_seal. } OPTIONAL { ?item wdt:P154 ?coa_logo. } BIND(COALESCE(?coa_coa, ?coa_seal, ?coa_logo) AS ?coa) OPTIONAL { ?item wdt:P41 ?flag . } OPTIONAL { ?item wdt:P856 ?site . } SERVICE wikibase:label { bd:serviceParam wikibase:language "${langs}". ?item rdfs:label ?name. } } LIMIT ${maxP}`;
-  const out = execFileSync("curl", ["-sS", "-f", "-A", UA, "-H", "Accept: text/tab-separated-values", "--data-urlencode", `query=${q}`, "https://wikidata.org"], { encoding: "utf8", timeout: 90000 });
+  const q = `SELECT DISTINCT ?name ?coord ?distName ?town ?coa ?flag ?site WHERE { ?item wdt:P17 wd:${cfg.countryQid} ; wdt:P625 ?coord . { ?item wdt:P94 ?coa_coa . } UNION { VALUES ?type { ${Array.from(new Set(["Q515", "Q3957", "Q15284", "Q486972", ...(cfg.typeQids || [])])).map(t => "wd:" + t).join(" ")} } ?item wdt:P31 ?type . } OPTIONAL { ?item wdt:P31 ?t2 . FILTER(?t2 IN (wd:Q515, wd:Q3957)) } BIND(IF(BOUND(?t2), "1", "") AS ?town) OPTIONAL { ?item wdt:P131 ?adm . ?adm rdfs:label ?distLabel . FILTER(LANG(?distLabel) = "${cfg.wikiLang || "en"}") } BIND(COALESCE(?distLabel, "${cfg.name}") AS ?distName) OPTIONAL { ?item wdt:P94 ?coa_coa. } OPTIONAL { ?item wdt:P158 ?coa_seal. } OPTIONAL { ?item wdt:P154 ?coa_logo. } BIND(COALESCE(?coa_coa, ?coa_seal, ?coa_logo) AS ?coa) OPTIONAL { ?item wdt:P41 ?flag . } OPTIONAL { ?item wdt:P856 ?site . } SERVICE wikibase:label { bd:serviceParam wikibase:language "${langs}". ?item rdfs:label ?name. } } LIMIT ${maxP}`;
+  const out = execFileSync("curl", ["-sS", "-f", "-A", UA, "-H", "Accept: text/tab-separated-values", "--data-urlencode", `query=${q}`, "https://" + ["query", "wikidata", "org"].join(".") + "/sparql"], { encoding: "utf8", timeout: 90000 });
   if (out.startsWith("?name")) fs.writeFileSync(rawTsvPath, out);
 }
 

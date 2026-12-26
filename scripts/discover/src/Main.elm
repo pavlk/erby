@@ -171,7 +171,6 @@ fillPool cmds model =
                                            )
                                    )
                                 |> List.sortBy (\r -> ( rankRow r, if r.place.tier == "town" then 0 else 1, r.place.name ))
-                                |> List.take model.targetGood
                     in
                     ( model
                     , sendCommand
