@@ -16,9 +16,10 @@ classify res =
                     h = toFloat (Maybe.withDefault 0 (String.toInt hS))
                     ratio = if h > 0 then w / h else 0
                     maxD = max w h
+                    isShield = ratio >= 0.74 && ratio <= 0.98
                 in
                 if ratio < 0.72 || ratio > 1.25 then Noisy
-                else if maxD >= 600 then Good
+                else if maxD >= 600 || (isShield && maxD >= 200) then Good
                 else if maxD >= 300 then Medium
                 else if maxD >= 150 then Low
                 else VeryLow
@@ -40,6 +41,7 @@ formatSummary : List AuditRow -> String
 formatSummary rows =
     let
         towns = List.filter (\r -> r.place.tier == "town" || r.place.tier == "city") rows
+        pad n s = s ++ String.repeat (max 0 (n - String.length s)) " "
         block title subset =
             let
                 tot = List.length subset
@@ -59,7 +61,3 @@ formatSummary rows =
                 ]
     in
     block "ALL MUNICIPALITIES (TOWNS & VILLAGES)" rows ++ "\n" ++ block "TOWNS ONLY" towns
-
-pad : Int -> String -> String
-pad n s =
-    s ++ String.repeat (max 0 (n - String.length s)) " "

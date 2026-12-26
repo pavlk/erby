@@ -50,7 +50,15 @@ function processImage(buf) {
   if (!buf || buf.length < 32) return null;
   const head = buf.subarray(0, 512).toString("utf8").trimStart().toLowerCase();
   if (head.startsWith("<!doctype") || head.startsWith("<html")) return null;
-  if (head.includes("<svg") && !/<image/i.test(buf.toString("utf8"))) return { buf, ext: "svg", dim: "SVG", score: 100000000 };
+  if (head.includes("<svg") && !/<image/i.test(buf.toString("utf8"))) {
+    const svgTxt = buf.subarray(0, 4096).toString("utf8");
+    const vb = svgTxt.match(/viewBox=["']\s*[0-9.-]+\s+[0-9.-]+\s+([0-9.]+)\s+([0-9.]+)/i);
+    const wm = svgTxt.match(/\bwidth=["']([0-9.]+)/i), hm = svgTxt.match(/\bheight=["']([0-9.]+)/i);
+    const w = vb ? Number(vb[1]) : (wm ? Number(wm[1]) : 1), h = vb ? Number(vb[2]) : (hm ? Number(hm[1]) : 1);
+    const aspect = h > 0 ? w / h : 1;
+    const isBanner = aspect > 1.35 || aspect < 0.68;
+    return { buf, ext: "svg", dim: isBanner ? "SVG_WIDE" : "SVG", score: isBanner ? 50000000 : 100000000 };
+  }
   const tmpIn = path.join(os.tmpdir(), `erby_${process.pid}_${Date.now()}_${Math.random().toString(36).slice(2)}.img`);
   const tmpOut = `${tmpIn}.jpg`;
   try {
@@ -81,6 +89,38 @@ function saveImageFile(dir, slug, altIdx, img) {
 }
 
 
+
+function computeVisualKey(filePath, ext) {
+  try {
+    if (!filePath || !fs.existsSync(filePath)) return "";
+    if (ext === "svg") {
+      const norm = fs.readFileSync(filePath, "utf8").replace(/<!--[\s\S]*?-->/g, "").replace(/\s+/g, " ").trim();
+      return "svg:" + crypto.createHash("sha256").update(norm).digest("hex").slice(0, 16);
+    }
+    const tmpBmp = path.join(os.tmpdir(), `erby_dh_${process.pid}_${Date.now()}_${Math.random().toString(36).slice(2)}.bmp`);
+    try {
+      execFileSync("sips", ["-s", "format", "bmp", "-z", "8", "9", filePath, "--out", tmpBmp], { stdio: "ignore" });
+      if (fs.existsSync(tmpBmp)) {
+        const b = fs.readFileSync(tmpBmp);
+        const off = b.readUInt32LE(10);
+        const rowBytes = Math.ceil((9 * 3) / 4) * 4;
+        let bits = "";
+        for (let y = 0; y < 8; y++) {
+          const rowOff = off + y * rowBytes;
+          for (let x = 0; x < 8; x++) {
+            const i1 = rowOff + x * 3, i2 = rowOff + (x + 1) * 3;
+            const g1 = b[i1] + b[i1 + 1] + b[i1 + 2];
+            const g2 = b[i2] + b[i2 + 1] + b[i2 + 2];
+            bits += g1 > g2 ? "1" : "0";
+          }
+        }
+        return "dhash:" + BigInt("0b" + bits).toString(16).padStart(16, "0");
+      }
+    } finally { try { fs.unlinkSync(tmpBmp); } catch {} }
+    return "";
+  } catch { return ""; }
+}
+
 function computeContentHash(filePath, ext, dim) {
   try {
     if (!filePath || !fs.existsSync(filePath)) return "";
@@ -104,11 +144,11 @@ function scanDir(dir, kind) {
   if (!fs.existsSync(dir)) return [];
   return fs.readdirSync(dir).filter(f => !f.startsWith(".") && !/\.v\d+\./.test(f)).sort().map(f => {
     const p = path.join(dir, f), isAlt = /\.alt\d+\./.test(f), slug = f.replace(/\.alt\d+\.[^.]+$/, "").replace(/\.[^.]+$/, "");
-    if (f.endsWith(".svg")) return { kind, slug, file: f, path: p, dim: "SVG", score: 100000000, isAlt, contentHash: isAlt ? "" : computeContentHash(p, "svg", "SVG") };
+    if (f.endsWith(".svg")) return { kind, slug, file: f, path: p, dim: "SVG", score: 100000000, isAlt, contentHash: isAlt ? "" : computeContentHash(p, "svg", "SVG"), visualKey: kind === "coa" ? computeVisualKey(p, "svg") : "" };
     try {
       const info = execFileSync("sips", ["-g", "pixelWidth", "-g", "pixelHeight", p], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
       const w = Number((info.match(/pixelWidth:\s*(\d+)/) || [])[1] || 0), h = Number((info.match(/pixelHeight:\s*(\d+)/) || [])[1] || 0);
-      const dim = `${w}x${h}`; return { kind, slug, file: f, path: p, dim, score: w * h, isAlt, contentHash: isAlt ? "" : computeContentHash(p, "jpg", dim) };
+      const dim = `${w}x${h}`; return { kind, slug, file: f, path: p, dim, score: w * h, isAlt, contentHash: isAlt ? "" : computeContentHash(p, "jpg", dim), visualKey: kind === "coa" ? computeVisualKey(p, "jpg") : "" };
     } catch { return { kind, slug, file: f, path: p, dim: "0x0", score: 0, isAlt }; }
   }).filter(x => x.score > 0);
 }
@@ -118,7 +158,7 @@ function loadTrainingData() {
     const ovFile = `data/${iso}/quality_overrides.tsv`;
     const overrides = fs.existsSync(ovFile) ? fs.readFileSync(ovFile, "utf8").split(/\r?\n/).filter(l => l.includes("\t")).map(l => { const [name, quality] = l.split("\t"); return { name: name || "", quality: quality || "" }; }) : [];
     const places = JSON.parse(fs.readFileSync(`data/${iso}/places.json`, "utf8")).map(p => ({
-      name: p.name || "", quality: p.coatQuality || "missing", file: p.file || "",
+      name: p.name || "", quality: p.coatQuality || "missing", file: p.file || "", shape: p.shape || "",
       alternatives: Array.isArray(p.alternatives) ? p.alternatives.map(a => a.commons || a.file || "") : []
     }));
     return { iso2: iso, overrides, places };
@@ -165,6 +205,6 @@ app.ports.sendCommand.subscribe(async cmd => {
     const r = fs.existsSync(cmd.url) ? { ct: "", buf: fs.readFileSync(cmd.url) } : await fetchTimed(cmd.url, 6000);
     const img = r && !/html|text/i.test(r.ct) ? processImage(r.buf) : null;
     const saved = img && img.score > 0 ? saveImageFile(path.join(dataDir, cmd.dir), cmd.slug, cmd.altIdx || 0, img) : "";
-    const cHash = saved ? computeContentHash(saved, img.ext, img.dim) : ""; app.ports.recvEvent.send({ type: "media", jid: cmd.jid, path: saved, dim: img ? img.dim : "0x0", score: img ? img.score : 0, contentHash: cHash });
+    const cHash = saved ? computeContentHash(saved, img.ext, img.dim) : ""; const vKey = saved ? computeVisualKey(saved, img.ext) : ""; app.ports.recvEvent.send({ type: "media", jid: cmd.jid, path: saved, dim: img ? img.dim : "0x0", score: img ? img.score : 0, contentHash: cHash, visualKey: vKey });
   }
 });

@@ -1,1677 +1,1821 @@
 {
   "global": {
-    "sources": {
-      "enwiki": 60,
-      "sqwiki": -15,
-      "azwiki": -40,
-      "hrwiki": 24,
-      "arwiki": -40,
-      "ptwiki": -3,
-      "frwiki": -40,
-      "eswiki": -24,
-      "dewiki": 6,
-      "ltwiki": -3,
-      "mswiki": 3,
-      "swwiki": 0,
-      "skwiki": 12
-    },
     "prefixes": {
-      "wikiversity_logo_": -27,
-      "world_": -12,
-      "bashkia_": -12,
-      "stema_": 36,
-      "qarku_": -21,
-      "harta_": -15,
-      "xhamia_": -3,
-      "wiki_letter_": -9,
-      "uzunboyad_in_": 6,
-      "wikipedia_": -40,
-      "brooklyn_": 6,
-      "stamps_of_": -6,
-      "kalbajar_": 18,
-      "old_image_": -3,
-      "the_": 0,
-      "secondary_school_": -6,
-      "masally_": -3,
-      "buduq_": 0,
-      "quba_": 30,
-      "budug_": -3,
-      "ganja_": 0,
-      "coat_of_": -18,
-      "emblem_of_": -30,
-      "goranboy_": 3,
-      "kurekchay_river_": -3,
-      "blue_": -36,
-      "view_of_": 6,
-      "ruined_": -3,
-      "ruins_in_": -3,
-      "destroyed_houses_": -3,
-      "ruins_of_": -3,
-      "cemetery_in_": -3,
-      "nizaminin_": 6,
-      "king_": -3,
-      "khamseh_": -6,
-      "novoivanovka_in_": 3,
-      "gadabay_": -3,
-      "ruined_houses_": -3,
-      "lachin_": 21,
-      "gechresh_": -6,
-      "sohub_": 6,
-      "khojaly_": -3,
-      "shabran_in_": 12,
-      "shabran_": -6,
-      "charag_": -6,
-      "ismayilli_": 21,
-      "aghjabadi_": 3,
-      "agstafa_": 12,
-      "aghstafa_": -6,
-      "agstafa_un_": -3,
-      "unbalanced_": -3,
-      "jalilabad_": 30,
-      "sign_at_": -3,
-      "lerik_": 21,
-      "masalli_": -3,
-      "unnamed_": 6,
-      "quba_gerbe_": 6,
-      "road_to_": 6,
-      "saatly_": 6,
-      "saatli_": -3,
-      "sabirabad_": -6,
-      "salyan_": 18,
-      "samukh_": 6,
-      "khankendi_": 6,
-      "broom_": -3,
-      "khachmaz_": 12,
-      "planned_": -3,
-      "khizi_": 6,
-      "yardimli_": 6,
-      "zagatala_": 12,
-      "zaqatala_": -9,
-      "zangilan_": 3,
-      "qazakh_": 6,
-      "text_": -9,
-      "qabala_": 12,
-      "landscape_of_": -3,
+      "aasiaat_": -3,
+      "aasiaat_2016_": -3,
+      "abidjan_": 3,
+      "abidjan_des_": -3,
+      "africa_": -3,
       "afurca_": -3,
       "afurja_": -6,
-      "astara_": 18,
-      "amaras_": -18,
-      "araz_": -3,
-      "aras_": -3,
-      "fuzuli_": 30,
-      "khojavand_": -3,
-      "kangarli_": 6,
-      "aghdara_": 12,
-      "tovuz_": 36,
-      "qubadli_": 12,
-      "shaki_": 12,
-      "jabrayil_": 12,
-      "lankaran_": 3,
-      "shamkir_": 6,
-      "ordubad_": 6,
-      "oghuz_": 6,
-      "basqal_": -21,
-      "nor_": -3,
       "aghdam_": 6,
-      "basarat_": 6,
-      "birinci_": -3,
-      "nakhchivan_city_": 6,
-      "shusha_": 6,
-      "dummy_": -15,
-      "zastava_": -3,
-      "grb_": 6,
-      "grb_grada_": 6,
-      "badminton_": -12,
-      "baseball_": -30,
-      "airplane_": -30,
-      "rowing_": -33,
+      "aghdara_": 12,
+      "aghjabadi_": 3,
+      "aghstafa_": -6,
+      "agstafa_": 12,
+      "agstafa_un_": -3,
       "aikido_": -40,
-      "bandeira_": -3,
-      "portal_": -3,
-      "greek_uc_": -3,
-      "info_": -18,
-      "brosen_": -18,
-      "logo_": -6,
-      "abidjan_des_": -3,
-      "pont_": 6,
-      "city_icon_": 27,
-      "coastal_": -3,
-      "carte_": 6,
-      "abidjan_": 3,
-      "pfeil_": -24,
-      "la_": -6,
-      "defaut_": 3,
-      "arrah_": -3,
-      "daoukro_": 6,
-      "chrisdesign_": 6,
-      "escudo_de_": 18,
-      "bandera_de_": -6,
-      "comuna_de_": -6,
-      "plaza_de_": -3,
-      "national_": 3,
-      "illiteracy_in_": -3,
-      "venezuela_": -6,
-      "ioc_": -3,
-      "sancti_": -3,
-      "ferdet_": -3,
-      "blason_ville_": -3,
-      "blason_": -6,
-      "aasiaat_": -6,
-      "buiobuione_": -3,
-      "qaqortoq_in_": -3,
-      "logo_of_": 6,
-      "conakry_in_": -3,
-      "universidad_": -3,
-      "escudo_": 3,
-      "guatemala_": -3,
-      "dcg_": -3,
-      "logotipo_": 6,
-      "john_": -3,
-      "referee_": -36,
-      "archery_": -40,
-      "athletics_": -40,
-      "lie_": 6,
-      "wiktfavicon_": -6,
-      "wappen_": 12,
-      "gamprin_": -3,
-      "mauren_": -3,
-      "naujoji_": -3,
+      "airplane_": -30,
+      "almalıq_": 3,
+      "alor_setar_": -3,
+      "alpan,_quba_": -6,
       "alytus_": -3,
-      "sventoji_river_": -3,
-      "lithuanian_": -3,
-      "raseiniai_": -3,
-      "lit_": -3,
-      "herb_": 6,
-      "baltoji_voke_": -3,
-      "birstonas_": 6,
-      "birstonas_by_": -3,
-      "berber_": 6,
-      "instagram_logo_": -3,
-      "unesco_": -9,
-      "commune_de_": -3,
-      "confusion_": -3,
-      "el_": -3,
-      "city_": -6,
-      "taroudannt_": -3,
-      "middleeast_": -3,
+      "alıc_kənd_": 6,
+      "amaras_": -15,
+      "amaras_st._": -3,
+      "ancud-fuerte_san_": -3,
       "antsirabe_": -3,
-      "blason_de_": -3,
-      "antsiranana_": -3,
-      "alor_": 6,
-      "yaren_in_": 6,
-      "yaren_": -3,
-      "lakshmi_": 6,
-      "orro_middle_": -3,
+      "antsiranana_diego_": -3,
+      "anykščiai_": -3,
+      "anykščiai_coa_": -3,
+      "aras_river_": -3,
+      "araz_": -3,
+      "archery_": -40,
       "arms_of_": -3,
-      "leiria_": -3,
+      "arrah-_": -3,
+      "arrah_": -3,
+      "arıqıran_": -3,
+      "arıqırandan_gözəl_": 6,
+      "astara_": 18,
+      "athletics_": -40,
+      "ağcabədi_asan_": -3,
+      "ağcabədi_oi̇k_": -3,
+      "ağstafa_": -3,
+      "aşağı_": 12,
+      "aşağı_güzlək_": 6,
+      "aşağı_şurtan_": 6,
+      "badminton_": -12,
+      "bakı_": -3,
+      "bakı_ağ_": 6,
+      "baltoji_voke_": -3,
+      "bandeira_": -3,
+      "bandera_de_": -6,
+      "bankə_": -3,
+      "basarat_kəndi_": 6,
+      "baseball_": -30,
+      "bashkia_": -12,
+      "basqal_": -21,
+      "berber_": 6,
+      "bilgəh_": -3,
+      "birinci_nügədi_": -3,
+      "birstonas_": -3,
+      "birstonas_by_": -3,
+      "blason_": -6,
+      "blason_de_": -3,
+      "blason_ville_": -3,
+      "blue_": -30,
+      "blue_0080ff_": -6,
+      "brasão_": -3,
+      "brooklyn_museum_": 6,
+      "broom_": -3,
+      "brosen_": -18,
+      "brown's_town_": 6,
+      "budug_": -3,
+      "buduq_": 0,
+      "buiobuione_": -3,
+      "camera-photo_": -3,
+      "carte_": 6,
+      "cemetery_in_": -3,
+      "ceyranchol,_": 6,
+      "charag_": -6,
+      "chrisdesign_": 6,
+      "city_": -6,
+      "city_icon_": 27,
+      "close-up_view_": -6,
+      "coastal_(8676)_": -3,
+      "coat_of_": -40,
+      "commune_de_": -3,
+      "comuna_de_": -6,
+      "comərd_": 3,
+      "conakry_in_": -3,
+      "confusion_": -3,
       "crest_of_": -3,
-      "high_": -3,
-      "rw_": -6,
+      "câmara_": -6,
+      "côte_": -3,
+      "danaçı,_": 6,
+      "danaçı_": -3,
+      "daoukro_": 6,
+      "daşaltı_": -12,
+      "dcg_": -3,
+      "defaut_": 3,
+      "destroyed_houses_": -3,
+      "distribución_de_": -3,
+      "dummy_": -15,
+      "el_": -3,
+      "emblem_of_": -39,
+      "escudo_": -3,
+      "escudo_de_": -12,
+      "fayl:baku_city_": 6,
+      "fayl:baku_gub_": -3,
+      "fayl:broom_": -3,
+      "fayl:globe_": 6,
+      "fayl:goychay_": 6,
+      "fayl:lerik_": 6,
+      "fayl:qazakh_": 6,
+      "fayl:quba_": 12,
+      "fayl:ruin_of_": -3,
+      "fayl:shabran_": 6,
+      "fayl:sharur_": 6,
+      "fayl:tovuz_": 6,
+      "fayl:yevlakh_": 6,
+      "ferdet_31_": -3,
+      "fuzuli_": 30,
+      "gadabay_": -3,
+      "gamprin_": -3,
+      "ganja_": -3,
+      "ganja_city_": 3,
+      "gechresh_": -6,
+      "goranboy_": 3,
+      "grb_": -3,
+      "grb_grada_": -3,
+      "greek_uc_": -3,
+      "guatemala_": -3,
+      "gəncənin_": -3,
+      "h.z.tağıyev_adına_": -3,
+      "harta_": -15,
+      "herb_białej_": -3,
+      "high_angle_": -3,
+      "illiteracy_in_": -3,
+      "info_": -18,
+      "instagram_logo_": -3,
+      "ioc_": -3,
+      "ismayilli_": 21,
+      "i̇smayıllı_şəhəri_": -3,
+      "jabrayil_": 12,
+      "jalilabad_": 30,
+      "john_": -3,
+      "kalbajar_": 30,
+      "kalbajar_city,_": -12,
+      "kangarli_": 6,
+      "khachmaz_": 12,
+      "khamseh_nizami_": -6,
+      "khankendi_city_": 6,
+      "khizi_": 6,
+      "khojaly_": -3,
+      "khojavand_": -3,
+      "king_qizil_": -3,
+      "kurekchay_river_": -3,
+      "kürdəmir_rayonu_": 3,
+      "la_": -3,
+      "la_mairie_": -3,
+      "lachin_": 21,
+      "lake_kivu_": -3,
+      "lakshmi_mandir_": 6,
+      "landscape_of_": -3,
+      "lankaran_": 3,
+      "leiria_": -3,
+      "lerik_": 24,
+      "lerik_heydər_": -3,
+      "lie_": -3,
+      "lit_vl_": -3,
+      "lithuanian_": -3,
+      "logo_": -6,
+      "logo_of_": -3,
+      "logotipo_": -3,
+      "masalli_": -3,
+      "masally_": -3,
+      "masallı_": 6,
+      "mauren_": -3,
+      "middleeast_": -3,
+      "morocco,_region_": -3,
+      "mëspnjëtorja_": -3,
+      "nakhchivan_city_": 6,
+      "national_guard_": -3,
+      "national_rail_": 6,
+      "naujoji_akmenė_": -3,
+      "nembo_dar_": -3,
+      "nizaminin_": 6,
+      "nor_": -3,
+      "novoivanovka_in_": 3,
+      "oghuz_": 6,
+      "old_image_": -3,
+      "ordubad_": 6,
+      "orro_middle_": -3,
+      "pfeil_": -24,
+      "planned_": -3,
+      "plaza_de_": -3,
+      "pont_": 6,
+      "portal_": -3,
+      "préfecture_": 6,
+      "préfecture_de_": -3,
+      "qabala_": 12,
+      "qaqortoq_in_": -3,
+      "qarakeçdi_": 6,
+      "qarku_": -21,
+      "qazakh_": 6,
+      "qorçu_": 6,
+      "qoçəhmədli_və_": -3,
+      "quba_": 30,
+      "quba_gerbe_": 6,
+      "qubadli_": 12,
+      "raseiniai_": -3,
+      "referee_": -36,
+      "road_to_": 6,
+      "rond-point_de_": 6,
+      "rowing_": -33,
+      "ruined_": -3,
+      "ruined_houses_": -3,
+      "ruins_in_": -3,
+      "ruins_of_": -3,
+      "rw_": -3,
+      "rw_kigali_": -3,
       "rwanda_": 12,
-      "lake_": -3,
-      "africa_": -3,
-      "banska_": -9,
-      "bratislavsky_": -3,
-      "devinska_": -3,
-      "mesto_": -3,
-      "trencin_hdr_": -3,
-      "kosicky_": -3,
-      "nitriansky_": -3,
-      "nembo_": -3
+      "saatli_": -3,
+      "saatly_": 6,
+      "sabirabad_": -6,
+      "sadıx_": 6,
+      "salyan_": 18,
+      "samukh_": 6,
+      "sancti_": -3,
+      "secondary_school_": -6,
+      "shabran_": -6,
+      "shabran_in_": 12,
+      "shaki_": 12,
+      "shamkir_": 6,
+      "shusha_": 6,
+      "sign_at_": -3,
+      "skeda:stema_": -3,
+      "sohub_": 6,
+      "stamps_of_": -6,
+      "stema_": -18,
+      "sventoji_river_": -3,
+      "sərdarkənd,_": 6,
+      "taroudannt_": -3,
+      "text_": -9,
+      "the_": -3,
+      "the_ali_": -3,
+      "the_juma_": 6,
+      "tovuz_": 36,
+      "unbalanced_": -3,
+      "unesco_": -9,
+      "universidad_": -3,
+      "unnamed_road,_": 6,
+      "uzunboyad_in_": 6,
+      "varazabun,_": -3,
+      "venezuela_": -6,
+      "view_of_": 6,
+      "wappen_": -6,
+      "wiki_letter_": -9,
+      "wikipedia_": -40,
+      "wikiversity_logo_": -27,
+      "wiktfavicon_": -6,
+      "world_": -12,
+      "wôrô_wôrô_": -3,
+      "xhamia_": -3,
+      "yanşaq_": -6,
+      "yardimli_": 6,
+      "yaren_": -3,
+      "yaren_in_": 6,
+      "zagatala_": 12,
+      "zangilan_": 3,
+      "zaqatala_": -6,
+      "zaqatala_mekteb_": -3,
+      "zastava_": -3,
+      "zəngilan,_": 6,
+      "zəngilan_cümə_": -3,
+      "zəngilandsc_": -9,
+      "ərdəşəvi_": 6,
+      "ərəkit_": 6,
+      "əylis_": -3,
+      "أطلال_حصن_": -3,
+      "الدار_": -6,
+      "الزريقة،_غفساي_": 6,
+      "السوق_": -3,
+      "باب_المربع_": -3,
+      "باب_المقام_": -3,
+      "باب_بني_": -3,
+      "باب_غديوية_": -3,
+      "بحيرة_عين_": -3,
+      "تازة_": 6,
+      "جامع_": -3,
+      "حديقة_ذوقان_": -3,
+      "حي_درب_": -3,
+      "خريطة_": 6,
+      "ساحة_ثانوية_": -3,
+      "ساحة_فرنسا_": -3,
+      "شاطئ_": -3,
+      "شعار_بلدية_": -3,
+      "شعار_جماعة_": -3,
+      "شفشاون_سحر_": -3,
+      "صفرو_في_": 6,
+      "غروب_الشمس_": -6,
+      "قائد_الدار_": -3,
+      "متحف_تطوان_": -3,
+      "مدينة_": 3,
+      "مسجد_سليمان_": -3,
+      "مشهد_من_": 6,
+      "ملف:coat_of_": 3,
+      "ملف:symbol_star_": 3,
+      "ملف:world_": -3,
+      "مملكة_فاس_": -3,
+      "منزل_": 3
     },
     "exts": {
-      "svg": -40,
+      "gif": -40,
+      "jpeg": -12,
       "jpg": -40,
       "png": -40,
-      "jpeg": -12
+      "svg": -40
+    },
+    "shapes": {
+      "shield": -40,
+      "square": -40,
+      "tall": -30,
+      "wide": -40
     }
   },
   "byIso": {
     "ad": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ae": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "af": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ag": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "al": {
-      "sources": {
-        "enwiki": -40,
-        "sqwiki": -30
-      },
       "prefixes": {
+        "bashkia_": -24,
+        "harta_": -30,
+        "mëspnjëtorja_": -6,
+        "qarku_": -40,
+        "skeda:stema_": -6,
+        "stema_": -36,
+        "wiki_letter_": -6,
         "wikiversity_logo_": -40,
         "world_": -6,
-        "bashkia_": -24,
-        "stema_": 60,
-        "qarku_": -40,
-        "harta_": -30,
-        "xhamia_": -6,
-        "wiki_letter_": -6
+        "xhamia_": -6
       },
       "exts": {
-        "svg": -40,
         "jpg": -18,
-        "png": -24
-      }
+        "png": -24,
+        "svg": -40
+      },
+      "shapes": {}
     },
     "am": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ao": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ar": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "at": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "au": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "aw": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "az": {
-      "sources": {
-        "azwiki": -40,
-        "enwiki": 60
-      },
       "prefixes": {
-        "uzunboyad_in_": 12,
-        "wikipedia_": -40,
-        "brooklyn_": 12,
-        "stamps_of_": -12,
-        "kalbajar_": 36,
-        "old_image_": -6,
-        "the_": 6,
-        "secondary_school_": -12,
-        "masally_": -6,
-        "buduq_": 0,
-        "quba_": 60,
-        "budug_": -6,
-        "ganja_": 0,
-        "coat_of_": -6,
-        "emblem_of_": -40,
-        "goranboy_": 6,
-        "kurekchay_river_": -6,
-        "blue_": -18,
-        "view_of_": 12,
-        "ruined_": -6,
-        "ruins_in_": -6,
-        "destroyed_houses_": -6,
-        "ruins_of_": -6,
-        "cemetery_in_": -6,
-        "nizaminin_": 12,
-        "king_": -6,
-        "khamseh_": -12,
-        "novoivanovka_in_": 6,
-        "gadabay_": -6,
-        "ruined_houses_": -6,
-        "lachin_": 42,
-        "gechresh_": -12,
-        "sohub_": 12,
-        "khojaly_": -6,
-        "shabran_in_": 24,
-        "shabran_": -12,
-        "charag_": -12,
-        "ismayilli_": 42,
-        "aghjabadi_": 6,
-        "agstafa_": 24,
-        "aghstafa_": -12,
-        "agstafa_un_": -6,
-        "unbalanced_": -6,
-        "jalilabad_": 60,
-        "sign_at_": -6,
-        "lerik_": 42,
-        "masalli_": -6,
-        "unnamed_": 12,
-        "quba_gerbe_": 12,
-        "road_to_": 12,
-        "saatly_": 12,
-        "saatli_": -6,
-        "sabirabad_": -12,
-        "salyan_": 36,
-        "samukh_": 12,
-        "khankendi_": 12,
-        "wiki_letter_": -6,
-        "broom_": -6,
-        "khachmaz_": 24,
-        "planned_": -6,
-        "khizi_": 12,
-        "yardimli_": 12,
-        "zagatala_": 24,
-        "zaqatala_": -18,
-        "zangilan_": 6,
-        "qazakh_": 12,
-        "text_": -12,
-        "qabala_": 24,
-        "landscape_of_": -6,
         "afurca_": -6,
         "afurja_": -12,
-        "astara_": 36,
-        "amaras_": -36,
-        "araz_": -6,
-        "aras_": -6,
-        "fuzuli_": 60,
-        "khojavand_": -6,
-        "kangarli_": 12,
-        "aghdara_": 24,
-        "tovuz_": 60,
-        "qubadli_": 24,
-        "shaki_": 24,
-        "jabrayil_": 24,
-        "lankaran_": 6,
-        "shamkir_": 12,
-        "ordubad_": 12,
-        "oghuz_": 12,
-        "basqal_": -40,
-        "nor_": -6,
         "aghdam_": 12,
-        "basarat_": 12,
-        "birinci_": -6,
+        "aghdara_": 24,
+        "aghjabadi_": 6,
+        "aghstafa_": -12,
+        "agstafa_": 24,
+        "agstafa_un_": -6,
+        "almalıq_": 6,
+        "alpan,_quba_": -12,
+        "alıc_kənd_": 12,
+        "amaras_": -30,
+        "amaras_st._": -6,
+        "aras_river_": -6,
+        "araz_": -6,
+        "arıqıran_": -6,
+        "arıqırandan_gözəl_": 12,
+        "astara_": 36,
+        "ağcabədi_asan_": -6,
+        "ağcabədi_oi̇k_": -6,
+        "ağstafa_": -6,
+        "aşağı_": 24,
+        "aşağı_güzlək_": 12,
+        "aşağı_şurtan_": 12,
+        "bakı_": -6,
+        "bakı_ağ_": 12,
+        "bankə_": -6,
+        "basarat_kəndi_": 12,
+        "basqal_": -40,
+        "bilgəh_": -6,
+        "birinci_nügədi_": -6,
+        "blue_": -6,
+        "blue_0080ff_": -12,
+        "brooklyn_museum_": 12,
+        "broom_": -6,
+        "budug_": -6,
+        "buduq_": 0,
+        "cemetery_in_": -6,
+        "ceyranchol,_": 12,
+        "charag_": -12,
+        "close-up_view_": -12,
+        "coat_of_": -6,
+        "comərd_": 6,
+        "danaçı,_": 12,
+        "danaçı_": -6,
+        "daşaltı_": -24,
+        "destroyed_houses_": -6,
+        "emblem_of_": -40,
+        "fayl:baku_city_": 12,
+        "fayl:baku_gub_": -6,
+        "fayl:broom_": -6,
+        "fayl:globe_": 12,
+        "fayl:goychay_": 12,
+        "fayl:lerik_": 12,
+        "fayl:qazakh_": 12,
+        "fayl:quba_": 24,
+        "fayl:ruin_of_": -6,
+        "fayl:shabran_": 12,
+        "fayl:sharur_": 12,
+        "fayl:tovuz_": 12,
+        "fayl:yevlakh_": 12,
+        "fuzuli_": 60,
+        "gadabay_": -6,
+        "ganja_": -6,
+        "ganja_city_": 6,
+        "gechresh_": -12,
+        "goranboy_": 6,
+        "gəncənin_": -6,
+        "h.z.tağıyev_adına_": -6,
+        "ismayilli_": 42,
+        "i̇smayıllı_şəhəri_": -6,
+        "jabrayil_": 24,
+        "jalilabad_": 60,
+        "kalbajar_": 60,
+        "kalbajar_city,_": -24,
+        "kangarli_": 12,
+        "khachmaz_": 24,
+        "khamseh_nizami_": -12,
+        "khankendi_city_": 12,
+        "khizi_": 12,
+        "khojaly_": -6,
+        "khojavand_": -6,
+        "king_qizil_": -6,
+        "kurekchay_river_": -6,
+        "kürdəmir_rayonu_": 6,
+        "lachin_": 42,
+        "landscape_of_": -6,
+        "lankaran_": 6,
+        "lerik_": 48,
+        "lerik_heydər_": -6,
+        "masalli_": -6,
+        "masally_": -6,
+        "masallı_": 12,
         "nakhchivan_city_": 12,
-        "shusha_": 12
+        "nizaminin_": 12,
+        "nor_": -6,
+        "novoivanovka_in_": 6,
+        "oghuz_": 12,
+        "old_image_": -6,
+        "ordubad_": 12,
+        "planned_": -6,
+        "qabala_": 24,
+        "qarakeçdi_": 12,
+        "qazakh_": 12,
+        "qorçu_": 12,
+        "qoçəhmədli_və_": -6,
+        "quba_": 60,
+        "quba_gerbe_": 12,
+        "qubadli_": 24,
+        "road_to_": 12,
+        "ruined_": -6,
+        "ruined_houses_": -6,
+        "ruins_in_": -6,
+        "ruins_of_": -6,
+        "saatli_": -6,
+        "saatly_": 12,
+        "sabirabad_": -12,
+        "sadıx_": 12,
+        "salyan_": 36,
+        "samukh_": 12,
+        "secondary_school_": -12,
+        "shabran_": -12,
+        "shabran_in_": 24,
+        "shaki_": 24,
+        "shamkir_": 12,
+        "shusha_": 12,
+        "sign_at_": -6,
+        "sohub_": 12,
+        "stamps_of_": -12,
+        "sərdarkənd,_": 12,
+        "text_": -12,
+        "the_ali_": -6,
+        "the_juma_": 12,
+        "tovuz_": 60,
+        "unbalanced_": -6,
+        "unnamed_road,_": 12,
+        "uzunboyad_in_": 12,
+        "varazabun,_": -6,
+        "view_of_": 12,
+        "wiki_letter_": -6,
+        "wikipedia_": -40,
+        "yanşaq_": -12,
+        "yardimli_": 12,
+        "zagatala_": 24,
+        "zangilan_": 6,
+        "zaqatala_": -12,
+        "zaqatala_mekteb_": -6,
+        "zəngilan,_": 12,
+        "zəngilan_cümə_": -6,
+        "zəngilandsc_": -18,
+        "ərdəşəvi_": 12,
+        "ərəkit_": 12,
+        "əylis_": -6
       },
       "exts": {
-        "png": -40,
+        "jpeg": -6,
         "jpg": -40,
-        "svg": -40,
-        "jpeg": -6
-      }
+        "png": -40,
+        "svg": -40
+      },
+      "shapes": {}
     },
     "ba": {
-      "sources": {
-        "enwiki": -40,
-        "hrwiki": 48
-      },
       "prefixes": {
         "coat_of_": -40,
         "dummy_": -30,
-        "zastava_": -6,
-        "grb_": 12,
-        "grb_grada_": 12
+        "grb_": -6,
+        "grb_grada_": -6,
+        "zastava_": -6
       },
       "exts": {
-        "svg": -40,
-        "png": 12
-      }
+        "png": -6,
+        "svg": -40
+      },
+      "shapes": {}
     },
     "bb": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "bd": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "be": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "bf": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "bg": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "bh": {
-      "sources": {
-        "arwiki": -6
-      },
       "prefixes": {
+        "aikido_": -12,
+        "airplane_": 12,
         "badminton_": -18,
         "baseball_": -30,
-        "airplane_": 12,
-        "rowing_": 6,
-        "aikido_": -12
+        "rowing_": 6
       },
       "exts": {
         "svg": -6
-      }
+      },
+      "shapes": {}
     },
     "bi": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "bj": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "bn": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "bo": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "br": {
-      "sources": {
-        "enwiki": -12,
-        "ptwiki": -6
-      },
       "prefixes": {
-        "bandeira_": -6
+        "bandeira_": -6,
+        "brasão_": -6
       },
       "exts": {
         "jpg": -12,
         "svg": -6
-      }
+      },
+      "shapes": {}
     },
     "bs": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "bt": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "bw": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "by": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "bz": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ca": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "cd": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "cf": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "cg": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ch": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ci": {
-      "sources": {
-        "frwiki": -40,
-        "enwiki": 18
-      },
       "prefixes": {
-        "portal_": -6,
+        "abidjan_": 6,
+        "abidjan_des_": -6,
+        "arrah-_": -6,
+        "arrah_": -6,
+        "blue_": -40,
+        "brosen_": -36,
+        "carte_": 12,
+        "chrisdesign_": 12,
+        "city_icon_": 54,
+        "coastal_(8676)_": -6,
+        "côte_": -6,
+        "daoukro_": 12,
+        "defaut_": 6,
         "greek_uc_": -6,
         "info_": -36,
-        "brosen_": -36,
+        "la_": -6,
+        "la_mairie_": -6,
         "logo_": -12,
-        "blue_": -40,
-        "abidjan_des_": -6,
-        "pont_": 12,
-        "city_icon_": 54,
-        "coastal_": -6,
-        "carte_": 12,
-        "abidjan_": 6,
         "pfeil_": -12,
-        "la_": -12,
-        "defaut_": 6,
-        "arrah_": -6,
-        "daoukro_": 12,
-        "chrisdesign_": 12
+        "pont_": 12,
+        "portal_": -6,
+        "préfecture_": 12,
+        "préfecture_de_": -6,
+        "rond-point_de_": 12,
+        "wôrô_wôrô_": -6
       },
       "exts": {
-        "svg": -40,
+        "jpeg": -12,
         "jpg": 18,
         "png": 6,
-        "jpeg": -12
-      }
+        "svg": -40
+      },
+      "shapes": {}
     },
     "ck": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "cl": {
-      "sources": {
-        "enwiki": -12,
-        "eswiki": -6
-      },
       "prefixes": {
-        "escudo_de_": 24,
+        "ancud-fuerte_san_": -6,
         "bandera_de_": -6,
+        "blue_": -6,
         "comuna_de_": -12,
-        "wikiversity_logo_": -6,
+        "escudo_de_": -12,
         "plaza_de_": -6,
-        "blue_": -6
+        "wikiversity_logo_": -6
       },
       "exts": {
-        "svg": -6,
         "jpg": -12,
-        "png": -6
-      }
+        "png": -6,
+        "svg": -40
+      },
+      "shapes": {}
     },
     "cm": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "cn": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "co": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "cr": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "cu": {
-      "sources": {
-        "enwiki": -12,
-        "eswiki": -24
-      },
       "prefixes": {
-        "coat_of_": 30,
-        "pfeil_": 0,
-        "national_": -6,
+        "coat_of_": 12,
+        "distribución_de_": -6,
         "illiteracy_in_": -6,
+        "ioc_": -6,
+        "national_guard_": -6,
+        "pfeil_": 0,
+        "sancti_": -6,
+        "text_": -6,
         "venezuela_": -12,
         "wikiversity_logo_": -6,
-        "world_": -6,
-        "ioc_": -6,
-        "text_": -6,
-        "sancti_": -6
+        "world_": -6
       },
       "exts": {
-        "svg": 0,
+        "jpg": -6,
         "png": -24,
-        "jpg": -6
-      }
+        "svg": -18
+      },
+      "shapes": {}
     },
     "cv": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "cw": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "cy": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "cz": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "de": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "dj": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "dk": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "dm": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "do": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "dz": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ec": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ee": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {
+        "jpg": -40,
+        "svg": -40
+      },
+      "shapes": {}
     },
     "eg": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "er": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "es": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "et": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "fi": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "fj": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "fm": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "fo": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "fr": {
-      "sources": {
-        "frwiki": -24
-      },
       "prefixes": {
-        "ferdet_": -6,
+        "blason_": -12,
         "blason_ville_": -6,
-        "blason_": -12
+        "ferdet_31_": -6
       },
       "exts": {
         "jpg": -6,
         "svg": -18
-      }
+      },
+      "shapes": {}
     },
     "ga": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "gb": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "gd": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ge": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "gh": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "gi": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "gl": {
-      "sources": {
-        "enwiki": -40
-      },
       "prefixes": {
-        "coat_of_": 60,
-        "aasiaat_": -12,
+        "aasiaat_": -6,
+        "aasiaat_2016_": -6,
         "blue_": -6,
         "buiobuione_": -6,
+        "coat_of_": -30,
         "qaqortoq_in_": -6
       },
       "exts": {
-        "svg": 30,
-        "png": -24,
+        "jpeg": -6,
         "jpg": -40,
-        "jpeg": -6
-      }
+        "png": -24,
+        "svg": -40
+      },
+      "shapes": {}
     },
     "gm": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "gn": {
-      "sources": {
-        "frwiki": 12,
-        "enwiki": 6
-      },
       "prefixes": {
-        "logo_of_": 12,
-        "conakry_in_": -6
+        "conakry_in_": -6,
+        "logo_of_": -6
       },
       "exts": {
-        "png": 12,
+        "png": -6,
         "svg": -6
-      }
+      },
+      "shapes": {}
     },
     "gq": {
-      "sources": {
-        "enwiki": -18
-      },
       "prefixes": {
+        "camera-photo_": -6,
         "coat_of_": -6,
         "universidad_": -6
       },
       "exts": {
-        "svg": -12,
-        "png": -6
-      }
+        "png": -6,
+        "svg": -12
+      },
+      "shapes": {}
     },
     "gr": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "gt": {
-      "sources": {
-        "eswiki": -18,
-        "enwiki": -24
-      },
       "prefixes": {
         "bandera_de_": -6,
-        "coat_of_": -12,
-        "pfeil_": -36,
-        "escudo_": 12,
-        "guatemala_": -6,
+        "coat_of_": -30,
         "dcg_": -6,
-        "logotipo_": 12
+        "escudo_de_": -6,
+        "guatemala_": -6,
+        "logotipo_": -6,
+        "pfeil_": -36
       },
       "exts": {
-        "svg": -40,
-        "png": -6,
-        "jpg": 6
-      }
+        "jpg": -12,
+        "png": -24,
+        "svg": -40
+      },
+      "shapes": {}
     },
     "gw": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "gy": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "hn": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "hr": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ht": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "hu": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "id": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ie": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "il": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "in": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "iq": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ir": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "is": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "it": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "jm": {
-      "sources": {
-        "enwiki": 12
-      },
       "prefixes": {
-        "national_": 12,
-        "john_": -6
+        "brown's_town_": 12,
+        "john_": -6,
+        "national_rail_": 12
       },
       "exts": {
         "jpg": 6,
         "png": -6,
         "svg": 12
-      }
+      },
+      "shapes": {}
     },
     "jo": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "jp": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ke": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "kg": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "kh": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ki": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "km": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "kn": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "kp": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "kr": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "kw": {
-      "sources": {
-        "arwiki": -40
-      },
       "prefixes": {
         "aikido_": -6,
-        "referee_": -6,
+        "airplane_": -6,
         "archery_": -6,
         "athletics_": -6,
-        "airplane_": -6,
-        "rowing_": -6,
         "badminton_": -6,
-        "baseball_": -6
+        "baseball_": -6,
+        "referee_": -6,
+        "rowing_": -6
       },
       "exts": {
         "svg": -40
-      }
+      },
+      "shapes": {}
     },
     "kz": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "la": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "lb": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "lc": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "li": {
-      "sources": {
-        "enwiki": 24,
-        "dewiki": 12
-      },
       "prefixes": {
-        "lie_": 12,
-        "wiktfavicon_": -12,
-        "wappen_": 24,
         "gamprin_": -6,
-        "mauren_": -6
+        "lie_": -6,
+        "mauren_": -6,
+        "wappen_": -12,
+        "wiktfavicon_": -12
       },
       "exts": {
-        "svg": 12
-      }
+        "svg": -40
+      },
+      "shapes": {}
     },
     "lk": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "lr": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ls": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "lt": {
-      "sources": {
-        "enwiki": 30,
-        "ltwiki": -6
-      },
       "prefixes": {
-        "coat_of_": 30,
-        "naujoji_": -6,
         "alytus_": -6,
-        "sventoji_river_": -6,
-        "lithuanian_": -6,
-        "raseiniai_": -6,
-        "the_": -6,
-        "lit_": -6,
-        "herb_": 12,
+        "anykščiai_": -6,
+        "anykščiai_coa_": -6,
         "baltoji_voke_": -6,
-        "birstonas_": 12,
-        "birstonas_by_": -6
+        "birstonas_": -6,
+        "birstonas_by_": -6,
+        "coat_of_": -24,
+        "herb_białej_": -6,
+        "lit_vl_": -6,
+        "lithuanian_": -6,
+        "naujoji_akmenė_": -6,
+        "raseiniai_": -6,
+        "sventoji_river_": -6,
+        "the_": -6
       },
       "exts": {
-        "svg": 42,
+        "jpg": -36,
         "png": -12,
-        "jpg": -36
-      }
+        "svg": -40
+      },
+      "shapes": {}
     },
     "lu": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "lv": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {
+        "jpg": -18
+      },
+      "shapes": {}
     },
     "ly": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ma": {
-      "sources": {
-        "arwiki": -40,
-        "enwiki": -6
-      },
       "prefixes": {
-        "coat_of_": -24,
-        "rowing_": -40,
         "aikido_": -40,
-        "referee_": -40,
-        "baseball_": -24,
-        "berber_": 12,
+        "airplane_": -40,
         "archery_": -40,
         "athletics_": -40,
-        "airplane_": -40,
         "badminton_": 0,
-        "instagram_logo_": -6,
-        "unesco_": -18,
-        "world_": -12,
-        "escudo_": -6,
+        "baseball_": -24,
+        "berber_": 12,
+        "city_": -12,
+        "coat_of_": -24,
         "commune_de_": -6,
         "confusion_": -6,
         "el_": -6,
-        "city_": -12,
+        "escudo_": -6,
+        "instagram_logo_": -6,
+        "middleeast_": -6,
+        "morocco,_region_": -6,
+        "referee_": -40,
+        "rowing_": -40,
         "taroudannt_": -6,
-        "middleeast_": -6
+        "unesco_": -18,
+        "world_": -12,
+        "أطلال_حصن_": -6,
+        "الدار_": -12,
+        "الزريقة،_غفساي_": 12,
+        "السوق_": -6,
+        "باب_المربع_": -6,
+        "باب_المقام_": -6,
+        "باب_بني_": -6,
+        "باب_غديوية_": -6,
+        "بحيرة_عين_": -6,
+        "تازة_": 12,
+        "جامع_": -6,
+        "حديقة_ذوقان_": -6,
+        "حي_درب_": -6,
+        "خريطة_": 12,
+        "ساحة_ثانوية_": -6,
+        "ساحة_فرنسا_": -6,
+        "شاطئ_": -6,
+        "شعار_بلدية_": -6,
+        "شعار_جماعة_": -6,
+        "شفشاون_سحر_": -6,
+        "صفرو_في_": 12,
+        "غروب_الشمس_": -12,
+        "قائد_الدار_": -6,
+        "متحف_تطوان_": -6,
+        "مدينة_": 6,
+        "مسجد_سليمان_": -6,
+        "مشهد_من_": 12,
+        "ملف:coat_of_": 6,
+        "ملف:symbol_star_": 6,
+        "ملف:world_": -6,
+        "مملكة_فاس_": -6,
+        "منزل_": 6
       },
       "exts": {
-        "svg": -40,
         "jpg": -40,
-        "png": 0
-      }
+        "png": 0,
+        "svg": -40
+      },
+      "shapes": {}
     },
     "mc": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "md": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "me": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "mg": {
-      "sources": {
-        "enwiki": 0,
-        "frwiki": -12
-      },
       "prefixes": {
         "antsirabe_": -6,
-        "blason_de_": -6,
-        "antsiranana_": -6
+        "antsiranana_diego_": -6,
+        "blason_de_": -6
       },
       "exts": {
-        "png": -6,
-        "jpg": -6
-      }
+        "jpg": -6,
+        "png": -6
+      },
+      "shapes": {}
     },
     "mh": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "mk": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ml": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "mm": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "mn": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "mr": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "mt": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "mu": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "mv": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "mw": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "mx": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "my": {
-      "sources": {
-        "mswiki": 6,
-        "enwiki": 12
-      },
       "prefixes": {
-        "alor_": 12,
+        "alor_setar_": -6,
         "coat_of_": -6
       },
       "exts": {
-        "svg": 6
-      }
+        "svg": -12
+      },
+      "shapes": {}
     },
     "mz": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "na": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ne": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ng": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ni": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "nl": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "no": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "np": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "nr": {
-      "sources": {
-        "enwiki": 6
-      },
       "prefixes": {
-        "yaren_in_": 12,
-        "yaren_": -6,
+        "lakshmi_mandir_": 12,
+        "orro_middle_": -6,
         "wiki_letter_": -6,
-        "lakshmi_": 12,
-        "orro_middle_": -6
+        "yaren_": -6,
+        "yaren_in_": 12
       },
       "exts": {
-        "svg": 6,
-        "jpg": 0
-      }
+        "jpg": 0,
+        "svg": 6
+      },
+      "shapes": {}
     },
     "nu": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "nz": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "om": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "pa": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "pe": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "pg": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ph": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "pk": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "pl": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ps": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "pt": {
-      "sources": {
-        "ptwiki": 0,
-        "enwiki": -6
-      },
       "prefixes": {
-        "coat_of_": 6,
-        "escudo_de_": 12,
         "arms_of_": -6,
-        "leiria_": -6,
-        "crest_of_": -6
+        "coat_of_": -12,
+        "crest_of_": -6,
+        "câmara_": -12,
+        "escudo_de_": -6,
+        "leiria_": -6
       },
       "exts": {
-        "svg": -6,
-        "png": -6
-      }
+        "png": -6,
+        "svg": -40
+      },
+      "shapes": {}
     },
     "pw": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "py": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "qa": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ro": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "rs": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ru": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "rw": {
-      "sources": {
-        "enwiki": -30,
-        "swwiki": 6
-      },
       "prefixes": {
-        "high_": -6,
-        "rw_": -12,
-        "rwanda_": 24,
-        "lake_": -6,
-        "africa_": -6
+        "africa_": -6,
+        "high_angle_": -6,
+        "lake_kivu_": -6,
+        "rw_": -6,
+        "rw_kigali_": -6,
+        "rwanda_": 24
       },
       "exts": {
-        "png": 24,
         "jpg": -30,
+        "png": 24,
         "svg": -6
-      }
+      },
+      "shapes": {}
     },
     "sa": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sb": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sc": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sd": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "se": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sg": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "si": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sk": {
-      "sources": {
-        "enwiki": 0,
-        "skwiki": 24
-      },
-      "prefixes": {
-        "banska_": -18,
-        "coat_of_": 60,
-        "bratislavsky_": -6,
-        "devinska_": -6,
-        "mesto_": -6,
-        "trencin_hdr_": -6,
-        "kosicky_": -6,
-        "nitriansky_": -6
-      },
+      "prefixes": {},
       "exts": {
+        "gif": -40,
         "jpg": -40,
-        "svg": 42
+        "png": -40,
+        "svg": -40
+      },
+      "shapes": {
+        "shield": -40,
+        "square": -40,
+        "tall": -40,
+        "wide": -40
       }
     },
     "sl": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sm": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sn": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "so": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sr": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ss": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "st": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sv": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sx": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sy": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "sz": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "td": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "tg": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "th": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "tj": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "tl": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "tm": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "tn": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "to": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "tr": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "tt": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "tv": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "tw": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "tz": {
-      "sources": {
-        "enwiki": 12,
-        "swwiki": -6
-      },
       "prefixes": {
-        "emblem_of_": 12,
-        "nembo_": -6
+        "emblem_of_": -6,
+        "nembo_dar_": -6
       },
       "exts": {
-        "svg": 12,
-        "png": -6
-      }
+        "png": -6,
+        "svg": -6
+      },
+      "shapes": {}
     },
     "ua": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ug": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "us": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "uy": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "uz": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "va": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "vc": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ve": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "vn": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "vu": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ws": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "xk": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "ye": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "za": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "zm": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     },
     "zw": {
-      "sources": {},
       "prefixes": {},
-      "exts": {}
+      "exts": {},
+      "shapes": {}
     }
   }
 }

@@ -62,6 +62,25 @@ main : Program Flags Model Msg
 main =
     Platform.worker { init = init, update = update, subscriptions = \_ -> recvEvent Event }
 
+
+mergeAlts : List AltFile -> List AltFile
+mergeAlts list =
+    let
+        step alt ( byKey, noKey ) =
+            if String.isEmpty alt.visualKey then
+                if List.any (\a -> a.file == alt.file) noKey then ( byKey, noKey ) else ( byKey, noKey ++ [ alt ] )
+            else
+                case Dict.get alt.visualKey byKey of
+                    Nothing -> ( Dict.insert alt.visualKey alt byKey, noKey )
+                    Just prev ->
+                        if alt.score > prev.score then
+                            ( Dict.insert alt.visualKey alt byKey, noKey )
+                        else
+                            ( byKey, noKey )
+        ( keptMap, rest ) = List.foldl step ( Dict.empty, [] ) list
+    in
+    (Dict.values keptMap ++ rest) |> List.sortBy (\a -> -a.score)
+
 init : Flags -> ( Model, Cmd Msg )
 init flags =
     let
@@ -76,7 +95,7 @@ init flags =
             flags.existingCache
                 |> List.filter (\c -> c.kind == "coa")
                 |> List.foldl
-                    (\c acc -> Dict.update c.slug (\prev -> Just (Maybe.withDefault [] prev ++ [ { file = c.file, commons = c.file } ])) acc)
+                    (\c acc -> Dict.update c.slug (\prev -> Just (mergeAlts (Maybe.withDefault [] prev ++ [ { file = c.file, commons = c.file, score = c.score, visualKey = c.visualKey } ]))) acc)
                     Dict.empty
 
         queue = List.concatMap (\p -> [ ( p, Coat ), ( p, Flag ) ]) places
@@ -304,10 +323,11 @@ update (Event val) model =
                         p = D.decodeValue (D.field "path" D.string) val |> Result.withDefault ""
                         dim = D.decodeValue (D.field "dim" D.string) val |> Result.withDefault "0x0"
                         cHash = D.decodeValue (D.field "contentHash" D.string) val |> Result.withDefault ""
+                        vKey = D.decodeValue (D.field "visualKey" D.string) val |> Result.withDefault ""
                         fname = String.split "/" p |> List.reverse |> List.head |> Maybe.withDefault ""
                         nextAlts =
-                            if job.kind == Coat && sc > 0 && not (String.isEmpty fname) && not (List.any (\a -> a.file == fname) job.alts) then
-                                job.alts ++ [ { file = fname, commons = job.currentFile } ]
+                            if job.kind == Coat && sc > 0 && not (String.isEmpty fname) then
+                                mergeAlts (job.alts ++ [ { file = fname, commons = job.currentFile, score = sc, visualKey = vKey } ])
                             else
                                 job.alts
                         best =

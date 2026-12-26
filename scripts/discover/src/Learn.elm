@@ -7,6 +7,7 @@ import Json.Encode as E
 type alias Bucket =
     { prefixes : Dict String Int
     , exts : Dict String Int
+    , shapes : Dict String Int
     }
 
 
@@ -25,13 +26,13 @@ type alias SampleItem =
 type alias CountrySample =
     { iso2 : String
     , overrides : List { name : String, quality : String }
-    , places : List { name : String, quality : String, file : String, alternatives : List String }
+    , places : List { name : String, quality : String, file : String, shape : String, alternatives : List String }
     }
 
 
 emptyBucket : Bucket
 emptyBucket =
-    { prefixes = Dict.empty, exts = Dict.empty }
+    { prefixes = Dict.empty, exts = Dict.empty, shapes = Dict.empty }
 
 
 emptyWeights : Weights
@@ -86,10 +87,11 @@ bump key delta dict =
         Dict.update key (\v -> Just (Maybe.withDefault 0 v + delta)) dict
 
 
-bumpBucket : String -> Int -> Bucket -> Bucket
-bumpBucket fn delta b =
+bumpBucket : String -> String -> Int -> Bucket -> Bucket
+bumpBucket fn shape delta b =
     { prefixes = bump (getPrefix fn) delta b.prefixes
     , exts = bump (getExt fn) delta b.exts
+    , shapes = bump shape delta b.shapes
     }
 
 
@@ -101,6 +103,7 @@ clampBucket b =
     in
     { prefixes = Dict.map clampVal b.prefixes
     , exts = Dict.map clampVal b.exts
+    , shapes = Dict.map clampVal b.shapes
     }
 
 
@@ -127,7 +130,7 @@ train countries =
                             ovStatus == Just "good" || (List.length p.alternatives > 1 && p.quality == "good")
                     in
                     if isBadOv && not (String.isEmpty p.file) then
-                        ( bumpBucket p.file -2 gB, bumpBucket p.file -3 iB )
+                        ( bumpBucket p.file p.shape -2 gB, bumpBucket p.file p.shape -3 iB )
 
                     else if isGood && not (String.isEmpty p.file) then
                         let
@@ -148,7 +151,7 @@ train countries =
                                         else
                                             -1
                                 in
-                                ( bumpBucket it.file d gAcc, bumpBucket it.file (d * 2) iAcc )
+                                ( bumpBucket it.file p.shape d gAcc, bumpBucket it.file p.shape (d * 2) iAcc )
                         in
                         List.foldl applyItem ( gB, iB ) items
 
@@ -176,7 +179,11 @@ scoreCandidate weights iso2 filename =
             getPrefix filename
 
         scoreFrom b =
-            Dict.get ext b.exts |> Maybe.withDefault 0 |> (+) (Dict.get pref b.prefixes |> Maybe.withDefault 0)
+            let
+                shieldBonus =
+                    Dict.get "shield" b.shapes |> Maybe.withDefault 0 |> (\w -> w // 4)
+            in
+            (Dict.get ext b.exts |> Maybe.withDefault 0) + (Dict.get pref b.prefixes |> Maybe.withDefault 0) + shieldBonus
 
         isoScore =
             Dict.get iso2 weights.byIso |> Maybe.map scoreFrom |> Maybe.withDefault 0
@@ -191,6 +198,7 @@ encodeWeights w =
             E.object
                 [ ( "prefixes", E.dict identity E.int b.prefixes )
                 , ( "exts", E.dict identity E.int b.exts )
+                , ( "shapes", E.dict identity E.int b.shapes )
                 ]
     in
     E.encode 2
