@@ -79,8 +79,8 @@
   --stage-padding: 0px;
 
   /* New Border Scaling (expands past white card margin to touch edges & center) */
-  --left-border-scale: translateY(-2.5%) scale(1.07, 1.10);
-  --right-border-scale: translateY(-2.5%) scale(-1.07, 1.10);
+  --left-border-scale: translateY(-3.5%) scale(1.13, 1.16);
+  --right-border-scale: translateY(-3.5%) scale(-1.13, 1.16);
   --map-border-scale: scale(1.0, 1.1);
 
   /* Title & Arrows Position Overrides (New Frames Only — use pixels) */
