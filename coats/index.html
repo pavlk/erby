@@ -118,7 +118,7 @@
         if (!polySvg) {
           polySvg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
           polySvg.setAttribute("class", "country-poly-svg");
-          polySvg.setAttribute("viewBox", config.viewBox);
+          polySvg.setAttribute("viewBox", doc.documentElement.getAttribute("viewBox") || config.viewBox);
           polySvg.setAttribute("preserveAspectRatio", "xMidYMid meet");
           const hoverLabel = document.createElementNS("http://www.w3.org/2000/svg", "text");
           hoverLabel.setAttribute("class", "hover-town-label");

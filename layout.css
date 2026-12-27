@@ -206,7 +206,7 @@ html, body, #elm-app {
 
 .map-panel { pointer-events: none; }
 .map-wrapper { pointer-events: auto; }
-.map-wrapper svg.country-poly-svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: visiblePainted; transform: translateY(var(--map-data-y, 0%)) scale(var(--map-data-scale, 1)); transform-origin: center center; }
+.map-wrapper svg.country-poly-svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: visiblePainted; }
 .title-nav-row .nav-arrow-btn, .selected-title-panel { position: relative; z-index: 45 !important; pointer-events: auto !important; }
 .nav-arrow-btn { cursor: pointer !important; }
 .erb-flag-panel, .list-panel { pointer-events: none; }
