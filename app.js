@@ -9404,8 +9404,9 @@ var $author$project$View$viewCoat = function (state) {
 								A2($elm$html$Html$Attributes$attribute, 'referrerpolicy', 'no-referrer'),
 								A2($elm$html$Html$Attributes$style, 'width', 'auto'),
 								A2($elm$html$Html$Attributes$style, 'height', 'auto'),
-								A2($elm$html$Html$Attributes$style, 'max-width', 'none'),
-								A2($elm$html$Html$Attributes$style, 'max-height', 'none'),
+								A2($elm$html$Html$Attributes$style, 'max-width', '27vw'),
+								A2($elm$html$Html$Attributes$style, 'max-height', '54vh'),
+								A2($elm$html$Html$Attributes$style, 'object-fit', 'contain'),
 								A2($elm$html$Html$Attributes$style, 'image-rendering', 'pixelated'),
 								A2($elm$html$Html$Attributes$style, 'cursor', 'zoom-out')
 							]),
