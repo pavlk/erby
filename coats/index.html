@@ -246,7 +246,7 @@
   const fetchJson = async (u) => { const r = await fetch(u); if (!r.ok) throw new Error(`Missing ${u} (run ./go --refresh --country ${iso2})`); return r.json(); };
   const [config, places] = await Promise.all([fetchJson(`countries/${iso2}.json`), fetchJson(`data/${iso2}/places.json`)]);
   if (!config.continent) config.continent = index.find(c => c.iso2 === iso2)?.continent || "europe";
-  let overrides = {}; try { overrides = JSON.parse(localStorage.getItem(key) || "{}"); } catch {}
+  let overrides = {}; try { overrides = JSON.parse(localStorage.getItem(key) || "{}"); for (const [rk, rq] of Object.entries(overrides)) { if ((rk.startsWith("@rule:") || rk.startsWith("@shape-rule:")) && rq !== "good") delete overrides[rk]; } localStorage.setItem(key, JSON.stringify(overrides)); } catch {}
   const { editMode } = window.initCoatEditBridge ? { editMode: ["localhost", "127.0.0.1"].includes(location.hostname) && qs.get("edit") !== "0" || qs.get("edit") === "1" } : { editMode: false };
   const app = Elm.Main.init({ node, flags: { config, places, overrides, editMode } });
   if (window.initCoatEditBridge) window.initCoatEditBridge(app, iso2);
