@@ -1,19 +1,28 @@
 [
   {
     "name": "Berane",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.847272222,
     "lon": 19.869413888,
     "file": "BeraneCoatOfArms.png",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/me/media/coats/berane.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3d22b5c1833dbbcf",
+    "alternatives": [
+      {
+        "file": "berane.svg",
+        "commons": "berane.svg"
+      }
+    ]
   },
   {
     "name": "Cetinje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.389444444,
     "lon": 18.924722222,
     "file": "Cetinje Coat-of-Arms.svg",
@@ -21,11 +30,20 @@
     "tier": "town",
     "localPath": "data/me/media/coats/cetinje.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8501aa9ec949afe9",
+    "alternatives": [
+      {
+        "file": "cetinje.svg",
+        "commons": "cetinje.svg"
+      }
+    ]
   },
   {
     "name": "Gusinje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.561944444,
     "lon": 19.833888888,
     "file": "Coat of arms of Gusinje.svg",
@@ -33,35 +51,62 @@
     "tier": "town",
     "localPath": "data/me/media/coats/gusinje.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:603e613e48f823bb",
+    "alternatives": [
+      {
+        "file": "gusinje.svg",
+        "commons": "gusinje.svg"
+      }
+    ]
   },
   {
     "name": "Meteon",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.470704,
     "lon": 19.360485,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/me/media/coats/meteon.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9d55a14f1c0b8331",
+    "alternatives": [
+      {
+        "file": "meteon.svg",
+        "commons": "meteon.svg"
+      }
+    ]
   },
   {
     "name": "Pljevlja",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.356616666,
     "lon": 19.350208333,
     "file": "Pljevlja-grb.png",
     "flagFile": "Flag of Pljevlja.svg",
     "tier": "town",
     "localPath": "data/me/media/coats/pljevlja.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3d22b5c1833dbbcf",
+    "alternatives": [
+      {
+        "file": "pljevlja.svg",
+        "commons": "pljevlja.svg"
+      }
+    ]
   },
   {
     "name": "Plužine",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.15278,
     "lon": 18.83944,
     "file": "Coat of Arms of Plužine.svg",
@@ -69,119 +114,188 @@
     "tier": "town",
     "localPath": "data/me/media/coats/pluzine.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4c5675217fcd60fd",
+    "alternatives": [
+      {
+        "file": "pluzine.svg",
+        "commons": "pluzine.svg"
+      }
+    ]
   },
   {
     "name": "Podgorica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.441388888,
     "lon": 19.262777777,
     "file": "Coat of Arms of Podgorica.svg",
     "flagFile": "Flag of Podgorica, Montenegro.svg",
     "tier": "town",
     "localPath": "data/me/media/coats/podgorica.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9d55a14f1c0b8331",
+    "alternatives": [
+      {
+        "file": "podgorica.svg",
+        "commons": "podgorica.svg"
+      }
+    ]
   },
   {
     "name": "Ulcinj",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 41.923611111,
     "lon": 19.205555555,
     "file": "Coat of Arms of Ulcinj.svg",
     "flagFile": "Flag of Ulcinj.svg",
     "tier": "town",
     "localPath": "data/me/media/coats/ulcinj.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Šćepan Polje",
-    "region": "Okres Montenegro",
-    "lat": 43.3475,
-    "lon": 18.8458,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/me/media/coats/s-epan-polje.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cd628937215907f3",
+    "alternatives": [
+      {
+        "file": "ulcinj.svg",
+        "commons": "ulcinj.svg"
+      }
+    ]
   },
   {
     "name": "Ambula",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 41.98027778,
     "lon": 19.3525,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/ambula.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cd628937215907f3",
+    "alternatives": [
+      {
+        "file": "ambula.svg",
+        "commons": "ambula.svg"
+      }
+    ]
   },
   {
     "name": "Bioče",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.51194444,
     "lon": 19.34777778,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/bioce.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9d55a14f1c0b8331",
+    "alternatives": [
+      {
+        "file": "bioce.svg",
+        "commons": "bioce.svg"
+      }
+    ]
   },
   {
     "name": "Bobovište",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.11916667,
     "lon": 19.27055556,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/boboviste.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:536cd03699aaeb34",
+    "alternatives": [
+      {
+        "file": "boboviste.svg",
+        "commons": "boboviste.svg"
+      }
+    ]
   },
   {
     "name": "Brajše",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.02333333,
     "lon": 19.31388889,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/brajse.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cd628937215907f3",
+    "alternatives": [
+      {
+        "file": "brajse.svg",
+        "commons": "brajse.svg"
+      }
+    ]
   },
   {
     "name": "Brestovik",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9718455,
     "lon": 19.8126996,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/brestovik.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:536cd03699aaeb34",
+    "alternatives": [
+      {
+        "file": "brestovik.svg",
+        "commons": "brestovik.svg"
+      }
+    ]
   },
   {
     "name": "Dahna, Podgorica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.416666666,
     "lon": 19.216666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/dahna-podgorica.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9d55a14f1c0b8331",
+    "alternatives": [
+      {
+        "file": "dahna-podgorica.svg",
+        "commons": "dahna-podgorica.svg"
+      }
+    ]
   },
   {
     "name": "Dinoša",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.41361111,
     "lon": 19.33861111,
     "file": "",
@@ -189,23 +303,41 @@
     "tier": "village",
     "localPath": "data/me/media/coats/dinosa.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:067c4c92f1a921fb",
+    "alternatives": [
+      {
+        "file": "dinosa.svg",
+        "commons": "dinosa.svg"
+      }
+    ]
   },
   {
     "name": "Donja Gorica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.416666666,
     "lon": 19.2,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/donja-gorica.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9d55a14f1c0b8331",
+    "alternatives": [
+      {
+        "file": "donja-gorica.svg",
+        "commons": "donja-gorica.svg"
+      }
+    ]
   },
   {
     "name": "Donja Lovnica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.8689,
     "lon": 20.1367,
     "file": "",
@@ -213,35 +345,62 @@
     "tier": "village",
     "localPath": "data/me/media/coats/donja-lovnica.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a54fd34bcd87827",
+    "alternatives": [
+      {
+        "file": "donja-lovnica.svg",
+        "commons": "donja-lovnica.svg"
+      }
+    ]
   },
   {
     "name": "Donji Kokoti",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.401111111,
     "lon": 19.197222222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/donji-kokoti.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9d55a14f1c0b8331",
+    "alternatives": [
+      {
+        "file": "donji-kokoti.svg",
+        "commons": "donji-kokoti.svg"
+      }
+    ]
   },
   {
     "name": "Donji Štoj",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 41.9103,
     "lon": 19.2747,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/donji-stoj.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cd628937215907f3",
+    "alternatives": [
+      {
+        "file": "donji-stoj.svg",
+        "commons": "donji-stoj.svg"
+      }
+    ]
   },
   {
     "name": "Goransko",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.119444444,
     "lon": 18.830277777,
     "file": "",
@@ -249,11 +408,20 @@
     "tier": "village",
     "localPath": "data/me/media/coats/goransko.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4c5675217fcd60fd",
+    "alternatives": [
+      {
+        "file": "goransko.svg",
+        "commons": "goransko.svg"
+      }
+    ]
   },
   {
     "name": "Goražde",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.8342,
     "lon": 19.9164,
     "file": "",
@@ -261,83 +429,104 @@
     "tier": "village",
     "localPath": "data/me/media/coats/gorazde.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:85ab2199ca6b7ae7",
+    "alternatives": [
+      {
+        "file": "gorazde.svg",
+        "commons": "gorazde.svg"
+      }
+    ]
   },
   {
     "name": "Jagnjilo",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.70806,
     "lon": 19.835,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/jagnjilo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:536cd03699aaeb34",
+    "alternatives": [
+      {
+        "file": "jagnjilo.svg",
+        "commons": "jagnjilo.svg"
+      }
+    ]
   },
   {
     "name": "Kaludra",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.77222222,
     "lon": 19.84361111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/kaludra.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Koći",
-    "region": "Okres Montenegro",
-    "lat": 42.46055556,
-    "lon": 19.40361111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/me/media/coats/ko-i.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Ljubović",
-    "region": "Okres Montenegro",
-    "lat": 42.431361111,
-    "lon": 19.253972222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/me/media/coats/ljubovi.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3d22b5c1833dbbcf",
+    "alternatives": [
+      {
+        "file": "kaludra.svg",
+        "commons": "kaludra.svg"
+      }
+    ]
   },
   {
     "name": "Masline",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4427,
     "lon": 19.2908,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/masline.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9d55a14f1c0b8331",
+    "alternatives": [
+      {
+        "file": "masline.svg",
+        "commons": "masline.svg"
+      }
+    ]
   },
   {
     "name": "Medun",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4725,
     "lon": 19.361666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/medun.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9d55a14f1c0b8331",
+    "alternatives": [
+      {
+        "file": "medun.svg",
+        "commons": "medun.svg"
+      }
+    ]
   },
   {
     "name": "Miločani",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.82917,
     "lon": 18.90444,
     "file": "",
@@ -345,23 +534,20 @@
     "tier": "village",
     "localPath": "data/me/media/coats/milocani.svg",
     "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Momišići",
-    "region": "Okres Montenegro",
-    "lat": 42.44917,
-    "lon": 19.24778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/me/media/coats/momisi-i.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:533fb4e82855cdd3",
+    "alternatives": [
+      {
+        "file": "milocani.svg",
+        "commons": "milocani.svg"
+      }
+    ]
   },
   {
     "name": "Nikmaraš",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.43944444,
     "lon": 19.43805556,
     "file": "",
@@ -369,11 +555,20 @@
     "tier": "village",
     "localPath": "data/me/media/coats/nikmaras.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:067c4c92f1a921fb",
+    "alternatives": [
+      {
+        "file": "nikmaras.svg",
+        "commons": "nikmaras.svg"
+      }
+    ]
   },
   {
     "name": "Njeguši",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.433888888,
     "lon": 18.810277777,
     "file": "",
@@ -381,35 +576,62 @@
     "tier": "village",
     "localPath": "data/me/media/coats/njegusi.svg",
     "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Ozrinići",
-    "region": "Okres Montenegro",
-    "lat": 42.753888888,
-    "lon": 18.985277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/me/media/coats/ozrini-i.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8501aa9ec949afe9",
+    "alternatives": [
+      {
+        "file": "njegusi.svg",
+        "commons": "njegusi.svg"
+      }
+    ]
   },
   {
     "name": "Reč",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 41.92111111,
     "lon": 19.36361111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/rec.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cd628937215907f3",
+    "alternatives": [
+      {
+        "file": "rec.svg",
+        "commons": "rec.svg"
+      }
+    ]
+  },
+  {
+    "name": "Spuž",
+    "region": "Montenegro",
+    "lat": 42.508055555,
+    "lon": 19.193888888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/me/media/coats/spuz.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:2e8629345bfb9240",
+    "alternatives": [
+      {
+        "file": "spuz.svg",
+        "commons": "spuz.svg"
+      }
+    ]
   },
   {
     "name": "Tuzi",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.365555555,
     "lon": 19.331388888,
     "file": "Lesser coat of arms of Tuzi.svg",
@@ -417,35 +639,62 @@
     "tier": "village",
     "localPath": "data/me/media/coats/tuzi.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:93e4550d06c8459b",
+    "alternatives": [
+      {
+        "file": "tuzi.svg",
+        "commons": "tuzi.svg"
+      }
+    ]
   },
   {
     "name": "Zagorič",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4613,
     "lon": 19.27646,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/zagoric.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9d55a14f1c0b8331",
+    "alternatives": [
+      {
+        "file": "zagoric.svg",
+        "commons": "zagoric.svg"
+      }
+    ]
   },
   {
     "name": "Šas",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 41.99166667,
     "lon": 19.32,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/sas.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cd628937215907f3",
+    "alternatives": [
+      {
+        "file": "sas.svg",
+        "commons": "sas.svg"
+      }
+    ]
   },
   {
     "name": "Acruvium",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4253,
     "lon": 18.7695,
     "file": "",
@@ -453,11 +702,20 @@
     "tier": "town",
     "localPath": "data/me/media/coats/acruvium.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:551x800:ab75e67e62ed41f2",
+    "alternatives": [
+      {
+        "file": "acruvium.jpg",
+        "commons": "acruvium.jpg"
+      }
+    ]
   },
   {
     "name": "Bijelo Polje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.029166666,
     "lon": 19.745555555,
     "file": "BijeloPoljeWeapon.png",
@@ -465,23 +723,20 @@
     "tier": "town",
     "localPath": "data/me/media/coats/bijelo-polje.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
-  },
-  {
-    "name": "Nikšić",
-    "region": "Okres Montenegro",
-    "lat": 42.7731,
-    "lon": 18.94446,
-    "file": "Niksic Coat-of-Arms.svg",
-    "flagFile": "Flag of Nikšić.gif",
-    "tier": "town",
-    "localPath": "data/me/media/coats/niksi.jpg",
-    "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:525x800:ac0102e5324a36d9",
+    "alternatives": [
+      {
+        "file": "bijelo-polje.jpg",
+        "commons": "bijelo-polje.jpg"
+      }
+    ]
   },
   {
     "name": "Rožaje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.844227777,
     "lon": 20.167877777,
     "file": "Rozaje-grb.png",
@@ -489,11 +744,20 @@
     "tier": "town",
     "localPath": "data/me/media/coats/rozaje.jpg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:647x800:f15254be10c9dad9",
+    "alternatives": [
+      {
+        "file": "rozaje.jpg",
+        "commons": "rozaje.jpg"
+      }
+    ]
   },
   {
     "name": "Petnjica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9077662,
     "lon": 19.9484681,
     "file": "Cost of Arms of Petnjica.png",
@@ -501,23 +765,41 @@
     "tier": "village",
     "localPath": "data/me/media/coats/petnjica.jpg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:752x800:96714fff3b1ca2ca",
+    "alternatives": [
+      {
+        "file": "petnjica.jpg",
+        "commons": "petnjica.jpg"
+      }
+    ]
   },
   {
     "name": "Bar",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.1,
     "lon": 19.1,
     "file": "Coat of Arms of Bar.png",
     "flagFile": "Flag of Bar, Montenegro.svg",
     "tier": "town",
     "localPath": "data/me/media/coats/bar.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "alternatives": [
+      {
+        "file": "bar.jpg",
+        "commons": "bar.jpg"
+      }
+    ]
   },
   {
     "name": "Herceg Novi",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.453055555,
     "lon": 18.5375,
     "file": "Great Coat of Arms of Herceg Novi.png",
@@ -525,11 +807,20 @@
     "tier": "town",
     "localPath": "data/me/media/coats/herceg-novi.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:567x445:4441ec6b2293f273",
+    "alternatives": [
+      {
+        "file": "herceg-novi.jpg",
+        "commons": "herceg-novi.jpg"
+      }
+    ]
   },
   {
     "name": "Kotor",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.42539,
     "lon": 18.771191,
     "file": "Coat of Arms of Kotor.png",
@@ -537,131 +828,230 @@
     "tier": "town",
     "localPath": "data/me/media/coats/kotor.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:400x300:9aabccb28b5859c3",
+    "alternatives": [
+      {
+        "file": "kotor.jpg",
+        "commons": "kotor.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Plav",
+    "region": "Montenegro",
+    "lat": 42.595555555,
+    "lon": 19.945,
+    "file": "Coat of arms of Plav.png",
+    "flagFile": "Flag of Plav.gif",
+    "tier": "town",
+    "localPath": "data/me/media/coats/plav.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
+    "contentHash": "jpg:298x390:704c2c1c99abc31a",
+    "alternatives": [
+      {
+        "file": "plav.jpg",
+        "commons": "plav.jpg"
+      }
+    ]
   },
   {
     "name": "Arbnež",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.0775,
     "lon": 19.33861111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/arbnez.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "alternatives": [
+      {
+        "file": "arbnez.jpg",
+        "commons": "arbnez.jpg"
+      }
+    ]
   },
   {
     "name": "Beran Selo",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.853055555,
     "lon": 19.858333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/beran-selo.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "alternatives": [
+      {
+        "file": "beran-selo.jpg",
+        "commons": "beran-selo.jpg"
+      }
+    ]
   },
   {
     "name": "Bjeliši",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.100833333,
     "lon": 19.104166666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/bjelisi.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "alternatives": [
+      {
+        "file": "bjelisi.jpg",
+        "commons": "bjelisi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Brezojevica",
+    "region": "Montenegro",
+    "lat": 42.621578,
+    "lon": 19.91744,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/me/media/coats/brezojevica.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:298x390:704c2c1c99abc31a",
+    "alternatives": [
+      {
+        "file": "brezojevica.jpg",
+        "commons": "brezojevica.jpg"
+      }
+    ]
   },
   {
     "name": "Budimlja",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.863888888,
     "lon": 19.891666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/budimlja.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "alternatives": [
+      {
+        "file": "budimlja.jpg",
+        "commons": "budimlja.jpg"
+      }
+    ]
   },
   {
     "name": "Burtaiši",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.090277777,
     "lon": 19.108055555,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/burtaisi.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
-  },
-  {
-    "name": "Dapsići",
-    "region": "Okres Montenegro",
-    "lat": 42.82444444,
-    "lon": 19.94166667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/me/media/coats/dapsi-i.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "alternatives": [
+      {
+        "file": "burtaisi.jpg",
+        "commons": "burtaisi.jpg"
+      }
+    ]
   },
   {
     "name": "Donja Ržanica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.8097,
     "lon": 19.8758,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/donja-rzanica.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "alternatives": [
+      {
+        "file": "donja-rzanica.jpg",
+        "commons": "donja-rzanica.jpg"
+      }
+    ]
   },
   {
     "name": "Donje Luge",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.825,
     "lon": 19.884444444,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/donje-luge.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "alternatives": [
+      {
+        "file": "donje-luge.jpg",
+        "commons": "donje-luge.jpg"
+      }
+    ]
   },
   {
     "name": "Godinje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.22111111,
     "lon": 19.10916667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/godinje.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
-  },
-  {
-    "name": "Ljajkovići",
-    "region": "Okres Montenegro",
-    "lat": 42.366869,
-    "lon": 19.214976,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/me/media/coats/ljajkovi-i.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "alternatives": [
+      {
+        "file": "godinje.jpg",
+        "commons": "godinje.jpg"
+      }
+    ]
   },
   {
     "name": "Mataguži",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.320833333,
     "lon": 19.270277777,
     "file": "",
@@ -669,11 +1059,20 @@
     "tier": "village",
     "localPath": "data/me/media/coats/mataguzi.jpg",
     "coatQuality": "medium",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x340:58744ffe0ebf55ed",
+    "alternatives": [
+      {
+        "file": "mataguzi.jpg",
+        "commons": "mataguzi.jpg"
+      }
+    ]
   },
   {
     "name": "Perast",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.486944444,
     "lon": 18.699166666,
     "file": "Coat of arms of Perast.jpg",
@@ -681,71 +1080,125 @@
     "tier": "village",
     "localPath": "data/me/media/coats/perast.jpg",
     "coatQuality": "medium",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:500x461:a66342fd632b9089",
+    "alternatives": [
+      {
+        "file": "perast.jpg",
+        "commons": "perast.jpg"
+      }
+    ]
   },
   {
     "name": "Petnjik",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.82638889,
     "lon": 19.90277778,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/petnjik.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "alternatives": [
+      {
+        "file": "petnjik.jpg",
+        "commons": "petnjik.jpg"
+      }
+    ]
   },
   {
     "name": "Pešca",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.823888888,
     "lon": 19.858888888,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/pesca.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "alternatives": [
+      {
+        "file": "pesca.jpg",
+        "commons": "pesca.jpg"
+      }
+    ]
   },
   {
     "name": "Stari Bar",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.09362,
     "lon": 19.13398,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/stari-bar.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "alternatives": [
+      {
+        "file": "stari-bar.jpg",
+        "commons": "stari-bar.jpg"
+      }
+    ]
   },
   {
     "name": "Velembusi",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.09972222,
     "lon": 19.12972222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/velembusi.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "alternatives": [
+      {
+        "file": "velembusi.jpg",
+        "commons": "velembusi.jpg"
+      }
+    ]
   },
   {
     "name": "Virpazar",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.244444444,
     "lon": 19.090277777,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/virpazar.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "alternatives": [
+      {
+        "file": "virpazar.jpg",
+        "commons": "virpazar.jpg"
+      }
+    ]
   },
   {
     "name": "Vranjina",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.2742,
     "lon": 19.1356,
     "file": "",
@@ -753,47 +1206,62 @@
     "tier": "village",
     "localPath": "data/me/media/coats/vranjina.jpg",
     "coatQuality": "medium",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x340:58744ffe0ebf55ed",
+    "alternatives": [
+      {
+        "file": "vranjina.jpg",
+        "commons": "vranjina.jpg"
+      }
+    ]
   },
   {
     "name": "Čeluga",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.075277777,
     "lon": 19.107777777,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/celuga.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "alternatives": [
+      {
+        "file": "celuga.jpg",
+        "commons": "celuga.jpg"
+      }
+    ]
   },
   {
     "name": "Šušanj",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.10944444,
     "lon": 19.08638889,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/susanj.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
-  },
-  {
-    "name": "Budva",
-    "region": "Okres Montenegro",
-    "lat": 42.284722222,
-    "lon": 18.845277777,
-    "file": "Budva-grb.gif",
-    "flagFile": "Flag of Budva, Montenegro.svg",
-    "tier": "town",
-    "localPath": "data/me/media/coats/budva.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "alternatives": [
+      {
+        "file": "susanj.jpg",
+        "commons": "susanj.jpg"
+      }
+    ]
   },
   {
     "name": "Andrijevica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.733888888,
     "lon": 19.791944444,
     "file": "CoatAN.jpg",
@@ -801,47 +1269,41 @@
     "tier": "town",
     "localPath": "data/me/media/coats/andrijevica.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "jpg:139x195:5fa1d6e65e822393",
+    "alternatives": [
+      {
+        "file": "andrijevica.jpg",
+        "commons": "andrijevica.jpg"
+      }
+    ]
   },
   {
-    "name": "Plav",
-    "region": "Okres Montenegro",
-    "lat": 42.595555555,
-    "lon": 19.945,
-    "file": "Coat of arms of Plav.png",
-    "flagFile": "Flag of Plav.gif",
+    "name": "Budva",
+    "region": "Montenegro",
+    "lat": 42.284722222,
+    "lon": 18.845277777,
+    "file": "Budva-grb.gif",
+    "flagFile": "Flag of Budva, Montenegro.svg",
     "tier": "town",
-    "localPath": "data/me/media/coats/plav.jpg",
+    "localPath": "data/me/media/coats/budva.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
-  },
-  {
-    "name": "Brezojevica",
-    "region": "Okres Montenegro",
-    "lat": 42.621578,
-    "lon": 19.91744,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/me/media/coats/brezojevica.jpg",
-    "coatQuality": "noisy",
-    "alternatives": []
-  },
-  {
-    "name": "Spuž",
-    "region": "Okres Montenegro",
-    "lat": 42.508055555,
-    "lon": 19.193888888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/me/media/coats/spuz.svg",
-    "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:mid",
+    "contentHash": "jpg:328x216:23ebccafee7be911",
+    "alternatives": [
+      {
+        "file": "budva.jpg",
+        "commons": "budva.jpg"
+      }
+    ]
   },
   {
     "name": "Trešnjevo, Andrijevica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.7583,
     "lon": 19.7931,
     "file": "",
@@ -849,11 +1311,20 @@
     "tier": "village",
     "localPath": "data/me/media/coats/tresnjevo-andrijevica.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:lo",
+    "contentHash": "jpg:139x195:5fa1d6e65e822393",
+    "alternatives": [
+      {
+        "file": "tresnjevo-andrijevica.jpg",
+        "commons": "tresnjevo-andrijevica.jpg"
+      }
+    ]
   },
   {
     "name": "Doclea",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.468108,
     "lon": 19.265639,
     "file": "",
@@ -861,11 +1332,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mojkovac",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.96,
     "lon": 19.58,
     "file": "Mojkovac coa.png",
@@ -873,11 +1348,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nikšić",
+    "region": "Montenegro",
+    "lat": 42.7731,
+    "lon": 18.94446,
+    "file": "Niksic Coat-of-Arms.svg",
+    "flagFile": "Flag of Nikšić.gif",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q97254370",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0291009,
     "lon": 19.7426894,
     "file": "",
@@ -885,11 +1380,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q97255767",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.03829,
     "lon": 19.7448571,
     "file": "",
@@ -897,11 +1396,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Šćepan Polje",
+    "region": "Montenegro",
+    "lat": 43.3475,
+    "lon": 18.8458,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bajice",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.39416667,
     "lon": 18.89305556,
     "file": "",
@@ -909,11 +1428,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Balabani",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.324846,
     "lon": 19.238519,
     "file": "",
@@ -921,11 +1444,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Banje Selo",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0548931,
     "lon": 19.7143672,
     "file": "",
@@ -933,11 +1460,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Baošići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4425,
     "lon": 18.63,
     "file": "",
@@ -945,11 +1476,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bare",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.938055555,
     "lon": 19.236388888,
     "file": "",
@@ -957,11 +1492,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Begar",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.71056,
     "lon": 19.80167,
     "file": "",
@@ -969,11 +1508,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bečići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.283888888,
     "lon": 18.869166666,
     "file": "",
@@ -981,11 +1524,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bijela",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.453333333,
     "lon": 18.655555555,
     "file": "",
@@ -993,11 +1540,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bijela Monastery",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.940172222,
     "lon": 19.100486111,
     "file": "",
@@ -1005,11 +1556,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bogdašići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4219,
     "lon": 18.7342,
     "file": "",
@@ -1017,11 +1572,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bogišići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.396519,
     "lon": 18.680832,
     "file": "",
@@ -1029,11 +1588,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Botun",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.385,
     "lon": 19.2,
     "file": "",
@@ -1041,11 +1604,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Brskovo",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.945,
     "lon": 19.628888888,
     "file": "",
@@ -1053,11 +1620,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bukovica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9386,
     "lon": 20.2178,
     "file": "",
@@ -1065,11 +1636,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Buljarica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.19861111,
     "lon": 18.96527778,
     "file": "",
@@ -1077,11 +1652,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Buče",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.819722222,
     "lon": 19.852777777,
     "file": "",
@@ -1089,11 +1668,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Dapsići",
+    "region": "Montenegro",
+    "lat": 42.82444444,
+    "lon": 19.94166667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dobrota",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.454166666,
     "lon": 18.768333333,
     "file": "",
@@ -1101,11 +1700,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dolac",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.841388888,
     "lon": 19.851666666,
     "file": "",
@@ -1113,11 +1716,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Donja Lastva",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.443055555,
     "lon": 18.688611111,
     "file": "",
@@ -1125,11 +1732,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Donje Grudice",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.69833,
     "lon": 19.84306,
     "file": "",
@@ -1137,11 +1748,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Drač",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.433333333,
     "lon": 19.25,
     "file": "",
@@ -1149,11 +1764,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Džafića Brdo",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.043888888,
     "lon": 19.755555555,
     "file": "",
@@ -1161,11 +1780,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Franciskovici",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4,
     "lon": 18.65,
     "file": "",
@@ -1173,11 +1796,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Godijevo",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43,
     "lon": 19.895,
     "file": "",
@@ -1185,11 +1812,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Golubovci",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.334444444,
     "lon": 19.225277777,
     "file": "",
@@ -1197,11 +1828,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gorana",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 41.999872,
     "lon": 19.207709,
     "file": "",
@@ -1209,11 +1844,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Goričani",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.33,
     "lon": 19.2117,
     "file": "",
@@ -1221,11 +1860,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gornja Gorica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.433333333,
     "lon": 19.2,
     "file": "",
@@ -1233,11 +1876,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gošići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.39222222,
     "lon": 18.65694444,
     "file": "",
@@ -1245,11 +1892,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Grab",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.2056,
     "lon": 19.6178,
     "file": "",
@@ -1257,11 +1908,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gradac",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.949930555,
     "lon": 19.085444444,
     "file": "",
@@ -1269,11 +1924,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Grbe",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.5,
     "lon": 19.19583,
     "file": "",
@@ -1281,11 +1940,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gubavač",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.096666666,
     "lon": 19.781944444,
     "file": "",
@@ -1293,11 +1956,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gunjaje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.74667,
     "lon": 19.80083,
     "file": "",
@@ -1305,11 +1972,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ibarac",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.835,
     "lon": 20.157222222,
     "file": "",
@@ -1317,11 +1988,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ibričevina",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.44157,
     "lon": 19.27913,
     "file": "",
@@ -1329,11 +2004,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Igalo",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.458888888,
     "lon": 18.512222222,
     "file": "",
@@ -1341,11 +2020,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Jablanica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.8728,
     "lon": 20.3264,
     "file": "",
@@ -1353,11 +2036,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Japan",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.68,
     "lon": 19.71,
     "file": "",
@@ -1365,11 +2052,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kalače",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.85944444,
     "lon": 20.09388889,
     "file": "",
@@ -1377,11 +2068,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kamenari",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.466666666,
     "lon": 18.672222222,
     "file": "",
@@ -1389,11 +2084,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Koći",
+    "region": "Montenegro",
+    "lat": 42.46055556,
+    "lon": 19.40361111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Krašići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.40583333,
     "lon": 18.64055556,
     "file": "",
@@ -1401,11 +2116,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Krute",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.01694444,
     "lon": 19.25194444,
     "file": "",
@@ -1413,11 +2132,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Krš",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.71806,
     "lon": 19.84889,
     "file": "",
@@ -1425,11 +2148,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kukulje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0803,
     "lon": 19.7383,
     "file": "",
@@ -1437,11 +2164,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kumbor",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.440555555,
     "lon": 18.585833333,
     "file": "",
@@ -1449,11 +2180,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kuta",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.741111111,
     "lon": 19.119166666,
     "file": "",
@@ -1461,11 +2196,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kuti",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4556,
     "lon": 18.5847,
     "file": "",
@@ -1473,11 +2212,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Laz",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.75611111,
     "lon": 19.03777778,
     "file": "",
@@ -1485,11 +2228,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lepetani",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.46527778,
     "lon": 18.68583333,
     "file": "",
@@ -1497,11 +2244,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ljajkovići",
+    "region": "Montenegro",
+    "lat": 42.366869,
+    "lon": 19.214976,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lješnica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0547,
     "lon": 19.7319,
     "file": "",
@@ -1509,11 +2276,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ljubović",
+    "region": "Montenegro",
+    "lat": 42.431361111,
+    "lon": 19.253972222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ljuta",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.478611111,
     "lon": 18.764166666,
     "file": "",
@@ -1521,11 +2308,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luke",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.7175,
     "lon": 19.84167,
     "file": "",
@@ -1533,11 +2324,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luštica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.39666667,
     "lon": 18.60194444,
     "file": "",
@@ -1545,11 +2340,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lužac",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.83666667,
     "lon": 19.85305556,
     "file": "",
@@ -1557,11 +2356,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mahala",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.350555555,
     "lon": 19.218888888,
     "file": "",
@@ -1569,11 +2372,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mala Crna Gora",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.216111111,
     "lon": 19.005277777,
     "file": "",
@@ -1581,11 +2388,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Markovići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.3081,
     "lon": 18.8511,
     "file": "",
@@ -1593,11 +2404,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mateševo",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.766666666,
     "lon": 19.55,
     "file": "",
@@ -1605,11 +2420,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Meljine",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4558,
     "lon": 18.5619,
     "file": "",
@@ -1617,11 +2436,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Milovići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.40028,
     "lon": 18.67333,
     "file": "",
@@ -1629,11 +2452,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Miločer",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.257406388,
     "lon": 18.895675833,
     "file": "",
@@ -1641,11 +2468,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mioče",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.13083333,
     "lon": 19.73,
     "file": "",
@@ -1653,11 +2484,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mirac",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.38333333,
     "lon": 18.78333333,
     "file": "",
@@ -1665,11 +2500,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mojanovići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.338333333,
     "lon": 19.219444444,
     "file": "",
@@ -1677,11 +2516,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Momišići",
+    "region": "Montenegro",
+    "lat": 42.44917,
+    "lon": 19.24778,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mrčevac",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.418611111,
     "lon": 18.7175,
     "file": "",
@@ -1689,11 +2548,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Murtovtina",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.457,
     "lon": 19.301,
     "file": "",
@@ -1701,11 +2564,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nedakusi",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.053888888,
     "lon": 19.7675,
     "file": "",
@@ -1713,11 +2580,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Njegovuđa",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.1225,
     "lon": 19.220277777,
     "file": "",
@@ -1725,11 +2596,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Njivice",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4361,
     "lon": 18.5139,
     "file": "",
@@ -1737,11 +2612,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Orahovo",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9369,
     "lon": 19.9197,
     "file": "",
@@ -1749,11 +2628,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ozrinići",
+    "region": "Montenegro",
+    "lat": 42.753888888,
+    "lon": 18.985277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pobrežje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.416666666,
     "lon": 19.25,
     "file": "",
@@ -1761,11 +2660,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Podbišće",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.94027778,
     "lon": 19.57083333,
     "file": "",
@@ -1773,11 +2676,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Podi",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.463611111,
     "lon": 18.543333333,
     "file": "",
@@ -1785,11 +2692,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Polja",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9714013,
     "lon": 19.5345926,
     "file": "",
@@ -1797,11 +2708,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Polje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.089166666,
     "lon": 19.116666666,
     "file": "",
@@ -1809,11 +2724,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Potkrajci",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0689,
     "lon": 19.7714,
     "file": "",
@@ -1821,11 +2740,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pridvorica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.96666667,
     "lon": 19.06666667,
     "file": "",
@@ -1833,11 +2756,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Prijevor",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.28778056,
     "lon": 18.80888889,
     "file": "",
@@ -1845,11 +2772,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Prnjavor",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.59806,
     "lon": 19.95056,
     "file": "",
@@ -1857,11 +2788,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Provodina",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.438728586,
     "lon": 18.508440286,
     "file": "",
@@ -1869,11 +2804,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Prčanj",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4575,
     "lon": 18.742222222,
     "file": "",
@@ -1881,11 +2820,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q129445775",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.391944444,
     "lon": 18.676944444,
     "file": "",
@@ -1893,11 +2836,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2880420",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.32472222,
     "lon": 19.23305556,
     "file": "",
@@ -1905,11 +2852,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q31870181",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.5,
     "lon": 19.081944444,
     "file": "",
@@ -1917,11 +2868,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3194436",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.058238,
     "lon": 18.669036,
     "file": "",
@@ -1929,11 +2884,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79226717",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.034478,
     "lon": 19.732948,
     "file": "",
@@ -1941,11 +2900,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79227108",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0923959,
     "lon": 19.7936033,
     "file": "",
@@ -1953,11 +2916,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79227456",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9643997,
     "lon": 19.8070659,
     "file": "",
@@ -1965,11 +2932,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79227656",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0613193,
     "lon": 19.9630314,
     "file": "",
@@ -1977,11 +2948,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79227805",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0400534,
     "lon": 19.9774081,
     "file": "",
@@ -1989,11 +2964,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79227905",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9408138,
     "lon": 19.857441,
     "file": "",
@@ -2001,11 +2980,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79228212",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9915102,
     "lon": 19.8405559,
     "file": "",
@@ -2013,11 +2996,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79228351",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9906145,
     "lon": 19.9231512,
     "file": "",
@@ -2025,11 +3012,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79231441",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0685854,
     "lon": 19.7248219,
     "file": "",
@@ -2037,11 +3028,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79233168",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.1400155,
     "lon": 19.6331292,
     "file": "",
@@ -2049,11 +3044,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79265980",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9863153,
     "lon": 19.9144393,
     "file": "",
@@ -2061,11 +3060,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79266210",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.1915264,
     "lon": 19.5829464,
     "file": "",
@@ -2073,11 +3076,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79266475",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.093695,
     "lon": 19.7698795,
     "file": "",
@@ -2085,11 +3092,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79266707",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.071124,
     "lon": 19.785286,
     "file": "",
@@ -2097,11 +3108,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79266807",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0981464,
     "lon": 19.7813509,
     "file": "",
@@ -2109,11 +3124,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q79266839",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.1272988,
     "lon": 19.7386945,
     "file": "",
@@ -2121,11 +3140,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q91212481",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.3801131,
     "lon": 18.8322553,
     "file": "",
@@ -2133,11 +3156,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q97253921",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0021961,
     "lon": 19.7393273,
     "file": "",
@@ -2145,11 +3172,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q97253990",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0454461,
     "lon": 19.7482025,
     "file": "",
@@ -2157,11 +3188,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q97254066",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0294472,
     "lon": 19.7301131,
     "file": "",
@@ -2169,11 +3204,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Radanovići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.3553,
     "lon": 18.7561,
     "file": "",
@@ -2181,11 +3220,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Radovići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.39638889,
     "lon": 18.67083333,
     "file": "",
@@ -2193,11 +3236,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rastovac",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.8344,
     "lon": 18.9403,
     "file": "",
@@ -2205,11 +3252,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ravna Rijeka",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0058,
     "lon": 19.6422,
     "file": "",
@@ -2217,11 +3268,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Resnik",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.038055555,
     "lon": 19.771944444,
     "file": "",
@@ -2229,11 +3284,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rhizon",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.514722,
     "lon": 18.695,
     "file": "",
@@ -2241,11 +3300,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ribarevina",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.9941525,
     "lon": 19.745223,
     "file": "",
@@ -2253,11 +3316,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Smajlagića Polje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.8214,
     "lon": 19.5394,
     "file": "",
@@ -2265,11 +3332,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Srpska",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.3669,
     "lon": 19.2183,
     "file": "",
@@ -2277,11 +3348,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sutjeska",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.72944,
     "lon": 19.81639,
     "file": "",
@@ -2289,11 +3364,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sutorina",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.47361111,
     "lon": 18.47222222,
     "file": "",
@@ -2301,11 +3380,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tomba",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.079722222,
     "lon": 19.128888888,
     "file": "",
@@ -2313,11 +3396,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Torište",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.814091,
     "lon": 19.735276,
     "file": "",
@@ -2325,11 +3412,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Trojica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.4027411,
     "lon": 18.7636164,
     "file": "",
@@ -2337,11 +3428,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Trpezi",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.90388889,
     "lon": 19.99555556,
     "file": "",
@@ -2349,11 +3444,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ubli",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.490555555,
     "lon": 19.395833333,
     "file": "",
@@ -2361,11 +3460,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vilusi",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.7539,
     "lon": 18.5906,
     "file": "",
@@ -2373,11 +3476,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vinicka",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.8008,
     "lon": 19.8342,
     "file": "",
@@ -2385,11 +3492,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Viti Do",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.280466,
     "lon": 18.881694,
     "file": "",
@@ -2397,11 +3508,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vranići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.46226,
     "lon": 19.23523,
     "file": "",
@@ -2409,11 +3524,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vusanje",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.526666666,
     "lon": 19.846111111,
     "file": "",
@@ -2421,11 +3540,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zagrađe",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.1453,
     "lon": 19.0236,
     "file": "",
@@ -2433,11 +3556,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zaton",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.0019,
     "lon": 19.785,
     "file": "",
@@ -2445,11 +3572,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zlatica",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.46282,
     "lon": 19.29455,
     "file": "",
@@ -2457,11 +3588,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ðenovići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.436944444,
     "lon": 18.601944444,
     "file": "",
@@ -2469,11 +3604,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ðonca",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.69722,
     "lon": 19.8,
     "file": "",
@@ -2481,11 +3620,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Šekular",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.7470597,
     "lon": 19.8933006,
     "file": "",
@@ -2493,11 +3636,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Škaljari",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 42.418611111,
     "lon": 18.766388888,
     "file": "",
@@ -2505,11 +3652,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Židovići",
-    "region": "Okres Montenegro",
+    "region": "Montenegro",
     "lat": 43.352777777,
     "lon": 19.316944444,
     "file": "",
@@ -2517,6 +3668,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

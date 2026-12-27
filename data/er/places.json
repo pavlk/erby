@@ -1,47 +1,103 @@
 [
   {
+    "name": "Edd",
+    "region": "Eritrea",
+    "lat": 13.933333333,
+    "lon": 41.7,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/er/media/coats/edd.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "edd.svg",
+        "commons": "edd.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ameli",
+    "region": "Eritrea",
+    "lat": 14.793333333,
+    "lon": 36.935277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/er/media/coats/ameli.alt3.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "ameli.alt3.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "ameli.alt1.svg",
+        "commons": "Coat_of_Arms_of_Amelia_of_the_United_Kingdom.svg"
+      },
+      {
+        "file": "ameli.alt2.svg",
+        "commons": "Coat_of_Arms_of_Amelia_Sophia_of_Great_Britain.svg"
+      },
+      {
+        "file": "ameli.svg",
+        "commons": "Coat_of_Arms_of_Amelia_of_Bavaria.svg"
+      }
+    ]
+  },
+  {
     "name": "Aula",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.2,
     "lon": 37.716666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/er/media/coats/aula.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "aula.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "aula.svg"
       }
     ]
   },
   {
     "name": "Gura",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.0133,
     "lon": 39.0606,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/er/media/coats/gura.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "gura.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "gura.svg"
       }
     ]
   },
   {
     "name": "Halhal",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.93916667,
     "lon": 38.28194444,
     "file": "",
@@ -49,19 +105,146 @@
     "tier": "village",
     "localPath": "data/er/media/coats/halhal.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f6bc1b2b7123cc7d",
     "alternatives": [
       {
         "file": "halhal.svg",
-        "commons": "Soccerball_mask.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "halhal.svg"
+      }
+    ]
+  },
+  {
+    "name": "Matara",
+    "region": "ዞባ ደቡብ",
+    "lat": 14.674722222,
+    "lon": 39.424722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/er/media/coats/matara.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "matara.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Zula",
+    "region": "Eritrea",
+    "lat": 15.25,
+    "lon": 39.666666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/er/media/coats/zula.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x630:f02c011edb46c072",
+    "alternatives": [
+      {
+        "file": "zula.jpg",
+        "commons": "Zula_(Picture_479_from_Cats_-_their_points_and_characteristics_-_with_curiosities_of_cat_life,_and_a_chapter_on_feline_ailments_).webp"
+      }
+    ]
+  },
+  {
+    "name": "Adulis",
+    "region": "Eritrea",
+    "lat": 15.263611111,
+    "lon": 39.660555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/er/media/coats/adulis.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x600:04435264e77d42f5",
+    "alternatives": [
+      {
+        "file": "adulis.jpg",
+        "commons": "adulis.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tiyo",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
+    "lat": 14.690833333,
+    "lon": 40.965555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/er/media/coats/tiyo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:96e6fd2ed6315d48",
+    "alternatives": [
+      {
+        "file": "tiyo.jpg",
+        "commons": "Tiyo_Logo.png"
+      }
+    ]
+  },
+  {
+    "name": "Logo Anseba",
+    "region": "Eritrea",
+    "lat": 15.3979,
+    "lon": 38.7126,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/er/media/coats/logo-anseba.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:lo",
+    "contentHash": "jpg:100x10:9985d7713a7778c2",
+    "alternatives": [
+      {
+        "file": "logo-anseba.jpg",
+        "commons": "Logo_Anseba_(district).png"
+      }
+    ]
+  },
+  {
+    "name": "Bure",
+    "region": "Eritrea",
+    "lat": 12.6167,
+    "lon": 42.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/er/media/coats/bure.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:lo",
+    "contentHash": "jpg:100x10:25768850f10b15de",
+    "alternatives": [
+      {
+        "file": "bure.jpg",
+        "commons": "Coat_of_Arms_of_Bureysky_rayon_(Amur_oblast).png"
       }
     ]
   },
   {
     "name": "Adi Quala",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.638333333,
     "lon": 38.829444444,
     "file": "",
@@ -69,31 +252,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Adulis",
-    "region": "Okres Eritrea",
-    "lat": 15.263611111,
-    "lon": 39.660555555,
-    "file": "Adulis_(8529061940).jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/er/media/coats/adulis.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "adulis.jpg",
-        "commons": "Adulis_(8529061940).jpg",
-        "sources": [
-          "enwiki"
-        ]
-      }
-    ]
-  },
-  {
     "name": "Agordat",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.55,
     "lon": 37.883333333,
     "file": "",
@@ -101,11 +268,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dogali",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ሰሜናዊ ቀይሕ ባሕሪ",
     "lat": 15.601666666,
     "lon": 39.305555555,
     "file": "",
@@ -113,31 +284,47 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Edd",
-    "region": "Okres Eritrea",
-    "lat": 13.933333333,
-    "lon": 41.7,
-    "file": "Wiktionary-logo-en-v2.svg",
+    "name": "Emahmime",
+    "region": "ዞባ ሰሜናዊ ቀይሕ ባሕሪ",
+    "lat": 17.38262,
+    "lon": 38.548646,
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/er/media/coats/edd.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "edd.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Forto",
+    "region": "Eritrea",
+    "lat": 15.6954,
+    "lon": 36.9713,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Nefasit",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.333333333,
     "lon": 39.061944444,
     "file": "",
@@ -145,47 +332,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Q66057705",
-    "region": "Okres Eritrea",
-    "lat": 14.552780555,
-    "lon": 39.403333333,
+    "name": "Quatit",
+    "region": "ዞባ ደቡብ",
+    "lat": 14.813888888,
+    "lon": 39.220555555,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Rahayta",
-    "region": "Okres Eritrea",
-    "lat": 12.72694444,
-    "lon": 43.08416667,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Zula",
-    "region": "Okres Eritrea",
-    "lat": 15.25,
-    "lon": 39.666666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "መንደፈራ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.883333333,
     "lon": 38.816666666,
     "file": "",
@@ -193,11 +364,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ምጽዋዕ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.6,
     "lon": 39.433333333,
     "file": "",
@@ -205,11 +380,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ሰንዓፈ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.7,
     "lon": 39.416666666,
     "file": "",
@@ -217,11 +396,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "ቅላመት",
+    "region": "Eritrea",
+    "lat": 16.0797,
+    "lon": 38.5793,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "በይሉል",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 13.263888888,
     "lon": 42.334722222,
     "file": "",
@@ -229,11 +428,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ባረንቱ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.116666666,
     "lon": 37.6,
     "file": "",
@@ -241,11 +444,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ተሰነይ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.11,
     "lon": 36.6575,
     "file": "",
@@ -253,11 +460,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ናቕፋ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 16.666666666,
     "lon": 38.466666666,
     "file": "",
@@ -265,11 +476,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ኣስመራ",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ማእከል",
     "lat": 15.333333333,
     "lon": 38.916666666,
     "file": "Asmara coats of arms with transparent background.png",
@@ -277,11 +492,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ከረን",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.783333333,
     "lon": 38.45,
     "file": "",
@@ -289,23 +508,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "ዓሳብ",
-    "region": "Okres Eritrea",
-    "lat": 13.010277777,
-    "lon": 42.744166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ዓዲ ቀይሕ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.833333333,
     "lon": 39.366666666,
     "file": "",
@@ -313,11 +524,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ደቀምሓረ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.07,
     "lon": 39.0475,
     "file": "",
@@ -325,11 +540,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ጊንዳዕ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.45,
     "lon": 39.083333333,
     "file": "",
@@ -337,11 +556,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Abacheri",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
     "lat": 14.183333333,
     "lon": 41.5,
     "file": "",
@@ -349,11 +572,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Abaredda",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.416666666,
     "lon": 37.6,
     "file": "",
@@ -361,11 +588,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Adi Ali Bakit",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.616666666,
     "lon": 38.366666666,
     "file": "",
@@ -373,11 +604,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Adi Tekelezan",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.567222222,
     "lon": 38.778611111,
     "file": "",
@@ -385,23 +620,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Ameli",
-    "region": "Okres Eritrea",
-    "lat": 14.793333333,
-    "lon": 36.935277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Anfila",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.7833,
     "lon": 40.8333,
     "file": "",
@@ -409,11 +636,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Arbaroba",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.34592,
     "lon": 39.00812,
     "file": "",
@@ -421,11 +652,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Arcugi",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.65,
     "lon": 36.833333333,
     "file": "",
@@ -433,11 +668,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Areza",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.93333333,
     "lon": 38.56666667,
     "file": "",
@@ -445,11 +684,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Arsinoe",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 12.70986,
     "lon": 43.13109,
     "file": "",
@@ -457,11 +700,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Baresa",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.4,
     "lon": 39.2,
     "file": "",
@@ -469,11 +716,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bishia",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.483888888,
     "lon": 37.544722222,
     "file": "",
@@ -481,23 +732,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Bure",
-    "region": "Okres Eritrea",
-    "lat": 12.6167,
-    "lon": 42.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Carobel",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ዓንሰባ",
     "lat": 15.566666666,
     "lon": 37.95,
     "file": "",
@@ -505,11 +748,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dairo Paulos",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.278055555,
     "lon": 38.869722222,
     "file": "",
@@ -517,11 +764,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Debarwa",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.091630555,
     "lon": 38.833,
     "file": "",
@@ -529,11 +780,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Eiraeiro prison",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.709482,
     "lon": 38.958349,
     "file": "",
@@ -541,11 +796,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Elabered Subregion",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ዓንሰባ",
     "lat": 15.7106,
     "lon": 38.6286,
     "file": "",
@@ -553,11 +812,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Elabored",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.7106,
     "lon": 38.6286,
     "file": "",
@@ -565,11 +828,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Embatkalla",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.39932,
     "lon": 39.07674,
     "file": "",
@@ -577,11 +844,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Filfil",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ሰሜናዊ ቀይሕ ባሕሪ",
     "lat": 15.633333333,
     "lon": 38.933333333,
     "file": "",
@@ -589,11 +860,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Foro",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.259166666,
     "lon": 39.621111111,
     "file": "",
@@ -601,11 +876,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ghela'elo",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.1,
     "lon": 40.05,
     "file": "",
@@ -613,11 +892,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gogne",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.085,
     "lon": 37.401944444,
     "file": "",
@@ -625,11 +908,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Golluj",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.75,
     "lon": 36.71666667,
     "file": "",
@@ -637,11 +924,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hagaz",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.70222222,
     "lon": 38.27611111,
     "file": "",
@@ -649,11 +940,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Halib Mentel",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ዓንሰባ",
     "lat": 15.743888888,
     "lon": 38.551111111,
     "file": "",
@@ -661,11 +956,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Haykota",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.181666666,
     "lon": 37.074722222,
     "file": "",
@@ -673,11 +972,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Himberti",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ማእከል",
     "lat": 15.26,
     "lon": 38.73472222,
     "file": "",
@@ -685,11 +988,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Keren Subregion",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ዓንሰባ",
     "lat": 15.783333333,
     "lon": 38.45,
     "file": "",
@@ -697,11 +1004,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kerkebet",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ዓንሰባ",
     "lat": 16.3,
     "lon": 37.4,
     "file": "",
@@ -709,11 +1020,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kerora",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ሰሜናዊ ቀይሕ ባሕሪ",
     "lat": 17.701258,
     "lon": 38.365427,
     "file": "",
@@ -721,11 +1036,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Keru",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ጋሽ ባርካ",
     "lat": 15.583333333,
     "lon": 37.25,
     "file": "",
@@ -733,11 +1052,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Keskese",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.746944444,
     "lon": 39.424722222,
     "file": "",
@@ -745,11 +1068,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mai Atal",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.56823,
     "lon": 39.23244,
     "file": "",
@@ -757,11 +1084,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Markaughe",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.35,
     "lon": 37.366666666,
     "file": "",
@@ -769,23 +1100,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Matara",
-    "region": "Okres Eritrea",
-    "lat": 14.674722222,
-    "lon": 39.424722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mersa Fatma",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.9008,
     "lon": 40.3136,
     "file": "",
@@ -793,11 +1116,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mescul",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.3,
     "lon": 37.5,
     "file": "",
@@ -805,11 +1132,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mogolo",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.311944444,
     "lon": 37.641944444,
     "file": "",
@@ -817,11 +1148,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Molki",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.885518,
     "lon": 38.2329605,
     "file": "",
@@ -829,11 +1164,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Omhajer",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.323006,
     "lon": 36.653198,
     "file": "",
@@ -841,11 +1180,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12080200",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
     "lat": 14.978888888,
     "lon": 40.533611111,
     "file": "",
@@ -853,11 +1196,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12103187",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
     "lat": 14.907777777,
     "lon": 40.626666666,
     "file": "",
@@ -865,11 +1212,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12122246",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
     "lat": 14.729722222,
     "lon": 40.777222222,
     "file": "",
@@ -877,11 +1228,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12124476",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
     "lat": 14.88444444,
     "lon": 40.685,
     "file": "",
@@ -889,11 +1244,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12130013",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
     "lat": 14.505,
     "lon": 41.28722222,
     "file": "",
@@ -901,11 +1260,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12150816",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
     "lat": 14.724722222,
     "lon": 40.828333333,
     "file": "",
@@ -913,11 +1276,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12167616",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
     "lat": 14.78666667,
     "lon": 40.735,
     "file": "",
@@ -925,11 +1292,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q138647432",
-    "region": "Okres Eritrea",
+    "region": "ምጽዋዕ",
     "lat": 15.6094313,
     "lon": 39.4753036,
     "file": "",
@@ -937,11 +1308,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2902458",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 13.24222222,
     "lon": 42.30888889,
     "file": "",
@@ -949,11 +1324,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3705250",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.41666667,
     "lon": 38.76666667,
     "file": "",
@@ -961,11 +1340,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Rahayta",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
+    "lat": 12.72694444,
+    "lon": 43.08416667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Segeneiti",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.053611111,
     "lon": 39.189166666,
     "file": "",
@@ -973,11 +1372,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sela",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 16.88333333,
     "lon": 37.6,
     "file": "",
@@ -985,11 +1388,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sembel",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ማእከል",
     "lat": 15.306858333,
     "lon": 38.888647222,
     "file": "",
@@ -997,11 +1404,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Serejeka",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.4825,
     "lon": 38.86361111,
     "file": "",
@@ -1009,11 +1420,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "She'eb",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.852222222,
     "lon": 39.049444444,
     "file": "",
@@ -1021,11 +1436,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tauda",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.166666666,
     "lon": 37.466666666,
     "file": "",
@@ -1033,23 +1452,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Tiyo",
-    "region": "Okres Eritrea",
-    "lat": 14.690833333,
-    "lon": 40.965555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tsazega",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.3497,
     "lon": 38.7997,
     "file": "",
@@ -1057,11 +1468,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tse'azega",
-    "region": "Okres Eritrea",
+    "region": "ዞባ ማእከል",
     "lat": 15.34842428,
     "lon": 38.798470317,
     "file": "",
@@ -1069,11 +1484,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tzada-Cristian",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.33333333,
     "lon": 38.85,
     "file": "",
@@ -1081,11 +1500,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ሕርጊጎ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 15.533333333,
     "lon": 39.45,
     "file": "",
@@ -1093,11 +1516,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ሻምቡቆ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.919166666,
     "lon": 37.835555555,
     "file": "",
@@ -1105,11 +1532,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ባድመ",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 14.716666666,
     "lon": 37.8,
     "file": "",
@@ -1117,11 +1548,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ኣፍዓበት",
-    "region": "Okres Eritrea",
+    "region": "Eritrea",
     "lat": 16.183333333,
     "lon": 38.683333333,
     "file": "",
@@ -1129,6 +1564,26 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "ኤርትራ",
+    "region": "Eritrea",
+    "lat": 15.483333,
+    "lon": 38.25,
+    "file": "Emblem of Eritrea (or argent azur).svg",
+    "flagFile": "Flag of Eritrea.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

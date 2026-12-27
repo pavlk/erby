@@ -1,32 +1,73 @@
 name	region	lat	lon	tier	coa_file	coa_url	coa_dim	flag_file	flag_url	flag_dim
-Brazzaville	Okres Republic of the Congo	-4.269444444	15.271111111	town	Coat of arms of Brazzaville.svg		0x0			0x0
-Dolisie	Okres Republic of the Congo	-4.200555555	12.679166666	town			0x0			0x0
-Pointe-Noire	Okres Republic of the Congo	-4.7975	11.850277777	town	Coat of arms of Pointe-Noire.svg		0x0	Flag of Pointe-Noire, Congo.svg		0x0
-Ouesso	Okres Republic of the Congo	1.610555555	16.051388888	town			0x0			0x0
-Impfondo	Okres Republic of the Congo	1.618611111	18.062222222	town			0x0			0x0
-Nkayi	Okres Republic of the Congo	-4.184166666	13.288333333	town			0x0			0x0
-Abala	Okres Republic of the Congo	-1.333916666	15.519944444	town			0x0			0x0
-Mossaka	Okres Republic of the Congo	-1.225833333	16.794722222	town			0x0			0x0
-Okoyo	Okres Republic of the Congo	-1.46666667	15.08333333	town			0x0			0x0
-Gamboma	Okres Republic of the Congo	-1.871111111	15.878055555	town			0x0			0x0
-Mont-Bélo	Okres Republic of the Congo	-4.14277778	12.91361111	town			0x0			0x0
-Louvakou	Okres Republic of the Congo	-4.21805556	12.69888889	town			0x0			0x0
-Edou	Okres Republic of the Congo	-1.114166666	15.957777777	village			0x0			0x0
-Loukoléla	Okres Republic of the Congo	-1.038055555	17.111666666	village			0x0			0x0
-Djeno	Okres Republic of the Congo	-4.9225	11.948055555	village			0x0			0x0
-Mayoko	Okres Republic of the Congo	-2.284444444	12.808333333	village			0x0			0x0
-Loubetsi	Okres Republic of the Congo	-3.793253373	12.266135988	village			0x0			0x0
-Renéville	Okres Republic of the Congo	-3.985555555	14.629444444	village			0x0			0x0
-Ngo	Okres Republic of the Congo	-2.485278	15.747222	village			0x0			0x0
-Bambama	Okres Republic of the Congo	-2.54056	13.54611	village			0x0			0x0
-Kakamoéka	Okres Republic of the Congo	-4.13083	12.0675	village			0x0			0x0
-Louingui	Okres Republic of the Congo	-4.4727223	14.7524071	village			0x0			0x0
-Vindza	Okres Republic of the Congo	-3.41806	14.55	village			0x0			0x0
-Ollombo	Okres Republic of the Congo	-1.2668861	15.8854139	village			0x0			0x0
-Komono	Okres Republic of the Congo	-3.2775	13.22056	village			0x0			0x0
-Kinkembo	Okres Republic of the Congo	-4.23222	14.20222	village			0x0			0x0
-Ntokou	Okres Republic of the Congo	0.02639	16.33389	village			0x0			0x0
-Hamon	Okres Republic of the Congo	-4.189444444	14.807777777	village			0x0			0x0
-Paris	Okres Republic of the Congo	1.554598	15.632644	village			0x0			0x0
-Quartier Moukondo	Okres Republic of the Congo	-4.2363039	15.2010636	village			0x0			0x0
-communauté urbaine de Tchiamba-Nzassi	Okres Republic of the Congo	-4.986111111	12.040277777	village			0x0			0x0
+Brazzaville	Afrique-Équatoriale française	-4.269444444	15.271111111	town	Coat of arms of Brazzaville.svg	data/cg/media/coats/brazzaville.svg	SVG		data/cg/media/flags/brazzaville.svg	SVG_WIDE
+Ewo	Cuvette-Ouest	-0.874166666	14.816666666	town		data/cg/media/coats/ewo.svg	SVG		data/cg/media/flags/ewo.svg	SVG_WIDE
+Makabana	district de Makabana	-3.483333333	12.606666666	town		data/cg/media/coats/makabana.svg	SVG		data/cg/media/flags/makabana.svg	SVG
+Mossaka	Mossaka	-1.225833333	16.794722222	town		data/cg/media/coats/mossaka.svg	SVG		data/cg/media/flags/mossaka.svg	SVG
+Mouyondzi	district de Mouyondzi	-3.995555555	13.921944444	town		data/cg/media/coats/mouyondzi.svg	SVG		data/cg/media/flags/mouyondzi.svg	SVG
+Oyo	Cuvette	-1.160277777	15.973611111	town		data/cg/media/coats/oyo.svg	SVG			0x0
+Pointe-Noire	département de Pointe-Noire	-4.7975	11.850277777	town	Coat of arms of Pointe-Noire.svg	data/cg/media/coats/pointe-noire.svg	SVG	Flag of Pointe-Noire, Congo.svg	data/cg/media/flags/pointe-noire.svg	SVG_WIDE
+Sibiti	Lékoumou	-3.685	13.351111111	town		data/cg/media/coats/sibiti.svg	SVG		data/cg/media/flags/sibiti.svg	SVG
+Hamon	Pool	-4.193333333	14.7975	village		data/cg/media/coats/hamon.svg	SVG		data/cg/media/flags/hamon.svg	SVG_WIDE
+Kari	Lékoumou	-2.983333333	13.55	village		data/cg/media/coats/kari.svg	SVG			0x0
+Komono	Lékoumou	-3.2775	13.22056	village		data/cg/media/coats/komono.alt1.svg	SVG		data/cg/media/flags/komono.svg	SVG_WIDE
+Loubetsi	Niari	-3.793253373	12.266135988	village		data/cg/media/coats/loubetsi.svg	SVG		data/cg/media/flags/loubetsi.svg	SVG_WIDE
+Ngo	Republic of the Congo	-2.485278	15.747222	village		data/cg/media/coats/ngo.svg	SVG			0x0
+Ollombo	Plateaux	-1.2668861	15.8854139	village		data/cg/media/coats/ollombo.svg	SVG		data/cg/media/flags/ollombo.svg	SVG
+Paris	département de la Sangha	1.554598	15.632644	village		data/cg/media/coats/paris.svg	SVG		data/cg/media/flags/paris.svg	SVG_WIDE
+République du Congo	Republic of the Congo	-0.75	15.383330555	village	Coat of arms of the Republic of the Congo.svg	data/cg/media/coats/republique-du-congo.svg	SVG	Flag of the Republic of the Congo.svg	data/cg/media/flags/republique-du-congo.svg	SVG_WIDE
+Etoumbi	Cuvette-Ouest	0.020833333	14.893333333	town		data/cg/media/coats/etoumbi.svg	SVG_WIDE		data/cg/media/flags/etoumbi.svg	SVG_WIDE
+Abala	Plateaux	-1.333916666	15.519944444	town			0x0			0x0
+Bouansa	Bouenza	-4.21861111	13.76166667	town			0x0		data/cg/media/flags/bouansa.svg	SVG
+Boundji	Boundji	-1.026388888	15.347777777	town			0x0		data/cg/media/flags/boundji.svg	SVG
+Bétou	Dongou	3.059444444	18.514166666	town			0x0		data/cg/media/flags/betou.svg	SVG_WIDE
+Divénié	Divénié	-2.707222222	12.027777777	town			0x0		data/cg/media/flags/divenie.svg	SVG
+Djambala	Plateaux	-2.54	14.751944444	town			0x0		data/cg/media/flags/djambala.svg	SVG_WIDE
+Dolisie	Niari	-4.200555555	12.679166666	town			0x0		data/cg/media/flags/dolisie.svg	SVG_WIDE
+Dongou	Dongou	2.044722222	18.0525	town			0x0		data/cg/media/flags/dongou.svg	SVG
+Gamboma	Nkéni-Alima	-1.871111111	15.878055555	town			0x0		data/cg/media/flags/gamboma.svg	SVG
+Impfondo	Likouala	1.618611111	18.062222222	town			0x0		data/cg/media/flags/impfondo.svg	SVG_WIDE
+Kibangou	Niari	-3.482222222	12.317777777	town			0x0		data/cg/media/flags/kibangou.svg	SVG
+Kinkala	Pool	-4.356666666	14.758888888	town			0x0		data/cg/media/flags/kinkala.svg	SVG
+Kintélé	Pool	-4.135833333	15.349166666	town			0x0		data/cg/media/flags/kintele.svg	SVG
+Loango	Kouilou	-4.656111111	11.811388888	town			0x0			0x0
+Loudima	district de Loudima	-4.112222222	13.06	town			0x0		data/cg/media/flags/loudima.svg	SVG
+Loutété	Bouenza	-4.297222222	13.855555555	town			0x0		data/cg/media/flags/loutete.svg	SVG
+Louvakou	Niari	-4.21805556	12.69888889	town			0x0		data/cg/media/flags/louvakou.svg	SVG
+Madingo-Kayes	Madingo-Kayes	-4.431111111	11.701944444	town			0x0		data/cg/media/flags/madingo-kayes.svg	SVG
+Madingou	Bouenza	-4.164166666	13.551666666	town			0x0		data/cg/media/flags/madingou.svg	SVG
+Makoua	Makoua	-0.006666666	15.618055555	town			0x0		data/cg/media/flags/makoua.svg	SVG
+Mindouli	Pool	-4.274722222	14.3575	town			0x0		data/cg/media/flags/mindouli.svg	SVG
+Mont-Bélo	district de Loudima	-4.14277778	12.91361111	town			0x0		data/cg/media/flags/mont-belo.svg	SVG_WIDE
+Mossendjo	Niari	-2.945277777	12.715555555	town			0x0		data/cg/media/flags/mossendjo.svg	SVG_WIDE
+Nkayi	Bouenza	-4.184166666	13.288333333	town			0x0		data/cg/media/flags/nkayi.svg	SVG_WIDE
+Okoyo	Okoyo	-1.46666667	15.08333333	town			0x0		data/cg/media/flags/okoyo.svg	SVG
+Ouesso	département de la Sangha	1.610555555	16.051388888	town			0x0		data/cg/media/flags/ouesso.svg	SVG_WIDE
+Owando	Cuvette	-0.483333333	15.8975	town			0x0		data/cg/media/flags/owando.svg	SVG
+Pokola	département de la Sangha	1.411666666	16.322777777	town			0x0		data/cg/media/flags/pokola.svg	SVG_WIDE
+Bambama	Lékoumou	-2.54056	13.54611	village			0x0		data/cg/media/flags/bambama.svg	SVG
+Bounda	département de la Sangha	2.19722	16.095	village			0x0		data/cg/media/flags/bounda.svg	SVG_WIDE
+Djeno	Tchiamba-Nzassi	-4.9225	11.948055555	village			0x0		data/cg/media/flags/djeno.svg	SVG
+Edou	Cuvette	-1.114166666	15.957777777	village			0x0		data/cg/media/flags/edou.svg	SVG
+Kabadisou	Bouenza	-4.583611111	13.485555555	village			0x0			0x0
+Kakamoéka	Kouilou	-4.13083	12.0675	village			0x0		data/cg/media/flags/kakamoeka.svg	SVG_WIDE
+Kikouangou	Pool	-4.065	14.339444444	village			0x0			0x0
+Kingondala-Tsanga	Bouenza	-4.475833333	13.706388888	village			0x0			0x0
+Kinkembo	district de Mindouli	-4.23222	14.20222	village			0x0		data/cg/media/flags/kinkembo.svg	SVG_WIDE
+Kinkengué	Bouenza	-4.533333333	13.7	village			0x0			0x0
+Louingui	Pool	-4.4727223	14.7524071	village			0x0		data/cg/media/flags/louingui.svg	SVG
+Loukoléla	Cuvette	-1.038055555	17.111666666	village			0x0		data/cg/media/flags/loukolela.svg	SVG
+Mambangue	Likouala	-0.736666666	17.466111111	village			0x0			0x0
+Mayoko	Niari	-2.28	12.81	village			0x0		data/cg/media/flags/mayoko.svg	SVG
+Mozolonmba	Cuvette	-0.682777777	17.175833333	village			0x0			0x0
+Mpouo	Pool	-3.475833333	14.369722222	village			0x0			0x0
+Ngouane	Cuvette	-1.131944444	15.968055555	village			0x0			0x0
+Ntokou	Cuvette	0.02639	16.33389	village			0x0		data/cg/media/flags/ntokou.svg	SVG
+Olongone	Cuvette	-0.955277777	15.411666666	village			0x0			0x0
+Ouésso	département de la Sangha	1.613333	16.051667	village			0x0		data/cg/media/flags/ouesso.svg	SVG_WIDE
+Quartier Moukondo	Brazzaville	-4.2363039	15.2010636	village			0x0		data/cg/media/flags/quartier-moukondo.svg	SVG_WIDE
+Renéville	Pool	-3.985555555	14.629444444	village			0x0			0x0
+Sossolo	Cuvette	-0.891666666	17.130277777	village			0x0			0x0
+Titi, Republic of the Congo	Niari	-2.44417	12.3167	village			0x0			0x0
+Touboula	Brazzaville	-4.369444444	15.139722222	village			0x0			0x0
+Vindza	Republic of the Congo	-3.41806	14.55	village			0x0		data/cg/media/flags/vindza.svg	SVG
+communauté urbaine de Tchiamba-Nzassi	Kouilou	-4.986111111	12.040277777	village			0x0			0x0

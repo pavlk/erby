@@ -1,7 +1,7 @@
 [
   {
     "name": "Bargala",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.798888888,
     "lon": 22.29,
     "file": "",
@@ -9,47 +9,62 @@
     "tier": "town",
     "localPath": "data/mk/media/coats/bargala.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9cc76b91e125e618",
+    "alternatives": [
+      {
+        "file": "bargala.svg",
+        "commons": "bargala.svg"
+      }
+    ]
   },
   {
-    "name": "Dellçeva",
-    "region": "Okres North Macedonia",
-    "lat": 41.966111111,
-    "lon": 22.774722222,
+    "name": "Gjevgjelia",
+    "region": "North Macedonia",
+    "lat": 41.139166666,
+    "lon": 22.5025,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/mk/media/coats/dell-eva.svg",
+    "localPath": "data/mk/media/coats/gjevgjelia.svg",
     "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Koçani",
-    "region": "Okres North Macedonia",
-    "lat": 41.921111111,
-    "lon": 22.411388888,
-    "file": "Coat of arms of Kočani Municipality.svg",
-    "flagFile": "Flag of Kocani Municipality, North Macedonia.svg",
-    "tier": "town",
-    "localPath": "data/mk/media/coats/ko-ani.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:71920c02b0ec1f2d",
+    "alternatives": [
+      {
+        "file": "gjevgjelia.svg",
+        "commons": "gjevgjelia.svg"
+      }
+    ]
   },
   {
     "name": "Kriva Pallanka",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.201666666,
     "lon": 22.331666666,
     "file": "Coat of arms of Kriva Palanka Municipality.svg",
     "flagFile": "Flag of Kriva Palanka Municipality, North Macedonia.svg",
     "tier": "town",
     "localPath": "data/mk/media/coats/kriva-pallanka.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "kriva-pallanka.svg",
+        "commons": "kriva-pallanka.svg"
+      }
+    ]
   },
   {
     "name": "Manastiri",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.031944444,
     "lon": 21.334722222,
     "file": "Coat of arms of Bitola Municipality.svg",
@@ -57,23 +72,41 @@
     "tier": "town",
     "localPath": "data/mk/media/coats/manastiri.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:db08287c2a754ea3",
+    "alternatives": [
+      {
+        "file": "manastiri.svg",
+        "commons": "manastiri.svg"
+      }
+    ]
   },
   {
     "name": "Prilepi",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.346388888,
     "lon": 21.554166666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mk/media/coats/prilepi.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "prilepi.svg",
+        "commons": "prilepi.svg"
+      }
+    ]
   },
   {
     "name": "Selemli",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.1503,
     "lon": 22.6172,
     "file": "",
@@ -81,11 +114,20 @@
     "tier": "town",
     "localPath": "data/mk/media/coats/selemli.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6341f06c3362755e",
+    "alternatives": [
+      {
+        "file": "selemli.svg",
+        "commons": "selemli.svg"
+      }
+    ]
   },
   {
     "name": "Shkupi",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.996111111,
     "lon": 21.431666666,
     "file": "Coat of arms of Skopje.svg",
@@ -93,23 +135,41 @@
     "tier": "town",
     "localPath": "data/mk/media/coats/shkupi.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ce03d4e73a2bc935",
+    "alternatives": [
+      {
+        "file": "shkupi.svg",
+        "commons": "shkupi.svg"
+      }
+    ]
   },
   {
     "name": "Shtipi",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.735833333,
     "lon": 22.191388888,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mk/media/coats/shtipi.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "shtipi.svg",
+        "commons": "shtipi.svg"
+      }
+    ]
   },
   {
     "name": "Struga",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.1775,
     "lon": 20.678888888,
     "file": "Coat of arms of Struga Municipality.svg",
@@ -117,11 +177,20 @@
     "tier": "town",
     "localPath": "data/mk/media/coats/struga.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:2527d00ac178b5eb",
+    "alternatives": [
+      {
+        "file": "struga.svg",
+        "commons": "struga.svg"
+      }
+    ]
   },
   {
     "name": "Strumica",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.4375,
     "lon": 22.643055555,
     "file": "Coat of arms of Strumica Municipality.svg",
@@ -129,23 +198,41 @@
     "tier": "town",
     "localPath": "data/mk/media/coats/strumica.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:47470a14e16ab0ce",
+    "alternatives": [
+      {
+        "file": "strumica.svg",
+        "commons": "strumica.svg"
+      }
+    ]
   },
   {
     "name": "Tetova",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.010277777,
     "lon": 20.971388888,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mk/media/coats/tetova.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "tetova.svg",
+        "commons": "tetova.svg"
+      }
+    ]
   },
   {
     "name": "Velesi",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.715277777,
     "lon": 21.775277777,
     "file": "Coat of arms of Veles Municipality.svg",
@@ -153,35 +240,41 @@
     "tier": "town",
     "localPath": "data/mk/media/coats/velesi.svg",
     "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Gjugjanci Poshtëm",
-    "region": "Okres North Macedonia",
-    "lat": 41.966944444,
-    "lon": 21.956666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mk/media/coats/gjugjanci-posht-m.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:09920642024a5c62",
+    "alternatives": [
+      {
+        "file": "velesi.svg",
+        "commons": "velesi.svg"
+      }
+    ]
   },
   {
     "name": "Kallugjerci",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.6608,
     "lon": 21.2411,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mk/media/coats/kallugjerci.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "kallugjerci.svg",
+        "commons": "kallugjerci.svg"
+      }
+    ]
   },
   {
     "name": "Karpoš",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.1555,
     "lon": 21.7347,
     "file": "",
@@ -189,59 +282,62 @@
     "tier": "village",
     "localPath": "data/mk/media/coats/karpos.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:463cb435b6cea360",
+    "alternatives": [
+      {
+        "file": "karpos.svg",
+        "commons": "karpos.svg"
+      }
+    ]
   },
   {
     "name": "Lupishti",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.6586,
     "lon": 21.1308,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mk/media/coats/lupishti.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "lupishti.svg",
+        "commons": "lupishti.svg"
+      }
+    ]
   },
   {
     "name": "Melnica",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.64166667,
     "lon": 21.59,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mk/media/coats/melnica.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Orahi (Nagoriç i Vjetër)",
-    "region": "Okres North Macedonia",
-    "lat": 42.1711,
-    "lon": 21.9528,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mk/media/coats/orahi-nagori-i-vjet-r.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Orizari i Poshtëm",
-    "region": "Okres North Macedonia",
-    "lat": 42.04,
-    "lon": 21.425,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mk/media/coats/orizari-i-posht-m.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "melnica.svg",
+        "commons": "melnica.svg"
+      }
+    ]
   },
   {
     "name": "Pržino",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.977151,
     "lon": 21.4306334,
     "file": "",
@@ -249,83 +345,104 @@
     "tier": "village",
     "localPath": "data/mk/media/coats/przino.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ce03d4e73a2bc935",
+    "alternatives": [
+      {
+        "file": "przino.svg",
+        "commons": "przino.svg"
+      }
+    ]
   },
   {
     "name": "Radishani",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.06111,
     "lon": 21.44778,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mk/media/coats/radishani.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "radishani.svg",
+        "commons": "radishani.svg"
+      }
+    ]
   },
   {
     "name": "Sanakosi",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.883,
     "lon": 20.893,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mk/media/coats/sanakosi.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Stençe",
-    "region": "Okres North Macedonia",
-    "lat": 41.87416,
-    "lon": 21.00236,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mk/media/coats/sten-e.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Sëllpa",
-    "region": "Okres North Macedonia",
-    "lat": 41.780833333,
-    "lon": 21.684444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mk/media/coats/s-llpa.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "sanakosi.svg",
+        "commons": "sanakosi.svg"
+      }
+    ]
   },
   {
     "name": "Teferiqi",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.173333333,
     "lon": 20.648333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mk/media/coats/teferiqi.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "teferiqi.svg",
+        "commons": "teferiqi.svg"
+      }
+    ]
   },
   {
     "name": "Zhivinja",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.979166666,
     "lon": 21.808888888,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mk/media/coats/zhivinja.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79ba538779c7051a",
+    "alternatives": [
+      {
+        "file": "zhivinja.svg",
+        "commons": "zhivinja.svg"
+      }
+    ]
   },
   {
     "name": "Ohri",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.116944444,
     "lon": 20.801944444,
     "file": "Coat of Arms of the Municipality of Ohrid (North Macedonia).png",
@@ -333,23 +450,20 @@
     "tier": "town",
     "localPath": "data/mk/media/coats/ohri.jpg",
     "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Gjevgjelia",
-    "region": "Okres North Macedonia",
-    "lat": 41.139166666,
-    "lon": 22.5025,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mk/media/coats/gjevgjelia.svg",
-    "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:786x800:dedaafa675eb2c40",
+    "alternatives": [
+      {
+        "file": "ohri.jpg",
+        "commons": "ohri.jpg"
+      }
+    ]
   },
   {
     "name": "Alalkomenai",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.27583333,
     "lon": 21.315,
     "file": "",
@@ -357,11 +471,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Antania",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.206666666,
     "lon": 21.718055555,
     "file": "",
@@ -369,11 +487,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Antigonia",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.498,
     "lon": 22.103,
     "file": "",
@@ -381,11 +503,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bryanium",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.24083,
     "lon": 21.21909,
     "file": "",
@@ -393,11 +519,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bylazora",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.846944444,
     "lon": 21.912222222,
     "file": "",
@@ -405,11 +535,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Dellçeva",
+    "region": "North Macedonia",
+    "lat": 41.966111111,
+    "lon": 22.774722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dibra",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.525,
     "lon": 20.527222222,
     "file": "",
@@ -417,11 +567,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dojran",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.17916667,
     "lon": 22.72472222,
     "file": "",
@@ -429,11 +583,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gorna Maala (Kozjak)",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.058333,
     "lon": 21.042222,
     "file": "",
@@ -441,11 +599,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Idomenae",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.27754,
     "lon": 22.49376,
     "file": "",
@@ -453,11 +615,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Koçani",
+    "region": "North Macedonia",
+    "lat": 41.921111111,
+    "lon": 22.411388888,
+    "file": "Coat of arms of Kočani Municipality.svg",
+    "flagFile": "Flag of Kocani Municipality, North Macedonia.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Liknidos",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.114136,
     "lon": 20.79645,
     "file": "",
@@ -465,11 +647,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lluke",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.3236,
     "lon": 22.2833,
     "file": "",
@@ -477,11 +663,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pelinca",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.228676,
     "lon": 21.825496,
     "file": "",
@@ -489,11 +679,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Stobi",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.55173889,
     "lon": 21.97497222,
     "file": "",
@@ -501,11 +695,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Styberra",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.24777778,
     "lon": 21.39555556,
     "file": "",
@@ -513,11 +711,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tabanoci",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.2147,
     "lon": 21.7083,
     "file": "",
@@ -525,11 +727,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tauresiumi",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.9001,
     "lon": 21.6134,
     "file": "",
@@ -537,11 +743,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Uscana",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.5136,
     "lon": 20.9688,
     "file": "",
@@ -549,11 +759,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Veles",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.775833333,
     "lon": 21.762777777,
     "file": "",
@@ -561,11 +775,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Batinci",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.91972,
     "lon": 21.48194,
     "file": "",
@@ -573,11 +791,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bogomila",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.593055555,
     "lon": 21.471666666,
     "file": "",
@@ -585,11 +807,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Brnarci",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.03472,
     "lon": 21.54611,
     "file": "",
@@ -597,11 +823,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bulachani",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.07056,
     "lon": 21.50278,
     "file": "",
@@ -609,11 +839,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dračevo",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.940828522,
     "lon": 21.516552528,
     "file": "",
@@ -621,11 +855,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Gjugjanci Poshtëm",
+    "region": "North Macedonia",
+    "lat": 41.966944444,
+    "lon": 21.956666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gorna Maala",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.348055555,
     "lon": 22.467777777,
     "file": "",
@@ -633,11 +887,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gorno Jabolchishte",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.7225,
     "lon": 21.48583,
     "file": "",
@@ -645,11 +903,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Grchec",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.98806,
     "lon": 21.33028,
     "file": "",
@@ -657,11 +919,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ilinden",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.995,
     "lon": 21.50833333,
     "file": "",
@@ -669,11 +935,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Jurumleri",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.96722,
     "lon": 21.55694,
     "file": "",
@@ -681,11 +951,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Karpoš III",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.0051794,
     "lon": 21.3975978,
     "file": "",
@@ -693,11 +967,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kisela Jabuka",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.034555555,
     "lon": 21.353805555,
     "file": "",
@@ -705,11 +983,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Korita",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.805833333,
     "lon": 21.026666666,
     "file": "",
@@ -717,11 +999,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Košišta",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.119166666,
     "lon": 20.791944444,
     "file": "",
@@ -729,11 +1015,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lag, Makedonski Brod",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.634444444,
     "lon": 21.231111111,
     "file": "",
@@ -741,11 +1031,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lagjja shqiptare e Krushevës",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.368055555,
     "lon": 21.246688888,
     "file": "",
@@ -753,11 +1047,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Matejche",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.12556,
     "lon": 21.59778,
     "file": "",
@@ -765,11 +1063,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mesokastro",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.114083333,
     "lon": 20.798694444,
     "file": "",
@@ -777,11 +1079,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mralino",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.95694,
     "lon": 21.60194,
     "file": "",
@@ -789,11 +1095,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Negotina",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.8786,
     "lon": 20.8839,
     "file": "",
@@ -801,11 +1111,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Novo Sella",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.028333333,
     "lon": 21.353611111,
     "file": "",
@@ -813,11 +1127,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Novo Selo",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.6033,
     "lon": 21.6492,
     "file": "",
@@ -825,11 +1143,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Orahi (Nagoriç i Vjetër)",
+    "region": "North Macedonia",
+    "lat": 42.1711,
+    "lon": 21.9528,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Orel",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.938333333,
     "lon": 21.974722222,
     "file": "",
@@ -837,11 +1175,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Orizari i Poshtëm",
+    "region": "North Macedonia",
+    "lat": 42.04,
+    "lon": 21.425,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pajko Maalo",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.998013,
     "lon": 21.434948,
     "file": "",
@@ -849,11 +1207,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pintija",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.953888888,
     "lon": 21.486111111,
     "file": "",
@@ -861,11 +1223,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ponikva resort",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.033611111,
     "lon": 22.353333333,
     "file": "",
@@ -873,11 +1239,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Prosek",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.408111111,
     "lon": 22.261555555,
     "file": "",
@@ -885,11 +1255,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12277181",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.084444444,
     "lon": 20.796944444,
     "file": "",
@@ -897,11 +1271,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12278917",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.034855,
     "lon": 21.30837,
     "file": "",
@@ -909,11 +1287,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12294892",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.993722222,
     "lon": 21.378194444,
     "file": "",
@@ -921,11 +1303,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q124257866",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.215499,
     "lon": 22.634631,
     "file": "",
@@ -933,11 +1319,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12904685",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.701388888,
     "lon": 22.888611111,
     "file": "",
@@ -945,11 +1335,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12905986",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.0202774,
     "lon": 21.3553188,
     "file": "",
@@ -957,11 +1351,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12908877",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.1725,
     "lon": 22.490555555,
     "file": "",
@@ -969,11 +1367,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q133256189",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.365555555,
     "lon": 21.253333333,
     "file": "",
@@ -981,11 +1383,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q133256240",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.366388888,
     "lon": 21.25,
     "file": "",
@@ -993,11 +1399,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q133256241",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.3725,
     "lon": 21.248611111,
     "file": "",
@@ -1005,11 +1415,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20564536",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.007777777,
     "lon": 21.346388888,
     "file": "",
@@ -1017,11 +1431,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20931864",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.762777777,
     "lon": 21.071666666,
     "file": "",
@@ -1029,11 +1447,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20932142",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.850555555,
     "lon": 22.511388888,
     "file": "",
@@ -1041,11 +1463,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20932189",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.20389,
     "lon": 21.57833,
     "file": "",
@@ -1053,11 +1479,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20932216",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.96889,
     "lon": 21.60139,
     "file": "",
@@ -1065,11 +1495,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20932274",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.01167,
     "lon": 21.31361,
     "file": "",
@@ -1077,11 +1511,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20932401",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.948888888,
     "lon": 21.842222222,
     "file": "",
@@ -1089,11 +1527,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20932448",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.651111111,
     "lon": 21.223055555,
     "file": "",
@@ -1101,11 +1543,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20935754",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.724722222,
     "lon": 21.157222222,
     "file": "",
@@ -1113,11 +1559,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20935773",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.96833,
     "lon": 21.23694,
     "file": "",
@@ -1125,11 +1575,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20936053",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.679444444,
     "lon": 21.1725,
     "file": "",
@@ -1137,11 +1591,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20936062",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.724166666,
     "lon": 21.712777777,
     "file": "",
@@ -1149,11 +1607,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20936087",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.927222222,
     "lon": 21.631111111,
     "file": "",
@@ -1161,11 +1623,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q31483666",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.94139,
     "lon": 21.41278,
     "file": "",
@@ -1173,11 +1639,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q31555619",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.05083,
     "lon": 21.50972,
     "file": "",
@@ -1185,11 +1655,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q31811663",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.11611,
     "lon": 21.85722,
     "file": "",
@@ -1197,11 +1671,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q4450924",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.697777777,
     "lon": 21.755277777,
     "file": "",
@@ -1209,11 +1687,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q56345113",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.147222222,
     "lon": 21.338888888,
     "file": "",
@@ -1221,11 +1703,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q85213785",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.873333333,
     "lon": 21.603055555,
     "file": "",
@@ -1233,11 +1719,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q85219491",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.09768889,
     "lon": 20.81503611,
     "file": "",
@@ -1245,11 +1735,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rečani (Veles)",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.723666666,
     "lon": 21.780472222,
     "file": "",
@@ -1257,11 +1751,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Romanovce",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.09472,
     "lon": 21.69306,
     "file": "",
@@ -1269,11 +1767,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rudniku",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.8431,
     "lon": 21.7569,
     "file": "",
@@ -1281,11 +1783,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Slupchane",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.17333,
     "lon": 21.62778,
     "file": "",
@@ -1293,11 +1799,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Srbinovska Maala",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.27333333,
     "lon": 22.33138889,
     "file": "",
@@ -1305,11 +1815,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Stena",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.37841,
     "lon": 22.40476,
     "file": "",
@@ -1317,11 +1831,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Stençe",
+    "region": "North Macedonia",
+    "lat": 41.87416,
+    "lon": 21.00236,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sushica",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.9578,
     "lon": 21.7803,
     "file": "",
@@ -1329,11 +1863,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Suvi Laki",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 41.562777777,
     "lon": 22.813611111,
     "file": "",
@@ -1341,11 +1879,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Sëllpa",
+    "region": "North Macedonia",
+    "lat": 41.780833333,
+    "lon": 21.684444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Triangla",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.000833333,
     "lon": 21.488333333,
     "file": "",
@@ -1353,11 +1911,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vaksince",
-    "region": "Okres North Macedonia",
+    "region": "North Macedonia",
     "lat": 42.206111111,
     "lon": 21.663055555,
     "file": "",
@@ -1365,6 +1927,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

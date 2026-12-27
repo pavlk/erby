@@ -1,7 +1,7 @@
 [
   {
     "name": "Andorra la Vella",
-    "region": "Okres Andorra",
+    "region": "Andorra la Vella",
     "lat": 42.507222222,
     "lon": 1.522222222,
     "file": "Emblem of Andorra la Vella.svg",
@@ -9,95 +9,219 @@
     "tier": "town",
     "localPath": "data/ad/media/coats/andorra-la-vella.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:09645c97a4743633",
+    "alternatives": [
+      {
+        "file": "andorra-la-vella.svg",
+        "commons": "andorra-la-vella.svg"
+      }
+    ]
   },
   {
-    "name": "Puiol del Piu",
-    "region": "Okres Andorra",
-    "lat": 42.5652,
-    "lon": 1.49159,
-    "file": "",
+    "name": "Encamp",
+    "region": "Encamp",
+    "lat": 42.51666667,
+    "lon": 1.56666667,
+    "file": "Escut d'Encamp.svg",
     "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "la Massana",
-    "region": "Okres Andorra",
-    "lat": 42.544354,
-    "lon": 1.515427,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ad/media/coats/la-massana.svg",
+    "tier": "town",
+    "localPath": "data/ad/media/coats/encamp.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:546e1ccfe89bb921",
+    "alternatives": [
+      {
+        "file": "encamp.alt4.svg",
+        "commons": "Coat_of_Arms_of_La_Massana.svg"
+      },
+      {
+        "file": "encamp.svg",
+        "commons": "Escut d'Encamp.svg"
+      },
+      {
+        "file": "encamp.alt2.svg",
+        "commons": "Coat_of_Arms_of_Encamp.svg"
+      },
+      {
+        "file": "encamp.alt3.svg",
+        "commons": "Blason_d%27Aragon.svg"
+      },
+      {
+        "file": "encamp.alt1.svg",
+        "commons": "Commons-emblem-notice.svg"
+      }
+    ]
   },
   {
-    "name": "La Margineda",
-    "region": "Okres Andorra",
-    "lat": 42.4859,
-    "lon": 1.49045,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "name": "Ordino",
+    "region": "Ordino",
+    "lat": 42.55623,
+    "lon": 1.53319,
+    "file": "Escut d'Ordino.svg",
+    "flagFile": "Hypothetical flag of Ordino.svg",
+    "tier": "town",
+    "localPath": "data/ad/media/coats/ordino.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a863c5ae7fe39a43",
+    "alternatives": [
+      {
+        "file": "ordino.alt4.svg",
+        "commons": "Coat_of_Arms_of_La_Massana.svg"
+      },
+      {
+        "file": "ordino.alt3.svg",
+        "commons": "Blason_d%C3%A9partement_fr_Ari%C3%A8ge.svg"
+      },
+      {
+        "file": "ordino.svg",
+        "commons": "Escut d'Ordino.svg"
+      },
+      {
+        "file": "ordino.alt1.svg",
+        "commons": "Emblem_of_Ordino.svg"
+      },
+      {
+        "file": "ordino.alt2.svg",
+        "commons": "Commons-emblem-notice.svg"
+      }
+    ]
   },
   {
-    "name": "El Pui",
-    "region": "Okres Andorra",
-    "lat": 42.533333333,
-    "lon": 1.516666666,
+    "name": "el Pas de la Casa",
+    "region": "Encamp",
+    "lat": 42.543736111,
+    "lon": 1.733736111,
     "file": "",
     "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ad/media/coats/el-pas-de-la-casa.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ebeaf82b9dc1c83b",
+    "alternatives": [
+      {
+        "file": "el-pas-de-la-casa.svg",
+        "commons": "Commons-emblem-notice.svg"
+      }
+    ]
+  },
+  {
+    "name": "Andorra",
+    "region": "Andorra",
+    "lat": 42.5425,
+    "lon": 1.6,
+    "file": "Coat of Arms of Andorra.svg",
+    "flagFile": "Flag of Andorra.svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/ad/media/coats/andorra.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ab0b44a32eeb73ee",
+    "alternatives": [
+      {
+        "file": "andorra.alt2.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "andorra.alt5.svg",
+        "commons": "Emblem_of_Canillo.svg"
+      },
+      {
+        "file": "andorra.alt3.svg",
+        "commons": "Coat_of_arms_of_Andorra.svg"
+      },
+      {
+        "file": "andorra.alt1.svg",
+        "commons": "Emblem_of_Andorra_la_Vella.svg"
+      },
+      {
+        "file": "andorra.svg",
+        "commons": "Coat of Arms of Andorra.svg"
+      },
+      {
+        "file": "andorra.alt4.svg",
+        "commons": "Andorra_Telecom_2019_logo.svg"
+      }
+    ]
   },
   {
     "name": "Canillo",
-    "region": "Okres Andorra",
-    "lat": 42.566667,
-    "lon": 1.6,
-    "file": "",
+    "region": "Canillo",
+    "lat": 42.5664,
+    "lon": 1.59705,
+    "file": "Escut de Canillo.svg",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ad/media/coats/canillo.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:09645c97a4743633",
+    "alternatives": [
+      {
+        "file": "canillo.svg",
+        "commons": "canillo.svg"
+      }
+    ]
   },
   {
-    "name": "l'Aldosa de la Massana",
-    "region": "Okres Andorra",
-    "lat": 42.54391,
-    "lon": 1.52289,
+    "name": "Canòlic",
+    "region": "Sant Julià de Lòria",
+    "lat": 42.47444444,
+    "lon": 1.45194444,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/ad/media/coats/can-lic.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ebeaf82b9dc1c83b",
+    "alternatives": [
+      {
+        "file": "can-lic.svg",
+        "commons": "Commons-emblem-notice.svg"
+      }
+    ]
   },
   {
-    "name": "Soldeu",
-    "region": "Okres Andorra",
-    "lat": 42.576944444,
-    "lon": 1.667222222,
-    "file": "",
+    "name": "Els Cortals d'Encamp",
+    "region": "Encamp",
+    "lat": 42.533845,
+    "lon": 1.607176,
+    "file": "Escut d'Encamp.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/ad/media/coats/els-cortals-d-encamp.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:546e1ccfe89bb921",
+    "alternatives": [
+      {
+        "file": "els-cortals-d-encamp.svg",
+        "commons": "Escut d'Encamp.svg"
+      }
+    ]
   },
   {
     "name": "Entremesaigües",
-    "region": "Okres Andorra",
+    "region": "les Escaldes i Engordany",
     "lat": 42.49771667,
     "lon": 1.55791389,
     "file": "",
@@ -105,35 +229,245 @@
     "tier": "village",
     "localPath": "data/ad/media/coats/entremesaig-es.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:610dbddc77f96e33",
+    "alternatives": [
+      {
+        "file": "entremesaig-es.svg",
+        "commons": "entremesaig-es.svg"
+      }
+    ]
   },
   {
-    "name": "Canòlic",
-    "region": "Okres Andorra",
-    "lat": 42.47444444,
-    "lon": 1.45194444,
+    "name": "La Margineda",
+    "region": "Andorra",
+    "lat": 42.4859,
+    "lon": 1.49045,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/ad/media/coats/la-margineda.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "la-margineda.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "la-margineda.alt1.svg",
+        "commons": "Symbol_portal_class.svg"
+      }
+    ]
   },
   {
-    "name": "Les Bordes d'Envalira",
-    "region": "Okres Andorra",
-    "lat": 42.55957958,
-    "lon": 1.685766728,
+    "name": "Molleres",
+    "region": "Canillo",
+    "lat": 42.55,
+    "lon": 1.58333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/ad/media/coats/molleres.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8a0e721f3a016e03",
+    "alternatives": [
+      {
+        "file": "molleres.alt1.svg",
+        "commons": "Blason_d%C3%A9partement_fr_Ari%C3%A8ge.svg"
+      },
+      {
+        "file": "molleres.svg",
+        "commons": "Blason_d%27Aragon.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sant Julià de Lòria",
+    "region": "Andorra",
+    "lat": 42.47,
+    "lon": 1.49,
+    "file": "Coat of Arms of Sant Julià de Lòria.svg",
+    "flagFile": "Hypothetical flag of San Julián de Loria.svg",
+    "tier": "village",
+    "localPath": "data/ad/media/coats/sant-juli-de-l-ria.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5e0ff0fc39ba632c",
+    "alternatives": [
+      {
+        "file": "sant-juli-de-l-ria.svg",
+        "commons": "Coat of Arms of Sant Julià de Lòria.svg"
+      },
+      {
+        "file": "sant-juli-de-l-ria.alt1.svg",
+        "commons": "Commons-emblem-notice.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sant Pere",
+    "region": "Canillo",
+    "lat": 42.58333333,
+    "lon": 1.65,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ad/media/coats/sant-pere.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96f0588f649a744c",
+    "alternatives": [
+      {
+        "file": "sant-pere.alt2.svg",
+        "commons": "Emblem_of_the_Papacy.svg"
+      },
+      {
+        "file": "sant-pere.svg",
+        "commons": "Lieto_vaakuna.svg"
+      },
+      {
+        "file": "sant-pere.alt1.svg",
+        "commons": "Commons-emblem-notice.svg"
+      }
+    ]
+  },
+  {
+    "name": "Soldeu",
+    "region": "Canillo",
+    "lat": 42.576944444,
+    "lon": 1.667222222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ad/media/coats/soldeu.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ebeaf82b9dc1c83b",
+    "alternatives": [
+      {
+        "file": "soldeu.svg",
+        "commons": "Commons-emblem-notice.svg"
+      }
+    ]
+  },
+  {
+    "name": "bisbat d'Urgell",
+    "region": "Catalunya",
+    "lat": 42.358,
+    "lon": 1.462,
+    "file": "Escudo de la Diócesis de Urgell.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ad/media/coats/bisbat-d-urgell.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:98a97a418099972d",
+    "alternatives": [
+      {
+        "file": "bisbat-d-urgell.alt3.svg",
+        "commons": "Logotipo_de_la_Conferencia_Episcopal_Espa%C3%B1ola.svg"
+      },
+      {
+        "file": "bisbat-d-urgell.alt2.svg",
+        "commons": "X_logo_2023.svg"
+      },
+      {
+        "file": "bisbat-d-urgell.svg",
+        "commons": "Escudo de la Diócesis de Urgell.svg"
+      },
+      {
+        "file": "bisbat-d-urgell.alt1.svg",
+        "commons": "Commons-emblem-notice.svg"
+      }
+    ]
+  },
+  {
+    "name": "l'Aldosa de la Massana",
+    "region": "la Massana",
+    "lat": 42.54391,
+    "lon": 1.52289,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ad/media/coats/l-aldosa-de-la-massana.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ebeaf82b9dc1c83b",
+    "alternatives": [
+      {
+        "file": "l-aldosa-de-la-massana.svg",
+        "commons": "Commons-emblem-notice.svg"
+      }
+    ]
+  },
+  {
+    "name": "la Massana",
+    "region": "Andorra",
+    "lat": 42.544166666,
+    "lon": 1.516388888,
+    "file": "Coat of Arms of La Massana.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ad/media/coats/la-massana.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:2afec14f1d8a6b03",
+    "alternatives": [
+      {
+        "file": "la-massana.svg",
+        "commons": "la-massana.svg"
+      }
+    ]
+  },
+  {
+    "name": "les Escaldes i Engordany",
+    "region": "Andorra",
+    "lat": 42.508889,
+    "lon": 1.540833,
+    "file": "Escut d'Escaldes-Engordany.svg",
+    "flagFile": "Hypothetical flag of Escaldes-Engordany.svg",
+    "tier": "village",
+    "localPath": "data/ad/media/coats/les-escaldes-i-engordany.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e280ea0d7ff91f3b",
+    "alternatives": [
+      {
+        "file": "les-escaldes-i-engordany.svg",
+        "commons": "Escut d'Escaldes-Engordany.svg"
+      },
+      {
+        "file": "les-escaldes-i-engordany.alt1.svg",
+        "commons": "Commons-emblem-notice.svg"
+      }
+    ]
   },
   {
     "name": "Aixàs",
-    "region": "Okres Andorra",
+    "region": "Sant Julià de Lòria",
     "lat": 42.48638889,
     "lon": 1.46722222,
     "file": "",
@@ -141,11 +475,95 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bordes d'Envalira",
+    "region": "Canillo",
+    "lat": 42.56666667,
+    "lon": 1.61666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "El Pui",
+    "region": "Andorra",
+    "lat": 42.533333333,
+    "lon": 1.516666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "L'Armiana",
+    "region": "Canillo",
+    "lat": 42.53333333,
+    "lon": 1.56666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Les Bordes d'Envalira",
+    "region": "Canillo",
+    "lat": 42.55957958,
+    "lon": 1.685766728,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Puiol del Piu",
+    "region": "la Massana",
+    "lat": 42.5652,
+    "lon": 1.49159,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ràmio",
-    "region": "Okres Andorra",
+    "region": "les Escaldes i Engordany",
     "lat": 42.497397222,
     "lon": 1.572605555,
     "file": "",
@@ -153,6 +571,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

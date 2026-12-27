@@ -1,79 +1,91 @@
 [
   {
-    "name": "Bitam",
-    "region": "Okres Gabon",
-    "lat": 2.083333333,
-    "lon": 11.483333333,
-    "file": "Coat of arms of Bitam, Gabon.svg",
+    "name": "Akiéni",
+    "region": "Lékoni-Lékori",
+    "lat": -1.183333333,
+    "lon": 13.883333333,
+    "file": "Coat of arms of Akiéni, Gabon.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ga/media/coats/bitam.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Cocobeach",
-    "region": "Okres Gabon",
-    "lat": 0.994044,
-    "lon": 9.577341,
-    "file": "Coat of arms of Cocobeach, Gabon.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ga/media/coats/cocobeach.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "localPath": "data/ga/media/coats/akieni.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:43e2be0bceff86a5",
+    "alternatives": [
+      {
+        "file": "akieni.svg",
+        "commons": "akieni.svg"
+      }
+    ]
   },
   {
     "name": "Fougamou",
-    "region": "Okres Gabon",
+    "region": "Ngounié",
     "lat": -1.216666666,
     "lon": 10.6,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/fougamou.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:43e2be0bceff86a5",
+    "alternatives": [
+      {
+        "file": "fougamou.svg",
+        "commons": "fougamou.svg"
+      }
+    ]
   },
   {
     "name": "Franceville",
-    "region": "Okres Gabon",
+    "region": "Mpassa",
     "lat": -1.633333333,
     "lon": 13.583333333,
     "file": "Coat of arms of Franceville, Gabon.svg",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/franceville.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:43e2be0bceff86a5",
+    "alternatives": [
+      {
+        "file": "franceville.svg",
+        "commons": "franceville.svg"
+      }
+    ]
   },
   {
     "name": "Koulamoutou",
-    "region": "Okres Gabon",
+    "region": "Ogooué-Lolo",
     "lat": -1.133333333,
     "lon": 12.483333333,
     "file": "Coat of arms of Koulamoutou, Gabon.svg",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/koulamoutou.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Lambaréné",
-    "region": "Okres Gabon",
-    "lat": -0.688333333,
-    "lon": 10.231944444,
-    "file": "Coat of arms of Lambaréné, Gabon.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ga/media/coats/lambarene.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "koulamoutou.svg",
+        "commons": "koulamoutou.svg"
+      }
+    ]
   },
   {
     "name": "Libreville",
-    "region": "Okres Gabon",
+    "region": "Estuaire",
     "lat": 0.407777777,
     "lon": 9.440277777,
     "file": "Libreville Coat of Arms.svg",
@@ -81,47 +93,83 @@
     "tier": "town",
     "localPath": "data/ga/media/coats/libreville.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0557209e54334137",
+    "alternatives": [
+      {
+        "file": "libreville.svg",
+        "commons": "libreville.svg"
+      }
+    ]
+  },
+  {
+    "name": "Lébamba",
+    "region": "Louetsi-Wano",
+    "lat": -2.21006,
+    "lon": 11.4756,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ga/media/coats/lebamba.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "lebamba.svg",
+        "commons": "lebamba.svg"
+      }
+    ]
   },
   {
     "name": "Lékoni",
-    "region": "Okres Gabon",
+    "region": "Plateaux",
     "lat": -1.583333333,
     "lon": 14.233333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/lekoni.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Makokou",
-    "region": "Okres Gabon",
-    "lat": 0.566666666,
-    "lon": 12.866666666,
-    "file": "Coat of arms of Makokou, Gabon.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ga/media/coats/makokou.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:43e2be0bceff86a5",
+    "alternatives": [
+      {
+        "file": "lekoni.svg",
+        "commons": "lekoni.svg"
+      }
+    ]
   },
   {
     "name": "Malinga",
-    "region": "Okres Gabon",
+    "region": "Louetsi-Bibaka",
     "lat": -2.4557,
     "lon": 12.1665,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/malinga.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "malinga.svg",
+        "commons": "malinga.svg"
+      }
+    ]
   },
   {
     "name": "Mayumba",
-    "region": "Okres Gabon",
+    "region": "Gabon",
     "lat": -3.416666666,
     "lon": 10.65,
     "file": "Coat of arms of Mayumba, Gabon.svg",
@@ -129,83 +177,146 @@
     "tier": "town",
     "localPath": "data/ga/media/coats/mayumba.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:63a6c53ba096155d",
+    "alternatives": [
+      {
+        "file": "mayumba.svg",
+        "commons": "mayumba.svg"
+      }
+    ]
+  },
+  {
+    "name": "Medouneu",
+    "region": "Haut-Komo",
+    "lat": 0.95,
+    "lon": 10.783333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ga/media/coats/medouneu.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "medouneu.svg",
+        "commons": "medouneu.svg"
+      }
+    ]
   },
   {
     "name": "Minvoul",
-    "region": "Okres Gabon",
+    "region": "Haut-Ntem",
     "lat": 2.15,
     "lon": 12.133333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/minvoul.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:43e2be0bceff86a5",
+    "alternatives": [
+      {
+        "file": "minvoul.svg",
+        "commons": "minvoul.svg"
+      }
+    ]
   },
   {
     "name": "Ndindi",
-    "region": "Okres Gabon",
+    "region": "Haute-Banio",
     "lat": -3.750779,
     "lon": 11.177086,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/ndindi.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "ndindi.svg",
+        "commons": "ndindi.svg"
+      }
+    ]
   },
   {
     "name": "Nkan",
-    "region": "Okres Gabon",
+    "region": "Gabon",
     "lat": 0.384142009,
     "lon": 9.750976742,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/nkan.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "nkan.svg",
+        "commons": "nkan.svg"
+      }
+    ]
   },
   {
-    "name": "Onga",
-    "region": "Okres Gabon",
-    "lat": -0.7599,
-    "lon": 14.3057,
+    "name": "Ovan",
+    "region": "Mvoung",
+    "lat": 0.30973,
+    "lon": 12.18552,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ga/media/coats/onga.svg",
+    "localPath": "data/ga/media/coats/ovan.svg",
     "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Oyem",
-    "region": "Okres Gabon",
-    "lat": 1.599972222,
-    "lon": 11.573583333,
-    "file": "Coat of arms of Oyem, Gabon.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ga/media/coats/oyem.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "ovan.svg",
+        "commons": "Symbol_category_class.svg"
+      }
+    ]
   },
   {
     "name": "Pana",
-    "region": "Okres Gabon",
-    "lat": -1.755928,
-    "lon": 12.640543,
+    "region": "Gabon",
+    "lat": -1.743827,
+    "lon": 12.632592,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/pana.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "pana.svg",
+        "commons": "pana.svg"
+      }
+    ]
   },
   {
     "name": "Port-Gentil",
-    "region": "Okres Gabon",
+    "region": "Ogooué-Maritime",
     "lat": -0.716666666,
     "lon": 8.783333333,
     "file": "Coat of arms of Port-Gentil, Gabon.svg",
@@ -213,47 +324,20 @@
     "tier": "town",
     "localPath": "data/ga/media/coats/port-gentil.svg",
     "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Tchibanga",
-    "region": "Okres Gabon",
-    "lat": -2.933055555,
-    "lon": 10.983055555,
-    "file": "Coat of arms of Tchibanga, Gabon.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ga/media/coats/tchibanga.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Étéké",
-    "region": "Okres Gabon",
-    "lat": -1.5,
-    "lon": 11.48,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ga/media/coats/eteke.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Akiéni",
-    "region": "Okres Gabon",
-    "lat": -1.183333333,
-    "lon": 13.883333333,
-    "file": "Coat of arms of Akiéni, Gabon.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ga/media/coats/akieni.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4dcdafcb596fa3b8",
+    "alternatives": [
+      {
+        "file": "port-gentil.svg",
+        "commons": "port-gentil.svg"
+      }
+    ]
   },
   {
     "name": "Andem",
-    "region": "Okres Gabon",
+    "region": "Abanga-Bigné",
     "lat": 0.183333333,
     "lon": 10.666666666,
     "file": "",
@@ -261,23 +345,83 @@
     "tier": "village",
     "localPath": "data/ga/media/coats/andem.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0737490d04be57ed",
+    "alternatives": [
+      {
+        "file": "andem.svg",
+        "commons": "andem.svg"
+      }
+    ]
   },
   {
     "name": "Bifoun",
-    "region": "Okres Gabon",
+    "region": "Ogooué et des Lacs",
     "lat": -0.333333,
     "lon": 10.3833,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/bifoun.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "bifoun.svg",
+        "commons": "bifoun.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bitam",
+    "region": "Ntem",
+    "lat": 2.083333333,
+    "lon": 11.483333333,
+    "file": "Coat of arms of Bitam, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/bitam.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8b232d8a3faa46cf",
+    "alternatives": [
+      {
+        "file": "bitam.svg",
+        "commons": "bitam.svg"
+      }
+    ]
+  },
+  {
+    "name": "Cocobeach",
+    "region": "Noya",
+    "lat": 0.994044,
+    "lon": 9.577341,
+    "file": "Coat of arms of Cocobeach, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/cocobeach.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "cocobeach.svg",
+        "commons": "cocobeach.svg"
+      }
+    ]
   },
   {
     "name": "Doume",
-    "region": "Okres Gabon",
+    "region": "Mulundu",
     "lat": -0.8464212,
     "lon": 12.963,
     "file": "",
@@ -285,23 +429,115 @@
     "tier": "village",
     "localPath": "data/ga/media/coats/doume.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:72da82a713235ccd",
+    "alternatives": [
+      {
+        "file": "doume.svg",
+        "commons": "doume.svg"
+      }
+    ]
   },
   {
     "name": "Enyonga",
-    "region": "Okres Gabon",
+    "region": "Gabon",
     "lat": -0.983333,
     "lon": 9.366667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/enyonga.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "enyonga.svg",
+        "commons": "enyonga.svg"
+      }
+    ]
+  },
+  {
+    "name": "Estuaire",
+    "region": "Gabon",
+    "lat": -0.394444,
+    "lon": 9.429167,
+    "file": "Coat of arms of Estuaire, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/estuaire.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79f85ff39d6b92a2",
+    "alternatives": [
+      {
+        "file": "estuaire.svg",
+        "commons": "Coat of arms of Estuaire, Gabon.svg"
+      },
+      {
+        "file": "estuaire.alt1.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gabon",
+    "region": "Gabon",
+    "lat": -0.683330555,
+    "lon": 11.5,
+    "file": "Coat of arms of Gabon.svg",
+    "flagFile": "Flag of Gabon.svg",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/gabon.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ca75930bb419bbe2",
+    "alternatives": [
+      {
+        "file": "gabon.alt4.svg",
+        "commons": "Coat_of_arms_of_Ngouni%C3%A9%2C_Gabon.svg"
+      },
+      {
+        "file": "gabon.alt5.svg",
+        "commons": "Coat_of_arms_of_Ogoou%C3%A9-Lolo%2C_Gabon.svg"
+      },
+      {
+        "file": "gabon.alt1.svg",
+        "commons": "Coat_of_arms_of_Estuaire%2C_Gabon.svg"
+      },
+      {
+        "file": "gabon.alt7.svg",
+        "commons": "Coat_of_arms_of_Ogoou%C3%A9-Ivindo%2C_Gabon.svg"
+      },
+      {
+        "file": "gabon.alt3.svg",
+        "commons": "Coat_of_arms_of_Nyanga%2C_Gabon.svg"
+      },
+      {
+        "file": "gabon.alt6.svg",
+        "commons": "Coat_of_arms_of_Haut-Ogoou%C3%A9%2C_Gabon.svg"
+      },
+      {
+        "file": "gabon.svg",
+        "commons": "Coat of arms of Gabon.svg"
+      },
+      {
+        "file": "gabon.alt2.svg",
+        "commons": "Coat_of_arms_of_Ogoou%C3%A9-Maritime%2C_Gabon.svg"
+      }
+    ]
   },
   {
     "name": "Gamba",
-    "region": "Okres Gabon",
+    "region": "Gabon",
     "lat": -2.725,
     "lon": 10.016666666,
     "file": "Coat of arms of Gamba, Gabon.svg",
@@ -309,23 +545,66 @@
     "tier": "village",
     "localPath": "data/ga/media/coats/gamba.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5addbb277b2909dd",
+    "alternatives": [
+      {
+        "file": "gamba.svg",
+        "commons": "gamba.svg"
+      }
+    ]
+  },
+  {
+    "name": "Haut-Ogooué",
+    "region": "Gabon",
+    "lat": -1.633333333,
+    "lon": 13.583333333,
+    "file": "Coat of arms of Haut-Ogooué, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/haut-ogooue.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c99261b0cca4c6ad",
+    "alternatives": [
+      {
+        "file": "haut-ogooue.alt1.svg",
+        "commons": "Logo_travaux_orange-simple.svg"
+      },
+      {
+        "file": "haut-ogooue.svg",
+        "commons": "Coat of arms of Haut-Ogooué, Gabon.svg"
+      }
+    ]
   },
   {
     "name": "Kango",
-    "region": "Okres Gabon",
+    "region": "Komo",
     "lat": 0.15,
     "lon": 10.133333333,
     "file": "Coat of arms of Kango, Gabon.svg",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/kango.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "kango.svg",
+        "commons": "kango.svg"
+      }
+    ]
   },
   {
     "name": "Kougouleu",
-    "region": "Okres Gabon",
+    "region": "Komo",
     "lat": 0.366666666,
     "lon": 9.916666666,
     "file": "",
@@ -333,47 +612,83 @@
     "tier": "village",
     "localPath": "data/ga/media/coats/kougouleu.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "kougouleu.svg",
+        "commons": "kougouleu.svg"
+      }
+    ]
   },
   {
-    "name": "Lébamba",
-    "region": "Okres Gabon",
-    "lat": -2.21006,
-    "lon": 11.4756,
-    "file": "",
+    "name": "Lambaréné",
+    "region": "Moyen-Ogooué",
+    "lat": -0.688333333,
+    "lon": 10.231944444,
+    "file": "Coat of arms of Lambaréné, Gabon.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ga/media/coats/lebamba.svg",
+    "localPath": "data/ga/media/coats/lambarene.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:07cae66aa4e4bebc",
+    "alternatives": [
+      {
+        "file": "lambarene.svg",
+        "commons": "lambarene.svg"
+      }
+    ]
+  },
+  {
+    "name": "Makokou",
+    "region": "Ogooué-Ivindo",
+    "lat": 0.566666666,
+    "lon": 12.866666666,
+    "file": "Coat of arms of Makokou, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/makokou.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c2bc09fb1c3dbedb",
+    "alternatives": [
+      {
+        "file": "makokou.svg",
+        "commons": "makokou.svg"
+      }
+    ]
   },
   {
     "name": "Mayibout",
-    "region": "Okres Gabon",
+    "region": "Gabon",
     "lat": 1.1143,
     "lon": 13.1111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/mayibout.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Medouneu",
-    "region": "Okres Gabon",
-    "lat": 0.95,
-    "lon": 10.783333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ga/media/coats/medouneu.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "mayibout.svg",
+        "commons": "mayibout.svg"
+      }
+    ]
   },
   {
     "name": "Moanda",
-    "region": "Okres Gabon",
+    "region": "Haut-Ogooué",
     "lat": -1.566666666,
     "lon": 13.2,
     "file": "Coat of arms of Moanda, Gabon.svg",
@@ -381,47 +696,150 @@
     "tier": "village",
     "localPath": "data/ga/media/coats/moanda.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ce2430beda9cc00c",
+    "alternatives": [
+      {
+        "file": "moanda.svg",
+        "commons": "moanda.svg"
+      }
+    ]
   },
   {
     "name": "Momo",
-    "region": "Okres Gabon",
+    "region": "Woleu-Ntem",
     "lat": 1.86666667,
     "lon": 11.8,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/momo.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "momo.svg",
+        "commons": "momo.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mouila",
+    "region": "Douya-Onoye",
+    "lat": -1.86667,
+    "lon": 11.055,
+    "file": "Coat of arms Mouila, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/mouila.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:44e16ee744b90a8f",
+    "alternatives": [
+      {
+        "file": "mouila.svg",
+        "commons": "mouila.svg"
+      }
+    ]
+  },
+  {
+    "name": "Moyen-Ogooué",
+    "region": "Gabon",
+    "lat": -0.5,
+    "lon": 10.5,
+    "file": "Coat of arms of Moyen-Ogooué, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/moyen-ogooue.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:244fc934d554d96c",
+    "alternatives": [
+      {
+        "file": "moyen-ogooue.svg",
+        "commons": "Coat of arms of Moyen-Ogooué, Gabon.svg"
+      }
+    ]
   },
   {
     "name": "Mékambo",
-    "region": "Okres Gabon",
+    "region": "Zadié",
     "lat": 1.016666666,
     "lon": 13.933333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/mekambo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "mekambo.svg",
+        "commons": "mekambo.svg"
+      }
+    ]
   },
   {
     "name": "Ndzomoe",
-    "region": "Okres Gabon",
+    "region": "Komo Océan",
     "lat": 0.0167,
     "lon": 9.4833,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/ndzomoe.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "ndzomoe.svg",
+        "commons": "ndzomoe.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ngounié",
+    "region": "Gabon",
+    "lat": -1.6,
+    "lon": 11,
+    "file": "Coat of arms of Ngounié, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/ngounie.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:16016db5fc3d3fb4",
+    "alternatives": [
+      {
+        "file": "ngounie.svg",
+        "commons": "Coat of arms of Ngounié, Gabon.svg"
+      },
+      {
+        "file": "ngounie.alt1.jpg",
+        "commons": "Blason_Ngounié.jpg"
+      }
+    ]
   },
   {
     "name": "Nkok",
-    "region": "Okres Gabon",
+    "region": "Komo-Mondah",
     "lat": 0.39361111,
     "lon": 9.61194444,
     "file": "",
@@ -429,23 +847,125 @@
     "tier": "village",
     "localPath": "data/ga/media/coats/nkok.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:72da82a713235ccd",
+    "alternatives": [
+      {
+        "file": "nkok.svg",
+        "commons": "nkok.svg"
+      }
+    ]
   },
   {
     "name": "Ntoum",
-    "region": "Okres Gabon",
+    "region": "Komo-Mondah",
     "lat": 0.390555555,
     "lon": 9.760833333,
     "file": "Ntoum Blason.jpg",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/ntoum.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "ntoum.svg",
+        "commons": "ntoum.svg"
+      }
+    ]
+  },
+  {
+    "name": "Nyanga",
+    "region": "Gabon",
+    "lat": -3,
+    "lon": 11,
+    "file": "Coat of arms of Nyanga, Gabon.svg",
+    "flagFile": "Flag of Nyanga Province, Gabon.svg",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/nyanga.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a2b2ab44350c8dfe",
+    "alternatives": [
+      {
+        "file": "nyanga.svg",
+        "commons": "Coat of arms of Nyanga, Gabon.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ogooué-Ivindo",
+    "region": "Gabon",
+    "lat": 0.6,
+    "lon": 12.7,
+    "file": "Coat of arms of Ogooué-Ivindo, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/ogooue-ivindo.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8d445037be1277ef",
+    "alternatives": [
+      {
+        "file": "ogooue-ivindo.svg",
+        "commons": "Coat of arms of Ogooué-Ivindo, Gabon.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ogooué-Lolo",
+    "region": "Gabon",
+    "lat": -1,
+    "lon": 12.5,
+    "file": "Coat of arms of Ogooué-Lolo, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/ogooue-lolo.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:18ee0dbb99b1e575",
+    "alternatives": [
+      {
+        "file": "ogooue-lolo.svg",
+        "commons": "Coat of arms of Ogooué-Lolo, Gabon.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ogooué-Maritime",
+    "region": "Gabon",
+    "lat": -1.5,
+    "lon": 9.5,
+    "file": "Coat of arms of Ogooué-Maritime, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/ogooue-maritime.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e48cf6a4d858b4b0",
+    "alternatives": [
+      {
+        "file": "ogooue-maritime.svg",
+        "commons": "Coat of arms of Ogooué-Maritime, Gabon.svg"
+      }
+    ]
   },
   {
     "name": "Okandja",
-    "region": "Okres Gabon",
+    "region": "Sébé-Brikolo",
     "lat": -0.683333333,
     "lon": 13.783333333,
     "file": "",
@@ -453,23 +973,41 @@
     "tier": "village",
     "localPath": "data/ga/media/coats/okandja.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "okandja.svg",
+        "commons": "okandja.svg"
+      }
+    ]
   },
   {
     "name": "Okolo",
-    "region": "Okres Gabon",
+    "region": "Gabon",
     "lat": -0.9166667,
     "lon": 9.551389,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/okolo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "okolo.svg",
+        "commons": "okolo.svg"
+      }
+    ]
   },
   {
     "name": "Omboué",
-    "region": "Okres Gabon",
+    "region": "Etimboué",
     "lat": -1.572222222,
     "lon": 9.263888888,
     "file": "Coat of arms of Omboué, Gabon.svg",
@@ -477,11 +1015,20 @@
     "tier": "village",
     "localPath": "data/ga/media/coats/omboue.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:046ee61304d3b056",
+    "alternatives": [
+      {
+        "file": "omboue.svg",
+        "commons": "omboue.svg"
+      }
+    ]
   },
   {
     "name": "Oyabe",
-    "region": "Okres Gabon",
+    "region": "Ogooué-Ivindo",
     "lat": 0.73333333,
     "lon": 13.91666667,
     "file": "",
@@ -489,59 +1036,196 @@
     "tier": "village",
     "localPath": "data/ga/media/coats/oyabe.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:594f0f039be64c0f",
+    "alternatives": [
+      {
+        "file": "oyabe.svg",
+        "commons": "oyabe.svg"
+      }
+    ]
+  },
+  {
+    "name": "Oyam",
+    "region": "Moyen-Ogooué",
+    "lat": -0.2,
+    "lon": 10.683333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/oyam.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7e51fc8392db6eb0",
+    "alternatives": [
+      {
+        "file": "oyam.alt2.svg",
+        "commons": "Emblem_of_Oyama,_Tochigi.svg"
+      },
+      {
+        "file": "oyam.alt1.svg",
+        "commons": "Emblem_of_Oyama,_Shizuoka.svg"
+      },
+      {
+        "file": "oyam.jpg",
+        "commons": "Symbol_of_Oyama_Oita.png"
+      }
+    ]
+  },
+  {
+    "name": "Oyem",
+    "region": "Woleu-Ntem",
+    "lat": 1.599972222,
+    "lon": 11.573583333,
+    "file": "Coat of arms of Oyem, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/oyem.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9aebcb45904b729a",
+    "alternatives": [
+      {
+        "file": "oyem.svg",
+        "commons": "oyem.svg"
+      }
+    ]
   },
   {
     "name": "Petit Loango",
-    "region": "Okres Gabon",
+    "region": "Etimboué",
     "lat": -2.26666667,
     "lon": 9.58333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/petit-loango.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:43e2be0bceff86a5",
+    "alternatives": [
+      {
+        "file": "petit-loango.svg",
+        "commons": "petit-loango.svg"
+      }
+    ]
   },
   {
     "name": "Pointe Denis",
-    "region": "Okres Gabon",
+    "region": "Gabon",
     "lat": 0.31694444,
     "lon": 9.36694444,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/pointe-denis.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:43e2be0bceff86a5",
+    "alternatives": [
+      {
+        "file": "pointe-denis.svg",
+        "commons": "pointe-denis.svg"
+      }
+    ]
+  },
+  {
+    "name": "Tchibanga",
+    "region": "Nyanga",
+    "lat": -2.933055555,
+    "lon": 10.983055555,
+    "file": "Coat of arms of Tchibanga, Gabon.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/tchibanga.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:dc55858ec723ea5f",
+    "alternatives": [
+      {
+        "file": "tchibanga.svg",
+        "commons": "tchibanga.svg"
+      }
+    ]
   },
   {
     "name": "Tsogni",
-    "region": "Okres Gabon",
+    "region": "Basse-Banio",
     "lat": -2.8,
     "lon": 10.116666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ga/media/coats/tsogni.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6a1404f7e0c7c319",
+    "alternatives": [
+      {
+        "file": "tsogni.svg",
+        "commons": "tsogni.svg"
+      }
+    ]
   },
   {
-    "name": "Akanda",
-    "region": "Okres Gabon",
-    "lat": 0.5,
-    "lon": 9.5,
-    "file": "Blason de la ville d'Akanda.png",
+    "name": "Woleu-Ntem",
+    "region": "Gabon",
+    "lat": 1.290430555,
+    "lon": 11.8355,
+    "file": "Coat of arms of Woleu-Ntem, Gabon.svg",
     "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ga/media/coats/akanda.jpg",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/woleu-ntem.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e5b3d05a31b16f15",
+    "alternatives": [
+      {
+        "file": "woleu-ntem.svg",
+        "commons": "Coat of arms of Woleu-Ntem, Gabon.svg"
+      }
+    ]
+  },
+  {
+    "name": "Étéké",
+    "region": "Ogoulou",
+    "lat": -1.5,
+    "lon": 11.48,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/eteke.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:43e2be0bceff86a5",
+    "alternatives": [
+      {
+        "file": "eteke.svg",
+        "commons": "eteke.svg"
+      }
+    ]
   },
   {
     "name": "Mitzic",
-    "region": "Okres Gabon",
+    "region": "Okano",
     "lat": 0.783333,
     "lon": 11.566667,
     "file": "Mitzic.jpg",
@@ -549,23 +1233,99 @@
     "tier": "town",
     "localPath": "data/ga/media/coats/mitzic.jpg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x800:7604324dc6c62890",
+    "alternatives": [
+      {
+        "file": "mitzic.jpg",
+        "commons": "mitzic.jpg"
+      }
+    ]
   },
   {
-    "name": "Mouila",
-    "region": "Okres Gabon",
-    "lat": -1.86667,
-    "lon": 11.055,
-    "file": "Coat of arms Mouila, Gabon.svg",
+    "name": "Akanda",
+    "region": "Komo-Mondah",
+    "lat": 0.5,
+    "lon": 9.5,
+    "file": "Blason de la ville d'Akanda.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/akanda.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:624x800:5134d785e633daee",
+    "alternatives": [
+      {
+        "file": "akanda.jpg",
+        "commons": "akanda.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Liste des maires de Libreville",
+    "region": "Gabon",
+    "lat": 0.410632,
+    "lon": 9.444429,
+    "file": "Flag of Libreville (version 2).svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/liste-des-maires-de-libreville.svg",
+    "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "unknown",
+    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
+    "contentHash": "svg:SVG:7cac21248ce58d97",
+    "alternatives": [
+      {
+        "file": "liste-des-maires-de-libreville.svg",
+        "commons": "Flag of Libreville (version 2).svg"
+      }
+    ]
+  },
+  {
+    "name": "maire de Libreville",
+    "region": "Gabon",
+    "lat": 0.410631944,
+    "lon": 9.444428888,
+    "file": "Flag of Libreville (version 2).svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ga/media/coats/maire-de-libreville.svg",
+    "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "unknown",
+    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
+    "contentHash": "svg:SVG:7cac21248ce58d97",
+    "alternatives": [
+      {
+        "file": "maire-de-libreville.svg",
+        "commons": "Flag of Libreville (version 2).svg"
+      }
+    ]
+  },
+  {
+    "name": "Aboumi",
+    "region": "Bayi-Brikolo",
+    "lat": -0.655985,
+    "lon": 14.137553,
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ga/media/coats/mouila.svg",
-    "coatQuality": "noisy",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Akok",
-    "region": "Okres Gabon",
+    "region": "Komo-Mondah",
     "lat": 1.983055555,
     "lon": 11.453888888,
     "file": "",
@@ -573,11 +1333,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bakoumba",
-    "region": "Okres Gabon",
+    "region": "Lékoko",
     "lat": -1.826444444,
     "lon": 13.010888888,
     "file": "",
@@ -585,11 +1349,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bongoville",
-    "region": "Okres Gabon",
+    "region": "Djouori-Agnili",
     "lat": -1.6472,
     "lon": 13.8633,
     "file": "",
@@ -597,35 +1365,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Boumango",
-    "region": "Okres Gabon",
-    "lat": -2.23333,
-    "lon": 13.6167,
+    "name": "Booué",
+    "region": "Lopé",
+    "lat": -0.1,
+    "lon": 11.933333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Cap Estérias",
-    "region": "Okres Gabon",
-    "lat": 0.583,
-    "lon": 9.317,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lastoursville",
-    "region": "Okres Gabon",
+    "region": "Mulundu",
     "lat": -0.8103,
     "lon": 12.731016666,
     "file": "",
@@ -633,35 +1397,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Mandji",
-    "region": "Okres Gabon",
-    "lat": -1.69302,
-    "lon": 10.3831,
+    "name": "Mbigou",
+    "region": "Boumi-Louetsi",
+    "lat": -1.883333333,
+    "lon": 11.933333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Mayemba",
-    "region": "Okres Gabon",
-    "lat": -0.96,
-    "lon": 12.81,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mimongo",
-    "region": "Okres Gabon",
+    "region": "Ngounié",
     "lat": -1.62,
     "lon": 11.61,
     "file": "",
@@ -669,23 +1429,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Moabi",
-    "region": "Okres Gabon",
-    "lat": -2.42588,
-    "lon": 10.9993,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mounana",
-    "region": "Okres Gabon",
+    "region": "Lemboumbi-Leyou",
     "lat": -1.433333333,
     "lon": 13.166666666,
     "file": "",
@@ -693,35 +1445,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Ovan",
-    "region": "Okres Gabon",
-    "lat": 0.30973,
-    "lon": 12.18552,
+    "name": "Ndendé",
+    "region": "Dola",
+    "lat": -2.401388888,
+    "lon": 11.358888888,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Yenzi",
-    "region": "Okres Gabon",
-    "lat": -2.771422,
-    "lon": 10.016956,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Adané",
-    "region": "Okres Gabon",
+    "region": "Ogooué et des Lacs",
     "lat": -0.6,
     "lon": 10.22955556,
     "file": "",
@@ -729,11 +1477,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Adzap",
-    "region": "Okres Gabon",
+    "region": "Méfou-et-Akono",
     "lat": 2.08333333,
     "lon": 11.43333333,
     "file": "",
@@ -741,11 +1493,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Akana",
-    "region": "Okres Gabon",
+    "region": "Ogooué-Ivindo",
     "lat": 0.46666667,
     "lon": 12.36666667,
     "file": "",
@@ -753,11 +1509,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Alembé",
-    "region": "Okres Gabon",
+    "region": "Moyen-Ogooué",
     "lat": 0.083333333,
     "lon": 10.933333333,
     "file": "",
@@ -765,11 +1525,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Anonébéré",
-    "region": "Okres Gabon",
+    "region": "Abanga-Bigné",
     "lat": -0.26666667,
     "lon": 10.51666667,
     "file": "",
@@ -777,11 +1541,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Anzem",
-    "region": "Okres Gabon",
+    "region": "Komo",
     "lat": 0.6,
     "lon": 10.5,
     "file": "",
@@ -789,11 +1557,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ayem",
-    "region": "Okres Gabon",
+    "region": "Mvoung",
     "lat": 0.083333333,
     "lon": 11.366666666,
     "file": "",
@@ -801,11 +1573,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Batouala",
-    "region": "Okres Gabon",
+    "region": "Gabon",
     "lat": 0.81,
     "lon": 13.431111111,
     "file": "",
@@ -813,11 +1589,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bikele",
-    "region": "Okres Gabon",
+    "region": "Komo-Mondah",
     "lat": 0.4,
     "lon": 9.566667,
     "file": "",
@@ -825,23 +1605,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Booué",
-    "region": "Okres Gabon",
-    "lat": -0.1,
-    "lon": 11.933333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ekata",
-    "region": "Okres Gabon",
+    "region": "Ogooué-Ivindo",
     "lat": 0.66666667,
     "lon": 14.3,
     "file": "",
@@ -849,11 +1621,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fernan Vaz",
-    "region": "Okres Gabon",
+    "region": "Moyen-Ogooué",
     "lat": -0.41835,
     "lon": 10.46241,
     "file": "",
@@ -861,11 +1637,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ganzi",
-    "region": "Okres Gabon",
+    "region": "Ogooué-Ivindo",
     "lat": 0.7,
     "lon": 13.13333333,
     "file": "",
@@ -873,11 +1653,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Guidouma",
-    "region": "Okres Gabon",
+    "region": "Tsamba-Magotsi",
     "lat": -1.61666667,
     "lon": 10.68333333,
     "file": "",
@@ -885,11 +1669,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lalara",
-    "region": "Okres Gabon",
+    "region": "Woleu-Ntem",
     "lat": 0.3548787,
     "lon": 11.4520799,
     "file": "",
@@ -897,11 +1685,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lifouta",
-    "region": "Okres Gabon",
+    "region": "Gabon",
     "lat": -1.05,
     "lon": 13.06666667,
     "file": "",
@@ -909,11 +1701,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lingoye",
-    "region": "Okres Gabon",
+    "region": "Ngounié",
     "lat": -1.9,
     "lon": 11.883333333,
     "file": "",
@@ -921,11 +1717,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mahouna",
-    "region": "Okres Gabon",
+    "region": "Mulundu",
     "lat": -0.866666666,
     "lon": 12.666666666,
     "file": "",
@@ -933,23 +1733,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Malaba",
-    "region": "Okres Gabon",
-    "lat": -1.91666667,
-    "lon": 11.1,
+    "region": "Nyanga",
+    "lat": -2.33333333,
+    "lon": 11.06666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mayéné",
-    "region": "Okres Gabon",
+    "region": "Abanga-Bigné",
     "lat": -0.1,
     "lon": 10.81666667,
     "file": "",
@@ -957,11 +1765,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mbonha",
-    "region": "Okres Gabon",
+    "region": "Mulundu",
     "lat": -0.85,
     "lon": 12.666666666,
     "file": "",
@@ -969,11 +1781,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mboungou-Mbadouma",
-    "region": "Okres Gabon",
+    "region": "Ngounié",
     "lat": -2.116666666,
     "lon": 11.183333333,
     "file": "",
@@ -981,11 +1797,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mevang",
-    "region": "Okres Gabon",
+    "region": "Abanga-Bigné",
     "lat": -0.06666667,
     "lon": 11.15,
     "file": "",
@@ -993,11 +1813,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Meyo Eba",
-    "region": "Okres Gabon",
+    "region": "Woleu-Ntem",
     "lat": 2.27727,
     "lon": 11.59638,
     "file": "",
@@ -1005,11 +1829,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mgombom",
-    "region": "Okres Gabon",
+    "region": "Abanga-Bigné",
     "lat": -0.06666667,
     "lon": 11.18333333,
     "file": "",
@@ -1017,11 +1845,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mikouya",
-    "region": "Okres Gabon",
+    "region": "Mulundu",
     "lat": -0.883333333,
     "lon": 12.65,
     "file": "",
@@ -1029,23 +1861,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Ndendé",
-    "region": "Okres Gabon",
-    "lat": -2.401388888,
-    "lon": 11.358888888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ndjolé",
-    "region": "Okres Gabon",
+    "region": "Abanga-Bigné",
     "lat": -0.183333333,
     "lon": 10.75,
     "file": "",
@@ -1053,11 +1877,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ngouoni",
-    "region": "Okres Gabon",
+    "region": "Lékabi-Léwolo",
     "lat": -1.4984087,
     "lon": 13.7928678,
     "file": "",
@@ -1065,11 +1893,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nkolabona",
-    "region": "Okres Gabon",
+    "region": "Woleu-Ntem",
     "lat": 1.23333333,
     "lon": 11.71666667,
     "file": "",
@@ -1077,11 +1909,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nkoltang",
-    "region": "Okres Gabon",
+    "region": "Komo-Mondah",
     "lat": 0.37666667,
     "lon": 9.63944444,
     "file": "",
@@ -1089,11 +1925,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nzamaligué",
-    "region": "Okres Gabon",
+    "region": "Komo-Mondah",
     "lat": 0.31666667,
     "lon": 9.76666667,
     "file": "",
@@ -1101,11 +1941,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nzorbang",
-    "region": "Okres Gabon",
+    "region": "Moyen-Ogooué",
     "lat": -0.65172222,
     "lon": 10.22955556,
     "file": "",
@@ -1113,11 +1957,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Owendo",
-    "region": "Okres Gabon",
+    "region": "Komo-Mondah",
     "lat": 0.283333333,
     "lon": 9.5,
     "file": "",
@@ -1125,23 +1973,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Oyam",
-    "region": "Okres Gabon",
-    "lat": -0.2,
-    "lon": 10.683333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q30896040",
-    "region": "Okres Gabon",
+    "region": "Offoué-Onoye",
     "lat": -1.21654,
     "lon": 11.819367,
     "file": "",
@@ -1149,11 +1989,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q490282",
-    "region": "Okres Gabon",
+    "region": "Moyen-Ogooué",
     "lat": -0.68833333,
     "lon": 10.20944444,
     "file": "",
@@ -1161,11 +2005,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sahoué",
-    "region": "Okres Gabon",
+    "region": "Gabon",
     "lat": 0.61666667,
     "lon": 9.33333333,
     "file": "",
@@ -1173,11 +2021,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sindara",
-    "region": "Okres Gabon",
+    "region": "Tsamba-Magotsi",
     "lat": -1.033333333,
     "lon": 10.666666666,
     "file": "",
@@ -1185,11 +2037,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tsingue",
-    "region": "Okres Gabon",
+    "region": "Mulundu",
     "lat": -0.866666666,
     "lon": 12.716666666,
     "file": "",
@@ -1197,11 +2053,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zoula",
-    "region": "Okres Gabon",
+    "region": "Ogooué-Ivindo",
     "lat": 1.08333,
     "lon": 14.0667,
     "file": "",
@@ -1209,11 +2069,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zoulameyong",
-    "region": "Okres Gabon",
+    "region": "Komo",
     "lat": 0.233333333,
     "lon": 10.166666666,
     "file": "",
@@ -1221,6 +2085,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

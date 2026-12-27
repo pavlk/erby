@@ -1,14 +1,357 @@
 [
   {
-    "name": "Amsterdam",
+    "name": "Curaçao",
+    "region": "Koninkrijk der Nederlanden",
+    "lat": 12.2,
+    "lon": -69,
+    "file": "Coat of arms of Curaçao.svg",
+    "flagFile": "Flag of Curaçao.svg",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/cura-ao.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d4ffdf5bee726997",
+    "alternatives": [
+      {
+        "file": "cura-ao.alt1.svg",
+        "commons": "Emblem_of_Curaçao_(unofficial).svg"
+      },
+      {
+        "file": "cura-ao.svg",
+        "commons": "Coat of arms of Curaçao.svg"
+      }
+    ]
+  },
+  {
+    "name": "European Gendarmerie Force",
+    "region": "Kingdom of the Netherlands",
+    "lat": 45.55,
+    "lon": 11.55,
+    "file": "Coat of arms of the Eurogendfor.svg",
+    "flagFile": "Flag of the European Gendarmerie Force.svg",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/european-gendarmerie-force.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:62f29ba9ab20e043",
+    "alternatives": [
+      {
+        "file": "european-gendarmerie-force.svg",
+        "commons": "Coat of arms of the Eurogendfor.svg"
+      },
+      {
+        "file": "european-gendarmerie-force.alt1.jpg",
+        "commons": "Egf_logo_2007.png"
+      },
+      {
+        "file": "european-gendarmerie-force.alt2.jpg",
+        "commons": "Egf_logo_2005-2007.png"
+      },
+      {
+        "file": "european-gendarmerie-force.alt3.jpg",
+        "commons": "Egf_logo_lowvis_2009.png"
+      }
+    ]
+  },
+  {
+    "name": "Koninkrijk der Nederlanden",
     "region": "Kingdom of the Netherlands",
     "lat": 52.366666666,
     "lon": 4.883333333,
     "file": "Royal coat of arms of the Netherlands.svg",
     "flagFile": "Flag of the Netherlands.svg",
-    "tier": "city",
-    "localPath": null,
+    "tier": "village",
+    "localPath": "data/nl/media/coats/koninkrijk-der-nederlanden.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:561d052972dd1135",
+    "alternatives": [
+      {
+        "file": "koninkrijk-der-nederlanden.svg",
+        "commons": "Royal coat of arms of the Netherlands.svg"
+      }
+    ]
+  },
+  {
+    "name": "Nederland",
+    "region": "Koninkrijk der Nederlanden",
+    "lat": 52.316666666,
+    "lon": 5.55,
+    "file": "Royal coat of arms of the Netherlands.svg",
+    "flagFile": "Flag of the Netherlands.svg",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/nederland.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:561d052972dd1135",
+    "alternatives": [
+      {
+        "file": "nederland.alt3.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "nederland.svg",
+        "commons": "Royal coat of arms of the Netherlands.svg"
+      },
+      {
+        "file": "nederland.alt8.svg",
+        "commons": "Wiktionary-logo.svg"
+      },
+      {
+        "file": "nederland.alt4.svg",
+        "commons": "The_Netherlands_compared_to_sealevel.svg"
+      },
+      {
+        "file": "nederland.alt2.svg",
+        "commons": "Symbol_portal_class.svg"
+      },
+      {
+        "file": "nederland.alt7.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "nederland.alt6.svg",
+        "commons": "Wikibooks-logo.svg"
+      },
+      {
+        "file": "nederland.alt5.svg",
+        "commons": "Wikinews-logo.svg"
+      },
+      {
+        "file": "nederland.alt1.jpg",
+        "commons": "Symbol_of_Nederland_by_Helmut_Blažej,_Bleiburg.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Nederlands-Indië",
+    "region": "Kingdom of the Netherlands",
+    "lat": -5,
+    "lon": 120,
+    "file": "State coat of arms of the Netherlands.svg",
+    "flagFile": "Flag of the Netherlands.svg",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/nederlands-indi.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c5008e9af574d229",
+    "alternatives": [
+      {
+        "file": "nederlands-indi.alt1.svg",
+        "commons": "Coat_of_arms_of_Malaysia.svg"
+      },
+      {
+        "file": "nederlands-indi.svg",
+        "commons": "State coat of arms of the Netherlands.svg"
+      }
+    ]
+  },
+  {
+    "name": "Nederlands-Malakka",
+    "region": "Nederlandse koloniën",
+    "lat": 2.188888888,
+    "lon": 102.384444444,
+    "file": "VOC-Amsterdam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/nederlands-malakka.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:21fd452b482c1fee",
+    "alternatives": [
+      {
+        "file": "nederlands-malakka.svg",
+        "commons": "VOC-Amsterdam.svg"
+      },
+      {
+        "file": "nederlands-malakka.alt1.svg",
+        "commons": "Coat_of_arms_of_Malaysia.svg"
+      }
+    ]
+  },
+  {
+    "name": "Nederlands-Nieuw-Guinea",
+    "region": "Kingdom of the Netherlands",
+    "lat": -2.533333333,
+    "lon": 140.716666666,
+    "file": "Netherlands New Guinea coa 1961.svg",
+    "flagFile": "Flag of the Netherlands.svg",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/nederlands-nieuw-guinea.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3932922d60d0ffb1",
+    "alternatives": [
+      {
+        "file": "nederlands-nieuw-guinea.svg",
+        "commons": "Netherlands New Guinea coa 1961.svg"
+      }
+    ]
+  },
+  {
+    "name": "Nederlandse Antillen",
+    "region": "Kingdom of the Netherlands",
+    "lat": 15,
+    "lon": -66,
+    "file": "Coat of arms of the Netherlands Antilles (1986-2010).svg",
+    "flagFile": "Flag of the Netherlands Antilles (1986–2010).svg",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/nederlandse-antillen.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b48d551d3dec189",
+    "alternatives": [
+      {
+        "file": "nederlandse-antillen.alt4.svg",
+        "commons": "Wikiversity_logo_2017.svg"
+      },
+      {
+        "file": "nederlandse-antillen.svg",
+        "commons": "Coat of arms of the Netherlands Antilles (1986-2010).svg"
+      },
+      {
+        "file": "nederlandse-antillen.alt2.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "nederlandse-antillen.alt3.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "nederlandse-antillen.alt1.svg",
+        "commons": "Wikibooks-logo.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sint Maarten",
+    "region": "Koninkrijk der Nederlanden",
+    "lat": 18.031944444,
+    "lon": -63.067777777,
+    "file": "Wapen van Sint Maarten.svg",
+    "flagFile": "Flag of Sint Maarten.svg",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/sint-maarten.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d69934b19505f338",
+    "alternatives": [
+      {
+        "file": "sint-maarten.alt4.svg",
+        "commons": "Wikiversity_logo_2017.svg"
+      },
+      {
+        "file": "sint-maarten.alt2.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "sint-maarten.alt3.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "sint-maarten.alt1.svg",
+        "commons": "Wikibooks-logo.svg"
+      },
+      {
+        "file": "sint-maarten.svg",
+        "commons": "Wapen van Sint Maarten.svg"
+      }
+    ]
+  },
+  {
+    "name": "Suriname",
+    "region": "Kingdom of the Netherlands",
+    "lat": 4,
+    "lon": -56,
+    "file": "Coat of arms of Suriname (1959-1975).svg",
+    "flagFile": "Flag of Suriname (1959–1975).svg",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/suriname.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8c55cb4fa96ce2e9",
+    "alternatives": [
+      {
+        "file": "suriname.alt4.svg",
+        "commons": "Definition_of_Free_Cultural_Works_logo_notext.svg"
+      },
+      {
+        "file": "suriname.alt7.svg",
+        "commons": "Wiktionary-logo.svg"
+      },
+      {
+        "file": "suriname.svg",
+        "commons": "Coat of arms of Suriname (1959-1975).svg"
+      },
+      {
+        "file": "suriname.alt6.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "suriname.alt8.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "suriname.alt5.svg",
+        "commons": "Wikibooks-logo.svg"
+      },
+      {
+        "file": "suriname.alt1.svg",
+        "commons": "Coat_of_arms_of_Suriname.svg"
+      },
+      {
+        "file": "suriname.alt3.svg",
+        "commons": "Wikinews-logo.svg"
+      },
+      {
+        "file": "suriname.alt2.jpg",
+        "commons": "Leatherback_Turtle_near_Galibi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "huis Arenberg",
+    "region": "Kingdom of the Netherlands",
+    "lat": 50.879166666,
+    "lon": 4.701944444,
+    "file": "Blason fam de-be Arenberg 1.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/huis-arenberg.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8b5a27dd48d9e6cd",
+    "alternatives": [
+      {
+        "file": "huis-arenberg.alt1.svg",
+        "commons": "CoA_Arenberg_County.svg"
+      },
+      {
+        "file": "huis-arenberg.jpg",
+        "commons": "Blason fam de-be Arenberg 1.jpg"
+      }
+    ]
   }
 ]

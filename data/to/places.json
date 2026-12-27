@@ -1,7 +1,7 @@
 [
   {
     "name": "Pea",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.17178,
     "lon": -175.23502,
     "file": "",
@@ -9,35 +9,62 @@
     "tier": "town",
     "localPath": "data/to/media/coats/pea.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:dfea7f1400001eab",
+    "alternatives": [
+      {
+        "file": "pea.svg",
+        "commons": "pea.svg"
+      }
+    ]
   },
   {
     "name": "Haveluloto",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.152222222,
     "lon": -175.213333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/to/media/coats/haveluloto.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "haveluloto.svg",
+        "commons": "haveluloto.svg"
+      }
+    ]
   },
   {
     "name": "Haʻateiho",
-    "region": "Okres Tonga",
+    "region": "Vainī",
     "lat": -21.179,
     "lon": -175.23,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/to/media/coats/ha-ateiho.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "ha-ateiho.svg",
+        "commons": "ha-ateiho.svg"
+      }
+    ]
   },
   {
     "name": "Holonga (Tongatapu)",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.192,
     "lon": -175.143,
     "file": "",
@@ -45,11 +72,20 @@
     "tier": "village",
     "localPath": "data/to/media/coats/holonga-tongatapu.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4fbf7503687df50e",
+    "alternatives": [
+      {
+        "file": "holonga-tongatapu.svg",
+        "commons": "holonga-tongatapu.svg"
+      }
+    ]
   },
   {
     "name": "Houma",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.316,
     "lon": -174.931,
     "file": "",
@@ -57,23 +93,103 @@
     "tier": "village",
     "localPath": "data/to/media/coats/houma.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "houma.svg",
+        "commons": "houma.svg"
+      }
+    ]
+  },
+  {
+    "name": "Q130432771",
+    "region": "Tonga",
+    "lat": -21.178888888,
+    "lon": -175.116111111,
+    "file": "Tongan coat of arms.svg",
+    "flagFile": "Flag of Tonga (1862-1866).svg",
+    "tier": "village",
+    "localPath": "data/to/media/coats/q130432771.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:be91adb6b802164f",
+    "alternatives": [
+      {
+        "file": "q130432771.svg",
+        "commons": "Tongan coat of arms.svg"
+      }
+    ]
   },
   {
     "name": "Tofoa",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.1589,
     "lon": -175.226,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/to/media/coats/tofoa.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "tofoa.svg",
+        "commons": "tofoa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Tonga",
+    "region": "Tonga",
+    "lat": -20.587778,
+    "lon": -174.810278,
+    "file": "Coat of arms of Tonga.svg",
+    "flagFile": "Flag of Tonga.svg",
+    "tier": "village",
+    "localPath": "data/to/media/coats/tonga.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ef27d81a672c53da",
+    "alternatives": [
+      {
+        "file": "tonga.alt5.svg",
+        "commons": "Wikiversity_logo_2017.svg"
+      },
+      {
+        "file": "tonga.alt3.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "tonga.alt2.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "tonga.alt4.svg",
+        "commons": "Wikibooks-logo.svg"
+      },
+      {
+        "file": "tonga.alt1.svg",
+        "commons": "Tongan_coat_of_arms.svg"
+      },
+      {
+        "file": "tonga.svg",
+        "commons": "Coat of arms of Tonga.svg"
+      }
+    ]
   },
   {
     "name": "Vaimalō",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.633,
     "lon": -174,
     "file": "",
@@ -81,11 +197,41 @@
     "tier": "village",
     "localPath": "data/to/media/coats/vaimal.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4fbf7503687df50e",
+    "alternatives": [
+      {
+        "file": "vaimal.svg",
+        "commons": "vaimal.svg"
+      }
+    ]
+  },
+  {
+    "name": "Roman Catholic Diocese of Tonga",
+    "region": "Tonga",
+    "lat": -21.13333333,
+    "lon": -175.2,
+    "file": "Diocese of Tonga Coat of arms.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/to/media/coats/roman-catholic-diocese-of-tonga.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:661x800:07e0d3828d57ac0b",
+    "alternatives": [
+      {
+        "file": "roman-catholic-diocese-of-tonga.jpg",
+        "commons": "Diocese of Tonga Coat of arms.jpg"
+      }
+    ]
   },
   {
     "name": "Nukuʻalofa",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.1343401,
     "lon": -175.201808,
     "file": "",
@@ -93,11 +239,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Veitongo",
+    "region": "Vainī",
+    "lat": -21.186389,
+    "lon": -175.211389,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Alaki",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.19282,
     "lon": -175.13158,
     "file": "",
@@ -105,11 +271,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Angaha",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.362,
     "lon": -174.957,
     "file": "",
@@ -117,11 +287,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fakakakai",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.685,
     "lon": -174.274,
     "file": "",
@@ -129,11 +303,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Falehau",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -15.93333333,
     "lon": -173.73333333,
     "file": "",
@@ -141,11 +319,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Faleloa",
-    "region": "Okres Tonga",
+    "region": "Foa",
     "lat": -19.734,
     "lon": -174.288,
     "file": "",
@@ -153,11 +335,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Falevai",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.707552777,
     "lon": -174.034294444,
     "file": "",
@@ -165,11 +351,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fanga ʻO Pilolevu",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.14575,
     "lon": -175.21086,
     "file": "",
@@ -177,11 +367,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fangaleʻounga",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.753,
     "lon": -174.323,
     "file": "",
@@ -189,11 +383,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Felemea",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.91,
     "lon": -174.41,
     "file": "",
@@ -201,11 +399,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Feletoa",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.61066,
     "lon": -173.97108,
     "file": "",
@@ -213,11 +415,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fotua",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.749,
     "lon": -174.318,
     "file": "",
@@ -225,11 +431,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fuaʻamotu (Tongatapu)",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.26403,
     "lon": -175.13902,
     "file": "",
@@ -237,11 +447,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Haʻatoʻu",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.811,
     "lon": -174.35,
     "file": "",
@@ -249,11 +463,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Holonga",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.58947,
     "lon": -173.95048,
     "file": "",
@@ -261,11 +479,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Holopeka",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.784,
     "lon": -174.341,
     "file": "",
@@ -273,11 +495,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kalaʻau",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.1375,
     "lon": -175.336,
     "file": "",
@@ -285,11 +511,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kanokupolu",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.0776797,
     "lon": -175.3347079,
     "file": "",
@@ -297,11 +527,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kolomaile",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.392,
     "lon": -174.952,
     "file": "",
@@ -309,11 +543,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kolonga",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.1273955,
     "lon": -175.072018805,
     "file": "",
@@ -321,11 +559,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kolovai",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.1001,
     "lon": -175.34,
     "file": "",
@@ -333,11 +575,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kouloe",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.777,
     "lon": -174.341,
     "file": "",
@@ -345,11 +591,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lapaha",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.177222222,
     "lon": -175.117222222,
     "file": "",
@@ -357,11 +607,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Leimātuʻa",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.59964,
     "lon": -173.98121,
     "file": "",
@@ -369,11 +623,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Longomapu",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.64463,
     "lon": -174.0579,
     "file": "",
@@ -381,11 +639,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lotofoa",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.742,
     "lon": -174.305,
     "file": "",
@@ -393,11 +655,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Malapo",
-    "region": "Okres Tonga",
+    "region": "Vainī",
     "lat": -21.200901388,
     "lon": -175.1547625,
     "file": "",
@@ -405,11 +671,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mataika",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.61733,
     "lon": -173.96632,
     "file": "",
@@ -417,11 +687,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Muitoa",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.652,
     "lon": -174.294,
     "file": "",
@@ -429,11 +703,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Muʻa",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.17916667,
     "lon": -175.11666667,
     "file": "",
@@ -441,11 +719,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Navutoka",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.126045,
     "lon": -175.109488,
     "file": "",
@@ -453,11 +735,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Neiafu",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.650833333,
     "lon": -173.983055555,
     "file": "",
@@ -465,11 +751,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nukuleka",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.150478111,
     "lon": -175.126913,
     "file": "",
@@ -477,11 +767,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pangai",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.362,
     "lon": -174.954,
     "file": "",
@@ -489,11 +783,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pukotala",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.679,
     "lon": -174.281,
     "file": "",
@@ -501,11 +799,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Talafoʻou",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.136388,
     "lon": -175.120501,
     "file": "",
@@ -513,11 +815,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Taoa",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.62888,
     "lon": -173.98503,
     "file": "",
@@ -525,11 +831,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tatakamotonga",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.184192,
     "lon": -175.123061,
     "file": "",
@@ -537,11 +847,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Taʻanea",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.60769,
     "lon": -173.93739,
     "file": "",
@@ -549,11 +863,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tokomololo",
-    "region": "Okres Tonga",
+    "region": "Vainī",
     "lat": -21.17656,
     "lon": -175.24512,
     "file": "",
@@ -561,11 +879,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tongoleleka",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -19.816,
     "lon": -174.353,
     "file": "",
@@ -573,11 +895,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tufuvai",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -21.361244444,
     "lon": -174.967208333,
     "file": "",
@@ -585,11 +911,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tuʻanuku",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -18.6667,
     "lon": -174.033,
     "file": "",
@@ -597,11 +927,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vaini",
-    "region": "Okres Tonga",
+    "region": "Vainī",
     "lat": -21.193055555,
     "lon": -175.176666666,
     "file": "",
@@ -609,11 +943,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vaipoa",
-    "region": "Okres Tonga",
+    "region": "Tonga",
     "lat": -15.95,
     "lon": -173.75,
     "file": "",
@@ -621,11 +959,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ʻUtulau",
-    "region": "Okres Tonga",
+    "region": "Nukunuku",
     "lat": -21.19,
     "lon": -175.269,
     "file": "",
@@ -633,6 +975,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

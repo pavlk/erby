@@ -1,33 +1,416 @@
 name	region	lat	lon	tier	coa_file	coa_url	coa_dim	flag_file	flag_url	flag_dim
-Croix-des-Bouquets	Okres Haiti	18.576111111	-72.226944444	town			0x0		data/ht/media/flags/croix-des-bouquets.svg	SVG
-Les Gonaïves	Okres Haiti	19.445555555	-72.688333333	town		data/ht/media/coats/les-gona-ves.svg	SVG			0x0
-Léogâne	Okres Haiti	18.510833333	-72.633888888	town		data/ht/media/coats/leog-ne.svg	SVG		data/ht/media/flags/leog-ne.svg	SVG
-Pétion-Ville	Okres Haiti	18.509830555	-72.285552777	town			0x0			0x0
-Port-de-Paix	Okres Haiti	19.95	-72.833333333	town		data/ht/media/coats/port-de-paix.svg	SVG		data/ht/media/flags/port-de-paix.svg	SVG
-Les Cayes	Okres Haiti	18.2	-73.75	town		data/ht/media/coats/les-cayes.svg	SVG		data/ht/media/flags/les-cayes.svg	SVG
-Carrefour	Okres Haiti	18.53333	-72.4	town			0x0			0x0
-Delmas	Okres Haiti	18.55	-72.3	town			0x0			0x0
-Cap-Haïtien	Okres Haiti	19.75	-72.2	town			0x0			0x0
-Saint-Marc	Okres Haiti	19.116666666	-72.7	town		data/ht/media/coats/saint-marc.svg	SVG		data/ht/media/flags/saint-marc.svg	SVG
-Petit-Goâve	Okres Haiti	18.431388888	-72.866944444	town			0x0			0x0
-Kenscoff	Okres Haiti	18.4521371	-72.2867105	town		data/ht/media/coats/kenscoff.svg	SVG		data/ht/media/flags/kenscoff.svg	SVG
-arrondissement de Belle-Anse	Okres Haiti	18.2331	-72.0669	village		data/ht/media/coats/arrondissement-de-belle-anse.svg	SVG		data/ht/media/flags/arrondissement-de-belle-anse.svg	SVG
-arrondissement de Bainet	Okres Haiti	18.1831	-72.75	village		data/ht/media/coats/arrondissement-de-bainet.svg	SVG		data/ht/media/flags/arrondissement-de-bainet.svg	SVG
-La Navidad	Okres Haiti	19.690555555	-72.015833333	village		data/ht/media/coats/la-navidad.svg	SVG		data/ht/media/flags/la-navidad.svg	SVG
-Barradères	Okres Haiti	18.516666666	-73.35	village		data/ht/media/coats/barrad-res.svg	SVG		data/ht/media/flags/barrad-res.svg	SVG
-Labadie	Okres Haiti	19.78638889	-72.24555556	village			0x0			0x0
-Grand Place	Okres Haiti	18.2689	-73.66	village			0x0			0x0
-Aquin-Ville	Okres Haiti	18.2794	-73.3942	village			0x0			0x0
-Cazale	Okres Haiti	18.799	-72.3854	village		data/ht/media/coats/cazale.svg	SVG		data/ht/media/flags/cazale.svg	SVG
-Pont-Sondé	Okres Haiti	19.15	-72.61	village		data/ht/media/coats/pont-sonde.svg	SVG		data/ht/media/flags/pont-sonde.svg	SVG
-Cange	Okres Haiti	18.933333333	-71.991666666	village		data/ht/media/coats/cange.svg	SVG		data/ht/media/flags/cange.svg	SVG
-Croix-des-Missions	Okres Haiti	18.58333333	-72.28333333	village		data/ht/media/coats/croix-des-missions.svg	SVG		data/ht/media/flags/croix-des-missions.svg	SVG
-Malpasse	Okres Haiti	18.495	-71.89055556	village		data/ht/media/coats/malpasse.svg	SVG		data/ht/media/flags/malpasse.svg	SVG
-Deschapelles	Okres Haiti	19.08333333	-72.5	village		data/ht/media/coats/deschapelles.svg	SVG		data/ht/media/flags/deschapelles.svg	SVG
-Bel Air	Okres Haiti	18.55	-72.33333333	village			0x0			0x0
-Trouin	Okres Haiti	18.316666666	-72.783333333	village			0x0			0x0
-Les Palmes	Okres Haiti	18.33333333	-72.85	village		data/ht/media/coats/les-palmes.svg	SVG			0x0
-Pétionville	Okres Haiti	18.5125	-72.285280555	village		data/ht/media/coats/petionville.svg	SVG		data/ht/media/flags/petionville.svg	SVG
-Vieux-Bourg d'Aquin	Okres Haiti	18.2989	-73.3428	village		data/ht/media/coats/vieux-bourg-d-aquin.svg	SVG		data/ht/media/flags/vieux-bourg-d-aquin.svg	SVG
-Quartier Morin	Okres Haiti	19.696944444	-72.157222222	village			0x0			0x0
-Vertières	Okres Haiti	19.716666666	-72.216666666	village			0x0			0x0
+Cap-Haïtien	Nord	19.75	-72.2	town		data/ht/media/coats/cap-ha-tien.svg	SVG		data/ht/media/flags/cap-ha-tien.svg	SVG
+Carrefour	Port-au-Prince	18.53333	-72.4	town		data/ht/media/coats/carrefour.alt1.svg	SVG		data/ht/media/flags/carrefour.svg	SVG_WIDE
+Croix-des-Bouquets	Croix-des-Bouquets	18.57677	-72.22625	town		data/ht/media/coats/croix-des-bouquets.svg	SVG		data/ht/media/flags/croix-des-bouquets.svg	SVG
+Kenscoff	Port-au-Prince	18.4521371	-72.2867105	town		data/ht/media/coats/kenscoff.svg	SVG		data/ht/media/flags/kenscoff.svg	SVG
+Les Cayes	arrondissement des Cayes	18.2	-73.75	town		data/ht/media/coats/les-cayes.svg	SVG		data/ht/media/flags/les-cayes.svg	SVG
+Les Gonaïves	Les Gonaïves	19.445555555	-72.688333333	town		data/ht/media/coats/les-gona-ves.svg	SVG		data/ht/media/flags/les-gona-ves.svg	SVG_WIDE
+Léogâne	Léogâne	18.510833333	-72.633888888	town		data/ht/media/coats/leog-ne.svg	SVG		data/ht/media/flags/leog-ne.svg	SVG
+Petit-Goâve	Léogâne	18.431388888	-72.866944444	town		data/ht/media/coats/petit-go-ve.svg	SVG		data/ht/media/flags/petit-go-ve.svg	SVG_WIDE
+Port-de-Paix	arrondissement de Port-de-Paix	19.95	-72.833333333	town		data/ht/media/coats/port-de-paix.svg	SVG		data/ht/media/flags/port-de-paix.svg	SVG
+Saint-Marc	Saint-Marc	19.116666666	-72.7	town		data/ht/media/coats/saint-marc.svg	SVG		data/ht/media/flags/saint-marc.svg	SVG
+André	Arcahaie	18.9356	-72.5665	village		data/ht/media/coats/andre.alt1.svg	SVG			0x0
+Barradères	Nippes	18.516666666	-73.35	village		data/ht/media/coats/barrad-res.svg	SVG		data/ht/media/flags/barrad-res.svg	SVG
+Bayard	Croix-des-Bouquets	18.4409	-72.1526	village		data/ht/media/coats/bayard.svg	SVG			0x0
+Bel Air	Port-au-Prince	18.55	-72.33333333	village		data/ht/media/coats/bel-air.svg	SVG			0x0
+Cabaret	Cabaret	18.7343	-72.4159	village		data/ht/media/coats/cabaret.svg	SVG			0x0
+Cadette	Jérémie	18.55	-74.3111	village		data/ht/media/coats/cadette.svg	SVG			0x0
+Campagne	Jérémie	18.535	-74.1994	village		data/ht/media/coats/campagne.svg	SVG			0x0
+Canaan	Ouest	18.6463	-72.2733	village		data/ht/media/coats/canaan.svg	SVG			0x0
+Cange	Mirebalais	18.933333333	-71.991666666	village		data/ht/media/coats/cange.svg	SVG		data/ht/media/flags/cange.svg	SVG
+Carcasse	Anse-d'Ainault	18.36666667	-74.45	village		data/ht/media/coats/carcasse.svg	SVG			0x0
+Cazale	Arcahaie	18.8014	-72.3836	village		data/ht/media/coats/cazale.svg	SVG		data/ht/media/flags/cazale.svg	SVG
+Croix-des-Missions	Ouest	18.58333333	-72.28333333	village		data/ht/media/coats/croix-des-missions.svg	SVG		data/ht/media/flags/croix-des-missions.svg	SVG
+Dasse	Arcahaie	18.8087	-72.5576	village		data/ht/media/coats/dasse.svg	SVG		data/ht/media/flags/dasse.svg	SVG_WIDE
+Deschapelles	Artibonite	19.08333333	-72.5	village		data/ht/media/coats/deschapelles.svg	SVG		data/ht/media/flags/deschapelles.svg	SVG
+Haïti	Haiti	19	-72.8	village	Coat of arms of Haiti.svg	data/ht/media/coats/ha-ti.svg	SVG	Flag of Haiti.svg	data/ht/media/flags/ha-ti.svg	SVG_WIDE
+Justin	Arcahaie	18.8086	-72.5259	village		data/ht/media/coats/justin.svg	SVG			0x0
+La Navidad	Haiti	19.690555555	-72.015833333	village		data/ht/media/coats/la-navidad.svg	SVG		data/ht/media/flags/la-navidad.svg	SVG
+Le Jardin	Croix-des-Bouquets	18.787	-72.3105	village		data/ht/media/coats/le-jardin.svg	SVG		data/ht/media/flags/le-jardin.svg	SVG_WIDE
+Leopold	Jérémie	18.5814	-74.22	village		data/ht/media/coats/leopold.svg	SVG			0x0
+Les Palmes	Petit-Goâve	18.33333333	-72.85	village		data/ht/media/coats/les-palmes.svg	SVG		data/ht/media/flags/les-palmes.svg	SVG_WIDE
+Malpasse	Ouest	18.495	-71.89055556	village		data/ht/media/coats/malpasse.svg	SVG		data/ht/media/flags/malpasse.svg	SVG
+Marin	Croix-des-Bouquets	18.615	-72.285	village		data/ht/media/coats/marin.svg	SVG			0x0
+Modeste	Croix-des-Bouquets	18.6816	-71.9825	village		data/ht/media/coats/modeste.svg	SVG			0x0
+Passe	Arcahaie	18.822	-72.5255	village		data/ht/media/coats/passe.svg	SVG			0x0
+Phaeton	Haiti	19.675277777	-71.896944444	village		data/ht/media/coats/phaeton.svg	SVG			0x0
+Pont-Sondé	Saint-Marc	19.15	-72.61	village		data/ht/media/coats/pont-sonde.svg	SVG		data/ht/media/flags/pont-sonde.svg	SVG
+Port-au-Prince	Port-au-Prince	18.546944444	-72.340277777	village	Armes de la Ville de Port-au-Prince.svg	data/ht/media/coats/port-au-prince.svg	SVG	Local Flag of Port Au Prince.jpg	data/ht/media/flags/port-au-prince.jpg	100x10
+Pâques	Croix-des-Bouquets	18.3596	-72.177	village		data/ht/media/coats/p-ques.svg	SVG		data/ht/media/flags/p-ques.svg	SVG_WIDE
+Pétionville	Pétion-Ville	18.5125	-72.285280555	village		data/ht/media/coats/petionville.svg	SVG		data/ht/media/flags/petionville.svg	SVG
+Saint Medard	Arcahaie	18.7991	-72.5143	village		data/ht/media/coats/saint-medard.svg	SVG			0x0
+Saint-Louis-du-Sud	Arrondissement d'Aquin	18.2544	-73.6131	village		data/ht/media/coats/saint-louis-du-sud.svg	SVG		data/ht/media/flags/saint-louis-du-sud.svg	SVG_WIDE
+Saint-Pierre	Croix-des-Bouquets	18.6643	-71.8609	village		data/ht/media/coats/saint-pierre.svg	SVG			0x0
+Santo	Croix-des-Bouquets	18.6026	-72.2627	village		data/ht/media/coats/santo.svg	SVG			0x0
+Sassier	Jérémie	18.5831	-74.1211	village		data/ht/media/coats/sassier.svg	SVG			0x0
+Thomas	Arcahaie	18.7693	-72.4899	village		data/ht/media/coats/thomas.svg	SVG			0x0
+Trouin	Ouest	18.316666666	-72.783333333	village		data/ht/media/coats/trouin.svg	SVG		data/ht/media/flags/trouin.svg	SVG_WIDE
+Vieux-Bourg d'Aquin	Aquin	18.2989	-73.3428	village		data/ht/media/coats/vieux-bourg-d-aquin.svg	SVG		data/ht/media/flags/vieux-bourg-d-aquin.svg	SVG
+arrondissement de Bainet	département du Sud-Est	18.1831	-72.75	village		data/ht/media/coats/arrondissement-de-bainet.svg	SVG		data/ht/media/flags/arrondissement-de-bainet.svg	SVG
+arrondissement de Belle-Anse	département du Sud-Est	18.2331	-72.0669	village		data/ht/media/coats/arrondissement-de-belle-anse.svg	SVG		data/ht/media/flags/arrondissement-de-belle-anse.svg	SVG
+Babino	Jérémie	18.5003	-74.3681	village		data/ht/media/coats/babino.jpg	612x800			0x0
+Marotte	Arcahaie	18.8346	-72.5706	village		data/ht/media/coats/marotte.jpg	727x800			0x0
+Beaumont City Grand' Anse	Beaumont	18.4783	-73.9558	town			0x0			0x0
+Corail City	Corail	18.5675	-73.8894	town			0x0		data/ht/media/flags/corail-city.svg	SVG_WIDE
+Delmas	Port-au-Prince	18.55	-72.3	town			0x0			0x0
+Pestèl	Corail	18.54111111	-73.79472222	town			0x0		data/ht/media/flags/pest-l.svg	SVG_WIDE
+Pétion-Ville	Port-au-Prince	18.509830555	-72.285552777	town			0x0		data/ht/media/flags/petion-ville.svg	SVG_WIDE
+Roseaux City	Roseaux	18.6003	-74.0192	town			0x0			0x0
+Acul Samedi	Nord-Est	19.518888888	-71.882222222	village			0x0			0x0
+Analade	Arrondissement d'Aquin	18.2517	-73.5358	village			0x0			0x0
+Anse Josep	Jérémie	18.6472	-74.3347	village			0x0			0x0
+Anse a Macon	Corail	18.5894	-73.7247	village			0x0			0x0
+Anse du Nord	Corail	18.6319	-73.7822	village			0x0			0x0
+Anse-d'Hainault City	Anse-d'Hainault	18.485	-74.4517	village			0x0			0x0
+Anse-à-Galets	Anse-à-Galets	18.834444444	-72.866388888	village			0x0		data/ht/media/flags/anse-galets.svg	SVG_WIDE
+Anse-à-Pitre	Anse-à-Pitres	18.05	-71.75	village			0x0			0x0
+Aquin	Aquin	18.279722222	-73.394444444	village			0x0		data/ht/media/flags/aquin.svg	SVG_WIDE
+Aquin-Ville	Arrondissement d'Aquin	18.2794	-73.3942	village			0x0			0x0
+Arcahaie	Arcahaie	18.77019	-72.51226	village			0x0		data/ht/media/flags/arcahaie.svg	SVG_WIDE
+Arcahaie, Arcahaie, Ouest	Arcahaie	18.7718	-72.5123	village			0x0		data/ht/media/flags/arcahaie-arcahaie-ouest.svg	SVG_WIDE
+Arniquet, Arniquet, Haiti	Sud	18.1473	-73.8767	village			0x0		data/ht/media/flags/arniquet-arniquet-haiti.svg	SVG_WIDE
+Au Bord de l'Etang	Corail	18.585	-73.7422	village			0x0			0x0
+Balangnin	Arrondissement d'Aquin	18.3011	-73.1422	village			0x0			0x0
+Ballelle	Arcahaie	18.7197	-72.4269	village			0x0		data/ht/media/flags/ballelle.svg	SVG_WIDE
+Balou	Arrondissement d'Aquin	18.38361111	-73.55055556	village			0x0			0x0
+Beaudrouin	Jérémie	18.5861	-74.0903	village			0x0			0x0
+Bedo, Cavaellon, Haiti	Arrondissement d'Aquin	18.2819	-73.6533	village			0x0			0x0
+Bel Anse, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0085	-73.849	village			0x0			0x0
+Bele, Saint-Louis-du-Sud, Haiti	Arrondissement d'Aquin	18.2544	-73.6131	village			0x0			0x0
+Belle Fontaine	Croix-des-Bouquets	18.4506	-72.1288	village			0x0		data/ht/media/flags/belle-fontaine.svg	SVG_WIDE
+Belle Vue, Torbeck, Haiti	arrondissement des Cayes	18.202	-73.8623	village			0x0			0x0
+Beraud, Torbeck, Haiti	arrondissement des Cayes	18.2074	-73.8565	village			0x0			0x0
+Berger, Port-Salut, Haiti	arrondissement de Port-Salut	18.156	-73.9337	village			0x0			0x0
+Bileux	arrondissement de Port-Salut	18.1206	-73.8956	village			0x0			0x0
+Boco, Les Anglais, Haiti	arrondissement des Chardonnières	18.3158	-74.1672	village			0x0			0x0
+Bois Delai, Chardonnières, Haiti	arrondissement des Chardonnières	18.3503	-74.1169	village			0x0			0x0
+Bois Lame	Croix-des-Bouquets	18.3511	-72.126	village			0x0			0x0
+Bois Moquette	arrondissement de Jacmel	18.4639	-72.5117	village			0x0			0x0
+Boise Sec	Corail	18.4572	-74.0542	village			0x0			0x0
+Bon Pas, Tiburon, Haiti	arrondissement des Chardonnières	18.2996	-74.2823	village			0x0			0x0
+Bonne Fin	Arrondissement d'Aquin	18.3922	-73.6131	village			0x0			0x0
+Borgolla, Torbeck, Haiti	arrondissement des Cayes	18.2176	-73.8434	village			0x0			0x0
+Boucan Greiffin	Croix-des-Bouquets	18.4222	-72.0968	village			0x0		data/ht/media/flags/boucan-greiffin.svg	SVG_WIDE
+Bourjoly	Corail	18.4992	-73.7736	village			0x0			0x0
+Bousquel, Chardonnières, Haiti	arrondissement des Chardonnières	18.268	-74.1335	village			0x0			0x0
+Boutin	Croix-des-Bouquets	18.6063	-72.158	village			0x0			0x0
+Bélac	Arcahaie	18.8157	-72.334	village			0x0		data/ht/media/flags/belac.svg	SVG_WIDE
+Ca Goulmie, Port-Salut, Haiti	arrondissement de Port-Salut	18.2181	-73.9781	village			0x0			0x0
+Ca Pierre	Arcahaie	18.892	-72.554	village			0x0		data/ht/media/flags/ca-pierre.svg	SVG_WIDE
+Ca Vilason, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0401	-73.7906	village			0x0			0x0
+Ca Élie	Croix-des-Bouquets	18.6796	-72.0462	village			0x0		data/ht/media/flags/ca-elie.svg	SVG_WIDE
+Calalo	Croix-des-Bouquets	18.3836	-71.9952	village			0x0		data/ht/media/flags/calalo.svg	SVG_WIDE
+Caprau, Torbeck, Haiti	arrondissement des Cayes	18.2939	-73.9433	village			0x0			0x0
+Carpentier, Port-Salut, Haiti	arrondissement de Port-Salut	18.1319	-73.9505	village			0x0			0x0
+Carrefour Gros Chaudiere, Tiburon, Haiti	arrondissement des Chardonnières	18.2928	-74.3438	village			0x0			0x0
+Carrefour Malatle	Anse-d'Ainault	18.55	-74.4083	village			0x0			0x0
+Carrefour Mambo	Croix-des-Bouquets	18.6654	-71.8848	village			0x0			0x0
+Carrefour Meridien, Torbeck, Haiti	arrondissement des Cayes	18.1626	-73.8208	village			0x0			0x0
+Carrefour Sanon	Jérémie	18.6508	-74.205	village			0x0			0x0
+Cayes Jacmel	Cayes-Jacmel	18.231111111	-72.395555555	village			0x0			0x0
+Chantal, Chantal, Haiti	arrondissement des Cayes	18.202	-73.8623	village			0x0			0x0
+Chanterelle, Les Anglais, Haiti	arrondissement des Chardonnières	18.3499	-74.1877	village			0x0			0x0
+Chardonnières	Les Chardonnières	18.27484	-74.16613	village			0x0			0x0
+Chardonnières, Chardonnières, Haiti	Les Chardonnières	18.2753	-74.1645	village			0x0		data/ht/media/flags/chardonni-res-chardonni-res-haiti.svg	SVG_WIDE
+Chiedent, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0255	-73.8827	village			0x0			0x0
+Conete, Tiburon, Haiti	arrondissement des Chardonnières	18.32	-74.3299	village			0x0			0x0
+Cop, Saint-Louis-du-Sud, Haiti	Arrondissement d'Aquin	18.2372	-73.5839	village			0x0			0x0
+Cornillon, Cornillon, Ouest	Cornillon	18.6795	-71.9408	village			0x0		data/ht/media/flags/cornillon-cornillon-ouest.svg	SVG_WIDE
+Corridor Gangny	Arcahaie	18.8224	-72.5672	village			0x0		data/ht/media/flags/corridor-gangny.svg	SVG_WIDE
+Couya	Arcahaie	18.8999	-72.5241	village			0x0		data/ht/media/flags/couya.svg	SVG_WIDE
+Côteaux, Côteaux, Haiti	arrondissement des Côteaux	18.2052	-74.041	village			0x0		data/ht/media/flags/coteaux-coteaux-haiti.svg	SVG_WIDE
+D'lagon	Corail	18.4736	-74.0067	village			0x0			0x0
+Dalmate, Tiburon, Haiti	Sud	18.3166	-74.3722	village			0x0			0x0
+Dame Marie City	Dame-Marie	18.5608	-74.4208	village			0x0			0x0
+Dayere	Jérémie	18.5108	-74.1878	village			0x0			0x0
+Debaucher, Roche-à-Bateaux, Haiti	arrondissement des Côteaux	18.2181	-73.9781	village			0x0			0x0
+Decotelette	Anse-d'Ainault	18.4406	-74.3372	village			0x0			0x0
+Delfrosse, Les Cayes, Haiti	arrondissement des Cayes	18.2616	-73.8529	village			0x0			0x0
+Dernere Morne, Les Anglais, Haiti	arrondissement des Chardonnières	18.323	-74.2088	village			0x0			0x0
+Deschapelle	Arcahaie	18.7458	-72.4343	village			0x0		data/ht/media/flags/deschapelle.svg	SVG_WIDE
+Dessaline, Les Cayes, Haiti	arrondissement des Cayes	18.2387	-73.771	village			0x0			0x0
+Dessources	Croix-des-Bouquets	18.6217	-72.2132	village			0x0		data/ht/media/flags/dessources.svg	SVG_WIDE
+Diablete	Croix-des-Bouquets	18.3618	-72.1692	village			0x0			0x0
+Dieuron	Croix-des-Bouquets	18.588888888	-72.189166666	village			0x0			0x0
+Digo Salo	Arrondissement d'Aquin	18.3186	-73.6758	village			0x0			0x0
+Ditto	Port-au-Prince	18.45	-72.16666667	village			0x0			0x0
+Dolian, Port-à-Piment, Haiti	arrondissement des Côteaux	18.2837	-74.0999	village			0x0			0x0
+Dossous	Anse-d'Ainault	18.4275	-74.4658	village			0x0			0x0
+Douphine	Arcahaie	18.9678	-72.6592	village			0x0		data/ht/media/flags/douphine.svg	SVG_WIDE
+Dubis, Torbeck, Haiti	arrondissement des Cayes	18.3073	-73.9094	village			0x0			0x0
+Duchanino	Anse-d'Ainault	18.5133	-74.3844	village			0x0			0x0
+Duclere, Port-Salut, Haiti	arrondissement de Port-Salut	18.1835	-73.9303	village			0x0			0x0
+Dumord, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0552	-73.8723	village			0x0			0x0
+Duplantin, Chardonnières, Haiti	arrondissement des Chardonnières	18.3471	-74.0737	village			0x0			0x0
+Durissy	Léogâne	18.38333333	-72.83333333	village			0x0		data/ht/media/flags/durissy.svg	SVG_WIDE
+Durocher Haiti	Anse-d'Ainault	18.5956	-74.4014	village			0x0			0x0
+Duvineau	Anse-d'Ainault	18.5164	-74.4417	village			0x0			0x0
+Délice	Ouest	18.8124	-72.4992	village			0x0		data/ht/media/flags/delice.svg	SVG_WIDE
+Dépas, Côteaux, Haiti	arrondissement des Côteaux	18.2186	-74.0541	village			0x0			0x0
+Escamel	Anse-d'Ainault	18.4608	-74.4144	village			0x0			0x0
+Fevre	Arrondissement d'Aquin	18.3256	-73.575	village			0x0			0x0
+Flandre Beaumont Haiti	Corail	18.4933	-73.9764	village			0x0			0x0
+Fond Bassin Bleu	département du Nord-Ouest	19.8	-72.8	village			0x0			0x0
+Fond Blanc	Arcahaie	18.8214	-72.3754	village			0x0		data/ht/media/flags/fond-blanc.svg	SVG_WIDE
+Fond Cochon	Corail	18.75	-74.0833	village			0x0			0x0
+Fond Gondai	Corail	18.4708	-73.7836	village			0x0			0x0
+Fond Roge	Corail	18.5269	-73.9728	village			0x0			0x0
+Fond d'Acaque	Corail	18.5364	-73.9778	village			0x0			0x0
+Fonds-Verrettes	Fonds-Verrettes	18.39566	-71.85634	village			0x0		data/ht/media/flags/fonds-verrettes.svg	SVG_WIDE
+Formon, Les Cayes, Haiti	arrondissement des Cayes	18.1836	-73.7894	village			0x0			0x0
+Galette Sèche, Tiburon, Haiti	arrondissement des Chardonnières	18.3833	-74.2833	village			0x0			0x0
+Gaman	Croix-des-Bouquets	18.6816	-71.9825	village			0x0			0x0
+Gaspard, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.156	-73.9337	village			0x0			0x0
+Gelée, Les Cayes, Haiti	arrondissement des Cayes	18.1801	-73.771	village			0x0			0x0
+Giulbert	Arcahaie	18.9464	-72.6482	village			0x0			0x0
+Gobert	Croix-des-Bouquets	18.6886	-71.9677	village			0x0			0x0
+Godefroy, Les Cayes, Haiti	arrondissement des Cayes	18.2049	-73.805	village			0x0			0x0
+Grand Place	Arrondissement d'Aquin	18.2689	-73.66	village			0x0			0x0
+Grand-Blois	Arrondissement d'Aquin	18.2261	-73.6469	village			0x0			0x0
+Grande Place, Arcahaie, Ouest	Arcahaie	18.9169	-72.4645	village			0x0		data/ht/media/flags/grande-place-arcahaie-ouest.svg	SVG_WIDE
+Grande Plaine	Jérémie	18.5228	-74.3408	village			0x0			0x0
+Granger Haiti	Jérémie	18.5417	-74.3014	village			0x0			0x0
+Grois Morne	Arcahaie	18.824	-72.55	village			0x0		data/ht/media/flags/grois-morne.svg	SVG_WIDE
+Gros Basin	Corail	18.5581	-73.875	village			0x0			0x0
+Gros Figure	Croix-des-Bouquets	18.7227	-71.9533	village			0x0		data/ht/media/flags/gros-figure.svg	SVG_WIDE
+Gros Morne, Grand'Anse, Haiti	Jérémie	18.5194	-74.2822	village			0x0			0x0
+Gross Mary	Sud	18.3353	-73.6322	village			0x0			0x0
+Groteaux, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0605	-73.7996	village			0x0			0x0
+Guldy Garret	Arcahaie	18.7197	-72.4269	village			0x0		data/ht/media/flags/guldy-garret.svg	SVG_WIDE
+Hatte Lathan	Croix-des-Bouquets	18.6404	-72.2607	village			0x0		data/ht/media/flags/hatte-lathan.svg	SVG_WIDE
+Hinche	Hinche	19.144636	-72.006262	village			0x0		data/ht/media/flags/hinche.svg	SVG_WIDE
+Houck, Torbeck, Haiti	arrondissement des Cayes	18.1459	-73.8361	village			0x0			0x0
+Inviter	Croix-des-Bouquets	18.3753	-72.1633	village			0x0		data/ht/media/flags/inviter.svg	SVG_WIDE
+Jabon, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0682	-73.8389	village			0x0			0x0
+Jacmel	Jacmel	18.23427	-72.53539	village			0x0		data/ht/media/flags/jacmel.svg	SVG_WIDE
+Jean Beurry	Corail	18.4789	-73.7867	village			0x0			0x0
+Joly Guirbert	Corail	18.4928	-73.7819	village			0x0			0x0
+L'Homond	Jérémie	18.6311	-74.3083	village			0x0			0x0
+L'ellet	Arrondissement d'Aquin	18.2289	-73.67	village			0x0			0x0
+La Basulle	Corail	18.535	-73.9944	village			0x0			0x0
+La Borde, Les Cayes, Haiti	Sud	18.2797	-73.8	village			0x0			0x0
+La Coude	Jérémie	18.555	-74.3211	village			0x0			0x0
+La Force, Torbeck, Haiti	arrondissement des Cayes	18.1713	-73.8613	village			0x0			0x0
+La Foret	Jérémie	18.6236	-74.1917	village			0x0			0x0
+La Marche, Cavaellon, Haiti	Arrondissement d'Aquin	18.2425	-73.6375	village			0x0			0x0
+La Porte, Les Cayes, Haiti	arrondissement des Cayes	18.3154	-73.7219	village			0x0			0x0
+La Roche Haiti	Jérémie	18.5236	-74.2569	village			0x0			0x0
+La Rou Pays	Arrondissement d'Aquin	18.2794	-73.2839	village			0x0			0x0
+La Salle	Corail	18.5308	-73.7572	village			0x0			0x0
+La Source	Corail	18.4383	-73.9128	village			0x0			0x0
+La Source, Arniquet, Haiti	arrondissement de Port-Salut	18.0753	-73.815	village			0x0		data/ht/media/flags/la-source-arniquet-haiti.svg	SVG_WIDE
+Labadie	arrondissement de Cap-Haïtien	19.78638889	-72.24555556	village			0x0			0x0
+Lacadome Beaumont Haiti	Corail	18.4458	-73.9697	village			0x0			0x0
+Lafiteau	Arcahaie	18.69222222	-72.35388889	village			0x0			0x0
+Lan Beurte, Côteaux, Haiti	arrondissement des Côteaux	18.1875	-74.0144	village			0x0			0x0
+Laroux, Port-Salut, Haiti	arrondissement de Port-Salut	18.1564	-73.9207	village			0x0			0x0
+Lascahobas	LasCahobas	18.83047	-71.93563	village			0x0		data/ht/media/flags/lascahobas.svg	SVG_WIDE
+Lasource	Corail	18.43333333	-73.91666667	village			0x0		data/ht/media/flags/lasource.svg	SVG
+Latitte	Jérémie	18.5906	-74.3389	village			0x0			0x0
+Layalace	Jérémie	18.5697	-74.2856	village			0x0			0x0
+Layon Fon	Corail	18.4158	-74.0278	village			0x0			0x0
+Le Borgne	Borgne	19.84187	-72.5206	village			0x0			0x0
+Le Doc, Torbeck, Haiti	arrondissement des Cayes	18.3213	-73.9142	village			0x0			0x0
+Lebon, Port-Salut, Haiti	arrondissement de Port-Salut	18.1265	-73.9373	village			0x0			0x0
+Lenaire	Jérémie	18.5697	-74.2856	village			0x0			0x0
+Lere de L'Eau	Corail	18.4678	-73.7694	village			0x0			0x0
+Les Anglais, Les Anglais, Haiti	arrondissement des Chardonnières	18.3081	-74.2191	village			0x0		data/ht/media/flags/les-anglais-les-anglais-haiti.svg	SVG_WIDE
+Les Cayes, Les Cayes, Sud	arrondissement des Cayes	18.295	-73.7819	village			0x0			0x0
+Limo, Les Anglais, Haiti	arrondissement des Chardonnières	18.3307	-74.1988	village			0x0			0x0
+Longlois, Les Cayes, Haiti	arrondissement des Cayes	18.2733	-73.7643	village			0x0			0x0
+Lori	Jérémie	18.5267	-74.2247	village			0x0			0x0
+Louissant	Jérémie	18.5828	-74.3478	village			0x0			0x0
+Lévêque	Arcahaie	18.7768	-72.4784	village			0x0			0x0
+Madame Jean Pierre	arrondissement des Cayes	18.3388	-73.7547	village			0x0			0x0
+Madame Louise, Saint-Louis-du-Sud, Haiti	Arrondissement d'Aquin	18.3064	-73.5597	village			0x0			0x0
+Maisonneuve, Chantal, Haiti	arrondissement des Cayes	18.202	-73.8623	village			0x0			0x0
+Malbranche	Arrondissement d'Aquin	18.2272	-73.2131	village			0x0			0x0
+Mancenillier	département du Nord-Ouest	20.046800131	-72.922868728	village			0x0			0x0
+Mandor Doca	Anse-d'Ainault	18.5647	-74.3914	village			0x0			0x0
+Maniche	Maniche	18.3452	-73.7778	village			0x0		data/ht/media/flags/maniche.svg	SVG_WIDE
+Manoa, Saint-Louis-du-Sud, Haiti	Arrondissement d'Aquin	18.2647	-73.4836	village			0x0			0x0
+Marcelin, Saint-Louis-du-Sud, Haiti	Arrondissement d'Aquin	18.2164	-73.6083	village			0x0			0x0
+Marche Leon	Jérémie	18.5514	-74.1225	village			0x0			0x0
+Mare Citron	Corail	18.6153	-73.7561	village			0x0			0x0
+Mare Minerve	Croix-des-Bouquets	18.4128	-72.1168	village			0x0		data/ht/media/flags/mare-minerve.svg	SVG_WIDE
+Martin, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0235	-73.81	village			0x0			0x0
+Masellian	Arrondissement d'Aquin	18.3092	-73.3081	village			0x0			0x0
+Mercy, Les Cayes, Haiti	arrondissement des Cayes	18.2638	-73.7823	village			0x0			0x0
+Merotte	Arcahaie	18.7843	-72.5309	village			0x0		data/ht/media/flags/merotte.svg	SVG_WIDE
+Meyance	Arrondissement d'Aquin	18.2517	-73.5056	village			0x0			0x0
+Mille Leux	Croix-des-Bouquets	18.4231	-72.1544	village			0x0		data/ht/media/flags/mille-leux.svg	SVG_WIDE
+Mitan	Arcahaie	18.7971	-72.5444	village			0x0			0x0
+Miyu Haiti	Corail	18.46	-74.0261	village			0x0			0x0
+Moléare	Croix-des-Bouquets	18.6168	-72.3213	village			0x0			0x0
+Mome Haiti	Anse-d'Ainault	18.5817	-74.3778	village			0x0			0x0
+Morency, Les Cayes, Haiti	arrondissement des Cayes	18.238	-73.6974	village			0x0			0x0
+Morne Bijote	Jérémie	18.6258	-74.2819	village			0x0			0x0
+Morne a Chandelle	La Gonâve	18.501	-72.519	village			0x0			0x0
+Mouillage Fouquet	Arrondissement d'Aquin	18.1942	-73.0711	village			0x0			0x0
+Moulio, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0414	-73.862	village			0x0			0x0
+Nan Bois, Port-Salut, Haiti	arrondissement de Port-Salut	18.2181	-73.9781	village			0x0			0x0
+Nan Cadastre	Croix-des-Bouquets	18.5566	-72.1783	village			0x0		data/ht/media/flags/nan-cadastre.svg	SVG_WIDE
+Nan Carrotte	Croix-des-Bouquets	18.3816	-72.1298	village			0x0		data/ht/media/flags/nan-carrotte.svg	SVG_WIDE
+Nan Contree	Arrondissement d'Aquin	18.3161	-73.3628	village			0x0			0x0
+Nan Cotie	Sud	18.3553	-73.6436	village			0x0			0x0
+Nan Dane	Corail	18.5156	-73.7853	village			0x0			0x0
+Nan Dupin, Port-Salut, Haiti	arrondissement de Port-Salut	18.1202	-73.9402	village			0x0			0x0
+Nan Garde, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0295	-73.8545	village			0x0			0x0
+Nan Miel	Corail	18.4083	-74.0103	village			0x0			0x0
+Nan Palmiste	Corail	18.5306	-73.8492	village			0x0			0x0
+Nan Plingue	Corail	18.5922	-73.9881	village			0x0			0x0
+Nan l’Étang	Croix-des-Bouquets	18.6796	-71.8879	village			0x0		data/ht/media/flags/nan-l-etang.svg	SVG_WIDE
+Parc Dubois	Croix-des-Bouquets	18.6458	-71.8505	village			0x0		data/ht/media/flags/parc-dubois.svg	SVG_WIDE
+Paviton	Corail	18.4722	-73.7969	village			0x0			0x0
+Peligrin	Anse-d'Ainault	18.4906	-74.3922	village			0x0			0x0
+Perion, Tiburon, Haiti	arrondissement des Chardonnières	18.3144	-74.3546	village			0x0			0x0
+Petit Paradis	Léogâne	18.4833	-72.6336	village			0x0		data/ht/media/flags/petit-paradis.svg	SVG_WIDE
+Petit-Trou-de-Nippes	Petit-Trou-de-Nippes	18.52535	-73.50815	village			0x0		data/ht/media/flags/petit-trou-de-nippes.svg	SVG_WIDE
+Plaine Griffie	Anse-d'Ainault	18.5119	-74.4108	village			0x0			0x0
+Planche Haiti	Anse-d'Ainault	18.6153	-74.4067	village			0x0			0x0
+Plane Martin	Corail	18.4692	-73.81	village			0x0			0x0
+Plansinte, Tiburon, Haiti	arrondissement des Chardonnières	18.3493	-74.4381	village			0x0			0x0
+Plik	Jérémie	18.5286	-74.2378	village			0x0			0x0
+Pointe Figuier	Arrondissement d'Aquin	18.2517	-73.5056	village			0x0			0x0
+Pointe Sable	Corail	18.6056	-73.7958	village			0x0			0x0
+Policard, Chantal, Haiti	arrondissement des Cayes	18.3025	-73.0138	village			0x0			0x0
+Port-Salut, Port-Salut, Sud	arrondissement de Port-Salut	18.1	-73.9	village			0x0		data/ht/media/flags/port-salut-port-salut-sud.svg	SVG_WIDE
+Port-à-Piment, Port-à-Piment, Haiti	arrondissement des Côteaux	18.2504	-74.0969	village			0x0		data/ht/media/flags/port-piment-port-piment-haiti.svg	SVG_WIDE
+Poyrette	Jérémie	18.6339	-74.3158	village			0x0			0x0
+Praslin, Port-Salut, Haiti	arrondissement de Port-Salut	18.162	-73.9023	village			0x0			0x0
+Previle, Jeremie, Haiti	Jérémie	18.5344	-74.1678	village			0x0			0x0
+Puit Chacha	Arrondissement d'Aquin	18.2181	-73.1119	village			0x0			0x0
+Q11693976	Artibonite	18.9916	-72.38528	village			0x0			0x0
+Q134972604	Nord-Est	19.416666666	-71.733333333	village			0x0			0x0
+Q16715934	département du Nord-Ouest	19.93333333	-72.71666667	village			0x0			0x0
+Q26224514	Trou-du-Nord	19.61448	-72.02075	village			0x0			0x0
+Q26224553	Verrettes	19.0505	-72.46585	village			0x0			0x0
+Q26224982	Ranquitte	19.41327	-72.08077	village			0x0			0x0
+Q26225042	Roche-à-Bateau	18.18182	-74.00345	village			0x0			0x0
+Q26225067	Roseaux	18.60059	-74.01947	village			0x0			0x0
+Q26225129	Saint-Jean-du-Sud	18.07373	-73.81602	village			0x0			0x0
+Q26225136	Saint-Louis-du-Nord	19.933888888	-72.721388888	village			0x0			0x0
+Q26225139	Saint-Louis-du-Sud	18.2625	-73.546111111	village			0x0			0x0
+Q26225154	Saint-Raphaël	19.43799	-72.19794	village			0x0			0x0
+Q26225198	Savanette	18.74454	-71.82089	village			0x0			0x0
+Q26225298	Terre-Neuve	19.59944	-72.78111	village			0x0			0x0
+Q26225318	Thomassique	19.08209	-71.83855	village			0x0			0x0
+Q26225320	Thomonde	19.0173	-71.96235	village			0x0			0x0
+Q26225332	Tiburon	18.32589	-74.39598	village			0x0			0x0
+Q26225373	Torbeck	18.16338	-73.80949	village			0x0			0x0
+Q26225525	Milot	19.60837	-72.21319	village			0x0			0x0
+Q26225530	Miragoâne	18.44599	-73.08957	village			0x0			0x0
+Q26225533	Mirebalais	18.83455	-72.1048	village			0x0			0x0
+Q26225542	Môle-Saint-Nicolas	19.807	-73.37605	village			0x0			0x0
+Q26225563	Mont-Organisé	19.40658	-71.78077	village			0x0			0x0
+Q26225586	Moron	18.56039	-74.25777	village			0x0			0x0
+Q26225671	Ouanaminthe	19.54934	-71.72475	village			0x0			0x0
+Q26225740	Perches	19.5206	-71.92054	village			0x0			0x0
+Q26225775	Petite-Rivière-de-Nippes	18.47611	-73.23495	village			0x0			0x0
+Q26225776	Petite-Rivière-de-l'Artibonite	19.124	-72.4817	village			0x0			0x0
+Q26225782	Petit-Goâve	18.33333	-72.91667	village			0x0			0x0
+Q26225812	Pignon	19.33594	-72.11662	village			0x0			0x0
+Q26225814	Pilate	19.66745	-72.55229	village			0x0			0x0
+Q26225836	Plaine-du-Nord	19.676944444	-72.269722222	village			0x0			0x0
+Q26225837	Plaisance	19.598055555	-72.47	village			0x0			0x0
+Q26225872	Port-Margot	19.751	-72.42787	village			0x0			0x0
+Q26225875	Port-Salut	18.077	-73.91728	village			0x0			0x0
+Q26226031	Jean-Rabel	19.85379	-73.19131	village			0x0			0x0
+Q26226038	Jérémie	18.65	-74.11667	village			0x0			0x0
+Q26226146	L'Asile	18.38398	-73.41435	village			0x0			0x0
+Q26226158	La Vallée-de-Jacmel	18.26937	-72.66702	village			0x0			0x0
+Q26226180	Léogâne	18.5111	-72.63343	village			0x0			0x0
+Q26226183	Les Anglais	18.3054	-74.21968	village			0x0			0x0
+Q26226186	Les Cayes	18.19331	-73.74601	village			0x0			0x0
+Q26226187	Les Irois	18.4049	-74.4528	village			0x0			0x0
+Q26226202	Limbé	19.70603	-72.40336	village			0x0			0x0
+Q26226208	Limonade	19.66775	-72.12284	village			0x0			0x0
+Q26226274	Maïssade	19.17607	-72.13958	village			0x0			0x0
+Q26226335	Marigot	18.23167	-72.32289	village			0x0			0x0
+Q26226346	Marmelade	19.5	-72.366666666	village			0x0			0x0
+Q26226518	Ennery	19.48342	-72.48537	village			0x0			0x0
+Q26226560	Ferrier	19.615555555	-71.778055555	village			0x0			0x0
+Q26226700	Les Gonaïves	19.44755	-72.68928	village			0x0			0x0
+Q26226757	Grande-Rivière-du-Nord	19.57648	-72.16576	village			0x0			0x0
+Q26226759	Grande-Saline	19.26513	-72.76897	village			0x0			0x0
+Q26226768	Grand-Goâve	18.4259	-72.76995	village			0x0			0x0
+Q26226789	Gressier	18.54091	-72.52679	village			0x0			0x0
+Q26226814	Gros-Morne	19.670833333	-72.678055555	village			0x0			0x0
+Q26226866	Hinche	19.15	-72.016666666	village			0x0			0x0
+Q26226955	Corail	18.56585	-73.89464	village			0x0			0x0
+Q26226970	Cornillon	18.675555555	-71.952777777	village			0x0			0x0
+Q26226976	Les Côteaux	18.20599	-74.03954	village			0x0			0x0
+Q26226977	Côtes-de-Fer	18.18872	-73.00287	village			0x0			0x0
+Q26227027	Dame-Marie	18.56107	-74.42167	village			0x0			0x0
+Q26227082	Ouest	18.54472	-72.30278	village			0x0			0x0
+Q26227090	Nord-Est	19.65	-71.81667	village			0x0			0x0
+Q26227095	Desdunes	19.2924	-72.64483	village			0x0			0x0
+Q26227111	Dessalines (ville)	19.26163	-72.51349	village			0x0			0x0
+Q26227163	Dondon	19.52734	-72.24337	village			0x0			0x0
+Q26227245	Carice	19.37795	-71.8303	village			0x0			0x0
+Q26227291	Cerca-la-Source	19.16696	-71.79015	village			0x0			0x0
+Q26227304	Chambellan	18.55037	-74.31317	village			0x0			0x0
+Q26227311	Chantal	18.20169	-73.88957	village			0x0			0x0
+Q26227481	Camp-Perrin	18.32667	-73.86268	village			0x0			0x0
+Q26227504	Cap-Haïtien	19.75938	-72.19815	village			0x0			0x0
+Q26227510	Capotille	19.44799	-71.69289	village			0x0			0x0
+Q26227517	Caracol	19.692777777	-72.017222222	village			0x0			0x0
+Q26227581	Cabaret	18.73583	-72.4175	village			0x0			0x0
+Q26227693	Belladère	18.86791	-71.76221	village			0x0			0x0
+Q26227694	Belle-Anse	18.23768	-72.06638	village			0x0			0x0
+Q26227816	Bombardopolis	19.69142	-73.33769	village			0x0			0x0
+Q26227831	Bahon	19.46667	-72.11667	village			0x0			0x0
+Q26227834	Baie-de-Henne	19.66569	-73.20888	village			0x0			0x0
+Q26227842	Bainet	18.18404	-72.7523	village			0x0			0x0
+Q26227932	Tabarre	18.58333	-72.26667	village			0x0			0x0
+Q26227934	Cité Soleil	18.57778	-72.33194	village			0x0			0x0
+Q26227987	département du Nord-Ouest	19.933333333	-72.833333333	village			0x0			0x0
+Q26228016	Grand'Anse	18.648888888	-74.307777777	village			0x0			0x0
+Q26228024	Acul-du-Nord	19.680833333	-72.319722222	village			0x0			0x0
+Q26228054	Anse-à-Foleur	19.8926	-72.62014	village			0x0			0x0
+Q26228059	Anse-à-Veau	18.5011	-73.3449	village			0x0			0x0
+Q26228065	Anse-Rouge	19.63314	-73.05573	village			0x0			0x0
+Q26228073	département du Nord-Ouest	19.816666666	-72.916666666	village			0x0			0x0
+Q26228083	Arniquet	18.14635	-73.87503	village			0x0			0x0
+Q31873353	Cavaillon	18.29987	-73.65455	village			0x0			0x0
+Q32127470	Saint-Marc	19.10819	-72.69379	village			0x0			0x0
+Q3821247	Haiti	20.06666667	-72.81666667	village			0x0			0x0
+Quartier Morin	Nord	19.696944444	-72.157222222	village			0x0		data/ht/media/flags/quartier-morin.svg	SVG_WIDE
+Quartier, Sud, Haiti	Arrondissement d'Aquin	18.2914	-73.3664	village			0x0			0x0
+Rampe Des Lions	Jérémie	18.4825	-74.1	village			0x0			0x0
+Raymond, Sud, Haiti	Arrondissement d'Aquin	18.3003	-73.1844	village			0x0			0x0
+Roche-à-Bateaux, Roche-à-Bateaux	arrondissement des Côteaux	18.1807	-74.0018	village			0x0		data/ht/media/flags/roche-bateaux-roche-bateaux.svg	SVG_WIDE
+Rosseau, Cavaellon, Haiti	Arrondissement d'Aquin	18.3506	-73.6108	village			0x0			0x0
+Saint Phard	Croix-des-Bouquets	18.7296	-72.2993	village			0x0		data/ht/media/flags/saint-phard.svg	SVG_WIDE
+Saint-Felix, Torbeck, Haiti	arrondissement des Cayes	18.1946	-73.8738	village			0x0			0x0
+Saint-Jean, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0753	-73.815	village			0x0			0x0
+Saint-Victor	Jérémie	18.6142	-74.3514	village			0x0			0x0
+Saintard	Arcahaie	18.824	-72.55	village			0x0		data/ht/media/flags/saintard.svg	SVG_WIDE
+Sajote	Jérémie	18.6175	-74.3814	village			0x0			0x0
+Savane Perrin	Croix-des-Bouquets	18.7087	-71.9907	village			0x0		data/ht/media/flags/savane-perrin.svg	SVG_WIDE
+Savanne Blonde	Croix-des-Bouquets	18.5788	-72.231	village			0x0			0x0
+Savannette, Les Cayes, Haiti	arrondissement des Cayes	18.2206	-73.8181	village			0x0			0x0
+Savien	Dessalines	19.158	-72.534	village			0x0			0x0
+Scipion	arrondissement de Port-Salut	18.0727	-73.9132	village			0x0			0x0
+Senaille	Arrondissement d'Aquin	18.3089	-73.5003	village			0x0			0x0
+Sibert	Croix-des-Bouquets	18.620555555	-72.301944444	village			0x0			0x0
+Sophie	Arcahaie	18.7469	-72.4007	village			0x0			0x0
+Source Blanche	Arrondissement d'Aquin	18.2683	-73.1883	village			0x0			0x0
+Telonge	Croix-des-Bouquets	18.4066	-72.0691	village			0x0			0x0
+Terre Neuve, Saint-Louis-du-Sud, Haiti	Arrondissement d'Aquin	18.2647	-73.4836	village			0x0			0x0
+Thiote	Thiotte	18.24384	-71.84157	village			0x0			0x0
+Thomazeau	Thomazeau	18.65094	-72.09191	village			0x0		data/ht/media/flags/thomazeau.svg	SVG_WIDE
+Ti Couloute	Arcahaie	18.9321	-72.6319	village			0x0		data/ht/media/flags/ti-couloute.svg	SVG_WIDE
+Ti Nance	arrondissement des Côteaux	18.189444444	-73.973611111	village			0x0			0x0
+Tiburon, Tiburon, Haiti	arrondissement des Chardonnières	18.3243	-74.3964	village			0x0		data/ht/media/flags/tiburon-tiburon-haiti.svg	SVG_WIDE
+Titanyen	Arcahaie	18.7122	-72.3439	village			0x0		data/ht/media/flags/titanyen.svg	SVG
+Torbeck, Torbeck, Haiti	arrondissement des Cayes	18.1653	-73.811	village			0x0		data/ht/media/flags/torbeck-torbeck-haiti.svg	SVG_WIDE
+Trou Palouse, Saint-Jean-du-Sud, Haiti	arrondissement de Port-Salut	18.0481	-73.8093	village			0x0			0x0
+Trouilla Verdun, Port-Salut, Haiti	arrondissement de Port-Salut	18.1157	-73.916	village			0x0			0x0
+Troupeau	Corail	18.5333	-73.9336	village			0x0			0x0
+Valere, Torbeck, Haiti	arrondissement des Cayes	18.127	-73.8553	village			0x0			0x0
+Vertières	Cap-Haïtien	19.716666666	-72.216666666	village			0x0		data/ht/media/flags/verti-res.svg	SVG_WIDE
+Vincent, Sud, Haiti	Arrondissement d'Aquin	18.3125	-73.2042	village			0x0		data/ht/media/flags/vincent-sud-haiti.svg	SVG_WIDE
+Volbrune	Arrondissement d'Aquin	18.2897	-73.6367	village			0x0			0x0
+Yersleres, Les Cayes, Haiti	arrondissement des Cayes	18.2915	-73.7465	village			0x0			0x0
+Zanglais	Saint-Louis-du-Sud	18.2667	-73.45	village			0x0			0x0

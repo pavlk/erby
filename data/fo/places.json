@@ -1,7 +1,53 @@
 [
   {
+    "name": "Thorshavn",
+    "region": "Tórshavn Kommune",
+    "lat": 62.00981,
+    "lon": -6.77135,
+    "file": "Coat of arms of Tórshavn.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/fo/media/coats/thorshavn.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f0779dee7e3315a9",
+    "alternatives": [
+      {
+        "file": "thorshavn.alt1.svg",
+        "commons": "Coat_of_arms_of_the_Faroe_Islands.svg"
+      },
+      {
+        "file": "thorshavn.svg",
+        "commons": "Coat of arms of Tórshavn.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bøur",
+    "region": "Sørvágs Kommune",
+    "lat": 62.086666666,
+    "lon": -7.369583333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fo/media/coats/b-ur.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "b-ur.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
     "name": "Fuglafjørður",
-    "region": "Okres Faroe Islands",
+    "region": "Fuglafjarðar Kommune",
     "lat": 62.244444444,
     "lon": -6.814444444,
     "file": "",
@@ -9,47 +55,133 @@
     "tier": "village",
     "localPath": "data/fo/media/coats/fuglafj-r-ur.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f27c3fa734ea66c6",
+    "alternatives": [
+      {
+        "file": "fuglafj-r-ur.svg",
+        "commons": "fuglafj-r-ur.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gjógv",
+    "region": "Sunda kommuna",
+    "lat": 62.325,
+    "lon": -6.941111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fo/media/coats/gjogv.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "gjogv.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Hov",
+    "region": "Hovs Kommune",
+    "lat": 61.506944444,
+    "lon": -6.760833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fo/media/coats/hov.alt2.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "hov.alt2.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "hov.jpg",
+        "commons": "Coat_of_Arms_of_Hove_Borough.jpg"
+      },
+      {
+        "file": "hov.alt1.jpg",
+        "commons": "Coat_of_Arms_of_Hove_Borough,_Hove_Town_Hall,_Norton_Road,_Hove_(May_2020).jpg"
+      }
+    ]
   },
   {
     "name": "Hvalba",
-    "region": "Okres Faroe Islands",
+    "region": "Hvalbiar Kommune",
     "lat": 61.601944444,
     "lon": -6.949444444,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/hvalba.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3de6d609726fb075",
+    "alternatives": [
+      {
+        "file": "hvalba.svg",
+        "commons": "hvalba.svg"
+      }
+    ]
   },
   {
     "name": "Hvannasund",
-    "region": "Okres Faroe Islands",
+    "region": "Hvannasunds Kommune",
     "lat": 62.295277777,
     "lon": -6.516111111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/hvannasund.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3de6d609726fb075",
+    "alternatives": [
+      {
+        "file": "hvannasund.svg",
+        "commons": "hvannasund.svg"
+      }
+    ]
   },
   {
     "name": "Húsar",
-    "region": "Okres Faroe Islands",
+    "region": "Klaksvík Kommune",
     "lat": 62.265,
     "lon": -6.6964,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/husar.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3de6d609726fb075",
+    "alternatives": [
+      {
+        "file": "husar.svg",
+        "commons": "husar.svg"
+      }
+    ]
   },
   {
     "name": "Húsavík",
-    "region": "Okres Faroe Islands",
+    "region": "Húsavík Kommune",
     "lat": 61.810555555,
     "lon": -6.676388888,
     "file": "",
@@ -57,95 +189,213 @@
     "tier": "village",
     "localPath": "data/fo/media/coats/husavik.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:588a89f967b87f1a",
+    "alternatives": [
+      {
+        "file": "husavik.svg",
+        "commons": "husavik.svg"
+      }
+    ]
+  },
+  {
+    "name": "Klaksvík",
+    "region": "Klaksvík Kommune",
+    "lat": 62.223888888,
+    "lon": -6.578611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fo/media/coats/klaksvik.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3de6d609726fb075",
+    "alternatives": [
+      {
+        "file": "klaksvik.svg",
+        "commons": "Coat_of_arms_of_the_Faroe_Islands.svg"
+      },
+      {
+        "file": "klaksvik.alt1.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
   },
   {
     "name": "Koltur",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 61.985,
     "lon": -6.966,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/koltur.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:61663ca689aed9f1",
+    "alternatives": [
+      {
+        "file": "koltur.svg",
+        "commons": "koltur.svg"
+      }
+    ]
   },
   {
     "name": "Kunoy",
-    "region": "Okres Faroe Islands",
+    "region": "Kunoy Kommune",
     "lat": 62.293611111,
     "lon": -6.667222222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/kunoy.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:61663ca689aed9f1",
+    "alternatives": [
+      {
+        "file": "kunoy.svg",
+        "commons": "kunoy.svg"
+      }
+    ]
   },
   {
     "name": "Kvívík",
-    "region": "Okres Faroe Islands",
+    "region": "Kvívík Kommune",
     "lat": 62.120555555,
     "lon": -7.067777777,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/kvivik.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:61663ca689aed9f1",
+    "alternatives": [
+      {
+        "file": "kvivik.svg",
+        "commons": "kvivik.svg"
+      }
+    ]
   },
   {
     "name": "Lambareiði",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.133333333,
     "lon": -6.716666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/lambarei-i.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:61663ca689aed9f1",
+    "alternatives": [
+      {
+        "file": "lambarei-i.svg",
+        "commons": "lambarei-i.svg"
+      }
+    ]
   },
   {
     "name": "Langasandur",
-    "region": "Okres Faroe Islands",
+    "region": "Sunda kommuna",
     "lat": 62.237222222,
     "lon": -7.053611111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/langasandur.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:61663ca689aed9f1",
+    "alternatives": [
+      {
+        "file": "langasandur.svg",
+        "commons": "langasandur.svg"
+      }
+    ]
   },
   {
     "name": "Mykines",
-    "region": "Okres Faroe Islands",
+    "region": "Sørvágs Kommune",
     "lat": 62.10416667,
     "lon": -7.64611111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/mykines.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:61663ca689aed9f1",
+    "alternatives": [
+      {
+        "file": "mykines.svg",
+        "commons": "mykines.svg"
+      }
+    ]
+  },
+  {
+    "name": "Nes",
+    "region": "Vágur Kommune",
+    "lat": 61.4722,
+    "lon": -6.759169444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fo/media/coats/nes.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:38282c2bbde16556",
+    "alternatives": [
+      {
+        "file": "nes.svg",
+        "commons": "Coat_of_Arms_of_Nesvady.svg"
+      }
+    ]
   },
   {
     "name": "Porkeri",
-    "region": "Okres Faroe Islands",
+    "region": "Porkeris Kommune",
     "lat": 61.483055555,
     "lon": -6.743333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/porkeri.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3de6d609726fb075",
+    "alternatives": [
+      {
+        "file": "porkeri.svg",
+        "commons": "porkeri.svg"
+      }
+    ]
   },
   {
     "name": "Runavík",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.109444444,
     "lon": -6.719166666,
     "file": "",
@@ -153,83 +403,217 @@
     "tier": "village",
     "localPath": "data/fo/media/coats/runavik.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:588a89f967b87f1a",
+    "alternatives": [
+      {
+        "file": "runavik.svg",
+        "commons": "runavik.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sandur",
+    "region": "Sandur Kommune",
+    "lat": 61.833611111,
+    "lon": -6.816944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fo/media/coats/sandur.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "sandur.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
   },
   {
     "name": "Skopun",
-    "region": "Okres Faroe Islands",
+    "region": "Skopun Kommune",
     "lat": 61.912447222,
     "lon": -6.871880555,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/skopun.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3de6d609726fb075",
+    "alternatives": [
+      {
+        "file": "skopun.svg",
+        "commons": "skopun.svg"
+      }
+    ]
   },
   {
     "name": "Skálavík",
-    "region": "Okres Faroe Islands",
+    "region": "Skálavík Kommune",
     "lat": 61.833333333,
     "lon": -6.65,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/skalavik.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3de6d609726fb075",
+    "alternatives": [
+      {
+        "file": "skalavik.svg",
+        "commons": "skalavik.svg"
+      }
+    ]
   },
   {
     "name": "Skúvoy",
-    "region": "Okres Faroe Islands",
+    "region": "Skúvoy Kommune",
     "lat": 61.766666666,
     "lon": -6.8,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/skuvoy.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:61663ca689aed9f1",
+    "alternatives": [
+      {
+        "file": "skuvoy.svg",
+        "commons": "skuvoy.svg"
+      }
+    ]
   },
   {
     "name": "Tjørnuvík",
-    "region": "Okres Faroe Islands",
+    "region": "Sunda kommuna",
     "lat": 62.29,
     "lon": -7.147222222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/tj-rnuvik.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:61663ca689aed9f1",
+    "alternatives": [
+      {
+        "file": "tj-rnuvik.svg",
+        "commons": "tj-rnuvik.svg"
+      }
+    ]
+  },
+  {
+    "name": "Tórshavn Kommune",
+    "region": "Strømø Syssel",
+    "lat": 62.0305,
+    "lon": -6.88156,
+    "file": "Coat of arms of Tórshavn.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fo/media/coats/torshavn-kommune.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f0779dee7e3315a9",
+    "alternatives": [
+      {
+        "file": "torshavn-kommune.alt1.svg",
+        "commons": "Coat_of_arms_of_the_Faroe_Islands.svg"
+      },
+      {
+        "file": "torshavn-kommune.alt2.svg",
+        "commons": "Geographylogo.svg"
+      },
+      {
+        "file": "torshavn-kommune.svg",
+        "commons": "Coat of arms of Tórshavn.svg"
+      }
+    ]
   },
   {
     "name": "Vatnsoyrar",
-    "region": "Okres Faroe Islands",
+    "region": "Vága Kommune",
     "lat": 62.074166666,
     "lon": -7.248055555,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/vatnsoyrar.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:61663ca689aed9f1",
+    "alternatives": [
+      {
+        "file": "vatnsoyrar.svg",
+        "commons": "vatnsoyrar.svg"
+      }
+    ]
   },
   {
     "name": "Vestmanna",
-    "region": "Okres Faroe Islands",
+    "region": "Vestmanna Kommune",
     "lat": 62.156388888,
     "lon": -7.166388888,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/fo/media/coats/vestmanna.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3de6d609726fb075",
+    "alternatives": [
+      {
+        "file": "vestmanna.svg",
+        "commons": "vestmanna.svg"
+      }
+    ]
+  },
+  {
+    "name": "Eiðis Kommune",
+    "region": "Østerø Syssel",
+    "lat": 62.2836,
+    "lon": -7.08667,
+    "file": "Bumerki Eidis.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fo/media/coats/ei-is-kommune.jpg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:723x800:bc41efcb799432f6",
+    "alternatives": [
+      {
+        "file": "ei-is-kommune.jpg",
+        "commons": "Bumerki Eidis.png"
+      }
+    ]
   },
   {
     "name": "Fámjin",
-    "region": "Okres Faroe Islands",
+    "region": "Fámjins Kommune",
     "lat": 61.526388888,
     "lon": -6.876944444,
     "file": "",
@@ -237,23 +621,20 @@
     "tier": "village",
     "localPath": "data/fo/media/coats/famjin.jpg",
     "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Eiði",
-    "region": "Okres Faroe Islands",
-    "lat": 62.299166666,
-    "lon": -7.090277777,
-    "file": "Bumerki Eidis.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fo/media/coats/ei-i.jpg",
-    "coatQuality": "verylow",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:595x800:11bcc73e25ea0839",
+    "alternatives": [
+      {
+        "file": "famjin.jpg",
+        "commons": "famjin.jpg"
+      }
+    ]
   },
   {
     "name": "Skælingur",
-    "region": "Okres Faroe Islands",
+    "region": "Kvívík Kommune",
     "lat": 62.1,
     "lon": -7,
     "file": "",
@@ -261,11 +642,20 @@
     "tier": "village",
     "localPath": "data/fo/media/coats/sk-lingur.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x600:51a193c4a384cc17",
+    "alternatives": [
+      {
+        "file": "sk-lingur.jpg",
+        "commons": "sk-lingur.jpg"
+      }
+    ]
   },
   {
     "name": "Vágur",
-    "region": "Okres Faroe Islands",
+    "region": "Vágur Kommune",
     "lat": 61.473055555,
     "lon": -6.809722222,
     "file": "",
@@ -273,11 +663,62 @@
     "tier": "village",
     "localPath": "data/fo/media/coats/vagur.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x600:2ca8b9417f694f15",
+    "alternatives": [
+      {
+        "file": "vagur.jpg",
+        "commons": "vagur.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Eiði",
+    "region": "Eiðis Kommune",
+    "lat": 62.299166666,
+    "lon": -7.090277777,
+    "file": "Bumerki Eidis.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fo/media/coats/ei-i.jpg",
+    "coatQuality": "verylow",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:lo",
+    "contentHash": "jpg:75x83:b450dfa2f6f67102",
+    "alternatives": [
+      {
+        "file": "ei-i.jpg",
+        "commons": "ei-i.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Runavík Kommune",
+    "region": "Østerø Syssel",
+    "lat": 62.1172,
+    "lon": -6.7225,
+    "file": "Logo-runavik.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fo/media/coats/runavik-kommune.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:lo",
+    "contentHash": "jpg:100x10:3ceda463b10daed6",
+    "alternatives": [
+      {
+        "file": "runavik-kommune.jpg",
+        "commons": "Logo-runavik.png"
+      }
+    ]
   },
   {
     "name": "Akrar",
-    "region": "Okres Faroe Islands",
+    "region": "Sumba Kommune",
     "lat": 61.455555555,
     "lon": -6.759166666,
     "file": "",
@@ -285,11 +726,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Argir",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 61.996666666,
     "lon": -6.777777777,
     "file": "",
@@ -297,23 +742,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Bøur",
-    "region": "Okres Faroe Islands",
-    "lat": 62.086666666,
-    "lon": -7.369583333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dalur",
-    "region": "Okres Faroe Islands",
+    "region": "Húsavík Kommune",
     "lat": 61.782222222,
     "lon": -6.675555555,
     "file": "",
@@ -321,11 +758,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Elduvík",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.282222222,
     "lon": -6.909444444,
     "file": "",
@@ -333,11 +774,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Froðba",
-    "region": "Okres Faroe Islands",
+    "region": "Tvøroyri Kommune",
     "lat": 61.548055555,
     "lon": -6.772222222,
     "file": "",
@@ -345,11 +790,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Funningsfjørður",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.238055555,
     "lon": -6.928888888,
     "file": "",
@@ -357,11 +806,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Funningur",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.287777777,
     "lon": -6.966944444,
     "file": "",
@@ -369,23 +822,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Gjógv",
-    "region": "Okres Faroe Islands",
-    "lat": 62.325,
-    "lon": -6.941111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Glyvrar",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.131388888,
     "lon": -6.724166666,
     "file": "",
@@ -393,11 +838,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gásadalur",
-    "region": "Okres Faroe Islands",
+    "region": "Sørvágs Kommune",
     "lat": 62.112222222,
     "lon": -7.434722222,
     "file": "",
@@ -405,11 +854,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gøtueiði",
-    "region": "Okres Faroe Islands",
+    "region": "Eystur Kommune",
     "lat": 62.175,
     "lon": -6.771944444,
     "file": "",
@@ -417,11 +870,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gøtugjøgv",
-    "region": "Okres Faroe Islands",
+    "region": "Eystur Kommune",
     "lat": 62.190277777,
     "lon": -6.746388888,
     "file": "",
@@ -429,11 +886,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Haldarsvík",
-    "region": "Okres Faroe Islands",
+    "region": "Sunda kommuna",
     "lat": 62.275833333,
     "lon": -7.091944444,
     "file": "",
@@ -441,11 +902,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hattarvík",
-    "region": "Okres Faroe Islands",
+    "region": "Fugloyar Kommune",
     "lat": 62.330833333,
     "lon": -6.273611111,
     "file": "",
@@ -453,23 +918,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Hov",
-    "region": "Okres Faroe Islands",
-    "lat": 61.506944444,
-    "lon": -6.760833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hoyvík",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 62.025555555,
     "lon": -6.758888888,
     "file": "",
@@ -477,11 +934,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hvalvík",
-    "region": "Okres Faroe Islands",
+    "region": "Sunda kommuna",
     "lat": 62.1865,
     "lon": -7.0347,
     "file": "",
@@ -489,11 +950,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hvítanes",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 62.046666666,
     "lon": -6.769444444,
     "file": "",
@@ -501,11 +966,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hósvík",
-    "region": "Okres Faroe Islands",
+    "region": "Sunda kommuna",
     "lat": 62.154722222,
     "lon": -6.940277777,
     "file": "",
@@ -513,11 +982,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kaldbak",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 62.063055555,
     "lon": -6.826111111,
     "file": "",
@@ -525,11 +998,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kambsdalur",
-    "region": "Okres Faroe Islands",
+    "region": "Fuglafjarðar Kommune",
     "lat": 62.2213,
     "lon": -6.812038888,
     "file": "",
@@ -537,11 +1014,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kirkja",
-    "region": "Okres Faroe Islands",
+    "region": "Fugloyar Kommune",
     "lat": 62.316666666,
     "lon": -6.316666666,
     "file": "",
@@ -549,11 +1030,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kirkjubøur",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 61.95583,
     "lon": -6.79333,
     "file": "",
@@ -561,23 +1046,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Klaksvík",
-    "region": "Okres Faroe Islands",
-    "lat": 62.223888888,
-    "lon": -6.578611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kolbanargjógv",
-    "region": "Okres Faroe Islands",
+    "region": "Sjóvar Kommune",
     "lat": 62.1,
     "lon": -6.783333333,
     "file": "",
@@ -585,11 +1062,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kollafjørður",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 62.118333333,
     "lon": -6.905555555,
     "file": "",
@@ -597,11 +1078,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Leirvík",
-    "region": "Okres Faroe Islands",
+    "region": "Eystur Kommune",
     "lat": 62.211111111,
     "lon": -6.706111111,
     "file": "",
@@ -609,11 +1094,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Leynar",
-    "region": "Okres Faroe Islands",
+    "region": "Kvívík Kommune",
     "lat": 62.116666666,
     "lon": -7.033333333,
     "file": "",
@@ -621,11 +1110,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lopra",
-    "region": "Okres Faroe Islands",
+    "region": "Sumba Kommune",
     "lat": 61.442777777,
     "lon": -6.771388888,
     "file": "",
@@ -633,11 +1126,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mjørkadalur",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 62.05,
     "lon": -6.966669444,
     "file": "",
@@ -645,11 +1142,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Morskranes",
-    "region": "Okres Faroe Islands",
+    "region": "Sjóvar Kommune",
     "lat": 62.133333333,
     "lon": -6.833333333,
     "file": "",
@@ -657,11 +1158,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Múli",
-    "region": "Okres Faroe Islands",
+    "region": "Hvannasunds Kommune",
     "lat": 62.35,
     "lon": -6.579722222,
     "file": "",
@@ -669,23 +1174,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Nes",
-    "region": "Okres Faroe Islands",
-    "lat": 61.4722,
-    "lon": -6.759169444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nesvík",
-    "region": "Okres Faroe Islands",
+    "region": "Sunda kommuna",
     "lat": 62.216666666,
     "lon": -7.016666666,
     "file": "",
@@ -693,11 +1190,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Norðdepil",
-    "region": "Okres Faroe Islands",
+    "region": "Hvannasunds Kommune",
     "lat": 62.3,
     "lon": -6.516666666,
     "file": "",
@@ -705,11 +1206,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Norðoyri",
-    "region": "Okres Faroe Islands",
+    "region": "Klaksvík Kommune",
     "lat": 62.21666667,
     "lon": -6.53333333,
     "file": "",
@@ -717,11 +1222,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Norðradalur",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 62.0415,
     "lon": -6.9272,
     "file": "",
@@ -729,11 +1238,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Norðragøta",
-    "region": "Okres Faroe Islands",
+    "region": "Eystur Kommune",
     "lat": 62.200833333,
     "lon": -6.740833333,
     "file": "",
@@ -741,11 +1254,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Norðskáli",
-    "region": "Okres Faroe Islands",
+    "region": "Sunda kommuna",
     "lat": 62.213055555,
     "lon": -6.999722222,
     "file": "",
@@ -753,11 +1270,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Norðtoftir",
-    "region": "Okres Faroe Islands",
+    "region": "Hvannasunds Kommune",
     "lat": 62.275,
     "lon": -6.513611111,
     "file": "",
@@ -765,11 +1286,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nólsoy bygd",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 62.009166666,
     "lon": -6.668611111,
     "file": "",
@@ -777,11 +1302,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oyndarfjørður",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.276388888,
     "lon": -6.852777777,
     "file": "",
@@ -789,11 +1318,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oyrareingir",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 62.105277777,
     "lon": -6.961388888,
     "file": "",
@@ -801,11 +1334,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oyri",
-    "region": "Okres Faroe Islands",
+    "region": "Sunda kommuna",
     "lat": 62.191666666,
     "lon": -6.9875,
     "file": "",
@@ -813,11 +1350,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rituvík",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.109166666,
     "lon": -6.682222222,
     "file": "",
@@ -825,11 +1366,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Saltangará",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.116666666,
     "lon": -6.716666666,
     "file": "",
@@ -837,11 +1382,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Saltnes",
-    "region": "Okres Faroe Islands",
+    "region": "Nes Kommune",
     "lat": 62.1084,
     "lon": -6.741,
     "file": "",
@@ -849,11 +1398,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sandavágur",
-    "region": "Okres Faroe Islands",
+    "region": "Vága Kommune",
     "lat": 62.056666666,
     "lon": -7.154166666,
     "file": "",
@@ -861,23 +1414,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Sandur",
-    "region": "Okres Faroe Islands",
-    "lat": 61.833611111,
-    "lon": -6.816944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sandvík",
-    "region": "Okres Faroe Islands",
+    "region": "Hvalbiar Kommune",
     "lat": 61.637777777,
     "lon": -6.921944444,
     "file": "",
@@ -885,11 +1430,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Selatrað",
-    "region": "Okres Faroe Islands",
+    "region": "Sjóvar Kommune",
     "lat": 62.1585,
     "lon": -6.8795,
     "file": "",
@@ -897,11 +1446,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Signabøur",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 62.085555555,
     "lon": -6.928611111,
     "file": "",
@@ -909,11 +1462,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Skarvanes",
-    "region": "Okres Faroe Islands",
+    "region": "Húsavík Kommune",
     "lat": 61.793055555,
     "lon": -6.736944444,
     "file": "",
@@ -921,11 +1478,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Skála",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.159722222,
     "lon": -6.783888888,
     "file": "",
@@ -933,11 +1494,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Skálabotnur",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.2,
     "lon": -6.85,
     "file": "",
@@ -945,11 +1510,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Slættanes",
-    "region": "Okres Faroe Islands",
+    "region": "Vága Kommune",
     "lat": 62.155,
     "lon": -7.244722222,
     "file": "",
@@ -957,11 +1526,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Streymnes",
-    "region": "Okres Faroe Islands",
+    "region": "Sunda kommuna",
     "lat": 62.191388888,
     "lon": -7.031388888,
     "file": "",
@@ -969,11 +1542,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Strond",
-    "region": "Okres Faroe Islands",
+    "region": "Klaksvík Kommune",
     "lat": 62.266666666,
     "lon": -6.583333333,
     "file": "",
@@ -981,11 +1558,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Stykkið",
-    "region": "Okres Faroe Islands",
+    "region": "Kvívík Kommune",
     "lat": 62.116111111,
     "lon": -7.049444444,
     "file": "",
@@ -993,11 +1574,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sund",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 62.04861111,
     "lon": -6.84555556,
     "file": "",
@@ -1005,11 +1590,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Svínáir",
-    "region": "Okres Faroe Islands",
+    "region": "Eiðis Kommune",
     "lat": 62.22944444,
     "lon": -7.02361111,
     "file": "",
@@ -1017,23 +1606,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Syðradalur",
-    "region": "Okres Faroe Islands",
-    "lat": 62.24527778,
-    "lon": -6.66736111,
+    "region": "Tórshavn Kommune",
+    "lat": 62.01833333,
+    "lon": -6.91277778,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Syðrugøta",
-    "region": "Okres Faroe Islands",
+    "region": "Eystur Kommune",
     "lat": 62.186,
     "lon": -6.756,
     "file": "",
@@ -1041,11 +1638,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Søldarfjørður",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.158611111,
     "lon": -6.753055555,
     "file": "",
@@ -1053,11 +1654,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Toftir",
-    "region": "Okres Faroe Islands",
+    "region": "Nes Kommune",
     "lat": 62.0925,
     "lon": -6.7367,
     "file": "",
@@ -1065,11 +1670,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Trongisvágur",
-    "region": "Okres Faroe Islands",
+    "region": "Tvøroyri Kommune",
     "lat": 61.563888888,
     "lon": -6.844444444,
     "file": "",
@@ -1077,11 +1686,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Velbastaður",
-    "region": "Okres Faroe Islands",
+    "region": "Tórshavn Kommune",
     "lat": 61.984722222,
     "lon": -6.850555555,
     "file": "",
@@ -1089,11 +1702,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Víkarbyrgi",
-    "region": "Okres Faroe Islands",
+    "region": "Sumba Kommune",
     "lat": 61.442777777,
     "lon": -6.724444444,
     "file": "",
@@ -1101,11 +1718,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Árnafjørður",
-    "region": "Okres Faroe Islands",
+    "region": "Klaksvík Kommune",
     "lat": 62.255833333,
     "lon": -6.534166666,
     "file": "",
@@ -1113,11 +1734,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Æðuvík",
-    "region": "Okres Faroe Islands",
+    "region": "Runavík Kommune",
     "lat": 62.069722222,
     "lon": -6.69,
     "file": "",
@@ -1125,11 +1750,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Øravík",
-    "region": "Okres Faroe Islands",
+    "region": "Tvøroyri Kommune",
     "lat": 61.536111111,
     "lon": -6.808611111,
     "file": "",
@@ -1137,11 +1766,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ørðavíkarlíð",
-    "region": "Okres Faroe Islands",
+    "region": "Tvøroyri Kommune",
     "lat": 61.550555555,
     "lon": -6.827777777,
     "file": "",
@@ -1149,6 +1782,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "name": "Conakry",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.509166666,
     "lon": -13.712222222,
     "file": "Logo of Conakry.png",
@@ -9,82 +9,73 @@
     "tier": "town",
     "localPath": "data/gn/media/coats/conakry.svg",
     "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9f31f687bfacda80",
     "alternatives": [
       {
-        "file": "conakry.jpg",
-        "commons": "Logo_of_Conakry.png",
-        "sources": [
-          "frwiki",
-          "enwiki"
-        ]
+        "file": "conakry.alt1.svg",
+        "commons": "conakry.alt1.svg"
       },
       {
-        "file": "conakry.alt1.svg",
-        "commons": "Conakry_in_Guinea.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "conakry.svg",
+        "commons": "conakry.svg"
+      },
+      {
+        "file": "conakry.jpg",
+        "commons": "conakry.jpg"
       }
     ]
   },
   {
     "name": "Dabola",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.75,
     "lon": -11.116666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/gn/media/coats/dabola.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8f34cf9070eefb33",
     "alternatives": [
       {
-        "file": "dabola.jpg",
-        "commons": "GN-Dabola.png",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "dabola.alt1.jpg",
-        "commons": "Mairie_Dabola.jpg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
-        "file": "dabola.alt2.jpg",
-        "commons": "Caisse_Dabola.jpg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
-        "file": "dabola.alt3.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
         "file": "dabola.alt4.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "dabola.alt4.svg"
       },
       {
         "file": "dabola.alt5.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "dabola.alt5.svg"
+      },
+      {
+        "file": "dabola.alt3.svg",
+        "commons": "dabola.alt3.svg"
+      },
+      {
+        "file": "dabola.svg",
+        "commons": "dabola.svg"
+      },
+      {
+        "file": "dabola.alt2.jpg",
+        "commons": "dabola.alt2.jpg"
+      },
+      {
+        "file": "dabola.alt1.jpg",
+        "commons": "dabola.alt1.jpg"
+      },
+      {
+        "file": "dabola.jpg",
+        "commons": "dabola.jpg"
       }
     ]
   },
   {
     "name": "Didi",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.548720366,
     "lon": -9.60390063,
     "file": "",
@@ -92,340 +83,322 @@
     "tier": "town",
     "localPath": "data/gn/media/coats/didi.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4fe5746b12810152",
     "alternatives": [
       {
-        "file": "didi.jpg",
-        "commons": "Didi_en_1958.jpg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "didi.alt3.svg",
+        "commons": "didi.alt3.svg"
       },
       {
-        "file": "didi.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "didi.svg",
+        "commons": "didi.svg"
       },
       {
         "file": "didi.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "didi.alt2.svg"
       },
       {
-        "file": "didi.alt3.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "didi.alt1.svg",
+        "commons": "didi.alt1.svg"
+      },
+      {
+        "file": "didi.jpg",
+        "commons": "didi.jpg"
       }
     ]
   },
   {
     "name": "Faranah",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.033333333,
     "lon": -10.733333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/gn/media/coats/faranah.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4932e18d832d6a78",
     "alternatives": [
       {
-        "file": "faranah.jpg",
-        "commons": "GN-Faranah.png",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "faranah.alt1.svg",
+        "commons": "faranah.alt1.svg"
       },
       {
-        "file": "faranah.alt1.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "faranah.svg",
+        "commons": "faranah.svg"
       },
       {
         "file": "faranah.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "faranah.alt2.svg"
+      },
+      {
+        "file": "faranah.jpg",
+        "commons": "faranah.jpg"
       }
     ]
   },
   {
     "name": "Guéckédou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.566666666,
     "lon": -10.133333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/gn/media/coats/gueckedou.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4932e18d832d6a78",
     "alternatives": [
       {
-        "file": "gueckedou.jpg",
-        "commons": "GN-Gueckedou.png",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "gueckedou.alt5.svg",
+        "commons": "gueckedou.alt5.svg"
       },
       {
-        "file": "gueckedou.alt1.jpg",
-        "commons": "Gueckedou_school.jpg",
-        "sources": [
-          "frwiki",
-          "enwiki"
-        ]
-      },
-      {
-        "file": "gueckedou.alt2.jpg",
-        "commons": "Guéckédou_hospital.jpg",
-        "sources": [
-          "frwiki",
-          "enwiki"
-        ]
+        "file": "gueckedou.svg",
+        "commons": "gueckedou.svg"
       },
       {
         "file": "gueckedou.alt3.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "gueckedou.alt3.svg"
       },
       {
         "file": "gueckedou.alt4.svg",
-        "commons": "Lock-green.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "gueckedou.alt4.svg"
       },
       {
-        "file": "gueckedou.alt5.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "gueckedou.alt2.jpg",
+        "commons": "gueckedou.alt2.jpg"
+      },
+      {
+        "file": "gueckedou.alt1.jpg",
+        "commons": "gueckedou.alt1.jpg"
+      },
+      {
+        "file": "gueckedou.jpg",
+        "commons": "gueckedou.jpg"
       }
     ]
   },
   {
     "name": "Kamsar",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.65,
     "lon": -14.616666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/gn/media/coats/kamsar.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4932e18d832d6a78",
     "alternatives": [
       {
-        "file": "kamsar.jpg",
-        "commons": "CBG_a_Kamsar_R_Guinée.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "kamsar.svg",
+        "commons": "kamsar.svg"
       },
       {
         "file": "kamsar.alt1.jpg",
-        "commons": "CBG_a_Kamsar012.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "kamsar.alt1.jpg"
+      },
+      {
+        "file": "kamsar.jpg",
+        "commons": "kamsar.jpg"
       }
     ]
   },
   {
     "name": "Kissidougou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.183333333,
     "lon": -10.1,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/gn/media/coats/kissidougou.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4932e18d832d6a78",
     "alternatives": [
       {
-        "file": "kissidougou.jpg",
-        "commons": "GN-Kissidougou.png",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "kissidougou.alt1.svg",
+        "commons": "kissidougou.alt1.svg"
       },
       {
-        "file": "kissidougou.alt1.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "kissidougou.svg",
+        "commons": "kissidougou.svg"
       },
       {
         "file": "kissidougou.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "kissidougou.alt2.svg"
       },
       {
         "file": "kissidougou.alt3.svg",
-        "commons": "Lock-green.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "kissidougou.alt3.svg"
+      },
+      {
+        "file": "kissidougou.jpg",
+        "commons": "kissidougou.jpg"
       }
     ]
   },
   {
     "name": "Labé",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.316666666,
     "lon": -12.283333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/gn/media/coats/labe.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4932e18d832d6a78",
     "alternatives": [
       {
+        "file": "labe.svg",
+        "commons": "labe.svg"
+      },
+      {
         "file": "labe.jpg",
-        "commons": "L'arc_de_la_rentrée_de_Labé_01.jpg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "labe.jpg"
       }
     ]
   },
   {
     "name": "Yomou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.566,
     "lon": -9.2533,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/gn/media/coats/yomou.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:64e0e7b50b3d96b0",
     "alternatives": [
       {
-        "file": "yomou.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
         "file": "yomou.alt1.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "yomou.alt1.svg"
       },
       {
         "file": "yomou.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "yomou.alt2.svg"
+      },
+      {
+        "file": "yomou.svg",
+        "commons": "yomou.svg"
       },
       {
         "file": "yomou.alt3.svg",
-        "commons": "Lock-green.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "yomou.alt3.svg"
       }
     ]
   },
   {
     "name": "Au",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.8835,
     "lon": -8.88794,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/au.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "au.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "au.svg"
       }
     ]
   },
   {
     "name": "Balaki",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 12.15,
     "lon": -11.83333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/balaki.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:64e0e7b50b3d96b0",
     "alternatives": [
       {
         "file": "balaki.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "balaki.svg"
       }
     ]
   },
   {
     "name": "Balandougouba",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.316666666,
     "lon": -8.416666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/balandougouba.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:64e0e7b50b3d96b0",
     "alternatives": [
       {
         "file": "balandougouba.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "balandougouba.svg"
       }
     ]
   },
   {
     "name": "Banian",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.600833333,
     "lon": -10.541388888,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/banian.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "banian.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "banian.svg"
       }
     ]
   },
   {
     "name": "Bissikrima",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.855,
     "lon": -10.9425,
     "file": "",
@@ -433,187 +406,314 @@
     "tier": "village",
     "localPath": "data/gn/media/coats/bissikrima.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7847e40800588dd9",
     "alternatives": [
       {
         "file": "bissikrima.svg",
-        "commons": "Lock-green.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "bissikrima.svg"
       }
     ]
   },
   {
     "name": "Bouliwel",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.616666666,
     "lon": -12.183333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/bouliwel.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8f34cf9070eefb33",
+    "alternatives": [
+      {
+        "file": "bouliwel.svg",
+        "commons": "bouliwel.svg"
+      }
+    ]
   },
   {
     "name": "Bounouma",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.640277777,
     "lon": -8.798333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/bounouma.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8f34cf9070eefb33",
+    "alternatives": [
+      {
+        "file": "bounouma.svg",
+        "commons": "bounouma.svg"
+      }
+    ]
   },
   {
     "name": "Damaro",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.133333,
     "lon": -8.9,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/damaro.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8f34cf9070eefb33",
+    "alternatives": [
+      {
+        "file": "damaro.svg",
+        "commons": "damaro.svg"
+      }
+    ]
   },
   {
     "name": "Doko",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.78333333,
     "lon": -8.96666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/doko.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "doko.svg",
+        "commons": "doko.svg"
+      }
+    ]
   },
   {
     "name": "Donghol Sigon",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.8,
     "lon": -12.21666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/donghol-sigon.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "donghol-sigon.svg",
+        "commons": "donghol-sigon.svg"
+      }
+    ]
   },
   {
     "name": "Forecariah",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.71666667,
     "lon": -13.16666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/forecariah.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8f34cf9070eefb33",
+    "alternatives": [
+      {
+        "file": "forecariah.svg",
+        "commons": "forecariah.svg"
+      }
+    ]
   },
   {
     "name": "Friguiagbé",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.95,
     "lon": -12.93333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/friguiagbe.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "friguiagbe.svg",
+        "commons": "friguiagbe.svg"
+      }
+    ]
   },
   {
     "name": "Gaoual",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.75,
     "lon": -13.2,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/gaoual.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8f34cf9070eefb33",
+    "alternatives": [
+      {
+        "file": "gaoual.svg",
+        "commons": "gaoual.svg"
+      }
+    ]
   },
   {
     "name": "Kalia",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.183333333,
     "lon": -11.233333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/kalia.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "kalia.svg",
+        "commons": "kalia.svg"
+      }
+    ]
   },
   {
     "name": "Koubia",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.583333333,
     "lon": -11.9,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/koubia.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8f34cf9070eefb33",
+    "alternatives": [
+      {
+        "file": "koubia.svg",
+        "commons": "koubia.svg"
+      }
+    ]
   },
   {
     "name": "Lola",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.8,
     "lon": -8.533333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/lola.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "lola.svg",
+        "commons": "lola.svg"
+      }
+    ]
   },
   {
     "name": "Maci",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.91666667,
     "lon": -12.43333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/maci.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "maci.svg",
+        "commons": "maci.svg"
+      }
+    ]
   },
   {
     "name": "Mandiana",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.63333333,
     "lon": -8.68333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/mandiana.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "mandiana.svg",
+        "commons": "mandiana.svg"
+      }
+    ]
   },
   {
     "name": "Nzérékoré",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.752222222,
     "lon": -8.821666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/nzerekore.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4932e18d832d6a78",
+    "alternatives": [
+      {
+        "file": "nzerekore.svg",
+        "commons": "nzerekore.svg"
+      }
+    ]
   },
   {
     "name": "Pita",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.0596,
     "lon": -12.3956,
     "file": "",
@@ -621,47 +721,83 @@
     "tier": "village",
     "localPath": "data/gn/media/coats/pita.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:bb680ce9e60d30e6",
+    "alternatives": [
+      {
+        "file": "pita.svg",
+        "commons": "pita.svg"
+      }
+    ]
   },
   {
     "name": "Tarihoye",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.7167,
     "lon": -13.0833,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/tarihoye.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "tarihoye.svg",
+        "commons": "tarihoye.svg"
+      }
+    ]
   },
   {
     "name": "Timbo",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.6333,
     "lon": -11.8333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/timbo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "timbo.svg",
+        "commons": "timbo.svg"
+      }
+    ]
   },
   {
     "name": "Tougué",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.45,
     "lon": -11.6833,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gn/media/coats/tougue.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "tougue.svg",
+        "commons": "tougue.svg"
+      }
+    ]
   },
   {
     "name": "Simbaya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.61472222,
     "lon": -13.60861111,
     "file": "",
@@ -669,11 +805,20 @@
     "tier": "village",
     "localPath": "data/gn/media/coats/simbaya.jpg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:668x776:e022f1067245d89d",
+    "alternatives": [
+      {
+        "file": "simbaya.jpg",
+        "commons": "simbaya.jpg"
+      }
+    ]
   },
   {
     "name": "Baala",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.293501,
     "lon": -8.987984,
     "file": "",
@@ -681,11 +826,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Beyla",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.68981,
     "lon": -8.64816,
     "file": "",
@@ -693,11 +842,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q42271976",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.2317,
     "lon": -9.091469444,
     "file": "",
@@ -705,11 +858,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sansalé",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.116666666,
     "lon": -14.85,
     "file": "",
@@ -717,11 +874,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Siguiri",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.418888888,
     "lon": -9.164444444,
     "file": "",
@@ -729,11 +890,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Alaminata",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.183333333,
     "lon": -8.666666666,
     "file": "",
@@ -741,11 +906,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Babila",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.65,
     "lon": -9.68333333,
     "file": "",
@@ -753,11 +922,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bakia",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.1,
     "lon": -13.95,
     "file": "",
@@ -765,11 +938,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Balandougouba, Siguiri",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.316666666,
     "lon": -8.416666666,
     "file": "",
@@ -777,11 +954,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Balato",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.716666666,
     "lon": -9.566666666,
     "file": "",
@@ -789,11 +970,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Balimou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.763888888,
     "lon": -8.564166666,
     "file": "",
@@ -801,11 +986,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Balizia",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.65,
     "lon": -9.6,
     "file": "",
@@ -813,11 +1002,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bamba",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.900833333,
     "lon": -8.783611111,
     "file": "",
@@ -825,11 +1018,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bambafouga",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.183333333,
     "lon": -11.85,
     "file": "",
@@ -837,11 +1034,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bana",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.133333333,
     "lon": -8.833333333,
     "file": "",
@@ -849,11 +1050,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Banama",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.06666667,
     "lon": -9.75,
     "file": "",
@@ -861,11 +1066,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Banankoro",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.183333333,
     "lon": -9.3,
     "file": "",
@@ -873,11 +1082,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Banankoro, Beyla",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.18083333,
     "lon": -9.30305556,
     "file": "",
@@ -885,11 +1098,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bangoueta",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.763888888,
     "lon": -8.564166666,
     "file": "",
@@ -897,11 +1114,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Banora",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.65,
     "lon": -10.316666666,
     "file": "",
@@ -909,11 +1130,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bardou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.03333333,
     "lon": -9.86666667,
     "file": "",
@@ -921,11 +1146,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bassaita",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.15,
     "lon": -8.75,
     "file": "",
@@ -933,11 +1162,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Batoata",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.874722222,
     "lon": -8.660277777,
     "file": "",
@@ -945,11 +1178,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Beliehouma",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.869444444,
     "lon": -8.753333333,
     "file": "",
@@ -957,11 +1194,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Benda",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.2,
     "lon": -8.833333333,
     "file": "",
@@ -969,11 +1210,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Binikala",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.76666667,
     "lon": -9.53333333,
     "file": "",
@@ -981,11 +1226,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bissandougou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.93305556,
     "lon": -9.15638889,
     "file": "",
@@ -993,11 +1242,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bodié",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.033333333,
     "lon": -12.066666666,
     "file": "",
@@ -1005,11 +1258,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Boffa",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.166666666,
     "lon": -14.033333333,
     "file": "",
@@ -1017,11 +1274,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bofossou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.665277777,
     "lon": -9.702222222,
     "file": "",
@@ -1029,11 +1290,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bohodou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.75778,
     "lon": -9.06921,
     "file": "",
@@ -1041,11 +1306,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bokariadi",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.91666667,
     "lon": -12.2,
     "file": "",
@@ -1053,11 +1322,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Boké",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.931388888,
     "lon": -14.289166666,
     "file": "",
@@ -1065,11 +1338,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bolodou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.85,
     "lon": -10.33333333,
     "file": "",
@@ -1077,11 +1354,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Boola",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.35282,
     "lon": -8.71765,
     "file": "",
@@ -1089,11 +1370,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bossou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.648746111,
     "lon": -8.505369444,
     "file": "",
@@ -1101,11 +1386,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bowé",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.1,
     "lon": -8.83333333,
     "file": "",
@@ -1113,11 +1402,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Camayenne",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.535,
     "lon": -13.687777777,
     "file": "",
@@ -1125,11 +1418,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cisséla",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.8167,
     "lon": -10.6167,
     "file": "",
@@ -1137,11 +1434,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Coyah",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.7,
     "lon": -13.383333333,
     "file": "",
@@ -1149,11 +1450,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dalaba",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.691666666,
     "lon": -12.25,
     "file": "",
@@ -1161,11 +1466,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Daralabe",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.43333333,
     "lon": -11.35,
     "file": "",
@@ -1173,11 +1482,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Daro",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.51666667,
     "lon": -9.56666667,
     "file": "",
@@ -1185,11 +1498,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Diassadou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.11666667,
     "lon": -8.33333333,
     "file": "",
@@ -1197,11 +1514,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Diatiféré",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.68333333,
     "lon": -10.71666667,
     "file": "",
@@ -1209,11 +1530,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dinguiraye",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.290555555,
     "lon": -10.712222222,
     "file": "",
@@ -1221,11 +1546,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ditinn",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.883333333,
     "lon": -12.183333333,
     "file": "",
@@ -1233,11 +1562,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Donia",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.93333333,
     "lon": -12.33333333,
     "file": "",
@@ -1245,11 +1578,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Douako",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.73333333,
     "lon": -10.18333333,
     "file": "",
@@ -1257,11 +1594,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Douprou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.23333333,
     "lon": -14.35,
     "file": "",
@@ -1269,11 +1610,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dubréka",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.789722222,
     "lon": -13.498888888,
     "file": "",
@@ -1281,11 +1626,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fafaya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.71666667,
     "lon": -11.7,
     "file": "",
@@ -1293,11 +1642,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Falissade",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.13333333,
     "lon": -13.3,
     "file": "",
@@ -1305,11 +1658,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Faralako",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.66666667,
     "lon": -8.7,
     "file": "",
@@ -1317,11 +1674,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Farenya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.26666667,
     "lon": -13.96666667,
     "file": "",
@@ -1329,11 +1690,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fatako",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.21666667,
     "lon": -11.88333333,
     "file": "",
@@ -1341,11 +1706,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Firawa",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.21666667,
     "lon": -9.78333333,
     "file": "",
@@ -1353,11 +1722,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fodekaria",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.8279,
     "lon": -9.22852,
     "file": "",
@@ -1365,11 +1738,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Foualah",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.98333333,
     "lon": -8.33333333,
     "file": "",
@@ -1377,11 +1754,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fougou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.9,
     "lon": -12.3,
     "file": "",
@@ -1389,11 +1770,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Foumbadou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.25,
     "lon": -8.4,
     "file": "",
@@ -1401,11 +1786,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fria",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.36676,
     "lon": -13.58253,
     "file": "",
@@ -1413,11 +1802,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gama Berema",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.9,
     "lon": -8.23333333,
     "file": "",
@@ -1425,11 +1818,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gbackédou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.63333333,
     "lon": -8.36666667,
     "file": "",
@@ -1437,11 +1834,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gongore",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.83333333,
     "lon": -12.41666667,
     "file": "",
@@ -1449,11 +1850,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gouécké",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.016666666,
     "lon": -8.716666666,
     "file": "",
@@ -1461,11 +1866,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Guingan",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 12.38333333,
     "lon": -12.93333333,
     "file": "",
@@ -1473,11 +1882,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kaalan",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.31666667,
     "lon": -12.18333333,
     "file": "",
@@ -1485,11 +1898,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kaback",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.4,
     "lon": -13.35,
     "file": "",
@@ -1497,11 +1914,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kalia, Gaoual",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.6,
     "lon": -12.96666667,
     "file": "",
@@ -1509,11 +1930,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kanfarandé",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.83333333,
     "lon": -14.55,
     "file": "",
@@ -1521,11 +1946,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kankalabé",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.15,
     "lon": -12,
     "file": "",
@@ -1533,11 +1962,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kankama",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.78333333,
     "lon": -11.41666667,
     "file": "",
@@ -1545,11 +1978,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kankan",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.383333333,
     "lon": -9.3,
     "file": "",
@@ -1557,11 +1994,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kansangui",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.2,
     "lon": -11.6,
     "file": "",
@@ -1569,11 +2010,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Karala",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.3,
     "lon": -8.41666667,
     "file": "",
@@ -1581,11 +2026,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kassadou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.91666667,
     "lon": -10.35,
     "file": "",
@@ -1593,11 +2042,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Keniera",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.066666666,
     "lon": -8.816666666,
     "file": "",
@@ -1605,11 +2058,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Khorira",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.86666667,
     "lon": -13.48333333,
     "file": "",
@@ -1617,11 +2074,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kindia",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.049722222,
     "lon": -12.854166666,
     "file": "",
@@ -1629,11 +2090,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kiniéro",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.4,
     "lon": -9.75,
     "file": "",
@@ -1641,11 +2106,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kintinian",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.6,
     "lon": -9.38333333,
     "file": "",
@@ -1653,11 +2122,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Koba",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.23333333,
     "lon": -13.35,
     "file": "",
@@ -1665,11 +2138,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kobikoro",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.2,
     "lon": -10.58333333,
     "file": "",
@@ -1677,11 +2154,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kobéla",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.88333333,
     "lon": -9.01666667,
     "file": "",
@@ -1689,11 +2170,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kodiaran",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.074811944,
     "lon": -8.837435,
     "file": "",
@@ -1701,11 +2186,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kokota",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.91666667,
     "lon": -8.5,
     "file": "",
@@ -1713,11 +2202,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kolangui",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.13333333,
     "lon": -11.81666667,
     "file": "",
@@ -1725,11 +2218,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kolenté",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.1,
     "lon": -12.61666667,
     "file": "",
@@ -1737,11 +2234,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Konindou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.7,
     "lon": -10.85,
     "file": "",
@@ -1749,11 +2250,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Konkouré",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.28333333,
     "lon": -12.23333333,
     "file": "",
@@ -1761,11 +2266,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Korbe",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.46666667,
     "lon": -12.61666667,
     "file": "",
@@ -1773,11 +2282,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kouankan",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.4792,
     "lon": -9.1317,
     "file": "",
@@ -1785,11 +2298,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Koulé",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.77861111,
     "lon": -8.95916667,
     "file": "",
@@ -1797,11 +2314,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Koumana",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.68333333,
     "lon": -9.66666667,
     "file": "",
@@ -1809,11 +2330,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Koumban",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.216667,
     "lon": -9.466667,
     "file": "",
@@ -1821,11 +2346,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Koundara",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 12.483333333,
     "lon": -13.3,
     "file": "",
@@ -1833,11 +2362,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Koundian",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.91666667,
     "lon": -8.9,
     "file": "",
@@ -1845,11 +2378,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Koundian, Guéckédougou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.066666666,
     "lon": -10.433333333,
     "file": "",
@@ -1857,11 +2394,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Koundianakoro",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.23333333,
     "lon": -8.68333333,
     "file": "",
@@ -1869,11 +2410,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Koundou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.68333333,
     "lon": -10.45,
     "file": "",
@@ -1881,11 +2426,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kouratongo",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.63333333,
     "lon": -11.48333333,
     "file": "",
@@ -1893,11 +2442,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kouroukoro",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.65,
     "lon": -9.88333333,
     "file": "",
@@ -1905,11 +2458,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kouroussa",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.65,
     "lon": -9.88333333,
     "file": "",
@@ -1917,11 +2474,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kouyeya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.08333333,
     "lon": -12.68333333,
     "file": "",
@@ -1929,11 +2490,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Koïn",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.21666667,
     "lon": -11.81666667,
     "file": "",
@@ -1941,11 +2506,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kébali",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.95,
     "lon": -12.2,
     "file": "",
@@ -1953,11 +2522,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Laya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.28666667,
     "lon": -13.27888889,
     "file": "",
@@ -1965,11 +2538,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Linko",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.383333,
     "lon": -8.816667,
     "file": "",
@@ -1977,11 +2554,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Linsansaran",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.76666667,
     "lon": -12.68333333,
     "file": "",
@@ -1989,11 +2570,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lébékéré",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 12.11666667,
     "lon": -12.4,
     "file": "",
@@ -2001,11 +2586,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lélouma",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.18333333,
     "lon": -12.93333333,
     "file": "",
@@ -2013,11 +2602,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Macenta",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.55,
     "lon": -9.466666666,
     "file": "",
@@ -2025,11 +2618,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Madina Woula",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.88333333,
     "lon": -12.45,
     "file": "",
@@ -2037,11 +2634,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Madina-Oula",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.88333333,
     "lon": -12.45,
     "file": "",
@@ -2049,11 +2650,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maferenya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.55,
     "lon": -13.28333333,
     "file": "",
@@ -2061,11 +2666,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mali",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 12.083333333,
     "lon": -12.3,
     "file": "",
@@ -2073,11 +2682,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maléa",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.8,
     "lon": -9.71666667,
     "file": "",
@@ -2085,11 +2698,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mambiya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.828055555,
     "lon": -13.117777777,
     "file": "",
@@ -2097,11 +2714,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mankountan",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.533333333,
     "lon": -14.45,
     "file": "",
@@ -2109,11 +2730,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Manéah",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.73333333,
     "lon": -13.41666667,
     "file": "",
@@ -2121,11 +2746,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Marela",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.176282777,
     "lon": -11.415612777,
     "file": "",
@@ -2133,11 +2762,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Missamana",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.3,
     "lon": -9.05,
     "file": "",
@@ -2145,11 +2778,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Molota",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.93333333,
     "lon": -12.83333333,
     "file": "",
@@ -2157,11 +2794,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mombéyah",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.21666667,
     "lon": -12.06666667,
     "file": "",
@@ -2169,11 +2810,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Moribaya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.87145,
     "lon": -9.55261,
     "file": "",
@@ -2181,11 +2826,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Moussaya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.46666667,
     "lon": -12.85,
     "file": "",
@@ -2193,11 +2842,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Méliandou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.62259,
     "lon": -10.0642,
     "file": "",
@@ -2205,11 +2858,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nafadji",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.6606,
     "lon": -9.26697,
     "file": "",
@@ -2217,11 +2874,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Naigaya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.95666667,
     "lon": -12.28472222,
     "file": "",
@@ -2229,11 +2890,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Niagassola",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 12.31666667,
     "lon": -9.11666667,
     "file": "",
@@ -2241,11 +2906,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Niandakoro",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.0814,
     "lon": -9.245,
     "file": "",
@@ -2253,11 +2922,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nionsomoridougou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.71679,
     "lon": -8.85498,
     "file": "",
@@ -2265,11 +2938,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nongoa",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.581111111,
     "lon": -10.329166666,
     "file": "",
@@ -2277,11 +2954,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Noussy",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.1833,
     "lon": -12.2,
     "file": "",
@@ -2289,11 +2970,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nzo",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.679444444,
     "lon": -8.314166666,
     "file": "",
@@ -2301,11 +2986,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ouassou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.18333333,
     "lon": -13.55,
     "file": "",
@@ -2313,11 +3002,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ourémai",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.43333333,
     "lon": -9.43333333,
     "file": "",
@@ -2325,11 +3018,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Panziazou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.55,
     "lon": -9.7,
     "file": "",
@@ -2337,11 +3034,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Parawol",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.35,
     "lon": -12.63333333,
     "file": "",
@@ -2349,11 +3050,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pilimini",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.56666667,
     "lon": -12.15,
     "file": "",
@@ -2361,11 +3066,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Popodara",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.4,
     "lon": -12.4,
     "file": "",
@@ -2373,11 +3082,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q24850991",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.4,
     "lon": -13.55,
     "file": "",
@@ -2385,11 +3098,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q24853788",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.894444444,
     "lon": -13.2375,
     "file": "",
@@ -2397,11 +3114,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Samana (Guinée)",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.116666666,
     "lon": -8.566666666,
     "file": "",
@@ -2409,11 +3130,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sambailo",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 12.58333333,
     "lon": -13.36666667,
     "file": "",
@@ -2421,11 +3146,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sangardo",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.4,
     "lon": -10.21666667,
     "file": "",
@@ -2433,11 +3162,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sanguèya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.7,
     "lon": -14.366666666,
     "file": "",
@@ -2445,11 +3178,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sankiniana",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.7847,
     "lon": -10.1898,
     "file": "",
@@ -2457,11 +3194,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sansando",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.08333333,
     "lon": -9.2,
     "file": "",
@@ -2469,11 +3210,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Siguirini",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.828888888,
     "lon": -10.045555555,
     "file": "",
@@ -2481,11 +3226,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sinko",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.883333333,
     "lon": -8.266666666,
     "file": "",
@@ -2493,11 +3242,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sinta",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.71666667,
     "lon": -13,
     "file": "",
@@ -2505,11 +3258,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sogolon",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.55,
     "lon": -13.26666667,
     "file": "",
@@ -2517,11 +3274,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sokourala",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.21666667,
     "lon": -8.06666667,
     "file": "",
@@ -2529,11 +3290,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Soromaya",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.333333,
     "lon": -9.45,
     "file": "",
@@ -2541,11 +3306,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sougeta",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.15,
     "lon": -12.53333333,
     "file": "",
@@ -2553,11 +3322,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Soulouta",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.973055555,
     "lon": -8.682777777,
     "file": "",
@@ -2565,11 +3338,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Soyah",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.23333333,
     "lon": -12.03333333,
     "file": "",
@@ -2577,11 +3354,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sélouma",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.1167,
     "lon": -10.9833,
     "file": "",
@@ -2589,11 +3370,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sérédou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.38333,
     "lon": -9.3,
     "file": "",
@@ -2601,11 +3386,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tamouta",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.68389,
     "lon": -13.5661,
     "file": "",
@@ -2613,11 +3402,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tana",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.33333333,
     "lon": -13.15,
     "file": "",
@@ -2625,11 +3418,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tangaly",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.35,
     "lon": -11.9333,
     "file": "",
@@ -2637,11 +3434,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tanéné",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.033333333,
     "lon": -14.2,
     "file": "",
@@ -2649,11 +3450,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Termesse",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 12.3167,
     "lon": -12.7833,
     "file": "",
@@ -2661,11 +3466,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Timbi Madina",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.2,
     "lon": -12.533333333,
     "file": "",
@@ -2673,11 +3482,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tinkisso",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.5167,
     "lon": -11.45,
     "file": "",
@@ -2685,11 +3498,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tintioule",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.2,
     "lon": -9.2,
     "file": "",
@@ -2697,11 +3514,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tiro",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.730833333,
     "lon": -10.651111111,
     "file": "",
@@ -2709,11 +3530,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tomba-kanssa",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 11.716666666,
     "lon": -10.183333333,
     "file": "",
@@ -2721,11 +3546,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tondon",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.366666666,
     "lon": -13.35,
     "file": "",
@@ -2733,11 +3562,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tormelin",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.3,
     "lon": -13.7167,
     "file": "",
@@ -2745,11 +3578,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tougnifili",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 10.4,
     "lon": -14.4167,
     "file": "",
@@ -2757,11 +3594,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vassérédou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.7,
     "lon": -9.21667,
     "file": "",
@@ -2769,11 +3610,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Yalenzou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.71667,
     "lon": -8.68333,
     "file": "",
@@ -2781,11 +3626,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Yinde-Millinou",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 8.78737,
     "lon": -10.1459,
     "file": "",
@@ -2793,11 +3642,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Yombiro",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 9.08333,
     "lon": -10.3167,
     "file": "",
@@ -2805,11 +3658,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zogota",
-    "region": "Okres Guinea",
+    "region": "Guinea",
     "lat": 7.61667,
     "lon": -7.41667,
     "file": "",
@@ -2817,6 +3674,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

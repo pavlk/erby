@@ -1,31 +1,49 @@
 [
   {
     "name": "Bailundo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.19583333,
     "lon": 15.85555556,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/bailundo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:aaab848f2c0a075d",
+    "alternatives": [
+      {
+        "file": "bailundo.svg",
+        "commons": "bailundo.svg"
+      }
+    ]
   },
   {
     "name": "Baía Farta",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.612801,
     "lon": 13.198693,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/baia-farta.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "baia-farta.svg",
+        "commons": "baia-farta.svg"
+      }
+    ]
   },
   {
     "name": "Belas",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.058333333,
     "lon": 13.153888888,
     "file": "",
@@ -33,311 +51,524 @@
     "tier": "town",
     "localPath": "data/ao/media/coats/belas.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:57ae4d8ecdc4910d",
+    "alternatives": [
+      {
+        "file": "belas.svg",
+        "commons": "belas.svg"
+      }
+    ]
   },
   {
     "name": "Cazenga",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.83888889,
     "lon": 13.29583333,
     "file": "",
     "flagFile": "Bandeira da Cazenga.gif",
     "tier": "town",
     "localPath": "data/ao/media/coats/cazenga.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "cazenga.svg",
+        "commons": "cazenga.svg"
+      }
+    ]
   },
   {
     "name": "Dundo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -7.380055555,
     "lon": 20.835055555,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/dundo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "dundo.svg",
+        "commons": "dundo.svg"
+      }
+    ]
   },
   {
     "name": "Gabela",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -10.85,
     "lon": 14.366666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/gabela.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "gabela.svg",
+        "commons": "gabela.svg"
+      }
+    ]
   },
   {
     "name": "Lobito",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.35,
     "lon": 13.546388888,
     "file": "Brasão do Lobito.png",
     "flagFile": "Bandeira do Lobito.png",
     "tier": "town",
     "localPath": "data/ao/media/coats/lobito.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "lobito.svg",
+        "commons": "lobito.svg"
+      }
+    ]
   },
   {
     "name": "M'banza Congo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -6.266666666,
     "lon": 14.25,
     "file": "Brasão de São Salvador do Congo.png",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/m-banza-congo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "m-banza-congo.svg",
+        "commons": "m-banza-congo.svg"
+      }
+    ]
   },
   {
     "name": "Malanje",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.54015,
     "lon": 16.34096,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/malanje.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "malanje.svg",
+        "commons": "malanje.svg"
+      }
+    ]
   },
   {
     "name": "N'dalatando",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.3,
     "lon": 14.91666667,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/n-dalatando.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "n-dalatando.svg",
+        "commons": "n-dalatando.svg"
+      }
+    ]
   },
   {
     "name": "Ondjiva",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -17.066666666,
     "lon": 15.733333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/ondjiva.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "ondjiva.svg",
+        "commons": "ondjiva.svg"
+      }
+    ]
   },
   {
     "name": "Porto Amboim",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -10.732563,
     "lon": 13.760203,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/porto-amboim.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:aaab848f2c0a075d",
+    "alternatives": [
+      {
+        "file": "porto-amboim.svg",
+        "commons": "porto-amboim.svg"
+      }
+    ]
   },
   {
     "name": "Quilamba Quiaxi",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.875,
     "lon": 13.266666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/quilamba-quiaxi.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Quêssua",
-    "region": "Okres Angola",
-    "lat": -9.47,
-    "lon": 16.293611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ao/media/coats/qu-ssua.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "quilamba-quiaxi.svg",
+        "commons": "quilamba-quiaxi.svg"
+      }
+    ]
   },
   {
     "name": "Tômbua",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -15.8,
     "lon": 11.85,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/tombua.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "tombua.svg",
+        "commons": "tombua.svg"
+      }
+    ]
   },
   {
     "name": "Uaco Cungo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -11.358333333,
     "lon": 15.119444444,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/uaco-cungo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "uaco-cungo.svg",
+        "commons": "uaco-cungo.svg"
+      }
+    ]
   },
   {
     "name": "Vila Estoril",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.884285,
     "lon": 13.252275,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/vila-estoril.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:aaab848f2c0a075d",
+    "alternatives": [
+      {
+        "file": "vila-estoril.svg",
+        "commons": "vila-estoril.svg"
+      }
+    ]
   },
   {
     "name": "Xangongo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -16.746666666,
     "lon": 14.974722222,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/xangongo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "xangongo.svg",
+        "commons": "xangongo.svg"
+      }
+    ]
   },
   {
     "name": "Ícolo e Bengo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.11297,
     "lon": 13.689816,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ao/media/coats/icolo-e-bengo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "icolo-e-bengo.svg",
+        "commons": "icolo-e-bengo.svg"
+      }
+    ]
   },
   {
     "name": "Bom Jesus do Cuanza",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.168611,
     "lon": 13.566667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ao/media/coats/bom-jesus-do-cuanza.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:aaab848f2c0a075d",
+    "alternatives": [
+      {
+        "file": "bom-jesus-do-cuanza.svg",
+        "commons": "bom-jesus-do-cuanza.svg"
+      }
+    ]
   },
   {
     "name": "Buco-Zau",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -4.795,
     "lon": 12.546666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ao/media/coats/buco-zau.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:aaab848f2c0a075d",
+    "alternatives": [
+      {
+        "file": "buco-zau.svg",
+        "commons": "buco-zau.svg"
+      }
+    ]
   },
   {
     "name": "Caluquembe",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -13.783333333,
     "lon": 14.683333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ao/media/coats/caluquembe.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:aaab848f2c0a075d",
+    "alternatives": [
+      {
+        "file": "caluquembe.svg",
+        "commons": "caluquembe.svg"
+      }
+    ]
   },
   {
     "name": "Caombo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.7,
     "lon": 16.516666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ao/media/coats/caombo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:aaab848f2c0a075d",
+    "alternatives": [
+      {
+        "file": "caombo.svg",
+        "commons": "caombo.svg"
+      }
+    ]
   },
   {
     "name": "Kassinga",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -15.11777778,
     "lon": 16.08638889,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ao/media/coats/kassinga.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "kassinga.svg",
+        "commons": "kassinga.svg"
+      }
+    ]
   },
   {
     "name": "Mabanza Sosso",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.8929,
     "lon": 15.22262,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ao/media/coats/mabanza-sosso.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:aaab848f2c0a075d",
+    "alternatives": [
+      {
+        "file": "mabanza-sosso.svg",
+        "commons": "mabanza-sosso.svg"
+      }
+    ]
   },
   {
     "name": "Muxima",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.518611111,
     "lon": 13.956944444,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ao/media/coats/muxima.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "muxima.svg",
+        "commons": "muxima.svg"
+      }
+    ]
   },
   {
     "name": "Sambizanga",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.8125,
     "lon": 13.26222222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ao/media/coats/sambizanga.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "sambizanga.svg",
+        "commons": "sambizanga.svg"
+      }
+    ]
   },
   {
     "name": "Santa Clara do Cunene",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -17.366666666,
     "lon": 15.883333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ao/media/coats/santa-clara-do-cunene.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c1b3fb116d39434b",
+    "alternatives": [
+      {
+        "file": "santa-clara-do-cunene.svg",
+        "commons": "santa-clara-do-cunene.svg"
+      }
+    ]
   },
   {
     "name": "Benguela",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.55,
     "lon": 13.416666666,
     "file": "Benguela 001.thumb.jpg",
@@ -345,11 +576,20 @@
     "tier": "town",
     "localPath": "data/ao/media/coats/benguela.jpg",
     "coatQuality": "verylow",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:lo",
+    "contentHash": "jpg:131x137:396259f1398c1ad7",
+    "alternatives": [
+      {
+        "file": "benguela.jpg",
+        "commons": "benguela.jpg"
+      }
+    ]
   },
   {
     "name": "Cabinda",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.566667,
     "lon": 12.2,
     "file": "Cabinda.PNG",
@@ -357,11 +597,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Calulo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -10.03333333,
     "lon": 14.63333333,
     "file": "",
@@ -369,11 +613,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cuangar",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -17.6,
     "lon": 18.616666666,
     "file": "",
@@ -381,11 +629,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dondo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.69416667,
     "lon": 14.42277778,
     "file": "",
@@ -393,11 +645,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Huambo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.774954,
     "lon": 15.736595,
     "file": "",
@@ -405,11 +661,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luanda",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.815,
     "lon": 13.23,
     "file": "Brasão de Luanda.png",
@@ -417,11 +677,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lubango",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -14.916666666,
     "lon": 13.5,
     "file": "",
@@ -429,11 +693,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luena",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -11.783,
     "lon": 19.913,
     "file": "",
@@ -441,11 +709,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Moçâmedes",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -15.195277777,
     "lon": 12.150833333,
     "file": "",
@@ -453,11 +725,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Quêssua",
+    "region": "Angola",
+    "lat": -9.47,
+    "lon": 16.293611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sumbe",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -11.2052,
     "lon": 13.8417,
     "file": "",
@@ -465,11 +757,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Viana",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.91166,
     "lon": 13.371025,
     "file": "",
@@ -477,11 +773,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Alto Catumbela",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.937690833,
     "lon": 14.75904,
     "file": "",
@@ -489,11 +789,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Baía",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.96666667,
     "lon": 13.65,
     "file": "",
@@ -501,11 +805,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bengo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -7.9666667,
     "lon": 15.85000038,
     "file": "",
@@ -513,11 +821,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cabiri",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.916666666,
     "lon": 13.666666666,
     "file": "",
@@ -525,11 +837,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cafunfo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.76666667,
     "lon": 18,
     "file": "",
@@ -537,11 +853,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Caianda",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -11,
     "lon": 23.53333333,
     "file": "",
@@ -549,11 +869,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Calomboloca",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.15,
     "lon": 13.833333333,
     "file": "",
@@ -561,11 +885,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Calueque",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -17.28333333,
     "lon": 14.535,
     "file": "",
@@ -573,11 +901,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Camabatela",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.18333333,
     "lon": 15.36666667,
     "file": "",
@@ -585,11 +917,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Camacupa",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.016666666,
     "lon": 17.483333333,
     "file": "",
@@ -597,11 +933,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cambonzo-Mbemba",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.98304,
     "lon": 15.18859,
     "file": "",
@@ -609,11 +949,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Camizunzo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.05,
     "lon": 13.65,
     "file": "",
@@ -621,11 +965,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Caraculo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -15.03083333,
     "lon": 12.66166667,
     "file": "",
@@ -633,11 +981,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cassembe",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.66666667,
     "lon": 20.36666667,
     "file": "",
@@ -645,11 +997,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cassoneca",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.2,
     "lon": 13.866666666,
     "file": "",
@@ -657,11 +1013,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Catabola",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -13.11808,
     "lon": 15.16589,
     "file": "",
@@ -669,11 +1029,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Catete",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.11138889,
     "lon": 13.6875,
     "file": "",
@@ -681,11 +1045,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cavaco",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.56444444,
     "lon": 13.4425,
     "file": "",
@@ -693,11 +1061,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chamutete",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -15.25,
     "lon": 16.06666667,
     "file": "",
@@ -705,11 +1077,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chibabo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -16.65,
     "lon": 14.816666666,
     "file": "",
@@ -717,11 +1093,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chissamba",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.16666667,
     "lon": 17.33333333,
     "file": "",
@@ -729,11 +1109,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Coçoço",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -11.33333333,
     "lon": 15.28333333,
     "file": "",
@@ -741,11 +1125,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cuanavale",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -15.166666666,
     "lon": 19.183333333,
     "file": "",
@@ -753,11 +1141,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cutato",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -14.37333333,
     "lon": 16.49388889,
     "file": "",
@@ -765,11 +1157,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cuto",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -14.9,
     "lon": 12.85,
     "file": "",
@@ -777,11 +1173,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cuvelai",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -15.66666667,
     "lon": 15.8,
     "file": "",
@@ -789,11 +1189,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Didimbo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -17.5,
     "lon": 21.75,
     "file": "",
@@ -801,11 +1205,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Encoje",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -7.65,
     "lon": 14.7,
     "file": "",
@@ -813,11 +1221,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fazenda Lavoura Esperança",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -7.434913299,
     "lon": 20.330303941,
     "file": "",
@@ -825,11 +1237,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ianga",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.99427,
     "lon": 15.15026,
     "file": "",
@@ -837,11 +1253,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kixinje",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.86666667,
     "lon": 14.38333333,
     "file": "",
@@ -849,11 +1269,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kubango",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -14.46666667,
     "lon": 16.3,
     "file": "",
@@ -861,11 +1285,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Landana",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.23333333,
     "lon": 12.13333333,
     "file": "",
@@ -873,11 +1301,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lemba",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.9169,
     "lon": 15.11709,
     "file": "",
@@ -885,11 +1317,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luau",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -10.61666667,
     "lon": 14.96666667,
     "file": "",
@@ -897,11 +1333,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luinha",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.2,
     "lon": 14.68333333,
     "file": "",
@@ -909,11 +1349,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Macondo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.58299,
     "lon": 23.75721,
     "file": "",
@@ -921,11 +1365,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Malele",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.87409,
     "lon": 15.12794,
     "file": "",
@@ -933,11 +1381,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mandume",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -14.05,
     "lon": 17.43333333,
     "file": "",
@@ -945,11 +1397,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mavinga, Cuando Cubango",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -15.79583333,
     "lon": 20.35722222,
     "file": "",
@@ -957,11 +1413,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mbanza Sosso",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.87331,
     "lon": 15.25164,
     "file": "",
@@ -969,11 +1429,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mbanza-Quilombo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.92053,
     "lon": 15.20755,
     "file": "",
@@ -981,11 +1445,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mbongo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.99361111,
     "lon": 15.34444444,
     "file": "",
@@ -993,11 +1461,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mpete",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.89673,
     "lon": 15.1226,
     "file": "",
@@ -1005,11 +1477,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Musseques",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.81666667,
     "lon": 13.28333333,
     "file": "",
@@ -1017,11 +1493,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nsumba",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.92448,
     "lon": 15.20773,
     "file": "",
@@ -1029,11 +1509,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nzadi Quimpandi",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.95498,
     "lon": 15.23349,
     "file": "",
@@ -1041,11 +1525,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nzagi",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -7.68888889,
     "lon": 21.36194444,
     "file": "",
@@ -1053,11 +1541,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nzola",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.92246,
     "lon": 15.30409,
     "file": "",
@@ -1065,11 +1557,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135951571",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -9.62694,
     "lon": 14.25639,
     "file": "",
@@ -1077,11 +1573,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q1668654",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.84527778,
     "lon": 13.21722222,
     "file": "",
@@ -1089,11 +1589,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q16740393",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.73333333,
     "lon": 15.16666667,
     "file": "",
@@ -1101,11 +1605,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q17124584",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -14.11222222,
     "lon": 21.43527778,
     "file": "",
@@ -1113,11 +1621,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q17127382",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -14.11222222,
     "lon": 21.43527778,
     "file": "",
@@ -1125,11 +1637,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q21407084",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.419166666,
     "lon": 20.744722222,
     "file": "",
@@ -1137,11 +1653,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q21407235",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -10.707222222,
     "lon": 22.224722222,
     "file": "",
@@ -1149,11 +1669,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q21407800",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -11.067222222,
     "lon": 20.701388888,
     "file": "",
@@ -1161,11 +1685,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q21407864",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -11.65,
     "lon": 20.45,
     "file": "",
@@ -1173,11 +1701,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q21413225",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.906666666,
     "lon": 15.253333333,
     "file": "",
@@ -1185,11 +1717,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q21415127",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.8525,
     "lon": 15.560555555,
     "file": "",
@@ -1197,11 +1733,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q21415181",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -13.733333333,
     "lon": 15.066666666,
     "file": "",
@@ -1209,11 +1749,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quendo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -12.733333333,
     "lon": 14.383333333,
     "file": "",
@@ -1221,11 +1765,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quicabo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -8.31666667,
     "lon": 13.83333333,
     "file": "",
@@ -1233,11 +1781,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quicucu",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.91721,
     "lon": 15.21107,
     "file": "",
@@ -1245,11 +1797,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quilombo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.94444,
     "lon": 15.13175,
     "file": "",
@@ -1257,11 +1813,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quiluanga",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.93503,
     "lon": 15.12744,
     "file": "",
@@ -1269,11 +1829,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quimanga",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.95166,
     "lon": 15.13467,
     "file": "",
@@ -1281,11 +1845,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quimatunga",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.88158,
     "lon": 15.24005,
     "file": "",
@@ -1293,11 +1861,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quimbala",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.93256,
     "lon": 15.26985,
     "file": "",
@@ -1305,11 +1877,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quimpaxi",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.90008,
     "lon": 15.21396,
     "file": "",
@@ -1317,11 +1893,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quincaca",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.9036,
     "lon": 15.21437,
     "file": "",
@@ -1329,11 +1909,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quindombele",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.97602,
     "lon": 15.14534,
     "file": "",
@@ -1341,11 +1925,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quindombo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.94755,
     "lon": 15.13309,
     "file": "",
@@ -1353,11 +1941,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quindona",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.90777,
     "lon": 15.2125,
     "file": "",
@@ -1365,11 +1957,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quinquialo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.88697,
     "lon": 15.12685,
     "file": "",
@@ -1377,11 +1973,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quinquiequi",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.88286,
     "lon": 15.12742,
     "file": "",
@@ -1389,11 +1989,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quinquindo",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.90657,
     "lon": 15.12246,
     "file": "",
@@ -1401,11 +2005,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quinsuca",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.89242,
     "lon": 15.12144,
     "file": "",
@@ -1413,11 +2021,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quintoto",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.90049,
     "lon": 15.12272,
     "file": "",
@@ -1425,11 +2037,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quintuti",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.87869,
     "lon": 15.13136,
     "file": "",
@@ -1437,11 +2053,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quinzanzi",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.95547,
     "lon": 15.13421,
     "file": "",
@@ -1449,11 +2069,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quinzola",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.88947,
     "lon": 15.12549,
     "file": "",
@@ -1461,11 +2085,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quioa",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.8799,
     "lon": 15.24198,
     "file": "",
@@ -1473,11 +2101,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quiquila",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.98656,
     "lon": 15.31022,
     "file": "",
@@ -1485,11 +2117,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quissuca",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.96998,
     "lon": 15.31835,
     "file": "",
@@ -1497,11 +2133,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quitala",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.99402,
     "lon": 15.15376,
     "file": "",
@@ -1509,11 +2149,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quitava",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.96025,
     "lon": 15.13797,
     "file": "",
@@ -1521,11 +2165,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Quivala",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.94366,
     "lon": 15.25941,
     "file": "",
@@ -1533,11 +2181,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Taia",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -5.98596,
     "lon": 15.06203,
     "file": "",
@@ -1545,11 +2197,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vila Robert Williams",
-    "region": "Okres Angola",
+    "region": "Angola",
     "lat": -14.93333333,
     "lon": 18.3,
     "file": "",
@@ -1557,6 +2213,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

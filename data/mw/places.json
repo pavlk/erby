@@ -1,55 +1,69 @@
 [
   {
+    "name": "Bangula, Nsanje",
+    "region": "Malawi",
+    "lat": -16.58333333,
+    "lon": 35.11666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mw/media/coats/bangula-nsanje.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:2535701e43c8c73b",
+    "alternatives": [
+      {
+        "file": "bangula-nsanje.svg",
+        "commons": "bangula-nsanje.svg"
+      }
+    ]
+  },
+  {
     "name": "Blantyre",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.786111111,
     "lon": 35.005833333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mw/media/coats/blantyre.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
-        "file": "blantyre.jpg",
-        "commons": "Blantyre_City.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "blantyre.alt4.svg",
+        "commons": "blantyre.alt4.svg"
       },
       {
-        "file": "blantyre.alt1.jpg",
-        "commons": "The_old_Blantyre_government_offices_1904.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "blantyre.svg",
+        "commons": "blantyre.svg"
+      },
+      {
+        "file": "blantyre.jpg",
+        "commons": "blantyre.jpg"
       },
       {
         "file": "blantyre.alt2.jpg",
-        "commons": "Multi-purpose_Hall,_Blantyre_Mission.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "blantyre.alt2.jpg"
+      },
+      {
+        "file": "blantyre.alt1.jpg",
+        "commons": "blantyre.alt1.jpg"
       },
       {
         "file": "blantyre.alt3.jpg",
-        "commons": "Polytechnic_blantyre.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "blantyre.alt4.svg",
-        "commons": "Merge-split-transwiki_default.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "blantyre.alt3.jpg"
       }
     ]
   },
   {
     "name": "Lilongwe",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.986388888,
     "lon": 33.768055555,
     "file": "",
@@ -57,71 +71,87 @@
     "tier": "town",
     "localPath": "data/mw/media/coats/lilongwe.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c72cbbf579c6b403",
     "alternatives": [
       {
+        "file": "lilongwe.svg",
+        "commons": "lilongwe.svg"
+      },
+      {
         "file": "lilongwe.jpg",
-        "commons": "Lilongwecityseal.png",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "lilongwe.jpg"
       }
     ]
   },
   {
     "name": "Limbe",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.783333333,
     "lon": 35,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mw/media/coats/limbe.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "limbe.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "limbe.svg"
       }
     ]
   },
   {
     "name": "Nkhata Bay",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.6,
     "lon": 34.3,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mw/media/coats/nkhata-bay.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "nkhata-bay.svg",
+        "commons": "nkhata-bay.svg"
+      }
+    ]
   },
   {
     "name": "Zomba",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.385957,
     "lon": 35.318801,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mw/media/coats/zomba.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "zomba.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "zomba.svg"
       }
     ]
   },
   {
     "name": "Bandawe, Nkhata Bay",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.685508,
     "lon": 34.594617,
     "file": "",
@@ -129,11 +159,20 @@
     "tier": "village",
     "localPath": "data/mw/media/coats/bandawe-nkhata-bay.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:2d982e9605bf72b7",
+    "alternatives": [
+      {
+        "file": "bandawe-nkhata-bay.svg",
+        "commons": "bandawe-nkhata-bay.svg"
+      }
+    ]
   },
   {
     "name": "Embangweni",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -12.166666666,
     "lon": 33.466666666,
     "file": "",
@@ -141,33 +180,32 @@
     "tier": "village",
     "localPath": "data/mw/media/coats/embangweni.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1f7e993db52113b1",
     "alternatives": [
       {
-        "file": "embangweni.jpg",
-        "commons": "Grass_Fossa_alterna._Embangweni_(5570307877).jpg",
-        "sources": [
-          "tumwiki"
-        ]
+        "file": "embangweni.svg",
+        "commons": "embangweni.svg"
       },
       {
         "file": "embangweni.alt1.svg",
-        "commons": "Northern_in_Malawi.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "embangweni.alt1.svg"
+      },
+      {
+        "file": "embangweni.jpg",
+        "commons": "embangweni.jpg"
       },
       {
         "file": "embangweni.alt2.jpg",
-        "commons": "Malawi-Mzimba.png",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "embangweni.alt2.jpg"
       }
     ]
   },
   {
     "name": "Kango",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.70241,
     "lon": 34.89133,
     "file": "",
@@ -175,48 +213,49 @@
     "tier": "village",
     "localPath": "data/mw/media/coats/kango.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4059864c267a85d3",
     "alternatives": [
       {
         "file": "kango.svg",
-        "commons": "Coat_of_arms_of_Kango,_Gabon.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "kango.svg"
       }
     ]
   },
   {
     "name": "Karonga",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -9.933333333,
     "lon": 33.933333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mw/media/coats/karonga.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
+        "file": "karonga.svg",
+        "commons": "karonga.svg"
+      },
+      {
         "file": "karonga.jpg",
-        "commons": "Karonga_rice_fields.jpg",
-        "sources": [
-          "enwiki",
-          "tumwiki"
-        ]
+        "commons": "karonga.jpg"
       },
       {
         "file": "karonga.alt1.jpg",
-        "commons": "Edicas_Nachinga_with_her_orphaned_grandchildren_(4993106936).jpg",
-        "sources": [
-          "enwiki",
-          "tumwiki"
-        ]
+        "commons": "karonga.alt1.jpg"
       }
     ]
   },
   {
     "name": "Livingstonia",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -10.606,
     "lon": 34.107,
     "file": "",
@@ -224,98 +263,116 @@
     "tier": "village",
     "localPath": "data/mw/media/coats/livingstonia.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:2d982e9605bf72b7",
     "alternatives": [
       {
-        "file": "livingstonia.jpg",
-        "commons": "LivingstoniaMW.jpg",
-        "sources": [
-          "tumwiki",
-          "enwiki"
-        ]
-      },
-      {
-        "file": "livingstonia.alt1.jpg",
-        "commons": "\"Clay-daubed_Ngoni_Warrior,_Livingstonia\"_Malawi,_ca.1895_(imp-cswc-GB-237-CSWC47-LS3-1-013).jpg",
-        "sources": [
-          "tumwiki"
-        ]
+        "file": "livingstonia.svg",
+        "commons": "livingstonia.svg"
       },
       {
         "file": "livingstonia.alt2.svg",
-        "commons": "Symbol_category_class.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "livingstonia.alt2.svg"
+      },
+      {
+        "file": "livingstonia.alt1.jpg",
+        "commons": "livingstonia.alt1.jpg"
+      },
+      {
+        "file": "livingstonia.jpg",
+        "commons": "livingstonia.jpg"
       }
     ]
   },
   {
     "name": "Makuta",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -12.916666666,
     "lon": 34.283333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mw/media/coats/makuta.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "makuta.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "makuta.svg"
       }
     ]
   },
   {
     "name": "Monkey Bay",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.083333333,
     "lon": 34.916666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mw/media/coats/monkey-bay.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "monkey-bay.svg",
+        "commons": "monkey-bay.svg"
+      }
+    ]
   },
   {
     "name": "Mua",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.283611111,
     "lon": 34.510833333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mw/media/coats/mua.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "mua.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "mua.svg"
       }
     ]
   },
   {
     "name": "Mwanza",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.6094,
     "lon": 34.5234,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mw/media/coats/mwanza.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "mwanza.svg",
+        "commons": "mwanza.svg"
+      }
+    ]
   },
   {
     "name": "Balaka Township",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.983333333,
     "lon": 34.958888888,
     "file": "",
@@ -323,31 +380,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Bangula, Nsanje",
-    "region": "Okres Malawi",
-    "lat": -16.58333333,
-    "lon": 35.11666667,
-    "file": "Wiki_letter_w.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mw/media/coats/bangula-nsanje.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "bangula-nsanje.svg",
-        "commons": "Wiki_letter_w.svg",
-        "sources": [
-          "tumwiki"
-        ]
-      }
-    ]
-  },
-  {
     "name": "Bunda",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.1818,
     "lon": 33.7771,
     "file": "",
@@ -355,11 +396,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chikwawa",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -16.035,
     "lon": 34.801,
     "file": "",
@@ -367,11 +412,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chipoka",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.993333333,
     "lon": 34.515555555,
     "file": "",
@@ -379,11 +428,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chiradzulu",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.716666666,
     "lon": 35.2,
     "file": "",
@@ -391,11 +444,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chitipa",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -9.70237,
     "lon": 33.26969,
     "file": "",
@@ -403,11 +460,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ekwendeni, Mzimba",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.4,
     "lon": 33.866666666,
     "file": "",
@@ -415,11 +476,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Liwonde",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.066666666,
     "lon": 35.233333333,
     "file": "",
@@ -427,11 +492,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luchenza",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -16.016666666,
     "lon": 35.3,
     "file": "",
@@ -439,11 +508,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mangochi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.47815,
     "lon": 35.26448,
     "file": "",
@@ -451,11 +524,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mchinji",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.8,
     "lon": 32.883333333,
     "file": "",
@@ -463,11 +540,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mulanje",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -16.033333,
     "lon": 35.5,
     "file": "",
@@ -475,11 +556,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mzuzu",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.45,
     "lon": 34.033333333,
     "file": "",
@@ -487,11 +572,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nsanje",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -16.916666666,
     "lon": 35.266666666,
     "file": "",
@@ -499,11 +588,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Phalombe",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.8,
     "lon": 35.65,
     "file": "",
@@ -511,11 +604,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rumphi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.0172,
     "lon": 33.8539,
     "file": "",
@@ -523,11 +620,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Thyolo",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -16.066666666,
     "lon": 35.133333333,
     "file": "",
@@ -535,11 +636,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Aroni, Nkhotakota",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -12.75,
     "lon": 34.216666666,
     "file": "",
@@ -547,11 +652,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bandawe, Rumphi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -10.9106613,
     "lon": 34.0278651,
     "file": "",
@@ -559,11 +668,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Benthu, Chitipa",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -10.29402,
     "lon": 33.61021,
     "file": "",
@@ -571,11 +684,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bolero, Rumphi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -10.981111111,
     "lon": 33.740833333,
     "file": "",
@@ -583,11 +700,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cape Maclear,Mangochi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.02166667,
     "lon": 34.84527778,
     "file": "",
@@ -595,11 +716,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chamunguma",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.52271,
     "lon": 33.44483,
     "file": "",
@@ -607,11 +732,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chaseta",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.966666666,
     "lon": 34.383333333,
     "file": "",
@@ -619,11 +748,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chezi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.727777777,
     "lon": 34.037777777,
     "file": "",
@@ -631,11 +764,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chilumba",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -10.4375,
     "lon": 34.2475,
     "file": "",
@@ -643,11 +780,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chintheche",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.833333333,
     "lon": 34.166666666,
     "file": "",
@@ -655,11 +796,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chipunga",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.46476,
     "lon": 34.022861,
     "file": "",
@@ -667,11 +812,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chipwela, Chitipa",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -9.77555,
     "lon": 33.52152,
     "file": "",
@@ -679,11 +828,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chiringa",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.775555555,
     "lon": 35.767222222,
     "file": "",
@@ -691,11 +844,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chiromo",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -16.55,
     "lon": 35.13333333,
     "file": "",
@@ -703,11 +860,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chisenjere",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.626272113,
     "lon": 35.015381282,
     "file": "",
@@ -715,11 +876,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dedza",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.383333333,
     "lon": 34.333333333,
     "file": "",
@@ -727,11 +892,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Domasi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.27694444,
     "lon": 35.39888889,
     "file": "",
@@ -739,11 +908,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dowa",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.658333333,
     "lon": 33.933333333,
     "file": "",
@@ -751,11 +924,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ekhama",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.96667,
     "lon": 35.81667,
     "file": "",
@@ -763,11 +940,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Engcongolweni",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.33333333,
     "lon": 33.88333333,
     "file": "",
@@ -775,11 +956,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Enukweni, Mzimba",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.18,
     "lon": 33.885555555,
     "file": "",
@@ -787,11 +972,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ifumbo",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -9.603858962,
     "lon": 33.400947743,
     "file": "",
@@ -799,11 +988,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Jalawe",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -10.7404929,
     "lon": 34.1493704,
     "file": "",
@@ -811,11 +1004,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kalongosi Ngulube",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -12.63042,
     "lon": 33.6974,
     "file": "",
@@ -823,11 +1020,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kanjuchi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.892213,
     "lon": 33.4352674,
     "file": "",
@@ -835,11 +1036,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kapandatsitsi, Balaka",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.9652,
     "lon": 35.0962,
     "file": "",
@@ -847,11 +1052,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kapeta",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -12.883333333,
     "lon": 34.3,
     "file": "",
@@ -859,11 +1068,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kasakula",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.23333,
     "lon": 33.73333,
     "file": "",
@@ -871,11 +1084,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kasiya, Lilongwe",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.7728431,
     "lon": 33.3746059,
     "file": "",
@@ -883,11 +1100,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kasungu",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.033333333,
     "lon": 33.484722222,
     "file": "",
@@ -895,11 +1116,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Likangala",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.4062994,
     "lon": 35.2647,
     "file": "",
@@ -907,11 +1132,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Likoma (msumba)",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -12.066666666,
     "lon": 34.716666666,
     "file": "",
@@ -919,11 +1148,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lilongwe City Centre",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.983333333,
     "lon": 33.783333333,
     "file": "",
@@ -931,11 +1164,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lura",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -10.7361882,
     "lon": 34.0345909,
     "file": "",
@@ -943,11 +1180,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lusangazi, Malawi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.4964487,
     "lon": 33.964,
     "file": "",
@@ -955,11 +1196,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Machinga",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.179166666,
     "lon": 35.3,
     "file": "",
@@ -967,11 +1212,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maconga",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -9.634223973,
     "lon": 33.456442579,
     "file": "",
@@ -979,11 +1228,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maela, Zomba",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.5093,
     "lon": 35.1318,
     "file": "",
@@ -991,11 +1244,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Majuni",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.35586,
     "lon": 35.45795,
     "file": "",
@@ -1003,11 +1260,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Makanjira",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.705,
     "lon": 35.025,
     "file": "",
@@ -1015,11 +1276,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Malembo, Lilongwe",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.22,
     "lon": 34.05,
     "file": "",
@@ -1027,11 +1292,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Malemia, Zomba",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.26666667,
     "lon": 35.36666667,
     "file": "",
@@ -1039,11 +1308,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Manyowe, Blantyre",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.80687,
     "lon": 34.98446,
     "file": "",
@@ -1051,11 +1324,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mbaluko",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -12.933333333,
     "lon": 34.3,
     "file": "",
@@ -1063,11 +1340,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mbulumbuzi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.667,
     "lon": 35.159,
     "file": "",
@@ -1075,11 +1356,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mikalongwe",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.15,
     "lon": 35.0333,
     "file": "",
@@ -1087,11 +1372,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mkangawi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.916666666,
     "lon": 34.466666666,
     "file": "",
@@ -1099,11 +1388,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mphompha, Rumphi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.01,
     "lon": 34.071,
     "file": "",
@@ -1111,11 +1404,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mponela",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.523611111,
     "lon": 33.736111111,
     "file": "",
@@ -1123,11 +1420,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mtenje",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -12.933333333,
     "lon": 34.3,
     "file": "",
@@ -1135,11 +1436,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mwathendi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -9.48926,
     "lon": 33.23167,
     "file": "",
@@ -1147,11 +1452,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mzembela",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.91666667,
     "lon": 34.46666667,
     "file": "",
@@ -1159,11 +1468,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mzimba",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.898611111,
     "lon": 33.594444444,
     "file": "",
@@ -1171,11 +1484,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Naisi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.369115,
     "lon": 35.344391,
     "file": "",
@@ -1183,11 +1500,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Namadzi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.63958,
     "lon": 35.15555,
     "file": "",
@@ -1195,11 +1516,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Namitete",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.01666667,
     "lon": 33.35,
     "file": "",
@@ -1207,11 +1532,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Namwera",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.3631477,
     "lon": 35.5042387,
     "file": "",
@@ -1219,11 +1548,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nathenje",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.08333333,
     "lon": 33.9,
     "file": "",
@@ -1231,11 +1564,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nayuchi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.96666667,
     "lon": 35.86666667,
     "file": "",
@@ -1243,11 +1580,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Neno",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.39805,
     "lon": 34.65343,
     "file": "",
@@ -1255,11 +1596,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nguludi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.8,
     "lon": 35.16666667,
     "file": "",
@@ -1267,11 +1612,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Njuli",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.6884,
     "lon": 35.13348,
     "file": "",
@@ -1279,11 +1628,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nkhoma",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.04878333,
     "lon": 34.106725,
     "file": "",
@@ -1291,11 +1644,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nkhotakota",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -12.916666666,
     "lon": 34.3,
     "file": "",
@@ -1303,11 +1660,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nsawa",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.456111111,
     "lon": 35.3925,
     "file": "",
@@ -1315,11 +1676,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ntaja",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.873,
     "lon": 35.518,
     "file": "",
@@ -1327,11 +1692,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ntcheu",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.816666666,
     "lon": 34.633333333,
     "file": "",
@@ -1339,11 +1708,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ntchisi",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.354166666,
     "lon": 33.920833333,
     "file": "",
@@ -1351,11 +1724,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ntiya",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.383333333,
     "lon": 35.3,
     "file": "",
@@ -1363,11 +1740,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nyachenda",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.4632435,
     "lon": 34.005416,
     "file": "",
@@ -1375,11 +1756,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Phoka",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -10.653131,
     "lon": 34.07583,
     "file": "",
@@ -1387,11 +1772,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q65455010",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.4191126,
     "lon": 33.6024355,
     "file": "",
@@ -1399,11 +1788,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Salima",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.777777777,
     "lon": 34.45,
     "file": "",
@@ -1411,11 +1804,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Salui",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.4,
     "lon": 34.31666667,
     "file": "",
@@ -1423,11 +1820,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Samama",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.4262192,
     "lon": 35.2160459,
     "file": "",
@@ -1435,11 +1836,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sandama",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -16.21666667,
     "lon": 35.28333333,
     "file": "",
@@ -1447,11 +1852,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sankulani",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -16.455749,
     "lon": 35.258726,
     "file": "",
@@ -1459,11 +1868,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Thondwe",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.505138888,
     "lon": 35.437555555,
     "file": "",
@@ -1471,11 +1884,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tsabango, Lilongwe",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -14.00803,
     "lon": 33.78935,
     "file": "",
@@ -1483,11 +1900,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Usisya, Nkhata Bay",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -11.1965889,
     "lon": 34.178338,
     "file": "",
@@ -1495,11 +1916,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Yamba",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -9.68722,
     "lon": 33.35307,
     "file": "",
@@ -1507,11 +1932,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zalewa",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.4436,
     "lon": 34.8639,
     "file": "",
@@ -1519,11 +1948,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zambara",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -13.2833,
     "lon": 34.0167,
     "file": "",
@@ -1531,11 +1964,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zingwangwa, Blantyre",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -15.8170115,
     "lon": 35.0047294,
     "file": "",
@@ -1543,11 +1980,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zolokere",
-    "region": "Okres Malawi",
+    "region": "Malawi",
     "lat": -10.85138,
     "lon": 33.48746,
     "file": "",
@@ -1555,6 +1996,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]
