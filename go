@@ -31,7 +31,8 @@ case "${1:-}" in
     cp -f coats.html dist/coats.html
     cp -f coats.html dist/coats/index.html
     cp -f app.js *.css dist/ 2>/dev/null || true
-    cp -rf countries data media dist/
+    cp -rf countries data media scripts dist/
+    sed -i '' 's|<head>|<head><base href="../">|' dist/coats/index.html
     echo "Built world coats bundle in ./dist (root = coats world page)"
     ;;
   --deploy)
