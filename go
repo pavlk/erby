@@ -7,9 +7,36 @@ case "${1:-}" in
     ./go --dist
     echo "Serving ./dist at http://localhost:8000/ (frozen erby) and http://localhost:8000/coats/ (multi-country)"
     node -e '
-      const http = require("http"), fs = require("fs"), path = require("path");
+      const http = require("http"), fs = require("fs"), path = require("path"), { execSync } = require("child_process");
       const mime = { ".html": "text/html", ".js": "application/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".jpg": "image/jpeg", ".png": "image/png" };
       http.createServer((req, res) => {
+        if (req.method === "POST" && req.url === "/api/global-embed") {
+          let body = "";
+          req.on("data", c => body += c);
+          req.on("end", () => {
+            try {
+              const { iso2, overrides } = JSON.parse(body);
+              if (!/^[a-z]{2}$/.test(iso2)) throw new Error("Invalid iso2");
+              const tsvPath = `data/${iso2}/quality_overrides.tsv`;
+              const merged = new Map();
+              if (fs.existsSync(tsvPath)) {
+                for (const line of fs.readFileSync(tsvPath, "utf8").split("\n")) {
+                  const [k, v] = line.split("\t");
+                  if (k && v) merged.set(k.trim(), v.trim());
+                }
+              }
+              for (const [k, v] of Object.entries(overrides || {})) merged.set(k, v);
+              fs.writeFileSync(tsvPath, Array.from(merged.entries()).map(([k, v]) => `${k}\t${v}`).join("\n") + "\n");
+              execSync(`node scripts/discover/runner.mjs --country ${iso2} --offline && cp -f data/${iso2}/places.json dist/data/${iso2}/places.json && git add ${tsvPath} data/${iso2}/places.json && git commit -m "Embed manual overrides for ${iso2.toUpperCase()}" && git push origin main`, { stdio: "inherit" });
+              res.writeHead(200, { "Content-Type": "application/json" });
+              res.end(JSON.stringify({ ok: true }));
+            } catch (e) {
+              res.writeHead(500, { "Content-Type": "application/json" });
+              res.end(JSON.stringify({ error: e.message }));
+            }
+          });
+          return;
+        }
         if (req.url.split("?")[0] === "/coats") { res.writeHead(301, { Location: "/coats/" + (req.url.includes("?") ? "?" + req.url.split("?")[1] : "") }); return res.end(); }
         const u = decodeURIComponent(req.url.split("?")[0]);
         let f = path.join("dist", u.endsWith("/") ? u + "index.html" : u);
