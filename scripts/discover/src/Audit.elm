@@ -16,9 +16,9 @@ classify res =
                     h = toFloat (Maybe.withDefault 0 (String.toInt hS))
                     ratio = if h > 0 then w / h else 0
                     maxD = max w h
-                    isShield = ratio >= 0.74 && ratio <= 0.98
+                    isShield = ratio >= 0.60 && ratio <= 1.02
                 in
-                if ratio < 0.72 || ratio > 1.25 then Noisy
+                if ratio < 0.58 || ratio > 1.35 then Noisy
                 else if maxD >= 600 || (isShield && maxD >= 200) then Good
                 else if maxD >= 300 then Medium
                 else if maxD >= 150 then Low
@@ -37,27 +37,15 @@ toAuditTsv rows =
     in
     String.join "\n" (header :: List.map formatRow rows) ++ "\n"
 
-formatSummary : List AuditRow -> String
-formatSummary rows =
+formatSummary : String -> List AuditRow -> String
+formatSummary iso2 rows =
     let
+        tot = List.length rows
         towns = List.filter (\r -> r.place.tier == "town" || r.place.tier == "city") rows
-        pad n s = s ++ String.repeat (max 0 (n - String.length s)) " "
-        block title subset =
-            let
-                tot = List.length subset
-                cnt getter q = List.length (List.filter (\r -> classify (getter r) == q) subset)
-                pct n = if tot == 0 then "0 (0.0%)" else String.fromInt n ++ " (" ++ String.fromFloat (toFloat (round (toFloat n * 1000 / toFloat tot)) / 10) ++ "%)"
-                line lbl q = pad 18 lbl ++ " | " ++ pad 18 (pct (cnt .flag q)) ++ " | " ++ pct (cnt .coa q)
-            in
-            String.join "\n"
-                [ "\n" ++ title ++ " (n = " ++ String.fromInt tot ++ ")"
-                , String.repeat 60 "-"
-                , line "Good (>=600/SVG)" Good
-                , line "Medium (300-599)" Medium
-                , line "Low (150-299)" Low
-                , line "VeryLow (<150px)" VeryLow
-                , line "Noisy/Banner" Noisy
-                , line "Missing" Missing
-                ]
+        goodAll = List.length (List.filter (\r -> classify r.coa == Good) rows)
+        goodTowns = List.length (List.filter (\r -> classify r.coa == Good) towns)
+        pct n d = if d == 0 then "0%" else String.fromInt (round (toFloat n * 100 / toFloat d)) ++ "%"
     in
-    block "ALL MUNICIPALITIES (TOWNS & VILLAGES)" rows ++ "\n" ++ block "TOWNS ONLY" towns
+    "[" ++ String.toUpper iso2 ++ "] places: " ++ String.fromInt tot
+        ++ " | good coats: " ++ String.fromInt goodAll ++ " (" ++ pct goodAll tot ++ ")"
+        ++ " | towns: " ++ String.fromInt goodTowns ++ "/" ++ String.fromInt (List.length towns) ++ " (" ++ pct goodTowns (List.length towns) ++ ")"
