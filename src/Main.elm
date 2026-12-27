@@ -73,11 +73,12 @@ update msg model =
                 url = "data/" ++ model.config.iso2 ++ "/media/coats/" ++ fileName
                 slug = normalizeText model.selected.name |> String.replace " " "-"
                 oldSel = model.selected
-                newSel = { oldSel | localPath = Just url }
-                newPlaces = List.map (\pl -> if pl.name == oldSel.name then newSel else pl) model.places
+                newOvs = Dict.insert oldSel.name "good" model.overrides
+                newSel = { oldSel | localPath = Just url, coatQuality = Just "good" }
+                newPlaces = applyOverrides newOvs (List.map (\pl -> if pl.name == oldSel.name then newSel else pl) model.places)
             in
-            ( { model | selected = newSel, places = newPlaces, erbCache = Dict.insert model.selected.name (Loaded url) model.erbCache }
-            , saveOverride { id = model.selected.name, slug = slug, tier = Nothing, selectedCoat = Just fileName }
+            ( { model | selected = newSel, places = newPlaces, overrides = newOvs, erbCache = Dict.insert model.selected.name (Loaded url) model.erbCache }
+            , Cmd.batch [ saveOverrides (E.dict identity E.string newOvs), saveOverride { id = model.selected.name, slug = slug, tier = Just 1, selectedCoat = Just fileName } ]
             )
         ChessboardKey action ->
             let slug = normalizeText model.selected.name |> String.replace " " "-"
@@ -88,7 +89,15 @@ update msg model =
                     case List.drop idx (effectiveAlternatives model.selected) |> List.head of
                         Just alt -> update (SelectAlternativeFile alt.file) model
                         Nothing -> ( model, Cmd.none )
-                SetQualityTier tier -> ( model, saveOverride { id = model.selected.name, slug = slug, tier = Just tier, selectedCoat = Nothing } )
+                SetQualityTier tier ->
+                    let qStr = case tier of
+                            1 -> "good"
+                            2 -> "medium"
+                            3 -> "low"
+                            4 -> "verylow"
+                            5 -> "noisy"
+                            _ -> "missing"
+                    in update (SetQuality qStr) model
                 NoKeyAction -> ( model, Cmd.none )
         SetQuality q ->
             let

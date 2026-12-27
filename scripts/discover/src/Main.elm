@@ -154,9 +154,10 @@ fillPool cmds model =
                         , contentHash = Maybe.withDefault "" (Maybe.map .contentHash cached)
                         }
                     existingAlts = if kind == Coat then Dict.get p.slug model.altCache |> Maybe.withDefault [] else []
-                    wfile = if kind == Coat then p.coaFile else p.flagFile
+                    isManualLocked = kind == Coat && best.score > 0 && Dict.member p.name model.nameOverrides
+                    wfile = if isManualLocked then "" else if kind == Coat then p.coaFile else p.flagFile
                     direct = List.filterMap identity [ Overrides.getOverride kind p.slug model.overrides, if String.isEmpty wfile then Nothing else Just (Wiki.commonsFileApiUrl wfile) ]
-                    job = { place = p, kind = kind, stage = CheckDirect direct, best = best, rawFiles = if String.isEmpty wfile then [] else [ wfile ], alts = existingAlts, currentFile = wfile }
+                    job = { place = p, kind = kind, stage = if isManualLocked then CheckHomepageUrls [] else CheckDirect direct, best = best, rawFiles = if String.isEmpty wfile then [] else [ wfile ], alts = existingAlts, currentFile = wfile }
                     isAlreadyGood = best.score >= 360000 || Dict.get p.name model.nameOverrides == Just "good"
                     overLimit = model.limit > 0 && model.startedNet >= model.limit
                     skipNet = model.offline || overLimit || (not model.slow && best.score > 0) || isAlreadyGood
@@ -199,7 +200,7 @@ fillPool cmds model =
                             , ( "auditTsv", E.string (Audit.toAuditTsv ordered) )
                             , ( "placesJson", E.string (Codegen.emitPlacesJson model.nameOverrides ordered) )
                             , ( "weightsJson", E.string (Learn.encodeWeights model.weights) )
-                            , ( "summary", E.string (Audit.formatSummary ordered) )
+                            , ( "summary", E.string (Audit.formatSummary model.iso2 ordered) )
                             ]
                         )
                     )
