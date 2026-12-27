@@ -16,9 +16,9 @@ classify res =
                     h = toFloat (Maybe.withDefault 0 (String.toInt hS))
                     ratio = if h > 0 then w / h else 0
                     maxD = max w h
-                    isShield = ratio >= 0.74 && ratio <= 0.98
+                    isShield = ratio >= 0.60 && ratio <= 1.02
                 in
-                if ratio < 0.72 || ratio > 1.25 then Noisy
+                if ratio < 0.58 || ratio > 1.35 then Noisy
                 else if maxD >= 600 || (isShield && maxD >= 200) then Good
                 else if maxD >= 300 then Medium
                 else if maxD >= 150 then Low
