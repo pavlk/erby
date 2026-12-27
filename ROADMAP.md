@@ -20,4 +20,4 @@
 1. **Step 10 — Align Australia Polygon & Pin on World Map (`data/meta/world.svg` + `countries/index.json`)**: Fix Australia's polygon/pin coordinate offset on the world map so hover, selection, and pin align 1:1.
 2. **Step 11 — Slender Shield Aspect Ratio (`Audit.elm`) & Czechia (`cz`) `P94` Completion**: Relax the minimum shield aspect ratio in `Audit.elm` (`0.58`–`1.35`) so slender Gothic/CorelDRAW shields classify as `good` instead of `noisy`, raise `cz` `targetGood` to `2500`, and run `ISO2=cz ./go --slow` to download the remaining 875 Czech `P94` coats.
 3. **Step 12 — Populate Russia (`ru`) 2,134 Distinct Cyrillic Coats**: Run `ISO2=ru ./go --slow` to download all 2,134 distinct Russian coats now that `slugify` preserves Cyrillic filenames.
-
+3. **Step 14 — Secret Key-Combo Global Embed on Live Site (`coats.html` + GitHub Contents API + Actions)**: Add a hidden key combination (e.g., `Ctrl+Shift+E`) on the live site that uses a browser-stored GitHub token to commit `data/<iso2>/quality_overrides.tsv` and `data/<iso2>/places.json` directly to `main` and trigger a `gh-pages` redeploy so manual decisions go live globally without local terminal access.
