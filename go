@@ -21,15 +21,15 @@ case "${1:-}" in
     '
     ;;
   --compile)
-    (cd scripts/discover && elm make src/Main.elm --optimize --output=elm.js >/dev/null)
-    node scripts/discover/runner.mjs --country "$ISO2" --offline >/dev/null
     elm make src/Main.elm --optimize --output=app.js
     ;;
   --dist)
     ./go --compile
     rm -rf dist && mkdir -p dist
+    mkdir -p dist/coats
     cp -f coats.html dist/index.html
     cp -f coats.html dist/coats.html
+    cp -f coats.html dist/coats/index.html
     cp -f app.js *.css dist/ 2>/dev/null || true
     cp -rf countries data media dist/
     echo "Built world coats bundle in ./dist (root = coats world page)"

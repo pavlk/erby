@@ -140,15 +140,30 @@ function computeContentHash(filePath, ext, dim) {
   } catch { return ""; }
 }
 
+const hashCacheFile = `${dataDir}/.hash_cache.json`;
+let hashCache = {};
+try { if (fs.existsSync(hashCacheFile)) hashCache = JSON.parse(fs.readFileSync(hashCacheFile, "utf8")); } catch {}
+let hashCacheDirty = false;
+function cachedMeta(filePath, computeFn) {
+  try {
+    const st = fs.statSync(filePath);
+    const key = `${path.basename(filePath)}:${st.size}:${Math.floor(st.mtimeMs)}`;
+    if (hashCache[key]) return hashCache[key];
+    const val = computeFn();
+    hashCache[key] = val;
+    hashCacheDirty = true;
+    return val;
+  } catch { return computeFn(); }
+}
 function scanDir(dir, kind) {
   if (!fs.existsSync(dir)) return [];
   return fs.readdirSync(dir).filter(f => !f.startsWith(".") && !/\.v\d+\./.test(f)).sort().map(f => {
     const p = path.join(dir, f), isAlt = /\.alt\d+\./.test(f), slug = f.replace(/\.alt\d+\.[^.]+$/, "").replace(/\.[^.]+$/, "");
-    if (f.endsWith(".svg")) return { kind, slug, file: f, path: p, dim: "SVG", score: 100000000, isAlt, contentHash: isAlt ? "" : computeContentHash(p, "svg", "SVG"), visualKey: kind === "coa" ? computeVisualKey(p, "svg") : "" };
+    if (f.endsWith(".svg")) return cachedMeta(p, () => ({ kind, slug, file: f, path: p, dim: "SVG", score: 100000000, isAlt, contentHash: isAlt ? "" : computeContentHash(p, "svg", "SVG"), visualKey: kind === "coa" ? computeVisualKey(p, "svg") : "" }));
     try {
       const info = execFileSync("sips", ["-g", "pixelWidth", "-g", "pixelHeight", p], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
       const w = Number((info.match(/pixelWidth:\s*(\d+)/) || [])[1] || 0), h = Number((info.match(/pixelHeight:\s*(\d+)/) || [])[1] || 0);
-      const dim = `${w}x${h}`; return { kind, slug, file: f, path: p, dim, score: w * h, isAlt, contentHash: isAlt ? "" : computeContentHash(p, "jpg", dim), visualKey: kind === "coa" ? computeVisualKey(p, "jpg") : "" };
+      return cachedMeta(p, () => { const dim = `${w}x${h}`; return { kind, slug, file: f, path: p, dim, score: w * h, isAlt, contentHash: isAlt ? "" : computeContentHash(p, "jpg", dim), visualKey: kind === "coa" ? computeVisualKey(p, "jpg") : "" }; });
     } catch { return { kind, slug, file: f, path: p, dim: "0x0", score: 0, isAlt }; }
   }).filter(x => x.score > 0);
 }
@@ -188,6 +203,7 @@ const app = Elm.Main.init({
 const htmlMemo = new Map();
 app.ports.sendCommand.subscribe(async cmd => {
   if (cmd.type === "finish") {
+    if (hashCacheDirty) { try { fs.writeFileSync(hashCacheFile, JSON.stringify(hashCache)); } catch {} }
     fs.writeFileSync(`${dataDir}/media_audit.tsv`, cmd.auditTsv);
     fs.writeFileSync(placesFile, cmd.placesJson);
     fs.writeFileSync("data/learned_weights.json", cmd.weightsJson);
