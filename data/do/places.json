@@ -1,67 +1,112 @@
 [
   {
     "name": "Bajos de Haina",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.4321727,
     "lon": -70.031006,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/do/media/coats/bajos-de-haina.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "bajos-de-haina.svg",
+        "commons": "bajos-de-haina.svg"
+      }
+    ]
   },
   {
     "name": "Bohechío",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.77,
     "lon": -70.98,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/do/media/coats/bohechio.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "bohechio.svg",
+        "commons": "bohechio.svg"
+      }
+    ]
   },
   {
     "name": "Comendador",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.8775,
     "lon": -71.702777777,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/do/media/coats/comendador.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:692bea93d54d3841",
+    "alternatives": [
+      {
+        "file": "comendador.svg",
+        "commons": "comendador.svg"
+      }
+    ]
   },
   {
     "name": "Cotuí",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.06,
     "lon": -70.15,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/do/media/coats/cotui.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "cotui.svg",
+        "commons": "cotui.svg"
+      }
+    ]
   },
   {
     "name": "Jimaní",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.48333333,
     "lon": -71.85,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/do/media/coats/jimani.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "jimani.svg",
+        "commons": "jimani.svg"
+      }
+    ]
   },
   {
     "name": "La Vega",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.224167,
     "lon": -70.528333,
     "file": "Escudo del Municipio Concepción de La Vega.svg",
@@ -69,23 +114,41 @@
     "tier": "town",
     "localPath": "data/do/media/coats/la-vega.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b6a9c490eb5c8a4d",
+    "alternatives": [
+      {
+        "file": "la-vega.svg",
+        "commons": "la-vega.svg"
+      }
+    ]
   },
   {
     "name": "Pimentel (República Dominicana)",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.1833,
     "lon": -70.1,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/do/media/coats/pimentel-republica-dominicana.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "pimentel-republica-dominicana.svg",
+        "commons": "pimentel-republica-dominicana.svg"
+      }
+    ]
   },
   {
     "name": "San Francisco de Macorís",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.3,
     "lon": -70.25,
     "file": "Escudo del Municipio San Francisco de Macorís.svg",
@@ -93,11 +156,20 @@
     "tier": "town",
     "localPath": "data/do/media/coats/san-francisco-de-macoris.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:01f5c81f47a33477",
+    "alternatives": [
+      {
+        "file": "san-francisco-de-macoris.svg",
+        "commons": "san-francisco-de-macoris.svg"
+      }
+    ]
   },
   {
     "name": "San Pedro de Macorís",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.457222,
     "lon": -69.306111,
     "file": "Escudo de San Pedro de Macoris (En cuadrilongo).svg",
@@ -105,23 +177,41 @@
     "tier": "town",
     "localPath": "data/do/media/coats/san-pedro-de-macoris.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:905b3b00b77547bf",
+    "alternatives": [
+      {
+        "file": "san-pedro-de-macoris.svg",
+        "commons": "san-pedro-de-macoris.svg"
+      }
+    ]
   },
   {
     "name": "Santa Cruz de Barahona",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.2079,
     "lon": -71.0996,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/do/media/coats/santa-cruz-de-barahona.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "santa-cruz-de-barahona.svg",
+        "commons": "santa-cruz-de-barahona.svg"
+      }
+    ]
   },
   {
     "name": "Santo Domingo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.4625,
     "lon": -69.936111111,
     "file": "Escudo del Municipio Santo Domingo.svg",
@@ -129,35 +219,62 @@
     "tier": "town",
     "localPath": "data/do/media/coats/santo-domingo.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:66390083bb13d596",
+    "alternatives": [
+      {
+        "file": "santo-domingo.svg",
+        "commons": "santo-domingo.svg"
+      }
+    ]
   },
   {
     "name": "24 de Abril",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/24-de-abril.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "24-de-abril.svg",
+        "commons": "24-de-abril.svg"
+      }
+    ]
   },
   {
     "name": "Altamira",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.7,
     "lon": -70.83333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/altamira.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "altamira.svg",
+        "commons": "altamira.svg"
+      }
+    ]
   },
   {
     "name": "Batey Esperanza",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.449444444,
     "lon": -69.271111111,
     "file": "",
@@ -165,143 +282,230 @@
     "tier": "village",
     "localPath": "data/do/media/coats/batey-esperanza.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:18657939cebcaf9e",
+    "alternatives": [
+      {
+        "file": "batey-esperanza.svg",
+        "commons": "batey-esperanza.svg"
+      }
+    ]
   },
   {
     "name": "Bayaguana",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.75031,
     "lon": -69.63525,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/bayaguana.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "bayaguana.svg",
+        "commons": "bayaguana.svg"
+      }
+    ]
   },
   {
     "name": "Bella Vista",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.4554,
     "lon": -69.9454,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/bella-vista.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "bella-vista.svg",
+        "commons": "bella-vista.svg"
+      }
+    ]
   },
   {
     "name": "Cabo Rojo (República Dominicana)",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 17.9,
     "lon": -71.21111111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/cabo-rojo-republica-dominicana.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "cabo-rojo-republica-dominicana.svg",
+        "commons": "cabo-rojo-republica-dominicana.svg"
+      }
+    ]
   },
   {
     "name": "Cabrera",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.6425,
     "lon": -69.905,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/cabrera.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "cabrera.svg",
+        "commons": "cabrera.svg"
+      }
+    ]
   },
   {
     "name": "Cacique",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/cacique.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:692bea93d54d3841",
+    "alternatives": [
+      {
+        "file": "cacique.svg",
+        "commons": "cacique.svg"
+      }
+    ]
   },
   {
     "name": "Cap Cana",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.50285,
     "lon": -68.38363,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/cap-cana.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Castañuelas",
-    "region": "Okres Dominican Republic",
-    "lat": 19.71387,
-    "lon": -71.49876,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/do/media/coats/casta-uelas.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "cap-cana.svg",
+        "commons": "cap-cana.svg"
+      }
+    ]
   },
   {
     "name": "Castillo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.208333333,
     "lon": -70.027222222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/castillo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "castillo.svg",
+        "commons": "castillo.svg"
+      }
+    ]
   },
   {
     "name": "Cayetano Germosén",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.344166666,
     "lon": -70.483333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/cayetano-germosen.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "cayetano-germosen.svg",
+        "commons": "cayetano-germosen.svg"
+      }
+    ]
   },
   {
     "name": "Cevicos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.00449,
     "lon": -69.97896,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/cevicos.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "cevicos.svg",
+        "commons": "cevicos.svg"
+      }
+    ]
   },
   {
     "name": "Ciudad Universitaria",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/ciudad-universitaria.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6b216c5139fa5430",
+    "alternatives": [
+      {
+        "file": "ciudad-universitaria.svg",
+        "commons": "ciudad-universitaria.svg"
+      }
+    ]
   },
   {
     "name": "Concepción de La Vega",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.22287,
     "lon": -70.51194,
     "file": "",
@@ -309,335 +513,587 @@
     "tier": "village",
     "localPath": "data/do/media/coats/concepcion-de-la-vega.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b6a9c490eb5c8a4d",
+    "alternatives": [
+      {
+        "file": "concepcion-de-la-vega.svg",
+        "commons": "concepcion-de-la-vega.svg"
+      }
+    ]
   },
   {
     "name": "Cristo Rey (Distrito Nacional)",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5006199,
     "lon": -69.9232016,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/cristo-rey-distrito-nacional.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "cristo-rey-distrito-nacional.svg",
+        "commons": "cristo-rey-distrito-nacional.svg"
+      }
+    ]
   },
   {
     "name": "Duvergé",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.378333333,
     "lon": -71.524722222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/duverge.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "duverge.svg",
+        "commons": "duverge.svg"
+      }
+    ]
   },
   {
     "name": "El Cercado",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.72983,
     "lon": -71.52233,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/el-cercado.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "el-cercado.svg",
+        "commons": "el-cercado.svg"
+      }
+    ]
   },
   {
     "name": "Ensanche Capotillo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5062797,
     "lon": -69.9027122,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/ensanche-capotillo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "ensanche-capotillo.svg",
+        "commons": "ensanche-capotillo.svg"
+      }
+    ]
   },
   {
     "name": "Ensanche Julieta Morales",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/ensanche-julieta-morales.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "ensanche-julieta-morales.svg",
+        "commons": "ensanche-julieta-morales.svg"
+      }
+    ]
   },
   {
     "name": "Ensanche La Fe",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.491052777,
     "lon": -69.921402777,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/ensanche-la-fe.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "ensanche-la-fe.svg",
+        "commons": "ensanche-la-fe.svg"
+      }
+    ]
   },
   {
     "name": "Ensanche Miraflores",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/ensanche-miraflores.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "ensanche-miraflores.svg",
+        "commons": "ensanche-miraflores.svg"
+      }
+    ]
   },
   {
     "name": "Esperanza",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.584722222,
     "lon": -70.985,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/esperanza.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "esperanza.svg",
+        "commons": "esperanza.svg"
+      }
+    ]
   },
   {
     "name": "Eugenio María de Hostos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.22,
     "lon": -70.03,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/eugenio-maria-de-hostos.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "eugenio-maria-de-hostos.svg",
+        "commons": "eugenio-maria-de-hostos.svg"
+      }
+    ]
   },
   {
     "name": "Gonzalo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.951388888,
     "lon": -69.751111111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/gonzalo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "gonzalo.svg",
+        "commons": "gonzalo.svg"
+      }
+    ]
   },
   {
     "name": "Guaymate",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.58793,
     "lon": -68.97867,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/guaymate.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "guaymate.svg",
+        "commons": "guaymate.svg"
+      }
+    ]
   },
   {
     "name": "Hato del Yaque",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.46666667,
     "lon": -70.76666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/hato-del-yaque.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "hato-del-yaque.svg",
+        "commons": "hato-del-yaque.svg"
+      }
+    ]
   },
   {
     "name": "Hondo Valle",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.71599,
     "lon": -71.69511,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/hondo-valle.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "hondo-valle.svg",
+        "commons": "hondo-valle.svg"
+      }
+    ]
   },
   {
     "name": "Joba Arriba",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.57,
     "lon": -70.27,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/joba-arriba.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "joba-arriba.svg",
+        "commons": "joba-arriba.svg"
+      }
+    ]
   },
   {
     "name": "Juan Dolio",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.425,
     "lon": -69.42416667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/juan-dolio.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "juan-dolio.svg",
+        "commons": "juan-dolio.svg"
+      }
+    ]
   },
   {
     "name": "Juancho",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 17.87,
     "lon": -71.28,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/juancho.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "juancho.svg",
+        "commons": "juancho.svg"
+      }
+    ]
   },
   {
     "name": "La Caleta",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.46388889,
     "lon": -69.68055556,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/la-caleta.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "la-caleta.svg",
+        "commons": "la-caleta.svg"
+      }
+    ]
   },
   {
     "name": "La Caya",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.7,
     "lon": -71.12,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/la-caya.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "la-caya.svg",
+        "commons": "la-caya.svg"
+      }
+    ]
   },
   {
     "name": "La Descubierta",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.57053,
     "lon": -71.72967,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/la-descubierta.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "la-descubierta.svg",
+        "commons": "la-descubierta.svg"
+      }
+    ]
   },
   {
     "name": "La Esperilla",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/la-esperilla.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "la-esperilla.svg",
+        "commons": "la-esperilla.svg"
+      }
+    ]
   },
   {
     "name": "La Isabela",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/la-isabela.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "la-isabela.svg",
+        "commons": "la-isabela.svg"
+      }
+    ]
   },
   {
     "name": "La Victoria",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.55,
     "lon": -69.9,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/la-victoria.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:692bea93d54d3841",
+    "alternatives": [
+      {
+        "file": "la-victoria.svg",
+        "commons": "la-victoria.svg"
+      }
+    ]
   },
   {
     "name": "La Zurza",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/la-zurza.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "la-zurza.svg",
+        "commons": "la-zurza.svg"
+      }
+    ]
   },
   {
     "name": "Laguna Salada",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.65043,
     "lon": -71.08429,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/laguna-salada.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6b216c5139fa5430",
+    "alternatives": [
+      {
+        "file": "laguna-salada.svg",
+        "commons": "laguna-salada.svg"
+      }
+    ]
   },
   {
     "name": "Los Limones",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.76666667,
     "lon": -71.31666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/los-limones.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "los-limones.svg",
+        "commons": "los-limones.svg"
+      }
+    ]
   },
   {
     "name": "Los Mina",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.41666667,
     "lon": -69.63333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/los-mina.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "los-mina.svg",
+        "commons": "los-mina.svg"
+      }
+    ]
   },
   {
     "name": "Los Patos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 17.9571,
     "lon": -71.1857,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/los-patos.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "los-patos.svg",
+        "commons": "los-patos.svg"
+      }
+    ]
   },
   {
     "name": "Luperón",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.89131,
     "lon": -70.96204,
     "file": "",
@@ -645,35 +1101,62 @@
     "tier": "village",
     "localPath": "data/do/media/coats/luperon.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cac72442b404b600",
+    "alternatives": [
+      {
+        "file": "luperon.svg",
+        "commons": "luperon.svg"
+      }
+    ]
   },
   {
     "name": "Maimón",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.8,
     "lon": -70.79,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/maimon.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6b216c5139fa5430",
+    "alternatives": [
+      {
+        "file": "maimon.svg",
+        "commons": "maimon.svg"
+      }
+    ]
   },
   {
     "name": "Majagual",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.044872,
     "lon": -69.8366,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/majagual.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "majagual.svg",
+        "commons": "majagual.svg"
+      }
+    ]
   },
   {
     "name": "Mao",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.55186,
     "lon": -71.07813,
     "file": "",
@@ -681,83 +1164,146 @@
     "tier": "village",
     "localPath": "data/do/media/coats/mao.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9bf572b3cd6ec451",
+    "alternatives": [
+      {
+        "file": "mao.svg",
+        "commons": "mao.svg"
+      }
+    ]
   },
   {
     "name": "María Auxiliadora",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/maria-auxiliadora.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "maria-auxiliadora.svg",
+        "commons": "maria-auxiliadora.svg"
+      }
+    ]
   },
   {
     "name": "Mata Los Indios",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.562672222,
     "lon": -69.915783333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/mata-los-indios.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "mata-los-indios.svg",
+        "commons": "mata-los-indios.svg"
+      }
+    ]
   },
   {
     "name": "Mirador Sur",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/mirador-sur.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "mirador-sur.svg",
+        "commons": "mirador-sur.svg"
+      }
+    ]
   },
   {
     "name": "Nagua",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.3832,
     "lon": -69.8474,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/nagua.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6b216c5139fa5430",
+    "alternatives": [
+      {
+        "file": "nagua.svg",
+        "commons": "nagua.svg"
+      }
+    ]
   },
   {
     "name": "Neiba",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.48137,
     "lon": -71.41965,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/neiba.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "neiba.svg",
+        "commons": "neiba.svg"
+      }
+    ]
   },
   {
     "name": "Nizao",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.24697,
     "lon": -70.21053,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/nizao.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "nizao.svg",
+        "commons": "nizao.svg"
+      }
+    ]
   },
   {
     "name": "Oviedo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 17.80136,
     "lon": -71.401,
     "file": "",
@@ -765,11 +1311,20 @@
     "tier": "village",
     "localPath": "data/do/media/coats/oviedo.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3636d720fc1b3344",
+    "alternatives": [
+      {
+        "file": "oviedo.svg",
+        "commons": "oviedo.svg"
+      }
+    ]
   },
   {
     "name": "Palma Real",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -777,335 +1332,587 @@
     "tier": "village",
     "localPath": "data/do/media/coats/palma-real.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5f70a27e14af4226",
+    "alternatives": [
+      {
+        "file": "palma-real.svg",
+        "commons": "palma-real.svg"
+      }
+    ]
   },
   {
     "name": "Palmar de Ocoa",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.3,
     "lon": -70.58,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/palmar-de-ocoa.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "palmar-de-ocoa.svg",
+        "commons": "palmar-de-ocoa.svg"
+      }
+    ]
   },
   {
     "name": "Paraíso",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 17.991666666,
     "lon": -71.165277777,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/paraiso.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "paraiso.svg",
+        "commons": "paraiso.svg"
+      }
+    ]
   },
   {
     "name": "Pedro Sánchez (distrito municipal)",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.864,
     "lon": -69.109,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/pedro-sanchez-distrito-municipal.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "pedro-sanchez-distrito-municipal.svg",
+        "commons": "pedro-sanchez-distrito-municipal.svg"
+      }
+    ]
   },
   {
     "name": "Pescadería",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.27,
     "lon": -71.17,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/pescaderia.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6b216c5139fa5430",
+    "alternatives": [
+      {
+        "file": "pescaderia.svg",
+        "commons": "pescaderia.svg"
+      }
+    ]
   },
   {
     "name": "Pizarrete",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.3,
     "lon": -70.22,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/pizarrete.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "pizarrete.svg",
+        "commons": "pizarrete.svg"
+      }
+    ]
   },
   {
     "name": "Postrer Río",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.54374,
     "lon": -71.63561,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/postrer-rio.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "postrer-rio.svg",
+        "commons": "postrer-rio.svg"
+      }
+    ]
   },
   {
     "name": "Puerto Plata",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.79344,
     "lon": -70.6884,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/puerto-plata.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "puerto-plata.svg",
+        "commons": "puerto-plata.svg"
+      }
+    ]
   },
   {
     "name": "Renacimiento",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/renacimiento.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:692bea93d54d3841",
+    "alternatives": [
+      {
+        "file": "renacimiento.svg",
+        "commons": "renacimiento.svg"
+      }
+    ]
   },
   {
     "name": "Sabana Buey",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.27,
     "lon": -70.53,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/sabana-buey.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "sabana-buey.svg",
+        "commons": "sabana-buey.svg"
+      }
+    ]
   },
   {
     "name": "Sabana Grande de Boyá",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.945,
     "lon": -69.793333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/sabana-grande-de-boya.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "sabana-grande-de-boya.svg",
+        "commons": "sabana-grande-de-boya.svg"
+      }
+    ]
   },
   {
     "name": "San Isidro (República Dominicana)",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5333,
     "lon": -69.7667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/san-isidro-republica-dominicana.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6b216c5139fa5430",
+    "alternatives": [
+      {
+        "file": "san-isidro-republica-dominicana.svg",
+        "commons": "san-isidro-republica-dominicana.svg"
+      }
+    ]
   },
   {
     "name": "San Juan Bosco",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.9833,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/san-juan-bosco.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "san-juan-bosco.svg",
+        "commons": "san-juan-bosco.svg"
+      }
+    ]
   },
   {
     "name": "San Luis (Santo Domingo Este)",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.55,
     "lon": -69.7,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/san-luis-santo-domingo-este.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "san-luis-santo-domingo-este.svg",
+        "commons": "san-luis-santo-domingo-este.svg"
+      }
+    ]
   },
   {
     "name": "San Rafael del Yuma",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.42993,
     "lon": -68.6739,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/san-rafael-del-yuma.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "san-rafael-del-yuma.svg",
+        "commons": "san-rafael-del-yuma.svg"
+      }
+    ]
   },
   {
     "name": "Santiago de los Caballeros",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.4517,
     "lon": -70.69703,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/santiago-de-los-caballeros.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6b216c5139fa5430",
+    "alternatives": [
+      {
+        "file": "santiago-de-los-caballeros.svg",
+        "commons": "santiago-de-los-caballeros.svg"
+      }
+    ]
   },
   {
     "name": "Tenares",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.37439,
     "lon": -70.35087,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/tenares.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "tenares.svg",
+        "commons": "tenares.svg"
+      }
+    ]
   },
   {
     "name": "Vallejuelo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.65354,
     "lon": -71.33431,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/vallejuelo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "vallejuelo.svg",
+        "commons": "vallejuelo.svg"
+      }
+    ]
   },
   {
     "name": "Vicente Noble",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.38443,
     "lon": -71.18009,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/vicente-noble.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "vicente-noble.svg",
+        "commons": "vicente-noble.svg"
+      }
+    ]
   },
   {
     "name": "Villa Altagracia",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.673055555,
     "lon": -70.170833333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/villa-altagracia.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6b216c5139fa5430",
+    "alternatives": [
+      {
+        "file": "villa-altagracia.svg",
+        "commons": "villa-altagracia.svg"
+      }
+    ]
   },
   {
     "name": "Villa Consuelo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.484891666,
     "lon": -69.898638888,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/villa-consuelo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "villa-consuelo.svg",
+        "commons": "villa-consuelo.svg"
+      }
+    ]
   },
   {
     "name": "Villa Francisca",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/villa-francisca.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "villa-francisca.svg",
+        "commons": "villa-francisca.svg"
+      }
+    ]
   },
   {
     "name": "Villa Jaragua",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.49077,
     "lon": -71.48377,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/villa-jaragua.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "villa-jaragua.svg",
+        "commons": "villa-jaragua.svg"
+      }
+    ]
   },
   {
     "name": "Villa Juana",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/villa-juana.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "villa-juana.svg",
+        "commons": "villa-juana.svg"
+      }
+    ]
   },
   {
     "name": "Villa Mella",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.55,
     "lon": -69.9,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/villa-mella.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "villa-mella.svg",
+        "commons": "villa-mella.svg"
+      }
+    ]
   },
   {
     "name": "Villa Vásquez",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.74,
     "lon": -71.45,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/villa-vasquez.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6b216c5139fa5430",
+    "alternatives": [
+      {
+        "file": "villa-vasquez.svg",
+        "commons": "villa-vasquez.svg"
+      }
+    ]
   },
   {
     "name": "Yásica Arriba",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.6332203,
     "lon": -70.5949473,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/do/media/coats/yasica-arriba.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "yasica-arriba.svg",
+        "commons": "yasica-arriba.svg"
+      }
+    ]
   },
   {
     "name": "Dajabón",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.566666666,
     "lon": -71.71,
     "file": "Escudo del Municipio Dajabón.png",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/do/media/coats/dajabon.jpg",
-    "coatQuality": "medium",
-    "alternatives": []
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:393x426:6baeb3b21635c395",
+    "alternatives": [
+      {
+        "file": "dajabon.jpg",
+        "commons": "dajabon.jpg"
+      }
+    ]
   },
   {
     "name": "Loma de Cabrera",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.433333333,
     "lon": -71.6,
     "file": "",
@@ -1113,11 +1920,20 @@
     "tier": "village",
     "localPath": "data/do/media/coats/loma-de-cabrera.jpg",
     "coatQuality": "medium",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:400x366:f484583a36cf5294",
+    "alternatives": [
+      {
+        "file": "loma-de-cabrera.jpg",
+        "commons": "loma-de-cabrera.jpg"
+      }
+    ]
   },
   {
     "name": "Sabana Yegua",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.716666666,
     "lon": -71.016666666,
     "file": "",
@@ -1125,23 +1941,36 @@
     "tier": "village",
     "localPath": "data/do/media/coats/sabana-yegua.jpg",
     "coatQuality": "medium",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:531x443:cfd8eb769bc1c342",
+    "alternatives": [
+      {
+        "file": "sabana-yegua.jpg",
+        "commons": "sabana-yegua.jpg"
+      }
+    ]
   },
   {
     "name": "Higüey",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.618055555,
     "lon": -68.711111111,
     "file": "Escudo del Municipio Salvaleón de Higüey.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/do/media/coats/hig-ey.jpg",
-    "coatQuality": "noisy",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Romana",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.43,
     "lon": -68.97,
     "file": "",
@@ -1149,11 +1978,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pedernales",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.03333333,
     "lon": -71.75,
     "file": "",
@@ -1161,11 +1994,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Piedra Blanca",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.83,
     "lon": -70.3,
     "file": "",
@@ -1173,11 +2010,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q35640709",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.469538888,
     "lon": -70.452530555,
     "file": "",
@@ -1185,11 +2026,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "30 de Mayo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1197,11 +2042,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Altos de Arroyo Hondo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1209,11 +2058,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Arroyo Manzano",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1221,11 +2074,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Arroyo Salado",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.5,
     "lon": -69.9,
     "file": "",
@@ -1233,11 +2090,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Atala",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.4442935,
     "lon": -69.9414888,
     "file": "",
@@ -1245,11 +2106,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Baní",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.27964,
     "lon": -70.33185,
     "file": "",
@@ -1257,11 +2122,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Barahona",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.20854,
     "lon": -71.10077,
     "file": "",
@@ -1269,11 +2138,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bayahíbe",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.366666666,
     "lon": -68.833333333,
     "file": "",
@@ -1281,11 +2154,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Blanco Abajo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.534166666,
     "lon": -70.311944444,
     "file": "",
@@ -1293,11 +2170,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Boca de Yuma",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.38,
     "lon": -68.6,
     "file": "",
@@ -1305,11 +2186,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bonao",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.93687,
     "lon": -70.40923,
     "file": "",
@@ -1317,11 +2202,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Buenos Aires",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.9833,
     "file": "",
@@ -1329,11 +2218,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bánica",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.0825,
     "lon": -71.705277777,
     "file": "",
@@ -1341,11 +2234,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bávaro",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.71666667,
     "lon": -68.45,
     "file": "",
@@ -1353,11 +2250,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cabral",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.25,
     "lon": -71.216666666,
     "file": "",
@@ -1365,11 +2266,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cambita Garabitos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.45458,
     "lon": -70.19907,
     "file": "",
@@ -1377,11 +2282,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cana Chapetón",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.6,
     "lon": -71.27,
     "file": "",
@@ -1389,11 +2298,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Canoa",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.355,
     "lon": -71.158611111,
     "file": "",
@@ -1401,11 +2314,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cape Engaño",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.6049,
     "lon": -68.3276,
     "file": "",
@@ -1413,11 +2330,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Castañuelas",
+    "region": "Dominican Republic",
+    "lat": 19.71387,
+    "lon": -71.49876,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cenoví",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.25,
     "lon": -70.37,
     "file": "",
@@ -1425,11 +2362,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Centro de los Héroes",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.448888888,
     "lon": -69.925833333,
     "file": "",
@@ -1437,11 +2378,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cercado Abajo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.726944444,
     "lon": -71.5175,
     "file": "",
@@ -1449,11 +2394,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cerro de Navas",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.816666666,
     "lon": -70.983333333,
     "file": "",
@@ -1461,11 +2410,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cerros de Arroyo Hondo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1473,11 +2426,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ciudad Nueva",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.9833,
     "file": "",
@@ -1485,11 +2442,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Constanza",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.90919,
     "lon": -70.74499,
     "file": "",
@@ -1497,11 +2458,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cristóbal",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.294166666,
     "lon": -71.293055555,
     "file": "",
@@ -1509,11 +2474,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cruce de Ocoa",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.35314,
     "lon": -70.46858,
     "file": "",
@@ -1521,11 +2490,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cutupú",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.316666666,
     "lon": -70.533333333,
     "file": "",
@@ -1533,11 +2506,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cámboya",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.45,
     "lon": -70.7,
     "file": "",
@@ -1545,11 +2522,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Domingo Sabio",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.9833,
     "file": "",
@@ -1557,11 +2538,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Don Gregorio",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.23138889,
     "lon": -70.19944444,
     "file": "",
@@ -1569,11 +2554,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Don Pedro",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.46667,
     "lon": -70.63333,
     "file": "",
@@ -1581,11 +2570,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El Cacao",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.527222222,
     "lon": -70.295833333,
     "file": "",
@@ -1593,11 +2586,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El Cachón",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.25,
     "lon": -71.18,
     "file": "",
@@ -1605,11 +2602,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El Carril",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.45,
     "lon": -70.02,
     "file": "",
@@ -1617,11 +2618,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El Factor",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.31834,
     "lon": -69.88827,
     "file": "",
@@ -1629,11 +2634,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El Llano",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.816666666,
     "lon": -71.633333333,
     "file": "",
@@ -1641,11 +2650,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El Millón",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.9833,
     "file": "",
@@ -1653,11 +2666,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El Palmar",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.42,
     "lon": -71.23,
     "file": "",
@@ -1665,11 +2682,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El Puerto",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.783333333,
     "lon": -69.466666666,
     "file": "",
@@ -1677,11 +2698,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El Rubio",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.369722222,
     "lon": -71.069722222,
     "file": "",
@@ -1689,11 +2714,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El Valle",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.975555555,
     "lon": -69.378333333,
     "file": "",
@@ -1701,11 +2730,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Enriquillo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 17.9,
     "lon": -71.233333333,
     "file": "",
@@ -1713,11 +2746,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ensanche Espaillat",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1725,11 +2762,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ensanche Isabelita",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.466666666,
     "lon": -69.85,
     "file": "",
@@ -1737,11 +2778,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ensanche Luperón",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1749,11 +2794,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ensanche Miramar",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1761,11 +2810,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ensanche Naco",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1773,11 +2826,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ensanche Quisqueya",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1785,11 +2842,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Estero Hondo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.83,
     "lon": -71.17,
     "file": "",
@@ -1797,11 +2858,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fantino",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.12148,
     "lon": -70.29972,
     "file": "",
@@ -1809,11 +2874,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fuerte Santo Tomás",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.316106,
     "lon": -70.843847,
     "file": "",
@@ -1821,11 +2890,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gaspar Hernández",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.62748,
     "lon": -70.27772,
     "file": "",
@@ -1833,11 +2906,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "General Antonio Duvergé",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1845,11 +2922,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gualete",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.766666666,
     "lon": -71.1,
     "file": "",
@@ -1857,11 +2938,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Guatapanal",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.52,
     "lon": -70.92,
     "file": "",
@@ -1869,11 +2954,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Guayabal",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.6,
     "lon": -71.65,
     "file": "",
@@ -1881,11 +2970,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Guayabo Dulce",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.65,
     "lon": -69.28,
     "file": "",
@@ -1893,11 +2986,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gurabo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.4739,
     "lon": -70.6727,
     "file": "",
@@ -1905,11 +3002,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hatillo Palma",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.67,
     "lon": -71.18,
     "file": "",
@@ -1917,11 +3018,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hato Mayor del Rey",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.76278,
     "lon": -69.25681,
     "file": "",
@@ -1929,11 +3034,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Honduras del Norte",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1941,11 +3050,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Honduras del Oeste",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -1953,11 +3066,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Imbert",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.75,
     "lon": -70.86667,
     "file": "",
@@ -1965,11 +3082,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Jaibon",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.611666666,
     "lon": -71.148611111,
     "file": "",
@@ -1977,11 +3098,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Jarabacoa",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.11683,
     "lon": -70.63595,
     "file": "",
@@ -1989,11 +3114,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Jardín Zoologico",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2001,11 +3130,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Jardín botánico del Quindío",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 4.51161,
     "lon": -75.65152,
     "file": "",
@@ -2013,11 +3146,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Jardínes del Sur",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2025,11 +3162,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Jicomé",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.65,
     "lon": -70.95,
     "file": "",
@@ -2037,11 +3178,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Juan Adrián",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.764444444,
     "lon": -70.335833333,
     "file": "",
@@ -2049,11 +3194,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Juncalito",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.22,
     "lon": -70.82,
     "file": "",
@@ -2061,11 +3210,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Agustina",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.49633,
     "lon": -69.92783,
     "file": "",
@@ -2073,11 +3226,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Canela",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.473333333,
     "lon": -70.816388888,
     "file": "",
@@ -2085,11 +3242,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Ciénaga",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.578361111,
     "lon": -70.451911111,
     "file": "",
@@ -2097,11 +3258,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Entrada",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.553611111,
     "lon": -69.9075,
     "file": "",
@@ -2109,11 +3274,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Hondonada",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2121,11 +3290,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Jaiba",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.8,
     "lon": -71.15,
     "file": "",
@@ -2133,11 +3306,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Julia",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2145,11 +3322,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Peña",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.276666666,
     "lon": -70.171666666,
     "file": "",
@@ -2157,11 +3338,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Peñuela",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.25,
     "lon": -71.216667,
     "file": "",
@@ -2169,11 +3354,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lagunas de Nisibón",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.83,
     "lon": -68.67,
     "file": "",
@@ -2181,11 +3370,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Las Lajas",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.623611111,
     "lon": -72.007222222,
     "file": "",
@@ -2193,11 +3386,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Las Matas de Farfán",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.87309,
     "lon": -71.51656,
     "file": "",
@@ -2205,11 +3402,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Las Matas de Santa Cruz",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.67119,
     "lon": -71.50471,
     "file": "",
@@ -2217,11 +3418,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Licey al Medio",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.43333,
     "lon": -70.6,
     "file": "",
@@ -2229,11 +3434,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Loma de La Joya",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.3833,
     "lon": -70.2833,
     "file": "",
@@ -2241,11 +3450,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Bellosos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.833333333,
     "lon": -71.016666666,
     "file": "",
@@ -2253,11 +3466,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Botados",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.73,
     "lon": -70,
     "file": "",
@@ -2265,11 +3482,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Cacicazgos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2277,11 +3498,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Cocos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 17.887650102,
     "lon": -71.251577676,
     "file": "",
@@ -2289,11 +3514,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Conucos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.8,
     "lon": -70.983333333,
     "file": "",
@@ -2301,11 +3530,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Hidalgos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.73333,
     "lon": -71.03333,
     "file": "",
@@ -2313,11 +3546,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Jardines",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2325,11 +3562,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Llanos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.62035,
     "lon": -69.49581,
     "file": "",
@@ -2337,11 +3578,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Peralejos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2349,11 +3594,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Prados",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2361,11 +3610,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Restauradores",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2373,11 +3626,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Los Ríos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2385,11 +3642,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maizal",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.65,
     "lon": -71.03,
     "file": "",
@@ -2397,11 +3658,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Manacla",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.290608,
     "lon": -71.088195,
     "file": "",
@@ -2409,11 +3674,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Manoguayabo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.482662,
     "lon": -70.000291,
     "file": "",
@@ -2421,11 +3690,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mata Palacio",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.7,
     "lon": -69.32,
     "file": "",
@@ -2433,11 +3706,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Matanzas",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.243055555,
     "lon": -70.417777777,
     "file": "",
@@ -2445,11 +3722,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Matayaya",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.89,
     "lon": -71.59,
     "file": "",
@@ -2457,11 +3738,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mejoramiento Social",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2469,11 +3754,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Miches",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.98364,
     "lon": -69.0476,
     "file": "",
@@ -2481,11 +3770,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mirador Norte",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.9833,
     "file": "",
@@ -2493,11 +3786,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Monción",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.410833333,
     "lon": -71.1525,
     "file": "",
@@ -2505,11 +3802,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Monte Plata",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.807,
     "lon": -69.78399,
     "file": "",
@@ -2517,11 +3818,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nuestra Señora de la Paz",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2529,11 +3834,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nuevo Arroyo Hondo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2541,11 +3850,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nuevo Sabana Yegua",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.72,
     "lon": -71.02,
     "file": "",
@@ -2553,11 +3866,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Otra Banda",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.65,
     "lon": -68.67,
     "file": "",
@@ -2565,11 +3882,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Palmar Arriba",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.53,
     "lon": -70.73,
     "file": "",
@@ -2577,11 +3898,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Paseo de los Indíos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2589,11 +3914,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Paya",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.261944444,
     "lon": -70.295555555,
     "file": "",
@@ -2601,11 +3930,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pedro Corto",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.85,
     "lon": -71.42,
     "file": "",
@@ -2613,11 +3946,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pedro García",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.591944444,
     "lon": -70.6525,
     "file": "",
@@ -2625,11 +3962,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pedro Santana",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.10515,
     "lon": -71.69498,
     "file": "",
@@ -2637,11 +3978,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pepillo Salcedo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.698411111,
     "lon": -71.745130555,
     "file": "",
@@ -2649,11 +3994,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Peralta",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.58164,
     "lon": -70.77029,
     "file": "",
@@ -2661,11 +4010,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Piantini",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2673,11 +4026,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pimentel",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.184166666,
     "lon": -70.108888888,
     "file": "",
@@ -2685,11 +4042,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Playa Dorada",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.764444444,
     "lon": -70.6425,
     "file": "",
@@ -2697,11 +4058,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Puerto Isabela",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2709,11 +4074,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Puerto Río Haina",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.42166667,
     "lon": -70.01944444,
     "file": "",
@@ -2721,11 +4090,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Punta Cana",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.533333333,
     "lon": -68.366666666,
     "file": "",
@@ -2733,11 +4106,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Punta Caucedo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -2745,11 +4122,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q108839354",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.45319,
     "lon": -70.7349,
     "file": "",
@@ -2757,11 +4138,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q108935283",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.18043,
     "lon": -70.02046,
     "file": "",
@@ -2769,11 +4154,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q109207210",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.54661,
     "lon": -70.50631,
     "file": "",
@@ -2781,11 +4170,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q109286107",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.45709,
     "lon": -70.54335,
     "file": "",
@@ -2793,11 +4186,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q109302587",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.32512,
     "lon": -70.70357,
     "file": "",
@@ -2805,11 +4202,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q14628138",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.402083,
     "lon": -70.205532,
     "file": "",
@@ -2817,11 +4218,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q15964877",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.9317,
     "lon": -71.0098,
     "file": "",
@@ -2829,11 +4234,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q16070684",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -71,
     "file": "",
@@ -2841,11 +4250,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q16070690",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.7225,
     "lon": -71.0375,
     "file": "",
@@ -2853,11 +4266,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q23756855",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.3353,
     "lon": -70.18113,
     "file": "",
@@ -2865,11 +4282,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q23756860",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.77315,
     "lon": -70.02583,
     "file": "",
@@ -2877,11 +4298,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ramón Santana",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.54224,
     "lon": -69.17979,
     "file": "",
@@ -2889,11 +4314,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Restauración",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.31532,
     "lon": -71.69239,
     "file": "",
@@ -2901,11 +4330,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rincón",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.119444444,
     "lon": -70.406388888,
     "file": "",
@@ -2913,11 +4346,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Río Grande",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.73,
     "lon": -70.8,
     "file": "",
@@ -2925,11 +4362,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Río Limpio",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.25,
     "lon": -71.53,
     "file": "",
@@ -2937,11 +4378,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Río San Juan",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.643888888,
     "lon": -70.076388888,
     "file": "",
@@ -2949,11 +4394,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Río Verde Arriba",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.32,
     "lon": -70.57,
     "file": "",
@@ -2961,11 +4410,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sabana Larga",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.94,
     "lon": -71.66,
     "file": "",
@@ -2973,11 +4426,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sabana de La Mar",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.05934,
     "lon": -69.38843,
     "file": "",
@@ -2985,11 +4442,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sabana de Nisibon",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.9555,
     "lon": -68.8094,
     "file": "",
@@ -2997,11 +4458,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sabana del Puerto",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.07,
     "lon": -70.42,
     "file": "",
@@ -3009,11 +4474,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sabaneta",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.47793,
     "lon": -71.34125,
     "file": "",
@@ -3021,11 +4490,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sabaneta de Yásica",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.666666666,
     "lon": -70.383333333,
     "file": "",
@@ -3033,11 +4506,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Salsipuedes",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.405555555,
     "lon": -70.379722222,
     "file": "",
@@ -3045,11 +4522,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Salvaleón de Higüey",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.61501,
     "lon": -68.70798,
     "file": "",
@@ -3057,11 +4538,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Samaná",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.20561,
     "lon": -69.33685,
     "file": "",
@@ -3069,11 +4554,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "San Carlos",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.476622222,
     "lon": -69.893444444,
     "file": "",
@@ -3081,11 +4570,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "San Diego",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -3093,11 +4586,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "San Fernando de Monte Cristi",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.84826,
     "lon": -71.64597,
     "file": "",
@@ -3105,11 +4602,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "San Gerónimo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.9833,
     "file": "",
@@ -3117,11 +4618,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "San José de Las Matas",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.33915,
     "lon": -70.93819,
     "file": "",
@@ -3129,11 +4634,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "San José de Matanzas",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.354119444,
     "lon": -69.829569444,
     "file": "",
@@ -3141,11 +4650,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "San Víctor Arriba",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.4775,
     "lon": -70.535833333,
     "file": "",
@@ -3153,11 +4666,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Santa Cruz de El Seibo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.76559,
     "lon": -69.03886,
     "file": "",
@@ -3165,11 +4682,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Santo Domingo, República Dominicana",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.80588,
     "lon": -71.22991,
     "file": "",
@@ -3177,11 +4698,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sánchez",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.228055555,
     "lon": -69.613611111,
     "file": "",
@@ -3189,11 +4714,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tamayo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.395,
     "lon": -71.2019,
     "file": "",
@@ -3201,11 +4730,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tamboril",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.485277777,
     "lon": -70.611111111,
     "file": "",
@@ -3213,11 +4746,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tireo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.93,
     "lon": -70.68,
     "file": "",
@@ -3225,11 +4762,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tireo Arriba",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.935277777,
     "lon": -70.688611111,
     "file": "",
@@ -3237,11 +4778,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tropical Metaldom",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -3249,11 +4794,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ubilla",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.37,
     "lon": -71.22,
     "file": "",
@@ -3261,11 +4810,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Uvero Alto",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.81666667,
     "lon": -68.58333333,
     "file": "",
@@ -3273,11 +4826,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Viejo Arroyo Hondo",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.5,
     "lon": -69.983333333,
     "file": "",
@@ -3285,11 +4842,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Villa Bisonó",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.563888888,
     "lon": -70.875833333,
     "file": "",
@@ -3297,11 +4858,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Villa Duarte",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.466666666,
     "lon": -69.866666666,
     "file": "",
@@ -3309,11 +4874,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Villa Elisa",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.683333333,
     "lon": -71.266666666,
     "file": "",
@@ -3321,11 +4890,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Villa Fundación",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.282969444,
     "lon": -70.493769444,
     "file": "",
@@ -3333,11 +4906,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Villa Isabela",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.81564,
     "lon": -71.06056,
     "file": "",
@@ -3345,11 +4922,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Villa Riva",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.180555555,
     "lon": -69.913055555,
     "file": "",
@@ -3357,11 +4938,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Villa Sonador",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.873180555,
     "lon": -70.362430555,
     "file": "",
@@ -3369,11 +4954,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Villa Tabara Arriba",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.57,
     "lon": -70.88,
     "file": "",
@@ -3381,11 +4970,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Villa Tapia",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 19.30084,
     "lon": -70.42199,
     "file": "",
@@ -3393,11 +4986,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Villarpando",
-    "region": "Okres Dominican Republic",
+    "region": "Dominican Republic",
     "lat": 18.65,
     "lon": -71.03,
     "file": "",
@@ -3405,6 +5002,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

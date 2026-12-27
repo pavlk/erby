@@ -1,7 +1,7 @@
 [
   {
     "name": "Ancuabe",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.98333333,
     "lon": 39.85,
     "file": "",
@@ -9,33 +9,28 @@
     "tier": "town",
     "localPath": "data/mz/media/coats/ancuabe.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:49c412e5f116d074",
     "alternatives": [
       {
-        "file": "ancuabe.svg",
-        "commons": "Padrao_2.svg",
-        "sources": [
-          "ptwiki"
-        ]
+        "file": "ancuabe.alt1.svg",
+        "commons": "ancuabe.alt1.svg"
       },
       {
-        "file": "ancuabe.alt1.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "ptwiki"
-        ]
+        "file": "ancuabe.svg",
+        "commons": "ancuabe.svg"
       },
       {
         "file": "ancuabe.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "ptwiki"
-        ]
+        "commons": "ancuabe.alt2.svg"
       }
     ]
   },
   {
     "name": "Angoche",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -16.230829,
     "lon": 39.910549,
     "file": "",
@@ -43,116 +38,111 @@
     "tier": "town",
     "localPath": "data/mz/media/coats/angoche.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9ecf710e25a3f832",
     "alternatives": [
       {
         "file": "angoche.svg",
-        "commons": "Angoche_District_in_Mozambique_2018.svg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "angoche.alt1.jpg",
-        "commons": "Angoche_Bandeira.png",
-        "sources": [
-          "ptwiki"
-        ]
+        "commons": "angoche.svg"
       },
       {
         "file": "angoche.alt2.jpg",
-        "commons": "Conselho_Municipal_Angoche.jpg",
-        "sources": [
-          "enwiki",
-          "ptwiki"
-        ]
+        "commons": "angoche.alt2.jpg"
       },
       {
         "file": "angoche.alt3.jpg",
-        "commons": "Porto_de_Angoche,_Moçambique.jpg",
-        "sources": [
-          "ptwiki"
-        ]
+        "commons": "angoche.alt3.jpg"
+      },
+      {
+        "file": "angoche.alt1.jpg",
+        "commons": "angoche.alt1.jpg"
       }
     ]
   },
   {
     "name": "Caia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -17.83333333,
     "lon": 35.33333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/caia.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:692bea93d54d3841",
     "alternatives": [
       {
         "file": "caia.svg",
-        "commons": "Wiktionary-logo.svg",
-        "sources": [
-          "ptwiki"
-        ]
+        "commons": "caia.svg"
       }
     ]
   },
   {
     "name": "Catandica",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -18.056388888,
     "lon": 33.174722222,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/catandica.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
     "alternatives": [
       {
-        "file": "catandica.jpg",
-        "commons": "Catandica_Brasão.png",
-        "sources": [
-          "ptwiki"
-        ]
+        "file": "catandica.svg",
+        "commons": "catandica.svg"
       },
       {
         "file": "catandica.alt1.jpg",
-        "commons": "Conselho_Municipal_Catandica.jpg",
-        "sources": [
-          "enwiki",
-          "ptwiki"
-        ]
+        "commons": "catandica.alt1.jpg"
       },
       {
         "file": "catandica.alt2.jpg",
-        "commons": "Bandeira_Catandica.jpg",
-        "sources": [
-          "ptwiki"
-        ]
+        "commons": "catandica.alt2.jpg"
+      },
+      {
+        "file": "catandica.jpg",
+        "commons": "catandica.jpg"
       }
     ]
   },
   {
     "name": "Chibuto",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.686666666,
     "lon": 33.530555555,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/chibuto.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
     "alternatives": [
       {
+        "file": "chibuto.svg",
+        "commons": "chibuto.svg"
+      },
+      {
         "file": "chibuto.jpg",
-        "commons": "Chibuto_Bandeira.png",
-        "sources": [
-          "ptwiki"
-        ]
+        "commons": "chibuto.jpg"
       }
     ]
   },
   {
     "name": "Chicualacuala",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -22.08333,
     "lon": 31.68333,
     "file": "",
@@ -160,196 +150,224 @@
     "tier": "town",
     "localPath": "data/mz/media/coats/chicualacuala.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:49c412e5f116d074",
     "alternatives": [
       {
-        "file": "chicualacuala.svg",
-        "commons": "Padrao_2.svg",
-        "sources": [
-          "ptwiki"
-        ]
+        "file": "chicualacuala.alt1.svg",
+        "commons": "chicualacuala.alt1.svg"
       },
       {
-        "file": "chicualacuala.alt1.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "ptwiki"
-        ]
+        "file": "chicualacuala.svg",
+        "commons": "chicualacuala.svg"
       },
       {
         "file": "chicualacuala.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "ptwiki"
-        ]
+        "commons": "chicualacuala.alt2.svg"
       }
     ]
   },
   {
     "name": "Chimoio",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -19.116666666,
     "lon": 33.45,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/chimoio.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
     "alternatives": [
       {
-        "file": "chimoio.jpg",
-        "commons": "Chimoio_Bandeira.png",
-        "sources": [
-          "ptwiki"
-        ]
+        "file": "chimoio.svg",
+        "commons": "chimoio.svg"
       },
       {
         "file": "chimoio.alt1.jpg",
-        "commons": "Chimoio_Conselho_Municipal_(9563961223).jpg",
-        "sources": [
-          "ptwiki",
-          "enwiki"
-        ]
+        "commons": "chimoio.alt1.jpg"
+      },
+      {
+        "file": "chimoio.jpg",
+        "commons": "chimoio.jpg"
       }
     ]
   },
   {
     "name": "Chinde",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -18.583333333,
     "lon": 36.466666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/chinde.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
     "alternatives": [
       {
-        "file": "chinde.jpg",
-        "commons": "Chinde_Main_Street.JPG",
-        "sources": [
-          "ptwiki"
-        ]
+        "file": "chinde.svg",
+        "commons": "chinde.svg"
       },
       {
         "file": "chinde.alt1.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "ptwiki"
-        ]
+        "commons": "chinde.alt1.svg"
       },
       {
         "file": "chinde.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "ptwiki"
-        ]
+        "commons": "chinde.alt2.svg"
+      },
+      {
+        "file": "chinde.jpg",
+        "commons": "chinde.jpg"
       }
     ]
   },
   {
     "name": "Cobué",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.143888888,
     "lon": 34.758611111,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/cobue.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "cobue.svg",
+        "commons": "cobue.svg"
+      }
+    ]
   },
   {
     "name": "Cuamba",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.82,
     "lon": 36.548611111,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/cuamba.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
     "alternatives": [
       {
+        "file": "cuamba.svg",
+        "commons": "cuamba.svg"
+      },
+      {
         "file": "cuamba.jpg",
-        "commons": "Conselho_Municipal_de_Cuamba.jpg",
-        "sources": [
-          "ptwiki"
-        ]
+        "commons": "cuamba.jpg"
       }
     ]
   },
   {
     "name": "Gurué",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -15.466944444,
     "lon": 36.977777777,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/gurue.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
     "alternatives": [
       {
+        "file": "gurue.svg",
+        "commons": "gurue.svg"
+      },
+      {
         "file": "gurue.jpg",
-        "commons": "Gurue_Mount_Murresse.jpg",
-        "sources": [
-          "enwiki",
-          "ptwiki"
-        ]
+        "commons": "gurue.jpg"
       }
     ]
   },
   {
-    "name": "Ilha de Moçambique",
-    "region": "Okres Mozambique",
-    "lat": -15.036666666,
-    "lon": 40.732777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/ilha-de-mo-ambique.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
     "name": "Inchope",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -19.21115,
     "lon": 33.933330555,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/inchope.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "inchope.svg",
+        "commons": "inchope.svg"
+      }
+    ]
   },
   {
     "name": "Inhambane",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -23.865,
     "lon": 35.383333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/inhambane.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "inhambane.svg",
+        "commons": "inhambane.svg"
+      }
+    ]
   },
   {
     "name": "Manica",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -18.934444444,
     "lon": 32.875555555,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/manica.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "manica.svg",
+        "commons": "manica.svg"
+      }
+    ]
   },
   {
     "name": "Mapai",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -22.73055556,
     "lon": 32.05833333,
     "file": "",
@@ -357,23 +375,41 @@
     "tier": "town",
     "localPath": "data/mz/media/coats/mapai.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b993eb2ba4a915b0",
+    "alternatives": [
+      {
+        "file": "mapai.svg",
+        "commons": "mapai.svg"
+      }
+    ]
   },
   {
     "name": "Matola",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.966666666,
     "lon": 32.466666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/matola.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "matola.svg",
+        "commons": "matola.svg"
+      }
+    ]
   },
   {
     "name": "Maxixe",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -23.859722222,
     "lon": 35.347222222,
     "file": "",
@@ -381,119 +417,209 @@
     "tier": "town",
     "localPath": "data/mz/media/coats/maxixe.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:041479c6a955990d",
+    "alternatives": [
+      {
+        "file": "maxixe.svg",
+        "commons": "maxixe.svg"
+      }
+    ]
   },
   {
     "name": "Metangula",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.7,
     "lon": 34.81666667,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/metangula.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "metangula.svg",
+        "commons": "metangula.svg"
+      }
+    ]
   },
   {
     "name": "Moatize",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -16.116666666,
     "lon": 33.75,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/moatize.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "moatize.svg",
+        "commons": "moatize.svg"
+      }
+    ]
   },
   {
     "name": "Montepuez",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.11666667,
     "lon": 39,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/montepuez.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "montepuez.svg",
+        "commons": "montepuez.svg"
+      }
+    ]
   },
   {
     "name": "Mueda",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -11.633333333,
     "lon": 39.616666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/mueda.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "mueda.svg",
+        "commons": "mueda.svg"
+      }
+    ]
   },
   {
     "name": "Nacala Porto",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.55,
     "lon": 40.683333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/nacala-porto.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "nacala-porto.svg",
+        "commons": "nacala-porto.svg"
+      }
+    ]
   },
   {
     "name": "Nampula",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -15.116666666,
     "lon": 39.266666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/nampula.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "nampula.svg",
+        "commons": "nampula.svg"
+      }
+    ]
   },
   {
     "name": "Nhamatanda",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -19.2666667,
     "lon": 34.2166667,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/nhamatanda.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "nhamatanda.svg",
+        "commons": "nhamatanda.svg"
+      }
+    ]
   },
   {
     "name": "Palma",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -10.78333333,
     "lon": 40.48333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/palma.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:692bea93d54d3841",
+    "alternatives": [
+      {
+        "file": "palma.svg",
+        "commons": "palma.svg"
+      }
+    ]
   },
   {
     "name": "Pemba",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.966666666,
     "lon": 40.516666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/pemba.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "pemba.svg",
+        "commons": "pemba.svg"
+      }
+    ]
   },
   {
     "name": "Quelimane",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -17.876388888,
     "lon": 36.887222222,
     "file": "",
@@ -501,119 +627,188 @@
     "tier": "town",
     "localPath": "data/mz/media/coats/quelimane.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "quelimane.svg",
+        "commons": "quelimane.svg"
+      }
+    ]
   },
   {
     "name": "Quissico",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.6833,
     "lon": 34.6667,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/quissico.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Songo (Moçambique)",
-    "region": "Okres Mozambique",
-    "lat": -15.61421,
-    "lon": 32.77092,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/songo-mo-ambique.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "quissico.svg",
+        "commons": "quissico.svg"
+      }
+    ]
   },
   {
     "name": "Vilanculos",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -22,
     "lon": 35.316666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/vilanculos.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "vilanculos.svg",
+        "commons": "vilanculos.svg"
+      }
+    ]
   },
   {
     "name": "Balama",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.348611111,
     "lon": 38.569722222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/balama.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
+    "alternatives": [
+      {
+        "file": "balama.svg",
+        "commons": "balama.svg"
+      }
+    ]
   },
   {
     "name": "Gelo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.92388889,
     "lon": 39.97527778,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/gelo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:692bea93d54d3841",
+    "alternatives": [
+      {
+        "file": "gelo.svg",
+        "commons": "gelo.svg"
+      }
+    ]
   },
   {
     "name": "Inhaca",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -26.0047,
     "lon": 32.9144,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/inhaca.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "inhaca.svg",
+        "commons": "inhaca.svg"
+      }
+    ]
   },
   {
     "name": "Mabalane",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -23.633333333,
     "lon": 32.516666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/mabalane.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "mabalane.svg",
+        "commons": "mabalane.svg"
+      }
+    ]
   },
   {
     "name": "Mandimba",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.353,
     "lon": 35.651,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/mandimba.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "mandimba.svg",
+        "commons": "mandimba.svg"
+      }
+    ]
   },
   {
     "name": "Mesa",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.029444444,
     "lon": 39.553611111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/mesa.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "mesa.svg",
+        "commons": "mesa.svg"
+      }
+    ]
   },
   {
     "name": "Muxia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.49194444,
     "lon": 32.22444444,
     "file": "",
@@ -621,11 +816,20 @@
     "tier": "village",
     "localPath": "data/mz/media/coats/muxia.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:77fb1ae8e01ed790",
+    "alternatives": [
+      {
+        "file": "muxia.svg",
+        "commons": "muxia.svg"
+      }
+    ]
   },
   {
     "name": "Nero",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.936666666,
     "lon": 39.853888888,
     "file": "",
@@ -633,83 +837,146 @@
     "tier": "village",
     "localPath": "data/mz/media/coats/nero.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "alternatives": [
+      {
+        "file": "nero.svg",
+        "commons": "nero.svg"
+      }
+    ]
   },
   {
     "name": "Nina",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.239444444,
     "lon": 39.861666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/nina.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "nina.svg",
+        "commons": "nina.svg"
+      }
+    ]
   },
   {
     "name": "Nova Mambone",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -20.987668,
     "lon": 35.020935,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/nova-mambone.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "nova-mambone.svg",
+        "commons": "nova-mambone.svg"
+      }
+    ]
   },
   {
     "name": "Quionga",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -10.59444444,
     "lon": 40.50694444,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/quionga.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "quionga.svg",
+        "commons": "quionga.svg"
+      }
+    ]
   },
   {
     "name": "Tenga",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.7478,
     "lon": 32.3972,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/tenga.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "tenga.svg",
+        "commons": "tenga.svg"
+      }
+    ]
   },
   {
     "name": "Unango",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.1773,
     "lon": 35.55983,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/unango.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:391e69a4674df584",
+    "alternatives": [
+      {
+        "file": "unango.svg",
+        "commons": "unango.svg"
+      }
+    ]
   },
   {
     "name": "Valente",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -23.175,
     "lon": 33.7575,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mz/media/coats/valente.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:692bea93d54d3841",
+    "alternatives": [
+      {
+        "file": "valente.svg",
+        "commons": "valente.svg"
+      }
+    ]
   },
   {
     "name": "Maputo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.968888888,
     "lon": 32.573333333,
     "file": "Brasão Maputo.jpg",
@@ -717,11 +984,41 @@
     "tier": "town",
     "localPath": "data/mz/media/coats/maputo.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:800x533:3119cd05569fcae3",
+    "alternatives": [
+      {
+        "file": "maputo.jpg",
+        "commons": "maputo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kwekwe",
+    "region": "Mozambique",
+    "lat": -13.459,
+    "lon": 38.1467,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mz/media/coats/kwekwe.jpg",
+    "coatQuality": "medium",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:mid",
+    "contentHash": "jpg:319x293:3c8c7cbbbbb3cd22",
+    "alternatives": [
+      {
+        "file": "kwekwe.jpg",
+        "commons": "kwekwe.jpg"
+      }
+    ]
   },
   {
     "name": "Tete",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -16.157916666,
     "lon": 33.589805555,
     "file": "Brasão Tete.jpg",
@@ -729,23 +1026,20 @@
     "tier": "town",
     "localPath": "data/mz/media/coats/tete.jpg",
     "coatQuality": "low",
-    "alternatives": []
-  },
-  {
-    "name": "Kwekwe",
-    "region": "Okres Mozambique",
-    "lat": -13.459,
-    "lon": 38.1467,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mz/media/coats/kwekwe.jpg",
-    "coatQuality": "low",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:mid",
+    "contentHash": "jpg:225x225:6d626a9a438d897f",
+    "alternatives": [
+      {
+        "file": "tete.jpg",
+        "commons": "tete.jpg"
+      }
+    ]
   },
   {
     "name": "Beira",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -19.833333333,
     "lon": 34.85,
     "file": "",
@@ -753,11 +1047,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chócue",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.525277777,
     "lon": 33.008611111,
     "file": "",
@@ -765,11 +1063,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dondo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -19.61666667,
     "lon": 34.75,
     "file": "",
@@ -777,11 +1079,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ilha de Moçambique",
+    "region": "Mozambique",
+    "lat": -15.036666666,
+    "lon": 40.732777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lichinga",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.3,
     "lon": 35.245555555,
     "file": "",
@@ -789,11 +1111,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lumbo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -15.03138889,
     "lon": 40.69138889,
     "file": "",
@@ -801,11 +1127,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Machipanda",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -18.98861111,
     "lon": 32.73416667,
     "file": "",
@@ -813,11 +1143,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Manhiça",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.4,
     "lon": 32.8,
     "file": "",
@@ -825,11 +1159,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Messumba",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.61428,
     "lon": 34.7912,
     "file": "",
@@ -837,11 +1175,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Moamba",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.6011691,
     "lon": 32.2448906,
     "file": "",
@@ -849,11 +1191,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mocuba",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -16.8390998,
     "lon": 36.98552598,
     "file": "",
@@ -861,11 +1207,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nacala-a-Velha",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.45,
     "lon": 40.666666666,
     "file": "",
@@ -873,11 +1223,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Namaacha",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.96666667,
     "lon": 32.03333333,
     "file": "",
@@ -885,11 +1239,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Namapa",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.9095034,
     "lon": 15.3320118,
     "file": "",
@@ -897,11 +1255,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Panda (Moçambique)",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.0572901,
     "lon": 34.4569812,
     "file": "",
@@ -909,11 +1271,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Praia do Bilene",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.166666666,
     "lon": 33.183333333,
     "file": "",
@@ -921,11 +1287,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q10334068",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -20.38882,
     "lon": 33.93802,
     "file": "",
@@ -933,11 +1303,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ressano Garcia (Moçambique)",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.46416667,
     "lon": 31.995,
     "file": "",
@@ -945,11 +1319,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Songo (Moçambique)",
+    "region": "Mozambique",
+    "lat": -15.61421,
+    "lon": 32.77092,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Xai-Xai",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.05,
     "lon": 33.65,
     "file": "",
@@ -957,11 +1351,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zumbo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -15.614833333,
     "lon": 30.444,
     "file": "",
@@ -969,11 +1367,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Adamo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.018333333,
     "lon": 39.666666666,
     "file": "",
@@ -981,11 +1383,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Alenane",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.411666666,
     "lon": 39.758055555,
     "file": "",
@@ -993,11 +1399,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Alimo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.954722222,
     "lon": 39.8075,
     "file": "",
@@ -1005,11 +1415,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Aliti",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.183333333,
     "lon": 40.083333333,
     "file": "",
@@ -1017,11 +1431,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Alumar",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.923055555,
     "lon": 39.754166666,
     "file": "",
@@ -1029,11 +1447,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ametina",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.272777777,
     "lon": 39.816388888,
     "file": "",
@@ -1041,11 +1463,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Aneli",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.026388888,
     "lon": 39.510555555,
     "file": "",
@@ -1053,11 +1479,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Anli",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.851666666,
     "lon": 39.963611111,
     "file": "",
@@ -1065,11 +1495,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Apura",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.028611111,
     "lon": 39.520555555,
     "file": "",
@@ -1077,11 +1511,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Arufo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.131111111,
     "lon": 39.9175,
     "file": "",
@@ -1089,11 +1527,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Assicante",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -19.78694444,
     "lon": 33.35138889,
     "file": "",
@@ -1101,11 +1543,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Atoto",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.884444444,
     "lon": 39.867777777,
     "file": "",
@@ -1113,11 +1559,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bacar",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.92138889,
     "lon": 39.85166667,
     "file": "",
@@ -1125,11 +1575,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bacar Antigo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.818055555,
     "lon": 39.8725,
     "file": "",
@@ -1137,11 +1591,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Banjira",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.946666666,
     "lon": 39.838055555,
     "file": "",
@@ -1149,11 +1607,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Biaque",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.862777777,
     "lon": 39.948888888,
     "file": "",
@@ -1161,11 +1623,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bidjolo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.953611111,
     "lon": 39.996944444,
     "file": "",
@@ -1173,11 +1639,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Boane",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -26.04328842,
     "lon": 32.33044624,
     "file": "",
@@ -1185,11 +1655,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Borolia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.295277777,
     "lon": 40.129722222,
     "file": "",
@@ -1197,11 +1671,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Camope",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.799444444,
     "lon": 39.483055555,
     "file": "",
@@ -1209,11 +1687,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Caniçado",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.5,
     "lon": 33,
     "file": "",
@@ -1221,11 +1703,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cantalia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.325833333,
     "lon": 39.806666666,
     "file": "",
@@ -1233,11 +1719,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cantia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.377222222,
     "lon": 39.839722222,
     "file": "",
@@ -1245,11 +1735,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cassembe",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.42222222,
     "lon": 36.19638889,
     "file": "",
@@ -1257,11 +1751,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cauo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.9475,
     "lon": 39.463055555,
     "file": "",
@@ -1269,11 +1767,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cavano",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.275833333,
     "lon": 40.235277777,
     "file": "",
@@ -1281,11 +1783,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chaimite",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.65583333,
     "lon": 33.31583333,
     "file": "",
@@ -1293,11 +1799,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Charre",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -17.31972222,
     "lon": 35.15472222,
     "file": "",
@@ -1305,11 +1815,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Afonso",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.167222222,
     "lon": 39.73,
     "file": "",
@@ -1317,11 +1831,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Ahonamoro",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.403888888,
     "lon": 39.794444444,
     "file": "",
@@ -1329,11 +1847,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Antonio",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.027777777,
     "lon": 39.784722222,
     "file": "",
@@ -1341,11 +1863,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Aquimo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.201944444,
     "lon": 39.864722222,
     "file": "",
@@ -1353,11 +1879,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Cahura",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.333055555,
     "lon": 39.998333333,
     "file": "",
@@ -1365,11 +1895,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Caire",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.41194444,
     "lon": 39.8075,
     "file": "",
@@ -1377,11 +1911,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Calialia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.189722222,
     "lon": 39.72,
     "file": "",
@@ -1389,11 +1927,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Cantato",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.329444444,
     "lon": 39.870555555,
     "file": "",
@@ -1401,11 +1943,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Chinande",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.01055556,
     "lon": 39.53222222,
     "file": "",
@@ -1413,11 +1959,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Cobre",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.29777778,
     "lon": 40.06583333,
     "file": "",
@@ -1425,11 +1975,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chefe Tico",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.321111111,
     "lon": 40.010555555,
     "file": "",
@@ -1437,11 +1991,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chiaquelane",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.810191666,
     "lon": 33.128380555,
     "file": "",
@@ -1449,11 +2007,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chibuene",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -22.049269444,
     "lon": 35.324097222,
     "file": "",
@@ -1461,11 +2023,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chicumbo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -23.18666667,
     "lon": 33.74388889,
     "file": "",
@@ -1473,11 +2039,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chigubo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -22.81667,
     "lon": 33.51667,
     "file": "",
@@ -1485,11 +2055,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chindio",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -18.06666667,
     "lon": 35.76666667,
     "file": "",
@@ -1497,11 +2071,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chiuta",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -15.546314,
     "lon": 33.283768,
     "file": "",
@@ -1509,11 +2087,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chiúre",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.3747,
     "lon": 39.9674,
     "file": "",
@@ -1521,11 +2103,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chiúre Velho",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.3779,
     "lon": 39.9573,
     "file": "",
@@ -1533,11 +2119,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chupanga",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -18.03944444,
     "lon": 35.61055556,
     "file": "",
@@ -1545,11 +2135,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Combomune",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -23.49833333,
     "lon": 32.46972222,
     "file": "",
@@ -1557,11 +2151,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Congerenge",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.20805556,
     "lon": 35.91791667,
     "file": "",
@@ -1569,11 +2167,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dombe",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -19.975,
     "lon": 33.3961,
     "file": "",
@@ -1581,11 +2183,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Furancungo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.9033,
     "lon": 33.614,
     "file": "",
@@ -1593,11 +2199,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Goba (Moçambique)",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -26.19972222,
     "lon": 32.13833333,
     "file": "",
@@ -1605,11 +2215,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Goba Fronteira",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -26.25389,
     "lon": 32.08861,
     "file": "",
@@ -1617,11 +2231,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Grande Hotel Beira",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -19.847222222,
     "lon": 34.840555555,
     "file": "",
@@ -1629,11 +2247,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ibo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.34166667,
     "lon": 40.59111111,
     "file": "",
@@ -1641,11 +2263,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ilapu",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.26333,
     "lon": 40.55167,
     "file": "",
@@ -1653,11 +2279,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ilova",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -17.87167,
     "lon": 36.79417,
     "file": "",
@@ -1665,11 +2295,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Imade Chali",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.48333,
     "lon": 40.68333,
     "file": "",
@@ -1677,11 +2311,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Imala",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.57778,
     "lon": 39.575,
     "file": "",
@@ -1689,11 +2327,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Imbizi",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -16.39639,
     "lon": 34.18778,
     "file": "",
@@ -1701,11 +2343,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Imete",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.94694,
     "lon": 37.80472,
     "file": "",
@@ -1713,11 +2359,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Impacha",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -11.77944,
     "lon": 38.51917,
     "file": "",
@@ -1725,11 +2375,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Impiri",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.29848,
     "lon": 38.33564,
     "file": "",
@@ -1737,11 +2391,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Inhaminga",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -18.4097,
     "lon": 35.031,
     "file": "",
@@ -1749,11 +2407,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Inhamitanga",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -18.21888889,
     "lon": 35.16,
     "file": "",
@@ -1761,11 +2423,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Inharrime",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.47694444,
     "lon": 35.03027778,
     "file": "",
@@ -1773,11 +2439,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Inhassoro",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -21.53333333,
     "lon": 35.2,
     "file": "",
@@ -1785,11 +2455,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Joio",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.271666666,
     "lon": 40.223055555,
     "file": "",
@@ -1797,11 +2471,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Katapua",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.37192,
     "lon": 39.41543,
     "file": "",
@@ -1809,11 +2487,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Langima",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.926666666,
     "lon": 39.924722222,
     "file": "",
@@ -1821,11 +2503,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Larde",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -16.4798812,
     "lon": 39.7164707,
     "file": "",
@@ -1833,11 +2519,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Limia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.259166666,
     "lon": 39.533888888,
     "file": "",
@@ -1845,11 +2535,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lupilichi",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -11.75722222,
     "lon": 35.22444444,
     "file": "",
@@ -1857,11 +2551,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maaje",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.178888888,
     "lon": 39.357777777,
     "file": "",
@@ -1869,11 +2567,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mabote",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -22.035841,
     "lon": 34.132418,
     "file": "",
@@ -1881,11 +2583,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Macaia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.948888888,
     "lon": 39.891944444,
     "file": "",
@@ -1893,11 +2599,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Macaiamo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.096388888,
     "lon": 39.458333333,
     "file": "",
@@ -1905,11 +2615,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Macarretane",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.39388889,
     "lon": 32.86444444,
     "file": "",
@@ -1917,11 +2631,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Macassar",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.861388888,
     "lon": 39.994444444,
     "file": "",
@@ -1929,11 +2647,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Machava",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.908681,
     "lon": 32.469383,
     "file": "",
@@ -1941,11 +2663,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Machepe",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.033333333,
     "lon": 39.533333333,
     "file": "",
@@ -1953,11 +2679,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Macomia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.2377076,
     "lon": 40.1189802,
     "file": "",
@@ -1965,11 +2695,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Macota",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.020277777,
     "lon": 39.915555555,
     "file": "",
@@ -1977,11 +2711,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Macuse",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -17.70694444,
     "lon": 37.18944444,
     "file": "",
@@ -1989,11 +2727,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Magengo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.003333333,
     "lon": 39.918333333,
     "file": "",
@@ -2001,11 +2743,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Magude",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.02305556,
     "lon": 32.64805556,
     "file": "",
@@ -2013,11 +2759,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maite",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.3742,
     "lon": 39.9383,
     "file": "",
@@ -2025,11 +2775,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Malapua",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.971666666,
     "lon": 39.821666666,
     "file": "",
@@ -2037,11 +2791,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Manjacaze",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.7117,
     "lon": 33.8828,
     "file": "",
@@ -2049,11 +2807,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Manocha",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.689444444,
     "lon": 40.085,
     "file": "",
@@ -2061,11 +2823,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Marracuene",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.73333333,
     "lon": 32.68333333,
     "file": "",
@@ -2073,11 +2839,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Massangena",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -21.53777778,
     "lon": 32.95638889,
     "file": "",
@@ -2085,11 +2855,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Matchedje",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -11.7754587,
     "lon": 35.5394089,
     "file": "",
@@ -2097,11 +2871,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mavala",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.9228,
     "lon": 38.7825,
     "file": "",
@@ -2109,11 +2887,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mazeze",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.3639,
     "lon": 40.182,
     "file": "",
@@ -2121,11 +2903,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Metocheria",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.87,
     "lon": 40.125,
     "file": "",
@@ -2133,11 +2919,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Metoro",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.104444444,
     "lon": 39.875277777,
     "file": "",
@@ -2145,11 +2935,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mocímboa",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -11.316666666,
     "lon": 40.35,
     "file": "",
@@ -2157,11 +2951,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mpingo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.660555555,
     "lon": 40.095833333,
     "file": "",
@@ -2169,11 +2967,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Muanza",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -18.89722222,
     "lon": 34.79277778,
     "file": "",
@@ -2181,11 +2983,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Muecate",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.890480686,
     "lon": 39.63249203,
     "file": "",
@@ -2193,11 +2999,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Muigima",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.685,
     "lon": 40.098333333,
     "file": "",
@@ -2205,11 +3015,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Murrupula",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -15.464474,
     "lon": 38.6796,
     "file": "",
@@ -2217,11 +3031,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mutuáli",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.87056,
     "lon": 37.00444,
     "file": "",
@@ -2229,11 +3047,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Namacurra",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -17.49194444,
     "lon": 37.02888889,
     "file": "",
@@ -2241,11 +3063,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nametil",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -15.6833,
     "lon": 39.3333,
     "file": "",
@@ -2253,11 +3079,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Namialo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -14.92055556,
     "lon": 39.98361111,
     "file": "",
@@ -2265,11 +3095,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nangana",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.866666666,
     "lon": 39.566666666,
     "file": "",
@@ -2277,11 +3111,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nanjua",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.91722222,
     "lon": 39.47861111,
     "file": "",
@@ -2289,11 +3127,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nanlia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.096666666,
     "lon": 40.294166666,
     "file": "",
@@ -2301,11 +3143,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nanoa",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.101666666,
     "lon": 39.980833333,
     "file": "",
@@ -2313,11 +3159,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nanripo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.05,
     "lon": 39.751388888,
     "file": "",
@@ -2325,11 +3175,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nantoa",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.914444444,
     "lon": 39.479444444,
     "file": "",
@@ -2337,11 +3191,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nantucia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.181944444,
     "lon": 39.743333333,
     "file": "",
@@ -2349,11 +3207,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nanzarro",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.063055555,
     "lon": 39.868333333,
     "file": "",
@@ -2361,11 +3223,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Naoia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.948611111,
     "lon": 39.495277777,
     "file": "",
@@ -2373,11 +3239,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Naputa",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.952777777,
     "lon": 39.738611111,
     "file": "",
@@ -2385,11 +3255,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Narenga",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.186111111,
     "lon": 40.385833333,
     "file": "",
@@ -2397,11 +3271,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Narreva",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.021666666,
     "lon": 39.905277777,
     "file": "",
@@ -2409,11 +3287,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ncole",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.893055555,
     "lon": 39.733888888,
     "file": "",
@@ -2421,11 +3303,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ndala",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.85166667,
     "lon": 39.50583333,
     "file": "",
@@ -2433,11 +3319,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Negomano",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -11.42083333,
     "lon": 38.54361111,
     "file": "",
@@ -2445,11 +3335,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ngapa",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -11.26777778,
     "lon": 39.28722222,
     "file": "",
@@ -2457,11 +3351,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ngeue",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.997777777,
     "lon": 39.943333333,
     "file": "",
@@ -2469,11 +3367,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ngura",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.909444444,
     "lon": 39.302777777,
     "file": "",
@@ -2481,11 +3383,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Niare",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.035833333,
     "lon": 39.7775,
     "file": "",
@@ -2493,11 +3399,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nicocoro",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.94,
     "lon": 39.45,
     "file": "",
@@ -2505,11 +3415,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ntete",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.986944444,
     "lon": 39.8375,
     "file": "",
@@ -2517,11 +3431,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ocua",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -13.6451,
     "lon": 39.793,
     "file": "",
@@ -2529,11 +3447,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ponta do Ouro",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -26.849,
     "lon": 32.888,
     "file": "",
@@ -2541,11 +3463,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2640412",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -16.95944444,
     "lon": 32.86777778,
     "file": "",
@@ -2553,11 +3479,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Reva",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.67222222,
     "lon": 40.08305556,
     "file": "",
@@ -2565,11 +3495,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Salamanga",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -26.475277777,
     "lon": 32.648333333,
     "file": "",
@@ -2577,11 +3511,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Salane",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.1,
     "lon": 33.066666666,
     "file": "",
@@ -2589,11 +3527,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "São José de Ribamar",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.63611,
     "lon": 33.17667,
     "file": "",
@@ -2601,11 +3543,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Technobanine Point",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -26.6833,
     "lon": 32.8997,
     "file": "",
@@ -2613,11 +3559,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tofo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -23.8556,
     "lon": 35.5333,
     "file": "",
@@ -2625,11 +3575,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Uapila",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.925,
     "lon": 39.866666666,
     "file": "",
@@ -2637,11 +3591,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Xinavane",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.0523,
     "lon": 32.7892,
     "file": "",
@@ -2649,11 +3607,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zambezia",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -12.903611111,
     "lon": 39.706944444,
     "file": "",
@@ -2661,11 +3623,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zavora",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -24.5167,
     "lon": 35.2,
     "file": "",
@@ -2673,11 +3639,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zobue",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -15.58333333,
     "lon": 34.43333333,
     "file": "",
@@ -2685,11 +3655,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Área Metropolitana de Maputo",
-    "region": "Okres Mozambique",
+    "region": "Mozambique",
     "lat": -25.967,
     "lon": 32.583,
     "file": "",
@@ -2697,6 +3671,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

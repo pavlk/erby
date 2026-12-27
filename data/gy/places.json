@@ -1,19 +1,28 @@
 [
   {
     "name": "Linden",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6,
     "lon": -58.3,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/gy/media/coats/linden.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "linden.svg",
+        "commons": "linden.svg"
+      }
+    ]
   },
   {
     "name": "Mahdia",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.2825,
     "lon": -59.15,
     "file": "",
@@ -21,11 +30,20 @@
     "tier": "town",
     "localPath": "data/gy/media/coats/mahdia.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f875cff9bed749bc",
+    "alternatives": [
+      {
+        "file": "mahdia.svg",
+        "commons": "mahdia.svg"
+      }
+    ]
   },
   {
     "name": "New Amsterdam",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.25,
     "lon": -57.516666666,
     "file": "",
@@ -33,23 +51,41 @@
     "tier": "town",
     "localPath": "data/gy/media/coats/new-amsterdam.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b8c87f07fe5c0d9a",
+    "alternatives": [
+      {
+        "file": "new-amsterdam.svg",
+        "commons": "new-amsterdam.svg"
+      }
+    ]
   },
   {
     "name": "Achiwib",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 2.3,
     "lon": -59.58333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/achiwib.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "achiwib.svg",
+        "commons": "achiwib.svg"
+      }
+    ]
   },
   {
     "name": "Adventure",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.25,
     "lon": -58.48333333,
     "file": "",
@@ -57,131 +93,230 @@
     "tier": "village",
     "localPath": "data/gy/media/coats/adventure.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "alternatives": [
+      {
+        "file": "adventure.svg",
+        "commons": "adventure.svg"
+      }
+    ]
   },
   {
     "name": "Aishalton",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 2.51666667,
     "lon": -59.25,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/aishalton.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "aishalton.svg",
+        "commons": "aishalton.svg"
+      }
+    ]
   },
   {
     "name": "Annai",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 3.95,
     "lon": -59.133333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/annai.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "annai.svg",
+        "commons": "annai.svg"
+      }
+    ]
   },
   {
     "name": "Apoteri",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 4.033333333,
     "lon": -58.583333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/apoteri.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "apoteri.svg",
+        "commons": "apoteri.svg"
+      }
+    ]
   },
   {
     "name": "Arakaka",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.583333333,
     "lon": -60.016666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/arakaka.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "arakaka.svg",
+        "commons": "arakaka.svg"
+      }
+    ]
   },
   {
     "name": "Asakata",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.73333333,
     "lon": -59.06666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/asakata.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "asakata.svg",
+        "commons": "asakata.svg"
+      }
+    ]
   },
   {
     "name": "Baracara",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.85,
     "lon": -57.466666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/baracara.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "baracara.svg",
+        "commons": "baracara.svg"
+      }
+    ]
   },
   {
     "name": "Baramita",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.35,
     "lon": -60.48333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/baramita.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "baramita.svg",
+        "commons": "baramita.svg"
+      }
+    ]
   },
   {
     "name": "Belladrum",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.501666666,
     "lon": -57.701388888,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/belladrum.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "belladrum.svg",
+        "commons": "belladrum.svg"
+      }
+    ]
   },
   {
     "name": "Beterverwagting",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.8,
     "lon": -58.066666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/beterverwagting.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "beterverwagting.svg",
+        "commons": "beterverwagting.svg"
+      }
+    ]
   },
   {
     "name": "Better Hope",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.81,
     "lon": -58.0919,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/better-hope.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "better-hope.svg",
+        "commons": "better-hope.svg"
+      }
+    ]
   },
   {
     "name": "Burma",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.463888888,
     "lon": -57.759722222,
     "file": "",
@@ -189,11 +324,20 @@
     "tier": "village",
     "localPath": "data/gy/media/coats/burma.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:35a7f9ad2ce1d91c",
+    "alternatives": [
+      {
+        "file": "burma.svg",
+        "commons": "burma.svg"
+      }
+    ]
   },
   {
     "name": "Buxton",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.783,
     "lon": -58.033,
     "file": "",
@@ -201,11 +345,20 @@
     "tier": "village",
     "localPath": "data/gy/media/coats/buxton.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ea75b68bbab0e3b8",
+    "alternatives": [
+      {
+        "file": "buxton.svg",
+        "commons": "buxton.svg"
+      }
+    ]
   },
   {
     "name": "Cane Grove",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.616666666,
     "lon": -57.916666666,
     "file": "",
@@ -213,47 +366,83 @@
     "tier": "village",
     "localPath": "data/gy/media/coats/cane-grove.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:dc5c0f8d1652b9ec",
+    "alternatives": [
+      {
+        "file": "cane-grove.svg",
+        "commons": "cane-grove.svg"
+      }
+    ]
   },
   {
     "name": "Charity",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.4,
     "lon": -58.6,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/charity.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "charity.svg",
+        "commons": "charity.svg"
+      }
+    ]
   },
   {
     "name": "Cove and John",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.75486,
     "lon": -57.97388,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/cove-and-john.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "cove-and-john.svg",
+        "commons": "cove-and-john.svg"
+      }
+    ]
   },
   {
     "name": "Crabwood Creek",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.85,
     "lon": -57.15,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/crabwood-creek.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "crabwood-creek.svg",
+        "commons": "crabwood-creek.svg"
+      }
+    ]
   },
   {
     "name": "El Paso",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.3539,
     "lon": -59.0095,
     "file": "",
@@ -261,71 +450,125 @@
     "tier": "village",
     "localPath": "data/gy/media/coats/el-paso.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9fc7c0b8c8f65a0f",
+    "alternatives": [
+      {
+        "file": "el-paso.svg",
+        "commons": "el-paso.svg"
+      }
+    ]
   },
   {
     "name": "Enterprise",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.75,
     "lon": -58,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/enterprise.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "enterprise.svg",
+        "commons": "enterprise.svg"
+      }
+    ]
   },
   {
     "name": "Governor Light",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.45,
     "lon": -57.783333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/governor-light.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "governor-light.svg",
+        "commons": "governor-light.svg"
+      }
+    ]
   },
   {
     "name": "Hackney",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.559444444,
     "lon": -58.691111111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/hackney.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "hackney.svg",
+        "commons": "hackney.svg"
+      }
+    ]
   },
   {
     "name": "Hosororo",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 8.166666666,
     "lon": -59.8,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/hosororo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "hosororo.svg",
+        "commons": "hosororo.svg"
+      }
+    ]
   },
   {
     "name": "Hyde Park",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.5,
     "lon": -58.266666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/hyde-park.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "hyde-park.svg",
+        "commons": "hyde-park.svg"
+      }
+    ]
   },
   {
     "name": "Jonestown",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.704961,
     "lon": -59.90614,
     "file": "",
@@ -333,71 +576,125 @@
     "tier": "village",
     "localPath": "data/gy/media/coats/jonestown.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:79d58d9cc3558cd6",
+    "alternatives": [
+      {
+        "file": "jonestown.svg",
+        "commons": "jonestown.svg"
+      }
+    ]
   },
   {
     "name": "Kabakaburi",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.245833333,
     "lon": -58.73,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/kabakaburi.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "kabakaburi.svg",
+        "commons": "kabakaburi.svg"
+      }
+    ]
   },
   {
     "name": "Kamarang",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.865277777,
     "lon": -60.614166666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/kamarang.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "kamarang.svg",
+        "commons": "kamarang.svg"
+      }
+    ]
   },
   {
     "name": "Kamwatta Hill",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 8.116666666,
     "lon": -59.85,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/kamwatta-hill.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "kamwatta-hill.svg",
+        "commons": "kamwatta-hill.svg"
+      }
+    ]
   },
   {
     "name": "Koriabo",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.616666666,
     "lon": -59.633333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/koriabo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "koriabo.svg",
+        "commons": "koriabo.svg"
+      }
+    ]
   },
   {
     "name": "Kurupung",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.466666666,
     "lon": -59.166666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/kurupung.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "kurupung.svg",
+        "commons": "kurupung.svg"
+      }
+    ]
   },
   {
     "name": "Lusignan",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.792893,
     "lon": -58.044561,
     "file": "",
@@ -405,47 +702,83 @@
     "tier": "village",
     "localPath": "data/gy/media/coats/lusignan.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4cd5c09904b795e9",
+    "alternatives": [
+      {
+        "file": "lusignan.svg",
+        "commons": "lusignan.svg"
+      }
+    ]
   },
   {
     "name": "Mahaicony",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.55,
     "lon": -57.8,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/mahaicony.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "mahaicony.svg",
+        "commons": "mahaicony.svg"
+      }
+    ]
   },
   {
     "name": "Nonpareil",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.73333333,
     "lon": -57.93333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/nonpareil.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "nonpareil.svg",
+        "commons": "nonpareil.svg"
+      }
+    ]
   },
   {
     "name": "Orealla",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.297222222,
     "lon": -57.347222222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/orealla.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "orealla.svg",
+        "commons": "orealla.svg"
+      }
+    ]
   },
   {
     "name": "Paramakatoi",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 4.71666667,
     "lon": -59.7,
     "file": "",
@@ -453,167 +786,293 @@
     "tier": "village",
     "localPath": "data/gy/media/coats/paramakatoi.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "paramakatoi.svg",
+        "commons": "paramakatoi.svg"
+      }
+    ]
   },
   {
     "name": "Plaisance",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.8,
     "lon": -58.1,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/plaisance.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "plaisance.svg",
+        "commons": "plaisance.svg"
+      }
+    ]
   },
   {
     "name": "Port Mourant",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.250469268,
     "lon": -57.34858975,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/port-mourant.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "port-mourant.svg",
+        "commons": "port-mourant.svg"
+      }
+    ]
   },
   {
     "name": "Princeville",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.31621,
     "lon": -59.20254,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/princeville.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "princeville.svg",
+        "commons": "princeville.svg"
+      }
+    ]
   },
   {
     "name": "Providence",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.76666667,
     "lon": -58.16666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/providence.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "providence.svg",
+        "commons": "providence.svg"
+      }
+    ]
   },
   {
     "name": "Rockstone",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.983055555,
     "lon": -58.549722222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/rockstone.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "rockstone.svg",
+        "commons": "rockstone.svg"
+      }
+    ]
   },
   {
     "name": "Santa Rosa",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.65,
     "lon": -58.95,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/santa-rosa.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "santa-rosa.svg",
+        "commons": "santa-rosa.svg"
+      }
+    ]
   },
   {
     "name": "Saxacalli",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.583333333,
     "lon": -58.616666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/saxacalli.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "saxacalli.svg",
+        "commons": "saxacalli.svg"
+      }
+    ]
   },
   {
     "name": "Timehri",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.508,
     "lon": -58.252,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/timehri.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "timehri.svg",
+        "commons": "timehri.svg"
+      }
+    ]
   },
   {
     "name": "Toka",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 3.9115,
     "lon": -59.3844,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/toka.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "toka.svg",
+        "commons": "toka.svg"
+      }
+    ]
   },
   {
     "name": "Triumph",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.80873,
     "lon": -58.05654,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/triumph.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "triumph.svg",
+        "commons": "triumph.svg"
+      }
+    ]
   },
   {
     "name": "Victoria",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.751,
     "lon": -57.9661,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/victoria.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "victoria.svg",
+        "commons": "victoria.svg"
+      }
+    ]
   },
   {
     "name": "Wakapau",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.516666666,
     "lon": -58.8,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/wakapau.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "wakapau.svg",
+        "commons": "wakapau.svg"
+      }
+    ]
   },
   {
     "name": "Wichabai",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 2.866666666,
     "lon": -59.5333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/wichabai.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1a78c721c91f7ce4",
+    "alternatives": [
+      {
+        "file": "wichabai.svg",
+        "commons": "wichabai.svg"
+      }
+    ]
   },
   {
     "name": "Windsor Forest",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.848888888,
     "lon": -58.235277777,
     "file": "",
@@ -621,35 +1080,62 @@
     "tier": "village",
     "localPath": "data/gy/media/coats/windsor-forest.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:aab64c7b32c1c068",
+    "alternatives": [
+      {
+        "file": "windsor-forest.svg",
+        "commons": "windsor-forest.svg"
+      }
+    ]
   },
   {
     "name": "Zeelandia",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.016666666,
     "lon": -58.45,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gy/media/coats/zeelandia.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "zeelandia.svg",
+        "commons": "zeelandia.svg"
+      }
+    ]
   },
   {
     "name": "Georgetown",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.805833333,
     "lon": -58.150833333,
     "file": "Coat of arms of Georgetown.png",
     "flagFile": "Flag of Georgetown.svg",
     "tier": "town",
     "localPath": "data/gy/media/coats/georgetown.jpg",
-    "coatQuality": "verylow",
-    "alternatives": []
+    "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:lo",
+    "contentHash": "jpg:157x144:2929b834092c65c7",
+    "alternatives": [
+      {
+        "file": "georgetown.jpg",
+        "commons": "georgetown.jpg"
+      }
+    ]
   },
   {
     "name": "Anna Regina",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.25,
     "lon": -58.516666666,
     "file": "",
@@ -657,11 +1143,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bartica",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.4,
     "lon": -58.616666666,
     "file": "",
@@ -669,11 +1159,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Corriverton",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.893611111,
     "lon": -57.136666666,
     "file": "",
@@ -681,11 +1175,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ituni",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.533333333,
     "lon": -58.25,
     "file": "",
@@ -693,11 +1191,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lethem",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 3.383333,
     "lon": -59.8,
     "file": "",
@@ -705,11 +1207,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mabaruma",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 8.2,
     "lon": -59.783333333,
     "file": "",
@@ -717,11 +1223,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Parika",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.866666666,
     "lon": -58.416666666,
     "file": "",
@@ -729,11 +1239,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rose Hall",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.266666666,
     "lon": -57.35,
     "file": "",
@@ -741,11 +1255,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rosignol",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.273611111,
     "lon": -57.540277777,
     "file": "",
@@ -753,11 +1271,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vreed en Hoop",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.799972222,
     "lon": -58.183305555,
     "file": "",
@@ -765,11 +1287,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Abary",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.55,
     "lon": -57.75,
     "file": "",
@@ -777,11 +1303,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Agatash",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.37709,
     "lon": -58.6191,
     "file": "",
@@ -789,11 +1319,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Albion",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.25,
     "lon": -57.38,
     "file": "",
@@ -801,11 +1335,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Annandale",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.783,
     "lon": -58.033,
     "file": "",
@@ -813,11 +1351,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Aranaputa",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 3.966666666,
     "lon": -59.166666666,
     "file": "",
@@ -825,11 +1367,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Awarewaunau",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 2.6426,
     "lon": -59.1919,
     "file": "",
@@ -837,11 +1383,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Belfield",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.733333333,
     "lon": -57.966666666,
     "file": "",
@@ -849,11 +1399,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bethany village",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.9964,
     "lon": -58.6325,
     "file": "",
@@ -861,11 +1415,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Campbelltown",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.2895,
     "lon": -59.1557,
     "file": "",
@@ -873,11 +1431,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Capoey",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.1932,
     "lon": -58.534,
     "file": "",
@@ -885,11 +1447,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Catherinas Lust",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.333333333,
     "lon": -57.583333333,
     "file": "",
@@ -897,11 +1463,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Clonbrook",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.733333333,
     "lon": -57.933333333,
     "file": "",
@@ -909,11 +1479,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cornelia-Ida",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.86209,
     "lon": -58.26963,
     "file": "",
@@ -921,11 +1495,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dadanawa Ranch",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 2.833333333,
     "lon": -59.516666666,
     "file": "",
@@ -933,11 +1511,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Enmore",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.706975,
     "lon": -57.930222222,
     "file": "",
@@ -945,11 +1527,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Esau and Jacob",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.4093,
     "lon": -57.7935,
     "file": "",
@@ -957,11 +1543,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fort Wellington",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.4,
     "lon": -57.6,
     "file": "",
@@ -969,11 +1559,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Golden Grove",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.75481,
     "lon": -57.97989,
     "file": "",
@@ -981,11 +1575,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hampton Court",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.31126,
     "lon": -58.48025,
     "file": "",
@@ -993,11 +1591,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Imbaimadai",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.69252,
     "lon": -60.28198,
     "file": "",
@@ -1005,11 +1607,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Issano",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.813611111,
     "lon": -59.423611111,
     "file": "",
@@ -1017,11 +1623,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Jonestown, Demerara",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.68442,
     "lon": -57.91753,
     "file": "",
@@ -1029,11 +1639,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kaikan",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.172777777,
     "lon": -61.148055555,
     "file": "",
@@ -1041,11 +1655,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kanashen",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 1.566663,
     "lon": -58.683253,
     "file": "",
@@ -1053,11 +1671,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kartabo",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.3446,
     "lon": -58.7019,
     "file": "",
@@ -1065,11 +1687,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Katoonarib",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 2.7676,
     "lon": -59.5756,
     "file": "",
@@ -1077,11 +1703,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kumaka",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.65,
     "lon": -58.95,
     "file": "",
@@ -1089,11 +1719,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kuru Kuru",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.5377,
     "lon": -58.2209,
     "file": "",
@@ -1101,11 +1735,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kurupukari",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 4.67194444,
     "lon": -58.67027778,
     "file": "",
@@ -1113,11 +1751,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kwakwani",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.283333333,
     "lon": -58.05,
     "file": "",
@@ -1125,11 +1767,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kwebanna",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.4882419,
     "lon": -59.6564494,
     "file": "",
@@ -1137,11 +1783,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Leonora",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.871938888,
     "lon": -58.289038888,
     "file": "",
@@ -1149,11 +1799,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lima Sands",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.2679,
     "lon": -58.5371,
     "file": "",
@@ -1161,11 +1815,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Long Creek",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.2688,
     "lon": -58.2431,
     "file": "",
@@ -1173,11 +1831,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mahaica Village",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.68405,
     "lon": -57.92181,
     "file": "",
@@ -1185,11 +1847,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maicobi",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.3651,
     "lon": -59.0131,
     "file": "",
@@ -1197,11 +1863,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Matthews Ridge",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.5,
     "lon": -60.16666667,
     "file": "",
@@ -1209,11 +1879,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Meten-Meer-Zorg",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.877222222,
     "lon": -58.324166666,
     "file": "",
@@ -1221,11 +1895,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Moleson Creek",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.5,
     "lon": -57.25,
     "file": "",
@@ -1233,11 +1911,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Monkey Mountain",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 4.4522,
     "lon": -59.6028,
     "file": "",
@@ -1245,11 +1927,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mora Point",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.4349,
     "lon": -57.785,
     "file": "",
@@ -1257,11 +1943,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Moraikobai",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.095495,
     "lon": -57.954708,
     "file": "",
@@ -1269,11 +1959,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nabacalis",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.75187,
     "lon": -57.978158,
     "file": "",
@@ -1281,11 +1975,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Noitgedacht",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6,
     "lon": -58.3,
     "file": "",
@@ -1293,11 +1991,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Orinduik",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 4.7,
     "lon": -60.01666667,
     "file": "",
@@ -1305,11 +2007,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Plantation Peter's Hall",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.771916,
     "lon": -58.18744,
     "file": "",
@@ -1317,11 +2023,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Port Kaituma",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.726075,
     "lon": -59.884038888,
     "file": "",
@@ -1329,11 +2039,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sakuru",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 2.0725,
     "lon": -56.889722222,
     "file": "",
@@ -1341,11 +2055,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sand Creek",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 2.9952,
     "lon": -59.5198,
     "file": "",
@@ -1353,11 +2071,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Seweyo",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.2649,
     "lon": -58.2518,
     "file": "",
@@ -1365,11 +2087,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Silver Hill",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.166666666,
     "lon": -58.266666666,
     "file": "",
@@ -1377,11 +2103,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Skeldon",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.883333333,
     "lon": -57.133333333,
     "file": "",
@@ -1389,11 +2119,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Soesdyke",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.54576,
     "lon": -58.23593,
     "file": "",
@@ -1401,11 +2135,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Spring Garden",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.91666667,
     "lon": -57.16666667,
     "file": "",
@@ -1413,11 +2151,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "St. Cuthbert's Mission",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.36667,
     "lon": -58.0667,
     "file": "",
@@ -1425,11 +2167,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "St. Monica Karawab",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.2001,
     "lon": -58.9144,
     "file": "",
@@ -1437,11 +2183,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Stewartville",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.87157,
     "lon": -58.2966,
     "file": "",
@@ -1449,11 +2199,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Suddie",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 7.116666666,
     "lon": -58.483,
     "file": "",
@@ -1461,11 +2215,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Supenaam",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.9751,
     "lon": -58.5166,
     "file": "",
@@ -1473,11 +2231,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Surama",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 4.13694,
     "lon": -59.0683,
     "file": "",
@@ -1485,11 +2247,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tumatumari",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.2628,
     "lon": -59.1483,
     "file": "",
@@ -1497,11 +2263,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tumatumari Landing",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 5.316946,
     "lon": -59.214552,
     "file": "",
@@ -1509,11 +2279,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Uitvlugt",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.87419,
     "lon": -58.3023,
     "file": "",
@@ -1521,11 +2295,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Unity Village",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.7087,
     "lon": -57.9294,
     "file": "",
@@ -1533,11 +2311,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vriesland",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.6888,
     "lon": -58.1976,
     "file": "",
@@ -1545,11 +2327,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Weldaad",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.4875,
     "lon": -57.683333333,
     "file": "",
@@ -1557,11 +2343,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Whitewater",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 8.1488,
     "lon": -59.8852,
     "file": "",
@@ -1569,11 +2359,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Wowetta",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 3.95,
     "lon": -59.13333333,
     "file": "",
@@ -1581,11 +2375,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zeeburg",
-    "region": "Okres Guyana",
+    "region": "Guyana",
     "lat": 6.85,
     "lon": -58.316666666,
     "file": "",
@@ -1593,6 +2391,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

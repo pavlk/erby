@@ -1,7 +1,7 @@
 [
   {
     "name": "Gobabis",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.45,
     "lon": 18.966666666,
     "file": "Gobabis COA.svg",
@@ -9,11 +9,20 @@
     "tier": "town",
     "localPath": "data/na/media/coats/gobabis.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:abf95195dd1b2957",
+    "alternatives": [
+      {
+        "file": "gobabis.svg",
+        "commons": "gobabis.svg"
+      }
+    ]
   },
   {
     "name": "Grootfontein",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.565833333,
     "lon": 18.103611111,
     "file": "Grootfontein COA.svg",
@@ -21,23 +30,41 @@
     "tier": "town",
     "localPath": "data/na/media/coats/grootfontein.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6b1ed517f5756d7b",
+    "alternatives": [
+      {
+        "file": "grootfontein.svg",
+        "commons": "grootfontein.svg"
+      }
+    ]
   },
   {
     "name": "Katima Mulilo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.5,
     "lon": 24.266666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/na/media/coats/katima-mulilo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96996b653373d307",
+    "alternatives": [
+      {
+        "file": "katima-mulilo.svg",
+        "commons": "katima-mulilo.svg"
+      }
+    ]
   },
   {
     "name": "Keetmanshoop",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -26.583333333,
     "lon": 18.133333333,
     "file": "Keetmanshoop COA.svg",
@@ -45,11 +72,20 @@
     "tier": "town",
     "localPath": "data/na/media/coats/keetmanshoop.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:06fd681808850f66",
+    "alternatives": [
+      {
+        "file": "keetmanshoop.svg",
+        "commons": "keetmanshoop.svg"
+      }
+    ]
   },
   {
     "name": "Khorixas",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -20.366666666,
     "lon": 14.966666666,
     "file": "",
@@ -57,23 +93,41 @@
     "tier": "town",
     "localPath": "data/na/media/coats/khorixas.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "khorixas.svg",
+        "commons": "khorixas.svg"
+      }
+    ]
   },
   {
     "name": "Kolmanskop",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -26.704166666,
     "lon": 15.231666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/na/media/coats/kolmanskop.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96996b653373d307",
+    "alternatives": [
+      {
+        "file": "kolmanskop.svg",
+        "commons": "kolmanskop.svg"
+      }
+    ]
   },
   {
     "name": "Mariental",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -24.633333333,
     "lon": 17.966666666,
     "file": "Mariental, Namibia COA.svg",
@@ -81,11 +135,20 @@
     "tier": "town",
     "localPath": "data/na/media/coats/mariental.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c6560c95815ad831",
+    "alternatives": [
+      {
+        "file": "mariental.svg",
+        "commons": "mariental.svg"
+      }
+    ]
   },
   {
     "name": "Omaruru",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.418333333,
     "lon": 15.953888888,
     "file": "Omaruru COA.svg",
@@ -93,71 +156,125 @@
     "tier": "town",
     "localPath": "data/na/media/coats/omaruru.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:813f4dfe533d8003",
+    "alternatives": [
+      {
+        "file": "omaruru.svg",
+        "commons": "omaruru.svg"
+      }
+    ]
   },
   {
     "name": "Omuthiya",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.35925,
     "lon": 16.579506,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/na/media/coats/omuthiya.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96996b653373d307",
+    "alternatives": [
+      {
+        "file": "omuthiya.svg",
+        "commons": "omuthiya.svg"
+      }
+    ]
   },
   {
     "name": "Onambango",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.94132,
     "lon": 15.95826,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/na/media/coats/onambango.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96996b653373d307",
+    "alternatives": [
+      {
+        "file": "onambango.svg",
+        "commons": "onambango.svg"
+      }
+    ]
   },
   {
     "name": "Ongwediva",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.783333333,
     "lon": 15.766666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/na/media/coats/ongwediva.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96996b653373d307",
+    "alternatives": [
+      {
+        "file": "ongwediva.svg",
+        "commons": "ongwediva.svg"
+      }
+    ]
   },
   {
     "name": "Opuwo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.05,
     "lon": 13.833333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/na/media/coats/opuwo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96996b653373d307",
+    "alternatives": [
+      {
+        "file": "opuwo.svg",
+        "commons": "opuwo.svg"
+      }
+    ]
   },
   {
     "name": "Oranjemund",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -28.55,
     "lon": 16.43333,
     "file": "",
     "flagFile": "Flag of Namibia.svg",
     "tier": "town",
     "localPath": "data/na/media/coats/oranjemund.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96996b653373d307",
+    "alternatives": [
+      {
+        "file": "oranjemund.svg",
+        "commons": "oranjemund.svg"
+      }
+    ]
   },
   {
     "name": "Otjiwarongo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -20.464166666,
     "lon": 16.652777777,
     "file": "Otjiwarongo COA.svg",
@@ -165,11 +282,20 @@
     "tier": "town",
     "localPath": "data/na/media/coats/otjiwarongo.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a0fbce8b5a4e4d61",
+    "alternatives": [
+      {
+        "file": "otjiwarongo.svg",
+        "commons": "otjiwarongo.svg"
+      }
+    ]
   },
   {
     "name": "Swakopmund",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.666666666,
     "lon": 14.533333333,
     "file": "Swakopmund COA.svg",
@@ -177,11 +303,20 @@
     "tier": "town",
     "localPath": "data/na/media/coats/swakopmund.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:de528b2160837be9",
+    "alternatives": [
+      {
+        "file": "swakopmund.svg",
+        "commons": "swakopmund.svg"
+      }
+    ]
   },
   {
     "name": "Tsumeb",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.25,
     "lon": 17.716666666,
     "file": "Tsumeb COA.svg",
@@ -189,23 +324,41 @@
     "tier": "town",
     "localPath": "data/na/media/coats/tsumeb.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ffd39f0e60a53cec",
+    "alternatives": [
+      {
+        "file": "tsumeb.svg",
+        "commons": "tsumeb.svg"
+      }
+    ]
   },
   {
     "name": "Usakos",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22,
     "lon": 15.6,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/na/media/coats/usakos.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96996b653373d307",
+    "alternatives": [
+      {
+        "file": "usakos.svg",
+        "commons": "usakos.svg"
+      }
+    ]
   },
   {
     "name": "Walvis Bay",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.949444444,
     "lon": 14.506944444,
     "file": "Walvis Bay COA.svg",
@@ -213,11 +366,20 @@
     "tier": "town",
     "localPath": "data/na/media/coats/walvis-bay.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f1db63c4a12a9e0e",
+    "alternatives": [
+      {
+        "file": "walvis-bay.svg",
+        "commons": "walvis-bay.svg"
+      }
+    ]
   },
   {
     "name": "Windhoek",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.57,
     "lon": 17.083611111,
     "file": "Windhoek COA.svg",
@@ -225,35 +387,62 @@
     "tier": "town",
     "localPath": "data/na/media/coats/windhoek.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8072be23739f82fa",
+    "alternatives": [
+      {
+        "file": "windhoek.svg",
+        "commons": "windhoek.svg"
+      }
+    ]
   },
   {
     "name": "Aus",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -26.666666666,
     "lon": 16.266666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/na/media/coats/aus.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "aus.svg",
+        "commons": "aus.svg"
+      }
+    ]
   },
   {
     "name": "Avis",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.574706,
     "lon": 17.119789,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/na/media/coats/avis.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "avis.svg",
+        "commons": "avis.svg"
+      }
+    ]
   },
   {
     "name": "Brakwater",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.465,
     "lon": 17.077,
     "file": "",
@@ -261,23 +450,41 @@
     "tier": "village",
     "localPath": "data/na/media/coats/brakwater.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5e296dc164af37fa",
+    "alternatives": [
+      {
+        "file": "brakwater.svg",
+        "commons": "brakwater.svg"
+      }
+    ]
   },
   {
     "name": "Elim",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.71583333,
     "lon": 15.48138889,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/na/media/coats/elim.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "elim.svg",
+        "commons": "elim.svg"
+      }
+    ]
   },
   {
     "name": "Hardap",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -24.53333333,
     "lon": 17.93333333,
     "file": "",
@@ -285,11 +492,20 @@
     "tier": "village",
     "localPath": "data/na/media/coats/hardap.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "hardap.svg",
+        "commons": "hardap.svg"
+      }
+    ]
   },
   {
     "name": "Kombat",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.716666666,
     "lon": 17.716666666,
     "file": "",
@@ -297,59 +513,83 @@
     "tier": "village",
     "localPath": "data/na/media/coats/kombat.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5e296dc164af37fa",
+    "alternatives": [
+      {
+        "file": "kombat.svg",
+        "commons": "kombat.svg"
+      }
+    ]
   },
   {
     "name": "Langstrand",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.835555555,
     "lon": 14.540555555,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/na/media/coats/langstrand.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Lüneburg",
-    "region": "Okres Namibia",
-    "lat": -23.67027778,
-    "lon": 18.10361111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/na/media/coats/l-neburg.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "langstrand.svg",
+        "commons": "langstrand.svg"
+      }
+    ]
   },
   {
     "name": "Olympia",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.605833,
     "lon": 17.098611,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/na/media/coats/olympia.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "olympia.svg",
+        "commons": "olympia.svg"
+      }
+    ]
   },
   {
     "name": "Seeheim",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -26.816388888,
     "lon": 17.798055555,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/na/media/coats/seeheim.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96996b653373d307",
+    "alternatives": [
+      {
+        "file": "seeheim.svg",
+        "commons": "seeheim.svg"
+      }
+    ]
   },
   {
     "name": "Solitaire",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.883333333,
     "lon": 16,
     "file": "",
@@ -357,11 +597,20 @@
     "tier": "village",
     "localPath": "data/na/media/coats/solitaire.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:bb680ce9e60d30e6",
+    "alternatives": [
+      {
+        "file": "solitaire.svg",
+        "commons": "solitaire.svg"
+      }
+    ]
   },
   {
     "name": "Uhlenhorst",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.692997,
     "lon": 17.9659395,
     "file": "",
@@ -369,11 +618,20 @@
     "tier": "village",
     "localPath": "data/na/media/coats/uhlenhorst.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e7d9b7e2d36c352d",
+    "alternatives": [
+      {
+        "file": "uhlenhorst.svg",
+        "commons": "uhlenhorst.svg"
+      }
+    ]
   },
   {
     "name": "Otavi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.638055555,
     "lon": 17.340277777,
     "file": "Wappen Otavi - Namibia.png",
@@ -381,11 +639,20 @@
     "tier": "town",
     "localPath": "data/na/media/coats/otavi.jpg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:631x585:3674cc5a536777fb",
+    "alternatives": [
+      {
+        "file": "otavi.jpg",
+        "commons": "otavi.jpg"
+      }
+    ]
   },
   {
     "name": "Outapi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.502777777,
     "lon": 14.985555555,
     "file": "Wappen Outapi - Namibia.jpg",
@@ -393,11 +660,20 @@
     "tier": "town",
     "localPath": "data/na/media/coats/outapi.jpg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:614x645:6ea03c1bb789d379",
+    "alternatives": [
+      {
+        "file": "outapi.jpg",
+        "commons": "outapi.jpg"
+      }
+    ]
   },
   {
     "name": "Eenhana",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.479722222,
     "lon": 16.333333333,
     "file": "Wappen Eenhana - Namibia.jpg",
@@ -405,11 +681,20 @@
     "tier": "town",
     "localPath": "data/na/media/coats/eenhana.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:557x431:1771bf817acb5b3b",
+    "alternatives": [
+      {
+        "file": "eenhana.jpg",
+        "commons": "eenhana.jpg"
+      }
+    ]
   },
   {
     "name": "Karasburg",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -28.017222222,
     "lon": 18.747777777,
     "file": "Wappen Karasburg.jpg",
@@ -417,11 +702,20 @@
     "tier": "town",
     "localPath": "data/na/media/coats/karasburg.jpg",
     "coatQuality": "medium",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:mid",
+    "contentHash": "jpg:334x289:c6d10f77d7752df9",
+    "alternatives": [
+      {
+        "file": "karasburg.jpg",
+        "commons": "karasburg.jpg"
+      }
+    ]
   },
   {
     "name": "Outjo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -20.106944444,
     "lon": 16.150277777,
     "file": "Wappen Outjo - Namibia.jpg",
@@ -429,59 +723,83 @@
     "tier": "town",
     "localPath": "data/na/media/coats/outjo.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
-  },
-  {
-    "name": "Lüderitz",
-    "region": "Okres Namibia",
-    "lat": -26.647777777,
-    "lon": 15.157777777,
-    "file": "Wappen Lüderitz - Namibia.jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/na/media/coats/l-deritz.jpg",
-    "coatQuality": "low",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:296x436:b301df3b44ef5d06",
+    "alternatives": [
+      {
+        "file": "outjo.jpg",
+        "commons": "outjo.jpg"
+      }
+    ]
   },
   {
     "name": "Oshakati",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.8,
     "lon": 15.683333333,
     "file": "Wappen Oshakati - Namibia.jpg",
     "flagFile": "Flag of Oshakati.gif",
     "tier": "town",
     "localPath": "data/na/media/coats/oshakati.jpg",
-    "coatQuality": "low",
-    "alternatives": []
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
+    "contentHash": "jpg:251x304:230f7daedd5b8253",
+    "alternatives": [
+      {
+        "file": "oshakati.jpg",
+        "commons": "oshakati.jpg"
+      }
+    ]
   },
   {
     "name": "Rundu",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.916666666,
     "lon": 19.766666666,
     "file": "Wappen Rundu - Namibia.jpg",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/na/media/coats/rundu.jpg",
-    "coatQuality": "noisy",
-    "alternatives": []
+    "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:mid",
+    "contentHash": "jpg:275x279:86c8468ec7e2b564",
+    "alternatives": [
+      {
+        "file": "rundu.jpg",
+        "commons": "rundu.jpg"
+      }
+    ]
   },
   {
     "name": "Henties Bay",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.116666666,
     "lon": 14.283333333,
     "file": "Wappen Hentiesbucht - Namibia.jpeg",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/na/media/coats/henties-bay.jpg",
-    "coatQuality": "noisy",
-    "alternatives": []
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpeg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
+    "contentHash": "jpg:179x214:24ef87e64d8a9af5",
+    "alternatives": [
+      {
+        "file": "henties-bay.jpg",
+        "commons": "henties-bay.jpg"
+      }
+    ]
   },
   {
     "name": "Ariamsvlei",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -28.116666666,
     "lon": 19.816666666,
     "file": "",
@@ -489,11 +807,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bagani",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.116666666,
     "lon": 21.616666666,
     "file": "",
@@ -501,11 +823,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Buitepos",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.283438888,
     "lon": 19.989172222,
     "file": "",
@@ -513,11 +839,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Helao Nafidi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.40226667,
     "lon": 15.88639722,
     "file": "",
@@ -525,11 +855,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Lüderitz",
+    "region": "Namibia",
+    "lat": -26.647777777,
+    "lon": 15.157777777,
+    "file": "Wappen Lüderitz - Namibia.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ngoma",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.9125,
     "lon": 24.71027778,
     "file": "",
@@ -537,11 +887,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nkurenkuru",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.61666667,
     "lon": 18.6,
     "file": "",
@@ -549,11 +903,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Noordoewer",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -28.716666666,
     "lon": 17.616666666,
     "file": "",
@@ -561,11 +919,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ondangwa",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.920833333,
     "lon": 15.954166666,
     "file": "",
@@ -573,11 +935,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rehoboth",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.316666666,
     "lon": 17.083333333,
     "file": "",
@@ -585,11 +951,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ruacana",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.433333333,
     "lon": 14.35,
     "file": "",
@@ -597,11 +967,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Abenab",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.294,
     "lon": 18.094,
     "file": "",
@@ -609,11 +983,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Academia",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.610412,
     "lon": 17.069428,
     "file": "",
@@ -621,11 +999,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ai-Ais",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -27.921,
     "lon": 17.491,
     "file": "",
@@ -633,11 +1015,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Aminuis",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.656119444,
     "lon": 19.3661,
     "file": "",
@@ -645,11 +1031,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Andara",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.06222222,
     "lon": 21.44305556,
     "file": "",
@@ -657,11 +1047,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Arandis",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.418055555,
     "lon": 14.974166666,
     "file": "",
@@ -669,11 +1063,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Aranos",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -24.13333333,
     "lon": 19.11666667,
     "file": "",
@@ -681,11 +1079,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Aris",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.753888888,
     "lon": 17.136111111,
     "file": "",
@@ -693,11 +1095,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Asab",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -25.466666666,
     "lon": 17.95,
     "file": "",
@@ -705,11 +1111,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Auasblick",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.591269,
     "lon": 17.101142,
     "file": "",
@@ -717,11 +1127,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Aussenkehr",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -28.35,
     "lon": 17.4,
     "file": "",
@@ -729,11 +1143,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Baumgartsbrunn",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.6,
     "lon": 16.76666667,
     "file": "",
@@ -741,11 +1159,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bukalo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.716666666,
     "lon": 24.516666666,
     "file": "",
@@ -753,11 +1175,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bunya",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.865,
     "lon": 19.36,
     "file": "",
@@ -765,11 +1191,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Chinchimane",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.96666667,
     "lon": 24.11666667,
     "file": "",
@@ -777,11 +1207,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Coblenz, Namibia",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -20.11555556,
     "lon": 18.18527778,
     "file": "",
@@ -789,11 +1223,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Democratic Resettlement Community",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.6456,
     "lon": 14.5656,
     "file": "",
@@ -801,11 +1239,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Derm",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.64361111,
     "lon": 18.11444444,
     "file": "",
@@ -813,11 +1255,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Divundu",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.0971147,
     "lon": 21.5483207,
     "file": "",
@@ -825,11 +1271,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Diyogha",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.08333333,
     "lon": 21.46666667,
     "file": "",
@@ -837,11 +1287,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dolfynstrand",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.835555555,
     "lon": 14.540555555,
     "file": "",
@@ -849,11 +1303,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Donkerbos",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.6,
     "lon": 20.46666667,
     "file": "",
@@ -861,11 +1319,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dordabis",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.945,
     "lon": 17.66,
     "file": "",
@@ -873,11 +1335,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Edundja",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.41666667,
     "lon": 16,
     "file": "",
@@ -885,11 +1351,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Eheke",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.833,
     "lon": 14.867,
     "file": "",
@@ -897,11 +1367,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Epembe",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.782714,
     "lon": 16.452345,
     "file": "",
@@ -909,11 +1383,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Epinga",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.41666667,
     "lon": 16.41666667,
     "file": "",
@@ -921,11 +1399,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Epukiro",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.7,
     "lon": 19.11666667,
     "file": "",
@@ -933,11 +1415,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Epuku",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.55,
     "lon": 15.75,
     "file": "",
@@ -945,11 +1431,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Etanga",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.8085149,
     "lon": 12.9946541,
     "file": "",
@@ -957,11 +1447,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Etomba",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.43333333,
     "lon": 16.06666667,
     "file": "",
@@ -969,11 +1463,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fransfontein",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -20.216666666,
     "lon": 15.016666666,
     "file": "",
@@ -981,11 +1479,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Goageb",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -26.7504,
     "lon": 17.2248,
     "file": "",
@@ -993,11 +1495,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Groot Aub",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.943258,
     "lon": 17.203066,
     "file": "",
@@ -1005,11 +1511,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Grünau",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -27.73327778,
     "lon": 18.37756389,
     "file": "",
@@ -1017,11 +1527,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Grünental",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.398333333,
     "lon": 18.413611111,
     "file": "",
@@ -1029,11 +1543,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hakahana",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.506944444,
     "lon": 17.02,
     "file": "",
@@ -1041,11 +1559,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Havana-Windhoek",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.5118832,
     "lon": 17.0325749,
     "file": "",
@@ -1053,11 +1575,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Helmeringhausen",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -25.8903,
     "lon": 16.8228,
     "file": "",
@@ -1065,11 +1591,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hoachanas",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.92143,
     "lon": 18.05386,
     "file": "",
@@ -1077,11 +1607,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hobas",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -27.620555555,
     "lon": 17.715555555,
     "file": "",
@@ -1089,11 +1623,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hochfeld",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.490282,
     "lon": 17.85195,
     "file": "",
@@ -1101,11 +1639,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hochland Park",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.574,
     "lon": 17.067,
     "file": "",
@@ -1113,11 +1655,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ibbu",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.94983,
     "lon": 24.516478,
     "file": "",
@@ -1125,11 +1671,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Iihongo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.05,
     "lon": 16.16666667,
     "file": "",
@@ -1137,11 +1687,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kabbe",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.69944444,
     "lon": 24.63361111,
     "file": "",
@@ -1149,11 +1703,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kaisosi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.90367,
     "lon": 19.81371,
     "file": "",
@@ -1161,11 +1719,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kalambesa",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.5541194,
     "lon": 24.510131206,
     "file": "",
@@ -1173,11 +1735,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kalkfeld",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -20.883333333,
     "lon": 16.183333333,
     "file": "",
@@ -1185,11 +1751,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Karibib",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.938055555,
     "lon": 15.854444444,
     "file": "Wappen Karibib - Namibia.jpeg",
@@ -1197,11 +1767,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpeg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Katutura",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.522777777,
     "lon": 17.059722222,
     "file": "",
@@ -1209,11 +1783,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Katwitwi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.4,
     "lon": 18.41666667,
     "file": "",
@@ -1221,11 +1799,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Khomasdal",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.564165,
     "lon": 17.05533,
     "file": "",
@@ -1233,11 +1815,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "King Kauluma Village",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.5,
     "lon": 17,
     "file": "",
@@ -1245,11 +1831,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Klein Aub",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.783333333,
     "lon": 16.633333333,
     "file": "",
@@ -1257,11 +1847,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Klein Windhoek",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.572408,
     "lon": 17.105026,
     "file": "",
@@ -1269,11 +1863,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kleine Kuppe",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.621111,
     "lon": 17.100833,
     "file": "",
@@ -1281,11 +1879,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kongola",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.821944444,
     "lon": 23.397916666,
     "file": "",
@@ -1293,11 +1895,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kosis",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -26.7,
     "lon": 17.3,
     "file": "",
@@ -1305,11 +1911,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kuisebmond",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.933333333,
     "lon": 14.533333333,
     "file": "",
@@ -1317,11 +1927,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kuisebmund",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.932193,
     "lon": 14.532249,
     "file": "",
@@ -1329,11 +1943,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kutenhoas",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -25.667,
     "lon": 17.407,
     "file": "",
@@ -1341,11 +1959,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lisikili",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.55,
     "lon": 24.43333333,
     "file": "",
@@ -1353,11 +1975,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luhopi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.50364724,
     "lon": 24.477779116,
     "file": "",
@@ -1365,11 +1991,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luxury Hill",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.576944,
     "lon": 17.094444,
     "file": "",
@@ -1377,11 +2007,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Lüneburg",
+    "region": "Namibia",
+    "lat": -23.67027778,
+    "lon": 18.10361111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mashare",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.90226,
     "lon": 20.13361,
     "file": "",
@@ -1389,11 +2039,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mile 30",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.198,
     "lon": 19.481,
     "file": "",
@@ -1401,11 +2055,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mondesa",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.656076,
     "lon": 14.553516,
     "file": "",
@@ -1413,11 +2071,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mpungu",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.667,
     "lon": 18.233,
     "file": "",
@@ -1425,11 +2087,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mubiza",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.508,
     "lon": 24.327,
     "file": "",
@@ -1437,11 +2103,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mupini",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.86454722,
     "lon": 19.62432222,
     "file": "",
@@ -1449,11 +2119,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mutau",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.2,
     "lon": 23.88333333,
     "file": "",
@@ -1461,11 +2135,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nakabolelwa",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.823747,
     "lon": 24.838157,
     "file": "",
@@ -1473,11 +2151,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Narubis",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -26.919,
     "lon": 18.59,
     "file": "",
@@ -1485,11 +2167,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Neudamm",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.50472222,
     "lon": 17.36916667,
     "file": "",
@@ -1497,11 +2183,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nyangana",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18,
     "lon": 20.68333333,
     "file": "",
@@ -1509,11 +2199,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ogongo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.66666667,
     "lon": 15.28333333,
     "file": "",
@@ -1521,11 +2215,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ohamaremba",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.4787,
     "lon": 13.4019,
     "file": "",
@@ -1533,11 +2231,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oihole",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.467835272,
     "lon": 15.28445788,
     "file": "",
@@ -1545,11 +2247,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oikango",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.8,
     "lon": 15.833333333,
     "file": "",
@@ -1557,11 +2263,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okahandja",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.983333333,
     "lon": 16.916666666,
     "file": "",
@@ -1569,11 +2279,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okahao",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.88333333,
     "lon": 15.1,
     "file": "",
@@ -1581,11 +2295,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okahenge",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.802222,
     "lon": 16.054709,
     "file": "",
@@ -1593,11 +2311,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okahosu",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.733349128,
     "lon": 13.883319369,
     "file": "",
@@ -1605,11 +2327,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okalongo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.433,
     "lon": 15.333,
     "file": "",
@@ -1617,11 +2343,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okamatapati",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -20.4,
     "lon": 18.21666667,
     "file": "",
@@ -1629,11 +2359,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okambonde",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.08333333,
     "lon": 13.96666667,
     "file": "",
@@ -1641,11 +2375,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okanghudi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.432,
     "lon": 16.144,
     "file": "",
@@ -1653,11 +2391,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okanguati",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.4344,
     "lon": 13.274627,
     "file": "",
@@ -1665,11 +2407,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okaukuejo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.178417265,
     "lon": 15.920166721,
     "file": "",
@@ -1677,11 +2423,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okauva",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.53333333,
     "lon": 17.01666667,
     "file": "",
@@ -1689,11 +2439,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okazapamba",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.224485,
     "lon": 18.984444,
     "file": "",
@@ -1701,11 +2455,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okombahe",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.36,
     "lon": 15.375,
     "file": "",
@@ -1713,11 +2471,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Okongo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.56666667,
     "lon": 17.21666667,
     "file": "",
@@ -1725,11 +2487,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Old Location",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.579873,
     "lon": 17.062798,
     "file": "",
@@ -1737,11 +2503,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Olukonda",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.98333333,
     "lon": 16.01666667,
     "file": "",
@@ -1749,11 +2519,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Olupandu",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.56666667,
     "lon": 15.58333333,
     "file": "",
@@ -1761,11 +2535,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Olympia (Windhoek)",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.605833,
     "lon": 17.098611,
     "file": "",
@@ -1773,11 +2551,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Omabzu",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.800005739,
     "lon": 13.783318468,
     "file": "",
@@ -1785,11 +2567,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Omagongati",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.91666667,
     "lon": 15.8,
     "file": "",
@@ -1797,11 +2583,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Omandongo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.9833,
     "lon": 16.2,
     "file": "",
@@ -1809,11 +2599,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Omashekediva",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.783333333,
     "lon": 15.833333333,
     "file": "",
@@ -1821,11 +2615,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Omatjette",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.05,
     "lon": 15.5,
     "file": "",
@@ -1833,11 +2631,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Omawewozonyanda",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.6,
     "lon": 19.4167,
     "file": "",
@@ -1845,11 +2647,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Omeyantalala",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.958888888,
     "lon": 16.703333333,
     "file": "",
@@ -1857,11 +2663,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Omitara",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.266666666,
     "lon": 18.016666666,
     "file": "",
@@ -1869,11 +2679,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ompakoya",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.566666666,
     "lon": 14.9,
     "file": "",
@@ -1881,11 +2695,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ompundja",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.9,
     "lon": 15.7,
     "file": "",
@@ -1893,11 +2711,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Omungwelume",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.506979,
     "lon": 15.634423,
     "file": "",
@@ -1905,11 +2727,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Onamukulo village",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.684166666,
     "lon": 16.06,
     "file": "",
@@ -1917,11 +2743,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Onamungundo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.95,
     "lon": 16.01666667,
     "file": "",
@@ -1929,11 +2759,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Onandova",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.616666666,
     "lon": 15.95,
     "file": "",
@@ -1941,11 +2775,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Onayena",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.949722222,
     "lon": 16.191666666,
     "file": "",
@@ -1953,11 +2791,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ondeikela",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.46666667,
     "lon": 16.85,
     "file": "",
@@ -1965,11 +2807,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Onderombapa",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.18333333,
     "lon": 19.55,
     "file": "",
@@ -1977,11 +2823,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ondjumba",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.055555555,
     "lon": 16.063888888,
     "file": "",
@@ -1989,11 +2839,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ondobe Yomunghudi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.433364,
     "lon": 15.584271,
     "file": "",
@@ -2001,11 +2855,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Onethindi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.9368,
     "lon": 16.0306,
     "file": "",
@@ -2013,11 +2871,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ongandjera",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.88333,
     "lon": 15.06667,
     "file": "",
@@ -2025,11 +2887,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ongha",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.633333333,
     "lon": 15.916666666,
     "file": "",
@@ -2037,11 +2903,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oniipa",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.911944444,
     "lon": 16.041111111,
     "file": "",
@@ -2049,11 +2919,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ontananga",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.013333333,
     "lon": 16.060555555,
     "file": "",
@@ -2061,11 +2935,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oshakati, Ondobe",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.783262,
     "lon": 15.699534,
     "file": "",
@@ -2073,11 +2951,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oshandi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.45,
     "lon": 16.2,
     "file": "",
@@ -2085,11 +2967,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oshigambo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.78333333,
     "lon": 16.06666667,
     "file": "",
@@ -2097,11 +2983,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oshikango",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.4,
     "lon": 15.883333333,
     "file": "",
@@ -2109,11 +2999,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oshikuku",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.658333333,
     "lon": 15.473333333,
     "file": "",
@@ -2121,11 +3015,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oshivelo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.61666667,
     "lon": 17.16666667,
     "file": "",
@@ -2133,11 +3031,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Osire",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.079243,
     "lon": 17.36889,
     "file": "",
@@ -2145,11 +3047,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Otindi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.533333333,
     "lon": 15.566666666,
     "file": "",
@@ -2157,11 +3063,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Otjikondo",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.85,
     "lon": 15.46666667,
     "file": "",
@@ -2169,11 +3079,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Otjimbingwe",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.3575,
     "lon": 16.128611111,
     "file": "",
@@ -2181,11 +3095,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Otjinene",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.141666666,
     "lon": 18.784722222,
     "file": "",
@@ -2193,11 +3111,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Otjombinde",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.83333,
     "lon": 20.75,
     "file": "",
@@ -2205,11 +3127,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Otjomuise",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.553055555,
     "lon": 17.021111111,
     "file": "",
@@ -2217,11 +3143,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Otuani",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.566666666,
     "lon": 13.683333333,
     "file": "",
@@ -2229,11 +3159,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Punga",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.78333333,
     "lon": 25.1,
     "file": "",
@@ -2241,11 +3175,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q106634519",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.447807,
     "lon": 15.670109,
     "file": "",
@@ -2253,11 +3191,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q106640339",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.583333,
     "lon": 14.683333,
     "file": "",
@@ -2265,11 +3207,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q112154734",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -27.5654,
     "lon": 18.07695,
     "file": "",
@@ -2277,11 +3223,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q112675137",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.8538,
     "lon": 17.1096,
     "file": "",
@@ -2289,11 +3239,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q117356039",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -28.8,
     "lon": 18.664722,
     "file": "",
@@ -2301,11 +3255,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q117357238",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.633333,
     "lon": 16.283333,
     "file": "",
@@ -2313,11 +3271,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q123191895",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -25.121646,
     "lon": 17.765969,
     "file": "",
@@ -2325,11 +3287,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q1240201",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.546806,
     "lon": 17.089405,
     "file": "",
@@ -2337,11 +3303,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q1243695",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.5668,
     "lon": 17.068,
     "file": "",
@@ -2349,11 +3319,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12720497",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.25,
     "lon": 18.133333333,
     "file": "",
@@ -2361,11 +3335,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12722818",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.333333333,
     "lon": 17.616666666,
     "file": "",
@@ -2373,11 +3351,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12742164",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.170611111,
     "lon": 16.99875,
     "file": "",
@@ -2385,11 +3367,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12743914",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -27.589944444,
     "lon": 16.709583333,
     "file": "",
@@ -2397,11 +3383,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q1299597",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.536976,
     "lon": 17.092323,
     "file": "",
@@ -2409,11 +3399,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278438",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.993418213,
     "lon": 13.839929532,
     "file": "",
@@ -2421,11 +3415,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278439",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.000040242,
     "lon": 13.80004283,
     "file": "",
@@ -2433,11 +3431,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278440",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.083454763,
     "lon": 13.733289999,
     "file": "",
@@ -2445,11 +3447,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278441",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.083413967,
     "lon": 13.583247084,
     "file": "",
@@ -2457,11 +3463,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278442",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.166747977,
     "lon": 13.799956999,
     "file": "",
@@ -2469,11 +3479,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278443",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.166788754,
     "lon": 13.86670983,
     "file": "",
@@ -2481,11 +3495,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278444",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.183332425,
     "lon": 13.966666915,
     "file": "",
@@ -2493,11 +3511,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278445",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.275862628,
     "lon": 13.876901536,
     "file": "",
@@ -2505,11 +3527,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278446",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.366747881,
     "lon": 13.899914084,
     "file": "",
@@ -2517,11 +3543,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278447",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.416747857,
     "lon": 13.716624,
     "file": "",
@@ -2529,11 +3559,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278448",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.30068959,
     "lon": 13.652669121,
     "file": "",
@@ -2541,11 +3575,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278449",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.300040168,
     "lon": 13.78329,
     "file": "",
@@ -2553,11 +3591,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278450",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.285001812,
     "lon": 13.575239048,
     "file": "",
@@ -2565,11 +3607,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278451",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.350080889,
     "lon": 13.499957,
     "file": "",
@@ -2577,11 +3623,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278452",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.416707139,
     "lon": 13.466581084,
     "file": "",
@@ -2589,11 +3639,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278453",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.466747782,
     "lon": 13.33329,
     "file": "",
@@ -2601,11 +3655,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278454",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.500040118,
     "lon": 13.783332915,
     "file": "",
@@ -2613,11 +3671,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278455",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.587609149,
     "lon": 13.715550759,
     "file": "",
@@ -2625,11 +3687,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278456",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.583373047,
     "lon": 13.666666915,
     "file": "",
@@ -2637,11 +3703,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278457",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.733291626,
     "lon": 13.699957,
     "file": "",
@@ -2649,11 +3719,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278458",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.750040005,
     "lon": 13.583247084,
     "file": "",
@@ -2661,11 +3735,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278459",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.749999368,
     "lon": 13.529914084,
     "file": "",
@@ -2673,11 +3751,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q135278460",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.766788319,
     "lon": 13.383247084,
     "file": "",
@@ -2685,11 +3767,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q142226943",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.113421,
     "lon": 14.327889,
     "file": "",
@@ -2697,11 +3783,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q1516587",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.506253,
     "lon": 17.068248,
     "file": "",
@@ -2709,11 +3799,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q1538144",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.523181,
     "lon": 17.022543,
     "file": "",
@@ -2721,11 +3815,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q1581301",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.568056,
     "lon": 17.111111,
     "file": "",
@@ -2733,11 +3831,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q18690731",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.97805556,
     "lon": 16.13944444,
     "file": "",
@@ -2745,11 +3847,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q1917792",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.626608,
     "lon": 14.524194,
     "file": "",
@@ -2757,11 +3863,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2006790",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.530278,
     "lon": 17.075,
     "file": "",
@@ -2769,11 +3879,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2363891",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.575278,
     "lon": 17.085556,
     "file": "",
@@ -2781,11 +3895,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2371923",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.678926,
     "lon": 14.531629,
     "file": "",
@@ -2793,11 +3911,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2371932",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.637778,
     "lon": 14.533056,
     "file": "",
@@ -2805,11 +3927,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2381056",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.587307,
     "lon": 17.081766,
     "file": "",
@@ -2817,11 +3943,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2391278",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.65275,
     "lon": 14.54047,
     "file": "",
@@ -2829,11 +3959,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2583556",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.543889,
     "lon": 17.077778,
     "file": "",
@@ -2841,11 +3975,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q53858131",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.7732,
     "lon": 17.1785,
     "file": "",
@@ -2853,11 +3991,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q65241699",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.02166,
     "lon": 20.42082,
     "file": "",
@@ -2865,11 +4007,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q66091575",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.506105,
     "lon": 19.894301,
     "file": "",
@@ -2877,11 +4023,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q66091578",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.766462,
     "lon": 15.583419,
     "file": "",
@@ -2889,11 +4039,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q66091581",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.414784,
     "lon": 18.516703,
     "file": "",
@@ -2901,11 +4055,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q66091583",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.843452,
     "lon": 20.750613,
     "file": "",
@@ -2913,11 +4071,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q66091584",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.641199,
     "lon": 18.595839,
     "file": "",
@@ -2925,11 +4087,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q66091587",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -20.987456,
     "lon": 18.228164,
     "file": "",
@@ -2937,11 +4103,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q66091588",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.96666,
     "lon": 17.217626,
     "file": "",
@@ -2949,11 +4119,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q66364022",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -25.009562,
     "lon": 18.153363,
     "file": "",
@@ -2961,11 +4135,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q98800750",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.517,
     "lon": 15.85,
     "file": "",
@@ -2973,11 +4151,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ramansdrift",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -28.833330555,
     "lon": 18.333330555,
     "file": "",
@@ -2985,11 +4167,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rietoog",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -23.96666667,
     "lon": 16.55,
     "file": "",
@@ -2997,11 +4183,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rosh Pinah",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -27.965,
     "lon": 16.76,
     "file": "",
@@ -3009,11 +4199,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rupara",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.667,
     "lon": 18.233,
     "file": "",
@@ -3021,11 +4215,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Schlip",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -24.03333333,
     "lon": 17.16666667,
     "file": "",
@@ -3033,11 +4231,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Seeis",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.45,
     "lon": 17.583333,
     "file": "",
@@ -3045,11 +4247,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sesriem",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -24.51861111,
     "lon": 15.8,
     "file": "",
@@ -3057,11 +4263,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Shambyu",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.90722222,
     "lon": 20.03138889,
     "file": "",
@@ -3069,11 +4279,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Shinyungwe",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.016666666,
     "lon": 20.866666666,
     "file": "",
@@ -3081,11 +4295,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sibinda",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.783333333,
     "lon": 23.816666666,
     "file": "",
@@ -3093,11 +4311,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Snyfontein",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -26.45,
     "lon": 17.81666667,
     "file": "",
@@ -3105,11 +4327,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sonneblom",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.6,
     "lon": 20.46666667,
     "file": "",
@@ -3117,11 +4343,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Stampriet",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -24.333333333,
     "lon": 18.4,
     "file": "",
@@ -3129,11 +4359,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Swartbooisdrift",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.31666667,
     "lon": 13.86666667,
     "file": "",
@@ -3141,11 +4375,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tondoro",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.76805556,
     "lon": 18.78972222,
     "file": "",
@@ -3153,11 +4391,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Trekkopje",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.293,
     "lon": 15.103,
     "file": "",
@@ -3165,11 +4407,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tsandi",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.75,
     "lon": 14.883333333,
     "file": "",
@@ -3177,11 +4423,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tses",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -26,
     "lon": 17.766666666,
     "file": "",
@@ -3189,11 +4439,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tsintsabis",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.772029,
     "lon": 17.964127,
     "file": "",
@@ -3201,11 +4455,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tsjaka",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.76194444,
     "lon": 19.2025,
     "file": "",
@@ -3213,11 +4471,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tsumkwe",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.59305556,
     "lon": 20.50222222,
     "file": "",
@@ -3225,11 +4487,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Uis",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -21.218611111,
     "lon": 14.8675,
     "file": "",
@@ -3237,11 +4503,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Uuvudhiya",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -18.1333,
     "lon": 15.1,
     "file": "",
@@ -3249,11 +4519,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vineta",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.653581,
     "lon": 14.5321,
     "file": "",
@@ -3261,11 +4535,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Vyf Rand",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.0088,
     "lon": 16.1101,
     "file": "",
@@ -3273,11 +4551,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Warmbad",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -28.449722222,
     "lon": 18.733055555,
     "file": "",
@@ -3285,11 +4567,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Warmquelle",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -19.180892,
     "lon": 13.814836,
     "file": "",
@@ -3297,11 +4583,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Windhoek Central Business District",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.558904,
     "lon": 17.082481,
     "file": "",
@@ -3309,11 +4599,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Windhoek West",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.559722222,
     "lon": 17.077777777,
     "file": "",
@@ -3321,11 +4615,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Witvlei",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.409722222,
     "lon": 18.491666666,
     "file": "",
@@ -3333,11 +4631,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Wlotzkasbaken",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -22.41666667,
     "lon": 14.45,
     "file": "",
@@ -3345,11 +4647,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zilitene",
-    "region": "Okres Namibia",
+    "region": "Namibia",
     "lat": -17.833333333,
     "lon": 24.366666666,
     "file": "",
@@ -3357,6 +4663,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

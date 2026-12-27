@@ -1,7 +1,7 @@
 [
   {
     "name": "Ouarzazat",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.91894,
     "lon": -6.89341,
     "file": "",
@@ -9,47 +9,40 @@
     "tier": "village",
     "localPath": "data/ma/media/coats/ouarzazat.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
-        "file": "ouarzazat.jpg",
-        "commons": "Kasbah_Taourirt_in_Ouarzazate_2011.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "ouarzazat.alt1.jpg",
-        "commons": "Ouarzazate_30DSC_0412_(42000993771).jpg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "ouarzazat.alt2.jpg",
-        "commons": "OuarzazateKasbah.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "ouarzazat.alt3.jpg",
-        "commons": "Ouarzazate_2.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "ouarzazat.svg",
+        "commons": "ouarzazat.svg"
       },
       {
         "file": "ouarzazat.alt4.jpg",
-        "commons": "Ouarzazate_Medina.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "ouarzazat.alt4.jpg"
+      },
+      {
+        "file": "ouarzazat.alt1.jpg",
+        "commons": "ouarzazat.alt1.jpg"
+      },
+      {
+        "file": "ouarzazat.jpg",
+        "commons": "ouarzazat.jpg"
+      },
+      {
+        "file": "ouarzazat.alt2.jpg",
+        "commons": "ouarzazat.alt2.jpg"
+      },
+      {
+        "file": "ouarzazat.alt3.jpg",
+        "commons": "ouarzazat.alt3.jpg"
       }
     ]
   },
   {
     "name": "Tangier",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.76727,
     "lon": -5.79975,
     "file": "",
@@ -57,43 +50,57 @@
     "tier": "village",
     "localPath": "data/ma/media/coats/tangier.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ce9afef1e9f1d43c",
     "alternatives": [
       {
-        "file": "tangier.jpg",
-        "commons": "Coat_of_arms_of_Tangier.png",
-        "sources": [
-          "enwiki",
-          "arwiki"
-        ]
+        "file": "tangier.svg",
+        "commons": "tangier.svg"
       },
       {
         "file": "tangier.alt1.jpg",
-        "commons": "Ernst_ladies_tangiers.jpg",
-        "sources": [
-          "enwiki",
-          "arwiki"
-        ]
-      },
-      {
-        "file": "tangier.alt2.jpg",
-        "commons": "Tangier_Medina_01.jpg",
-        "sources": [
-          "enwiki",
-          "arwiki"
-        ]
+        "commons": "tangier.alt1.jpg"
       },
       {
         "file": "tangier.alt3.jpg",
-        "commons": "Kasbah_Mosque_in_Tangier.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "tangier.alt3.jpg"
+      },
+      {
+        "file": "tangier.alt2.jpg",
+        "commons": "tangier.alt2.jpg"
+      },
+      {
+        "file": "tangier.jpg",
+        "commons": "tangier.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Aroumd",
+    "region": "Morocco",
+    "lat": 31.126,
+    "lon": -7.917,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ma/media/coats/aroumd.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x600:b033ea6378ab2361",
+    "alternatives": [
+      {
+        "file": "aroumd.jpg",
+        "commons": "aroumd.jpg"
       }
     ]
   },
   {
     "name": "Al Qsar",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.3403498,
     "lon": -6.569883,
     "file": "",
@@ -101,45 +108,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أبي الجعد",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.76,
     "lon": -6.4,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "أجدير",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.193229,
     "lon": -3.915209,
     "file": "",
@@ -147,643 +140,207 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أزغنغان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.1548806,
     "lon": -3.0045566,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Baseball_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "أصيلة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.4617881,
     "lon": -6.0376607,
-    "file": "Berber_Woman.jpg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "Berber_Woman.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Edit-clear.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "أكادير",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.421388888,
     "lon": -9.583055555,
-    "file": "Archery_pictogram.svg",
+    "file": "Logo Agadir.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Badminton_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "أولاد تايمة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.4,
     "lon": -9.21,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt5.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt6.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt7.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "أيت ملول",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.334166666,
     "lon": -9.497222222,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt5.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt6.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt7.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "إفران",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.533333333,
     "lon": -5.116666666,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "Ifrane City Logo.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Instagram_logo_2022.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.jpg",
-        "commons": "شعار_بلدية_مدينة_إفران.png",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.jpg",
-        "commons": "بحيرة_عين_إفران_2.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "ابن أحمد",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.11194444,
     "lon": -7.40583333,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt5.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt6.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt7.svg",
-        "commons": "Badminton_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt8.svg",
-        "commons": "Baseball_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "ابن جرير",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.23,
     "lon": -7.95,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt5.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt6.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt7.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "التمسية",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.363333,
     "lon": -9.41444,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "ساحة_ثانوية_الأنوار_الإعدادية_بالتمسية_جنوب_المغرب.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.jpg",
-        "commons": "حي_درب_الحماني_بجماعة_التمسية_جنوب_المغرب.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "الجديدة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.2342,
     "lon": -8.5228,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "UNESCO_logo.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "World_Heritage_Logo_global.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "الحسيمة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.2449737,
     "lon": -3.9313017,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "Escudo alhucemas.jpg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.jpg",
-        "commons": "Escudo_alhucemas.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt5.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "الخميسات",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.81,
     "lon": -6.06,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "الداخلة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 23.716666666,
     "lon": -15.95,
     "file": "",
@@ -791,109 +348,47 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الدار البيضاء",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.599166666,
     "lon": -7.62,
-    "file": "ملف:Coat_of_arms_of_Morocco.svg",
+    "file": "Casablanca.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "ملف:Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "الدار_البيضاء_1907_01.jpg",
-        "sources": [
-          "enwiki",
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Casablanca.svg",
-        "sources": [
-          "enwiki",
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.jpg",
-        "commons": "قائد_الدار_البيضاء_محتجز_على_متن_سفينة_فرنسية.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.jpg",
-        "commons": "الدار_البيضاء_1907_مقبرة_جماعية.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "-.alt5.jpg",
-        "commons": "ساحة_فرنسا_الدار_البيضاء_1917.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "الرباط",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.021111111,
     "lon": -6.841388888,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "UNESCO_logo.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "ملف:Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.jpg",
-        "commons": "Commune_de_Rabat_Logo.png",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "الرشيدية",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.931944444,
     "lon": -4.424444444,
     "file": "",
@@ -901,59 +396,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الرماني",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.53333,
     "lon": -6.6,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "السمارة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 26.739444444,
     "lon": -11.670277777,
     "file": "",
@@ -961,270 +428,127 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الصخيرات",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.85,
     "lon": -7.03,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "الصويرة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.513023,
     "lon": -9.768696,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "World_Heritage_Logo_global.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "UNESCO_logo.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.jpg",
-        "commons": "مدينة_الصويرة_ville_d’essaouira.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Confusion_grey.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt5.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "العرائش",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.1950923,
     "lon": -6.1540287,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "Grandes armoiries de la ville de Larache.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "أطلال_حصن_القبيبات_بمدينة_العرائش_المغربية.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.jpg",
-        "commons": "غروب_الشمس_من_شاطئ_بيليكروصا_رأس_الرمل_بالعرائش_03.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.jpg",
-        "commons": "شاطئ_العرائش_ميامي_02.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.jpg",
-        "commons": "جامع_الانوار_بمدينة_العرائش.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "العروي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.010185,
     "lon": -3.012265,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Baseball_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "العيون",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 27.15,
     "lon": -13.2,
-    "file": "Semi-protection-shackle.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Semi-protection-shackle.svg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "El_Aaiún-Laâyoune_Collage.png",
-        "sources": [
-          "enwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "العيون الشرقية",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.5853,
     "lon": -2.50556,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "الفرائطة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.932,
     "lon": -7.26,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "الفقيه بن صالح",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.50705,
     "lon": -6.68858,
     "file": "",
@@ -1232,11 +556,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "القصر الصغير",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.843159,
     "lon": -5.5568524,
     "file": "",
@@ -1244,11 +572,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "القصر الكبير",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.9990773,
     "lon": -5.8998397,
     "file": "Seal of Ksar el-Kebir.jpg",
@@ -1256,11 +588,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "القليعة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.294166666,
     "lon": -9.454444444,
     "file": "",
@@ -1268,11 +604,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "القنيطرة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.25,
     "lon": -6.583333333,
     "file": "Grandes armoiries de la ville de Kénitra.svg",
@@ -1280,11 +620,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "المحمدية",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.683333333,
     "lon": -7.383333333,
     "file": "Grandes armoiries de la ville de Mohammédia.svg",
@@ -1292,11 +636,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "المضيق",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.6833598,
     "lon": -5.3232161,
     "file": "",
@@ -1304,11 +652,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الناظور",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.1738518,
     "lon": -2.9292355,
     "file": "",
@@ -1316,31 +668,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "النواصر",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.36111111,
     "lon": -7.61138889,
-    "file": "Athletics_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "اليوسفية",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.25,
     "lon": -8.53,
     "file": "",
@@ -1348,11 +700,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ايت عتاب",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.109695,
     "lon": -6.708312,
     "file": "",
@@ -1360,38 +716,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "بادس",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.16888889,
     "lon": -4.28833333,
-    "file": "ملف:Cquote2.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "ملف:Cquote2.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "City_Front.png",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "برشيد",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.27,
     "lon": -7.587222222,
     "file": "",
@@ -1399,11 +748,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "بن سليمان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.62018,
     "lon": -7.1246,
     "file": "",
@@ -1411,31 +764,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "بني انصار",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.259687,
     "lon": -2.933644,
-    "file": "Baseball_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Baseball_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "بني درار",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.82805556,
     "lon": -1.99361111,
     "file": "",
@@ -1443,11 +796,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "بوجدور",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 26.13333333,
     "lon": -14.46666667,
     "file": "",
@@ -1455,11 +812,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "بوسكورة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.44888889,
     "lon": -7.64861111,
     "file": "",
@@ -1467,310 +828,159 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "بومالن دادس",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.37384,
     "lon": -5.995581,
-    "file": "Coat_of_arms_of_Morocco.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "تارودانت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.4711,
     "lon": -8.8778,
-    "file": "مشهد_من_داخل_المسجد_الكبير_بتارودانت،_المغرب_2.jpg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "مشهد_من_داخل_المسجد_الكبير_بتارودانت،_المغرب_2.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "Taroudannt_Gerberei.JPG",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "تازة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.214442,
     "lon": -4.008789,
-    "file": "تازة_المدينة_شرق_المغرب.jpg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "تازة_المدينة_شرق_المغرب.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "تاوريرت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.41,
     "lon": -2.89,
-    "file": "Referee_football_pictogram.svg",
+    "file": "",
     "flagFile": ",Drapeau Taourirt.png",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "تاونات",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.53583333,
     "lon": -4.64,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "تطوان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.5696561,
     "lon": -5.3758075,
-    "file": "Coat_of_arms_of_Tetouan.png",
+    "file": "Coat of arms of Tetouan.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "Coat_of_arms_of_Tetouan.png",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "متحف_تطوان_للفن_الحديث.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "تمارة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.923366666,
     "lon": -6.907647222,
-    "file": "مدينة_تمارة.jpg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "مدينة_تمارة.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "غروب_الشمس_من_مدينة_تمارة.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "تويسيت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.479125,
     "lon": -1.768541,
-    "file": "Athletics_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "تيفلت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.9,
     "lon": -6.33,
-    "file": "Aikido_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "جرادة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.31,
     "lon": -2.16,
     "file": "",
@@ -1778,58 +988,47 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "جراوة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.937979,
     "lon": -2.210891,
-    "file": "Badminton_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Badminton_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "جرسيف",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.23,
     "lon": -3.36,
-    "file": "Badminton_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Badminton_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Baseball_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "جرف",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.49027778,
     "lon": -4.40138889,
     "file": "",
@@ -1837,66 +1036,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "خنيفرة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.93,
     "lon": -5.66,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.jpg",
-        "commons": "السوق_المركزي_للزبية_بخنيفرة.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt5.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "رأس الماء",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.1372835,
     "lon": -2.4227911,
     "file": "",
@@ -1904,86 +1068,47 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "زايو",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.941906,
     "lon": -2.734164,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "سطات",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.002319,
     "lon": -7.619801,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "Flag of Settat province.svg",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "سلوان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.07284,
     "lon": -2.941719,
     "file": "",
@@ -1991,85 +1116,63 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "سيدي إفني",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.37975,
     "lon": -10.17299,
-    "file": "Athletics_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "سيدي بنور",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.655,
     "lon": -8.4292,
-    "file": "Coat_of_arms_of_Morocco.svg",
+    "file": "",
     "flagFile": "Flag of Sidi Bennour.png",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "سيدي بوقنادل",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.12447,
     "lon": -6.74798,
-    "file": "Referee_football_pictogram.svg",
+    "file": "Grandes armoiries de Sidi Bouqnadel.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "سيدي سليمان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.26,
     "lon": -5.93,
     "file": "",
@@ -2077,530 +1180,255 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "سيدي قاسم",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.226666666,
     "lon": -5.716666666,
-    "file": "Rowing_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "شفشاون",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.1687748,
     "lon": -5.2683454,
-    "file": "Coat_of_arms_of_Chefchaouen.png",
+    "file": "Coat of arms of Chefchaouen.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "Coat_of_arms_of_Chefchaouen.png",
-        "sources": [
-          "arwiki",
-          "enwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "شفشاون_سحر_الشمال.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "MiddleEast_blacky.svg",
-        "sources": [
-          "arwiki",
-          "enwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "صفرو",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.83,
     "lon": -4.83,
-    "file": "صفرو_في_بداية_القرن_العشرين.png",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "صفرو_في_بداية_القرن_العشرين.png",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "باب_المقام_بمدينة_صفرو.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.jpg",
-        "commons": "باب_غديوية_بمدينة_صفرو_العتيقة.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.jpg",
-        "commons": "باب_المربع_المدينة_العتيقة_صفرو.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.jpg",
-        "commons": "باب_بني_مدرك_بمدينة_صفرو_بالمغرب.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "طانطان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 28.433333333,
     "lon": -11.1,
-    "file": "Athletics_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "طنجة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.7694908,
     "lon": -5.8044679,
-    "file": "خريطة_طنجة.png",
+    "file": "Coat of arms of Tangier.png",
     "flagFile": "Wilaya de Tanger.gif",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "خريطة_طنجة.png",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "عين العودة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.811111111,
     "lon": -6.792222222,
-    "file": "Archery_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "غفساي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.628041,
     "lon": -4.910857,
-    "file": "الزريقة،_غفساي_تاونات_2.jpg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "الزريقة،_غفساي_تاونات_2.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "فاس",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.043333333,
     "lon": -5.003333333,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "",
     "flagFile": "Flag of Fes province.svg",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "ملف:World_Heritage_Logo_global.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Coat_of_arms_of_Morocco.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.jpg",
-        "commons": "شعار_جماعة_فاس.png",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.jpg",
-        "commons": "مملكة_فاس_القديمة.PNG",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "فجيج",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.116666666,
     "lon": -1.226944444,
-    "file": "Coat_of_arms_of_Figuig.png",
+    "file": "Coat of arms of Figuig.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "Coat_of_arms_of_Figuig.png",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "كلميم",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 28.983333333,
     "lon": -10.066666666,
-    "file": "Athletics_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "كلميمة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.694444444,
     "lon": -4.959166666,
-    "file": "Referee_football_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Airplane_silhouette_white.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.svg",
-        "commons": "Rowing_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "مكناس",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.883333333,
     "lon": -5.55,
-    "file": "Collaboration_logo_infobox.svg",
+    "file": "Coat of arms of Meknes.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Collaboration_logo_infobox.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "Coat_of_arms_of_Meknes.png",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "نعيمة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.59986,
     "lon": -2.2334,
-    "file": "منزل_الهنداوي_التاريخي_في_بلدة_النعيمة_اربد_2026_(5).jpg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "منزل_الهنداوي_التاريخي_في_بلدة_النعيمة_اربد_2026_(5).jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.jpg",
-        "commons": "حديقة_ذوقان_الهنداوي_في_بلدة_النعيمة_اربد_2026_(2).jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.jpg",
-        "commons": "منزل_الهنداوي_التاريخي_بلدة_النعيمة_اربد_2026_(1).jpg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.jpg",
-        "commons": "مسجد_سليمان_المصري_في_بلدة_النعيمة_اربد_2026_(4).jpg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "هرهورة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.93675,
     "lon": -6.95273,
-    "file": "Aikido_pictogram.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "Aikido_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "Referee_football_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.svg",
-        "commons": "Archery_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.svg",
-        "commons": "Athletics_pictogram.svg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "وادي زم",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.861948258,
     "lon": -6.571059136,
-    "file": "بحيرة_وادي_زم.jpg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "بحيرة_وادي_زم.jpg",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "وادي لو",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.450492,
     "lon": -5.093029,
     "file": "",
@@ -2608,80 +1436,47 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "وجدة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.686666666,
     "lon": -1.911388888,
-    "file": "Coat_of_arms_of_Oujda.png",
+    "file": "Coat of arms of Oujda.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.jpg",
-        "commons": "Coat_of_arms_of_Oujda.png",
-        "sources": [
-          "arwiki",
-          "enwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "وزان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.7978847,
     "lon": -5.5819262,
-    "file": "ملف:Symbol_star_gold.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ma/media/coats/-.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "-.svg",
-        "commons": "ملف:Symbol_star_gold.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt1.svg",
-        "commons": "ملف:Symbol_star_silver.svg",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt2.jpg",
-        "commons": "Morocco,_region_Tanger-Tétouan,_province_Ouezzane.png",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt3.jpg",
-        "commons": "City_Front.png",
-        "sources": [
-          "arwiki"
-        ]
-      },
-      {
-        "file": "-.alt4.jpg",
-        "commons": "P_geography.png",
-        "sources": [
-          "arwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Ajellidine",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.65,
     "lon": -5.21,
     "file": "",
@@ -2689,11 +1484,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Al Ga'da",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.862442313,
     "lon": -4.581223792,
     "file": "",
@@ -2701,11 +1500,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Angarf",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.55,
     "lon": -8.56666667,
     "file": "",
@@ -2713,11 +1516,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Arab Bou Zlifene",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.58,
     "lon": -3.76,
     "file": "",
@@ -2725,31 +1532,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Aroumd",
-    "region": "Okres Morocco",
-    "lat": 31.126,
-    "lon": -7.917,
-    "file": "View_of_Aroumd.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ma/media/coats/aroumd.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "aroumd.jpg",
-        "commons": "View_of_Aroumd.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      }
-    ]
-  },
-  {
     "name": "Askaoun",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.7387362,
     "lon": -7.7767754,
     "file": "",
@@ -2757,11 +1548,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Aït Ouazik",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.68333,
     "lon": -5.63333,
     "file": "",
@@ -2769,11 +1564,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Aït Saoun",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.75809,
     "lon": -6.62967,
     "file": "",
@@ -2781,11 +1580,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bou Assel",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.03333333,
     "lon": -5.56666667,
     "file": "",
@@ -2793,11 +1596,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dar Allal Ben El Maati",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.65874,
     "lon": -6.22526,
     "file": "",
@@ -2805,11 +1612,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dar Laaouani Thami",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.67137,
     "lon": -6.1964,
     "file": "",
@@ -2817,11 +1628,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Domaine d'Anfa",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.55845,
     "lon": -7.73257,
     "file": "",
@@ -2829,11 +1644,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Douar Aioun Slama",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.97257,
     "lon": -5.63412,
     "file": "",
@@ -2841,11 +1660,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Douar Ait Ali Ou Lahsen",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.66609,
     "lon": -6.23693,
     "file": "",
@@ -2853,11 +1676,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Douar Ait Kaddour",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.65848,
     "lon": -6.21024,
     "file": "",
@@ -2865,11 +1692,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Douar Coutour",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.95767,
     "lon": -5.6308,
     "file": "",
@@ -2877,11 +1708,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Douar Doukkara",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.08333333,
     "lon": -5.53333333,
     "file": "",
@@ -2889,11 +1724,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Douar Sidi Bou Gaddida",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.67139,
     "lon": -6.18734,
     "file": "",
@@ -2901,11 +1740,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Edchera",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 27.03055556,
     "lon": -13.05194444,
     "file": "",
@@ -2913,11 +1756,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "El-hella",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.5,
     "lon": -7.13333333,
     "file": "",
@@ -2925,11 +1772,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Foum Assaka",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.1419,
     "lon": -10.4049,
     "file": "",
@@ -2937,11 +1788,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gardmit",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.5125,
     "lon": -5.03027778,
     "file": "",
@@ -2949,11 +1804,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Habbo",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.2,
     "lon": -9,
     "file": "",
@@ -2961,11 +1820,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ifenakaren",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.416388888,
     "lon": -9.737222222,
     "file": "",
@@ -2973,11 +1836,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Igharmane",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.82034,
     "lon": -7.66329,
     "file": "",
@@ -2985,11 +1852,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mon Fre",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.229843,
     "lon": -6.517818,
     "file": "",
@@ -2997,11 +1868,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mon’fre de Beni Seraj",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.98853,
     "lon": -4.30941,
     "file": "",
@@ -3009,11 +1884,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oasis de Fint",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.8209619,
     "lon": -6.9497389,
     "file": "",
@@ -3021,11 +1900,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oulad Hriz Sahel",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.78972222,
     "lon": -7.1575,
     "file": "",
@@ -3033,11 +1916,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oulad Mrâbah",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.8096,
     "lon": -5.81798,
     "file": "",
@@ -3045,11 +1932,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q11936259",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.064958,
     "lon": -8.505315,
     "file": "",
@@ -3057,11 +1948,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q141063439",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.254146,
     "lon": -3.114202,
     "file": "",
@@ -3069,11 +1964,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q16049904",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.21666667,
     "lon": -5.7,
     "file": "",
@@ -3081,11 +1980,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q16964683",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.4276,
     "lon": -7.7921,
     "file": "",
@@ -3093,11 +1996,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q19310056",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.87527778,
     "lon": -8.72222222,
     "file": "",
@@ -3105,11 +2012,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2566974",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.733333,
     "lon": -3.95,
     "file": "",
@@ -3117,11 +2028,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27509242",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.533888888,
     "lon": -8.267222222,
     "file": "",
@@ -3129,11 +2044,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27509290",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.344722222,
     "lon": -8.535277777,
     "file": "",
@@ -3141,11 +2060,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27509408",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.401111111,
     "lon": -3.588888888,
     "file": "",
@@ -3153,11 +2076,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27514927",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.43863,
     "lon": -7.20988,
     "file": "",
@@ -3165,11 +2092,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27515214",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.57373,
     "lon": -5.95585,
     "file": "",
@@ -3177,11 +2108,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27517949",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.583055555,
     "lon": -2.506111111,
     "file": "",
@@ -3189,11 +2124,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27518014",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.15,
     "lon": -3.86,
     "file": "",
@@ -3201,11 +2140,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27520740",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.22475,
     "lon": -8.4161,
     "file": "",
@@ -3213,11 +2156,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27521144",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.69846,
     "lon": -6.96031,
     "file": "",
@@ -3225,11 +2172,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27530287",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.48126,
     "lon": -7.45894,
     "file": "",
@@ -3237,11 +2188,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27530291",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.5,
     "lon": -8.25,
     "file": "",
@@ -3249,11 +2204,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27530303",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.08394,
     "lon": -6.31966,
     "file": "",
@@ -3261,11 +2220,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27530454",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.13403,
     "lon": -6.49533,
     "file": "",
@@ -3273,11 +2236,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27530499",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.20553,
     "lon": -6.25286,
     "file": "",
@@ -3285,11 +2252,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27530534",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.48189,
     "lon": -7.52142,
     "file": "",
@@ -3297,11 +2268,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27530536",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.90974,
     "lon": -6.72243,
     "file": "",
@@ -3309,11 +2284,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27530589",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.05359,
     "lon": -6.08386,
     "file": "",
@@ -3321,11 +2300,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27531324",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.0266,
     "lon": -5.7927,
     "file": "",
@@ -3333,11 +2316,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27531369",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.11333,
     "lon": -9.27551,
     "file": "",
@@ -3345,11 +2332,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27531377",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.0533,
     "lon": -6.2389,
     "file": "",
@@ -3357,11 +2348,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27531464",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.48,
     "lon": -3.41,
     "file": "",
@@ -3369,11 +2364,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27531487",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.01617,
     "lon": -5.39561,
     "file": "",
@@ -3381,11 +2380,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27532259",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.350277777,
     "lon": -2.636111111,
     "file": "",
@@ -3393,11 +2396,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27533375",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.027222222,
     "lon": -5.116388888,
     "file": "",
@@ -3405,11 +2412,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27539172",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 25.14276,
     "lon": -12.37168,
     "file": "",
@@ -3417,11 +2428,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27539175",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.80622,
     "lon": -2.41297,
     "file": "",
@@ -3429,11 +2444,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q27539336",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.40482,
     "lon": -4.7108,
     "file": "",
@@ -3441,11 +2460,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2826935",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.38333333,
     "lon": -9.23333333,
     "file": "",
@@ -3453,11 +2476,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q28499662",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.843714,
     "lon": -8.46434,
     "file": "",
@@ -3465,11 +2492,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q2895812",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.2334,
     "lon": -9.57337,
     "file": "",
@@ -3477,11 +2508,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3038460",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.0567217,
     "lon": -6.7174851,
     "file": "",
@@ -3489,11 +2524,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3148125",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.58,
     "lon": -6.15,
     "file": "",
@@ -3501,11 +2540,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3148137",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.2792,
     "lon": -7.14563,
     "file": "",
@@ -3513,11 +2556,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3149776",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.73,
     "lon": -4.0157,
     "file": "",
@@ -3525,11 +2572,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3194254",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.8723,
     "lon": -8.17436,
     "file": "",
@@ -3537,11 +2588,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3200139",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.6581,
     "lon": -4.20083,
     "file": "",
@@ -3549,11 +2604,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3216500",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.0593,
     "lon": -7.2206,
     "file": "",
@@ -3561,11 +2620,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3304439",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.67367363,
     "lon": -9.88585758,
     "file": "",
@@ -3573,11 +2636,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3326249",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.01472222,
     "lon": -5.46222222,
     "file": "",
@@ -3585,11 +2652,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3358044",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.887672,
     "lon": -5.495492,
     "file": "",
@@ -3597,11 +2668,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3473605",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.267,
     "lon": -6.04694,
     "file": "",
@@ -3609,11 +2684,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3483096",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.6707,
     "lon": -8.35079,
     "file": "",
@@ -3621,11 +2700,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3514880",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.51111111,
     "lon": -9.67583333,
     "file": "",
@@ -3633,11 +2716,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3515424",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.27821,
     "lon": -6.57905,
     "file": "",
@@ -3645,11 +2732,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3528155",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.8783212,
     "lon": -5.0542313,
     "file": "",
@@ -3657,11 +2748,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3528273",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.20153,
     "lon": -9.641374,
     "file": "",
@@ -3669,11 +2764,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q3541595",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.3443,
     "lon": -3.97053,
     "file": "",
@@ -3681,11 +2780,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q49419899",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.05438,
     "lon": -8.40333,
     "file": "",
@@ -3693,11 +2796,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q55566005",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.856666666,
     "lon": -9.224444444,
     "file": "",
@@ -3705,11 +2812,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q55566041",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.3425,
     "lon": -9.845,
     "file": "",
@@ -3717,11 +2828,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q55566053",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.6975,
     "lon": -9.388888888,
     "file": "",
@@ -3729,11 +2844,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q55582617",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.915277777,
     "lon": -6.018888888,
     "file": "",
@@ -3741,11 +2860,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q71655379",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.7499995,
     "lon": -3.883333,
     "file": "",
@@ -3753,11 +2876,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sidi Mohamed Chrif",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.66228,
     "lon": -6.21457,
     "file": "",
@@ -3765,11 +2892,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sidi Ouarzeg",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.2654,
     "lon": -10.282,
     "file": "",
@@ -3777,11 +2908,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Souk Sebt Oulad Nemma",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.2948,
     "lon": -6.7007,
     "file": "",
@@ -3789,11 +2924,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tafagourt",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.00313,
     "lon": -4.88798,
     "file": "",
@@ -3801,11 +2940,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tagzen",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.817046,
     "lon": -9.077607,
     "file": "",
@@ -3813,11 +2956,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tamelelt",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.8171219,
     "lon": -7.5097543,
     "file": "",
@@ -3825,11 +2972,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tanamoust",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.0678,
     "lon": -4.0173,
     "file": "",
@@ -3837,11 +2988,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tansgharte",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.297009,
     "lon": -6.044439,
     "file": "",
@@ -3849,11 +3004,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tartemat",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.4667,
     "lon": -6.28333,
     "file": "",
@@ -3861,11 +3020,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Temsaman (region)",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.1223,
     "lon": -3.63733,
     "file": "",
@@ -3873,11 +3036,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tibouda",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.418988,
     "lon": -2.960933,
     "file": "",
@@ -3885,11 +3052,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tiddas",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.80011,
     "lon": -7.64742,
     "file": "",
@@ -3897,11 +3068,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tighanimine El Baz",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.428055555,
     "lon": -9.494166666,
     "file": "",
@@ -3909,11 +3084,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tioulit",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.940955,
     "lon": -9.013357,
     "file": "",
@@ -3921,11 +3100,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tisserdmine",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.298,
     "lon": -3.97515,
     "file": "",
@@ -3933,11 +3116,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tizin Bouri",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.61,
     "lon": -5.28,
     "file": "",
@@ -3945,11 +3132,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tizourgane",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.8864,
     "lon": -9.00059722,
     "file": "",
@@ -3957,11 +3148,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Triangle d'Or",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.588347,
     "lon": -7.637805,
     "file": "",
@@ -3969,11 +3164,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zerarda",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.09000015,
     "lon": -8.60000038,
     "file": "",
@@ -3981,11 +3180,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "آيت امزال",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.28,
     "lon": -9.11,
     "file": "",
@@ -3993,11 +3196,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "آيت تامليل",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.4875,
     "lon": -6.942777777,
     "file": "",
@@ -4005,11 +3212,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "آيت عبد الله",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.813611111,
     "lon": -8.768055555,
     "file": "",
@@ -4017,11 +3228,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "آيت مخلوف",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.424722222,
     "lon": -4.324166666,
     "file": "",
@@ -4029,11 +3244,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "آيت هشام",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.15,
     "lon": -3.93,
     "file": "",
@@ -4041,11 +3260,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "آيت ولال مهدومة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.955,
     "lon": -5.309722222,
     "file": "",
@@ -4053,11 +3276,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أخفنبر",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 28.09455,
     "lon": -12.05157,
     "file": "",
@@ -4065,11 +3292,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أزكور",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.34917,
     "lon": -7.50071,
     "file": "",
@@ -4077,11 +3308,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أسجن",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.85066,
     "lon": -5.62038,
     "file": "",
@@ -4089,11 +3324,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أغبار",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.52429,
     "lon": -6.82078,
     "file": "",
@@ -4101,11 +3340,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أقواس",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.5315,
     "lon": -5.995972,
     "file": "",
@@ -4113,11 +3356,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أليغ نتركي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.25944444,
     "lon": -6.52111111,
     "file": "",
@@ -4125,11 +3372,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أمطضي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.242741,
     "lon": -9.183945,
     "file": "",
@@ -4137,11 +3388,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أنفا العليا",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.58885,
     "lon": -7.66399,
     "file": "",
@@ -4149,11 +3404,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أنوال",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.1276485,
     "lon": -3.5804604,
     "file": "",
@@ -4161,11 +3420,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أولاد خلوف",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.71,
     "lon": -2.58,
     "file": "",
@@ -4173,11 +3436,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أولاد نجاع",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.542777777,
     "lon": -6.580277777,
     "file": "",
@@ -4185,11 +3452,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "أڭلو",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.774957,
     "lon": -9.866924,
     "file": "",
@@ -4197,11 +3468,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "إد عيسى (أوتاتن)",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.3447,
     "lon": -9.85716,
     "file": "",
@@ -4209,11 +3484,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "إدا وكيلال",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.63766,
     "lon": -8.63152,
     "file": "",
@@ -4221,11 +3500,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "إزربي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.717,
     "lon": -8.967,
     "file": "",
@@ -4233,11 +3516,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "إكيس",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.16666667,
     "lon": -7.88333333,
     "file": "",
@@ -4245,11 +3532,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "إمليل",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.126372,
     "lon": -7.917829,
     "file": "",
@@ -4257,11 +3548,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "إيش",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.514694444,
     "lon": -1.003694444,
     "file": "",
@@ -4269,11 +3564,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "اجبالة آيت محمد",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.56413,
     "lon": -6.97598,
     "file": "",
@@ -4281,11 +3580,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ادراس",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.22558,
     "lon": -9.05007,
     "file": "",
@@ -4293,11 +3596,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ازغار نيرس",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.30464,
     "lon": -8.24503,
     "file": "",
@@ -4305,11 +3612,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "اساكى",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.042214,
     "lon": -4.684674,
     "file": "",
@@ -4317,11 +3628,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "اسني المركز",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.2483,
     "lon": -7.98259,
     "file": "",
@@ -4329,11 +3644,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "اشطيبة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.195277777,
     "lon": -7.301944444,
     "file": "",
@@ -4341,11 +3660,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "اغبالة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.48167,
     "lon": -5.64274,
     "file": "",
@@ -4353,11 +3676,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "اكليبات الفولة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 23.44159,
     "lon": -13.78162,
     "file": "",
@@ -4365,11 +3692,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الأميرات",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.57698,
     "lon": -7.64807,
     "file": "",
@@ -4377,11 +3708,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الحي الحسني",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.55143,
     "lon": -7.6604,
     "file": "",
@@ -4389,11 +3724,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الشبانات",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.213888888,
     "lon": -5.350833333,
     "file": "",
@@ -4401,11 +3740,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الشوافع",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.7625,
     "lon": -6.045,
     "file": "",
@@ -4413,11 +3756,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الصخور السوداء",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.6,
     "lon": -7.58333333,
     "file": "",
@@ -4425,11 +3772,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الصويرة القديمة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.03333333,
     "lon": -9.33333333,
     "file": "",
@@ -4437,11 +3788,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "العنق",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.604576,
     "lon": -7.650958,
     "file": "",
@@ -4449,11 +3804,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الكركرات",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 21.426111111,
     "lon": -16.958611111,
     "file": "",
@@ -4461,11 +3820,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الكوابلية",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.847222222,
     "lon": -8.530555555,
     "file": "",
@@ -4473,11 +3836,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الكور",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.85027778,
     "lon": -5.31,
     "file": "",
@@ -4485,11 +3852,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "المحبس",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 27.4137251,
     "lon": -9.0496748,
     "file": "",
@@ -4497,11 +3868,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "المعاريف",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.583624,
     "lon": -7.6367,
     "file": "",
@@ -4509,11 +3884,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "المعاريف امتداد",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.57968,
     "lon": -7.642083,
     "file": "",
@@ -4521,11 +3900,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الورتزاغ",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.55,
     "lon": -4.93333333,
     "file": "",
@@ -4533,11 +3916,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "الولفة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.554414,
     "lon": -7.679883,
     "file": "",
@@ -4545,11 +3932,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "اماسين",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.12972222,
     "lon": -6.33972222,
     "file": "",
@@ -4557,11 +3948,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "امنود (تزوراخت)",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.05898,
     "lon": -3.82762,
     "file": "",
@@ -4569,11 +3964,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "اولاد سي بنداود",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.5367,
     "lon": -6.13147,
     "file": "",
@@ -4581,11 +3980,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "بني وال",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.438055555,
     "lon": -5.403333333,
     "file": "",
@@ -4593,11 +3996,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "بوسيجور",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.568428,
     "lon": -7.649322,
     "file": "",
@@ -4605,11 +4012,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "بيرجي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.57272,
     "lon": -7.64365,
     "file": "",
@@ -4617,11 +4028,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تادلا",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.33333333,
     "lon": -6.35,
     "file": "",
@@ -4629,11 +4044,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تازناخت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.88361111,
     "lon": -4.31722222,
     "file": "",
@@ -4641,11 +4060,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تاقجت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.1119,
     "lon": -4.0091,
     "file": "",
@@ -4653,11 +4076,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تامدولت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.2961,
     "lon": -8.32481,
     "file": "",
@@ -4665,11 +4092,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تامنوگالت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.68,
     "lon": -6.38806,
     "file": "",
@@ -4677,11 +4108,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تاموسيدا",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.33564,
     "lon": -6.489573,
     "file": "",
@@ -4689,11 +4124,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تزالت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.97599,
     "lon": -8.253393,
     "file": "",
@@ -4701,11 +4140,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تغراسن",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.578086,
     "lon": -8.994025,
     "file": "",
@@ -4713,11 +4156,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تمتيك",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.28,
     "lon": -5.73,
     "file": "",
@@ -4725,11 +4172,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تمنصورت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.755556,
     "lon": -8.111389,
     "file": "",
@@ -4737,11 +4188,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تمودة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.559253987,
     "lon": -5.41092859,
     "file": "",
@@ -4749,11 +4204,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تيداس",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.568229,
     "lon": -6.266805,
     "file": "",
@@ -4761,11 +4220,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تيدزي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.996666666,
     "lon": -7.416944444,
     "file": "",
@@ -4773,11 +4236,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تيفولتوت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.92649,
     "lon": -6.99035,
     "file": "",
@@ -4785,11 +4252,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تيمضرت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.68055556,
     "lon": -6.29583333,
     "file": "",
@@ -4797,11 +4268,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "تينمل",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.984638888,
     "lon": -8.228472222,
     "file": "",
@@ -4809,11 +4284,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "جبل ميشليفن",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.415887777,
     "lon": -5.083328055,
     "file": "",
@@ -4821,11 +4300,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "جعدار",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.15944444,
     "lon": -2.98916667,
     "file": "",
@@ -4833,11 +4316,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "جوجوكة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.03333333,
     "lon": -5.73333333,
     "file": "",
@@ -4845,11 +4332,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "حاسي الأبيض",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.1344,
     "lon": -4.0261,
     "file": "",
@@ -4857,11 +4348,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "خاظب",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.354167,
     "lon": -3.022778,
     "file": "",
@@ -4869,11 +4364,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "خملية",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.0351,
     "lon": -4.0073,
     "file": "",
@@ -4881,11 +4380,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "دار الشافعي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.547777777,
     "lon": -7.500555555,
     "file": "",
@@ -4893,11 +4396,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "درب ويركان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.177777777,
     "lon": -8.073333333,
     "file": "",
@@ -4905,11 +4412,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "دوار ملقى الويدان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.559722222,
     "lon": -3.023333333,
     "file": "",
@@ -4917,11 +4428,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ديابات",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.48333333,
     "lon": -9.76666667,
     "file": "",
@@ -4929,11 +4444,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "راسين",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.589614,
     "lon": -7.640718,
     "file": "",
@@ -4941,11 +4460,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ريغا (موقع أثري)",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.1835,
     "lon": -5.555,
     "file": "",
@@ -4953,11 +4476,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "زاوية إفران",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.196669444,
     "lon": -5.421111111,
     "file": "",
@@ -4965,11 +4492,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "زريويلة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 28.827942879,
     "lon": -10.235095522,
     "file": "",
@@ -4977,11 +4508,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "سجلماسة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.28,
     "lon": -4.28,
     "file": "",
@@ -4989,11 +4524,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "سلا الجديدة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.9915,
     "lon": -6.72202,
     "file": "",
@@ -5001,11 +4540,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "سوق الدخيل",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.78543,
     "lon": -5.81064,
     "file": "",
@@ -5013,11 +4556,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "سوق سبت الكريمات",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.460555555,
     "lon": -9.316388888,
     "file": "",
@@ -5025,11 +4572,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "سيدي الرباط",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.085,
     "lon": -9.6625,
     "file": "",
@@ -5037,11 +4588,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "سيدي علي بوجنون",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.601667,
     "lon": -6.115556,
     "file": "",
@@ -5049,11 +4604,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "سيل",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.572482,
     "lon": -7.657578,
     "file": "",
@@ -5061,11 +4620,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "عين الحمراء",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.734,
     "lon": -3.95,
     "file": "",
@@ -5073,11 +4636,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "عين الدفالي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.953611111,
     "lon": -4.452777777,
     "file": "",
@@ -5085,11 +4652,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "عين الذئاب",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.58138,
     "lon": -7.68451,
     "file": "",
@@ -5097,11 +4668,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "عين الشق",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.53715,
     "lon": -7.60978,
     "file": "",
@@ -5109,11 +4684,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "عين عائشة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.46098,
     "lon": -4.69013,
     "file": "",
@@ -5121,11 +4700,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "عين مديونة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.506944444,
     "lon": -4.553611111,
     "file": "",
@@ -5133,11 +4716,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "غوتيي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.59014,
     "lon": -7.63011,
     "file": "",
@@ -5145,11 +4732,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "فريطيسة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.618888888,
     "lon": -3.549166666,
     "file": "",
@@ -5157,11 +4748,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "فم الواد",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 27.176799,
     "lon": -13.3925657,
     "file": "",
@@ -5169,11 +4764,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "قرية الألوان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 30.604444444,
     "lon": -9.778888888,
     "file": "",
@@ -5181,11 +4780,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "كابو نيغرو",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.67027778,
     "lon": -5.285,
     "file": "",
@@ -5193,11 +4796,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "كاريا (الجديدة)",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.66262,
     "lon": -8.44618,
     "file": "",
@@ -5205,11 +4812,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "كازا أنفا",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.55863,
     "lon": -7.65932,
     "file": "",
@@ -5217,11 +4828,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "كانتينة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.73263,
     "lon": -5.57924,
     "file": "",
@@ -5229,11 +4844,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "كوطا",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.755072931,
     "lon": -5.935953046,
     "file": "",
@@ -5241,11 +4860,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "لبلاغمة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.6358,
     "lon": -4.2,
     "file": "",
@@ -5253,11 +4876,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "لحكاكشة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.547222222,
     "lon": -8.722777777,
     "file": "",
@@ -5265,11 +4892,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "لمسيد",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 26.5403538,
     "lon": -13.8476551,
     "file": "",
@@ -5277,11 +4908,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "لهيادنة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.1675,
     "lon": -7.631944444,
     "file": "",
@@ -5289,11 +4924,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "مدينة مكناس التاريخية",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.894857,
     "lon": -5.564481,
     "file": "",
@@ -5301,11 +4940,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "مرزوكة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.099166666,
     "lon": -4.011666666,
     "file": "",
@@ -5313,11 +4956,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "مركز ازمورن",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.184444444,
     "lon": -3.993333333,
     "file": "",
@@ -5325,11 +4972,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "مركز بوهديلة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.9372,
     "lon": -2.3465,
     "file": "",
@@ -5337,11 +4988,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "مركز دار بلعامري",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 34.16,
     "lon": -5.95,
     "file": "",
@@ -5349,11 +5004,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "مركز محاميد الغزلان",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.82,
     "lon": -5.72,
     "file": "",
@@ -5361,11 +5020,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "مزوضة",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.58,
     "lon": -8.493,
     "file": "",
@@ -5373,11 +5036,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "مسكي",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 31.88333333,
     "lon": -4.26666667,
     "file": "",
@@ -5385,11 +5052,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "مشلفين",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.37638855,
     "lon": -5.125,
     "file": "",
@@ -5397,11 +5068,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "نقور",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 35.0898,
     "lon": -3.8075,
     "file": "",
@@ -5409,11 +5084,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "واحة أم لعلاج",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 29.881751,
     "lon": -6.119728,
     "file": "",
@@ -5421,11 +5100,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "واويزغت",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 32.15861111,
     "lon": -6.355,
     "file": "",
@@ -5433,11 +5116,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ڤال فلوري",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.574888,
     "lon": -7.63703,
     "file": "",
@@ -5445,11 +5132,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ڨال أنفا",
-    "region": "Okres Morocco",
+    "region": "Morocco",
     "lat": 33.59507,
     "lon": -7.65451,
     "file": "",
@@ -5457,6 +5148,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]
