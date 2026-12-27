@@ -149,7 +149,7 @@ viewCoat : ViewState msg -> Html msg
 viewCoat state =
     case Dict.get state.selected.name state.erbCache of
         Just (Loaded url) ->
-            if state.nativeCoatSize then img [ src url, Attr.alt state.selected.name, Attr.attribute "referrerpolicy" "no-referrer", Attr.style "width" "auto", Attr.style "height" "auto", Attr.style "max-width" "none", Attr.style "max-height" "none", Attr.style "image-rendering" "pixelated", Attr.style "cursor" "zoom-out" ] []
+            if state.nativeCoatSize then img [ src url, Attr.alt state.selected.name, Attr.attribute "referrerpolicy" "no-referrer", Attr.style "width" "auto", Attr.style "height" "auto", Attr.style "max-width" "27vw", Attr.style "max-height" "54vh", Attr.style "object-fit" "contain", Attr.style "image-rendering" "pixelated", Attr.style "cursor" "zoom-out" ] []
             else img [ src url, class "erb-img-scaled", Attr.alt state.selected.name, Attr.attribute "referrerpolicy" "no-referrer", Attr.style "cursor" "zoom-in" ] []
         Just (Failed _) -> text ""
         _ -> span [ class "status-msg" ] [ text state.config.labels.loadingCoat ]
