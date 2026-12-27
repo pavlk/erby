@@ -8637,14 +8637,18 @@ var $author$project$Main$update = F2(
 							return withHash;
 						}
 					}();
-					var toastLabel = ((q === 'good') && _Utils_eq(
+					var toastLabel = ((q === 'noisy') || (q === 'missing')) ? A2($elm$core$Maybe$withDefault, '', model.a.bs) : (((q === 'good') && _Utils_eq(
 						model.a.a8,
-						$elm$core$Maybe$Just('shield'))) ? A2($elm$core$Maybe$withDefault, '', model.a.cb) : A2($elm$core$Maybe$withDefault, '', model.a.b8);
+						$elm$core$Maybe$Just('shield'))) ? A2($elm$core$Maybe$withDefault, '', model.a.cb) : A2($elm$core$Maybe$withDefault, '', model.a.b8));
 					var newOvs = function () {
-						var _v5 = model.a.b8;
-						if (!_v5.$) {
-							var r = _v5.a;
-							return (r !== '') ? A3($elm$core$Dict$insert, '@rule:' + r, q, withShape) : withShape;
+						if (q === 'good') {
+							var _v5 = model.a.b8;
+							if (!_v5.$) {
+								var r = _v5.a;
+								return (r !== '') ? A3($elm$core$Dict$insert, '@rule:' + r, q, withShape) : withShape;
+							} else {
+								return withShape;
+							}
 						} else {
 							return withShape;
 						}

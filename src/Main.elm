@@ -115,13 +115,18 @@ update msg model =
                             Nothing -> withHash
                     else withHash
                 newOvs =
-                    case model.selected.rule of
-                        Just r -> if r /= "" then Dict.insert ("@rule:" ++ r) q withShape else withShape
-                        Nothing -> withShape
+                    if q == "good" then
+                        case model.selected.rule of
+                            Just r -> if r /= "" then Dict.insert ("@rule:" ++ r) q withShape else withShape
+                            Nothing -> withShape
+                    else
+                        withShape
                 newPlaces = applyOverrides newOvs model.places
                 affected = List.length (List.filter identity (List.map2 (\a b -> a.coatQuality /= b.coatQuality) model.places newPlaces))
                 toastLabel =
-                    if q == "good" && model.selected.shape == Just "shield" then
+                    if q == "noisy" || q == "missing" then
+                        Maybe.withDefault "" model.selected.contentHash
+                    else if q == "good" && model.selected.shape == Just "shield" then
                         Maybe.withDefault "" model.selected.shapeRule
                     else
                         Maybe.withDefault "" model.selected.rule
