@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200px" height="800px" viewBox="0 0 2400 1600" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect fill="#0076B8" width="2400" height="1600"/>
+<path fill="#F2CA00" d="M1200 450l58 210 189 -107 -107 189 210 58 -210 58 107 189 -189 -107 -58 210 -58 -210 -189 107 107 -189 -210 -58 210 -58 -107 -189 189 107 58 -210z"/>
+<g id="m4">
+<g id="m" fill="#FFF" transform="rotate(22.5, 1200, 800)">
+<path d="M1200 261l32 58 45 -19c-49,58 -71,130 -66,216 0,6 -23,6 -23,0 5,-86 -17,-158 -66,-216l45 19 32 -58z"/>
+<ellipse id="w" cx="1200" cy="567" rx="24" ry="35"/>
+<use xlink:href="#w" transform="translate(43, -48)"/>
+<use xlink:href="#w" transform="translate(-43, -48)"/>
+</g>
+<use xlink:href="#m" transform="rotate(45, 1200, 800)"/>
+<use xlink:href="#m" transform="rotate(90, 1200, 800)"/>
+<use xlink:href="#m" transform="rotate(135, 1200, 800)"/>
+</g>
+<use xlink:href="#m4" transform="rotate(180, 1200, 800)"/>
+<g fill="#F2CA00">
+<g id="t">
+<g id="ty3">
+<polygon id="ty" points="80,1600 160,1400 0,1400"/>
+<use xlink:href="#ty" transform="translate(160)"/>
+<use xlink:href="#ty" transform="translate(320)"/>
+</g>
+<use xlink:href="#ty3" transform="translate(480)"/>
+<use xlink:href="#ty3" transform="translate(960)"/>
+<use xlink:href="#ty3" transform="translate(1440)"/>
+<use xlink:href="#ty3" transform="translate(1920)"/>
+</g>
+</g>
+<use xlink:href="#t" fill="white" transform="scale(1, -1) translate(0, -1600)"/>
+</svg>
