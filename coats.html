@@ -295,6 +295,61 @@
   })();
 </script>
 
+<script>
+  window.addEventListener("keydown", async function (e) {
+    if (!((e.ctrlKey || e.altKey) && e.shiftKey && (e.code === "KeyE" || e.key.toLowerCase() === "e"))) return;
+    e.preventDefault();
+    const qs = new URLSearchParams(location.search);
+    const iso2 = (qs.get("country") || "").toLowerCase().replace(/[^a-z]/g, "");
+    if (!iso2) return alert("Open a specific country (?country=xx) first before global embed.");
+    const localOvs = JSON.parse(localStorage.getItem(`erby_quality_overrides_${iso2}`) || "{}");
+    const entries = Object.entries(localOvs);
+    if (!entries.length) return alert(`No local manual overrides found for ${iso2.toUpperCase()}.`);
+    if (["localhost", "127.0.0.1"].includes(location.hostname)) {
+      try {
+        const res = await fetch("/api/global-embed", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ iso2, overrides: localOvs }) });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return alert(`Embedded, committed, and pushed ${entries.length} overrides for ${iso2.toUpperCase()}!`);
+      } catch (err) {
+        return alert("Local global-embed failed: " + err.message);
+      }
+    }
+    let token = localStorage.getItem("erby_gh_token") || "";
+    if (!token) {
+      token = (prompt("Enter GitHub Personal Access Token (Contents: Read & Write on pavlk/erby):") || "").trim();
+      if (!token) return;
+      localStorage.setItem("erby_gh_token", token);
+    }
+    const apiUrl = `https://github.com{iso2}/quality_overrides.tsv`;
+    const headers = { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" };
+    try {
+      let sha = null, merged = new Map();
+      const getRes = await fetch(apiUrl, { headers });
+      if (getRes.ok) {
+        const data = await getRes.json();
+        sha = data.sha;
+        const decoded = decodeURIComponent(escape(atob(data.content.replace(/\n/g, ""))));
+        for (const line of decoded.split("\n")) {
+          const [k, v] = line.split("\t");
+          if (k && v) merged.set(k.trim(), v.trim());
+        }
+      } else if (getRes.status === 401 || getRes.status === 403) {
+        localStorage.removeItem("erby_gh_token");
+        return alert("GitHub token rejected (401/403). Cleared saved token—press Ctrl+Shift+E again to re-enter.");
+      }
+      for (const [k, v] of entries) merged.set(k, v);
+      const tsv = Array.from(merged.entries()).map(([k, v]) => `${k}\t${v}`).join("\n") + "\n";
+      const content = btoa(unescape(encodeURIComponent(tsv)));
+      const body = { message: `Embed ${entries.length} manual overrides for ${iso2.toUpperCase()}`, content, branch: "main" };
+      if (sha) body.sha = sha;
+      const putRes = await fetch(apiUrl, { method: "PUT", headers, body: JSON.stringify(body) });
+      if (!putRes.ok) throw new Error(`HTTP ${putRes.status}`);
+      alert(`Embedded ${entries.length} manual overrides for ${iso2.toUpperCase()} to GitHub! Live site will auto-redeploy in ~45s.`);
+    } catch (err) {
+      alert("Global embed failed: " + err.message);
+    }
+  });
+</script>
 </body>
 </html>
 
