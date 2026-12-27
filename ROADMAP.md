@@ -16,4 +16,4 @@
 - [x] **Step 8 — Multi-Feature Evaluation Learning (`Learn.elm` + `./go --eval`)**: Expanded `Learn.elm` weights (`prefixes`, `exts`, `shapes`, `sources`, `tokens`, and `@rule:` / `@shape-rule:` training) and added `./go --eval` Precision@1 and Recall benchmark (`86.3%` macro Prec@1 across 146 countries).
 
 ## Next Steps (In Order)
-- All planned roadmap milestones are complete! Ready for full 205-country discovery (`./go --world`) and deployment (`./go --deploy`).
+1. **Step 9 — Cross-Place Duplicate Coat & Placeholder Purge (`data/ru/` + `Codegen.elm`)**: Inspect why repeated/shared coats across places (such as Russia's 1,000 places) bypassed `contentHash` suppression, fix perceptual/normalized SVG & raster duplicate detection across places, and re-run `Codegen.elm` across all countries.
