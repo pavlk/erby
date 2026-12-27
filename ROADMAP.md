@@ -17,4 +17,6 @@
 - [x] **Step 9 — Cross-Place Duplicate Coat & Non-Latin Slug Purge (`Wikidata.elm` + `Codegen.elm`)**: Fixed `slugify` in `Wikidata.elm` to preserve Cyrillic/Unicode letters instead of collapsing to `place.svg`, purged collided `place.*` files, and refreshed `contentHash` duplicate suppression across all countries.
 
 ## Next Steps (In Order)
-- All planned roadmap milestones are complete! Ready for full discovery on Russia/non-Latin countries (`ISO2=ru ./go --slow`) and deployment (`./go --deploy`).
+1. **Step 10 — Align Australia Polygon & Pin on World Map (`data/meta/world.svg` + `countries/index.json`)**: Fix Australia's polygon/pin coordinate offset on the world map so hover, selection, and pin align 1:1.
+2. **Step 11 — Slender Shield Aspect Ratio (`Audit.elm`) & Czechia (`cz`) `P94` Completion**: Relax the minimum shield aspect ratio in `Audit.elm` (`0.58`–`1.35`) so slender Gothic/CorelDRAW shields classify as `good` instead of `noisy`, raise `cz` `targetGood` to `2500`, and run `ISO2=cz ./go --slow` to download the remaining 875 Czech `P94` coats.
+3. **Step 12 — Populate Russia (`ru`) 2,134 Distinct Cyrillic Coats**: Run `ISO2=ru ./go --slow` to download all 2,134 distinct Russian coats now that `slugify` preserves Cyrillic filenames.
