@@ -1,91 +1,753 @@
 [
   {
-    "name": "Cova Figueira",
-    "region": "Okres Cape Verde",
-    "lat": 14.889902777,
-    "lon": -24.293958333,
-    "file": "",
+    "name": "Mindelo",
+    "region": "São Vicente",
+    "lat": 16.891352777,
+    "lon": -24.987983333,
+    "file": "Old coat of arms of Mindelo.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/cv/media/coats/mindelo.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d4271e3707845930",
+    "alternatives": [
+      {
+        "file": "mindelo.svg",
+        "commons": "Old coat of arms of Mindelo.svg"
+      }
+    ]
   },
   {
-    "name": "Vila do Maio",
-    "region": "Okres Cape Verde",
+    "name": "Pedra Badejo",
+    "region": "Santa Cruz",
     "lat": 15.1375,
-    "lon": -23.208333333,
+    "lon": -23.533333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/cv/media/coats/pedra-badejo.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b6f97b84d1263f34",
+    "alternatives": [
+      {
+        "file": "pedra-badejo.svg",
+        "commons": "Coat_of_arms_of_Cape_Verde.svg"
+      }
+    ]
+  },
+  {
+    "name": "Picos",
+    "region": "São Salvador do Mundo",
+    "lat": 15.083333333,
+    "lon": -23.633333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cv/media/coats/picos.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ca15e7ef779e8523",
+    "alternatives": [
+      {
+        "file": "picos.alt1.svg",
+        "commons": "Brasão_do_Piauí.svg"
+      },
+      {
+        "file": "picos.jpg",
+        "commons": "Novo_Brasão_de_Picos-PI.jpg"
+      }
+    ]
   },
   {
     "name": "Praia",
-    "region": "Okres Cape Verde",
+    "region": "Praia",
     "lat": 14.917719444,
     "lon": -23.509155555,
     "file": "Coat of Arms of Praia.svg",
     "flagFile": "Flag of Praia.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/cv/media/coats/praia.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f9f56d0c3c58fcba",
+    "alternatives": [
+      {
+        "file": "praia.svg",
+        "commons": "Coat of Arms of Praia.svg"
+      }
+    ]
   },
   {
-    "name": "Ribeira Brava",
-    "region": "Okres Cape Verde",
-    "lat": 16.615980555,
-    "lon": -24.298347222,
+    "name": "Rabil",
+    "region": "Santa Isabel (Boa Vista)",
+    "lat": 16.129291666,
+    "lon": -22.886622222,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/cv/media/coats/rabil.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "rabil.svg",
+        "commons": "Symbol_category_class.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sal Rei",
+    "region": "Boa Vista",
+    "lat": 16.176044444,
+    "lon": -22.917077777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cv/media/coats/sal-rei.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "sal-rei.svg",
+        "commons": "Symbol_category_class.svg"
+      }
+    ]
+  },
+  {
+    "name": "Santa Maria",
+    "region": "Sal",
+    "lat": 16.6,
+    "lon": -22.904166666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cv/media/coats/santa-maria.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7f4e6f3a86a21ab0",
+    "alternatives": [
+      {
+        "file": "santa-maria.alt4.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "santa-maria.alt3.svg",
+        "commons": "Emblem_of_the_Papacy_SE.svg"
+      },
+      {
+        "file": "santa-maria.svg",
+        "commons": "Christianity_symbols.svg"
+      },
+      {
+        "file": "santa-maria.alt1.svg",
+        "commons": "Symbol_portal_class.svg"
+      },
+      {
+        "file": "santa-maria.alt5.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "santa-maria.alt2.svg",
+        "commons": "Symbol_venus.svg"
+      }
+    ]
   },
   {
     "name": "São Domingos",
-    "region": "Okres Cape Verde",
+    "region": "São Domingos",
     "lat": 15.025,
     "lon": -23.5625,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/cv/media/coats/s-o-domingos.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "alternatives": [
+      {
+        "file": "s-o-domingos.svg",
+        "commons": "Wikiquote-logo.svg"
+      }
+    ]
   },
   {
-    "name": "Ribeira Grande",
-    "region": "Okres Cape Verde",
-    "lat": 17.182744444,
-    "lon": -25.065494444,
+    "name": "Vila das Pombas",
+    "region": "Paul",
+    "lat": 17.145833333,
+    "lon": -25.0125,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/cv/media/coats/vila-das-pombas.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b6f97b84d1263f34",
+    "alternatives": [
+      {
+        "file": "vila-das-pombas.svg",
+        "commons": "Coat_of_arms_of_Cape_Verde.svg"
+      }
+    ]
   },
   {
-    "name": "São Filipe",
-    "region": "Okres Cape Verde",
-    "lat": 14.89659863,
-    "lon": -24.49549913,
+    "name": "Vila do Maio",
+    "region": "Maio",
+    "lat": 15.1375,
+    "lon": -23.208333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/cv/media/coats/vila-do-maio.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b6f97b84d1263f34",
+    "alternatives": [
+      {
+        "file": "vila-do-maio.svg",
+        "commons": "Coat_of_arms_of_Cape_Verde.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bafureira",
+    "region": "Boa Vista",
+    "lat": 16.18333333,
+    "lon": -22.83333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/bafureira.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "bafureira.svg",
+        "commons": "Symbol_category_class.svg"
+      }
+    ]
+  },
+  {
+    "name": "Belém",
+    "region": "Cabo Verde",
+    "lat": 16.633,
+    "lon": -24.227,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/belem.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7f4e6f3a86a21ab0",
+    "alternatives": [
+      {
+        "file": "belem.alt3.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "belem.alt1.svg",
+        "commons": "Christianity_symbols.svg"
+      },
+      {
+        "file": "belem.alt2.svg",
+        "commons": "Symbol_portal_class.svg"
+      },
+      {
+        "file": "belem.jpg",
+        "commons": "Brasão_de_Belém_do_Pará.png"
+      }
+    ]
+  },
+  {
+    "name": "Cabo Verde",
+    "region": "Cape Verde",
+    "lat": 15.3,
+    "lon": -23.7,
+    "file": "Coat of arms of Cape Verde.svg",
+    "flagFile": "Flag of Cape Verde (10-17).svg",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/cabo-verde.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b6f97b84d1263f34",
+    "alternatives": [
+      {
+        "file": "cabo-verde.alt2.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "cabo-verde.alt1.svg",
+        "commons": "Symbol_portal_class.svg"
+      },
+      {
+        "file": "cabo-verde.alt4.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "cabo-verde.alt6.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "cabo-verde.svg",
+        "commons": "Coat of arms of Cape Verde.svg"
+      },
+      {
+        "file": "cabo-verde.alt3.svg",
+        "commons": "Scholia_logo.svg"
+      },
+      {
+        "file": "cabo-verde.alt5.svg",
+        "commons": "Wikinews-logo.svg"
+      },
+      {
+        "file": "cabo-verde.alt7.jpg",
+        "commons": "Wiktionary-logo-pt.png"
+      }
+    ]
+  },
+  {
+    "name": "Cachaço",
+    "region": "Porto Novo",
+    "lat": 17.05,
+    "lon": -25.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/cacha-o.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:692bea93d54d3841",
+    "alternatives": [
+      {
+        "file": "cacha-o.svg",
+        "commons": "Wiktionary-logo.svg"
+      }
+    ]
+  },
+  {
+    "name": "Calabaceira",
+    "region": "Ribeira Grande de Santiago",
+    "lat": 14.932,
+    "lon": -23.595,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/calabaceira.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:06a124754e37252e",
+    "alternatives": [
+      {
+        "file": "calabaceira.svg",
+        "commons": "Wikispecies-logo.svg"
+      },
+      {
+        "file": "calabaceira.alt1.svg",
+        "commons": "Wiktionary-logo.svg"
+      }
+    ]
+  },
+  {
+    "name": "Corvo",
+    "region": "Cape Verde",
+    "lat": 14.999,
+    "lon": -24.305,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/corvo.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "corvo.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Lem",
+    "region": "Cape Verde",
+    "lat": 14.8784,
+    "lon": -24.6958,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/lem.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "alternatives": [
+      {
+        "file": "lem.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "lem.alt1.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Morro",
+    "region": "Maio",
+    "lat": 15.18333333,
+    "lon": -23.23333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/morro.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "morro.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mosteiros",
+    "region": "Mosteiros",
+    "lat": 15.03433,
+    "lon": -24.32532,
+    "file": "Brasão de Mosteiros.png",
+    "flagFile": "Flag of Mosteiros, Cabo Verde.svg",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/mosteiros.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:692bea93d54d3841",
+    "alternatives": [
+      {
+        "file": "mosteiros.alt1.svg",
+        "commons": "Wiktionary-logo.svg"
+      },
+      {
+        "file": "mosteiros.jpg",
+        "commons": "Brasão de Mosteiros.png"
+      }
+    ]
+  },
+  {
+    "name": "República das Ilhas de Cabo Verde",
+    "region": "Cape Verde",
+    "lat": 15.916666666,
+    "lon": -24.083333333,
+    "file": "Coat of arms of Cape Verde (1975–1992).svg",
+    "flagFile": "Flag of Cape Verde (1975–1992).svg",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/republica-das-ilhas-de-cabo-verde.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:410adec4b81cd1e3",
+    "alternatives": [
+      {
+        "file": "republica-das-ilhas-de-cabo-verde.svg",
+        "commons": "Coat of arms of Cape Verde (1975–1992).svg"
+      }
+    ]
+  },
+  {
+    "name": "Sal",
+    "region": "Ilhas de Barlavento",
+    "lat": 16.75416667,
+    "lon": -22.94583333,
+    "file": "Coat of Arms of Sal, Cape Verde.svg",
+    "flagFile": "Flag Sal Cape Verde.png",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/sal.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:41df347caea72abb",
+    "alternatives": [
+      {
+        "file": "sal.alt2.svg",
+        "commons": "Coat_of_Arms_of_Salamanca.svg"
+      },
+      {
+        "file": "sal.svg",
+        "commons": "Coat of Arms of Sal, Cape Verde.svg"
+      },
+      {
+        "file": "sal.alt3.svg",
+        "commons": "Coat_of_Arms_of_Salatiga_(1930_-_shield).svg"
+      },
+      {
+        "file": "sal.alt1.svg",
+        "commons": "Emblem_of_Saleha,_Raja_Isteri_of_Brunei_(Order_of_the_Seraphim.svg"
+      },
+      {
+        "file": "sal.alt7.svg",
+        "commons": "Wikibooks-logo.svg"
+      },
+      {
+        "file": "sal.alt5.svg",
+        "commons": "Coat_of_Arms_of_Salacgrīvas_novads.svg"
+      },
+      {
+        "file": "sal.alt4.svg",
+        "commons": "Coat_of_Arms_of_Salamanca_Province.svg"
+      },
+      {
+        "file": "sal.alt6.jpg",
+        "commons": "Coat_of_Arms_of_Sal,_Cape_Verde.png"
+      }
+    ]
+  },
+  {
+    "name": "São Vicente",
+    "region": "Ilhas de Barlavento",
+    "lat": 16.85,
+    "lon": -24.97,
+    "file": "Coat of Arms of São Vicente.png",
+    "flagFile": "Flag of São Vicente municipality.gif",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/s-o-vicente.alt1.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "s-o-vicente.alt1.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "s-o-vicente.jpg",
+        "commons": "Coat of Arms of São Vicente.png"
+      }
+    ]
+  },
+  {
+    "name": "Porto Novo",
+    "region": "Porto Novo",
+    "lat": 17.020833333,
+    "lon": -25.066666666,
+    "file": "Brasão de Porto Novo.png",
+    "flagFile": "Bandeira Porto Novo.gif",
+    "tier": "town",
+    "localPath": "data/cv/media/coats/porto-novo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x757:f7ebd3b0bdfd977f",
+    "alternatives": [
+      {
+        "file": "porto-novo.jpg",
+        "commons": "Brasão de Porto Novo.png"
+      }
+    ]
+  },
+  {
+    "name": "Ribeira Brava",
+    "region": "concelho de Ribeira Brava",
+    "lat": 16.615980555,
+    "lon": -24.298347222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cv/media/coats/ribeira-brava.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:283b77633da9d6c0",
+    "alternatives": [
+      {
+        "file": "ribeira-brava.jpg",
+        "commons": "Coat_of_Arms_of_Ribeira_Brava.png"
+      }
+    ]
+  },
+  {
+    "name": "Fragata",
+    "region": "Tarrafal de São Nicolau",
+    "lat": 16.645,
+    "lon": -24.367,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/fragata.svg",
+    "coatQuality": "low",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "unknown",
+    "shapeRule": "src:wiki|shape:unknown|res:lo",
+    "contentHash": "svg:SVG:4941d02b06b35e68",
+    "alternatives": [
+      {
+        "file": "fragata.svg",
+        "commons": "Military_symbol.svg"
+      }
+    ]
+  },
+  {
+    "name": "São Filipe (concelho de Cabo Verde)",
+    "region": "Ilhas de Sotavento",
+    "lat": 14.895111111,
+    "lon": -24.500444444,
+    "file": "Brasão de São Filipe.png",
+    "flagFile": "Bandeira São Filipe.gif",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/s-o-filipe-concelho-de-cabo-verde.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x755:3350860dc94ee53d",
+    "alternatives": [
+      {
+        "file": "s-o-filipe-concelho-de-cabo-verde.jpg",
+        "commons": "Brasão de São Filipe.png"
+      }
+    ]
+  },
+  {
+    "name": "concelho de Ribeira Brava",
+    "region": "Ilhas de Barlavento",
+    "lat": 16.615852777,
+    "lon": -24.298288888,
+    "file": "Coat of Arms of Ribeira Brava.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/concelho-de-ribeira-brava.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x800:283b77633da9d6c0",
+    "alternatives": [
+      {
+        "file": "concelho-de-ribeira-brava.jpg",
+        "commons": "Coat of Arms of Ribeira Brava.png"
+      }
+    ]
+  },
+  {
+    "name": "Cidade Velha",
+    "region": "Ribeira Grande de Santiago",
+    "lat": 14.916666666,
+    "lon": -23.604166666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cv/media/coats/cidade-velha.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:lo",
+    "contentHash": "jpg:100x10:38d5bfcd26a91632",
+    "alternatives": [
+      {
+        "file": "cidade-velha.jpg",
+        "commons": "Cidade_Velha_-_Fischerboote_am_Strand.JPG"
+      }
+    ]
+  },
+  {
+    "name": "Tarrafal",
+    "region": "Tarrafal",
+    "lat": 15.266666666,
+    "lon": -23.75,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cv/media/coats/tarrafal.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:lo",
+    "contentHash": "jpg:100x10:84495c6d0286f59c",
+    "alternatives": [
+      {
+        "file": "tarrafal.jpg",
+        "commons": "Tarrafal_-_Hafenbucht_mit_Fischerbooten.JPG"
+      },
+      {
+        "file": "tarrafal.alt2.jpg",
+        "commons": "Tarrafal_-_Hafenbucht_mit_Fischerbooten_03.JPG"
+      },
+      {
+        "file": "tarrafal.alt1.jpg",
+        "commons": "Tarrafal_-_Hafenbucht_mit_Fischerbooten_02.JPG"
+      }
+    ]
+  },
+  {
+    "name": "Tarrafal de São Nicolau",
+    "region": "Tarrafal de São Nicolau",
+    "lat": 16.566666666,
+    "lon": -24.355555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cv/media/coats/tarrafal-de-s-o-nicolau.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:lo",
+    "contentHash": "jpg:100x10:1f6a6370929b8b2f",
+    "alternatives": [
+      {
+        "file": "tarrafal-de-s-o-nicolau.jpg",
+        "commons": "Tarrafal_Fischerboote_IMG_4193a_Boot.jpg"
+      }
+    ]
   },
   {
     "name": "Assomada",
-    "region": "Okres Cape Verde",
+    "region": "Santa Catarina",
     "lat": 15.094880555,
     "lon": -23.665394444,
     "file": "",
@@ -93,95 +755,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Pedra Badejo",
-    "region": "Okres Cape Verde",
-    "lat": 15.1375,
-    "lon": -23.533333333,
+    "name": "Barreiro",
+    "region": "Maio",
+    "lat": 15.13333333,
+    "lon": -23.16666667,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Nova Sintra",
-    "region": "Okres Cape Verde",
-    "lat": 14.870833333,
-    "lon": -24.695833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Santa Maria",
-    "region": "Okres Cape Verde",
-    "lat": 16.6,
-    "lon": -22.904166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Mindelo",
-    "region": "Okres Cape Verde",
-    "lat": 16.891352777,
-    "lon": -24.987983333,
-    "file": "Old coat of arms of Mindelo.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Vila das Pombas",
-    "region": "Okres Cape Verde",
-    "lat": 17.145833333,
-    "lon": -25.0125,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Sal Rei",
-    "region": "Okres Cape Verde",
-    "lat": 16.176044444,
-    "lon": -22.917077777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Espargos",
-    "region": "Okres Cape Verde",
-    "lat": 16.754583333,
-    "lon": -22.945277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Calheta de São Miguel",
-    "region": "Okres Cape Verde",
+    "region": "São Miguel",
     "lat": 15.1875,
     "lon": -23.591666666,
     "file": "",
@@ -189,35 +787,447 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Tarrafal",
-    "region": "Okres Cape Verde",
-    "lat": 15.266666666,
-    "lon": -23.75,
+    "name": "Chã de Igreja",
+    "region": "Ribeira Grande",
+    "lat": 17.1581775,
+    "lon": -25.1643562,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Porto Novo",
-    "region": "Okres Cape Verde",
-    "lat": 17.020833333,
-    "lon": -25.066666666,
+    "name": "Chã de Tanque",
+    "region": "Santa Catarina",
+    "lat": 15.0922,
+    "lon": -23.7024,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Coculi",
+    "region": "Ribeira Grande",
+    "lat": 17.165,
+    "lon": -25.098,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cova Figueira",
+    "region": "Santa Catarina do Fogo",
+    "lat": 14.889902777,
+    "lon": -24.293958333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Espargos",
+    "region": "Sal",
+    "lat": 16.754583333,
+    "lon": -22.945277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Fajã de Baixo (Cabo Verde)",
+    "region": "concelho de Ribeira Brava",
+    "lat": 16.648,
+    "lon": -24.323,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "João Teves",
+    "region": "São Lourenço dos Órgãos",
+    "lat": 15.066666666,
+    "lon": -23.591666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Juncalinho",
+    "region": "concelho de Ribeira Brava",
+    "lat": 16.616666666,
+    "lon": -24.133333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Lajedo",
+    "region": "Porto Novo",
+    "lat": 17.0232,
+    "lon": -25.1657,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nova Sintra",
+    "region": "Brava",
+    "lat": 14.870833333,
+    "lon": -24.695833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Palmeira",
+    "region": "Sal",
+    "lat": 16.75777778,
+    "lon": -22.98083333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Patim",
+    "region": "São Filipe (concelho de Cabo Verde)",
+    "lat": 14.866666666,
+    "lon": -24.433333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ponta Verde (Cabo Verde)",
+    "region": "São Filipe (concelho de Cabo Verde)",
+    "lat": 14.985,
+    "lon": -24.461,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ponta do Sol",
+    "region": "Ribeira Grande",
+    "lat": 17.201755555,
+    "lon": -25.091452777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Porto Formoso (Cabo Verde)",
+    "region": "Tarrafal",
+    "lat": 15.248,
+    "lon": -23.664,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Praia Branca",
+    "region": "Tarrafal de São Nicolau",
+    "lat": 16.65,
+    "lon": -24.4,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Q119208614",
+    "region": "Santa Catarina",
+    "lat": 15.1504,
+    "lon": -23.6858,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ribeira Grande",
+    "region": "Ribeira Grande",
+    "lat": 17.182744444,
+    "lon": -25.065494444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ribeira da Barca",
+    "region": "Santa Catarina",
+    "lat": 15.133333333,
+    "lon": -23.766666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ribeira da Prata",
+    "region": "Tarrafal",
+    "lat": 15.229,
+    "lon": -23.745,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "São Filipe",
+    "region": "Nossa Senhora da Conceição (Fogo)",
+    "lat": 14.89659863,
+    "lon": -24.49549913,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Achada Leite",
+    "region": "Santa Catarina",
+    "lat": 15.1166,
+    "lon": -23.7669,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Achada Leitão",
+    "region": "Cabo Verde",
+    "lat": 15.097,
+    "lon": -23.618,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Achada Lem",
+    "region": "Santa Catarina",
+    "lat": 15.1412,
+    "lon": -23.6801,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Achada Longueira",
+    "region": "Tarrafal",
+    "lat": 15.232,
+    "lon": -23.7155,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Achada Ponta",
+    "region": "Santa Cruz",
+    "lat": 15.1045,
+    "lon": -23.506,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "As Hortas",
+    "region": "São Filipe (concelho de Cabo Verde)",
+    "lat": 14.965,
+    "lon": -24.474,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Baía das Gatas",
-    "region": "Okres Cape Verde",
+    "region": "São Vicente",
     "lat": 16.90375,
     "lon": -24.910555555,
     "file": "",
@@ -225,11 +1235,47 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Belém, Santiago",
+    "region": "Cape Verde",
+    "lat": 14.9977,
+    "lon": -23.656,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cabo da Ribeira",
+    "region": "Paul",
+    "lat": 17.1196,
+    "lon": -25.0519,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cascabulho",
-    "region": "Okres Cape Verde",
+    "region": "Maio",
     "lat": 15.26666667,
     "lon": -23.18333333,
     "file": "",
@@ -237,83 +1283,47 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Mosteiros",
-    "region": "Okres Cape Verde",
-    "lat": 15.03433,
-    "lon": -24.32532,
+    "name": "Chã das Pedras",
+    "region": "Ribeira Grande",
+    "lat": 17.1244,
+    "lon": -25.1131,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Santo António",
-    "region": "Okres Cape Verde",
-    "lat": 15.275,
-    "lon": -23.123,
+    "name": "Cova Matinho",
+    "region": "Cape Verde",
+    "lat": 14.91666667,
+    "lon": -24.31666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "São Lourenço dos Órgãos (Santiago)",
-    "region": "Okres Cape Verde",
-    "lat": 15.08215,
-    "lon": -23.52877,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Bafureira",
-    "region": "Okres Cape Verde",
-    "lat": 16.18333333,
-    "lon": -22.83333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Morro",
-    "region": "Okres Cape Verde",
-    "lat": 15.18333333,
-    "lon": -23.23333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Milho Branco",
-    "region": "Okres Cape Verde",
-    "lat": 15.02745,
-    "lon": -23.5176,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Curral Velho, Santiago",
-    "region": "Okres Cape Verde",
+    "region": "Tarrafal",
     "lat": 15.211,
     "lon": -23.71085,
     "file": "",
@@ -321,6 +1331,218 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Espinho Branco",
+    "region": "São Miguel",
+    "lat": 15.2088,
+    "lon": -23.6348,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Feijoal, Fogo",
+    "region": "Mosteiros",
+    "lat": 15.0292,
+    "lon": -24.329,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Figueira Muita",
+    "region": "Tarrafal",
+    "lat": 15.2081,
+    "lon": -23.7407,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Figueiral",
+    "region": "Paul",
+    "lat": 17.1382,
+    "lon": -25.0309,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Lagoa",
+    "region": "Cape Verde",
+    "lat": 17.087,
+    "lon": -25.138,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Levada dos Órgãos",
+    "region": "Cape Verde",
+    "lat": 15.07,
+    "lon": -23.5633,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Milho Branco",
+    "region": "São Domingos",
+    "lat": 15.02745,
+    "lon": -23.5176,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Q12013291",
+    "region": "Cape Verde",
+    "lat": 14.93467,
+    "lon": -23.51263,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Q16596360",
+    "region": "Cape Verde",
+    "lat": 17.1833,
+    "lon": -25.0625,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Santo António",
+    "region": "Cabo Verde",
+    "lat": 15.275,
+    "lon": -23.123,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Santo António, Fogo, Cape Verde",
+    "region": "Cabo Verde",
+    "lat": 14.944,
+    "lon": -24.48,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "São Francisco",
+    "region": "Praia",
+    "lat": 14.979,
+    "lon": -23.493,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "São Lourenço dos Órgãos (Santiago)",
+    "region": "São Lourenço dos Órgãos",
+    "lat": 15.08215,
+    "lon": -23.52877,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

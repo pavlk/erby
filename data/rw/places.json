@@ -1,7 +1,7 @@
 [
   {
     "name": "Butare",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Huye",
     "lat": -2.6,
     "lon": 29.75,
     "file": "",
@@ -9,68 +9,61 @@
     "tier": "town",
     "localPath": "data/rw/media/coats/butare.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
-        "file": "butare.jpg",
-        "commons": "Ruanda_-_Diocesi_di_Butare.png",
-        "sources": [
-          "swwiki"
-        ]
+        "file": "butare.alt4.svg",
+        "commons": "butare.alt4.svg"
       },
       {
-        "file": "butare.alt1.jpg",
-        "commons": "Butare.jpg",
-        "sources": [
-          "swwiki",
-          "enwiki"
-        ]
+        "file": "butare.svg",
+        "commons": "butare.svg"
       },
       {
         "file": "butare.alt2.jpg",
-        "commons": "Université_nationale_du_Rwanda_à_Butare.JPG",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "butare.alt2.jpg"
       },
       {
         "file": "butare.alt3.jpg",
-        "commons": "National_Museum_of_Rwanda_-_Butare_-_Flickr_-_Dave_Proffer_(3).jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "butare.alt3.jpg"
       },
       {
-        "file": "butare.alt4.svg",
-        "commons": "Africa_(orthographic_projection).svg",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "butare.alt1.jpg",
+        "commons": "butare.alt1.jpg"
+      },
+      {
+        "file": "butare.jpg",
+        "commons": "butare.jpg"
       }
     ]
   },
   {
     "name": "Nyanza",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Nyanza",
     "lat": -2.351666666,
     "lon": 29.750833333,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/rw/media/coats/nyanza.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "nyanza.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "nyanza.svg"
       }
     ]
   },
   {
     "name": "Masaka",
-    "region": "Okres Rwanda",
+    "region": "Kigali",
     "lat": -1.99555556,
     "lon": 30.19166667,
     "file": "",
@@ -78,48 +71,36 @@
     "tier": "village",
     "localPath": "data/rw/media/coats/masaka.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7a2dc354b6569948",
     "alternatives": [
       {
         "file": "masaka.svg",
-        "commons": "Masaka_District_in_Uganda.svg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "masaka.alt1.jpg",
-        "commons": "Wikipedia_masaka_town.jpg",
-        "sources": [
-          "swwiki",
-          "enwiki"
-        ]
-      },
-      {
-        "file": "masaka.alt2.jpg",
-        "commons": "A_street_view_in_Masaka_town_02.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "masaka.svg"
       },
       {
         "file": "masaka.alt3.jpg",
-        "commons": "Villa_Maria_Catholic_parish_Masaka.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "masaka.alt3.jpg"
+      },
+      {
+        "file": "masaka.alt2.jpg",
+        "commons": "masaka.alt2.jpg"
+      },
+      {
+        "file": "masaka.alt1.jpg",
+        "commons": "masaka.alt1.jpg"
       },
       {
         "file": "masaka.alt4.jpg",
-        "commons": "Masaka_city_clock_tower.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "masaka.alt4.jpg"
       }
     ]
   },
   {
     "name": "Mbogo",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Rulindo",
     "lat": -1.742777777,
     "lon": 29.966111111,
     "file": "",
@@ -127,293 +108,405 @@
     "tier": "village",
     "localPath": "data/rw/media/coats/mbogo.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:06a124754e37252e",
+    "alternatives": [
+      {
+        "file": "mbogo.svg",
+        "commons": "mbogo.svg"
+      }
+    ]
+  },
+  {
+    "name": "Musha",
+    "region": "Rwanda",
+    "lat": -1.9158,
+    "lon": 30.3419,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/rw/media/coats/musha.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "musha.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Rwanda",
+    "region": "Rwanda",
+    "lat": -2,
+    "lon": 30,
+    "file": "Coat of arms of Rwanda.svg",
+    "flagFile": "Flag of Rwanda.svg",
+    "tier": "village",
+    "localPath": "data/rw/media/coats/rwanda.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c07a549cedbb0bed",
+    "alternatives": [
+      {
+        "file": "rwanda.svg",
+        "commons": "Coat of arms of Rwanda.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sake",
+    "region": "Rwanda",
+    "lat": -2.210555555,
+    "lon": 30.374722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/rw/media/coats/sake.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:2fe578c92b5b3898",
+    "alternatives": [
+      {
+        "file": "sake.svg",
+        "commons": "Emblem_of_Sakegawa,_Yamagata.svg"
+      },
+      {
+        "file": "sake.alt2.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "sake.alt4.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "sake.alt1.svg",
+        "commons": "Symbol_list_class.svg"
+      },
+      {
+        "file": "sake.alt3.jpg",
+        "commons": "Emblem_of_Sakegawa,_Yamagata.jpg"
+      }
+    ]
   },
   {
     "name": "Save",
-    "region": "Okres Rwanda",
+    "region": "Gisagara",
     "lat": -2.546059,
     "lon": 29.772134,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/rw/media/coats/save.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "save.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "save.svg"
       },
       {
         "file": "save.alt1.svg",
-        "commons": "Vector_search_icon.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "save.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Tare",
+    "region": "Wilaya ya Rulindo",
+    "lat": -1.715555555,
+    "lon": 29.914444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/rw/media/coats/tare.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "tare.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
       }
     ]
   },
   {
     "name": "Tumba",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Rulindo",
     "lat": -1.694444444,
     "lon": 29.948333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/rw/media/coats/tumba.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "tumba.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "tumba.svg"
       }
     ]
   },
   {
     "name": "Zaza",
-    "region": "Okres Rwanda",
+    "region": "Rwanda",
     "lat": -2.16965,
     "lon": 30.42621,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/rw/media/coats/zaza.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
         "file": "zaza.svg",
-        "commons": "Wiktionary-logo-en-v2.svg",
-        "sources": [
-          "enwiki"
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Kigali",
-    "region": "Okres Rwanda",
-    "lat": -1.9525,
-    "lon": 30.115,
-    "file": "Sealofkigali.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/rw/media/coats/kigali.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "kigali.jpg",
-        "commons": "Sealofkigali.png",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "kigali.alt1.jpg",
-        "commons": "KigaliSuburbs.png",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "kigali.alt2.jpg",
-        "commons": "MototaxisKigali(november2022).png",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "kigali.alt3.jpg",
-        "commons": "Kigali.jpg",
-        "sources": [
-          "swwiki"
-        ]
-      },
-      {
-        "file": "kigali.alt4.jpg",
-        "commons": "High_Angle_View_Of_Kigali_City_Street_on_November_29,_2018._Emmanuel_Kwizera.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "kigali.alt5.jpg",
-        "commons": "RW_Kigali_(79)_(17073005440).jpg",
-        "sources": [
-          "enwiki"
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Byumba",
-    "region": "Okres Rwanda",
-    "lat": -1.579444444,
-    "lon": 30.069444444,
-    "file": "Rwanda_Byumba.PNG",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/rw/media/coats/byumba.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "byumba.jpg",
-        "commons": "Rwanda_Byumba.PNG",
-        "sources": [
-          "swwiki"
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Cyanika",
-    "region": "Okres Rwanda",
-    "lat": -1.437222222,
-    "lon": 29.710277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Gatuna",
-    "region": "Okres Rwanda",
-    "lat": -1.435,
-    "lon": 30.02111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Gikongoro",
-    "region": "Okres Rwanda",
-    "lat": -2.469722222,
-    "lon": 29.581388888,
-    "file": "Rwanda_Gikongoro.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/rw/media/coats/gikongoro.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "gikongoro.jpg",
-        "commons": "Rwanda_Gikongoro.png",
-        "sources": [
-          "swwiki"
-        ]
-      },
-      {
-        "file": "gikongoro.alt1.jpg",
-        "commons": "RW_Nyamagabe_(Gikongoro)_(2).jpg",
-        "sources": [
-          "swwiki",
-          "enwiki"
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Gisenyi",
-    "region": "Okres Rwanda",
-    "lat": -1.692777777,
-    "lon": 29.25,
-    "file": "Rwanda_Gisenyi.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/rw/media/coats/gisenyi.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "gisenyi.jpg",
-        "commons": "Rwanda_Gisenyi.png",
-        "sources": [
-          "swwiki"
-        ]
-      },
-      {
-        "file": "gisenyi.alt1.jpg",
-        "commons": "Lake_Kivu_shoreline_at_Gisenyi.jpg",
-        "sources": [
-          "swwiki",
-          "enwiki"
-        ]
-      },
-      {
-        "file": "gisenyi.alt2.svg",
-        "commons": "Africa_(orthographic_projection).svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "zaza.svg"
       }
     ]
   },
   {
     "name": "Kabuga",
-    "region": "Okres Rwanda",
+    "region": "Kigali",
     "lat": -1.97649,
     "lon": 30.2247,
-    "file": "Traditional_farm_workers,Kabuga.jpg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/rw/media/coats/kabuga.jpg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x461:5bd18be3b3fd2b26",
     "alternatives": [
       {
         "file": "kabuga.jpg",
-        "commons": "Traditional_farm_workers,Kabuga.jpg",
-        "sources": [
-          "swwiki",
-          "enwiki"
-        ]
+        "commons": "kabuga.jpg"
       }
     ]
   },
   {
-    "name": "Kagitumba",
-    "region": "Okres Rwanda",
-    "lat": -1.056,
-    "lon": 30.457,
+    "name": "Waoservanti",
+    "region": "Rwanda",
+    "lat": 41.898046132,
+    "lon": 12.445600596,
+    "file": "Coat of Arms of the Order of Friars Minor.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/rw/media/coats/waoservanti.svg",
+    "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "unknown",
+    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
+    "contentHash": "svg:SVG:438467b7563d8030",
+    "alternatives": [
+      {
+        "file": "waoservanti.svg",
+        "commons": "Coat of Arms of the Order of Friars Minor.svg"
+      }
+    ]
+  },
+  {
+    "name": "Byumba",
+    "region": "Wilaya ya Gicumbi",
+    "lat": -1.579444444,
+    "lon": 30.069444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/rw/media/coats/byumba.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:603x530:ee375422b3d0198b",
+    "alternatives": [
+      {
+        "file": "byumba.jpg",
+        "commons": "byumba.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Gikongoro",
+    "region": "Wilaya ya Nyamagabe",
+    "lat": -2.469722222,
+    "lon": 29.581388888,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/rw/media/coats/gikongoro.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:603x530:3233a5351d04721a",
+    "alternatives": [
+      {
+        "file": "gikongoro.alt1.jpg",
+        "commons": "gikongoro.alt1.jpg"
+      },
+      {
+        "file": "gikongoro.jpg",
+        "commons": "gikongoro.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Gisenyi",
+    "region": "Wilaya ya Rubavu",
+    "lat": -1.692777777,
+    "lon": 29.25,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/rw/media/coats/gisenyi.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:603x530:3d35a73e57a11ea6",
+    "alternatives": [
+      {
+        "file": "gisenyi.alt2.svg",
+        "commons": "gisenyi.alt2.svg"
+      },
+      {
+        "file": "gisenyi.alt1.jpg",
+        "commons": "gisenyi.alt1.jpg"
+      },
+      {
+        "file": "gisenyi.jpg",
+        "commons": "gisenyi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kamembe",
+    "region": "Wilaya ya Rusizi",
+    "lat": -2.483333333,
+    "lon": 28.896666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/rw/media/coats/kamembe.jpg",
+    "coatQuality": "medium",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:483x400:445a3031109d9f43",
+    "alternatives": [
+      {
+        "file": "kamembe.jpg",
+        "commons": "kamembe.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Birambo",
+    "region": "Rwanda",
+    "lat": -2.144444444,
+    "lon": 29.525,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Kamembe",
-    "region": "Okres Rwanda",
-    "lat": -2.483333333,
-    "lon": 28.896666666,
-    "file": "Ruanda_-_Diocesi_di_Cyangugu.png",
+    "name": "Gatare",
+    "region": "Wilaya ya Nyamagabe",
+    "lat": -2.3678,
+    "lon": 29.38115278,
+    "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/rw/media/coats/kamembe.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "kamembe.jpg",
-        "commons": "Ruanda_-_Diocesi_di_Cyangugu.png",
-        "sources": [
-          "swwiki"
-        ]
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kayonza",
+    "region": "Wilaya ya Kayonza",
+    "lat": -1.945555555,
+    "lon": 30.520277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kibeho",
+    "region": "Rwanda",
+    "lat": -2.650277777,
+    "lon": 29.556666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kibungo",
+    "region": "Mkoa wa Mashariki",
+    "lat": -2.160833333,
+    "lon": 30.544166666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Kibuye",
-    "region": "Okres Rwanda",
+    "region": "Mkoa wa Magharibi",
     "lat": -2.059444444,
     "lon": 29.348055555,
     "file": "",
@@ -421,11 +514,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kinigi",
+    "region": "Rwanda",
+    "lat": -1.4425,
+    "lon": 29.590277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Muhanga",
-    "region": "Okres Rwanda",
+    "region": "Ruanda-Urundi",
     "lat": -2.084166666,
     "lon": 29.751388888,
     "file": "",
@@ -433,23 +546,47 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Nemba",
-    "region": "Okres Rwanda",
-    "lat": -2.33,
-    "lon": 30.2025,
+    "name": "Musasa",
+    "region": "Wilaya ya Gakenke",
+    "lat": -1.8283361,
+    "lon": 29.8494886,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nyagatare",
+    "region": "Mkoa wa Mashariki",
+    "lat": -1.294722222,
+    "lon": 30.327222222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nyamasheke",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Nyamasheke",
     "lat": -2.3411,
     "lon": 29.0907,
     "file": "",
@@ -457,11 +594,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12374357",
-    "region": "Okres Rwanda",
+    "region": "Rwanda",
     "lat": -1.9575,
     "lon": 29.384166666,
     "file": "",
@@ -469,11 +610,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ruganda",
+    "region": "Rwanda",
+    "lat": -1.8025081,
+    "lon": 29.8943192,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ruhango",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Ruhango",
     "lat": -2.2325,
     "lon": 29.780277777,
     "file": "",
@@ -481,11 +642,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ruhengeri",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Musanze",
     "lat": -1.494444444,
     "lon": 29.641666666,
     "file": "",
@@ -493,23 +658,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Ruhwa",
-    "region": "Okres Rwanda",
-    "lat": -2.73111,
-    "lon": 29.0414,
+    "name": "Rushashi",
+    "region": "Wilaya ya Gakenke",
+    "lat": -1.73274,
+    "lon": 29.8579322,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rwamagana",
-    "region": "Okres Rwanda",
+    "region": "Mkoa wa Mashariki",
     "lat": -1.9525,
     "lon": 30.437777777,
     "file": "",
@@ -517,11 +690,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Rwimiyaga",
+    "region": "Mkoa wa Mashariki",
+    "lat": -1.228611111,
+    "lon": 30.430555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bigogwe",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Nyabihu",
     "lat": -1.618333333,
     "lon": 29.422777777,
     "file": "",
@@ -529,11 +722,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bugarama",
-    "region": "Okres Rwanda",
+    "region": "Rwanda",
     "lat": -2.6975,
     "lon": 29.006666666,
     "file": "",
@@ -541,11 +738,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Burega",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Rulindo",
     "lat": -1.7312,
     "lon": 30.03679,
     "file": "",
@@ -553,11 +754,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Busengo",
-    "region": "Okres Rwanda",
+    "region": "Mkoa wa Kaskazini",
     "lat": -1.670277777,
     "lon": 29.664444444,
     "file": "",
@@ -565,11 +770,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Busogo",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Musanze",
     "lat": -1.556666666,
     "lon": 29.539166666,
     "file": "",
@@ -577,11 +786,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Buyoga",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Rulindo",
     "lat": -1.689722222,
     "lon": 30.015277777,
     "file": "",
@@ -589,11 +802,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bwakira",
-    "region": "Okres Rwanda",
+    "region": "Rwanda",
     "lat": -2.18592,
     "lon": 29.55451,
     "file": "",
@@ -601,11 +818,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Byangabo",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Musanze",
     "lat": -1.563,
     "lon": 29.551,
     "file": "",
@@ -613,11 +834,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gasenyi",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Karongi",
     "lat": -2.176666666,
     "lon": 29.445277777,
     "file": "",
@@ -625,11 +850,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gashaki",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Musanze",
     "lat": -1.541944444,
     "lon": 29.744444444,
     "file": "",
@@ -637,11 +866,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Gatuna",
+    "region": "Wilaya ya Burera",
+    "lat": -1.435,
+    "lon": 30.02111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Juru",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Bugesera",
     "lat": -2.117777777,
     "lon": 30.246388888,
     "file": "",
@@ -649,11 +898,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kabarore",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Gatsibo",
     "lat": -1.618333333,
     "lon": 30.385,
     "file": "",
@@ -661,11 +914,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kabgayi",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Muhanga",
     "lat": -2.100718,
     "lon": 29.752243,
     "file": "",
@@ -673,23 +930,47 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Kinigi",
-    "region": "Okres Rwanda",
-    "lat": -1.4425,
-    "lon": 29.590277777,
+    "name": "Kagitumba",
+    "region": "Rwanda",
+    "lat": -1.056,
+    "lon": 30.457,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kibungo Municipality",
+    "region": "Rwanda",
+    "lat": -2.158333333,
+    "lon": 30.545833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Kiziba",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Gicumbi",
     "lat": -1.66758,
     "lon": 30.14519,
     "file": "",
@@ -697,11 +978,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Masoro",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Rulindo",
     "lat": -1.816666666,
     "lon": 30.060277777,
     "file": "",
@@ -709,11 +994,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mugina",
-    "region": "Okres Rwanda",
+    "region": "Kamonyi",
     "lat": -2.111944444,
     "lon": 29.952777777,
     "file": "",
@@ -721,11 +1010,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mukamira",
-    "region": "Okres Rwanda",
+    "region": "Mkoa wa Magharibi",
     "lat": -1.611111111,
     "lon": 29.496944444,
     "file": "",
@@ -733,11 +1026,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mulindi",
-    "region": "Okres Rwanda",
+    "region": "Rwanda",
     "lat": -1.47638889,
     "lon": 30.04027778,
     "file": "",
@@ -745,11 +1042,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Murambi",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Rulindo",
     "lat": -1.813333333,
     "lon": 30.045555555,
     "file": "",
@@ -757,23 +1058,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Musha",
-    "region": "Okres Rwanda",
-    "lat": -1.9158,
-    "lon": 30.3419,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mushubati",
-    "region": "Okres Rwanda",
+    "region": "Rwanda",
     "lat": -2.058889,
     "lon": 29.7275,
     "file": "",
@@ -781,11 +1074,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ndora",
-    "region": "Okres Rwanda",
+    "region": "Gisagara",
     "lat": -2.60333333,
     "lon": 29.83361111,
     "file": "",
@@ -793,11 +1090,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nemba",
+    "region": "Wilaya ya Bugesera",
+    "lat": -2.33,
+    "lon": 30.2025,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ngororero",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Ngororero",
     "lat": -1.865,
     "lon": 29.625,
     "file": "",
@@ -805,11 +1122,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ntarabana",
-    "region": "Okres Rwanda",
+    "region": "Rwanda",
     "lat": -1.766666666,
     "lon": 29.928055555,
     "file": "",
@@ -817,11 +1138,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ntarama",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Bugesera",
     "lat": -2.085833333,
     "lon": 30.035,
     "file": "",
@@ -829,11 +1154,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nyamata",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Bugesera",
     "lat": -2.195833333,
     "lon": 30.122222222,
     "file": "",
@@ -841,11 +1170,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nyundo, Rubavu",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Rubavu",
     "lat": -1.701388888,
     "lon": 29.325,
     "file": "",
@@ -853,11 +1186,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nzega",
-    "region": "Okres Rwanda",
+    "region": "Rwanda",
     "lat": -2.478888888,
     "lon": 29.556388888,
     "file": "",
@@ -865,11 +1202,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q10313718",
-    "region": "Okres Rwanda",
+    "region": "Rwanda",
     "lat": -2.0024,
     "lon": 29.9041,
     "file": "",
@@ -877,11 +1218,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q127424829",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Burera",
     "lat": -1.3779,
     "lon": 29.7448,
     "file": "",
@@ -889,11 +1234,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q14948639",
-    "region": "Okres Rwanda",
+    "region": "Rwanda",
     "lat": -1.66694444,
     "lon": 29.285,
     "file": "",
@@ -901,11 +1250,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20530700",
-    "region": "Okres Rwanda",
+    "region": "Mkoa wa Magharibi",
     "lat": -2.576944444,
     "lon": 29.029166666,
     "file": "",
@@ -913,11 +1266,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rubengera",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Karongi",
     "lat": -2.051923,
     "lon": 29.414434,
     "file": "",
@@ -925,11 +1282,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rukozo",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Rulindo",
     "lat": -1.616944444,
     "lon": 29.953333333,
     "file": "",
@@ -937,11 +1298,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rusiga",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Rulindo",
     "lat": -1.792777777,
     "lon": 29.941666666,
     "file": "",
@@ -949,11 +1314,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rusumo",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Kirehe",
     "lat": -2.38055556,
     "lon": 30.77722222,
     "file": "",
@@ -961,11 +1330,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Rutongo",
-    "region": "Okres Rwanda",
+    "region": "Kigali",
     "lat": -1.844166666,
     "lon": 30.193055555,
     "file": "",
@@ -973,11 +1346,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ruyenzi",
-    "region": "Okres Rwanda",
+    "region": "Mkoa wa Kusini",
     "lat": -1.957222222,
     "lon": 29.944444444,
     "file": "",
@@ -985,23 +1362,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Sake",
-    "region": "Okres Rwanda",
-    "lat": -2.210555555,
-    "lon": 30.374722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Shyorongi",
-    "region": "Okres Rwanda",
+    "region": "Wilaya ya Rulindo",
     "lat": -1.853888888,
     "lon": 29.968888888,
     "file": "",
@@ -1009,18 +1378,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Tare",
-    "region": "Okres Rwanda",
-    "lat": -1.715555555,
-    "lon": 29.914444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

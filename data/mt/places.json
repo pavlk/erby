@@ -1,31 +1,28 @@
 [
   {
-    "name": "Naxxar",
-    "region": "Okres Malta",
-    "lat": 35.915,
-    "lon": 14.444722222,
-    "file": "Naxxar coa.svg",
-    "flagFile": "Flag of Naxxar.svg",
+    "name": "Birgu",
+    "region": "Reġjun tal-Port, Malta",
+    "lat": 35.888055555,
+    "lon": 14.5225,
+    "file": "Birgu coa.svg",
+    "flagFile": "Flag of Birgu.svg",
     "tier": "town",
-    "localPath": "data/mt/media/coats/naxxar.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Żejtun",
-    "region": "Okres Malta",
-    "lat": 35.855555555,
-    "lon": 14.533333333,
-    "file": "Zejtun coa.svg",
-    "flagFile": "Flag of Żejtun.svg",
-    "tier": "town",
-    "localPath": "data/mt/media/coats/ejtun.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "localPath": "data/mt/media/coats/birgu.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "birgu.svg",
+        "commons": "birgu.svg"
+      }
+    ]
   },
   {
     "name": "Birkirkara",
-    "region": "Okres Malta",
+    "region": "Reġjun tal-Lvant",
     "lat": 35.9,
     "lon": 14.466666666,
     "file": "Coat of arms of Birkirkara.svg",
@@ -33,71 +30,217 @@
     "tier": "town",
     "localPath": "data/mt/media/coats/birkirkara.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f825d0588d3dfca4",
+    "alternatives": [
+      {
+        "file": "birkirkara.svg",
+        "commons": "birkirkara.svg"
+      }
+    ]
   },
   {
-    "name": "Valletta",
-    "region": "Okres Malta",
-    "lat": 35.897777777,
-    "lon": 14.5125,
-    "file": "Insigne Valettae coronatum.svg",
-    "flagFile": "Flag of Valletta, Malta.svg",
+    "name": "Birżebbuġa",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.826666666,
+    "lon": 14.527777777,
+    "file": "",
+    "flagFile": "Flag of Birżebbuġa.svg",
     "tier": "town",
-    "localPath": "data/mt/media/coats/valletta.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Ħaż-Żabbar",
-    "region": "Okres Malta",
-    "lat": 35.877222222,
-    "lon": 14.538055555,
-    "file": "Zabbar coa.svg",
-    "flagFile": "Flag of Żabbar.svg",
-    "tier": "town",
-    "localPath": "data/mt/media/coats/a-abbar.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Birgu",
-    "region": "Okres Malta",
-    "lat": 35.888055555,
-    "lon": 14.5225,
-    "file": "Birgu coa.svg",
-    "flagFile": "Flag of Birgu.svg",
-    "tier": "town",
-    "localPath": "data/mt/media/coats/birgu.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Rabat",
-    "region": "Okres Malta",
-    "lat": 36.05,
-    "lon": 14.25,
-    "file": "Rabat Gozo coa.svg",
-    "flagFile": "Flag of Victoria, Gozo.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/mt/media/coats/bir-ebbu-a.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "bir-ebbu-a.svg",
+        "commons": "bir-ebbu-a.svg"
+      }
+    ]
   },
   {
     "name": "Bormla",
-    "region": "Okres Malta",
+    "region": "Reġjun tal-Port, Malta",
     "lat": 35.882222222,
     "lon": 14.522222222,
     "file": "",
     "flagFile": "Flag of Cospicua (Bormla).svg",
     "tier": "town",
     "localPath": "data/mt/media/coats/bormla.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "bormla.svg",
+        "commons": "bormla.svg"
+      }
+    ]
+  },
+  {
+    "name": "Fgura",
+    "region": "Reġjun tal-Port, Malta",
+    "lat": 35.8725,
+    "lon": 14.522777777,
+    "file": "Fgura coa.svg",
+    "flagFile": "Flag of Il-Fgura.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/fgura.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e1b1590fb32513bc",
+    "alternatives": [
+      {
+        "file": "fgura.svg",
+        "commons": "Fgura coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Furjana",
+    "region": "Reġjun tal-Port, Malta",
+    "lat": 35.893333333,
+    "lon": 14.505833333,
+    "file": "Coat of arms of Floriana.svg",
+    "flagFile": "Flag of Floriana.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/furjana.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0fe8d9d41a8ade24",
+    "alternatives": [
+      {
+        "file": "furjana.svg",
+        "commons": "Coat of arms of Floriana.svg"
+      },
+      {
+        "file": "furjana.alt1.svg",
+        "commons": "Floriana_coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gwardamanġa",
+    "region": "Tal-Pietà",
+    "lat": 35.893055555,
+    "lon": 14.493611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/gwardaman-a.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "gwardaman-a.svg",
+        "commons": "gwardaman-a.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gżira",
+    "region": "Reġjun tal-Lvant",
+    "lat": 35.905,
+    "lon": 14.493888888,
+    "file": "",
+    "flagFile": "Flag of Gżira.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/g-ira.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e7e6cbf756b84574",
+    "alternatives": [
+      {
+        "file": "g-ira.svg",
+        "commons": "Gżira_CoA_(Vectorised).svg"
+      }
+    ]
+  },
+  {
+    "name": "L-Imsida",
+    "region": "Reġjun tal-Lvant",
+    "lat": 35.897777777,
+    "lon": 14.489444444,
+    "file": "Msida-coa.svg",
+    "flagFile": "Flag of Msida.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/l-imsida.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f3f6a6675dd88143",
+    "alternatives": [
+      {
+        "file": "l-imsida.svg",
+        "commons": "Msida-coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "L-Isla",
+    "region": "Reġjun tal-Port, Malta",
+    "lat": 35.887777777,
+    "lon": 14.516944444,
+    "file": "Isla coa.svg",
+    "flagFile": "Flag of Isla.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/l-isla.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "l-isla.svg",
+        "commons": "l-isla.svg"
+      }
+    ]
+  },
+  {
+    "name": "Marsa",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.883333333,
+    "lon": 14.494722222,
+    "file": "Marsa coa.svg",
+    "flagFile": "Flag of Marsa.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/marsa.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:47a80df90a99f9da",
+    "alternatives": [
+      {
+        "file": "marsa.svg",
+        "commons": "Marsa coa.svg"
+      },
+      {
+        "file": "marsa.alt1.jpg",
+        "commons": "Coat_of_Arms_of_Marsabit_County.png"
+      }
+    ]
   },
   {
     "name": "Mosta",
-    "region": "Okres Malta",
+    "region": "Tramuntana",
     "lat": 35.9,
     "lon": 14.433333333,
     "file": "Mosta coa.svg",
@@ -105,47 +248,448 @@
     "tier": "town",
     "localPath": "data/mt/media/coats/mosta.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9c6570499c89aeee",
+    "alternatives": [
+      {
+        "file": "mosta.svg",
+        "commons": "mosta.svg"
+      }
+    ]
   },
   {
-    "name": "Ħal Qormi",
-    "region": "Okres Malta",
-    "lat": 35.879444444,
-    "lon": 14.472222222,
-    "file": "Qormi coa.svg",
-    "flagFile": "Flag of Qormi.svg",
+    "name": "Mqabba",
+    "region": "Reġjun tal-Punent, Malta",
+    "lat": 35.844166666,
+    "lon": 14.466944444,
+    "file": "Mqabba coa.svg",
+    "flagFile": "Flag of Mqabba.svg",
     "tier": "town",
-    "localPath": "data/mt/media/coats/al-qormi.svg",
+    "localPath": "data/mt/media/coats/mqabba.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3f428a5c534c7ef4",
+    "alternatives": [
+      {
+        "file": "mqabba.svg",
+        "commons": "Mqabba coa.svg"
+      }
+    ]
   },
   {
-    "name": "L-Isla",
-    "region": "Okres Malta",
-    "lat": 35.887777777,
-    "lon": 14.516944444,
-    "file": "Isla coa.svg",
-    "flagFile": "Flag of Isla.svg",
+    "name": "Nadur",
+    "region": "Għawdex",
+    "lat": 36.038055555,
+    "lon": 14.295,
+    "file": "Nadur coa.svg",
+    "flagFile": "Flag of Nadur.svg",
     "tier": "town",
-    "localPath": "data/mt/media/coats/l-isla.svg",
+    "localPath": "data/mt/media/coats/nadur.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e1e125332e04ed6a",
+    "alternatives": [
+      {
+        "file": "nadur.svg",
+        "commons": "Nadur coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Naxxar",
+    "region": "Tramuntana",
+    "lat": 35.915,
+    "lon": 14.444722222,
+    "file": "Naxxar coa.svg",
+    "flagFile": "Flag of Naxxar.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/naxxar.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0a8de103eded2adb",
+    "alternatives": [
+      {
+        "file": "naxxar.svg",
+        "commons": "naxxar.svg"
+      }
+    ]
+  },
+  {
+    "name": "Rabat",
+    "region": "Għawdex",
+    "lat": 36.05,
+    "lon": 14.25,
+    "file": "Rabat Gozo coa.svg",
+    "flagFile": "Flag of Victoria, Gozo.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/rabat.alt2.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d6574c14d23ff9de",
+    "alternatives": [
+      {
+        "file": "rabat.alt2.svg",
+        "commons": "World_Heritage_Logo_global.svg"
+      },
+      {
+        "file": "rabat.svg",
+        "commons": "Rabat Gozo coa.svg"
+      },
+      {
+        "file": "rabat.alt1.jpg",
+        "commons": "Commune_de_Rabat_Logo.png"
+      }
+    ]
+  },
+  {
+    "name": "San Pawl il-Baħar",
+    "region": "San Pawl il-Baħar",
+    "lat": 35.9483,
+    "lon": 14.4006,
+    "file": "St Pauls Bay coa.svg",
+    "flagFile": "Flag of Saint Paul's Bay.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/san-pawl-il-ba-ar.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:54771842ec5c7ee4",
+    "alternatives": [
+      {
+        "file": "san-pawl-il-ba-ar.svg",
+        "commons": "St Pauls Bay coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "San Ġiljan",
+    "region": "Reġjun tal-Lvant",
+    "lat": 35.918611111,
+    "lon": 14.49,
+    "file": "Coat of arms of St. Julian's (Malta).svg",
+    "flagFile": "Flag of San Ġiljan.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/san-iljan.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:98ea0aea039170f5",
+    "alternatives": [
+      {
+        "file": "san-iljan.svg",
+        "commons": "Coat of arms of St. Julian's (Malta).svg"
+      }
+    ]
+  },
+  {
+    "name": "Santa Venera",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.890277777,
+    "lon": 14.477777777,
+    "file": "St Venera coa.svg",
+    "flagFile": "Flag of Santa Venera.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/santa-venera.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:14fd9dbb68f9b915",
+    "alternatives": [
+      {
+        "file": "santa-venera.svg",
+        "commons": "St Venera coa.svg"
+      }
+    ]
   },
   {
     "name": "Siġġiewi",
-    "region": "Okres Malta",
+    "region": "Reġjun tal-Punent, Malta",
     "lat": 35.854166666,
     "lon": 14.438333333,
     "file": "Siggiewi coa.svg",
     "flagFile": "Flag of Siġġiewi.svg",
     "tier": "town",
     "localPath": "data/mt/media/coats/si-iewi.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "si-iewi.svg",
+        "commons": "si-iewi.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ta' Sannat",
+    "region": "Għawdex",
+    "lat": 36.024444444,
+    "lon": 14.245833333,
+    "file": "Sannat coa.svg",
+    "flagFile": "Flag of Sannat.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/ta-sannat.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7ad7b27d9a65b47c",
+    "alternatives": [
+      {
+        "file": "ta-sannat.svg",
+        "commons": "Sannat coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ta' Ġiorni",
+    "region": "Malta",
+    "lat": 35.916666666,
+    "lon": 14.483333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/ta-iorni.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:98ea0aea039170f5",
+    "alternatives": [
+      {
+        "file": "ta-iorni.svg",
+        "commons": "Coat_of_arms_of_St._Julian%27s_%28Malta%29.svg"
+      }
+    ]
+  },
+  {
+    "name": "Tas-Sliema",
+    "region": "Distrett tat-Tramuntana tal-Port",
+    "lat": 35.912222222,
+    "lon": 14.504166666,
+    "file": "Sliema coa.svg",
+    "flagFile": "Flag of Sliema.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/tas-sliema.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4ef119c3db3d598a",
+    "alternatives": [
+      {
+        "file": "tas-sliema.svg",
+        "commons": "Sliema coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Valletta",
+    "region": "Reġjun tal-Port, Malta",
+    "lat": 35.897777777,
+    "lon": 14.5125,
+    "file": "Insigne Valettae coronatum.svg",
+    "flagFile": "Flag of Valletta, Malta.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/valletta.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "valletta.svg",
+        "commons": "valletta.svg"
+      }
+    ]
+  },
+  {
+    "name": "Wied il-Għajn",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.8625,
+    "lon": 14.5675,
+    "file": "Marsascala coa.svg",
+    "flagFile": "Flag of Marsaskala.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/wied-il-g-ajn.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e0dc86406c246e2f",
+    "alternatives": [
+      {
+        "file": "wied-il-g-ajn.svg",
+        "commons": "Marsascala coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Xagħra",
+    "region": "Għawdex",
+    "lat": 36.050277777,
+    "lon": 14.2675,
+    "file": "Coat of Arms of Xghara Local Council.svg",
+    "flagFile": "Flag of Xagħra.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/xag-ra.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3865a253fabf7961",
+    "alternatives": [
+      {
+        "file": "xag-ra.svg",
+        "commons": "Coat of Arms of Xghara Local Council.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ħ'Attard",
+    "region": "Tramuntana",
+    "lat": 35.9,
+    "lon": 14.45,
+    "file": "Attard coa.svg",
+    "flagFile": "Flag of Attard.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/attard.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f798441d731957a1",
+    "alternatives": [
+      {
+        "file": "attard.svg",
+        "commons": "Attard coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ħal Luqa",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.859722222,
+    "lon": 14.489166666,
+    "file": "Luqa coa.svg",
+    "flagFile": "Flag of Luqa.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/al-luqa.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:89fc88736c993cd2",
+    "alternatives": [
+      {
+        "file": "al-luqa.svg",
+        "commons": "Luqa coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ħal Qormi",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.879444444,
+    "lon": 14.472222222,
+    "file": "Qormi coa.svg",
+    "flagFile": "Flag of Qormi.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/al-qormi.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "al-qormi.svg",
+        "commons": "al-qormi.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ħal Tarxien",
+    "region": "Reġjun tal-Port, Malta",
+    "lat": 35.865,
+    "lon": 14.511111111,
+    "file": "Tarxien COA.svg",
+    "flagFile": "Flag of Tarxien.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/al-tarxien.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:fc9f4dc76e1a7d9a",
+    "alternatives": [
+      {
+        "file": "al-tarxien.svg",
+        "commons": "Tarxien COA.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ħamrun",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.886111111,
+    "lon": 14.489444444,
+    "file": "Hamrun coa.svg",
+    "flagFile": "Flag of Hamrun.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/amrun.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f29fde4cd9ac2d76",
+    "alternatives": [
+      {
+        "file": "amrun.svg",
+        "commons": "Hamrun coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ħaż-Żabbar",
+    "region": "Reġjun tal-Port, Malta",
+    "lat": 35.877222222,
+    "lon": 14.538055555,
+    "file": "Zabbar coa.svg",
+    "flagFile": "Flag of Żabbar.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/a-abbar.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1e0cf6b7c8abe024",
+    "alternatives": [
+      {
+        "file": "a-abbar.svg",
+        "commons": "a-abbar.svg"
+      }
+    ]
   },
   {
     "name": "Ħaż-Żebbuġ",
-    "region": "Okres Malta",
+    "region": "Reġjun tal-Punent, Malta",
     "lat": 35.873333333,
     "lon": 14.441666666,
     "file": "Zebbug.svg",
@@ -153,83 +697,1313 @@
     "tier": "town",
     "localPath": "data/mt/media/coats/a-ebbu.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5de4ff8ed26125e6",
+    "alternatives": [
+      {
+        "file": "a-ebbu.svg",
+        "commons": "a-ebbu.svg"
+      }
+    ]
   },
   {
-    "name": "Birżebbuġa",
-    "region": "Okres Malta",
-    "lat": 35.826666666,
-    "lon": 14.527777777,
-    "file": "",
-    "flagFile": "Flag of Birżebbuġa.svg",
+    "name": "Żejtun",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.855555555,
+    "lon": 14.533333333,
+    "file": "Zejtun coa.svg",
+    "flagFile": "Flag of Żejtun.svg",
     "tier": "town",
-    "localPath": "data/mt/media/coats/bir-ebbu-a.svg",
+    "localPath": "data/mt/media/coats/ejtun.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:58409caae0b2e0f1",
+    "alternatives": [
+      {
+        "file": "ejtun.svg",
+        "commons": "ejtun.svg"
+      }
+    ]
   },
   {
-    "name": "Kottonera",
-    "region": "Okres Malta",
-    "lat": 35.876944,
-    "lon": 14.521944,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "name": "Żurrieq",
+    "region": "Reġjun tal-Punent, Malta",
+    "lat": 35.829166666,
+    "lon": 14.474444444,
+    "file": "Zurrieq coa.svg",
+    "flagFile": "Flag of Żurrieq.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/urrieq.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:495d13b47384857a",
+    "alternatives": [
+      {
+        "file": "urrieq.svg",
+        "commons": "Zurrieq coa.svg"
+      },
+      {
+        "file": "urrieq.alt1.jpg",
+        "commons": "Coat_of_Arms_of_Żurrieq.png"
+      }
+    ]
   },
   {
     "name": "Baħar iċ-Ċagħaq",
-    "region": "Okres Malta",
+    "region": "Naxxar",
     "lat": 35.938787,
     "lon": 14.453725,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mt/media/coats/ba-ar-i-ag-aq.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "ba-ar-i-ag-aq.svg",
+        "commons": "ba-ar-i-ag-aq.svg"
+      }
+    ]
   },
   {
-    "name": "Paceville",
-    "region": "Okres Malta",
-    "lat": 35.9237,
-    "lon": 14.4914,
+    "name": "Bubaqra",
+    "region": "Żurrieq",
+    "lat": 35.816666666,
+    "lon": 14.483333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/mt/media/coats/paceville.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "localPath": "data/mt/media/coats/bubaqra.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "bubaqra.svg",
+        "commons": "bubaqra.svg"
+      }
+    ]
   },
   {
     "name": "Burmarrad",
-    "region": "Okres Malta",
+    "region": "San Pawl il-Baħar",
     "lat": 35.9349,
     "lon": 14.4143,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mt/media/coats/burmarrad.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "burmarrad.svg",
+        "commons": "burmarrad.svg"
+      }
+    ]
   },
   {
-    "name": "Santa Luċija",
-    "region": "Okres Malta",
-    "lat": 36.0429,
-    "lon": 14.2173,
+    "name": "Dingli",
+    "region": "Reġjun tal-Punent, Malta",
+    "lat": 35.860277777,
+    "lon": 14.381388888,
+    "file": "Dingli coa.svg",
+    "flagFile": "Flag of Dingli.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/dingli.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7d4260e8151d7e",
+    "alternatives": [
+      {
+        "file": "dingli.svg",
+        "commons": "Dingli coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Fleur-de-Lys, Malta",
+    "region": "Malta",
+    "lat": 35.8953,
+    "lon": 14.4656,
+    "file": "",
+    "flagFile": "Flag of Fleur-de-Lys, Malta.png",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/fleur-de-lys-malta.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "fleur-de-lys-malta.svg",
+        "commons": "fleur-de-lys-malta.svg"
+      }
+    ]
+  },
+  {
+    "name": "Fontana",
+    "region": "Għawdex",
+    "lat": 36.036388888,
+    "lon": 14.242222222,
+    "file": "Fontana coa.svg",
+    "flagFile": "Flag of Fontana.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/fontana.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:816e4f75c1e81ef4",
+    "alternatives": [
+      {
+        "file": "fontana.svg",
+        "commons": "Fontana coa.svg"
+      },
+      {
+        "file": "fontana.alt1.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gudja",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.848333333,
+    "lon": 14.5025,
+    "file": "Gudia coa.svg",
+    "flagFile": "Flag of Gudja.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/gudja.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:024cb1c434af33dd",
+    "alternatives": [
+      {
+        "file": "gudja.svg",
+        "commons": "Gudia coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Għajnsielem",
+    "region": "Għawdex",
+    "lat": 36.026944444,
+    "lon": 14.290277777,
+    "file": "Ghajsielem coa.svg",
+    "flagFile": "Flag of Għajnsielem.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/g-ajnsielem.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d282817ea59d1131",
+    "alternatives": [
+      {
+        "file": "g-ajnsielem.svg",
+        "commons": "Ghajsielem coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Għarb",
+    "region": "Għawdex",
+    "lat": 36.061111111,
+    "lon": 14.209166666,
+    "file": "Gharb coa.svg",
+    "flagFile": "Flag of Gharb.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/g-arb.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c162354846486b3a",
+    "alternatives": [
+      {
+        "file": "g-arb.svg",
+        "commons": "Gharb coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Għargħur",
+    "region": "Reġjun tal-Lvant",
+    "lat": 35.924069444,
+    "lon": 14.453372222,
+    "file": "Gharghur coa.svg",
+    "flagFile": "Flag of Għargħur.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/g-arg-ur.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:be9252dfeb005a35",
+    "alternatives": [
+      {
+        "file": "g-arg-ur.svg",
+        "commons": "Gharghur coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Għawdex",
+    "region": "Malta",
+    "lat": 36.05,
+    "lon": 14.25,
+    "file": "Gozo Region Malta coa.svg",
+    "flagFile": "Flag of Gozo.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/g-awdex.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:09c8b844cb90c23a",
+    "alternatives": [
+      {
+        "file": "g-awdex.alt1.svg",
+        "commons": "Coat_of_arms_of_Malta.svg"
+      },
+      {
+        "file": "g-awdex.svg",
+        "commons": "Gozo Region Malta coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "L-Iklin",
+    "region": "Reġjun tal-Lvant",
+    "lat": 35.904166666,
+    "lon": 14.454444444,
+    "file": "Iklin coa.svg",
+    "flagFile": "Flag of Iklin.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/l-iklin.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:fe10758486f930f2",
+    "alternatives": [
+      {
+        "file": "l-iklin.svg",
+        "commons": "Iklin coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "L-Imtarfa",
+    "region": "Tramuntana",
+    "lat": 35.890833333,
+    "lon": 14.396944444,
+    "file": "Mtarfa coa.svg",
+    "flagFile": "Flag of Mtarfa.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/l-imtarfa.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b34606b4e266eea4",
+    "alternatives": [
+      {
+        "file": "l-imtarfa.svg",
+        "commons": "Mtarfa coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Madliena",
+    "region": "Malta",
+    "lat": 35.933333333,
+    "lon": 14.466666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
+    "localPath": "data/mt/media/coats/madliena.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "madliena.svg",
+        "commons": "madliena.svg"
+      }
+    ]
+  },
+  {
+    "name": "Malta",
+    "region": "Malta",
+    "lat": 35.9,
+    "lon": 14.4,
+    "file": "Coat of arms of Malta.svg",
+    "flagFile": "Flag of Malta.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/malta.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:09c8b844cb90c23a",
+    "alternatives": [
+      {
+        "file": "malta.svg",
+        "commons": "Coat of arms of Malta.svg"
+      },
+      {
+        "file": "malta.alt4.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "malta.alt1.svg",
+        "commons": "Emblem_of_Malta_(1975–1988).svg"
+      },
+      {
+        "file": "malta.alt3.svg",
+        "commons": "Symbol_portal_class.svg"
+      },
+      {
+        "file": "malta.alt7.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "malta.alt6.svg",
+        "commons": "Wikibooks-logo.svg"
+      },
+      {
+        "file": "malta.alt2.jpg",
+        "commons": "Symbol_of_Malta_by_Helmut_Blažej,_Bleiburg.jpg"
+      },
+      {
+        "file": "malta.alt5.jpg",
+        "commons": "Coat_of_Arms_of_Malta_1975-1988.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Marsaxlokk",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.841666666,
+    "lon": 14.544722222,
+    "file": "Marsaxlokk coa.svg",
+    "flagFile": "Flag of Marsaxlokk.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/marsaxlokk.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6c56b970124f8cdf",
+    "alternatives": [
+      {
+        "file": "marsaxlokk.svg",
+        "commons": "Marsaxlokk coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mdina",
+    "region": "Reġjun tal-Punent, Malta",
+    "lat": 35.885833333,
+    "lon": 14.403055555,
+    "file": "Mdina coa.svg",
+    "flagFile": "Flag of Mdina, Malta.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/mdina.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "mdina.alt1.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "mdina.svg",
+        "commons": "Mdina coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mellieħa",
+    "region": "Tramuntana",
+    "lat": 35.95,
+    "lon": 14.366666666,
+    "file": "Mellieha coa.svg",
+    "flagFile": "Flag of Mellieħa.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/mellie-a.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:396e03b9a4198ee1",
+    "alternatives": [
+      {
+        "file": "mellie-a.svg",
+        "commons": "Mellieha coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Munxar",
+    "region": "Għawdex",
+    "lat": 36.030277777,
+    "lon": 14.235277777,
+    "file": "Munxar coa.svg",
+    "flagFile": "Flag of Munxar.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/munxar.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:fc5e2323fe02039e",
+    "alternatives": [
+      {
+        "file": "munxar.svg",
+        "commons": "Munxar coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Order of Friars Minor",
+    "region": "Malta",
+    "lat": 41.898046132,
+    "lon": 12.445600596,
+    "file": "Coat of Arms of the Order of Friars Minor.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/order-of-friars-minor.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "order-of-friars-minor.alt1.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "order-of-friars-minor.alt2.svg",
+        "commons": "Emblem_of_the_Papacy_SE.svg"
+      },
+      {
+        "file": "order-of-friars-minor.svg",
+        "commons": "Coat of Arms of the Order of Friars Minor.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ordni Militari Sovran ta' Malta",
+    "region": "Malta",
+    "lat": 41.90541,
+    "lon": 12.48061,
+    "file": "Coat of arms of the Sovereign Military Order of Malta (variant).svg",
+    "flagFile": "Flag of the Order of St. John (various).svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/ordni-militari-sovran-ta-malta.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7863d2da1cc39a32",
+    "alternatives": [
+      {
+        "file": "ordni-militari-sovran-ta-malta.svg",
+        "commons": "Coat of arms of the Sovereign Military Order of Malta (variant).svg"
+      }
+    ]
+  },
+  {
+    "name": "Paceville",
+    "region": "San Ġiljan",
+    "lat": 35.9237,
+    "lon": 14.4914,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/paceville.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:201d23e494c4d9fb",
+    "alternatives": [
+      {
+        "file": "paceville.svg",
+        "commons": "paceville.svg"
+      }
+    ]
+  },
+  {
+    "name": "Pembroke",
+    "region": "Reġjun tal-Lvant",
+    "lat": 35.926388888,
+    "lon": 14.480833333,
+    "file": "Pembroke coa.svg",
+    "flagFile": "Flag of Pembroke.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/pembroke.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:23dda1b6b9cb4db9",
+    "alternatives": [
+      {
+        "file": "pembroke.svg",
+        "commons": "Pembroke coa.svg"
+      },
+      {
+        "file": "pembroke.alt1.svg",
+        "commons": "Coat_of_Arms_of_Pembroke_College_Oxford.svg"
+      },
+      {
+        "file": "pembroke.alt3.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "pembroke.alt2.jpg",
+        "commons": "Coat_of_Arms_of_Pembroke,_Ontario.png"
+      }
+    ]
+  },
+  {
+    "name": "Qala",
+    "region": "Għawdex",
+    "lat": 36.035277777,
+    "lon": 14.310277777,
+    "file": "MLT Qala COA.gif",
+    "flagFile": "Flag of Qala.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/qala.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "qala.alt1.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "qala.jpg",
+        "commons": "MLT Qala COA.gif"
+      }
+    ]
+  },
+  {
+    "name": "Qrendi",
+    "region": "Reġjun tal-Punent, Malta",
+    "lat": 35.834166666,
+    "lon": 14.458888888,
+    "file": "Qrendi coa.svg",
+    "flagFile": "Flag of Qrendi.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/qrendi.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:31aae7035645ea27",
+    "alternatives": [
+      {
+        "file": "qrendi.svg",
+        "commons": "Qrendi coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Salina",
+    "region": "Naxxar",
+    "lat": 35.94555556,
+    "lon": 14.42444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/salina.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "salina.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Santa Luċija",
+    "region": "Ta' Kerċem",
+    "lat": 36.0429,
+    "lon": 14.2173,
+    "file": "St Lucia coa.svg",
+    "flagFile": "Flag of Santa Lucija.svg",
+    "tier": "village",
     "localPath": "data/mt/media/coats/santa-lu-ija.svg",
     "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0a80e16f21a371d6",
+    "alternatives": [
+      {
+        "file": "santa-lu-ija.svg",
+        "commons": "santa-lu-ija.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ta' Kerċem",
+    "region": "Għawdex",
+    "lat": 36.040555555,
+    "lon": 14.229722222,
+    "file": "Kercem coa.svg",
+    "flagFile": "Flag of Kercem.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/ta-ker-em.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0363cf904a6b5c79",
+    "alternatives": [
+      {
+        "file": "ta-ker-em.svg",
+        "commons": "Kercem coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Università ta' Malta",
+    "region": "L-Imsida",
+    "lat": 35.9025,
+    "lon": 14.48333333,
+    "file": "University of Malta Coat of Arms.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/universit-ta-malta.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0ea0abdb34bf72cd",
+    "alternatives": [
+      {
+        "file": "universit-ta-malta.alt1.svg",
+        "commons": "Coat_of_arms_of_Malta.svg"
+      },
+      {
+        "file": "universit-ta-malta.svg",
+        "commons": "University of Malta Coat of Arms.svg"
+      }
+    ]
+  },
+  {
+    "name": "Xgħajra",
+    "region": "Reġjun tal-Port, Malta",
+    "lat": 35.886388888,
+    "lon": 14.547222222,
+    "file": "Xghajra.svg",
+    "flagFile": "Flag of Xgħajra.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/xg-ajra.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1e5ce0e051ca8b4b",
+    "alternatives": [
+      {
+        "file": "xg-ajra.svg",
+        "commons": "Xghajra.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ħal Balzan",
+    "region": "Tramuntana",
+    "lat": 35.8975,
+    "lon": 14.453333333,
+    "file": "Balzan coa.svg",
+    "flagFile": "Flag of Balzan.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/al-balzan.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f4e6220d6dc957ea",
+    "alternatives": [
+      {
+        "file": "al-balzan.svg",
+        "commons": "Balzan coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ħal Għaxaq",
+    "region": "Reġjun tan-Nofsinnhar",
+    "lat": 35.848333333,
+    "lon": 14.517222222,
+    "file": "Ghaxaq coa.svg",
+    "flagFile": "Flag of Għaxaq.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/al-g-axaq.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4d8d905a1e1f449c",
+    "alternatives": [
+      {
+        "file": "al-g-axaq.svg",
+        "commons": "Ghaxaq coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ħal Kirkop",
+    "region": "Reġjun tal-Punent, Malta",
+    "lat": 35.841944444,
+    "lon": 14.485,
+    "file": "Kirkop coa.svg",
+    "flagFile": "Flag of Kirkop.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/al-kirkop.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0b54b0ecf29327d5",
+    "alternatives": [
+      {
+        "file": "al-kirkop.svg",
+        "commons": "Kirkop coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ħal Safi",
+    "region": "Reġjun tal-Punent, Malta",
+    "lat": 35.833333333,
+    "lon": 14.485,
+    "file": "Safi coa.svg",
+    "flagFile": "Flag of Safi.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/al-safi.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:16bb2679c92e1c17",
+    "alternatives": [
+      {
+        "file": "al-safi.svg",
+        "commons": "Safi coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Żebbuġ",
+    "region": "Għawdex",
+    "lat": 36.070833333,
+    "lon": 14.236944444,
+    "file": "Zebbug Gozo coa.svg",
+    "flagFile": "Flag of Żebbuġ, Gozo.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/ebbu.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:2e57a51020bfce48",
+    "alternatives": [
+      {
+        "file": "ebbu.svg",
+        "commons": "Zebbug Gozo coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mġarr",
+    "region": "Għajnsielem",
+    "lat": 36.02583333,
+    "lon": 14.29527778,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/m-arr.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:693x800:18e6dabf943b3c28",
+    "alternatives": [
+      {
+        "file": "m-arr.jpg",
+        "commons": "Mgarr_Malta_COA.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Raħal Ġdid",
+    "region": "Reġjun tal-Port, Malta",
+    "lat": 35.872777777,
+    "lon": 14.5075,
+    "file": "",
+    "flagFile": "Flag of Paola (1994-1996).svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/ra-al-did.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:738x800:0776810dfd4b600a",
+    "alternatives": [
+      {
+        "file": "ra-al-did.jpg",
+        "commons": "EmblemofPaola.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Ġwann",
+    "region": "Tramuntana",
+    "lat": 35.909444444,
+    "lon": 14.478611111,
+    "file": "",
+    "flagFile": "Flag of San Ġwann.svg",
+    "tier": "town",
+    "localPath": "data/mt/media/coats/san-wann.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:f09ce54346b2d672",
+    "alternatives": [
+      {
+        "file": "san-wann.jpg",
+        "commons": "Kunsill_Lokali_San_Gwann_-_Logo.png"
+      }
+    ]
+  },
+  {
+    "name": "Għasri",
+    "region": "Għawdex",
+    "lat": 36.058333333,
+    "lon": 14.227777777,
+    "file": "MLT Għasri COA.gif",
+    "flagFile": "Flag of Għasri.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/g-asri.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:697x800:66a91349cfe79da3",
+    "alternatives": [
+      {
+        "file": "g-asri.jpg",
+        "commons": "MLT Għasri COA.gif"
+      }
+    ]
+  },
+  {
+    "name": "Is-Swieqi",
+    "region": "Reġjun tal-Lvant",
+    "lat": 35.920833333,
+    "lon": 14.48,
+    "file": "Swieqi local council logo.png",
+    "flagFile": "Flag of Swieqi.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/is-swieqi.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:718x800:67ce26e14d2e674a",
+    "alternatives": [
+      {
+        "file": "is-swieqi.jpg",
+        "commons": "Swieqi local council logo.png"
+      }
+    ]
+  },
+  {
+    "name": "Reġjun tal-Lvant",
+    "region": "Malta",
+    "lat": 35.902101794,
+    "lon": 14.443150327,
+    "file": "RegjunLvant.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/re-jun-tal-lvant.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x800:ed91280008d33218",
+    "alternatives": [
+      {
+        "file": "re-jun-tal-lvant.jpg",
+        "commons": "RegjunLvant.png"
+      }
+    ]
+  },
+  {
+    "name": "Reġjun tal-Punent, Malta",
+    "region": "Malta",
+    "lat": 35.833874938,
+    "lon": 14.45802,
+    "file": "RegjunPunent.png",
+    "flagFile": "Banner of Arms of Punent, Malta.jpg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/re-jun-tal-punent-malta.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x800:469183d1d07b2bcc",
+    "alternatives": [
+      {
+        "file": "re-jun-tal-punent-malta.jpg",
+        "commons": "RegjunPunent.png"
+      }
+    ]
+  },
+  {
+    "name": "Reġjun tan-Nofsinnhar",
+    "region": "Malta",
+    "lat": 35.8784,
+    "lon": 14.47,
+    "file": "Southern Region Malta coa.svg",
+    "flagFile": "Flag of Southern Region, Malta.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/re-jun-tan-nofsinnhar.svg",
+    "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "unknown",
+    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
+    "contentHash": "svg:SVG:efd270c7bafb734b",
+    "alternatives": [
+      {
+        "file": "re-jun-tan-nofsinnhar.svg",
+        "commons": "Southern Region Malta coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Reġjun tax-Xlokk (Malta)",
+    "region": "Malta",
+    "lat": 35.8659,
+    "lon": 14.5138,
+    "file": "South Eastern Region Malta coa.svg",
+    "flagFile": "Flag of Southeastern Region, Malta.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/re-jun-tax-xlokk-malta.svg",
+    "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "unknown",
+    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
+    "contentHash": "svg:SVG:40ce1345455b04cc",
+    "alternatives": [
+      {
+        "file": "re-jun-tax-xlokk-malta.svg",
+        "commons": "South Eastern Region Malta coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Reġjun Ċentrali (Malta)",
+    "region": "Malta",
+    "lat": 35.9118,
+    "lon": 14.4801,
+    "file": "Central Region Malta coa.svg",
+    "flagFile": "Flag of Central Region, Malta.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/re-jun-entrali-malta.svg",
+    "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "unknown",
+    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
+    "contentHash": "svg:SVG:411ca79712fd7bc7",
+    "alternatives": [
+      {
+        "file": "re-jun-entrali-malta.svg",
+        "commons": "Central Region Malta coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "San Lawrenz",
+    "region": "Għawdex",
+    "lat": 36.055,
+    "lon": 14.204166666,
+    "file": "MLT San Lawrenz COA.gif",
+    "flagFile": "Flag of San Lawrenz.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/san-lawrenz.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:725x800:0cc6796cddcc8028",
+    "alternatives": [
+      {
+        "file": "san-lawrenz.jpg",
+        "commons": "MLT San Lawrenz COA.gif"
+      }
+    ]
+  },
+  {
+    "name": "Ta' Xbiex",
+    "region": "Distrett tat-Tramuntana tal-Port",
+    "lat": 35.899166666,
+    "lon": 14.498055555,
+    "file": "Malta - Ta' Xbiex - Ix-Xatt Ta' Xbiex 11 ies.jpg",
+    "flagFile": "Flag of Ta' Xbiex.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/ta-xbiex.alt1.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:693x800:a04a6519f8f0e983",
+    "alternatives": [
+      {
+        "file": "ta-xbiex.alt1.jpg",
+        "commons": "Ta'_Xbiex_Malta_COA.jpg"
+      },
+      {
+        "file": "ta-xbiex.jpg",
+        "commons": "Malta - Ta' Xbiex - Ix-Xatt Ta' Xbiex 11 ies.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tramuntana",
+    "region": "Malta",
+    "lat": 35.9502,
+    "lon": 14.4122,
+    "file": "Northern Region Malta coa.svg",
+    "flagFile": "Flag of Northern Region, Malta.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/tramuntana.svg",
+    "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "unknown",
+    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
+    "contentHash": "svg:SVG:874899b58babd2e5",
+    "alternatives": [
+      {
+        "file": "tramuntana.svg",
+        "commons": "Northern Region Malta coa.svg"
+      }
+    ]
+  },
+  {
+    "name": "Xewkija",
+    "region": "Għawdex",
+    "lat": 36.033055555,
+    "lon": 14.258333333,
+    "file": "MLT Xewkija COA.gif",
+    "flagFile": "Flag of Xewkija, Malta.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/xewkija.alt1.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:727x800:d05ee40a17e36432",
+    "alternatives": [
+      {
+        "file": "xewkija.alt1.jpg",
+        "commons": "Arma_Tax-Xewkija.jpg"
+      },
+      {
+        "file": "xewkija.jpg",
+        "commons": "MLT Xewkija COA.gif"
+      }
+    ]
+  },
+  {
+    "name": "Ħal Lija",
+    "region": "Reġjun tal-Lvant",
+    "lat": 35.901388888,
+    "lon": 14.447222222,
+    "file": "Lija - city limits sign.JPG",
+    "flagFile": "Flag of Lija.svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/al-lija.alt1.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:685x800:40b63e0ae38abd65",
+    "alternatives": [
+      {
+        "file": "al-lija.alt1.jpg",
+        "commons": "Lija_Malta_COA.jpg"
+      },
+      {
+        "file": "al-lija.jpg",
+        "commons": "Lija - city limits sign.JPG"
+      }
+    ]
+  },
+  {
+    "name": "Xlendi",
+    "region": "Munxar",
+    "lat": 36.029722222,
+    "lon": 14.218888888,
+    "file": "Xlendi Emblem (b&w).png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/xlendi.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:lo",
+    "contentHash": "jpg:100x10:a36922869afbf329",
+    "alternatives": [
+      {
+        "file": "xlendi.jpg",
+        "commons": "Xlendi Emblem (b&w).png"
+      }
+    ]
+  },
+  {
+    "name": "Bidnija",
+    "region": "Mosta",
+    "lat": 35.926388888,
+    "lon": 14.398333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Buġibba",
+    "region": "San Pawl il-Baħar",
+    "lat": 35.949167,
+    "lon": 14.411667,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Manikata",
+    "region": "Malta",
+    "lat": 35.94,
+    "lon": 14.35333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Qawra",
+    "region": "San Pawl il-Baħar",
+    "lat": 35.954167,
+    "lon": 14.42,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ta' Qali",
+    "region": "Ħ'Attard",
+    "lat": 35.895,
+    "lon": 14.41972,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Baħrija",
+    "region": "Rabat",
+    "lat": 35.894722222,
+    "lon": 14.348333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bir id-Deheb",
-    "region": "Okres Malta",
+    "region": "Malta",
     "lat": 35.8507,
     "lon": 14.5263,
     "file": "",
@@ -237,47 +2011,63 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Gwardamanġa",
-    "region": "Okres Malta",
-    "lat": 35.893055555,
-    "lon": 14.493611111,
+    "name": "Kappara",
+    "region": "Malta",
+    "lat": 35.8667,
+    "lon": 14.5667,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/mt/media/coats/gwardaman-a.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Fleur-de-Lys, Malta",
-    "region": "Okres Malta",
-    "lat": 35.8953,
-    "lon": 14.4656,
-    "file": "",
-    "flagFile": "Flag of Fleur-de-Lys, Malta.png",
-    "tier": "village",
-    "localPath": "data/mt/media/coats/fleur-de-lys-malta.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Madliena",
-    "region": "Okres Malta",
-    "lat": 35.933333333,
-    "lon": 14.466666666,
+    "name": "Kottonera",
+    "region": "Malta",
+    "lat": 35.876944,
+    "lon": 14.521944,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/mt/media/coats/madliena.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Portomaso",
+    "region": "Malta",
+    "lat": 35.92111111,
+    "lon": 14.49416667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pwales",
-    "region": "Okres Malta",
+    "region": "San Pawl il-Baħar",
     "lat": 35.94556,
     "lon": 14.37639,
     "file": "",
@@ -285,18 +2075,58 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Bubaqra",
-    "region": "Okres Malta",
-    "lat": 35.816666666,
-    "lon": 14.483333333,
+    "name": "St. Andrew's",
+    "region": "Malta",
+    "lat": 35.92388,
+    "lon": 14.47556,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/mt/media/coats/bubaqra.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Swatar",
+    "region": "Malta",
+    "lat": 35.898777777,
+    "lon": 14.476591666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ħajt il-Wied",
+    "region": "Żejtun",
+    "lat": 35.862777777,
+    "lon": 14.533888888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

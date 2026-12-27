@@ -5377,7 +5377,7 @@ var $author$project$Wikidata$slugify = function (s) {
 	var mapChar = function (c) {
 		return A2(
 			$elm$core$Maybe$withDefault,
-			$elm$core$Char$isAlphaNum(c) ? c : '-',
+			($elm$core$Char$isAlphaNum(c) || ($elm$core$Char$toCode(c) >= 192)) ? c : '-',
 			A2($elm$core$Dict$get, c, $author$project$Wikidata$skAccents));
 	};
 	var cleaned = A2(

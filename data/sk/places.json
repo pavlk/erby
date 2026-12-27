@@ -3347,11 +3347,11 @@
   },
   {
     "name": "Hosťovce",
-    "region": "Zlaté Moravce",
-    "lat": 48.41666667,
-    "lon": 18.35,
+    "region": "Košice-okolie",
+    "lat": 48.571111111,
+    "lon": 20.855,
     "file": "Coat of Arms of Hosťovce.svg",
-    "flagFile": "Hostovce-zlate moravce-flag.svg",
+    "flagFile": "Hostovce-kosice okolie-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/hostovce.svg",
     "coatQuality": "good",
@@ -3598,27 +3598,6 @@
       {
         "file": "juh.alt1.svg",
         "commons": "juh.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kalnica",
-    "region": "Kalná nad Hronom",
-    "lat": 48.2091487,
-    "lon": 18.5099074,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/kalnica.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b986298556869db2",
-    "alternatives": [
-      {
-        "file": "kalnica.svg",
-        "commons": "kalnica.svg"
       }
     ]
   },
@@ -3917,6 +3896,27 @@
       {
         "file": "kosicka-nova-ves.alt1.svg",
         "commons": "kosicka-nova-ves.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Košická eparchia",
+    "region": "Slovensko",
+    "lat": 48.71666667,
+    "lon": 21.25,
+    "file": "GréckokatKE.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/kosicka-eparchia.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5f51876e91871fff",
+    "alternatives": [
+      {
+        "file": "kosicka-eparchia.alt1.svg",
+        "commons": "kosicka-eparchia.alt1.svg"
       }
     ]
   },
@@ -4266,9 +4266,9 @@
   },
   {
     "name": "Lukavica",
-    "region": "Bardejov",
-    "lat": 49.26333333,
-    "lon": 21.31888889,
+    "region": "Zvolen",
+    "lat": 48.64166667,
+    "lon": 19.20833333,
     "file": "Erb Lukavica.jpg",
     "flagFile": "Lukavica-bardejov-flag.svg",
     "tier": "village",
@@ -4429,27 +4429,6 @@
       {
         "file": "mojmirovce.svg",
         "commons": "mojmirovce.svg"
-      }
-    ]
-  },
-  {
-    "name": "Moravany nad Váhom",
-    "region": "Piešťany",
-    "lat": 48.60277778,
-    "lon": 17.86388889,
-    "file": "",
-    "flagFile": "Moravany nad vahom-piestany-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/moravany-nad-vahom.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:971fb244763b9e6f",
-    "alternatives": [
-      {
-        "file": "moravany-nad-vahom.svg",
-        "commons": "moravany-nad-vahom.svg"
       }
     ]
   },
@@ -4715,9 +4694,9 @@
   },
   {
     "name": "Nová Polianka",
-    "region": "Svidník",
-    "lat": 49.287222222,
-    "lon": 21.621388888,
+    "region": "Vysoké Tatry",
+    "lat": 49.1194,
+    "lon": 20.1528,
     "file": "Coat of Arms of Nová Polianka.svg",
     "flagFile": "Nova polianka-svidnik-flag.svg",
     "tier": "village",
@@ -5038,11 +5017,11 @@
   },
   {
     "name": "Podlužany",
-    "region": "Levice",
-    "lat": 48.254166666,
-    "lon": 18.606944444,
+    "region": "Bánovce nad Bebravou",
+    "lat": 48.770833333,
+    "lon": 18.239166666,
     "file": "Podluzany coat of arms.png",
-    "flagFile": "Podluzany-levice-flag.svg",
+    "flagFile": "Podluzany-banovce nad bebravou-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -5608,27 +5587,6 @@
     ]
   },
   {
-    "name": "Sklabiná",
-    "region": "Veľký Krtíš",
-    "lat": 48.16,
-    "lon": 19.357777777,
-    "file": "",
-    "flagFile": "Sklabina-velky krtis-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/sklabina.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5293b5d55da52695",
-    "alternatives": [
-      {
-        "file": "sklabina.svg",
-        "commons": "sklabina.svg"
-      }
-    ]
-  },
-  {
     "name": "Sklabiňa",
     "region": "Martin",
     "lat": 49.045833333,
@@ -5986,27 +5944,6 @@
     ]
   },
   {
-    "name": "Trhová Hradská",
-    "region": "Dunajská Streda",
-    "lat": 47.991666666,
-    "lon": 17.75,
-    "file": "",
-    "flagFile": "Trhova hradska-dunajska streda-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/trhova-hradska.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:285f9074998cb40d",
-    "alternatives": [
-      {
-        "file": "trhova-hradska.svg",
-        "commons": "trhova-hradska.svg"
-      }
-    ]
-  },
-  {
     "name": "Trnkov",
     "region": "Prešov",
     "lat": 49.033333,
@@ -6150,27 +6087,6 @@
       {
         "file": "veterna-poruba.svg",
         "commons": "veterna-poruba.svg"
-      }
-    ]
-  },
-  {
-    "name": "Veľká Paka",
-    "region": "Dunajská Streda",
-    "lat": 48.039722222,
-    "lon": 17.407777777,
-    "file": "SK Velka paka erb.svg",
-    "flagFile": "Velka paka-dunajska streda-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/velka-paka.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d4c125001a12c42b",
-    "alternatives": [
-      {
-        "file": "velka-paka.svg",
-        "commons": "velka-paka.svg"
       }
     ]
   },
@@ -7268,11 +7184,11 @@
   },
   {
     "name": "Brestovec",
-    "region": "Myjava",
-    "lat": 48.793333333,
-    "lon": 17.566388888,
+    "region": "Komárno",
+    "lat": 47.86027778,
+    "lon": 17.82444444,
     "file": "",
-    "flagFile": "Brestovec-myjava-flag.svg",
+    "flagFile": "Brestovec-komarno-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/brestovec.png",
     "coatQuality": "good",
@@ -7750,6 +7666,48 @@
     ]
   },
   {
+    "name": "Dunajská Lužná",
+    "region": "Senec",
+    "lat": 48.083056,
+    "lon": 17.260556,
+    "file": "Erb luzna.jpg",
+    "flagFile": "Dunajska luzna-senec-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/dunajska-luzna.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:838x1000:36491ca2eb96a063",
+    "alternatives": [
+      {
+        "file": "dunajska-luzna.jpg",
+        "commons": "dunajska-luzna.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dunajský Klátov",
+    "region": "Dunajská Streda",
+    "lat": 48.035277777,
+    "lon": 17.691666666,
+    "file": "",
+    "flagFile": "Dunajsky klatov-dunajska streda-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/dunajsky-klatov.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:1024x1024:2f9eb26c3430509d",
+    "alternatives": [
+      {
+        "file": "dunajsky-klatov.jpg",
+        "commons": "dunajsky-klatov.jpg"
+      }
+    ]
+  },
+  {
     "name": "Dvorníky",
     "region": "Hlohovec",
     "lat": 48.35777778,
@@ -8128,27 +8086,6 @@
     ]
   },
   {
-    "name": "Hrabovec nad Laborcom",
-    "region": "Humenné",
-    "lat": 49.095,
-    "lon": 21.939166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/hrabovec-nad-laborcom.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:1008x1184:b05abe33e425eae7",
-    "alternatives": [
-      {
-        "file": "hrabovec-nad-laborcom.jpg",
-        "commons": "hrabovec-nad-laborcom.jpg"
-      }
-    ]
-  },
-  {
     "name": "Hrabovčík",
     "region": "Svidník",
     "lat": 49.281667,
@@ -8401,27 +8338,6 @@
     ]
   },
   {
-    "name": "Kapušany",
-    "region": "Prešov",
-    "lat": 49.04361111,
-    "lon": 21.33333333,
-    "file": "",
-    "flagFile": "Kapusany-presov-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/kapusany.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:579x705:41b43d1ed5ee0c67",
-    "alternatives": [
-      {
-        "file": "kapusany.jpg",
-        "commons": "kapusany.jpg"
-      }
-    ]
-  },
-  {
     "name": "Kobylnice",
     "region": "Svidník",
     "lat": 49.091666666,
@@ -8523,6 +8439,27 @@
       {
         "file": "korejovce.jpg",
         "commons": "korejovce.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Koromľa",
+    "region": "Sobrance",
+    "lat": 48.71527778,
+    "lon": 22.29166667,
+    "file": "",
+    "flagFile": "Koromla-sobrance-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:900x675:48658d4ace8f8951",
+    "alternatives": [
+      {
+        "file": "koromla.jpg",
+        "commons": "koromla.jpg"
       }
     ]
   },
@@ -8675,11 +8612,11 @@
   },
   {
     "name": "Kravany",
-    "region": "Trebišov",
-    "lat": 48.758333,
-    "lon": 21.641667,
+    "region": "Poprad",
+    "lat": 48.99833333,
+    "lon": 20.20277778,
     "file": "",
-    "flagFile": "Kravany-trebisov-flag.svg",
+    "flagFile": "Kravany-poprad-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/kravany.png",
     "coatQuality": "good",
@@ -8922,27 +8859,6 @@
       {
         "file": "liptovsky-jan.jpg",
         "commons": "liptovsky-jan.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Lisková",
-    "region": "Ružomberok",
-    "lat": 49.088055555,
-    "lon": 19.351388888,
-    "file": "",
-    "flagFile": "Liskova-ruzomberok-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/liskova.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:1200x600:9a406cc441005dbc",
-    "alternatives": [
-      {
-        "file": "liskova.jpg",
-        "commons": "liskova.jpg"
       }
     ]
   },
@@ -9480,27 +9396,6 @@
     ]
   },
   {
-    "name": "Nováčany",
-    "region": "Košice-okolie",
-    "lat": 48.690278,
-    "lon": 21.071389,
-    "file": "",
-    "flagFile": "Novacany-kosice okolie-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/novacany.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:860x1000:2ed8b2f2a80c3e9a",
-    "alternatives": [
-      {
-        "file": "novacany.jpg",
-        "commons": "novacany.jpg"
-      }
-    ]
-  },
-  {
     "name": "Obid",
     "region": "Nové Zámky",
     "lat": 47.77777778,
@@ -9754,11 +9649,11 @@
   },
   {
     "name": "Petrovce",
-    "region": "Vranov nad Topľou",
-    "lat": 49,
-    "lon": 21.481388888,
+    "region": "Sobrance",
+    "lat": 48.70638889,
+    "lon": 22.32361111,
     "file": "",
-    "flagFile": "Petrovce-vranov nad toplou-flag.svg",
+    "flagFile": "Petrovce-sobrance-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -9838,11 +9733,11 @@
   },
   {
     "name": "Poproč",
-    "region": "Košice-okolie",
-    "lat": 48.71277778,
-    "lon": 20.97666667,
+    "region": "Rimavská Sobota",
+    "lat": 48.5844,
+    "lon": 20.0337,
     "file": "PopročCoA.jpg",
-    "flagFile": "Poproc-kosice okolie-flag.svg",
+    "flagFile": "Poproc-rimavska sobota-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/poproc.png",
     "coatQuality": "low",
@@ -11081,11 +10976,11 @@
   },
   {
     "name": "Zlatno",
-    "region": "Poltár",
-    "lat": 48.518055555,
-    "lon": 19.819444444,
+    "region": "Zlaté Moravce",
+    "lat": 48.465,
+    "lon": 18.31138889,
     "file": "",
-    "flagFile": "Zlatno-poltar-flag.svg",
+    "flagFile": "Zlatno-zlate moravce-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -11683,6 +11578,10 @@
     "contentHash": "jpg:810x300:6aa0a27f346f3873",
     "alternatives": [
       {
+        "file": "jelsava.alt1.jpg",
+        "commons": "jelsava.alt1.jpg"
+      },
+      {
         "file": "jelsava.jpg",
         "commons": "jelsava.jpg"
       }
@@ -11703,6 +11602,10 @@
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
     "contentHash": "jpg:416x503:947bfb740e00248c",
     "alternatives": [
+      {
+        "file": "krupina.alt1.jpg",
+        "commons": "krupina.alt1.jpg"
+      },
       {
         "file": "krupina.jpg",
         "commons": "krupina.jpg"
@@ -11725,6 +11628,10 @@
     "contentHash": "jpg:417x425:c23df316b0adc7ab",
     "alternatives": [
       {
+        "file": "modry-kamen.alt1.jpg",
+        "commons": "modry-kamen.alt1.jpg"
+      },
+      {
         "file": "modry-kamen.jpg",
         "commons": "modry-kamen.jpg"
       }
@@ -11745,6 +11652,10 @@
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
     "contentHash": "jpg:708x273:0413b8cf75a1d407",
     "alternatives": [
+      {
+        "file": "q842022.alt1.svg",
+        "commons": "q842022.alt1.svg"
+      },
       {
         "file": "q842022.jpg",
         "commons": "q842022.jpg"
@@ -11767,6 +11678,14 @@
     "contentHash": "jpg:500x351:42cd4354360cb15c",
     "alternatives": [
       {
+        "file": "stara-tura.alt2.svg",
+        "commons": "stara-tura.alt2.svg"
+      },
+      {
+        "file": "stara-tura.alt1.jpg",
+        "commons": "stara-tura.alt1.jpg"
+      },
+      {
         "file": "stara-tura.jpg",
         "commons": "stara-tura.jpg"
       }
@@ -11787,6 +11706,10 @@
     "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
     "contentHash": "jpg:365x378:d1d816b514af1235",
     "alternatives": [
+      {
+        "file": "sala.alt1.jpg",
+        "commons": "sala.alt1.jpg"
+      },
       {
         "file": "sala.jpg",
         "commons": "sala.jpg"
@@ -12193,27 +12116,6 @@
       {
         "file": "cabaj-capor.jpg",
         "commons": "cabaj-capor.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Chlebnice",
-    "region": "Dolný Kubín",
-    "lat": 49.2297,
-    "lon": 19.4643,
-    "file": "",
-    "flagFile": "Chlebnice-dolny kubin-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:846x326:7552cd9338cb0ab0",
-    "alternatives": [
-      {
-        "file": "chlebnice.jpg",
-        "commons": "chlebnice.jpg"
       }
     ]
   },
@@ -12806,6 +12708,27 @@
     ]
   },
   {
+    "name": "Hermanovce",
+    "region": "Prešov",
+    "lat": 49.04583333,
+    "lon": 21.01666667,
+    "file": "",
+    "flagFile": "Hermanovce-presov-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:750x250:0898b007c0e64ed9",
+    "alternatives": [
+      {
+        "file": "hermanovce.jpg",
+        "commons": "hermanovce.jpg"
+      }
+    ]
+  },
+  {
     "name": "Hertník",
     "region": "Bardejov",
     "lat": 49.20722222,
@@ -12996,9 +12919,9 @@
   },
   {
     "name": "Hradište",
-    "region": "Partizánske",
-    "lat": 48.683333333,
-    "lon": 18.375,
+    "region": "Poltár",
+    "lat": 48.491388888,
+    "lon": 19.7225,
     "file": "",
     "flagFile": "Hradiste-poltar-flag.svg",
     "tier": "village",
@@ -13201,27 +13124,6 @@
       {
         "file": "janova-lehota.jpg",
         "commons": "janova-lehota.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Janovík",
-    "region": "Prešov",
-    "lat": 48.8361,
-    "lon": 21.2857,
-    "file": "",
-    "flagFile": "Janovik-presov-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:768x200:013b5e38ef3c1363",
-    "alternatives": [
-      {
-        "file": "janovik.jpg",
-        "commons": "janovik.jpg"
       }
     ]
   },
@@ -13499,27 +13401,6 @@
     ]
   },
   {
-    "name": "Kostoľany nad Hornádom",
-    "region": "Košice-okolie",
-    "lat": 48.795,
-    "lon": 21.241666666,
-    "file": "",
-    "flagFile": "Kostolany nad hornadom-kosice okolie-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:716x238:b40c6eb17ef5aa32",
-    "alternatives": [
-      {
-        "file": "kostolany-nad-hornadom.jpg",
-        "commons": "kostolany-nad-hornadom.jpg"
-      }
-    ]
-  },
-  {
     "name": "Kočovce",
     "region": "Nové Mesto nad Váhom",
     "lat": 48.75,
@@ -13731,11 +13612,11 @@
   },
   {
     "name": "Kuzmice",
-    "region": "Topoľčany",
-    "lat": 48.58138889,
-    "lon": 18.105,
+    "region": "Trebišov",
+    "lat": 48.58277778,
+    "lon": 21.57,
     "file": "Erb Kuzmice.jpg",
-    "flagFile": "Kuzmice-topolcany-flag.svg",
+    "flagFile": "Kuzmice-trebisov-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -13940,27 +13821,6 @@
     ]
   },
   {
-    "name": "Liesek",
-    "region": "Tvrdošín",
-    "lat": 49.36111111,
-    "lon": 19.675,
-    "file": "",
-    "flagFile": "Liesek-tvrdosin-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:750x276:3ab04fd9402daaba",
-    "alternatives": [
-      {
-        "file": "liesek.jpg",
-        "commons": "liesek.jpg"
-      }
-    ]
-  },
-  {
     "name": "Liptovská Kokava",
     "region": "Liptovský Mikuláš",
     "lat": 49.09027778,
@@ -14083,27 +13943,6 @@
       {
         "file": "madunice.jpg",
         "commons": "madunice.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Malatiná",
-    "region": "Dolný Kubín",
-    "lat": 49.1867,
-    "lon": 19.4313,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:580x336:16815853f5a5c6dd",
-    "alternatives": [
-      {
-        "file": "malatina.jpg",
-        "commons": "malatina.jpg"
       }
     ]
   },
@@ -14843,6 +14682,27 @@
     ]
   },
   {
+    "name": "Očová",
+    "region": "Zvolen",
+    "lat": 48.6,
+    "lon": 19.28666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:236x420:86da8e5063ae9bbc",
+    "alternatives": [
+      {
+        "file": "ocova.jpg",
+        "commons": "ocova.jpg"
+      }
+    ]
+  },
+  {
     "name": "Ožďany",
     "region": "Rimavská Sobota",
     "lat": 48.3775,
@@ -15263,6 +15123,27 @@
     ]
   },
   {
+    "name": "Pčoliné",
+    "region": "Snina",
+    "lat": 49.065556,
+    "lon": 22.171111,
+    "file": "",
+    "flagFile": "Pcoline-snina-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:530x380:cd0ab54a0f9e4581",
+    "alternatives": [
+      {
+        "file": "pcoline.jpg",
+        "commons": "pcoline.jpg"
+      }
+    ]
+  },
+  {
     "name": "Radobica",
     "region": "Prievidza",
     "lat": 48.585277777,
@@ -15553,6 +15434,27 @@
       {
         "file": "sklene-teplice.jpg",
         "commons": "sklene-teplice.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Slanec",
+    "region": "Košice-okolie",
+    "lat": 48.63611111,
+    "lon": 21.47861111,
+    "file": "",
+    "flagFile": "Slanec-kosice okolie-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:mid",
+    "contentHash": "jpg:339x296:c4464680187760bb",
+    "alternatives": [
+      {
+        "file": "slanec.jpg",
+        "commons": "slanec.jpg"
       }
     ]
   },
@@ -16649,6 +16551,27 @@
     ]
   },
   {
+    "name": "Vyhne",
+    "region": "Žiar nad Hronom",
+    "lat": 48.504477777,
+    "lon": 18.803194444,
+    "file": "",
+    "flagFile": "Vyhne-ziar nad hronom-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:323x430:53a332e9df88fd10",
+    "alternatives": [
+      {
+        "file": "vyhne.jpg",
+        "commons": "vyhne.jpg"
+      }
+    ]
+  },
+  {
     "name": "Vyšná Šebastová",
     "region": "Prešov",
     "lat": 49.014166666,
@@ -17132,23 +17055,23 @@
     ]
   },
   {
-    "name": "Žakovce",
-    "region": "Kežmarok",
-    "lat": 49.08333333,
-    "lon": 20.4,
+    "name": "Žabokreky",
+    "region": "Martin",
+    "lat": 49.024569444,
+    "lon": 18.924413888,
     "file": "",
-    "flagFile": "Zakovce-kezmarok-flag.svg",
+    "flagFile": "Zabokreky-martin-flag.svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "localPath": "data/sk/media/coats/zabokreky.png",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:750x276:3e113d8c27d3b960",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:317x384:952c8bc09e29caab",
     "alternatives": [
       {
-        "file": "zakovce.jpg",
-        "commons": "zakovce.jpg"
+        "file": "zabokreky.jpg",
+        "commons": "zabokreky.jpg"
       }
     ]
   },
@@ -17252,6 +17175,14 @@
     "contentHash": "jpg:151x180:51f7cb3eb0a2951d",
     "alternatives": [
       {
+        "file": "humenne.alt1.jpg",
+        "commons": "humenne.alt1.jpg"
+      },
+      {
+        "file": "humenne.alt2.jpg",
+        "commons": "humenne.alt2.jpg"
+      },
+      {
         "file": "humenne.jpg",
         "commons": "humenne.jpg"
       }
@@ -17272,6 +17203,10 @@
     "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
     "contentHash": "jpg:180x222:ea5adadae869c56f",
     "alternatives": [
+      {
+        "file": "krompachy.alt1.jpg",
+        "commons": "krompachy.alt1.jpg"
+      },
       {
         "file": "krompachy.jpg",
         "commons": "krompachy.jpg"
@@ -17294,6 +17229,14 @@
     "contentHash": "jpg:250x285:ba3aaea4f5fda70d",
     "alternatives": [
       {
+        "file": "leopoldov.alt2.svg",
+        "commons": "leopoldov.alt2.svg"
+      },
+      {
+        "file": "leopoldov.alt1.jpg",
+        "commons": "leopoldov.alt1.jpg"
+      },
+      {
         "file": "leopoldov.jpg",
         "commons": "leopoldov.jpg"
       }
@@ -17314,6 +17257,10 @@
     "shapeRule": "src:wikidata-P94|shape:square|res:lo",
     "contentHash": "jpg:184x184:484f4e490993fce2",
     "alternatives": [
+      {
+        "file": "moldava-nad-bodvou.alt1.jpg",
+        "commons": "moldava-nad-bodvou.alt1.jpg"
+      },
       {
         "file": "moldava-nad-bodvou.jpg",
         "commons": "moldava-nad-bodvou.jpg"
@@ -17336,6 +17283,14 @@
     "contentHash": "jpg:152x181:084f29e25fc9c41e",
     "alternatives": [
       {
+        "file": "nemsova.alt2.svg",
+        "commons": "nemsova.alt2.svg"
+      },
+      {
+        "file": "nemsova.alt1.jpg",
+        "commons": "nemsova.alt1.jpg"
+      },
+      {
         "file": "nemsova.jpg",
         "commons": "nemsova.jpg"
       }
@@ -17356,6 +17311,10 @@
     "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
     "contentHash": "jpg:205x240:f9e2728925120835",
     "alternatives": [
+      {
+        "file": "tisovec.alt1.jpg",
+        "commons": "tisovec.alt1.jpg"
+      },
       {
         "file": "tisovec.jpg",
         "commons": "tisovec.jpg"
@@ -17378,6 +17337,10 @@
     "contentHash": "jpg:360x240:1f508e5fdfcc31e5",
     "alternatives": [
       {
+        "file": "trebisov.alt1.jpg",
+        "commons": "trebisov.alt1.jpg"
+      },
+      {
         "file": "trebisov.jpg",
         "commons": "trebisov.jpg"
       }
@@ -17398,6 +17361,10 @@
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
     "contentHash": "jpg:405x121:1f0f48acf5906f0e",
     "alternatives": [
+      {
+        "file": "samorin.alt1.svg",
+        "commons": "samorin.alt1.svg"
+      },
       {
         "file": "samorin.jpg",
         "commons": "samorin.jpg"
@@ -17440,6 +17407,10 @@
     "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
     "contentHash": "jpg:251x288:3209b7b751f44a68",
     "alternatives": [
+      {
+        "file": "abrahamovce.alt1.svg",
+        "commons": "abrahamovce.alt1.svg"
+      },
       {
         "file": "abrahamovce.jpg",
         "commons": "abrahamovce.jpg"
@@ -18539,12 +18510,33 @@
     ]
   },
   {
+    "name": "Breznica",
+    "region": "Stropkov",
+    "lat": 49.16111111,
+    "lon": 21.66194444,
+    "file": "Coat of arms of Breznica.png",
+    "flagFile": "Breznica-stropkov-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/breznica.png",
+    "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:lo",
+    "contentHash": "jpg:155x178:e6d13b6b2f649029",
+    "alternatives": [
+      {
+        "file": "breznica.jpg",
+        "commons": "breznica.jpg"
+      }
+    ]
+  },
+  {
     "name": "Brezovica",
-    "region": "Sabinov",
-    "lat": 49.14444444,
-    "lon": 20.85,
+    "region": "Tvrdošín",
+    "lat": 49.34083333,
+    "lon": 19.65194444,
     "file": "",
-    "flagFile": "Brezovica-sabinov-flag.svg",
+    "flagFile": "Brezovica-tvrdosin-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/brezovica.png",
     "coatQuality": "good",
@@ -19442,6 +19434,27 @@
     ]
   },
   {
+    "name": "Davidov",
+    "region": "Vranov nad Topľou",
+    "lat": 48.826111111,
+    "lon": 21.632222222,
+    "file": "",
+    "flagFile": "Davidov-vranov nad toplou-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/davidov.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:248x286:309e9d6a6f7a283b",
+    "alternatives": [
+      {
+        "file": "davidov.jpg",
+        "commons": "davidov.jpg"
+      }
+    ]
+  },
+  {
     "name": "Dedačov",
     "region": "Humenné",
     "lat": 49.033611,
@@ -19459,27 +19472,6 @@
       {
         "file": "dedacov.jpg",
         "commons": "dedacov.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Dedina Mládeže",
-    "region": "Komárno",
-    "lat": 47.95,
-    "lon": 18,
-    "file": "",
-    "flagFile": "Dedina mladeze-komarno-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/dedina-mladeze.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:250x287:e2f917cfbbe250bf",
-    "alternatives": [
-      {
-        "file": "dedina-mladeze.jpg",
-        "commons": "dedina-mladeze.jpg"
       }
     ]
   },
@@ -20366,6 +20358,27 @@
     ]
   },
   {
+    "name": "Dulovce",
+    "region": "Komárno",
+    "lat": 47.86666667,
+    "lon": 18.26666667,
+    "file": "",
+    "flagFile": "Dulovce-komarno-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:mid",
+    "contentHash": "jpg:200x142:c2ef535184dcd913",
+    "alternatives": [
+      {
+        "file": "dulovce.jpg",
+        "commons": "dulovce.jpg"
+      }
+    ]
+  },
+  {
     "name": "Duplín",
     "region": "Stropkov",
     "lat": 49.235,
@@ -20677,27 +20690,6 @@
       {
         "file": "gaboltov.jpg",
         "commons": "gaboltov.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Gemer",
-    "region": "Revúca",
-    "lat": 48.449444444,
-    "lon": 20.315555555,
-    "file": "",
-    "flagFile": "Gemer-revuca-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/gemer.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:249x287:2aabf1b41ef70a5d",
-    "alternatives": [
-      {
-        "file": "gemer.jpg",
-        "commons": "gemer.jpg"
       }
     ]
   },
@@ -21039,9 +21031,9 @@
   },
   {
     "name": "Hankovce",
-    "region": "Bardejov",
-    "lat": 49.20305556,
-    "lon": 21.405,
+    "region": "Humenné",
+    "lat": 49.0283,
+    "lon": 21.9467,
     "file": "",
     "flagFile": "Hankovce-humenne-flag.svg",
     "tier": "village",
@@ -21139,6 +21131,27 @@
       {
         "file": "hazin-nad-cirochou.jpg",
         "commons": "hazin-nad-cirochou.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Helcmanovce",
+    "region": "Gelnica",
+    "lat": 48.83055556,
+    "lon": 20.87222222,
+    "file": "",
+    "flagFile": "Helcmanovce-gelnica-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/helcmanovce.png",
+    "coatQuality": "low",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:lo",
+    "contentHash": "jpg:180x180:9507fc5db502af94",
+    "alternatives": [
+      {
+        "file": "helcmanovce.jpg",
+        "commons": "helcmanovce.jpg"
       }
     ]
   },
@@ -21538,27 +21551,6 @@
       {
         "file": "horne-chlebany.jpg",
         "commons": "horne-chlebany.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Horné Strháre",
-    "region": "Veľký Krtíš",
-    "lat": 48.2698158,
-    "lon": 19.3629339,
-    "file": "",
-    "flagFile": "Horne strhare-velky krtis-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/horne-strhare.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:249x286:c1280521148ab253",
-    "alternatives": [
-      {
-        "file": "horne-strhare.jpg",
-        "commons": "horne-strhare.jpg"
       }
     ]
   },
@@ -22088,27 +22080,6 @@
     ]
   },
   {
-    "name": "Hurbanova Ves",
-    "region": "Senec",
-    "lat": 48.15222222,
-    "lon": 17.43888889,
-    "file": "",
-    "flagFile": "Hurbanova ves-senec-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/hurbanova-ves.png",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:lo",
-    "contentHash": "jpg:180x180:35d5054e9f39b791",
-    "alternatives": [
-      {
-        "file": "hurbanova-ves.jpg",
-        "commons": "hurbanova-ves.jpg"
-      }
-    ]
-  },
-  {
     "name": "Husiná",
     "region": "Rimavská Sobota",
     "lat": 48.340556,
@@ -22173,11 +22144,11 @@
   },
   {
     "name": "Háj",
-    "region": "Košice-okolie",
-    "lat": 48.62777778,
-    "lon": 20.85416667,
+    "region": "Turčianske Teplice",
+    "lat": 48.863611111,
+    "lon": 18.886388888,
     "file": "",
-    "flagFile": "Haj-kosice okolie-flag.svg",
+    "flagFile": "Haj-turcianske teplice-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/haj.png",
     "coatQuality": "low",
@@ -22340,27 +22311,6 @@
     ]
   },
   {
-    "name": "Ivančiná",
-    "region": "Turčianske Teplice",
-    "lat": 48.9114,
-    "lon": 18.8111,
-    "file": "",
-    "flagFile": "Ivancina-turcianske teplice-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/ivancina.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:250x287:8e222a33f54e598a",
-    "alternatives": [
-      {
-        "file": "ivancina.jpg",
-        "commons": "ivancina.jpg"
-      }
-    ]
-  },
-  {
     "name": "Iňačovce",
     "region": "Michalovce",
     "lat": 48.697222,
@@ -22488,11 +22438,11 @@
   },
   {
     "name": "Jalovec",
-    "region": "Liptovský Mikuláš",
-    "lat": 49.13611111,
-    "lon": 19.62944444,
+    "region": "Prievidza",
+    "lat": 48.771388888,
+    "lon": 18.744444444,
     "file": "",
-    "flagFile": "Jalovec-liptovsky mikulas-flag.svg",
+    "flagFile": "Jalovec-prievidza-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/jalovec.jpg",
     "coatQuality": "verylow",
@@ -23159,27 +23109,6 @@
     ]
   },
   {
-    "name": "Kazimír",
-    "region": "Trebišov",
-    "lat": 48.52638889,
-    "lon": 21.58416667,
-    "file": "",
-    "flagFile": "Kazimir-trebisov-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/kazimir.png",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:lo",
-    "contentHash": "jpg:180x180:0dbec5130f2eaa8d",
-    "alternatives": [
-      {
-        "file": "kazimir.jpg",
-        "commons": "kazimir.jpg"
-      }
-    ]
-  },
-  {
     "name": "Kačanov",
     "region": "Michalovce",
     "lat": 48.611944,
@@ -23197,6 +23126,27 @@
       {
         "file": "kacanov.jpg",
         "commons": "kacanov.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kaľamenová",
+    "region": "Turčianske Teplice",
+    "lat": 48.8895,
+    "lon": 18.7761,
+    "file": "",
+    "flagFile": "Kalamenova-turcianske teplice-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/kalamenova.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:248x286:bbe19c6af1bb2c05",
+    "alternatives": [
+      {
+        "file": "kalamenova.jpg",
+        "commons": "kalamenova.jpg"
       }
     ]
   },
@@ -23491,6 +23441,27 @@
       {
         "file": "kobyly.jpg",
         "commons": "kobyly.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Koceľovce",
+    "region": "Rožňava",
+    "lat": 48.71,
+    "lon": 20.342778,
+    "file": "",
+    "flagFile": "Kocelovce-roznava-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/kocelovce.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:250x287:cef2212506f7bff0",
+    "alternatives": [
+      {
+        "file": "kocelovce.jpg",
+        "commons": "kocelovce.jpg"
       }
     ]
   },
@@ -23978,27 +23949,6 @@
     ]
   },
   {
-    "name": "Kristy",
-    "region": "Sobrance",
-    "lat": 48.683333,
-    "lon": 22.189444,
-    "file": "",
-    "flagFile": "Kristy-sobrance-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/kristy.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:173x200:f75d0c3362590d3b",
-    "alternatives": [
-      {
-        "file": "kristy.jpg",
-        "commons": "kristy.jpg"
-      }
-    ]
-  },
-  {
     "name": "Krivosúd-Bodovka",
     "region": "Trenčín",
     "lat": 48.82222222,
@@ -24037,6 +23987,27 @@
       {
         "file": "krucov.jpg",
         "commons": "krucov.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Krušetnica",
+    "region": "Námestovo",
+    "lat": 49.376388888,
+    "lon": 19.340833333,
+    "file": "",
+    "flagFile": "Krusetnica-namestovo-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/krusetnica.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:174x200:407194c03482c57b",
+    "alternatives": [
+      {
+        "file": "krusetnica.jpg",
+        "commons": "krusetnica.jpg"
       }
     ]
   },
@@ -24436,6 +24407,27 @@
       {
         "file": "kysta.jpg",
         "commons": "kysta.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kátov",
+    "region": "Skalica",
+    "lat": 48.8325,
+    "lon": 17.16972222,
+    "file": "",
+    "flagFile": "Katov-skalica-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/katov.png",
+    "coatQuality": "low",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:lo",
+    "contentHash": "jpg:192x192:90949d54f0ae5070",
+    "alternatives": [
+      {
+        "file": "katov.jpg",
+        "commons": "katov.jpg"
       }
     ]
   },
@@ -24881,6 +24873,27 @@
     ]
   },
   {
+    "name": "Ležiachov",
+    "region": "Martin",
+    "lat": 48.980277777,
+    "lon": 18.857777777,
+    "file": "",
+    "flagFile": "Leziachov-martin-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/leziachov.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:mid",
+    "contentHash": "jpg:120x300:f4d5d40697886b27",
+    "alternatives": [
+      {
+        "file": "leziachov.jpg",
+        "commons": "leziachov.jpg"
+      }
+    ]
+  },
+  {
     "name": "Licince",
     "region": "Revúca",
     "lat": 48.5375,
@@ -24919,6 +24932,27 @@
       {
         "file": "lieskovany.jpg",
         "commons": "lieskovany.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Lietavská Lúčka",
+    "region": "Žilina",
+    "lat": 49.17527778,
+    "lon": 18.72222222,
+    "file": "",
+    "flagFile": "Lietavska lucka-zilina-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:mid",
+    "contentHash": "jpg:200x200:d5b3b8c2ea55aae2",
+    "alternatives": [
+      {
+        "file": "lietavska-lucka.jpg",
+        "commons": "lietavska-lucka.jpg"
       }
     ]
   },
@@ -24965,6 +24999,27 @@
     ]
   },
   {
+    "name": "Lipovce",
+    "region": "Prešov",
+    "lat": 49.055556,
+    "lon": 20.952778,
+    "file": "",
+    "flagFile": "Lipovce-presov-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/lipovce.png",
+    "coatQuality": "low",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:lo",
+    "contentHash": "jpg:180x180:a50e0e1e51b02e4c",
+    "alternatives": [
+      {
+        "file": "lipovce.jpg",
+        "commons": "lipovce.jpg"
+      }
+    ]
+  },
+  {
     "name": "Lipovec",
     "region": "Rimavská Sobota",
     "lat": 48.55,
@@ -24987,11 +25042,11 @@
   },
   {
     "name": "Lipová",
-    "region": "Nové Zámky",
-    "lat": 48.10916667,
-    "lon": 18.18166667,
+    "region": "Bardejov",
+    "lat": 49.261666666,
+    "lon": 21.481666666,
     "file": "",
-    "flagFile": "Lipova-nove zamky-flag.svg",
+    "flagFile": "Lipova-bardejov-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/lipova.png",
     "coatQuality": "good",
@@ -25024,6 +25079,27 @@
       {
         "file": "lipove.jpg",
         "commons": "lipove.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Liptovská Lúžna",
+    "region": "Ružomberok",
+    "lat": 48.94166667,
+    "lon": 19.31944444,
+    "file": "",
+    "flagFile": "Liptovska luzna-ruzomberok-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/liptovska-luzna.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:200x243:8470d59c11accbc7",
+    "alternatives": [
+      {
+        "file": "liptovska-luzna.jpg",
+        "commons": "liptovska-luzna.jpg"
       }
     ]
   },
@@ -25595,6 +25671,48 @@
     ]
   },
   {
+    "name": "Makovce",
+    "region": "Stropkov",
+    "lat": 49.257777777,
+    "lon": 21.751944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/makovce.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:248x286:55436de92404980a",
+    "alternatives": [
+      {
+        "file": "makovce.jpg",
+        "commons": "makovce.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Malachov",
+    "region": "Banská Bystrica",
+    "lat": 48.71,
+    "lon": 19.09,
+    "file": "",
+    "flagFile": "Malachov-banska bystrica-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/malachov.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:247x285:78db805f12ea4a3f",
+    "alternatives": [
+      {
+        "file": "malachov.jpg",
+        "commons": "malachov.jpg"
+      }
+    ]
+  },
+  {
     "name": "Malcov",
     "region": "Bardejov",
     "lat": 49.305,
@@ -26053,6 +26171,48 @@
       {
         "file": "matiaska.jpg",
         "commons": "matiaska.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Matiašovce",
+    "region": "Kežmarok",
+    "lat": 49.353888888,
+    "lon": 20.362222222,
+    "file": "",
+    "flagFile": "Matiasovce-kezmarok-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/matiasovce.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:249x286:c360ab9c933a8787",
+    "alternatives": [
+      {
+        "file": "matiasovce.jpg",
+        "commons": "matiasovce.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Matysová",
+    "region": "Stará Ľubovňa",
+    "lat": 49.3193,
+    "lon": 20.7516,
+    "file": "",
+    "flagFile": "Matysova-stara lubovna-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/matysova.png",
+    "coatQuality": "low",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:lo",
+    "contentHash": "jpg:180x180:bc16fc0a56c71a91",
+    "alternatives": [
+      {
+        "file": "matysova.jpg",
+        "commons": "matysova.jpg"
       }
     ]
   },
@@ -26666,6 +26826,48 @@
     ]
   },
   {
+    "name": "Motyčky",
+    "region": "Banská Bystrica",
+    "lat": 48.86055556,
+    "lon": 19.17,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/motycky.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:250x287:3df38c50dc34ec07",
+    "alternatives": [
+      {
+        "file": "motycky.jpg",
+        "commons": "motycky.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Moštenica",
+    "region": "Banská Bystrica",
+    "lat": 48.806944,
+    "lon": 19.291667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/mostenica.jpg",
+    "coatQuality": "low",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:lo",
+    "contentHash": "jpg:150x150:55a9e1e26391d4c0",
+    "alternatives": [
+      {
+        "file": "mostenica.jpg",
+        "commons": "mostenica.jpg"
+      }
+    ]
+  },
+  {
     "name": "Muránska Lehota",
     "region": "Revúca",
     "lat": 48.72777778,
@@ -26956,6 +27158,27 @@
       {
         "file": "nenince.jpg",
         "commons": "nenince.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Nesluša",
+    "region": "Kysucké Nové Mesto",
+    "lat": 49.30972222,
+    "lon": 18.74638889,
+    "file": "",
+    "flagFile": "Neslusa-kysucke nove mesto-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:400x120:7c5934fe1e252184",
+    "alternatives": [
+      {
+        "file": "neslusa.jpg",
+        "commons": "neslusa.jpg"
       }
     ]
   },
@@ -27633,11 +27856,11 @@
   },
   {
     "name": "Oreské",
-    "region": "Skalica",
-    "lat": 48.745277777,
-    "lon": 17.303888888,
+    "region": "Michalovce",
+    "lat": 48.85833333,
+    "lon": 21.90416667,
     "file": "Erb Oreske.png",
-    "flagFile": "Oreske-skalica-flag.svg",
+    "flagFile": "Oreske-michalovce-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/oreske.png",
     "coatQuality": "noisy",
@@ -27670,6 +27893,27 @@
       {
         "file": "orlov.jpg",
         "commons": "orlov.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ostrovany",
+    "region": "Sabinov",
+    "lat": 49.06222222,
+    "lon": 21.1175,
+    "file": "",
+    "flagFile": "Ostrovany-sabinov-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/ostrovany.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:248x286:5afb5c36bfa5c560",
+    "alternatives": [
+      {
+        "file": "ostrovany.jpg",
+        "commons": "ostrovany.jpg"
       }
     ]
   },
@@ -27758,6 +28002,27 @@
     ]
   },
   {
+    "name": "Oľšavica",
+    "region": "Levoča",
+    "lat": 49.083333333,
+    "lon": 20.753333333,
+    "file": "",
+    "flagFile": "Olsavica-levoca-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/olsavica.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:lo",
+    "contentHash": "jpg:180x180:f94b6ef00ea6f26e",
+    "alternatives": [
+      {
+        "file": "olsavica.jpg",
+        "commons": "olsavica.jpg"
+      }
+    ]
+  },
+  {
     "name": "Oľšov",
     "region": "Sabinov",
     "lat": 49.180556,
@@ -27775,6 +28040,27 @@
       {
         "file": "olsov.jpg",
         "commons": "olsov.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Pakostov",
+    "region": "Humenné",
+    "lat": 49.091667,
+    "lon": 21.820833,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/pakostov.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:249x286:1cd7f6349f3978af",
+    "alternatives": [
+      {
+        "file": "pakostov.jpg",
+        "commons": "pakostov.jpg"
       }
     ]
   },
@@ -27859,6 +28145,27 @@
       {
         "file": "panicke-dravce.jpg",
         "commons": "panicke-dravce.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Papín",
+    "region": "Humenné",
+    "lat": 49.09444444,
+    "lon": 22.05833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/papin.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:248x287:3cd8a383a1778525",
+    "alternatives": [
+      {
+        "file": "papin.jpg",
+        "commons": "papin.jpg"
       }
     ]
   },
@@ -28157,12 +28464,33 @@
     ]
   },
   {
-    "name": "Ploské",
-    "region": "Revúca",
-    "lat": 48.603888888,
-    "lon": 20.0865,
+    "name": "Plavnica",
+    "region": "Stará Ľubovňa",
+    "lat": 49.27444444,
+    "lon": 20.78055556,
     "file": "",
-    "flagFile": "Ploske-revuca-flag.svg",
+    "flagFile": "Plavnica-stara lubovna-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/plavnica.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:248x285:a8a1a34d090ad5a4",
+    "alternatives": [
+      {
+        "file": "plavnica.jpg",
+        "commons": "plavnica.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ploské",
+    "region": "Košice-okolie",
+    "lat": 48.815,
+    "lon": 21.325,
+    "file": "",
+    "flagFile": "Ploske-kosice okolie-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/ploske.png",
     "coatQuality": "good",
@@ -28766,6 +29094,27 @@
     ]
   },
   {
+    "name": "Príbovce",
+    "region": "Martin",
+    "lat": 48.9984,
+    "lon": 18.8816,
+    "file": "",
+    "flagFile": "Pribovce-martin-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/pribovce.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:250x287:1c71faf6d6a92e93",
+    "alternatives": [
+      {
+        "file": "pribovce.jpg",
+        "commons": "pribovce.jpg"
+      }
+    ]
+  },
+  {
     "name": "Pušovce",
     "region": "Prešov",
     "lat": 49.086111,
@@ -28914,11 +29263,11 @@
   },
   {
     "name": "Radošovce",
-    "region": "Trnava",
-    "lat": 48.495,
-    "lon": 17.63916667,
+    "region": "Skalica",
+    "lat": 48.773333333,
+    "lon": 17.276666666,
     "file": "",
-    "flagFile": "Radosovce-trnava-flag.svg",
+    "flagFile": "Radosovce-skalica-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/radosovce.png",
     "coatQuality": "low",
@@ -29502,11 +29851,11 @@
   },
   {
     "name": "Rákoš",
-    "region": "Revúca",
-    "lat": 48.60138889,
-    "lon": 20.14805556,
+    "region": "Košice-okolie",
+    "lat": 48.64583333,
+    "lon": 21.42444444,
     "file": "",
-    "flagFile": "Rakos-revuca-flag.svg",
+    "flagFile": "Rakos-kosice okolie-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/rakos.png",
     "coatQuality": "low",
@@ -31097,6 +31446,27 @@
     ]
   },
   {
+    "name": "Tisinec",
+    "region": "Stropkov",
+    "lat": 49.22,
+    "lon": 21.638333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/tisinec.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:lo",
+    "contentHash": "jpg:180x180:10c08a4526f5dbc4",
+    "alternatives": [
+      {
+        "file": "tisinec.jpg",
+        "commons": "tisinec.jpg"
+      }
+    ]
+  },
+  {
     "name": "Tomášov",
     "region": "Senec",
     "lat": 48.14222222,
@@ -31350,11 +31720,11 @@
   },
   {
     "name": "Trnávka",
-    "region": "Dunajská Streda",
-    "lat": 48.013888888,
-    "lon": 17.405555555,
+    "region": "Trebišov",
+    "lat": 48.705556,
+    "lon": 21.616667,
     "file": "",
-    "flagFile": "Trnavka-dunajska streda-flag.svg",
+    "flagFile": "Trnavka-trebisov-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/trnavka.png",
     "coatQuality": "good",
@@ -31576,6 +31946,27 @@
       {
         "file": "turcek.jpg",
         "commons": "turcek.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Turčianske Kľačany",
+    "region": "Martin",
+    "lat": 49.115833333,
+    "lon": 18.948333333,
+    "file": "",
+    "flagFile": "Turcianske klacany-martin-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:mid",
+    "contentHash": "jpg:225x124:bda3156f16847705",
+    "alternatives": [
+      {
+        "file": "turcianske-klacany.jpg",
+        "commons": "turcianske-klacany.jpg"
       }
     ]
   },
@@ -31811,6 +32202,27 @@
     ]
   },
   {
+    "name": "Valča",
+    "region": "Martin",
+    "lat": 49,
+    "lon": 18.85,
+    "file": "",
+    "flagFile": "Valca-martin-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/valca.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:250x287:f819a49e0e2019b4",
+    "alternatives": [
+      {
+        "file": "valca.jpg",
+        "commons": "valca.jpg"
+      }
+    ]
+  },
+  {
     "name": "Varechovce",
     "region": "Stropkov",
     "lat": 49.225,
@@ -31849,6 +32261,27 @@
       {
         "file": "varhanovce.jpg",
         "commons": "varhanovce.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Vasiľov",
+    "region": "Námestovo",
+    "lat": 49.35,
+    "lon": 19.383333333,
+    "file": "",
+    "flagFile": "Vasilov-namestovo-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/vasilov.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:250x287:af687328870c4be6",
+    "alternatives": [
+      {
+        "file": "vasilov.jpg",
+        "commons": "vasilov.jpg"
       }
     ]
   },
@@ -32315,6 +32748,27 @@
     ]
   },
   {
+    "name": "Veľopolie",
+    "region": "Humenné",
+    "lat": 48.99166667,
+    "lon": 21.95277778,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/velopolie.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:249x286:31ca8da011ab1c54",
+    "alternatives": [
+      {
+        "file": "velopolie.jpg",
+        "commons": "velopolie.jpg"
+      }
+    ]
+  },
+  {
     "name": "Vinosady",
     "region": "Pezinok",
     "lat": 48.31055556,
@@ -32379,9 +32833,9 @@
   },
   {
     "name": "Višňové",
-    "region": "Žilina",
-    "lat": 49.16324,
-    "lon": 18.77887,
+    "region": "Nové Mesto nad Váhom",
+    "lat": 48.72555556,
+    "lon": 17.75277778,
     "file": "Erb Visnove.gif",
     "flagFile": "Visnove-zilina-flag.svg",
     "tier": "village",
@@ -33025,27 +33479,6 @@
       {
         "file": "vysny-krucov.jpg",
         "commons": "vysny-krucov.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Vyšný Medzev",
-    "region": "Košice-okolie",
-    "lat": 48.71555556,
-    "lon": 20.90277778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/vysny-medzev.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:248x285:6fc2c980d2887cb1",
-    "alternatives": [
-      {
-        "file": "vysny-medzev.jpg",
-        "commons": "vysny-medzev.jpg"
       }
     ]
   },
@@ -33869,48 +34302,6 @@
     ]
   },
   {
-    "name": "Čelkova Lehota",
-    "region": "Považská Bystrica",
-    "lat": 49.0169,
-    "lon": 18.5242,
-    "file": "",
-    "flagFile": "Celkova lehota-povazska bystrica-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/celkova-lehota.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:250x287:58c4deafe03201bf",
-    "alternatives": [
-      {
-        "file": "celkova-lehota.jpg",
-        "commons": "celkova-lehota.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Čelovce",
-    "region": "Prešov",
-    "lat": 49.0789,
-    "lon": 21.4032,
-    "file": "",
-    "flagFile": "Celovce-presov-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/celovce.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:lo",
-    "contentHash": "jpg:180x180:c085fc69cd57fa10",
-    "alternatives": [
-      {
-        "file": "celovce.jpg",
-        "commons": "celovce.jpg"
-      }
-    ]
-  },
-  {
     "name": "Čeláre",
     "region": "Veľký Krtíš",
     "lat": 48.1418,
@@ -33970,27 +34361,6 @@
       {
         "file": "cerhov.jpg",
         "commons": "cerhov.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Černochov",
-    "region": "Trebišov",
-    "lat": 48.4394,
-    "lon": 21.7334,
-    "file": "",
-    "flagFile": "Cernochov-trebisov-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/cernochov.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:lo",
-    "contentHash": "jpg:180x180:1cda8e1fecc815e3",
-    "alternatives": [
-      {
-        "file": "cernochov.jpg",
-        "commons": "cernochov.jpg"
       }
     ]
   },
@@ -34667,6 +35037,27 @@
     ]
   },
   {
+    "name": "Šandal",
+    "region": "Stropkov",
+    "lat": 49.185,
+    "lon": 21.622777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/sandal.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:250x287:3402304e3f44c4f0",
+    "alternatives": [
+      {
+        "file": "sandal.jpg",
+        "commons": "sandal.jpg"
+      }
+    ]
+  },
+  {
     "name": "Šarišské Dravce",
     "region": "Sabinov",
     "lat": 49.175,
@@ -34836,11 +35227,11 @@
   },
   {
     "name": "Štefanovce",
-    "region": "Vranov nad Topľou",
-    "lat": 48.96,
-    "lon": 21.773888888,
+    "region": "Prešov",
+    "lat": 49.0394,
+    "lon": 20.9747,
     "file": "",
-    "flagFile": "Stefanovce-vranov nad toplou-flag.svg",
+    "flagFile": "Stefanovce-presov-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/stefanovce.png",
     "coatQuality": "good",
@@ -35129,6 +35520,27 @@
     ]
   },
   {
+    "name": "Ťapešovo",
+    "region": "Námestovo",
+    "lat": 49.379722222,
+    "lon": 19.438333333,
+    "file": "",
+    "flagFile": "Tapesovo-namestovo-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/tapesovo.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:203x248:b36a041be2392e58",
+    "alternatives": [
+      {
+        "file": "tapesovo.jpg",
+        "commons": "tapesovo.jpg"
+      }
+    ]
+  },
+  {
     "name": "Žaškov",
     "region": "Dolný Kubín",
     "lat": 49.178611111,
@@ -35188,6 +35600,27 @@
       {
         "file": "zeleznik.jpg",
         "commons": "zeleznik.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Želmanovce",
+    "region": "Svidník",
+    "lat": 49.1193,
+    "lon": 21.4246,
+    "file": "",
+    "flagFile": "Zelmanovce-svidnik-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/zelmanovce.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:248x285:bdf3c80c3c2fe583",
+    "alternatives": [
+      {
+        "file": "zelmanovce.jpg",
+        "commons": "zelmanovce.jpg"
       }
     ]
   },
@@ -35291,6 +35724,10 @@
     "contentHash": "jpg:100x120:5a92843ec700bf7f",
     "alternatives": [
       {
+        "file": "brezova-pod-bradlom.alt1.svg",
+        "commons": "brezova-pod-bradlom.alt1.svg"
+      },
+      {
         "file": "brezova-pod-bradlom.jpg",
         "commons": "brezova-pod-bradlom.jpg"
       }
@@ -35311,6 +35748,10 @@
     "shapeRule": "src:wikidata-P94|shape:shield|res:lo",
     "contentHash": "jpg:132x154:103ea4128f35a72b",
     "alternatives": [
+      {
+        "file": "gbely.alt1.jpg",
+        "commons": "gbely.alt1.jpg"
+      },
       {
         "file": "gbely.jpg",
         "commons": "gbely.jpg"
@@ -35333,6 +35774,14 @@
     "contentHash": "jpg:99x101:6c887d2a33ea362c",
     "alternatives": [
       {
+        "file": "hanusovce-nad-toplou.alt2.svg",
+        "commons": "hanusovce-nad-toplou.alt2.svg"
+      },
+      {
+        "file": "hanusovce-nad-toplou.alt1.jpg",
+        "commons": "hanusovce-nad-toplou.alt1.jpg"
+      },
+      {
         "file": "hanusovce-nad-toplou.jpg",
         "commons": "hanusovce-nad-toplou.jpg"
       }
@@ -35353,6 +35802,14 @@
     "shapeRule": "src:wikidata-P94|shape:shield|res:lo",
     "contentHash": "jpg:87x99:355c5d8a006e8bdb",
     "alternatives": [
+      {
+        "file": "krasno-nad-kysucou.alt1.jpg",
+        "commons": "krasno-nad-kysucou.alt1.jpg"
+      },
+      {
+        "file": "krasno-nad-kysucou.alt2.jpg",
+        "commons": "krasno-nad-kysucou.alt2.jpg"
+      },
       {
         "file": "krasno-nad-kysucou.jpg",
         "commons": "krasno-nad-kysucou.jpg"
@@ -35375,6 +35832,22 @@
     "contentHash": "jpg:324x65:a452ee6b494e9c56",
     "alternatives": [
       {
+        "file": "martin.alt3.svg",
+        "commons": "martin.alt3.svg"
+      },
+      {
+        "file": "martin.alt1.svg",
+        "commons": "martin.alt1.svg"
+      },
+      {
+        "file": "martin.alt4.svg",
+        "commons": "martin.alt4.svg"
+      },
+      {
+        "file": "martin.alt2.svg",
+        "commons": "martin.alt2.svg"
+      },
+      {
         "file": "martin.jpg",
         "commons": "martin.jpg"
       }
@@ -35395,6 +35868,10 @@
     "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "jpg:67x100:cbd9d690e8421759",
     "alternatives": [
+      {
+        "file": "nove-mesto-nad-vahom.alt1.jpg",
+        "commons": "nove-mesto-nad-vahom.alt1.jpg"
+      },
       {
         "file": "nove-mesto-nad-vahom.jpg",
         "commons": "nove-mesto-nad-vahom.jpg"
@@ -35417,6 +35894,10 @@
     "contentHash": "jpg:50x49:ec38e118e7702f4f",
     "alternatives": [
       {
+        "file": "revuca.alt1.jpg",
+        "commons": "revuca.alt1.jpg"
+      },
+      {
         "file": "revuca.jpg",
         "commons": "revuca.jpg"
       }
@@ -35437,6 +35918,10 @@
     "shapeRule": "src:wikidata-P94|shape:wide|res:mid",
     "contentHash": "jpg:234x92:adbdba1be55d795c",
     "alternatives": [
+      {
+        "file": "velky-meder.alt1.svg",
+        "commons": "velky-meder.alt1.svg"
+      },
       {
         "file": "velky-meder.jpg",
         "commons": "velky-meder.jpg"
@@ -35459,6 +35944,10 @@
     "contentHash": "jpg:128x149:2cdbddd1b3596eeb",
     "alternatives": [
       {
+        "file": "vrbove.alt1.jpg",
+        "commons": "vrbove.alt1.jpg"
+      },
+      {
         "file": "vrbove.jpg",
         "commons": "vrbove.jpg"
       }
@@ -35479,6 +35968,10 @@
     "shapeRule": "src:wikidata-P94|shape:wide|res:mid",
     "contentHash": "jpg:250x79:d3d237435469e71c",
     "alternatives": [
+      {
+        "file": "sastin-straze.alt1.jpg",
+        "commons": "sastin-straze.alt1.jpg"
+      },
       {
         "file": "sastin-straze.jpg",
         "commons": "sastin-straze.jpg"
@@ -35713,27 +36206,6 @@
       {
         "file": "besa.jpg",
         "commons": "besa.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Biely Kostol",
-    "region": "Trnava",
-    "lat": 48.36805556,
-    "lon": 17.53055556,
-    "file": "",
-    "flagFile": "Biely kostol-trnava-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/biely-kostol.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:lo",
-    "contentHash": "jpg:120x140:ebf0e5758f81700e",
-    "alternatives": [
-      {
-        "file": "biely-kostol.jpg",
-        "commons": "biely-kostol.jpg"
       }
     ]
   },
@@ -36011,6 +36483,27 @@
     ]
   },
   {
+    "name": "Brezany",
+    "region": "Žilina",
+    "lat": 48.97777778,
+    "lon": 21.10833333,
+    "file": "SVK Brezany COA.jpg",
+    "flagFile": "Brezany-zilina-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/brezany.png",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:lo",
+    "contentHash": "jpg:60x60:80b3d9540c808fdc",
+    "alternatives": [
+      {
+        "file": "brezany.jpg",
+        "commons": "brezany.jpg"
+      }
+    ]
+  },
+  {
     "name": "Breziny",
     "region": "Zvolen",
     "lat": 48.51098611,
@@ -36033,11 +36526,11 @@
   },
   {
     "name": "Breznička",
-    "region": "Poltár",
-    "lat": 48.420833333,
-    "lon": 19.738333333,
+    "region": "Stropkov",
+    "lat": 49.22388889,
+    "lon": 21.69972222,
     "file": "",
-    "flagFile": "Breznicka-poltar-flag.svg",
+    "flagFile": "Breznicka-stropkov-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/breznicka.png",
     "coatQuality": "verylow",
@@ -36049,27 +36542,6 @@
       {
         "file": "breznicka.jpg",
         "commons": "breznicka.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Brežany",
-    "region": "Prešov",
-    "lat": 48.979444444,
-    "lon": 21.108611111,
-    "file": "",
-    "flagFile": "Brezany-presov-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/brezany.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:lo",
-    "contentHash": "jpg:60x60:80b3d9540c808fdc",
-    "alternatives": [
-      {
-        "file": "brezany.jpg",
-        "commons": "brezany.jpg"
       }
     ]
   },
@@ -36600,9 +37072,9 @@
   },
   {
     "name": "Dolná Lehota",
-    "region": "Oravský Podzámok",
-    "lat": 49.264652,
-    "lon": 19.37808,
+    "region": "Brezno",
+    "lat": 48.835,
+    "lon": 19.505833333,
     "file": "",
     "flagFile": "Dolna lehota-brezno-flag.svg",
     "tier": "village",
@@ -36789,11 +37261,11 @@
   },
   {
     "name": "Doľany",
-    "region": "Pezinok",
-    "lat": 48.41583333,
-    "lon": 17.37888889,
+    "region": "Levoča",
+    "lat": 49.01166667,
+    "lon": 20.65305556,
     "file": "Dolany e 1091 65.jpg",
-    "flagFile": "Dolany-pezinok-flag.svg",
+    "flagFile": "Dolany-levoca-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/dolany.png",
     "coatQuality": "verylow",
@@ -37670,27 +38142,6 @@
     ]
   },
   {
-    "name": "Hrnčiarovce nad Parnou",
-    "region": "Trnava",
-    "lat": 48.34222222,
-    "lon": 17.57,
-    "file": "",
-    "flagFile": "Hrnciarovce nad parnou-trnava-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/hrnciarovce-nad-parnou.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:lo",
-    "contentHash": "jpg:77x89:d50ee14f6a3138bd",
-    "alternatives": [
-      {
-        "file": "hrnciarovce-nad-parnou.jpg",
-        "commons": "hrnciarovce-nad-parnou.jpg"
-      }
-    ]
-  },
-  {
     "name": "Hrnčiarska Ves",
     "region": "Poltár",
     "lat": 48.42777778,
@@ -37964,27 +38415,6 @@
     ]
   },
   {
-    "name": "Hôrka",
-    "region": "Poprad",
-    "lat": 49.0190917,
-    "lon": 20.3905411,
-    "file": "",
-    "flagFile": "Horka-poprad-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/horka.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:lo",
-    "contentHash": "jpg:98x110:b9b69603a99f07bc",
-    "alternatives": [
-      {
-        "file": "horka.jpg",
-        "commons": "horka.jpg"
-      }
-    ]
-  },
-  {
     "name": "Hôrky",
     "region": "Žilina",
     "lat": 49.204167,
@@ -38027,6 +38457,27 @@
     ]
   },
   {
+    "name": "Imeľ",
+    "region": "Komárno",
+    "lat": 47.90222222,
+    "lon": 18.14472222,
+    "file": "",
+    "flagFile": "Imel-komarno-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/imel.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:lo",
+    "contentHash": "jpg:80x92:82db281456f271ea",
+    "alternatives": [
+      {
+        "file": "imel.jpg",
+        "commons": "imel.jpg"
+      }
+    ]
+  },
+  {
     "name": "Ivanka pri Nitre",
     "region": "Nitra",
     "lat": 48.23777778,
@@ -38065,27 +38516,6 @@
       {
         "file": "ivanovce.jpg",
         "commons": "ivanovce.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Jablonica",
-    "region": "Senica",
-    "lat": 48.60805556,
-    "lon": 17.42,
-    "file": "",
-    "flagFile": "Jablonica-senica-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/jablonica.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:lo",
-    "contentHash": "jpg:101x117:e56a6b7a4d2eed6d",
-    "alternatives": [
-      {
-        "file": "jablonica.jpg",
-        "commons": "jablonica.jpg"
       }
     ]
   },
@@ -38149,48 +38579,6 @@
       {
         "file": "jakubov.jpg",
         "commons": "jakubov.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Jalová",
-    "region": "Snina",
-    "lat": 49.038889,
-    "lon": 22.236667,
-    "file": "",
-    "flagFile": "Jalova-snina-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:lo",
-    "contentHash": "jpg:118x31:11da7f865b5afeb6",
-    "alternatives": [
-      {
-        "file": "jalova.jpg",
-        "commons": "jalova.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Jenkovce",
-    "region": "Sobrance",
-    "lat": 48.654167,
-    "lon": 22.208611,
-    "file": "",
-    "flagFile": "Jenkovce-sobrance-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/jenkovce.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:lo",
-    "contentHash": "jpg:76x95:9abc32eadd22d296",
-    "alternatives": [
-      {
-        "file": "jenkovce.jpg",
-        "commons": "jenkovce.jpg"
       }
     ]
   },
@@ -38741,27 +39129,6 @@
     ]
   },
   {
-    "name": "Kubáňovo",
-    "region": "Levice",
-    "lat": 48.058333333,
-    "lon": 18.81,
-    "file": "",
-    "flagFile": "Kubanovo-levice-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/kubanovo.png",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:lo",
-    "contentHash": "jpg:133x155:678cb98acb38af6d",
-    "alternatives": [
-      {
-        "file": "kubanovo.jpg",
-        "commons": "kubanovo.jpg"
-      }
-    ]
-  },
-  {
     "name": "Kuchyňa",
     "region": "Malacky",
     "lat": 48.40694444,
@@ -38867,6 +39234,27 @@
     ]
   },
   {
+    "name": "Kľak",
+    "region": "Žarnovica",
+    "lat": 48.58333333,
+    "lon": 18.64166667,
+    "file": "",
+    "flagFile": "Klak-zarnovica-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:mid",
+    "contentHash": "jpg:254x74:bca5a331a15ef578",
+    "alternatives": [
+      {
+        "file": "klak.jpg",
+        "commons": "klak.jpg"
+      }
+    ]
+  },
+  {
     "name": "Kľačno",
     "region": "Prievidza",
     "lat": 48.9125,
@@ -38884,27 +39272,6 @@
       {
         "file": "klacno.jpg",
         "commons": "klacno.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Lackovce",
-    "region": "Humenné",
-    "lat": 48.93888889,
-    "lon": 21.95555556,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/lackovce.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:lo",
-    "contentHash": "jpg:65x78:c03146a980b194b9",
-    "alternatives": [
-      {
-        "file": "lackovce.jpg",
-        "commons": "lackovce.jpg"
       }
     ]
   },
@@ -39056,6 +39423,27 @@
     ]
   },
   {
+    "name": "Liptovská Osada",
+    "region": "Ružomberok",
+    "lat": 48.950719444,
+    "lon": 19.262488888,
+    "file": "",
+    "flagFile": "Liptovska osada-ruzomberok-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/liptovska-osada.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:lo",
+    "contentHash": "jpg:100x120:cdb35e52b01385e9",
+    "alternatives": [
+      {
+        "file": "liptovska-osada.jpg",
+        "commons": "liptovska-osada.jpg"
+      }
+    ]
+  },
+  {
     "name": "Liptovská Porúbka",
     "region": "Liptovský Mikuláš",
     "lat": 49.030277777,
@@ -39203,27 +39591,6 @@
     ]
   },
   {
-    "name": "Livovská Huta",
-    "region": "Bardejov",
-    "lat": 49.24416667,
-    "lon": 21.03194444,
-    "file": "",
-    "flagFile": "Livovska huta-bardejov-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/livovska-huta.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:lo",
-    "contentHash": "jpg:80x92:036d98b0c1b042c6",
-    "alternatives": [
-      {
-        "file": "livovska-huta.jpg",
-        "commons": "livovska-huta.jpg"
-      }
-    ]
-  },
-  {
     "name": "Lokca",
     "region": "Námestovo",
     "lat": 49.366666666,
@@ -39262,6 +39629,27 @@
       {
         "file": "lom-nad-rimavicou.jpg",
         "commons": "lom-nad-rimavicou.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Lomná",
+    "region": "Námestovo",
+    "lat": 49.3619,
+    "lon": 19.3035,
+    "file": "",
+    "flagFile": "Lomna-namestovo-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/lomna.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:lo",
+    "contentHash": "jpg:100x115:ea43e49a28860e11",
+    "alternatives": [
+      {
+        "file": "lomna.jpg",
+        "commons": "lomna.jpg"
       }
     ]
   },
@@ -39435,11 +39823,11 @@
   },
   {
     "name": "Lúčka",
-    "region": "Svidník",
-    "lat": 49.102222222,
-    "lon": 21.476111111,
+    "region": "Levoča",
+    "lat": 49.025,
+    "lon": 20.72916667,
     "file": "Lúčka.jpg",
-    "flagFile": "Lucka-svidnik-flag.svg",
+    "flagFile": "Lucka-levoca-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/lucka.png",
     "coatQuality": "verylow",
@@ -39456,11 +39844,11 @@
   },
   {
     "name": "Lúčky",
-    "region": "Ružomberok",
-    "lat": 49.128055555,
-    "lon": 19.403333333,
+    "region": "Žiar nad Hronom",
+    "lat": 48.6968,
+    "lon": 18.8941,
     "file": "",
-    "flagFile": "Lucky-ruzomberok-flag.svg",
+    "flagFile": "Lucky-ziar nad hronom-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/lucky.png",
     "coatQuality": "verylow",
@@ -39493,6 +39881,27 @@
       {
         "file": "lucnica-nad-zitavou.jpg",
         "commons": "lucnica-nad-zitavou.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Majcichov",
+    "region": "Trnava",
+    "lat": 48.28777778,
+    "lon": 17.62888889,
+    "file": "",
+    "flagFile": "Majcichov-trnava-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/majcichov.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:lo",
+    "contentHash": "jpg:111x129:f1efc2129ed51a21",
+    "alternatives": [
+      {
+        "file": "majcichov.jpg",
+        "commons": "majcichov.jpg"
       }
     ]
   },
@@ -40337,6 +40746,27 @@
     ]
   },
   {
+    "name": "Nová Dedinka",
+    "region": "Senec",
+    "lat": 48.18805556,
+    "lon": 17.35861111,
+    "file": "Nderb.gif",
+    "flagFile": "Nova dedinka-senec-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/nova-dedinka.png",
+    "coatQuality": "verylow",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:lo",
+    "contentHash": "jpg:110x128:c5ea7ed9bddf8313",
+    "alternatives": [
+      {
+        "file": "nova-dedinka.jpg",
+        "commons": "nova-dedinka.jpg"
+      }
+    ]
+  },
+  {
     "name": "Nová Ves nad Žitavou",
     "region": "Nitra",
     "lat": 48.283333333,
@@ -40463,27 +40893,6 @@
     ]
   },
   {
-    "name": "Okružná",
-    "region": "Prešov",
-    "lat": 49.03333333,
-    "lon": 21.38333333,
-    "file": "",
-    "flagFile": "Okruzna-presov-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/okruzna.png",
-    "coatQuality": "verylow",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:lo",
-    "contentHash": "jpg:120x146:0c850876dbcde06c",
-    "alternatives": [
-      {
-        "file": "okruzna.jpg",
-        "commons": "okruzna.jpg"
-      }
-    ]
-  },
-  {
     "name": "Olešná",
     "region": "Čadca",
     "lat": 49.423516666,
@@ -40590,11 +40999,11 @@
   },
   {
     "name": "Ostrov",
-    "region": "Piešťany",
-    "lat": 48.62916667,
-    "lon": 17.76583333,
+    "region": "Sobrance",
+    "lat": 48.72027778,
+    "lon": 22.16472222,
     "file": "",
-    "flagFile": "Ostrov-piestany-flag.svg",
+    "flagFile": "Ostrov-sobrance-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/ostrov.png",
     "coatQuality": "verylow",
@@ -40627,6 +41036,27 @@
       {
         "file": "ostra-luka.jpg",
         "commons": "ostra-luka.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ostrý Grúň",
+    "region": "Žarnovica",
+    "lat": 48.563611111,
+    "lon": 18.663055555,
+    "file": "",
+    "flagFile": "Ostry grun-zarnovica-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/ostry-grun.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:lo",
+    "contentHash": "jpg:66x72:5ef93af2bdd4fb90",
+    "alternatives": [
+      {
+        "file": "ostry-grun.jpg",
+        "commons": "ostry-grun.jpg"
       }
     ]
   },
@@ -41346,11 +41776,11 @@
   },
   {
     "name": "Píla",
-    "region": "Pezinok",
-    "lat": 48.38916667,
-    "lon": 17.32972222,
+    "region": "Žarnovica",
+    "lat": 48.5211,
+    "lon": 18.5937,
     "file": "",
-    "flagFile": "Pila-pezinok-flag.svg",
+    "flagFile": "Pila-lucenec-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -41425,6 +41855,27 @@
       {
         "file": "rakusy.jpg",
         "commons": "rakusy.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ratkovo",
+    "region": "Martin",
+    "lat": 49.1352,
+    "lon": 19.0859,
+    "file": "",
+    "flagFile": "Ratkovo-martin-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/ratkovo.png",
+    "coatQuality": "verylow",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:lo",
+    "contentHash": "jpg:85x96:812dafc2ea7327c4",
+    "alternatives": [
+      {
+        "file": "ratkovo.jpg",
+        "commons": "ratkovo.jpg"
       }
     ]
   },
@@ -41514,9 +41965,9 @@
   },
   {
     "name": "Riečka",
-    "region": "Rimavská Sobota",
-    "lat": 48.34,
-    "lon": 20.331111111,
+    "region": "Banská Bystrica",
+    "lat": 48.75833333,
+    "lon": 19.08055556,
     "file": "",
     "flagFile": "Riecka-banska bystrica-flag.svg",
     "tier": "village",
@@ -41614,6 +42065,27 @@
       {
         "file": "rudnany.jpg",
         "commons": "rudnany.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ruská Kajňa",
+    "region": "Humenné",
+    "lat": 49.116666666,
+    "lon": 21.8375,
+    "file": "",
+    "flagFile": "Ruska kajna-humenne-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:lo",
+    "contentHash": "jpg:118x31:11da7f865b5afeb6",
+    "alternatives": [
+      {
+        "file": "ruska-kajna.jpg",
+        "commons": "ruska-kajna.jpg"
       }
     ]
   },
@@ -41808,11 +42280,11 @@
   },
   {
     "name": "Senné",
-    "region": "Veľký Krtíš",
-    "lat": 48.31111111,
-    "lon": 19.39583333,
+    "region": "Michalovce",
+    "lat": 48.66666667,
+    "lon": 22.03055556,
     "file": "",
-    "flagFile": "Senne-velky krtis-flag.svg",
+    "flagFile": "Senne-michalovce-flag.svg",
     "tier": "village",
     "localPath": "data/sk/media/coats/senne.png",
     "coatQuality": "verylow",
@@ -43088,27 +43560,6 @@
     ]
   },
   {
-    "name": "Vinodol",
-    "region": "Nitra",
-    "lat": 48.192222222,
-    "lon": 18.201944444,
-    "file": "Vinodol Coat of arms.jpg",
-    "flagFile": "Vinodol-nitra-flag.svg",
-    "tier": "village",
-    "localPath": "data/sk/media/coats/vinodol.jpg",
-    "coatQuality": "verylow",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:lo",
-    "contentHash": "jpg:77x87:e040dd4abb52af55",
-    "alternatives": [
-      {
-        "file": "vinodol.jpg",
-        "commons": "vinodol.jpg"
-      }
-    ]
-  },
-  {
     "name": "Virt",
     "region": "Komárno",
     "lat": 47.75,
@@ -43340,23 +43791,23 @@
     ]
   },
   {
-    "name": "Výborná",
-    "region": "Kežmarok",
-    "lat": 49.23388889,
-    "lon": 20.39694444,
+    "name": "Vápeník",
+    "region": "Svidník",
+    "lat": 49.391667,
+    "lon": 21.541667,
     "file": "",
-    "flagFile": "Vyborna-kezmarok-flag.svg",
+    "flagFile": "Vapenik-svidnik-flag.svg",
     "tier": "village",
-    "localPath": "data/sk/media/coats/vyborna.png",
-    "coatQuality": "verylow",
+    "localPath": null,
+    "coatQuality": "missing",
     "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:lo",
-    "contentHash": "jpg:50x60:233762acd497683e",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:lo",
+    "contentHash": "jpg:118x31:11da7f865b5afeb6",
     "alternatives": [
       {
-        "file": "vyborna.jpg",
-        "commons": "vyborna.jpg"
+        "file": "vapenik.jpg",
+        "commons": "vapenik.jpg"
       }
     ]
   },
@@ -43462,6 +43913,27 @@
       {
         "file": "zemianske-kostolany.jpg",
         "commons": "zemianske-kostolany.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Zemianske Podhradie",
+    "region": "Nové Mesto nad Váhom",
+    "lat": 48.8394,
+    "lon": 17.8347,
+    "file": "Zemianske Podhradie, znak.gif",
+    "flagFile": "Zemianske podhradie-nove mesto nad vahom-flag.svg",
+    "tier": "village",
+    "localPath": "data/sk/media/coats/zemianske-podhradie.png",
+    "coatQuality": "verylow",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:lo",
+    "contentHash": "jpg:87x97:0ab1d7446e0b6263",
+    "alternatives": [
+      {
+        "file": "zemianske-podhradie.jpg",
+        "commons": "zemianske-podhradie.jpg"
       }
     ]
   },
@@ -43740,9 +44212,9 @@
   },
   {
     "name": "Závada",
-    "region": "Topoľčany",
-    "lat": 48.6417,
-    "lon": 18.0833,
+    "region": "Humenné",
+    "lat": 49.17277778,
+    "lon": 21.78527778,
     "file": "",
     "flagFile": "Zavada-topolcany-flag.svg",
     "tier": "village",
@@ -43966,27 +44438,6 @@
       {
         "file": "cernik.jpg",
         "commons": "cernik.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Čeľadice",
-    "region": "Nitra",
-    "lat": 48.333333,
-    "lon": 18.25,
-    "file": "",
-    "flagFile": "Celadice-nitra-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:lo",
-    "contentHash": "jpg:118x31:11da7f865b5afeb6",
-    "alternatives": [
-      {
-        "file": "celadice.jpg",
-        "commons": "celadice.jpg"
       }
     ]
   },
@@ -44592,22 +45043,6 @@
     "alternatives": []
   },
   {
-    "name": "Bardejovská Nová Ves",
-    "region": "Bardejov",
-    "lat": 49.3031143,
-    "lon": 21.3177277,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Beharovce",
     "region": "Levoča",
     "lat": 49.003611111,
@@ -44646,22 +45081,6 @@
     "lon": 20.108333333,
     "file": "",
     "flagFile": "Belin-rimavska sobota-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Belža",
-    "region": "Košice-okolie",
-    "lat": 48.579444444,
-    "lon": 21.272777777,
-    "file": "",
-    "flagFile": "Belza-kosice okolie-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -44784,12 +45203,12 @@
     "alternatives": []
   },
   {
-    "name": "Blažov",
-    "region": "Slovensko",
-    "lat": 49.149472222,
-    "lon": 20.748833333,
+    "name": "Blažovce",
+    "region": "Turčianske Teplice",
+    "lat": 48.938333333,
+    "lon": 18.840833333,
     "file": "",
-    "flagFile": "",
+    "flagFile": "Blazovce-turcianske teplice-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -44912,44 +45331,12 @@
     "alternatives": []
   },
   {
-    "name": "Borský Svätý Jur",
-    "region": "Senica",
-    "lat": 48.61333333,
-    "lon": 17.04583333,
-    "file": "",
-    "flagFile": "Borsky svaty jur-senica-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Boľ",
     "region": "Trebišov",
     "lat": 48.4691667,
     "lon": 21.9425,
     "file": "",
     "flagFile": "Bol-trebisov-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Božčice",
-    "region": "Parchovany",
-    "lat": 48.7670884,
-    "lon": 21.7248258,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -45616,10 +46003,10 @@
     "alternatives": []
   },
   {
-    "name": "Dlhé diely",
-    "region": "Bratislava",
-    "lat": 48.15166667,
-    "lon": 17.04972222,
+    "name": "Dlhá Lúka",
+    "region": "Kvačany",
+    "lat": 49.1631593,
+    "lon": 19.5316789,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -45654,22 +46041,6 @@
     "lon": 17.360833333,
     "file": "",
     "flagFile": "Dobrohost-dunajska streda-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dobšinská Ľadová Jaskyňa",
-    "region": "Slovensko",
-    "lat": 48.873889,
-    "lon": 20.302778,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -45776,10 +46147,10 @@
     "alternatives": []
   },
   {
-    "name": "Dolné Jaseno",
-    "region": "Turčianske Jaseno",
-    "lat": 49.0305632,
-    "lon": 18.9874352,
+    "name": "Dolné Holiare",
+    "region": "Holiare",
+    "lat": 47.8250139,
+    "lon": 17.8145531,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -45990,22 +46361,6 @@
     "lon": 18.119722222,
     "file": "",
     "flagFile": "Dvorany nad nitrou-topolcany-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dyčka",
-    "region": "Vráble",
-    "lat": 48.2354,
-    "lon": 18.2888,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -46272,12 +46627,12 @@
     "alternatives": []
   },
   {
-    "name": "Habura",
-    "region": "Medzilaborce",
-    "lat": 49.324444444,
-    "lon": 21.861666666,
+    "name": "Gúg",
+    "region": "Nové Zámky",
+    "lat": 48.005084,
+    "lon": 18.096542,
     "file": "",
-    "flagFile": "Habura-medzilaborce-flag.svg",
+    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -46288,12 +46643,12 @@
     "alternatives": []
   },
   {
-    "name": "Hajnik",
-    "region": "Zvolen",
-    "lat": 48.613930555,
-    "lon": 19.133419444,
+    "name": "Habura",
+    "region": "Medzilaborce",
+    "lat": 49.324444444,
+    "lon": 21.861666666,
     "file": "",
-    "flagFile": "",
+    "flagFile": "Habura-medzilaborce-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -46416,6 +46771,22 @@
     "alternatives": []
   },
   {
+    "name": "Hačava (Hnúšťa)",
+    "region": "Hnúšťa",
+    "lat": 48.625518,
+    "lon": 19.952159,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Henclová",
     "region": "Gelnica",
     "lat": 48.785833333,
@@ -46518,6 +46889,22 @@
     "lon": 21.580555555,
     "file": "",
     "flagFile": "Hlinne-vranov nad toplou-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hliník nad Váhom",
+    "region": "Bytča",
+    "lat": 49.233966666,
+    "lon": 18.57515,
+    "file": "",
+    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -46656,44 +47043,12 @@
     "alternatives": []
   },
   {
-    "name": "Horné Holiare",
-    "region": "Holiare",
-    "lat": 47.82986722,
-    "lon": 17.81330111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Horné Hámre",
     "region": "Žarnovica",
     "lat": 48.5,
     "lon": 18.66666667,
     "file": "",
     "flagFile": "Horne hamre-zarnovica-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Horné Jaseno",
-    "region": "Turčianske Jaseno",
-    "lat": 49.0232592,
-    "lon": 18.9914139,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -46796,6 +47151,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Horný Smokovec",
+    "region": "Vysoké Tatry",
+    "lat": 49.1428,
+    "lon": 20.2411,
+    "file": "Coat of Arms of Horný Smokovec.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -46928,22 +47299,6 @@
     "alternatives": []
   },
   {
-    "name": "Hrkáč",
-    "region": "Gemerská Ves",
-    "lat": 48.47966,
-    "lon": 20.27462,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Hrlica",
     "region": "Revúca",
     "lat": 48.628333,
@@ -47014,22 +47369,6 @@
     "lon": 17.883333,
     "file": "",
     "flagFile": "Hradok-nove mesto nad vahom-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Hulvinky",
-    "region": "Tekovské Lužany",
-    "lat": 48.1117374,
-    "lon": 18.5129637,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -47120,6 +47459,22 @@
     "alternatives": []
   },
   {
+    "name": "Jablonov",
+    "region": "Levoča",
+    "lat": 49.01722222,
+    "lon": 20.71888889,
+    "file": "",
+    "flagFile": "Jablonov-levoca-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Jabloň",
     "region": "Humenné",
     "lat": 49.066111111,
@@ -47200,22 +47555,6 @@
     "alternatives": []
   },
   {
-    "name": "Jakušovce",
-    "region": "Stropkov",
-    "lat": 49.156666666,
-    "lon": 21.75,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Jalšovík",
     "region": "Krupina",
     "lat": 48.3109883,
@@ -47264,22 +47603,6 @@
     "alternatives": []
   },
   {
-    "name": "Jarovnice",
-    "region": "Sabinov",
-    "lat": 49.05,
-    "lon": 21.06666667,
-    "file": "",
-    "flagFile": "Jarovnice-sabinov-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Jasenovo",
     "region": "Turčianske Teplice",
     "lat": 48.878611111,
@@ -47302,22 +47625,6 @@
     "lon": 18.64,
     "file": "",
     "flagFile": "Jasenove-zilina-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Jaslovce",
-    "region": "Jaslovské Bohunice",
-    "lat": 48.4724814,
-    "lon": 17.6484416,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -47472,12 +47779,44 @@
     "alternatives": []
   },
   {
+    "name": "Kalná Roztoka",
+    "region": "Snina",
+    "lat": 48.967777777,
+    "lon": 22.314444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Kalša",
     "region": "Košice-okolie",
     "lat": 48.612778,
     "lon": 21.526944,
     "file": "",
     "flagFile": "Kalsa-kosice okolie-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kamenica",
+    "region": "Sabinov",
+    "lat": 49.19083333,
+    "lon": 20.96111111,
+    "file": "",
+    "flagFile": "Kamenica-sabinov-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -47616,60 +47955,12 @@
     "alternatives": []
   },
   {
-    "name": "Kapoňa",
-    "region": "Leles",
-    "lat": 48.4623876,
-    "lon": 22.0470205,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Karlová",
     "region": "Martin",
     "lat": 48.960555555,
     "lon": 18.901111111,
     "file": "",
     "flagFile": "Karlova-martin-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kasárne",
-    "region": "Makov",
-    "lat": 49.3281853,
-    "lon": 18.3768242,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kecerovské Pavlovce",
-    "region": "Pavlovce",
-    "lat": 49.022242,
-    "lon": 21.4381083,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -47708,6 +47999,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kežmarské Žľaby",
+    "region": "Vysoké Tatry",
+    "lat": 49.1947,
+    "lon": 20.2992,
+    "file": "Coat of Arms of Kežmarské Žľaby.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -47798,22 +48105,6 @@
     "lon": 20.669166666,
     "file": "",
     "flagFile": "Klcov-levoca-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Klčovany",
-    "region": "Boleráz",
-    "lat": 48.4533464,
-    "lon": 17.5031184,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -48160,22 +48451,6 @@
     "alternatives": []
   },
   {
-    "name": "Košické Hámre",
-    "region": "Košická Belá",
-    "lat": 48.828611,
-    "lon": 21.08,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Kožany",
     "region": "Bardejov",
     "lat": 49.216667,
@@ -48240,22 +48515,6 @@
     "alternatives": []
   },
   {
-    "name": "Krasňany",
-    "region": "Žilina",
-    "lat": 49.21305556,
-    "lon": 18.88805556,
-    "file": "",
-    "flagFile": "Krasnany-zilina-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Krivoklát",
     "region": "Ilava",
     "lat": 49.044444,
@@ -48292,6 +48551,22 @@
     "region": "Stropkov",
     "lat": 49.138888888,
     "lon": 21.7225,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Krmeš",
+    "region": "Liptovský Mikuláš",
+    "lat": 49.08138779,
+    "lon": 19.478990315,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -48400,44 +48675,12 @@
     "alternatives": []
   },
   {
-    "name": "Kružlovská Huta",
-    "region": "Bardejov",
-    "lat": 49.315862,
-    "lon": 21.129807,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Kružno",
     "region": "Rimavská Sobota",
     "lat": 48.4119,
     "lon": 19.9313,
     "file": "",
     "flagFile": "Kruzno-rimavska sobota-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Králik",
-    "region": "Tornaľa",
-    "lat": 48.40767,
-    "lon": 20.31878,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -48502,22 +48745,6 @@
     "lon": 17.44944444,
     "file": "",
     "flagFile": "Kralova pri senci-senec-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kríž nad Váhom",
-    "region": "Nové Mesto nad Váhom",
-    "lat": 48.7029058,
-    "lon": 17.8289143,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -48662,6 +48889,22 @@
     "lon": 20.93972222,
     "file": "",
     "flagFile": "Kyjov-stara lubovna-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kynek",
+    "region": "Nitra",
+    "lat": 48.31313,
+    "lon": 18.03583,
+    "file": "",
+    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -48976,22 +49219,6 @@
     "alternatives": []
   },
   {
-    "name": "Liesková",
-    "region": "Krišovská Liesková",
-    "lat": 48.5813,
-    "lon": 22.0403,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Lietava",
     "region": "Žilina",
     "lat": 49.16944444,
@@ -49041,11 +49268,11 @@
   },
   {
     "name": "Lipovník",
-    "region": "Rožňava",
-    "lat": 48.62861111,
-    "lon": 20.62083333,
+    "region": "Topoľčany",
+    "lat": 48.56666667,
+    "lon": 18.01111111,
     "file": "",
-    "flagFile": "Lipovnik-roznava-flag.svg",
+    "flagFile": "Lipovnik-topolcany-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -49424,60 +49651,12 @@
     "alternatives": []
   },
   {
-    "name": "Malé Bedzany",
-    "region": "Topoľčany",
-    "lat": 48.5905291,
-    "lon": 18.1735372,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Malé Dvorany",
-    "region": "Bojná",
-    "lat": 48.565605,
-    "lon": 18.0599933,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Malé Hoste",
     "region": "Bánovce nad Bebravou",
     "lat": 48.7,
     "lon": 18.13333333,
     "file": "",
     "flagFile": "Male hoste-banovce nad bebravou-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Malé Kapušany",
-    "region": "Slovensko",
-    "lat": 48.5546538,
-    "lon": 22.0685165,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -49664,10 +49843,10 @@
     "alternatives": []
   },
   {
-    "name": "Martinová nad Žitavou",
-    "region": "Lúčnica nad Žitavou",
-    "lat": 48.1992962,
-    "lon": 18.2781866,
+    "name": "Mačov",
+    "region": "Diviaky nad Nitricou",
+    "lat": 48.7715843,
+    "lon": 18.4975905,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -49680,10 +49859,10 @@
     "alternatives": []
   },
   {
-    "name": "Mačov",
-    "region": "Diviaky nad Nitricou",
-    "lat": 48.7715843,
-    "lon": 18.4975905,
+    "name": "Maškovce",
+    "region": "Humenné",
+    "lat": 49.013888888,
+    "lon": 21.995555555,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -49702,6 +49881,22 @@
     "lon": 17.663611111,
     "file": "",
     "flagFile": "Medvedov-dunajska streda-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Medzibrodie nad Oravou",
+    "region": "Dolný Kubín",
+    "lat": 49.233333333,
+    "lon": 19.35,
+    "file": "",
+    "flagFile": "Medzibrodie nad oravou-dolny kubin-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -49792,10 +49987,10 @@
     "alternatives": []
   },
   {
-    "name": "Mikšová",
-    "region": "Malá Bytča",
-    "lat": 49.19222222,
-    "lon": 18.50461111,
+    "name": "Mlynská dolina",
+    "region": "Bratislava",
+    "lat": 48.158499,
+    "lon": 17.074948,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -49808,10 +50003,10 @@
     "alternatives": []
   },
   {
-    "name": "Milochov",
-    "region": "Považská Bystrica",
-    "lat": 49.134,
-    "lon": 18.385,
+    "name": "Mlynárce",
+    "region": "Nitra",
+    "lat": 48.3164169,
+    "lon": 18.0292498,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -49878,6 +50073,22 @@
     "lon": 18.18611111,
     "file": "",
     "flagFile": "Motesice-trencin-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Moškovec",
+    "region": "Turčianske Teplice",
+    "lat": 48.9433,
+    "lon": 18.8292,
+    "file": "",
+    "flagFile": "Moskovec-turcianske teplice-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -49984,18 +50195,18 @@
     "alternatives": []
   },
   {
-    "name": "Nebojsa",
-    "region": "Galanta",
-    "lat": 48.218611,
-    "lon": 17.729167,
-    "file": "",
-    "flagFile": "",
+    "name": "Myslava",
+    "region": "Košice II",
+    "lat": 48.70416667,
+    "lon": 21.21527778,
+    "file": "Coat of Arms of Myslava.png",
+    "flagFile": "Myslava-kosice ii-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -50032,22 +50243,6 @@
     "alternatives": []
   },
   {
-    "name": "Nedožery",
-    "region": "Nedožery-Brezany",
-    "lat": 48.820833,
-    "lon": 18.644444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Nekyje na Ostrove",
     "region": "Vrakúň",
     "lat": 47.9525,
@@ -50065,9 +50260,9 @@
   },
   {
     "name": "Nemcovce",
-    "region": "Bardejov",
-    "lat": 49.209722222,
-    "lon": 21.438055555,
+    "region": "Prešov",
+    "lat": 49.04888889,
+    "lon": 21.38194444,
     "file": "Erb nemcovce.gif",
     "flagFile": "Nemcovce-presov-flag.svg",
     "tier": "village",
@@ -50150,22 +50345,6 @@
     "lon": 18.47638889,
     "file": "",
     "flagFile": "Nitrianske rudno-prievidza-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Nivy",
-    "region": "Ružinov",
-    "lat": 48.15,
-    "lon": 17.13333333,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -50400,38 +50579,6 @@
     "alternatives": []
   },
   {
-    "name": "Obsolovce",
-    "region": "Horné Obdokovce",
-    "lat": 48.5015824,
-    "lon": 18.0035791,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Obytné domy na Štefánikovej, Podtatranského a Starej baštovej ulici",
-    "region": "Košice",
-    "lat": 48.722731,
-    "lon": 21.261392,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Ochodnica",
     "region": "Kysucké Nové Mesto",
     "lat": 49.347577777,
@@ -50496,22 +50643,6 @@
     "alternatives": []
   },
   {
-    "name": "Ondavské Matiašovce",
-    "region": "Vranov nad Topľou",
-    "lat": 48.9348,
-    "lon": 21.7459,
-    "file": "",
-    "flagFile": "Ondavske matiasovce-vranov nad toplou-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Ondrašovce",
     "region": "Prešov",
     "lat": 48.988888888,
@@ -50528,12 +50659,12 @@
     "alternatives": []
   },
   {
-    "name": "Opatová",
-    "region": "Nová Dedina",
-    "lat": 48.2793767,
-    "lon": 18.633481,
+    "name": "Opatovce",
+    "region": "Trenčín",
+    "lat": 48.85944444,
+    "lon": 17.9775,
     "file": "",
-    "flagFile": "",
+    "flagFile": "Opatovce-trencin-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -50800,44 +50931,12 @@
     "alternatives": []
   },
   {
-    "name": "Parihuzovce",
-    "region": "Snina",
-    "lat": 49.110556,
-    "lon": 22.192778,
-    "file": "",
-    "flagFile": "Parihuzovce-snina-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Pavlovce",
-    "region": "Vranov nad Topľou",
-    "lat": 49.025,
-    "lon": 21.43944444,
+    "region": "Rimavská Sobota",
+    "lat": 48.3282,
+    "lon": 20.0804,
     "file": "",
-    "flagFile": "Pavlovce-vranov nad toplou-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pavlovo",
-    "region": "Svätá Mária",
-    "lat": 48.434811,
-    "lon": 21.838267,
-    "file": "",
-    "flagFile": "",
+    "flagFile": "Pavlovce-rimavska sobota-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -50880,18 +50979,18 @@
     "alternatives": []
   },
   {
-    "name": "Pentapolitana",
-    "region": "Slovensko",
-    "lat": 49.0253,
-    "lon": 20.5881,
-    "file": "",
-    "flagFile": "",
+    "name": "Pereš",
+    "region": "Košice",
+    "lat": 48.68916667,
+    "lon": 21.21138889,
+    "file": "Coat of Arms of Pereš.svg",
+    "flagFile": "Peres-kosice ii-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -51025,11 +51124,11 @@
   },
   {
     "name": "Podhorany",
-    "region": "Kežmarok",
-    "lat": 49.23888889,
-    "lon": 20.48055556,
+    "region": "Nitra",
+    "lat": 48.383888888,
+    "lon": 18.1125,
     "file": "",
-    "flagFile": "Podhorany-kezmarok-flag.svg",
+    "flagFile": "Podhorany-nitra-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -51168,6 +51267,22 @@
     "alternatives": []
   },
   {
+    "name": "Potôčky",
+    "region": "Stropkov",
+    "lat": 49.209166666,
+    "lon": 21.716666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Povoda",
     "region": "Dunajská Streda",
     "lat": 47.973611111,
@@ -51296,22 +51411,6 @@
     "alternatives": []
   },
   {
-    "name": "Preseľany nad Ipľom",
-    "region": "Šahy",
-    "lat": 48.071267,
-    "lon": 18.910475,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Prečín",
     "region": "Považská Bystrica",
     "lat": 49.085277777,
@@ -51360,12 +51459,12 @@
     "alternatives": []
   },
   {
-    "name": "Proč",
-    "region": "Prešov",
-    "lat": 49.094444,
-    "lon": 21.391667,
+    "name": "Prosačov",
+    "region": "Vranov nad Topľou",
+    "lat": 49.043888888,
+    "lon": 21.535833333,
     "file": "",
-    "flagFile": "Proc-presov-flag.svg",
+    "flagFile": "Prosacov-vranov nad toplou-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -51376,12 +51475,12 @@
     "alternatives": []
   },
   {
-    "name": "Príles",
-    "region": "Trenčín",
-    "lat": 48.951282,
-    "lon": 18.136103,
+    "name": "Proč",
+    "region": "Prešov",
+    "lat": 49.094444,
+    "lon": 21.391667,
     "file": "",
-    "flagFile": "",
+    "flagFile": "Proc-presov-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -51408,12 +51507,44 @@
     "alternatives": []
   },
   {
+    "name": "Ptičie",
+    "region": "Humenné",
+    "lat": 48.904444444,
+    "lon": 21.960277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Ptrukša",
     "region": "Michalovce",
     "lat": 48.486111,
     "lon": 22.141667,
     "file": "",
     "flagFile": "Ptruksa-michalovce-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Pusté Pole",
+    "region": "Stará Ľubovňa",
+    "lat": 49.216666666,
+    "lon": 20.902222222,
+    "file": "",
+    "flagFile": "Puste pole-stara lubovna-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -51472,42 +51603,10 @@
     "alternatives": []
   },
   {
-    "name": "Q12097398",
-    "region": "Slovensko",
-    "lat": 49.16666667,
-    "lon": 18.6,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q12121656",
-    "region": "Slovensko",
-    "lat": 49.18333333,
-    "lon": 18.51666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q12152475",
-    "region": "Slovensko",
-    "lat": 49.259166666,
-    "lon": 18.497222222,
+    "name": "Pšurnovice",
+    "region": "Bytča",
+    "lat": 49.24255556,
+    "lon": 18.51611111,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -51524,38 +51623,6 @@
     "region": "Dačov Lom",
     "lat": 48.2886087,
     "lon": 19.2755564,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q9288983",
-    "region": "Slovensko",
-    "lat": 48.6997,
-    "lon": 18.9158,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q9338507",
-    "region": "Slovensko",
-    "lat": 49.526111,
-    "lon": 19.473333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -51824,6 +51891,22 @@
     "alternatives": []
   },
   {
+    "name": "Remeniny",
+    "region": "Vranov nad Topľou",
+    "lat": 49.036111,
+    "lon": 21.55,
+    "file": "",
+    "flagFile": "Remeniny-vranov nad toplou-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Renčišov",
     "region": "Sabinov",
     "lat": 49.095833,
@@ -51846,22 +51929,6 @@
     "lon": 21.8208,
     "file": "",
     "flagFile": "Repejov-medzilaborce-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Revišné",
-    "region": "Slovensko",
-    "lat": 49.2199425,
-    "lon": 19.2229674,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -52176,6 +52243,22 @@
     "alternatives": []
   },
   {
+    "name": "Ružinov",
+    "region": "Bratislava",
+    "lat": 48.14361111,
+    "lon": 17.19416667,
+    "file": "Coat of Arms of Ružinov.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Rybky",
     "region": "Senica",
     "lat": 48.708889,
@@ -52188,6 +52271,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Rád menších bratov",
+    "region": "Slovensko",
+    "lat": 41.898046132,
+    "lon": 12.445600596,
+    "file": "Franciscan Order - Heraldry.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -52688,22 +52787,6 @@
     "alternatives": []
   },
   {
-    "name": "Sokolníky",
-    "region": "Podhorany",
-    "lat": 48.382,
-    "lon": 18.105,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Sokolovce",
     "region": "Piešťany",
     "lat": 48.53611111,
@@ -52784,6 +52867,22 @@
     "alternatives": []
   },
   {
+    "name": "Soľník",
+    "region": "Stropkov",
+    "lat": 49.215277777,
+    "lon": 21.745,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Spišská Kapitula",
     "region": "Spišské Podhradie",
     "lat": 49.000555555,
@@ -52820,6 +52919,22 @@
     "region": "Snina",
     "lat": 49.001388888,
     "lon": 22.23,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Stakčínska Roztoka",
+    "region": "Snina",
+    "lat": 48.999444444,
+    "lon": 22.280833333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -52976,12 +53091,44 @@
     "alternatives": []
   },
   {
+    "name": "Stredný Čepeň",
+    "region": "Sereď",
+    "lat": 48.304722,
+    "lon": 17.736944,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Strečno",
     "region": "Žilina",
     "lat": 49.18888889,
     "lon": 18.86527778,
     "file": "",
     "flagFile": "Strecno-zilina-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Stráže",
+    "region": "Krakovany",
+    "lat": 48.6084459,
+    "lon": 17.7353326,
+    "file": "",
+    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -53216,6 +53363,22 @@
     "alternatives": []
   },
   {
+    "name": "Tatranská Lesná",
+    "region": "Vysoké Tatry",
+    "lat": 49.1503,
+    "lon": 20.2556,
+    "file": "Coat of Arms of Tatranská Lesná.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Tatranská Lomnica",
     "region": "Vysoké Tatry",
     "lat": 49.16472222,
@@ -53232,11 +53395,43 @@
     "alternatives": []
   },
   {
+    "name": "Tatranská Polianka",
+    "region": "Vysoké Tatry",
+    "lat": 49.1231,
+    "lon": 20.1861,
+    "file": "Coat of Arms of Tatranská Polianka.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Tatranská Štrba",
     "region": "Štrba",
     "lat": 49.084634,
     "lon": 20.071032,
     "file": "Coat of Arms of Tatranská Štrba.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Tatranské Matliare",
+    "region": "Vysoké Tatry",
+    "lat": 49.1761,
+    "lon": 20.2933,
+    "file": "Coat of Arms of Tatranské Matliare.svg",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
@@ -53286,6 +53481,22 @@
     "lon": 20.5889,
     "file": "",
     "flagFile": "Teplicka-spisska nova ves-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Teriakovce",
+    "region": "Prešov",
+    "lat": 48.989444444,
+    "lon": 21.309722222,
+    "file": "",
+    "flagFile": "Teriakovce-presov-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -53510,22 +53721,6 @@
     "lon": 19.139166666,
     "file": "",
     "flagFile": "Trpin-krupina-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Trstená na Ostrove",
-    "region": "Dunajská Streda",
-    "lat": 47.916666666,
-    "lon": 17.5,
-    "file": "",
-    "flagFile": "Trstena na ostrove-dunajska streda-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -53920,38 +54115,6 @@
     "alternatives": []
   },
   {
-    "name": "Veľké Bielice",
-    "region": "Partizánske",
-    "lat": 48.6333923,
-    "lon": 18.3437464,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Veľké Bukovce",
-    "region": "Bukovce",
-    "lat": 49.266111,
-    "lon": 21.711389,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Veľké Chlievany",
     "region": "Bánovce nad Bebravou",
     "lat": 48.7,
@@ -54032,22 +54195,6 @@
     "alternatives": []
   },
   {
-    "name": "Veľké Lehnice",
-    "region": "Lehnice",
-    "lat": 48.0534,
-    "lon": 17.4599,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Veľké Leváre",
     "region": "Malacky",
     "lat": 48.503055555,
@@ -54118,22 +54265,6 @@
     "lon": 17.57461,
     "file": "",
     "flagFile": "Velke ulany-galanta-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Veľký Diosek",
-    "region": "Sládkovičovo",
-    "lat": 48.2059,
-    "lon": 17.6443,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -54385,27 +54516,11 @@
   },
   {
     "name": "Vozokany",
-    "region": "Topoľčany",
-    "lat": 48.56527778,
-    "lon": 17.99333333,
+    "region": "Galanta",
+    "lat": 48.10444444,
+    "lon": 17.68888889,
     "file": "",
-    "flagFile": "Vozokany-topolcany-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vozokany nad Hronom",
-    "region": "Hronovce",
-    "lat": 48.0130136,
-    "lon": 18.6513602,
-    "file": "",
-    "flagFile": "",
+    "flagFile": "Vozokany-galanta-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -54470,22 +54585,6 @@
     "lon": 17.468611111,
     "file": "",
     "flagFile": "Vrbovce-myjava-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vrbovec",
-    "region": "Michalovce",
-    "lat": 48.7367,
-    "lon": 21.952,
-    "file": "",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -54598,6 +54697,22 @@
     "lon": 21.4853,
     "file": "",
     "flagFile": "Vysna kamenica-kosice okolie-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Vyšná Oľka",
+    "region": "Oľka",
+    "lat": 49.155524,
+    "lon": 21.842054,
+    "file": "",
+    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -54992,6 +55107,22 @@
     "alternatives": []
   },
   {
+    "name": "Záborie",
+    "region": "Martin",
+    "lat": 49.036111111,
+    "lon": 18.985555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Zádor",
     "region": "Rimavská Sobota",
     "lat": 48.32138889,
@@ -55264,38 +55395,6 @@
     "alternatives": []
   },
   {
-    "name": "Čentovo",
-    "region": "Holice",
-    "lat": 48.014167,
-    "lon": 17.481111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Čerenčany",
-    "region": "Rimavská Sobota",
-    "lat": 48.409722222,
-    "lon": 19.985833333,
-    "file": "",
-    "flagFile": "Cerencany-rimavska sobota-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Čertižné",
     "region": "Medzilaborce",
     "lat": 49.35,
@@ -55350,22 +55449,6 @@
     "lon": 18.3864,
     "file": "",
     "flagFile": "Cerveny hradok-zlate moravce-flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "České Brezovo",
-    "region": "Poltár",
-    "lat": 48.4824,
-    "lon": 19.8051,
-    "file": "",
-    "flagFile": "Ceske brezovo-poltar-flag.svg",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -55616,22 +55699,6 @@
     "alternatives": []
   },
   {
-    "name": "Šance",
-    "region": "Vrbovce",
-    "lat": 48.8172222,
-    "lon": 17.5125,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Šarišská Trstená",
     "region": "Prešov",
     "lat": 49.0875,
@@ -55782,6 +55849,22 @@
     "lon": 18.18185,
     "file": "",
     "flagFile": "Sisov-banovce nad bebravou-flag.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Šmigovec",
+    "region": "Snina",
+    "lat": 48.891388888,
+    "lon": 22.317222222,
+    "file": "",
+    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",

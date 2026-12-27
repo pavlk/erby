@@ -1,27 +1,7 @@
 [
   {
-    "name": "Gege",
-    "region": "Okres Eswatini",
-    "lat": -26.95,
-    "lon": 31.01666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/sz/media/coats/gege.svg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "gege.jpg",
-        "commons": "Eswatini-Shishelweni.png",
-        "sources": [
-          "sswiki"
-        ]
-      }
-    ]
-  },
-  {
     "name": "Big Bend",
-    "region": "Okres Eswatini",
+    "region": "Umbuso weSwatini",
     "lat": -26.816666666,
     "lon": 31.933333333,
     "file": "",
@@ -29,63 +9,116 @@
     "tier": "village",
     "localPath": "data/sz/media/coats/big-bend.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "big-bend.svg",
+        "commons": "big-bend.svg"
+      }
+    ]
   },
   {
     "name": "Ekukhanyeni",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.3875,
     "lon": 31.52805556,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/sz/media/coats/ekukhanyeni.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff1aba207b351f7c",
     "alternatives": [
       {
+        "file": "ekukhanyeni.svg",
+        "commons": "ekukhanyeni.svg"
+      },
+      {
         "file": "ekukhanyeni.jpg",
-        "commons": "Eswatini-Manzini.png",
-        "sources": [
-          "sswiki"
-        ]
+        "commons": "ekukhanyeni.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Gege",
+    "region": "Shiselweni",
+    "lat": -26.95,
+    "lon": 31.01666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sz/media/coats/gege.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff1aba207b351f7c",
+    "alternatives": [
+      {
+        "file": "gege.svg",
+        "commons": "gege.svg"
+      },
+      {
+        "file": "gege.jpg",
+        "commons": "gege.jpg"
       }
     ]
   },
   {
     "name": "Hlambanyatsi",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.45277778,
     "lon": 31.40222222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/sz/media/coats/hlambanyatsi.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff1aba207b351f7c",
+    "alternatives": [
+      {
+        "file": "hlambanyatsi.svg",
+        "commons": "hlambanyatsi.svg"
+      }
+    ]
   },
   {
     "name": "Inkhundla Kubuta",
-    "region": "Okres Eswatini",
+    "region": "Shiselweni",
     "lat": -26.88333333,
     "lon": 31.48333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/sz/media/coats/inkhundla-kubuta.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff1aba207b351f7c",
     "alternatives": [
       {
+        "file": "inkhundla-kubuta.svg",
+        "commons": "inkhundla-kubuta.svg"
+      },
+      {
         "file": "inkhundla-kubuta.jpg",
-        "commons": "Lifayela:Eswatini-Shishelweni.png",
-        "sources": [
-          "sswiki"
-        ]
+        "commons": "inkhundla-kubuta.jpg"
       }
     ]
   },
   {
     "name": "Macnab",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.416666666,
     "lon": 31.583333333,
     "file": "",
@@ -93,137 +126,211 @@
     "tier": "village",
     "localPath": "data/sz/media/coats/macnab.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9ceb3c6a651f4c40",
     "alternatives": [
       {
-        "file": "macnab.jpg",
-        "commons": "MacNab_tartan_(Vestiarium_Scoticum).png",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "macnab.svg",
+        "commons": "macnab.svg"
       },
       {
         "file": "macnab.alt1.jpg",
-        "commons": "Clan_Macnab_Timor_Omnis_Abesto.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "macnab.alt1.jpg"
+      },
+      {
+        "file": "macnab.jpg",
+        "commons": "macnab.jpg"
       },
       {
         "file": "macnab.alt2.jpg",
-        "commons": "MacNab_(R._R._McIan).jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "macnab.alt2.jpg"
       }
     ]
   },
   {
     "name": "Maseyisini",
-    "region": "Okres Eswatini",
-    "lat": -27.11083333,
-    "lon": 31.14777778,
+    "region": "Shiselweni",
+    "lat": -27.14766,
+    "lon": 31.16743,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/sz/media/coats/maseyisini.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff1aba207b351f7c",
+    "alternatives": [
+      {
+        "file": "maseyisini.svg",
+        "commons": "maseyisini.svg"
+      }
+    ]
   },
   {
     "name": "Ngudzeni",
-    "region": "Okres Eswatini",
-    "lat": -27.03583333,
-    "lon": 31.55111111,
+    "region": "Shiselweni",
+    "lat": -27.03583,
+    "lon": 31.55111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/sz/media/coats/ngudzeni.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff1aba207b351f7c",
+    "alternatives": [
+      {
+        "file": "ngudzeni.svg",
+        "commons": "ngudzeni.svg"
+      }
+    ]
   },
   {
     "name": "Nkwene",
-    "region": "Okres Eswatini",
-    "lat": -26.89777778,
-    "lon": 31.24972222,
+    "region": "Shiselweni",
+    "lat": -26.89778,
+    "lon": 31.24972,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/sz/media/coats/nkwene.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff1aba207b351f7c",
+    "alternatives": [
+      {
+        "file": "nkwene.svg",
+        "commons": "nkwene.svg"
+      }
+    ]
   },
   {
     "name": "Shiselweni I",
-    "region": "Okres Eswatini",
+    "region": "Shiselweni",
     "lat": -27.11667,
     "lon": 31.2,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/sz/media/coats/shiselweni-i.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff1aba207b351f7c",
+    "alternatives": [
+      {
+        "file": "shiselweni-i.svg",
+        "commons": "shiselweni-i.svg"
+      }
+    ]
   },
   {
     "name": "Somntongo",
-    "region": "Okres Eswatini",
+    "region": "Shiselweni",
     "lat": -27.30166667,
     "lon": 31.88611111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/sz/media/coats/somntongo.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff1aba207b351f7c",
+    "alternatives": [
+      {
+        "file": "somntongo.svg",
+        "commons": "somntongo.svg"
+      }
+    ]
   },
   {
-    "name": "Bulembu",
-    "region": "Okres Eswatini",
-    "lat": -25.95,
-    "lon": 31.133333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "name": "Umbuso weSwatini",
+    "region": "Eswatini",
+    "lat": -26.483333,
+    "lon": 31.433333,
+    "file": "Coat of arms of Eswatini.svg",
+    "flagFile": "Flag of Eswatini.svg",
+    "tier": "village",
+    "localPath": "data/sz/media/coats/umbuso-weswatini.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:934a39fcd8820e2c",
+    "alternatives": [
+      {
+        "file": "umbuso-weswatini.alt2.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "umbuso-weswatini.alt1.svg",
+        "commons": "Symbol_portal_class.svg"
+      },
+      {
+        "file": "umbuso-weswatini.alt4.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "umbuso-weswatini.alt3.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "umbuso-weswatini.svg",
+        "commons": "Coat of arms of Eswatini.svg"
+      }
+    ]
   },
   {
     "name": "Hlatikulu",
-    "region": "Okres Eswatini",
+    "region": "Shiselweni",
     "lat": -26.966666666,
     "lon": 31.316666666,
-    "file": "SZ-Hlatikulu.png",
+    "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/sz/media/coats/hlatikulu.jpg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:mid",
+    "contentHash": "jpg:224x283:880c9dd926a062f1",
     "alternatives": [
       {
         "file": "hlatikulu.jpg",
-        "commons": "SZ-Hlatikulu.png",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "hlatikulu.jpg"
       }
     ]
   },
   {
     "name": "Hluti",
-    "region": "Okres Eswatini",
-    "lat": -27.216666666,
-    "lon": 31.616666666,
+    "region": "Umbuso weSwatini",
+    "lat": -27.221666666,
+    "lon": 31.589722222,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lavumisa",
-    "region": "Okres Eswatini",
+    "region": "Shiselweni",
     "lat": -27.316666666,
     "lon": 31.9,
     "file": "",
@@ -231,11 +338,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lobamba",
-    "region": "Okres Eswatini",
+    "region": "Hhohho",
     "lat": -26.44648,
     "lon": 31.206411,
     "file": "",
@@ -243,23 +354,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Mahamba",
-    "region": "Okres Eswatini",
-    "lat": -27.1,
-    "lon": 31.083333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Manzini",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.483333333,
     "lon": 31.366666666,
     "file": "",
@@ -267,11 +370,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mhlume",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.033333333,
     "lon": 31.85,
     "file": "",
@@ -279,23 +386,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Mhlumeni",
-    "region": "Okres Eswatini",
-    "lat": -26.25,
-    "lon": 32.1,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ngwenya",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.22,
     "lon": 31.01,
     "file": "",
@@ -303,11 +402,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nhlangano",
-    "region": "Okres Eswatini",
+    "region": "Shiselweni",
     "lat": -27.116666666,
     "lon": 31.2,
     "file": "",
@@ -315,11 +418,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nsoko",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -27.033333333,
     "lon": 31.95,
     "file": "",
@@ -327,47 +434,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Salitje",
-    "region": "Okres Eswatini",
-    "lat": -27.27,
-    "lon": 31.635,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Sandlane",
-    "region": "Okres Eswatini",
-    "lat": -26.566666666,
-    "lon": 30.783333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Sicunusa",
-    "region": "Okres Eswatini",
-    "lat": -26.866666666,
-    "lon": 30.95,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Simunye",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.216666666,
     "lon": 31.916666666,
     "file": "",
@@ -375,11 +450,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Siteki",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.45,
     "lon": 31.95,
     "file": "",
@@ -387,11 +466,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "ÉMbábáne",
-    "region": "Okres Eswatini",
+    "region": "Hhohho",
     "lat": -26.316666666,
     "lon": 31.133333333,
     "file": "",
@@ -399,11 +482,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Anysspruit",
-    "region": "Okres Eswatini",
+    "region": "Shiselweni",
     "lat": -27.03333,
     "lon": 31.61667,
     "file": "",
@@ -411,11 +498,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bholekane",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.09,
     "lon": 31.55,
     "file": "",
@@ -423,11 +514,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bhunya",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.55,
     "lon": 31.016666666,
     "file": "",
@@ -435,11 +530,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Big Bend, eSwatini",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.791666666,
     "lon": 31.939722222,
     "file": "",
@@ -447,11 +546,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bulembu",
+    "region": "Hhohho",
+    "lat": -25.95,
+    "lon": 31.133333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Darkton",
-    "region": "Okres Eswatini",
+    "region": "Umbuso weSwatini",
     "lat": -26.233333333,
     "lon": 31.033333333,
     "file": "",
@@ -459,11 +578,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dvokodvweni",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.41833333,
     "lon": 31.89138889,
     "file": "",
@@ -471,11 +594,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "EMalkerns",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.56667,
     "lon": 31.18333,
     "file": "",
@@ -483,11 +610,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Enkhaba",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.131,
     "lon": 31.183,
     "file": "",
@@ -495,11 +626,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Herefords",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -25.833333333,
     "lon": 31.5,
     "file": "",
@@ -507,11 +642,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hhelehhele",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.488,
     "lon": 31.456,
     "file": "",
@@ -519,11 +658,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hlane",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.29832,
     "lon": 31.8749,
     "file": "",
@@ -531,11 +674,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Hluthi",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -27.21,
     "lon": 31.57,
     "file": "",
@@ -543,11 +690,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "IShiselweni II",
-    "region": "Okres Eswatini",
+    "region": "Shiselweni",
     "lat": -27.11666667,
     "lon": 31.2,
     "file": "",
@@ -555,11 +706,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lismore",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -27.11667,
     "lon": 31.93333,
     "file": "",
@@ -567,11 +722,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lobamba Lomdzala",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.42407,
     "lon": 31.18679,
     "file": "",
@@ -579,11 +738,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lomahasha",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.06644,
     "lon": 32.00768,
     "file": "",
@@ -591,11 +754,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lomashasha",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -25.990197,
     "lon": 31.993949,
     "file": "",
@@ -603,11 +770,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lonhlupheko",
-    "region": "Okres Eswatini",
+    "region": "Lugongolweni",
     "lat": -26.4,
     "lon": 31.856,
     "file": "",
@@ -615,11 +786,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lubuli",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -27.016666666,
     "lon": 31.9,
     "file": "",
@@ -627,11 +802,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lugongolweni",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.341709,
     "lon": 32.008209,
     "file": "",
@@ -639,11 +818,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lundzi",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.444965,
     "lon": 30.873429,
     "file": "",
@@ -651,11 +834,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luve",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.321,
     "lon": 31.477,
     "file": "",
@@ -663,11 +850,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Luyengo",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.579,
     "lon": 31.174,
     "file": "",
@@ -675,11 +866,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mafutseni",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.44,
     "lon": 31.52,
     "file": "",
@@ -687,11 +882,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Mahamba",
+    "region": "Eswatini",
+    "lat": -27.1,
+    "lon": 31.083333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mahlanya",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.5,
     "lon": 31.283333333,
     "file": "",
@@ -699,11 +914,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maloma",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -27.016666666,
     "lon": 31.65,
     "file": "",
@@ -711,11 +930,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mangcongco",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.58305556,
     "lon": 30.99694444,
     "file": "",
@@ -723,11 +946,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mankayane",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.683333333,
     "lon": 31.083333333,
     "file": "",
@@ -735,23 +962,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maphalaleni",
-    "region": "Okres Eswatini",
-    "lat": -26.200991,
+    "region": "Hhohho",
+    "lat": -26.20099,
     "lon": 31.36792,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Matata",
-    "region": "Okres Eswatini",
+    "region": "Umbuso weSwatini",
     "lat": -26.8667,
     "lon": 31.9245,
     "file": "",
@@ -759,11 +994,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Matsapha",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.516666666,
     "lon": 31.316666666,
     "file": "",
@@ -771,11 +1010,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mbabane West",
-    "region": "Okres Eswatini",
+    "region": "Hhohho",
     "lat": -26.31666667,
     "lon": 31.13333333,
     "file": "",
@@ -783,11 +1026,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mbuluzana",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.35,
     "lon": 31.51667,
     "file": "",
@@ -795,11 +1042,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mgazini",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.796,
     "lon": 30.949,
     "file": "",
@@ -807,11 +1058,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mhlambanyatsi",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.4562133,
     "lon": 31.0465164,
     "file": "",
@@ -819,11 +1074,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mhlangatane",
-    "region": "Okres Eswatini",
+    "region": "Hhohho",
     "lat": -26.305,
     "lon": 31.11472222,
     "file": "",
@@ -831,11 +1090,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mhlosheni",
-    "region": "Okres Eswatini",
+    "region": "Shiselweni",
     "lat": -27.183333333,
     "lon": 31.383333333,
     "file": "",
@@ -843,11 +1106,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Mhlumeni",
+    "region": "Eswatini",
+    "lat": -26.25,
+    "lon": 32.1,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mkhiweni",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.24106,
     "lon": 31.60464,
     "file": "",
@@ -855,11 +1138,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mlawula",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.183333333,
     "lon": 31.983333333,
     "file": "",
@@ -867,11 +1154,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mliba",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.25,
     "lon": 31.583333333,
     "file": "",
@@ -879,11 +1170,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mooihoek",
-    "region": "Okres Eswatini",
+    "region": "Shiselweni",
     "lat": -26.968024,
     "lon": 31.466646,
     "file": "",
@@ -891,11 +1186,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Motjane",
-    "region": "Okres Eswatini",
+    "region": "Hhohho",
     "lat": -26.243,
     "lon": 31.053,
     "file": "",
@@ -903,11 +1202,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mpaka",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.412,
     "lon": 31.78,
     "file": "",
@@ -915,11 +1218,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mpholonjeni",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.588921,
     "lon": 31.829201,
     "file": "",
@@ -927,11 +1234,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mpisi",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.38,
     "lon": 31.53,
     "file": "",
@@ -939,11 +1250,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Mtfongwaneni",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.58333333,
     "lon": 31.49388889,
     "file": "",
@@ -951,11 +1266,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ndzingeni",
-    "region": "Okres Eswatini",
+    "region": "Hhohho",
     "lat": -25.9736,
     "lon": 31.294,
     "file": "",
@@ -963,11 +1282,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ngomane",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.144187,
     "lon": 31.984162,
     "file": "",
@@ -975,11 +1298,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ngonini",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -25.76666667,
     "lon": 31.38333333,
     "file": "",
@@ -987,11 +1314,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nhlambeni",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.64528,
     "lon": 31.39833,
     "file": "",
@@ -999,11 +1330,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nkambeni",
-    "region": "Okres Eswatini",
+    "region": "Hhohho",
     "lat": -26.05,
     "lon": 31.66667,
     "file": "",
@@ -1011,11 +1346,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Nkilongo",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -26.82127,
     "lon": 31.877609,
     "file": "",
@@ -1023,23 +1362,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ntfonjeni",
-    "region": "Okres Eswatini",
-    "lat": -25.826269,
+    "region": "Hhohho",
+    "lat": -25.82627,
     "lon": 31.32115,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ntondozi",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.6242,
     "lon": 31.1675,
     "file": "",
@@ -1047,11 +1394,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Phuzumoya",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.684,
     "lon": 31.745,
     "file": "",
@@ -1059,11 +1410,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q10392623",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.071111,
     "lon": 31.873056,
     "file": "",
@@ -1071,11 +1426,63 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Salitje",
+    "region": "Eswatini",
+    "lat": -27.27,
+    "lon": 31.635,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Sandlane",
+    "region": "Eswatini",
+    "lat": -26.566666666,
+    "lon": 30.783333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Sicunusa",
+    "region": "Eswatini",
+    "lat": -26.866666666,
+    "lon": 30.95,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sidvokodvo",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.616666666,
     "lon": 31.45,
     "file": "",
@@ -1083,11 +1490,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sigodlo Saseludzidzini",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -26.459744,
     "lon": 31.201193,
     "file": "",
@@ -1095,11 +1506,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sihhoya",
-    "region": "Okres Eswatini",
+    "region": "Eswatini",
     "lat": -25.927,
     "lon": 31.673,
     "file": "",
@@ -1107,23 +1522,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Siphofaneni",
-    "region": "Okres Eswatini",
-    "lat": -26.683333333,
-    "lon": 31.683333333,
+    "region": "Lubombo",
+    "lat": -26.67627,
+    "lon": 31.66478,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sipiki",
-    "region": "Okres Eswatini",
+    "region": "Hhohho",
     "lat": -25.966666666,
     "lon": 31.25,
     "file": "",
@@ -1131,11 +1554,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tshaneni",
-    "region": "Okres Eswatini",
+    "region": "Lubombo",
     "lat": -25.9833,
     "lon": 31.7167,
     "file": "",
@@ -1143,11 +1570,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Usutu",
-    "region": "Okres Eswatini",
+    "region": "Manzini",
     "lat": -26.58333,
     "lon": 31.18333,
     "file": "",
@@ -1155,6 +1586,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

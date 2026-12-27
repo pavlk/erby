@@ -1,7 +1,147 @@
 [
   {
+    "name": "Monte-Carlo",
+    "region": "Monte-Carlo",
+    "lat": 43.738942,
+    "lon": 7.425237,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mc/media/coats/monte-carlo.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d313ffb153a5b679",
+    "alternatives": [
+      {
+        "file": "monte-carlo.alt1.svg",
+        "commons": "Logo_travaux_orange-simple.svg"
+      },
+      {
+        "file": "monte-carlo.svg",
+        "commons": "Coat_of_arms_of_Monaco.svg"
+      }
+    ]
+  },
+  {
+    "name": "Monaco",
+    "region": "Monaco",
+    "lat": 43.731111111,
+    "lon": 7.42,
+    "file": "Coat of arms of Monaco.svg",
+    "flagFile": "Flag of Monaco.svg",
+    "tier": "village",
+    "localPath": "data/mc/media/coats/monaco.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d313ffb153a5b679",
+    "alternatives": [
+      {
+        "file": "monaco.alt8.svg",
+        "commons": "Logo_travaux_orange-simple.svg"
+      },
+      {
+        "file": "monaco.alt3.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "monaco.alt1.svg",
+        "commons": "Great_coat_of_arms_of_the_house_of_Grimaldi.svg"
+      },
+      {
+        "file": "monaco.alt2.svg",
+        "commons": "Symbol_portal_class.svg"
+      },
+      {
+        "file": "monaco.alt7.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "monaco.alt5.svg",
+        "commons": "Emblem_of_La_Francophonie.svg"
+      },
+      {
+        "file": "monaco.svg",
+        "commons": "Coat of arms of Monaco.svg"
+      },
+      {
+        "file": "monaco.alt6.svg",
+        "commons": "Coat_of_arms_of_Grimaldi.svg"
+      },
+      {
+        "file": "monaco.alt4.svg",
+        "commons": "Logo_Gouvernement_Princier_Monaco.svg"
+      }
+    ]
+  },
+  {
+    "name": "Monaco-Ville",
+    "region": "commune de Monaco",
+    "lat": 43.73097,
+    "lon": 7.424815,
+    "file": "Coat of arms of Monaco.svg",
+    "flagFile": "Flag of Monaco.svg",
+    "tier": "village",
+    "localPath": "data/mc/media/coats/monaco-ville.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d313ffb153a5b679",
+    "alternatives": [
+      {
+        "file": "monaco-ville.svg",
+        "commons": "Coat of arms of Monaco.svg"
+      }
+    ]
+  },
+  {
+    "name": "commune de Monaco",
+    "region": "Monaco",
+    "lat": 43.730555555,
+    "lon": 7.425277777,
+    "file": "Coat of arms of the Commune of Monaco.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mc/media/coats/commune-de-monaco.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5595a255d983a4c6",
+    "alternatives": [
+      {
+        "file": "commune-de-monaco.svg",
+        "commons": "Coat of arms of the Commune of Monaco.svg"
+      },
+      {
+        "file": "commune-de-monaco.alt1.svg",
+        "commons": "Coat_of_arms_of_Monaco.svg"
+      }
+    ]
+  },
+  {
+    "name": "Q49755141",
+    "region": "Monaco",
+    "lat": 43.733333333,
+    "lon": 7.416666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "La Colle",
-    "region": "Okres Monaco",
+    "region": "commune de Monaco",
     "lat": 43.733111,
     "lon": 7.413959,
     "file": "",
@@ -9,6 +149,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

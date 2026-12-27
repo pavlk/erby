@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="489.0458984" height="690.6669922" viewBox="0 0 489.0458984 690.6669922">
+	<path id="shield" fill="#EF3340" d="M244.5229492 2c176.6660156 0 242.5 27 242.5 27v406.3339844s.4995117 30.3330078-3.1669922 54.3330078c0 0 1.3339844 106.3330078-239.3330078 199-240.6669922-92.6669922-239.3330078-199-239.3330078-199-3.6665039-24-3.1669922-54.3330078-3.1669922-54.3330078V29s65.8339844-27 242.5-27z"/>
+	<clipPath id="coat">
+		<use xlink:href="#shield"/>
+	</clipPath>
+	<g clip-path="url(#coat)">
+		<line fill="none" stroke="#FFFFFF" stroke-width="85" x1="244.5229492" y1="0" x2="244.5229492" y2="690.6669922"/>
+		<line fill="none" stroke="#FFFFFF" stroke-width="85" x1="0" y1="296.0878906" x2="489.0458984" y2="296.0878906"/>
+	</g>
+</svg>

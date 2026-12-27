@@ -1,91 +1,154 @@
 [
   {
     "name": "Basseterre",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint George Basseterre Parish",
     "lat": 17.298333333,
     "lon": -62.734166666,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/kn/media/coats/basseterre.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff9b380579089c78",
+    "alternatives": [
+      {
+        "file": "basseterre.svg",
+        "commons": "basseterre.svg"
+      }
+    ]
   },
   {
     "name": "Bath",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint John Figtree Parish",
     "lat": 17.133333333,
     "lon": -62.616666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/bath.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "bath.svg",
+        "commons": "bath.svg"
+      }
+    ]
   },
   {
     "name": "Brick Kiln",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint James Windward Parish",
     "lat": 17.183333333,
     "lon": -62.55,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/brick-kiln.svg",
-    "coatQuality": "good",
-    "alternatives": []
-  },
-  {
-    "name": "Burnaby",
-    "region": "Okres Saint Kitts and Nevis",
-    "lat": 17.196111111,
-    "lon": -62.5725,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/kn/media/coats/burnaby.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a6bacde9dcef42cf",
+    "alternatives": [
+      {
+        "file": "brick-kiln.svg",
+        "commons": "brick-kiln.svg"
+      }
+    ]
   },
   {
     "name": "Challengers",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint Kitts",
     "lat": 17.3,
     "lon": -62.783333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/challengers.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "challengers.svg",
+        "commons": "challengers.svg"
+      }
+    ]
+  },
+  {
+    "name": "Charlestown",
+    "region": "Saint Paul Charlestown Parish",
+    "lat": 17.143055555,
+    "lon": -62.626944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/kn/media/coats/charlestown.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:920c35911c597b55",
+    "alternatives": [
+      {
+        "file": "charlestown.svg",
+        "commons": "Coat_of_Arms_of_Charlestown,_RI.svg"
+      }
+    ]
   },
   {
     "name": "Cotton Ground",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint Thomas Lowland Parish",
     "lat": 17.166666666,
     "lon": -62.616666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/cotton-ground.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a6bacde9dcef42cf",
+    "alternatives": [
+      {
+        "file": "cotton-ground.svg",
+        "commons": "cotton-ground.svg"
+      }
+    ]
   },
   {
     "name": "Gingerland",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint George Gingerland Parish",
     "lat": 17.1236,
     "lon": -62.5611,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/gingerland.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff9b380579089c78",
+    "alternatives": [
+      {
+        "file": "gingerland.svg",
+        "commons": "gingerland.svg"
+      }
+    ]
   },
   {
     "name": "Mannings",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint James Windward Parish",
     "lat": 17.164411111,
     "lon": -62.548511111,
     "file": "",
@@ -93,95 +156,204 @@
     "tier": "village",
     "localPath": "data/kn/media/coats/mannings.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:fd29f29551512da4",
+    "alternatives": [
+      {
+        "file": "mannings.svg",
+        "commons": "mannings.svg"
+      }
+    ]
   },
   {
     "name": "Mansion",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Christ Church Nichola Town Parish",
     "lat": 17.3667,
     "lon": -62.75,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/mansion.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "mansion.svg",
+        "commons": "mansion.svg"
+      }
+    ]
   },
   {
     "name": "Monkey Hill",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint Peter Basseterre Parish",
     "lat": 17.323611111,
     "lon": -62.725,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/monkey-hill.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a6bacde9dcef42cf",
+    "alternatives": [
+      {
+        "file": "monkey-hill.svg",
+        "commons": "monkey-hill.svg"
+      }
+    ]
   },
   {
     "name": "Newcastle",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint James Windward Parish",
     "lat": 17.2,
     "lon": -62.583333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/newcastle.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "newcastle.svg",
+        "commons": "newcastle.svg"
+      }
+    ]
   },
   {
     "name": "Old Road Town",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint Thomas Middle Island Parish",
     "lat": 17.316666666,
     "lon": -62.8,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/old-road-town.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a6bacde9dcef42cf",
+    "alternatives": [
+      {
+        "file": "old-road-town.svg",
+        "commons": "old-road-town.svg"
+      }
+    ]
   },
   {
     "name": "Ottley's",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint Kitts and Nevis",
     "lat": 17.366666666,
     "lon": -62.75,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/ottley-s.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a6bacde9dcef42cf",
+    "alternatives": [
+      {
+        "file": "ottley-s.svg",
+        "commons": "ottley-s.svg"
+      }
+    ]
   },
   {
     "name": "Palmetto Point",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Trinity Palmetto Point Parish",
     "lat": 17.29676,
     "lon": -62.77455,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/palmetto-point.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ff9b380579089c78",
+    "alternatives": [
+      {
+        "file": "palmetto-point.svg",
+        "commons": "palmetto-point.svg"
+      }
+    ]
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "region": "Saint Kitts and Nevis",
+    "lat": 17.271666666,
+    "lon": -62.666669444,
+    "file": "Coat of Arms of Saint Kitts and Nevis.svg",
+    "flagFile": "Flag of Saint Kitts and Nevis.svg",
+    "tier": "village",
+    "localPath": "data/kn/media/coats/saint-kitts-and-nevis.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b3c07737858d2b3e",
+    "alternatives": [
+      {
+        "file": "saint-kitts-and-nevis.alt4.svg",
+        "commons": "Wikiversity_logo_2017.svg"
+      },
+      {
+        "file": "saint-kitts-and-nevis.alt2.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "saint-kitts-and-nevis.alt1.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "saint-kitts-and-nevis.svg",
+        "commons": "Coat of Arms of Saint Kitts and Nevis.svg"
+      },
+      {
+        "file": "saint-kitts-and-nevis.alt3.svg",
+        "commons": "Wikibooks-logo.svg"
+      }
+    ]
   },
   {
     "name": "Saint Paul Capisterre",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint Paul Capisterre Parish",
     "lat": 17.398611111,
     "lon": -62.823888888,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/kn/media/coats/saint-paul-capisterre.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a6bacde9dcef42cf",
+    "alternatives": [
+      {
+        "file": "saint-paul-capisterre.svg",
+        "commons": "saint-paul-capisterre.svg"
+      }
+    ]
   },
   {
     "name": "Tabernacle",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint John Capisterre Parish",
     "lat": 17.383333333,
     "lon": -62.783333333,
     "file": "",
@@ -189,11 +361,20 @@
     "tier": "village",
     "localPath": "data/kn/media/coats/tabernacle.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b120f86e7676ff8a",
+    "alternatives": [
+      {
+        "file": "tabernacle.svg",
+        "commons": "tabernacle.svg"
+      }
+    ]
   },
   {
     "name": "Trinity",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Trinity Palmetto Point Parish",
     "lat": 17.3,
     "lon": -62.766666666,
     "file": "",
@@ -201,23 +382,100 @@
     "tier": "village",
     "localPath": "data/kn/media/coats/trinity.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "alternatives": [
+      {
+        "file": "trinity.svg",
+        "commons": "trinity.svg"
+      }
+    ]
+  },
+  {
+    "name": "Cayon",
+    "region": "Saint Mary Cayon Parish",
+    "lat": 17.35,
+    "lon": -62.733333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Molyneux",
-    "region": "Okres Saint Kitts and Nevis",
-    "lat": 17.37,
-    "lon": -62.755,
+    "name": "Dieppe Bay Town",
+    "region": "Saint John Capisterre Parish",
+    "lat": 17.416666666,
+    "lon": -62.816666666,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/kn/media/coats/molyneux.jpg",
-    "coatQuality": "noisy",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nichola Town",
+    "region": "Christ Church Nichola Town Parish",
+    "lat": 17.380988888,
+    "lon": -62.754036111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Saddlers",
+    "region": "Saint John Capisterre Parish",
+    "lat": 17.404722222,
+    "lon": -62.791944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Sandy Point Town",
+    "region": "Saint Anne Sandy Point Parish",
+    "lat": 17.35,
+    "lon": -62.833333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Boyds",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Trinity Palmetto Point Parish",
     "lat": 17.293888888,
     "lon": -62.7475,
     "file": "",
@@ -225,11 +483,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Butlers",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint James Windward Parish",
     "lat": 17.166666666,
     "lon": -62.55,
     "file": "",
@@ -237,35 +499,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Cayon",
-    "region": "Okres Saint Kitts and Nevis",
-    "lat": 17.35,
-    "lon": -62.733333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Charlestown",
-    "region": "Okres Saint Kitts and Nevis",
-    "lat": 17.143055555,
-    "lon": -62.626944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Church Ground",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint John Figtree Parish",
     "lat": 17.133333333,
     "lon": -62.6,
     "file": "",
@@ -273,23 +515,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Dieppe Bay Town",
-    "region": "Okres Saint Kitts and Nevis",
-    "lat": 17.416666666,
-    "lon": -62.816666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Figtree",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint John Figtree Parish",
     "lat": 17.120833333,
     "lon": -62.601666666,
     "file": "",
@@ -297,23 +531,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Market Shop",
-    "region": "Okres Saint Kitts and Nevis",
-    "lat": 17.1318,
-    "lon": -62.5711,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Middle Island",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint Thomas Middle Island Parish",
     "lat": 17.323333333,
     "lon": -62.803611111,
     "file": "",
@@ -321,23 +547,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "New River",
-    "region": "Okres Saint Kitts and Nevis",
-    "lat": 17.145,
-    "lon": -62.5525,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Newton Ground",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint Paul Capisterre Parish",
     "lat": 17.38333333,
     "lon": -62.85,
     "file": "",
@@ -345,23 +563,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Nichola Town",
-    "region": "Okres Saint Kitts and Nevis",
-    "lat": 17.380988888,
-    "lon": -62.754036111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Parson's Ground",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint Kitts and Nevis",
     "lat": 17.409444,
     "lon": -62.805278,
     "file": "",
@@ -369,11 +579,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Philipp’s Village",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint Mary Cayon Parish",
     "lat": 17.366111111,
     "lon": -62.760555555,
     "file": "",
@@ -381,35 +595,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Saddlers",
-    "region": "Okres Saint Kitts and Nevis",
-    "lat": 17.404722222,
-    "lon": -62.791944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Sandy Point Town",
-    "region": "Okres Saint Kitts and Nevis",
-    "lat": 17.35,
-    "lon": -62.833333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Zion",
-    "region": "Okres Saint Kitts and Nevis",
+    "region": "Saint George Gingerland Parish",
     "lat": 17.133333333,
     "lon": -62.55,
     "file": "",
@@ -417,6 +611,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

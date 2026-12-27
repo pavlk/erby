@@ -1,73 +1,136 @@
 [
   {
     "name": "Yaren",
-    "region": "Okres Nauru",
+    "region": "Nauru",
     "lat": -0.5477,
     "lon": 166.920867,
-    "file": "Yaren_in_Nauru.svg",
+    "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/nr/media/coats/yaren.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8f56df4f24f701b8",
     "alternatives": [
       {
+        "file": "yaren.alt2.svg",
+        "commons": "yaren.alt2.svg"
+      },
+      {
         "file": "yaren.svg",
-        "commons": "Yaren_in_Nauru.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "yaren.svg"
       },
       {
         "file": "yaren.alt1.jpg",
-        "commons": "Yaren_street,_Nauru.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "yaren.alt2.svg",
-        "commons": "Wiki_letter_w.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "yaren.alt1.jpg"
       }
     ]
   },
   {
     "name": "Anabar",
-    "region": "Okres Nauru",
+    "region": "Anabar",
     "lat": -0.50845,
     "lon": 166.95326,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "alternatives": []
+    "localPath": "data/nr/media/coats/anabar.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f080e4d4ca837afd",
+    "alternatives": [
+      {
+        "file": "anabar.svg",
+        "commons": "Coat_of_Arms_of_Anabarsky_national_rayon_(Yakutia).svg"
+      },
+      {
+        "file": "anabar.alt1.jpg",
+        "commons": "Coat_of_Arms_of_Anabarsky_national_rayon_(Yakutia).png"
+      }
+    ]
   },
   {
     "name": "Arenibek",
-    "region": "Okres Nauru",
+    "region": "Buada",
     "lat": -0.535556,
     "lon": 166.922,
-    "file": "Oceania_(orthographic_projection).svg",
+    "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/nr/media/coats/arenibek.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e02ddd82e9815480",
     "alternatives": [
       {
         "file": "arenibek.svg",
-        "commons": "Oceania_(orthographic_projection).svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "arenibek.svg"
+      }
+    ]
+  },
+  {
+    "name": "Naoero",
+    "region": "Nauru",
+    "lat": -0.5275,
+    "lon": 166.935,
+    "file": "Coat of arms of Nauru (2020).svg",
+    "flagFile": "Flag of Nauru.svg",
+    "tier": "village",
+    "localPath": "data/nr/media/coats/naoero.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:da2ed8d2c75f4915",
+    "alternatives": [
+      {
+        "file": "naoero.alt2.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "naoero.alt1.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "naoero.svg",
+        "commons": "Coat of arms of Nauru (2020).svg"
+      }
+    ]
+  },
+  {
+    "name": "Orro",
+    "region": "Nauru",
+    "lat": -0.53,
+    "lon": 166.911667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/nr/media/coats/orro.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x600:ed07499076ee9c11",
+    "alternatives": [
+      {
+        "file": "orro.jpg",
+        "commons": "orro.jpg"
+      },
+      {
+        "file": "orro.alt1.jpg",
+        "commons": "orro.alt1.jpg"
       }
     ]
   },
   {
     "name": "Arijejen",
-    "region": "Okres Nauru",
+    "region": "Denigomodu",
     "lat": -0.525833,
     "lon": 166.912,
     "file": "",
@@ -75,11 +138,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Arubo",
-    "region": "Okres Nauru",
+    "region": "Ewa",
     "lat": -0.504838805,
     "lon": 166.932503,
     "file": "",
@@ -87,11 +154,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ijuh",
-    "region": "Okres Nauru",
+    "region": "Ijuw",
     "lat": -0.516667,
     "lon": 166.95,
     "file": "",
@@ -99,38 +170,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Orro",
-    "region": "Okres Nauru",
-    "lat": -0.53,
-    "lon": 166.911667,
-    "file": "Lakshmi_Mandir_,orro.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nr/media/coats/orro.jpg",
-    "coatQuality": "good",
-    "alternatives": [
-      {
-        "file": "orro.jpg",
-        "commons": "Lakshmi_Mandir_,orro.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "orro.alt1.jpg",
-        "commons": "Orro_middle_school.jpg",
-        "sources": [
-          "enwiki"
-        ]
-      }
-    ]
-  },
-  {
     "name": "Q135900248",
-    "region": "Okres Nauru",
+    "region": "Meneng",
     "lat": -0.548055555,
     "lon": 166.939444444,
     "file": "",
@@ -138,11 +186,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q49277602",
-    "region": "Okres Nauru",
+    "region": "Anibare",
     "lat": -0.521,
     "lon": 166.95813,
     "file": "",
@@ -150,11 +202,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q56324828",
-    "region": "Okres Nauru",
+    "region": "Nauru",
     "lat": -0.534722,
     "lon": 166.911944,
     "file": "",
@@ -162,11 +218,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ronave",
-    "region": "Okres Nauru",
+    "region": "Anetan",
     "lat": -0.503862611,
     "lon": 166.941697611,
     "file": "",
@@ -174,11 +234,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "abab",
-    "region": "Okres Nauru",
+    "region": "Nauru",
     "lat": -0.5087,
     "lon": 166.9369,
     "file": "",
@@ -186,6 +250,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

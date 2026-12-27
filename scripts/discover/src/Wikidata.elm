@@ -106,7 +106,7 @@ skAccents =
 slugify : String -> String
 slugify s =
     let
-        mapChar c = Dict.get c skAccents |> Maybe.withDefault (if Char.isAlphaNum c then c else '-')
+        mapChar c = Dict.get c skAccents |> Maybe.withDefault (if Char.isAlphaNum c || Char.toCode c >= 0x00C0 then c else '-')
         cleaned = s |> String.toLower |> String.map mapChar |> String.split "-" |> List.filter (not << String.isEmpty) |> String.join "-"
     in
     if String.isEmpty cleaned then "place" else cleaned

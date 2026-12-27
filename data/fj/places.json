@@ -1,19 +1,60 @@
 [
   {
-    "name": "Suva",
-    "region": "Okres Fiji",
-    "lat": -18.126666666,
-    "lon": 178.44,
+    "name": "Ba",
+    "region": "Ba province",
+    "lat": -17.533333333,
+    "lon": 177.683333333,
     "file": "",
-    "flagFile": "Suva City Flag.png",
+    "flagFile": "",
     "tier": "town",
-    "localPath": "data/fj/media/coats/suva.svg",
+    "localPath": "data/fj/media/coats/ba.alt1.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d0de32adfa4de542",
+    "alternatives": [
+      {
+        "file": "ba.alt4.svg",
+        "commons": "Emblem_of_Bahrain_(1971-2002).svg"
+      },
+      {
+        "file": "ba.alt2.svg",
+        "commons": "Emblem_of_Baganuur_district_(Ulaanbaatar).svg"
+      },
+      {
+        "file": "ba.alt3.svg",
+        "commons": "Emblem_of_Bahrain.svg"
+      },
+      {
+        "file": "ba.alt1.svg",
+        "commons": "Emblem_of_Bagakhangai_district_(Ulaanbaatar).svg"
+      },
+      {
+        "file": "ba.alt5.svg",
+        "commons": "Coat_of_Arms_of_Babruisk,_Belarus.svg"
+      },
+      {
+        "file": "ba.svg",
+        "commons": "Symbol_of_Bangladesh_National_Awami_Party_(Muzaffar).svg"
+      },
+      {
+        "file": "ba.alt8.jpg",
+        "commons": "Emblem_of_Balbala.png"
+      },
+      {
+        "file": "ba.alt7.jpg",
+        "commons": "Emblem_of_Backo_Petrovo_Selo.png"
+      },
+      {
+        "file": "ba.alt6.jpg",
+        "commons": "Symbol_of_Baba.jpg"
+      }
+    ]
   },
   {
     "name": "Lautoka",
-    "region": "Okres Fiji",
+    "region": "Ba province",
     "lat": -17.624166666,
     "lon": 177.452777777,
     "file": "",
@@ -21,6 +62,533 @@
     "tier": "town",
     "localPath": "data/fj/media/coats/lautoka.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e2c0c872c02b3155",
+    "alternatives": [
+      {
+        "file": "lautoka.svg",
+        "commons": "lautoka.svg"
+      }
+    ]
+  },
+  {
+    "name": "Suva",
+    "region": "Rewa",
+    "lat": -18.126666666,
+    "lon": 178.44,
+    "file": "",
+    "flagFile": "Suva City Flag.png",
+    "tier": "town",
+    "localPath": "data/fj/media/coats/suva.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e2c0c872c02b3155",
+    "alternatives": [
+      {
+        "file": "suva.svg",
+        "commons": "suva.svg"
+      }
+    ]
+  },
+  {
+    "name": "Colony of Fiji",
+    "region": "Fiji",
+    "lat": -17.684013888,
+    "lon": 178.840127777,
+    "file": "Coat of arms of Fiji.svg",
+    "flagFile": "Flag of Fiji (1924–1970).svg",
+    "tier": "village",
+    "localPath": "data/fj/media/coats/colony-of-fiji.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:625dfdcc939f11f0",
+    "alternatives": [
+      {
+        "file": "colony-of-fiji.alt2.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "colony-of-fiji.svg",
+        "commons": "Coat of arms of Fiji.svg"
+      },
+      {
+        "file": "colony-of-fiji.alt1.svg",
+        "commons": "Symbol_portal_class.svg"
+      }
+    ]
+  },
+  {
+    "name": "Deuba",
+    "region": "Viti",
+    "lat": -18.25,
+    "lon": 177.9,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fj/media/coats/deuba.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "alternatives": [
+      {
+        "file": "deuba.svg",
+        "commons": "Wikiquote-logo.svg"
+      }
+    ]
+  },
+  {
+    "name": "Fijian Archipelago",
+    "region": "Viti",
+    "lat": -17.81333333,
+    "lon": 179.4122222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fj/media/coats/fijian-archipelago.alt1.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:625dfdcc939f11f0",
+    "alternatives": [
+      {
+        "file": "fijian-archipelago.alt7.svg",
+        "commons": "Wikiversity_logo_2017.svg"
+      },
+      {
+        "file": "fijian-archipelago.alt2.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "fijian-archipelago.alt3.svg",
+        "commons": "Definition_of_Free_Cultural_Works_logo_notext.svg"
+      },
+      {
+        "file": "fijian-archipelago.alt1.svg",
+        "commons": "Coat_of_arms_of_Fiji.svg"
+      },
+      {
+        "file": "fijian-archipelago.alt5.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "fijian-archipelago.alt4.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "fijian-archipelago.alt6.svg",
+        "commons": "Wikibooks-logo.svg"
+      },
+      {
+        "file": "fijian-archipelago.jpg",
+        "commons": "Three_kai_colo%2C_ca._1873%2C_carte_de_visite_by_Francis_Herbert_Dufty.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Viti",
+    "region": "Fiji",
+    "lat": -18,
+    "lon": 178,
+    "file": "Coat of arms of Fiji.svg",
+    "flagFile": "Flag of Fiji.svg",
+    "tier": "village",
+    "localPath": "data/fj/media/coats/viti.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:625dfdcc939f11f0",
+    "alternatives": [
+      {
+        "file": "viti.svg",
+        "commons": "Coat of arms of Fiji.svg"
+      },
+      {
+        "file": "viti.alt1.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Roman Catholic Archdiocese of Suva",
+    "region": "Fiji",
+    "lat": -18.1333,
+    "lon": 178.433,
+    "file": "RC Archdiocese of Suva Coat of Arms.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fj/media/coats/roman-catholic-archdiocese-of-suva.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:lo",
+    "contentHash": "jpg:100x10:1a3936cd28e8a735",
+    "alternatives": [
+      {
+        "file": "roman-catholic-archdiocese-of-suva.jpg",
+        "commons": "RC Archdiocese of Suva Coat of Arms.png"
+      }
+    ]
+  },
+  {
+    "name": "Labasa",
+    "region": "Macuata",
+    "lat": -16.433333333,
+    "lon": 179.366666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Lami",
+    "region": "Rewa",
+    "lat": -18.116666666,
+    "lon": 178.416666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Levuka",
+    "region": "Lomaiviti",
+    "lat": -17.684013888,
+    "lon": 178.840127777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nadi",
+    "region": "Ba province",
+    "lat": -17.8,
+    "lon": 177.416666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nasinu",
+    "region": "Naitasiri",
+    "lat": -18.066666666,
+    "lon": 178.5,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nausori",
+    "region": "Tailevu",
+    "lat": -18.024444444,
+    "lon": 178.545427777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Rakiraki",
+    "region": "Fiji",
+    "lat": -17.37840891,
+    "lon": 178.154468536,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Savusavu",
+    "region": "Cakaudrove",
+    "lat": -16.746666666,
+    "lon": 179.358333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Seaqaqa",
+    "region": "Viti",
+    "lat": -16.54,
+    "lon": 179.14,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Sigatoka",
+    "region": "Nadroga-Navosa",
+    "lat": -18.15,
+    "lon": 177.5,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Tavua",
+    "region": "Ba province",
+    "lat": -17.441388888,
+    "lon": 177.8625,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kasavu",
+    "region": "Cakaudrove",
+    "lat": -17.970221016,
+    "lon": 178.519055676,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Lovoni",
+    "region": "Viti",
+    "lat": -17.7,
+    "lon": 178.8,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Momi",
+    "region": "Nadroga-Navosa",
+    "lat": -17.911951,
+    "lon": 177.284183,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nabua",
+    "region": "Viti",
+    "lat": -18.1,
+    "lon": 178.56666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nailaga",
+    "region": "Ba province",
+    "lat": -17.489780871,
+    "lon": 177.633171537,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nakasi",
+    "region": "Viti",
+    "lat": -18.06666667,
+    "lon": 178.51666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Pacific Harbour",
+    "region": "Viti",
+    "lat": -18.24,
+    "lon": 178.06,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Q11790263",
+    "region": "Viti",
+    "lat": -16.99,
+    "lon": 178.7,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Sorokoba",
+    "region": "Viti",
+    "lat": -17.49027778,
+    "lon": 177.70416667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Varoka",
+    "region": "Fiji",
+    "lat": -17.509002754,
+    "lon": 177.662175935,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Vatukoula",
+    "region": "Viti",
+    "lat": -17.5,
+    "lon": 177.849833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

@@ -1,41 +1,86 @@
 [
   {
+    "name": "Dakota",
+    "region": "Aruba",
+    "lat": 12.5143164,
+    "lon": -70.0212771,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/aw/media/coats/dakota.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "dakota.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sint Nicolaas",
+    "region": "Aruba",
+    "lat": 12.433333333,
+    "lon": -69.916666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/aw/media/coats/sint-nicolaas.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "sint-nicolaas.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "sint-nicolaas.alt1.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
+  },
+  {
     "name": "Angochi",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.521123,
     "lon": -69.963588,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/angochi.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
     "alternatives": [
       {
-        "file": "angochi.jpg",
-        "commons": "House_in_Angochi.JPG",
-        "sources": [
-          "nlwiki"
-        ]
+        "file": "angochi.alt2.svg",
+        "commons": "angochi.alt2.svg"
+      },
+      {
+        "file": "angochi.svg",
+        "commons": "angochi.svg"
       },
       {
         "file": "angochi.alt1.svg",
-        "commons": "Portal.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "commons": "angochi.alt1.svg"
       },
       {
-        "file": "angochi.alt2.svg",
-        "commons": "Wiki_letter_w.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "file": "angochi.jpg",
+        "commons": "angochi.jpg"
       }
     ]
   },
   {
     "name": "Arasji",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.616666666,
     "lon": -70.066666666,
     "file": "",
@@ -43,46 +88,87 @@
     "tier": "village",
     "localPath": "data/aw/media/coats/arasji.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:064c1116a88cf294",
     "alternatives": [
       {
         "file": "arasji.svg",
-        "commons": "Simpleicons_Places_beach-umbrella-black-silhouette.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "commons": "arasji.svg"
       },
       {
         "file": "arasji.alt1.svg",
-        "commons": "Internet-web-browser.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "commons": "arasji.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Aruba",
+    "region": "Koninkrijk der Nederlanden",
+    "lat": 12.515,
+    "lon": -69.975,
+    "file": "Aruba wapen.svg",
+    "flagFile": "Flag of Aruba.svg",
+    "tier": "village",
+    "localPath": "data/aw/media/coats/aruba.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:98302f5ce8715fe0",
+    "alternatives": [
+      {
+        "file": "aruba.svg",
+        "commons": "Aruba wapen.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ayo",
+    "region": "Paradera",
+    "lat": 12.536111,
+    "lon": -69.98,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/aw/media/coats/ayo.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "ayo.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
       }
     ]
   },
   {
     "name": "Babijn",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.53333333,
     "lon": -69.98333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/babijn.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5e6e9a22d18cd04e",
     "alternatives": [
       {
         "file": "babijn.svg",
-        "commons": "Portal.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "commons": "babijn.svg"
       }
     ]
   },
   {
     "name": "Barcelona",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.51666667,
     "lon": -70.01666667,
     "file": "",
@@ -90,81 +176,65 @@
     "tier": "village",
     "localPath": "data/aw/media/coats/barcelona.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1024a086fbc88f5a",
     "alternatives": [
       {
         "file": "barcelona.svg",
-        "commons": "Coat_of_Arms_of_Barcelona.svg",
-        "sources": [
-          "enwiki"
-        ]
-      },
-      {
-        "file": "barcelona.alt1.svg",
-        "commons": "Escudo_de_Barcelona.svg",
-        "sources": [
-          "nlwiki"
-        ]
-      },
-      {
-        "file": "barcelona.alt2.svg",
-        "commons": "Wikiversity_logo_2017.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "barcelona.svg"
       },
       {
         "file": "barcelona.alt3.svg",
-        "commons": "Province_of_Barcelona_population_pyramid.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "barcelona.alt3.svg"
+      },
+      {
+        "file": "barcelona.alt2.svg",
+        "commons": "barcelona.alt2.svg"
       },
       {
         "file": "barcelona.alt4.svg",
-        "commons": "Districtes_de_Barcelona.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "barcelona.alt4.svg"
+      },
+      {
+        "file": "barcelona.alt1.svg",
+        "commons": "barcelona.alt1.svg"
       },
       {
         "file": "barcelona.alt5.jpg",
-        "commons": "Series_9000_of_Metro_Barcelona.png",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "barcelona.alt5.jpg"
       }
     ]
   },
   {
     "name": "Blumond",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.5375,
     "lon": -69.998611,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/blumond.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5e6e9a22d18cd04e",
     "alternatives": [
       {
-        "file": "blumond.svg",
-        "commons": "Portal.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "file": "blumond.alt1.svg",
+        "commons": "blumond.alt1.svg"
       },
       {
-        "file": "blumond.alt1.svg",
-        "commons": "Wiki_letter_w.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "file": "blumond.svg",
+        "commons": "blumond.svg"
       }
     ]
   },
   {
     "name": "Brasil",
-    "region": "Okres Aruba",
+    "region": "Sint Nicolaas",
     "lat": 12.45,
     "lon": -69.9292,
     "file": "",
@@ -172,215 +242,333 @@
     "tier": "village",
     "localPath": "data/aw/media/coats/brasil.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4539f64abe434fc8",
     "alternatives": [
       {
         "file": "brasil.svg",
-        "commons": "National_Seal_of_Brazil_(color).svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "brasil.svg"
       },
       {
         "file": "brasil.alt1.svg",
-        "commons": "Coat_of_arms_of_Brazil.svg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "brasil.alt1.svg"
       }
     ]
   },
   {
     "name": "Bringamosa",
-    "region": "Okres Aruba",
+    "region": "Santa Cruz",
     "lat": 12.49138889,
     "lon": -69.96222222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/bringamosa.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5e6e9a22d18cd04e",
     "alternatives": [
       {
         "file": "bringamosa.svg",
-        "commons": "Portal.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "commons": "bringamosa.svg"
       }
     ]
   },
   {
     "name": "Calabas",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.55694444,
     "lon": -70.00555556,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/calabas.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
     "alternatives": [
       {
-        "file": "calabas.jpg",
-        "commons": "Calabas_75_Aruba_Side.jpg",
-        "sources": [
-          "nlwiki"
-        ]
+        "file": "calabas.alt2.svg",
+        "commons": "calabas.alt2.svg"
+      },
+      {
+        "file": "calabas.svg",
+        "commons": "calabas.svg"
       },
       {
         "file": "calabas.alt1.svg",
-        "commons": "Portal.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "commons": "calabas.alt1.svg"
       },
       {
-        "file": "calabas.alt2.svg",
-        "commons": "Wiki_letter_w.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "file": "calabas.jpg",
+        "commons": "calabas.jpg"
       }
     ]
   },
   {
     "name": "Camacuri",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.50527778,
     "lon": -70.02083333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/camacuri.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
     "alternatives": [
       {
-        "file": "camacuri.jpg",
-        "commons": "Government_building_in_Camacuri_(Aruba)_17_33_16_604000.jpeg",
-        "sources": [
-          "nlwiki"
-        ]
+        "file": "camacuri.svg",
+        "commons": "camacuri.svg"
       },
       {
         "file": "camacuri.alt1.svg",
-        "commons": "Portal.svg",
-        "sources": [
-          "nlwiki"
-        ]
+        "commons": "camacuri.alt1.svg"
+      },
+      {
+        "file": "camacuri.jpg",
+        "commons": "camacuri.jpg"
       }
     ]
   },
   {
     "name": "Canashito",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.50194444,
     "lon": -69.98166667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/canashito.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
+    "alternatives": [
+      {
+        "file": "canashito.svg",
+        "commons": "canashito.svg"
+      }
+    ]
   },
   {
     "name": "Cas Ariba",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.50777778,
     "lon": -69.97388889,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/cas-ariba.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
+    "alternatives": [
+      {
+        "file": "cas-ariba.svg",
+        "commons": "cas-ariba.svg"
+      }
+    ]
   },
   {
     "name": "Cashero",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.516666666,
     "lon": -69.966666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/cashero.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
+    "alternatives": [
+      {
+        "file": "cashero.svg",
+        "commons": "cashero.svg"
+      }
+    ]
   },
   {
     "name": "Casibari",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.53027778,
     "lon": -69.99583333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/casibari.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
+    "alternatives": [
+      {
+        "file": "casibari.svg",
+        "commons": "casibari.svg"
+      }
+    ]
   },
   {
     "name": "Catashi",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.516292,
     "lon": -69.958169,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/catashi.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
+    "alternatives": [
+      {
+        "file": "catashi.svg",
+        "commons": "catashi.svg"
+      }
+    ]
   },
   {
     "name": "Cura Cabai",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.45,
     "lon": -69.933333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/cura-cabai.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
+    "alternatives": [
+      {
+        "file": "cura-cabai.svg",
+        "commons": "cura-cabai.svg"
+      }
+    ]
   },
   {
     "name": "Malmok",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.6,
     "lon": -70.05,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/malmok.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
+    "alternatives": [
+      {
+        "file": "malmok.svg",
+        "commons": "malmok.svg"
+      }
+    ]
+  },
+  {
+    "name": "Palm Beach",
+    "region": "Aruba",
+    "lat": 12.566666666,
+    "lon": -70.033333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/aw/media/coats/palm-beach.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "palm-beach.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      }
+    ]
   },
   {
     "name": "Savaneta",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.452638888,
     "lon": -69.949652777,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/savaneta.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
+    "alternatives": [
+      {
+        "file": "savaneta.svg",
+        "commons": "savaneta.svg"
+      }
+    ]
   },
   {
     "name": "Sero Colorado",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.416666666,
     "lon": -69.883333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/aw/media/coats/sero-colorado.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:36ccbc50112a928c",
+    "alternatives": [
+      {
+        "file": "sero-colorado.svg",
+        "commons": "sero-colorado.svg"
+      }
+    ]
+  },
+  {
+    "name": "Barcadera",
+    "region": "Santa Cruz",
+    "lat": 12.48202,
+    "lon": -69.99156,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Oranjestad",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.518611111,
     "lon": -70.035833333,
     "file": "",
@@ -388,23 +576,15 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Rancho",
-    "region": "Okres Aruba",
-    "lat": 12.5222,
-    "lon": -70.0363,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Alto Vista",
-    "region": "Okres Aruba",
+    "region": "Noord",
     "lat": 12.567305555,
     "lon": -70.022388888,
     "file": "",
@@ -412,11 +592,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Avenida Alo Tromp",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.521937209,
     "lon": -70.037584474,
     "file": "",
@@ -424,23 +608,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Ayo",
-    "region": "Okres Aruba",
-    "lat": 12.536111,
-    "lon": -69.98,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Boton",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.49499,
     "lon": -69.96551,
     "file": "",
@@ -448,11 +624,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bubali",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.55,
     "lon": -70.0425,
     "file": "",
@@ -460,11 +640,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bushiribana",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.553861111,
     "lon": -69.976611111,
     "file": "",
@@ -472,11 +656,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Butucu",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.46194444,
     "lon": -69.9125,
     "file": "",
@@ -484,11 +672,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cas di Paloma",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.4925,
     "lon": -70.00527778,
     "file": "",
@@ -496,11 +688,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Catiri",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.54388889,
     "lon": -70.015,
     "file": "",
@@ -508,11 +704,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cunucu Abao",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.547594,
     "lon": -70.049743,
     "file": "",
@@ -520,11 +720,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Daimari",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.53027778,
     "lon": -69.93972222,
     "file": "",
@@ -532,11 +736,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Eagle Beach",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.5492,
     "lon": -70.0579,
     "file": "",
@@ -544,11 +752,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fontein",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.492869803,
     "lon": -69.9062101,
     "file": "",
@@ -556,11 +768,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Gasparito",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.5609,
     "lon": -70.0397,
     "file": "",
@@ -568,11 +784,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Juwana Morto",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.44888,
     "lon": -69.88482,
     "file": "",
@@ -580,11 +800,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lago Colony",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.41556,
     "lon": -69.88194,
     "file": "",
@@ -592,11 +816,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Lagoen Klip, Aruba",
-    "region": "Okres Aruba",
+    "region": "Oranjestad",
     "lat": 12.5163789,
     "lon": -70.034916888,
     "file": "",
@@ -604,11 +832,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Largo Cadushi",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.517159,
     "lon": -69.966645,
     "file": "",
@@ -616,11 +848,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Macuarima",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.5,
     "lon": -69.97,
     "file": "",
@@ -628,11 +864,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Madiki",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.51666667,
     "lon": -70.03333333,
     "file": "",
@@ -640,11 +880,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Manchebo Beach",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.54056,
     "lon": -70.06111,
     "file": "",
@@ -652,11 +896,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Noord",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.566666666,
     "lon": -70.033333333,
     "file": "",
@@ -664,11 +912,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Paardenbaai",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.509888888,
     "lon": -70.036194444,
     "file": "",
@@ -676,23 +928,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Palm Beach",
-    "region": "Okres Aruba",
-    "lat": 12.566666666,
-    "lon": -70.033333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Paradera",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.535135,
     "lon": -70.006955,
     "file": "",
@@ -700,11 +944,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Piedra Plat",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.5236,
     "lon": -69.9903,
     "file": "",
@@ -712,11 +960,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pos Chiquito",
-    "region": "Okres Aruba",
+    "region": "Savaneta",
     "lat": 12.46694444,
     "lon": -69.96194444,
     "file": "",
@@ -724,11 +976,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q11823856",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.5353,
     "lon": -70.0317,
     "file": "",
@@ -736,11 +992,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q139695239",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.466666666,
     "lon": -69.966666666,
     "file": "",
@@ -748,11 +1008,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Rancho",
+    "region": "Aruba",
+    "lat": 12.5222,
+    "lon": -70.0363,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ranchostraat",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.521547743,
     "lon": -70.037619083,
     "file": "",
@@ -760,11 +1040,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "San Fuego, Aruba",
-    "region": "Okres Aruba",
+    "region": "Santa Cruz",
     "lat": 12.502594697,
     "lon": -69.957482877,
     "file": "",
@@ -772,11 +1056,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Santa Cruz",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.511944444,
     "lon": -69.981388888,
     "file": "",
@@ -784,11 +1072,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sero Blanco",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.51666667,
     "lon": -70.01666667,
     "file": "",
@@ -796,23 +1088,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Sint Nicolaas",
-    "region": "Okres Aruba",
-    "lat": 12.433333333,
-    "lon": -69.916666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tamarijn",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.533333333,
     "lon": -70,
     "file": "",
@@ -820,11 +1104,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tanki Flip",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.545301,
     "lon": -70.032251,
     "file": "",
@@ -832,11 +1120,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Taratata",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.523434119,
     "lon": -70.046750784,
     "file": "",
@@ -844,11 +1136,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Wilhelminastraat",
-    "region": "Okres Aruba",
+    "region": "Aruba",
     "lat": 12.518604291,
     "lon": -70.034145417,
     "file": "",
@@ -856,11 +1152,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "de Village",
-    "region": "Okres Aruba",
+    "region": "Sint Nicolaas",
     "lat": 12.43473435,
     "lon": -69.907131936,
     "file": "",
@@ -868,6 +1168,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

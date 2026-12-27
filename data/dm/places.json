@@ -1,7 +1,32 @@
 [
   {
+    "name": "Portsmouth",
+    "region": "Saint John Parish",
+    "lat": 15.573611111,
+    "lon": -61.459722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/dm/media/coats/portsmouth.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4e41b1f0db0a257b",
+    "alternatives": [
+      {
+        "file": "portsmouth.alt1.svg",
+        "commons": "Symbol_support_vote.svg"
+      },
+      {
+        "file": "portsmouth.svg",
+        "commons": "Coat_of_Arms_of_Portsmouth.svg"
+      }
+    ]
+  },
+  {
     "name": "Roseau",
-    "region": "Okres Dominica",
+    "region": "Saint George Parish",
     "lat": 15.3,
     "lon": -61.383333333,
     "file": "",
@@ -9,35 +34,62 @@
     "tier": "town",
     "localPath": "data/dm/media/coats/roseau.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "roseau.svg",
+        "commons": "roseau.svg"
+      }
+    ]
   },
   {
     "name": "Atkinson",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.441667,
     "lon": -61.256944,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/atkinson.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "atkinson.svg",
+        "commons": "atkinson.svg"
+      }
+    ]
   },
   {
     "name": "Bagatelle",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.247783333,
     "lon": -61.284736111,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/bagatelle.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "bagatelle.svg",
+        "commons": "bagatelle.svg"
+      }
+    ]
   },
   {
     "name": "Capucin",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.633333333,
     "lon": -61.466666666,
     "file": "",
@@ -45,23 +97,74 @@
     "tier": "village",
     "localPath": "data/dm/media/coats/capucin.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b120f86e7676ff8a",
+    "alternatives": [
+      {
+        "file": "capucin.svg",
+        "commons": "capucin.svg"
+      }
+    ]
   },
   {
     "name": "Clifton",
-    "region": "Okres Dominica",
+    "region": "Saint John Parish",
     "lat": 15.623611111,
     "lon": -61.462777777,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/clifton.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "clifton.svg",
+        "commons": "clifton.svg"
+      }
+    ]
+  },
+  {
+    "name": "Dominica",
+    "region": "Dominica",
+    "lat": 15.416667,
+    "lon": -61.333333,
+    "file": "Coat of arms of Dominica.svg",
+    "flagFile": "Flag of Dominica.svg",
+    "tier": "village",
+    "localPath": "data/dm/media/coats/dominica.alt1.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "dominica.alt1.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "dominica.alt3.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "dominica.alt2.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "dominica.svg",
+        "commons": "Coat of arms of Dominica.svg"
+      }
+    ]
   },
   {
     "name": "Hampstead",
-    "region": "Okres Dominica",
+    "region": "Saint Andrew Parish",
     "lat": 15.59444444,
     "lon": -61.36944444,
     "file": "",
@@ -69,71 +172,125 @@
     "tier": "village",
     "localPath": "data/dm/media/coats/hampstead.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "hampstead.svg",
+        "commons": "hampstead.svg"
+      }
+    ]
   },
   {
     "name": "Mahaut",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.366666666,
     "lon": -61.4,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/mahaut.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "mahaut.svg",
+        "commons": "mahaut.svg"
+      }
+    ]
   },
   {
     "name": "Massacre",
-    "region": "Okres Dominica",
+    "region": "Saint Paul Parish",
     "lat": 15.348,
     "lon": -61.39263,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/massacre.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "massacre.svg",
+        "commons": "massacre.svg"
+      }
+    ]
   },
   {
     "name": "Mero",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.416666666,
     "lon": -61.433333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/mero.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "mero.svg",
+        "commons": "mero.svg"
+      }
+    ]
   },
   {
     "name": "Picard",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.5537,
     "lon": -61.4609,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/picard.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "picard.svg",
+        "commons": "picard.svg"
+      }
+    ]
   },
   {
     "name": "Rosalie",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.366666666,
     "lon": -61.266666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/rosalie.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "rosalie.svg",
+        "commons": "rosalie.svg"
+      }
+    ]
   },
   {
     "name": "Saint Joseph",
-    "region": "Okres Dominica",
+    "region": "Saint Joseph Parish",
     "lat": 15.4335,
     "lon": -61.3969,
     "file": "",
@@ -141,11 +298,20 @@
     "tier": "village",
     "localPath": "data/dm/media/coats/saint-joseph.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5f51876e91871fff",
+    "alternatives": [
+      {
+        "file": "saint-joseph.svg",
+        "commons": "saint-joseph.svg"
+      }
+    ]
   },
   {
     "name": "Salisbury",
-    "region": "Okres Dominica",
+    "region": "Saint Joseph Parish",
     "lat": 15.43583333,
     "lon": -61.43694444,
     "file": "",
@@ -153,59 +319,115 @@
     "tier": "village",
     "localPath": "data/dm/media/coats/salisbury.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:760966cc320ddad0",
+    "alternatives": [
+      {
+        "file": "salisbury.svg",
+        "commons": "salisbury.svg"
+      }
+    ]
   },
   {
     "name": "Soufrière",
-    "region": "Okres Dominica",
+    "region": "Saint Mark Parish",
     "lat": 15.23222222,
     "lon": -61.35972222,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/soufri-re.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "soufri-re.svg",
+        "commons": "soufri-re.svg"
+      }
+    ]
   },
   {
     "name": "Stowe",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.25,
     "lon": -61.3,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/stowe.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "stowe.svg",
+        "commons": "stowe.svg"
+      }
+    ]
   },
   {
     "name": "Tarou",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.383333333,
     "lon": -61.416666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dm/media/coats/tarou.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "tarou.svg",
+        "commons": "tarou.svg"
+      }
+    ]
   },
   {
-    "name": "Portsmouth",
-    "region": "Okres Dominica",
-    "lat": 15.573611111,
-    "lon": -61.459722222,
+    "name": "Castle Bruce",
+    "region": "Dominica",
+    "lat": 15.441666666,
+    "lon": -61.256944444,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Marigot",
+    "region": "Saint Andrew Parish",
+    "lat": 15.533333333,
+    "lon": -61.3,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Anse du Mé",
-    "region": "Okres Dominica",
+    "region": "Saint Andrew Parish",
     "lat": 15.583333333,
     "lon": -61.366666666,
     "file": "",
@@ -213,11 +435,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bataka",
-    "region": "Okres Dominica",
+    "region": "Saint David Parish",
     "lat": 15.5,
     "lon": -61.26666667,
     "file": "",
@@ -225,11 +451,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Belles",
-    "region": "Okres Dominica",
+    "region": "Saint Joseph Parish",
     "lat": 15.416666666,
     "lon": -61.35,
     "file": "",
@@ -237,11 +467,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bellevue Chopin",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.266666666,
     "lon": -61.35,
     "file": "",
@@ -249,11 +483,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bense",
-    "region": "Okres Dominica",
+    "region": "Saint Andrew Parish",
     "lat": 15.583333333,
     "lon": -61.366666666,
     "file": "",
@@ -261,11 +499,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Berekua",
-    "region": "Okres Dominica",
+    "region": "Saint Patrick Parish",
     "lat": 15.2389,
     "lon": -61.3139,
     "file": "",
@@ -273,11 +515,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bioche",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.5,
     "lon": -61.466666666,
     "file": "",
@@ -285,11 +531,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Boetica",
-    "region": "Okres Dominica",
+    "region": "Saint Patrick Parish",
     "lat": 15.3,
     "lon": -61.266666666,
     "file": "",
@@ -297,11 +547,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bornes",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.583333333,
     "lon": -61.416666666,
     "file": "",
@@ -309,11 +563,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Calibishie",
-    "region": "Okres Dominica",
+    "region": "Saint Andrew Parish",
     "lat": 15.567,
     "lon": -61.317,
     "file": "",
@@ -321,11 +579,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Campbell village",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.375,
     "lon": -61.372222222,
     "file": "",
@@ -333,11 +595,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Canefield",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.3375,
     "lon": -61.390277777,
     "file": "",
@@ -345,11 +611,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Castle Comfort",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.285,
     "lon": -61.373888888,
     "file": "",
@@ -357,11 +627,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Cottage",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.616666666,
     "lon": -61.466666666,
     "file": "",
@@ -369,11 +643,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Coulibistrie",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.46,
     "lon": -61.451,
     "file": "",
@@ -381,11 +659,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Delices",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.2878,
     "lon": -61.264,
     "file": "",
@@ -393,11 +675,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dublanc",
-    "region": "Okres Dominica",
+    "region": "Saint Peter Parish",
     "lat": 15.514444444,
     "lon": -61.468888888,
     "file": "",
@@ -405,11 +691,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Dubuc",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.25,
     "lon": -61.316666666,
     "file": "",
@@ -417,11 +707,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Eggleston",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.297422222,
     "lon": -61.356852777,
     "file": "",
@@ -429,11 +723,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fond Cani",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.316666666,
     "lon": -61.366666666,
     "file": "",
@@ -441,11 +739,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Fond St. Jean",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.25,
     "lon": -61.283333333,
     "file": "",
@@ -453,11 +755,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Galion",
-    "region": "Okres Dominica",
+    "region": "Saint Mark Parish",
     "lat": 15.222777777,
     "lon": -61.357222222,
     "file": "",
@@ -465,11 +771,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Giraudel",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.29055,
     "lon": -61.348763888,
     "file": "",
@@ -477,11 +787,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "La Plaine",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.283333333,
     "lon": -61.25,
     "file": "",
@@ -489,11 +803,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Laudat",
-    "region": "Okres Dominica",
+    "region": "Saint George Parish",
     "lat": 15.333333333,
     "lon": -61.333333333,
     "file": "",
@@ -501,11 +819,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Layou",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.383333333,
     "lon": -61.433333333,
     "file": "",
@@ -513,11 +835,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Loubiere",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.27556,
     "lon": -61.37111,
     "file": "",
@@ -525,11 +851,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Morne Daniel",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.32375,
     "lon": -61.390975,
     "file": "",
@@ -537,11 +867,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Morne Prosper",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.3,
     "lon": -61.35,
     "file": "",
@@ -549,11 +883,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Morne Rachette",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.456,
     "lon": -61.447,
     "file": "",
@@ -561,11 +899,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Paix Bouche",
-    "region": "Okres Dominica",
+    "region": "Saint Andrew Parish",
     "lat": 15.59166667,
     "lon": -61.41111111,
     "file": "",
@@ -573,11 +915,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Penville",
-    "region": "Okres Dominica",
+    "region": "Saint Andrew Parish",
     "lat": 15.62916667,
     "lon": -61.41944444,
     "file": "",
@@ -585,11 +931,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Petit Soufrière",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.391169,
     "lon": -61.25542,
     "file": "",
@@ -597,11 +947,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Petite Savanne",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.254166666,
     "lon": -61.269444444,
     "file": "",
@@ -609,11 +963,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pichelin",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.266666666,
     "lon": -61.333333333,
     "file": "",
@@ -621,11 +979,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pointe Michel",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.25,
     "lon": -61.383333333,
     "file": "",
@@ -633,11 +995,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Pont Cassé",
-    "region": "Okres Dominica",
+    "region": "Saint Paul Parish",
     "lat": 15.366666666,
     "lon": -61.35,
     "file": "",
@@ -645,11 +1011,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12880063",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.383333,
     "lon": -61.433333,
     "file": "",
@@ -657,11 +1027,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12881296",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.266667,
     "lon": -61.35,
     "file": "",
@@ -669,11 +1043,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12881317",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.416667,
     "lon": -61.35,
     "file": "",
@@ -681,11 +1059,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12881976",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.583333,
     "lon": -61.416667,
     "file": "",
@@ -693,11 +1075,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12885252",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.605068,
     "lon": -61.458947,
     "file": "",
@@ -705,11 +1091,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q12885824",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.320467,
     "lon": -61.351862,
     "file": "",
@@ -717,11 +1107,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q16529326",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.5833,
     "lon": -61.3667,
     "file": "",
@@ -729,11 +1123,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q9285819",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.5956,
     "lon": -61.364,
     "file": "",
@@ -741,11 +1139,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q9372121",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.5658,
     "lon": -61.3125,
     "file": "",
@@ -753,11 +1155,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Salybia",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.483333333,
     "lon": -61.266666666,
     "file": "",
@@ -765,11 +1171,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Scotts Head",
-    "region": "Okres Dominica",
+    "region": "Saint Mark Parish",
     "lat": 15.2125,
     "lon": -61.366666666,
     "file": "",
@@ -777,11 +1187,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Stock Farm",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.310277777,
     "lon": -61.383333333,
     "file": "",
@@ -789,11 +1203,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tanetane",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.6,
     "lon": -61.466666666,
     "file": "",
@@ -801,11 +1219,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Thibaud",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.6,
     "lon": -61.4,
     "file": "",
@@ -813,11 +1235,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Toucari",
-    "region": "Okres Dominica",
+    "region": "Dominica",
     "lat": 15.617,
     "lon": -61.467,
     "file": "",
@@ -825,11 +1251,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Trafalgar",
-    "region": "Okres Dominica",
+    "region": "Saint George Parish",
     "lat": 15.316666666,
     "lon": -61.35,
     "file": "",
@@ -837,11 +1267,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Wesley",
-    "region": "Okres Dominica",
+    "region": "Saint Andrew Parish",
     "lat": 15.567,
     "lon": -61.317,
     "file": "",
@@ -849,11 +1283,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Woodford Hill",
-    "region": "Okres Dominica",
+    "region": "Saint Andrew Parish",
     "lat": 15.566666666,
     "lon": -61.333333333,
     "file": "",
@@ -861,11 +1299,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Wotten Waven",
-    "region": "Okres Dominica",
+    "region": "Saint George Parish",
     "lat": 15.319722222,
     "lon": -61.338888888,
     "file": "",
@@ -873,6 +1315,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

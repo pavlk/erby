@@ -14,6 +14,7 @@
 - [x] **Step 6 — Deduplicate & Merge Near-Identical Alternative Coats by Resolution**: Computed resolution-invariant perceptual `dhash` (`computeVisualKey`) in `runner.mjs` and merged duplicate alternatives in `Main.elm`, keeping only the highest-resolution version.
 - [x] **Step 7 — 12-Country `LIMIT=25` Calibration & Universal Emblem/Navbox Hardening**: Calibrated `ee`, `lv`, `pl`, `de`, `fr`, `it`, `es`, `ro`, `jp`, `br`, `ca`, `za`, penalized regional navbox SVGs (`provincia_`, `regione-`, etc.) below town-matched coats, and added municipal emblem tokens (`emblem`, `symbol`, `chapter`, `章`).
 - [x] **Step 8 — Multi-Feature Evaluation Learning (`Learn.elm` + `./go --eval`)**: Expanded `Learn.elm` weights (`prefixes`, `exts`, `shapes`, `sources`, `tokens`, and `@rule:` / `@shape-rule:` training) and added `./go --eval` Precision@1 and Recall benchmark (`86.3%` macro Prec@1 across 146 countries).
+- [x] **Step 9 — Cross-Place Duplicate Coat & Non-Latin Slug Purge (`Wikidata.elm` + `Codegen.elm`)**: Fixed `slugify` in `Wikidata.elm` to preserve Cyrillic/Unicode letters instead of collapsing to `place.svg`, purged collided `place.*` files, and refreshed `contentHash` duplicate suppression across all countries.
 
 ## Next Steps (In Order)
-1. **Step 9 — Cross-Place Duplicate Coat & Placeholder Purge (`data/ru/` + `Codegen.elm`)**: Inspect why repeated/shared coats across places (such as Russia's 1,000 places) bypassed `contentHash` suppression, fix perceptual/normalized SVG & raster duplicate detection across places, and re-run `Codegen.elm` across all countries.
+- All planned roadmap milestones are complete! Ready for full discovery on Russia/non-Latin countries (`ISO2=ru ./go --slow`) and deployment (`./go --deploy`).

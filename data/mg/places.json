@@ -1,125 +1,139 @@
 [
   {
     "name": "Ambanja",
-    "region": "Okres Madagascar",
+    "region": "district d'Ambanja",
     "lat": -13.678611111,
     "lon": 48.452222222,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mg/media/coats/ambanja.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:eb60f16d8c701f20",
     "alternatives": [
       {
-        "file": "ambanja.jpg",
-        "commons": "Bazary_Be_Ambanja.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "file": "ambanja.alt2.svg",
+        "commons": "ambanja.alt2.svg"
+      },
+      {
+        "file": "ambanja.svg",
+        "commons": "ambanja.svg"
       },
       {
         "file": "ambanja.alt1.jpg",
-        "commons": "Place_de_l'indépendance_Ambanja.jpg",
-        "sources": [
-          "enwiki"
-        ]
+        "commons": "ambanja.alt1.jpg"
       },
       {
-        "file": "ambanja.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "ambanja.jpg",
+        "commons": "ambanja.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Amboasary",
+    "region": "Madagascar",
+    "lat": -25.038217,
+    "lon": 46.386309,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mg/media/coats/amboasary.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cd14b0030048c8af",
+    "alternatives": [
+      {
+        "file": "amboasary.alt1.svg",
+        "commons": "amboasary.alt1.svg"
+      },
+      {
+        "file": "amboasary.alt2.svg",
+        "commons": "amboasary.alt2.svg"
+      },
+      {
+        "file": "amboasary.svg",
+        "commons": "amboasary.svg"
       }
     ]
   },
   {
     "name": "Andapa",
-    "region": "Okres Madagascar",
+    "region": "Sava",
     "lat": -14.65,
     "lon": 49.65,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mg/media/coats/andapa.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e145c5917d0a2ab9",
     "alternatives": [
       {
-        "file": "andapa.jpg",
-        "commons": "Andapa.jpg",
-        "sources": [
-          "enwiki",
-          "frwiki"
-        ]
-      },
-      {
-        "file": "andapa.alt1.jpg",
-        "commons": "Madagascar-Sava_Region.png",
-        "sources": [
-          "enwiki",
-          "frwiki"
-        ]
+        "file": "andapa.alt3.svg",
+        "commons": "andapa.alt3.svg"
       },
       {
         "file": "andapa.alt2.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "andapa.alt2.svg"
       },
       {
-        "file": "andapa.alt3.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "andapa.svg",
+        "commons": "andapa.svg"
+      },
+      {
+        "file": "andapa.jpg",
+        "commons": "andapa.jpg"
+      },
+      {
+        "file": "andapa.alt1.jpg",
+        "commons": "andapa.alt1.jpg"
       }
     ]
   },
   {
     "name": "Antanetibe",
-    "region": "Okres Madagascar",
+    "region": "district d'Anjozorobe",
     "lat": -18.3946,
     "lon": 47.5547,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mg/media/coats/antanetibe.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:64e0e7b50b3d96b0",
     "alternatives": [
       {
-        "file": "antanetibe.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "antanetibe.alt2.svg",
+        "commons": "antanetibe.alt2.svg"
       },
       {
         "file": "antanetibe.alt1.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "antanetibe.alt1.svg"
       },
       {
-        "file": "antanetibe.alt2.svg",
-        "commons": "Logo_travaux_orange-simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "antanetibe.svg",
+        "commons": "antanetibe.svg"
       },
       {
         "file": "antanetibe.alt3.jpg",
-        "commons": "Madagascar-Itasy_Region.png",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "antanetibe.alt3.jpg"
       }
     ]
   },
   {
     "name": "Antsirabe",
-    "region": "Okres Madagascar",
+    "region": "Vakinankaratra",
     "lat": -19.866666666,
     "lon": 47.033333333,
     "file": "Blason Antsirabe.svg",
@@ -127,180 +141,160 @@
     "tier": "town",
     "localPath": "data/mg/media/coats/antsirabe.svg",
     "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ceb4511631e5f80b",
     "alternatives": [
       {
+        "file": "antsirabe.svg",
+        "commons": "antsirabe.svg"
+      },
+      {
         "file": "antsirabe.jpg",
-        "commons": "Antsirabe.png",
-        "sources": [
-          "enwiki",
-          "frwiki"
-        ]
+        "commons": "antsirabe.jpg"
       },
       {
         "file": "antsirabe.alt1.jpg",
-        "commons": "Antsirabe_district.png",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "antsirabe.alt1.jpg"
       }
     ]
   },
   {
     "name": "Antsiranana",
-    "region": "Okres Madagascar",
+    "region": "Région Diana",
     "lat": -12.322444444,
     "lon": 49.295,
     "file": "Antsiranana.png",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mg/media/coats/antsiranana.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:eb60f16d8c701f20",
     "alternatives": [
       {
-        "file": "antsiranana.jpg",
-        "commons": "Antsiranana.png",
-        "sources": [
-          "frwiki",
-          "enwiki"
-        ]
-      },
-      {
-        "file": "antsiranana.alt1.jpg",
-        "commons": "Blason_de_Diego_Suarez.png",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "antsiranana.svg",
+        "commons": "antsiranana.svg"
       },
       {
         "file": "antsiranana.alt2.jpg",
-        "commons": "Antsiranana_Diego_Suarez_typical_Arab-influenced_architecture_Madagascar.jpg",
-        "sources": [
-          "frwiki",
-          "enwiki"
-        ]
+        "commons": "antsiranana.alt2.jpg"
+      },
+      {
+        "file": "antsiranana.alt1.jpg",
+        "commons": "antsiranana.alt1.jpg"
+      },
+      {
+        "file": "antsiranana.jpg",
+        "commons": "antsiranana.jpg"
       }
     ]
   },
   {
     "name": "Lavanono",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -25.4272919,
     "lon": 44.939908,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mg/media/coats/lavanono.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cd14b0030048c8af",
     "alternatives": [
       {
-        "file": "lavanono.svg",
-        "commons": "Defaut_2.svg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
         "file": "lavanono.alt1.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "lavanono.alt1.svg"
       },
       {
         "file": "lavanono.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "lavanono.alt2.svg"
+      },
+      {
+        "file": "lavanono.svg",
+        "commons": "lavanono.svg"
       }
     ]
   },
   {
     "name": "Mangatany",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -19.0389,
     "lon": 47.2028,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mg/media/coats/mangatany.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cd14b0030048c8af",
     "alternatives": [
       {
-        "file": "mangatany.svg",
-        "commons": "Defaut_2.svg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
         "file": "mangatany.alt1.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "mangatany.alt1.svg"
       },
       {
         "file": "mangatany.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "mangatany.alt2.svg"
       },
       {
         "file": "mangatany.alt3.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "mangatany.alt3.svg"
+      },
+      {
+        "file": "mangatany.svg",
+        "commons": "mangatany.svg"
       }
     ]
   },
   {
     "name": "Miarinarivo",
-    "region": "Okres Madagascar",
+    "region": "district de Miarinarivo",
     "lat": -18.960833333,
     "lon": 46.903611111,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mg/media/coats/miarinarivo.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e145c5917d0a2ab9",
     "alternatives": [
       {
-        "file": "miarinarivo.jpg",
-        "commons": "Madagascar-Itasy_Region.png",
-        "sources": [
-          "frwiki",
-          "enwiki"
-        ]
-      },
-      {
-        "file": "miarinarivo.alt1.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "miarinarivo.alt3.svg",
+        "commons": "miarinarivo.alt3.svg"
       },
       {
         "file": "miarinarivo.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "miarinarivo.alt2.svg"
       },
       {
-        "file": "miarinarivo.alt3.svg",
-        "commons": "Logo_travaux_orange-simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "miarinarivo.alt1.svg",
+        "commons": "miarinarivo.alt1.svg"
+      },
+      {
+        "file": "miarinarivo.svg",
+        "commons": "miarinarivo.svg"
+      },
+      {
+        "file": "miarinarivo.jpg",
+        "commons": "miarinarivo.jpg"
       }
     ]
   },
   {
     "name": "Soamananety",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -19.036157,
     "lon": 46.66121,
     "file": "",
@@ -308,88 +302,69 @@
     "tier": "town",
     "localPath": "data/mg/media/coats/soamananety.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1afd707f76d9f3e9",
     "alternatives": [
       {
         "file": "soamananety.svg",
-        "commons": "Chrisdesign_Photorealistic_Green_Apple.svg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
-        "file": "soamananety.alt1.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
-        "file": "soamananety.alt2.svg",
-        "commons": "Defaut_2.svg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
-        "file": "soamananety.alt3.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
-        "file": "soamananety.alt4.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "soamananety.svg"
       },
       {
         "file": "soamananety.alt5.svg",
-        "commons": "Logo_travaux_orange-simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "soamananety.alt5.svg"
+      },
+      {
+        "file": "soamananety.alt3.svg",
+        "commons": "soamananety.alt3.svg"
+      },
+      {
+        "file": "soamananety.alt4.svg",
+        "commons": "soamananety.alt4.svg"
+      },
+      {
+        "file": "soamananety.alt1.svg",
+        "commons": "soamananety.alt1.svg"
+      },
+      {
+        "file": "soamananety.alt2.svg",
+        "commons": "soamananety.alt2.svg"
       }
     ]
   },
   {
     "name": "Tsiroanomandidy",
-    "region": "Okres Madagascar",
+    "region": "district de Tsiroanomandidy",
     "lat": -18.7698,
     "lon": 46.05,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mg/media/coats/tsiroanomandidy.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:64e0e7b50b3d96b0",
     "alternatives": [
       {
-        "file": "tsiroanomandidy.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "tsiroanomandidy.alt2.svg",
+        "commons": "tsiroanomandidy.alt2.svg"
       },
       {
         "file": "tsiroanomandidy.alt1.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "tsiroanomandidy.alt1.svg"
       },
       {
-        "file": "tsiroanomandidy.alt2.svg",
-        "commons": "Logo_travaux_orange-simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "tsiroanomandidy.svg",
+        "commons": "tsiroanomandidy.svg"
       }
     ]
   },
   {
     "name": "Tôlanaro",
-    "region": "Okres Madagascar",
+    "region": "Anôsy",
     "lat": -25.0325,
     "lon": 46.983333333,
     "file": "",
@@ -397,274 +372,553 @@
     "tier": "town",
     "localPath": "data/mg/media/coats/tolanaro.svg",
     "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:599187a0390ed483",
     "alternatives": [
       {
-        "file": "tolanaro.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
         "file": "tolanaro.alt1.svg",
-        "commons": "Logo_travaux_orange-simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "tolanaro.alt1.svg"
       },
       {
         "file": "tolanaro.alt2.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "tolanaro.alt2.svg"
+      },
+      {
+        "file": "tolanaro.svg",
+        "commons": "tolanaro.svg"
       },
       {
         "file": "tolanaro.alt3.jpg",
-        "commons": "Fort-Dauphin_Flacourt_1650.jpg",
-        "sources": [
-          "frwiki",
-          "enwiki"
-        ]
+        "commons": "tolanaro.alt3.jpg"
       }
     ]
   },
   {
     "name": "Vohemar",
-    "region": "Okres Madagascar",
+    "region": "district de Vohemar",
     "lat": -13.375,
     "lon": 50.01,
     "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mg/media/coats/vohemar.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e145c5917d0a2ab9",
     "alternatives": [
       {
-        "file": "vohemar.jpg",
-        "commons": "Madagascar-Sava_Region.png",
-        "sources": [
-          "enwiki",
-          "frwiki"
-        ]
+        "file": "vohemar.alt2.svg",
+        "commons": "vohemar.alt2.svg"
       },
       {
         "file": "vohemar.alt1.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "vohemar.alt1.svg"
       },
       {
-        "file": "vohemar.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "vohemar.svg",
+        "commons": "vohemar.svg"
+      },
+      {
+        "file": "vohemar.jpg",
+        "commons": "vohemar.jpg"
       }
     ]
   },
   {
-    "name": "Amboasary",
-    "region": "Okres Madagascar",
-    "lat": -25.038217,
-    "lon": 46.386309,
-    "file": "",
+    "name": "Ambatondrazaka",
+    "region": "district d'Ambatondrazaka",
+    "lat": -17.833333333,
+    "lon": 48.416666666,
+    "file": "Ambatondrazaka.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/mg/media/coats/amboasary.svg",
+    "localPath": "data/mg/media/coats/ambatondrazaka.svg",
     "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:df8a17c6352c01b2",
     "alternatives": [
       {
-        "file": "amboasary.svg",
-        "commons": "Defaut_2.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "ambatondrazaka.alt1.svg",
+        "commons": "Logo_travaux_orange-simple.svg"
       },
       {
-        "file": "amboasary.alt1.svg",
-        "commons": "Blue_pencil.svg",
-        "sources": [
-          "frwiki"
-        ]
-      },
-      {
-        "file": "amboasary.alt2.svg",
-        "commons": "Info_Simple.svg",
-        "sources": [
-          "frwiki"
-        ]
+        "file": "ambatondrazaka.svg",
+        "commons": "Ambatondrazaka.svg"
       }
     ]
   },
   {
     "name": "Ampanihy",
-    "region": "Okres Madagascar",
-    "lat": -24.696,
-    "lon": 44.746,
+    "region": "district d'Ampanihy",
+    "lat": -24.6937,
+    "lon": 44.74581,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/ampanihy.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:64e0e7b50b3d96b0",
     "alternatives": [
       {
         "file": "ampanihy.svg",
-        "commons": "City_icon_(Noun_Project).svg",
-        "sources": [
-          "frwiki"
-        ]
+        "commons": "ampanihy.svg"
       }
     ]
   },
   {
     "name": "Anjozorobe",
-    "region": "Okres Madagascar",
+    "region": "district d'Anjozorobe",
     "lat": -18.4,
     "lon": 47.86667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/anjozorobe.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:eb60f16d8c701f20",
+    "alternatives": [
+      {
+        "file": "anjozorobe.svg",
+        "commons": "anjozorobe.svg"
+      }
+    ]
   },
   {
     "name": "Ankazobe",
-    "region": "Okres Madagascar",
+    "region": "district d'Ankazobe",
     "lat": -18.31,
     "lon": 47.11,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/ankazobe.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e145c5917d0a2ab9",
+    "alternatives": [
+      {
+        "file": "ankazobe.svg",
+        "commons": "ankazobe.svg"
+      }
+    ]
   },
   {
     "name": "Antanimena",
-    "region": "Okres Madagascar",
+    "region": "district de Toliara II",
     "lat": -23.55,
     "lon": 44.1,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/antanimena.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e145c5917d0a2ab9",
+    "alternatives": [
+      {
+        "file": "antanimena.svg",
+        "commons": "antanimena.svg"
+      }
+    ]
   },
   {
     "name": "Beloha",
-    "region": "Okres Madagascar",
+    "region": "district de Beloha",
     "lat": -25.16667,
     "lon": 45.05,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/beloha.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "beloha.svg",
+        "commons": "beloha.svg"
+      }
+    ]
   },
   {
     "name": "Beteza",
-    "region": "Okres Madagascar",
+    "region": "district de Bekily",
     "lat": -24.45,
     "lon": 45.11667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/beteza.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e145c5917d0a2ab9",
+    "alternatives": [
+      {
+        "file": "beteza.svg",
+        "commons": "beteza.svg"
+      }
+    ]
   },
   {
     "name": "Hell-Ville",
-    "region": "Okres Madagascar",
+    "region": "Nosy-Be",
     "lat": -13.4012,
     "lon": 48.2718,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/hell-ville.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e145c5917d0a2ab9",
+    "alternatives": [
+      {
+        "file": "hell-ville.svg",
+        "commons": "hell-ville.svg"
+      }
+    ]
   },
   {
     "name": "Irondro",
-    "region": "Okres Madagascar",
+    "region": "district de Mananjary",
     "lat": -21.4,
     "lon": 47.9833,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/irondro.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "irondro.svg",
+        "commons": "irondro.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kopoky",
+    "region": "province de Toliara",
+    "lat": -25.2,
+    "lon": 45.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/kopoky.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "kopoky.svg",
+        "commons": "Logo_travaux_orange-simple.svg"
+      }
+    ]
+  },
+  {
+    "name": "Madagascar",
+    "region": "Madagascar",
+    "lat": -20,
+    "lon": 47,
+    "file": "Seal of Madagascar.svg",
+    "flagFile": "Flag of Madagascar.svg",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/madagascar.alt1.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:54f1b7e47ac7081e",
+    "alternatives": [
+      {
+        "file": "madagascar.alt4.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "madagascar.alt1.svg",
+        "commons": "Seal of Madagascar.svg"
+      },
+      {
+        "file": "madagascar.alt3.svg",
+        "commons": "Symbol_portal_class.svg"
+      },
+      {
+        "file": "madagascar.alt6.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "madagascar.alt5.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "madagascar.alt2.svg",
+        "commons": "Emblem_of_La_Francophonie.svg"
+      },
+      {
+        "file": "madagascar.alt7.svg",
+        "commons": "Wikibooks-logo.svg"
+      },
+      {
+        "file": "madagascar.jpg",
+        "commons": "Symbol_of_Madagascar_(Merina).png"
+      }
+    ]
   },
   {
     "name": "Mahanoro",
-    "region": "Okres Madagascar",
+    "region": "district de Mahanoro",
     "lat": -19.898888888,
     "lon": 48.811388888,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/mahanoro.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e145c5917d0a2ab9",
+    "alternatives": [
+      {
+        "file": "mahanoro.svg",
+        "commons": "mahanoro.svg"
+      }
+    ]
   },
   {
     "name": "Mananara Nord",
-    "region": "Okres Madagascar",
+    "region": "district de Mananara Nord",
     "lat": -16.1667,
     "lon": 49.7667,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/mananara-nord.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e145c5917d0a2ab9",
+    "alternatives": [
+      {
+        "file": "mananara-nord.svg",
+        "commons": "mananara-nord.svg"
+      }
+    ]
+  },
+  {
+    "name": "Nato",
+    "region": "district de Vohipeno",
+    "lat": -22.3,
+    "lon": 47.81666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/nato.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6fea83bb29868476",
+    "alternatives": [
+      {
+        "file": "nato.alt2.svg",
+        "commons": "Symbol_support_vote.svg"
+      },
+      {
+        "file": "nato.alt3.svg",
+        "commons": "Symbol_category_class.svg"
+      },
+      {
+        "file": "nato.svg",
+        "commons": "Emblem_of_Natori,_Miyagi.svg"
+      },
+      {
+        "file": "nato.alt6.svg",
+        "commons": "Wikiquote-logo.svg"
+      },
+      {
+        "file": "nato.alt5.svg",
+        "commons": "Wiktionary-logo-en-v2.svg"
+      },
+      {
+        "file": "nato.alt1.svg",
+        "commons": "NATO_OTAN_landscape_logo.svg"
+      },
+      {
+        "file": "nato.alt4.jpg",
+        "commons": "Nato_(FR)_Logo.jpg"
+      }
+    ]
   },
   {
     "name": "Nosy Komba",
-    "region": "Okres Madagascar",
+    "region": "province d'Antsiranana",
     "lat": -13.466111111,
     "lon": 48.350277777,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/nosy-komba.svg",
-    "coatQuality": "good",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:eb60f16d8c701f20",
+    "alternatives": [
+      {
+        "file": "nosy-komba.svg",
+        "commons": "nosy-komba.svg"
+      }
+    ]
   },
   {
     "name": "Nosy Lava",
-    "region": "Okres Madagascar",
+    "region": "province de Majunga",
     "lat": -14.553,
     "lon": 47.601,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/nosy-lava.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:eb60f16d8c701f20",
+    "alternatives": [
+      {
+        "file": "nosy-lava.svg",
+        "commons": "nosy-lava.svg"
+      }
+    ]
+  },
+  {
+    "name": "République démocratique de Madagascar",
+    "region": "Madagascar",
+    "lat": -18.933333333,
+    "lon": 47.516666666,
+    "file": "Emblem of the Democratic Republic of Madagascar.svg",
+    "flagFile": "Flag of Madagascar.svg",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/republique-democratique-de-madagascar.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:62c59a99d0a7ba20",
+    "alternatives": [
+      {
+        "file": "republique-democratique-de-madagascar.svg",
+        "commons": "Emblem of the Democratic Republic of Madagascar.svg"
+      }
+    ]
   },
   {
     "name": "Vatolaivy",
-    "region": "Okres Madagascar",
+    "region": "district d'Arivonimamo",
     "lat": -18.967,
     "lon": 47.117,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": "data/mg/media/coats/vatolaivy.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e145c5917d0a2ab9",
+    "alternatives": [
+      {
+        "file": "vatolaivy.svg",
+        "commons": "vatolaivy.svg"
+      }
+    ]
+  },
+  {
+    "name": "district d'Antsohihy",
+    "region": "Sofia",
+    "lat": -14.96255,
+    "lon": 48.08651,
+    "file": "Antsohihy.png",
+    "flagFile": "Flag of Antsohihy Province, Madagascar.svg",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/district-d-antsohihy.alt1.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:271e715ebda05592",
+    "alternatives": [
+      {
+        "file": "district-d-antsohihy.alt1.svg",
+        "commons": "Logo_travaux_orange-simple.svg"
+      },
+      {
+        "file": "district-d-antsohihy.jpg",
+        "commons": "Antsohihy.png"
+      }
+    ]
+  },
+  {
+    "name": "ordre des Frères mineurs",
+    "region": "Madagascar",
+    "lat": 41.898046132,
+    "lon": 12.445600596,
+    "file": "Franciscan Order - Heraldry.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/ordre-des-fr-res-mineurs.svg",
     "coatQuality": "good",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:bf20c67237f9792f",
+    "alternatives": [
+      {
+        "file": "ordre-des-fr-res-mineurs.alt2.svg",
+        "commons": "Logo_travaux_orange-simple.svg"
+      },
+      {
+        "file": "ordre-des-fr-res-mineurs.alt1.svg",
+        "commons": "Emblem_of_the_Papacy_SE.svg"
+      },
+      {
+        "file": "ordre-des-fr-res-mineurs.svg",
+        "commons": "Franciscan Order - Heraldry.svg"
+      }
+    ]
   },
   {
     "name": "Tamatave",
-    "region": "Okres Madagascar",
+    "region": "Atsinanana",
     "lat": -18.155,
     "lon": 49.41,
     "file": "Toamasina.png",
@@ -672,23 +926,372 @@
     "tier": "town",
     "localPath": "data/mg/media/coats/tamatave.jpg",
     "coatQuality": "noisy",
-    "alternatives": []
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:566x800:9ad5b7d98c9d2361",
+    "alternatives": [
+      {
+        "file": "tamatave.jpg",
+        "commons": "tamatave.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Alakamisy Fenoarivo",
+    "region": "district d'Antananarivo Atsimondrano",
+    "lat": -18.94029,
+    "lon": 47.42497,
+    "file": "Alakamisy.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/alakamisy-fenoarivo.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:565x800:a345ee66ab5cc1fb",
+    "alternatives": [
+      {
+        "file": "alakamisy-fenoarivo.jpg",
+        "commons": "Alakamisy.png"
+      }
+    ]
+  },
+  {
+    "name": "Alaotra-Mangoro",
+    "region": "Madagascar",
+    "lat": -17.83,
+    "lon": 48.43,
+    "file": "Alaotra-mangoro.jpeg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/alaotra-mangoro.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpeg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x796:3b6e3f55a6ebce15",
+    "alternatives": [
+      {
+        "file": "alaotra-mangoro.jpg",
+        "commons": "Alaotra-mangoro.jpeg"
+      }
+    ]
+  },
+  {
+    "name": "Ambalavao",
+    "region": "Haute Matsiatra",
+    "lat": -21.84,
+    "lon": 46.94,
+    "file": "Ambalavo.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/ambalavao.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:565x800:0bc920d7b49b101f",
+    "alternatives": [
+      {
+        "file": "ambalavao.jpg",
+        "commons": "Ambalavo.png"
+      }
+    ]
+  },
+  {
+    "name": "Analanjirofo",
+    "region": "Madagascar",
+    "lat": -16.594166666,
+    "lon": 49.438611111,
+    "file": "Analanjirofo.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/analanjirofo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:589x800:6b75c4471c6b1c98",
+    "alternatives": [
+      {
+        "file": "analanjirofo.jpg",
+        "commons": "Analanjirofo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Antalaha",
+    "region": "Sava",
+    "lat": -14.904166666,
+    "lon": 50.283333333,
+    "file": "Antalaha.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/antalaha.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:565x800:79d83e23ad721293",
+    "alternatives": [
+      {
+        "file": "antalaha.jpg",
+        "commons": "Antalaha.png"
+      }
+    ]
+  },
+  {
+    "name": "Anôsy",
+    "region": "Madagascar",
+    "lat": -24.1,
+    "lon": 46.3,
+    "file": "Region-Anôsy-Mg-shield 03.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/anosy.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:653x800:2cc5300d3a1584e5",
+    "alternatives": [
+      {
+        "file": "anosy.jpg",
+        "commons": "LOGO-REGION-ANOSY_%281%29.png"
+      }
+    ]
+  },
+  {
+    "name": "Fenoarivo Atsinanana",
+    "region": "district de Fenoarivo-Atsinanana",
+    "lat": -17.22,
+    "lon": 49.25,
+    "file": "Fenerive.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/fenoarivo-atsinanana.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:565x800:5e05be3663cb468f",
+    "alternatives": [
+      {
+        "file": "fenoarivo-atsinanana.jpg",
+        "commons": "Fenerive.png"
+      }
+    ]
+  },
+  {
+    "name": "Fianarantsoa",
+    "region": "district de Fianarantsoa",
+    "lat": -21.433333333,
+    "lon": 47.083333333,
+    "file": "FIANARANTSOA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/fianarantsoa.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:565x800:b93b0090edb18a99",
+    "alternatives": [
+      {
+        "file": "fianarantsoa.jpg",
+        "commons": "FIANARANTSOA.png"
+      }
+    ]
+  },
+  {
+    "name": "Ihorombe",
+    "region": "Madagascar",
+    "lat": -22.4,
+    "lon": 46.13,
+    "file": "Ihorombe.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/ihorombe.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:565x800:e73eec49c2e0fe6c",
+    "alternatives": [
+      {
+        "file": "ihorombe.jpg",
+        "commons": "Ihorombe.png"
+      }
+    ]
+  },
+  {
+    "name": "Itasy",
+    "region": "Madagascar",
+    "lat": -19,
+    "lon": 46.7667,
+    "file": "ITASY.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/itasy.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:565x800:7090c7290cb04026",
+    "alternatives": [
+      {
+        "file": "itasy.jpg",
+        "commons": "ITASY.png"
+      }
+    ]
+  },
+  {
+    "name": "Mahajanga",
+    "region": "Boeny",
+    "lat": -15.716666666,
+    "lon": 46.316666666,
+    "file": "Mahajanga.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/mahajanga.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:565x800:1d58a4ea11a6f448",
+    "alternatives": [
+      {
+        "file": "mahajanga.jpg",
+        "commons": "Mahajanga.png"
+      }
+    ]
+  },
+  {
+    "name": "Maintirano",
+    "region": "Melaky",
+    "lat": -18.06354,
+    "lon": 44.02951,
+    "file": "MAINTIRANO.pnG",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/maintirano.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:565x800:fea14d6058b8cfbe",
+    "alternatives": [
+      {
+        "file": "maintirano.jpg",
+        "commons": "MAINTIRANO.pnG"
+      }
+    ]
+  },
+  {
+    "name": "Q824043",
+    "region": "Atsimo-Andrefana",
+    "lat": -23.35,
+    "lon": 43.666666666,
+    "file": "Tulear.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/q824043.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:565x800:34162defc4f6a89d",
+    "alternatives": [
+      {
+        "file": "q824043.jpg",
+        "commons": "Tulear.png"
+      }
+    ]
+  },
+  {
+    "name": "Région Diana",
+    "region": "Madagascar",
+    "lat": -12.27,
+    "lon": 49.28,
+    "file": "Logodiana.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/region-diana.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:660x800:a36fca8fe1f72e0c",
+    "alternatives": [
+      {
+        "file": "region-diana.jpg",
+        "commons": "Logodiana.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sambava",
+    "region": "district de Sambava",
+    "lat": -14.266666666,
+    "lon": 50.166666666,
+    "file": "Sambavia.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mg/media/coats/sambava.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:635x800:fca2a7a4a064977d",
+    "alternatives": [
+      {
+        "file": "sambava.jpg",
+        "commons": "Sambavia.jpg"
+      }
+    ]
   },
   {
     "name": "Antananarivo",
-    "region": "Okres Madagascar",
+    "region": "district d'Antananarivo Renivohitra",
     "lat": -18.91,
     "lon": 47.525,
     "file": "Coat of arms of Antananarivo.svg",
     "flagFile": "Flag of Antananarivo, Madagascar.svg",
-    "tier": "town",
+    "tier": "village",
     "localPath": "data/mg/media/coats/antananarivo.jpg",
     "coatQuality": "low",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:mid",
+    "contentHash": "jpg:260x260:7c63bd08cc8f7d65",
+    "alternatives": [
+      {
+        "file": "antananarivo.jpg",
+        "commons": "antananarivo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Alakamisy",
+    "region": "province d'Antananarivo",
+    "lat": -18.933333333,
+    "lon": 47.416666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ambatomanoina",
-    "region": "Okres Madagascar",
+    "region": "district d'Anjozorobe",
     "lat": -18.316666666,
     "lon": 47.616666666,
     "file": "",
@@ -696,11 +1299,31 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Analaroa",
+    "region": "district d'Anjozorobe",
+    "lat": -18.408333333,
+    "lon": 47.708333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Antakavana",
-    "region": "Okres Madagascar",
+    "region": "district d'Ankazobe",
     "lat": -18.033333333,
     "lon": 47.383333333,
     "file": "",
@@ -708,23 +1331,47 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Alakamisy",
-    "region": "Okres Madagascar",
-    "lat": -18.933333333,
-    "lon": 47.416666666,
+    "name": "Fanjakana",
+    "region": "province de Fianarantsoa",
+    "lat": -21.190180555,
+    "lon": 46.891311111,
     "file": "",
     "flagFile": "",
-    "tier": "village",
+    "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Q1088635",
+    "region": "district d'Ambatolampy",
+    "lat": -19.6333,
+    "lon": 47.6833,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ambahivahibe",
-    "region": "Okres Madagascar",
+    "region": "district d'Antsiranana II",
     "lat": -12.582073393,
     "lon": 49.27027008,
     "file": "",
@@ -732,11 +1379,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ambenja",
-    "region": "Okres Madagascar",
+    "region": "Boeny",
     "lat": -15.28333333,
     "lon": 46.96666667,
     "file": "",
@@ -744,11 +1395,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ambodifototra",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -17.0001,
     "lon": 49.8519,
     "file": "",
@@ -756,11 +1411,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ambohimanga Rova",
-    "region": "Okres Madagascar",
+    "region": "Ambohimanga Rova",
     "lat": -18.759167,
     "lon": 47.562778,
     "file": "",
@@ -768,11 +1427,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ambohitrombihavana",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -18.88606,
     "lon": 47.6119,
     "file": "",
@@ -780,11 +1443,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ambondromahabo",
-    "region": "Okres Madagascar",
+    "region": "district d'Ambato-Boeny",
     "lat": -16.55,
     "lon": 46.98333333,
     "file": "",
@@ -792,11 +1459,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ampitsikinana",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -12.93333333,
     "lon": 49.8,
     "file": "",
@@ -804,11 +1475,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ampombiantambo",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -12.7,
     "lon": 48.95,
     "file": "",
@@ -816,11 +1491,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Analakely",
-    "region": "Okres Madagascar",
+    "region": "Analamanga",
     "lat": -18.9087,
     "lon": 47.52682,
     "file": "",
@@ -828,11 +1507,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Andasibe",
-    "region": "Okres Madagascar",
+    "region": "district de Mananara Nord",
     "lat": -16.25,
     "lon": 49.78,
     "file": "",
@@ -840,11 +1523,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Andohapatsakana",
-    "region": "Okres Madagascar",
+    "region": "province de Fianarantsoa",
     "lat": -20.8,
     "lon": 46.783333333,
     "file": "",
@@ -852,11 +1539,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Anevoka",
-    "region": "Okres Madagascar",
+    "region": "Alaotra-Mangoro",
     "lat": -18.95,
     "lon": 48.46667,
     "file": "",
@@ -864,11 +1555,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ankilimivony",
-    "region": "Okres Madagascar",
+    "region": "Betioky",
     "lat": -23.8,
     "lon": 43.68333333,
     "file": "",
@@ -876,11 +1571,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ankiririsa",
-    "region": "Okres Madagascar",
+    "region": "Betioky",
     "lat": -23.9,
     "lon": 43.68333333,
     "file": "",
@@ -888,11 +1587,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ankoalabe",
-    "region": "Okres Madagascar",
+    "region": "île Sainte-Marie",
     "lat": -14.916666666,
     "lon": 50.3,
     "file": "",
@@ -900,11 +1603,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Antafondro",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -13.40926,
     "lon": 48.35508,
     "file": "",
@@ -912,11 +1619,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Antanandranto",
-    "region": "Okres Madagascar",
+    "region": "Betioky",
     "lat": -24.31555556,
     "lon": 43.72166667,
     "file": "",
@@ -924,11 +1635,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bekily",
-    "region": "Okres Madagascar",
+    "region": "Androy",
     "lat": -23.6,
     "lon": 46.016666666,
     "file": "",
@@ -936,11 +1651,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Bekisopa",
-    "region": "Okres Madagascar",
+    "region": "district d'Ikalamavony",
     "lat": -21.65,
     "lon": 45.88333333,
     "file": "",
@@ -948,11 +1667,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Besarety",
-    "region": "Okres Madagascar",
+    "region": "Analamanga",
     "lat": -18.901821727,
     "lon": 47.536301952,
     "file": "",
@@ -960,11 +1683,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Besely",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -15.833,
     "lon": 46.506,
     "file": "",
@@ -972,11 +1699,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Farariana",
-    "region": "Okres Madagascar",
+    "region": "district de Manjakandriana",
     "lat": -18.926283333,
     "lon": 47.705458333,
     "file": "",
@@ -984,23 +1715,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Kopoky",
-    "region": "Okres Madagascar",
-    "lat": -25.2,
-    "lon": 45.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Marotia",
-    "region": "Okres Madagascar",
+    "region": "Ambatomainty",
     "lat": -16.036492,
     "lon": 45.385637,
     "file": "",
@@ -1008,11 +1731,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Maràna",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -21.41667,
     "lon": 47.06667,
     "file": "",
@@ -1020,11 +1747,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Masoala",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -15.98333333,
     "lon": 50.16666667,
     "file": "",
@@ -1032,23 +1763,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
-    "alternatives": []
-  },
-  {
-    "name": "Nato",
-    "region": "Okres Madagascar",
-    "lat": -22.3,
-    "lon": 47.81666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Q20529882",
-    "region": "Okres Madagascar",
+    "region": "district d'Antsiranana II",
     "lat": -12,
     "lon": 49.266666666,
     "file": "",
@@ -1056,11 +1779,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ranotsara",
-    "region": "Okres Madagascar",
+    "region": "Ambatomainty",
     "lat": -20.864,
     "lon": 46.356,
     "file": "",
@@ -1068,11 +1795,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sahamandrevo",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -23.27027778,
     "lon": 45.575,
     "file": "",
@@ -1080,11 +1811,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sakamena",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -23.316666666,
     "lon": 45.783333333,
     "file": "",
@@ -1092,11 +1827,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Salehy",
-    "region": "Okres Madagascar",
+    "region": "district de Mahanoro",
     "lat": -19.9908,
     "lon": 48.78469722,
     "file": "",
@@ -1104,23 +1843,31 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sarodrano",
-    "region": "Okres Madagascar",
-    "lat": -18.05,
-    "lon": 44.516667,
+    "region": "district de Manja",
+    "lat": -21.752507,
+    "lon": 44.12608,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Sarondrano",
-    "region": "Okres Madagascar",
+    "region": "Mahatalaky",
     "lat": -24.7825,
     "lon": 47.066666666,
     "file": "",
@@ -1128,11 +1875,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Site Anosiravo montagnes des français",
-    "region": "Okres Madagascar",
+    "region": "province d'Antsiranana",
     "lat": -11.233815,
     "lon": 50.507122,
     "file": "",
@@ -1140,11 +1891,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Tsianolondroa",
-    "region": "Okres Madagascar",
+    "region": "Fianarantsoa",
     "lat": -21.4566291,
     "lon": 47.0843197,
     "file": "",
@@ -1152,11 +1907,15 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   },
   {
     "name": "Ántevamena",
-    "region": "Okres Madagascar",
+    "region": "Madagascar",
     "lat": -22.3333,
     "lon": 44.5333,
     "file": "",
@@ -1164,6 +1923,10 @@
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": []
   }
 ]

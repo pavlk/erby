@@ -105,6 +105,7 @@ html, body, #elm-app {
 }
 
 .map-wrapper .base-map {
+  object-fit: contain;
   user-select: none;
   opacity: 1;
   mix-blend-mode: multiply;
