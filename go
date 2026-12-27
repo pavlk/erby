@@ -50,6 +50,36 @@ case "${1:-}" in
   --check)
     node scripts/discover/runner.mjs --country "$ISO2" --check "${2:-}"
     ;;
+  --render)
+    python3 -c '
+import html, pathlib, re
+md = pathlib.Path("ROADMAP.md").read_text()
+out = ["<!doctype html><meta charset=\"utf-8\"><title>Roadmap</title><style>body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1e293b}h1,h2{border-bottom:1px solid #e2e8f0;padding-bottom:6px}li{margin:6px 0}code{background:#f1f5f9;padding:2px 5px;border-radius:4px;font-size:.9em}li.done{color:#475569}</style>"]
+in_ul = False
+for line in md.splitlines():
+    s = html.escape(line)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"`(.+?)`", r"<code>\1</code>", s)
+    if s.startswith("# "):
+        if in_ul: out.append("</ul>"); in_ul = False
+        out.append(f"<h1>{s[2:]}</h1>")
+    elif s.startswith("## "):
+        if in_ul: out.append("</ul>"); in_ul = False
+        out.append(f"<h2>{s[3:]}</h2>")
+    elif re.match(r"^(- \[[x ]\] |\d+\. )", s):
+        if not in_ul: out.append("<ul>"); in_ul = True
+        done = " class=\"done\"" if s.startswith("- [x]") else ""
+        item = re.sub(r"^(- \[[x ]\] |\d+\. )", "", s)
+        chk = "&#9745; " if s.startswith("- [x]") else ("&#9744; " if s.startswith("- [ ]") else "")
+        out.append(f"<li{done}>{chk}{item}</li>")
+    elif s.strip():
+        if in_ul: out.append("</ul>"); in_ul = False
+        out.append(f"<p>{s}</p>")
+if in_ul: out.append("</ul>")
+pathlib.Path("roadmap.html").write_text("\n".join(out))
+'
+    open roadmap.html
+    ;;
   --eval)
     node -e '
       const fs = require("fs");
