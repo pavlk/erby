@@ -112,7 +112,7 @@ html, body, #elm-app {
   filter: grayscale(100%) brightness(1.08) contrast(1.16);
 }
 
-.map-wrapper svg.pin-overlay { pointer-events: none; z-index: 2; }
+.map-wrapper svg.pin-overlay { pointer-events: none; z-index: 10; }
 .pin-hit-target { fill: transparent; cursor: pointer; pointer-events: all; }
 .pin-hit-target:hover + circle { fill: #dc2626; r: 6; }
 
