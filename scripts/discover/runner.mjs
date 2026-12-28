@@ -188,6 +188,20 @@ if (args.has("--refresh") || !fs.existsSync(rawTsvPath)) {
   if (out.startsWith("?name")) fs.writeFileSync(rawTsvPath, out);
 }
 
+const overrides = {};
+if (fs.existsSync("data/hash_overrides.tsv")) {
+  for (const line of fs.readFileSync("data/hash_overrides.tsv", "utf8").split("\n")) {
+    const [k, v] = line.split("\t");
+    if (k && v) overrides[k.trim()] = v.trim();
+  }
+}
+if (fs.existsSync(`${dataDir}/quality_overrides.tsv`)) {
+  for (const line of fs.readFileSync(`${dataDir}/quality_overrides.tsv`, "utf8").split("\n")) {
+    const [k, v] = line.split("\t");
+    if (k && v) overrides[k.trim()] = v.trim();
+  }
+}
+
 const app = Elm.Main.init({
   flags: {
     iso2, iso3: cfg.iso3 || "", refresh: args.has("--refresh"), offline: args.has("--offline"), slow: args.has("--slow"), limit,
