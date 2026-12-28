@@ -8567,6 +8567,10 @@ var $author$project$Main$update = F2(
 						' ',
 						'-',
 						$author$project$Types$normalizeText(oldSel.W));
+					var extRank = function (f) {
+						var lf = $elm$core$String$toLower(f);
+						return A2($elm$core$String$endsWith, '.svg', lf) ? 0 : (A2($elm$core$String$endsWith, '.png', lf) ? 1 : (A2($elm$core$String$endsWith, '.webp', lf) ? 2 : ((A2($elm$core$String$endsWith, '.jpg', lf) || A2($elm$core$String$endsWith, '.jpeg', lf)) ? 3 : 4)));
+					};
 					var activeFile = A2(
 						$elm$core$Maybe$withDefault,
 						oldSel.aH,
@@ -8585,16 +8589,30 @@ var $author$project$Main$update = F2(
 							return (!_Utils_eq(a.aH, activeFile)) && (!A2($elm$core$Dict$member, '@dup:' + (model.f.z + (':' + a.aH)), newOvs0));
 						},
 						$author$project$Types$effectiveAlternatives(oldSel));
-					var bestAlt = $elm$core$List$head(
-						A2(
-							$elm$core$List$sortBy,
-							function (a) {
-								return A2(
-									$elm$core$String$endsWith,
-									'.svg',
-									$elm$core$String$toLower(a.aH)) ? 0 : 1;
-							},
-							remaining));
+					var bestAlt = A2(
+						$elm$core$Maybe$map,
+						function (_v4) {
+							var a = _v4.c;
+							return a;
+						},
+						$elm$core$List$head(
+							A2(
+								$elm$core$List$sortBy,
+								function (_v3) {
+									var r = _v3.a;
+									var idx = _v3.b;
+									return _Utils_Tuple2(r, idx);
+								},
+								A2(
+									$elm$core$List$indexedMap,
+									F2(
+										function (idx, a) {
+											return _Utils_Tuple3(
+												extRank(a.aH),
+												idx,
+												a);
+										}),
+									remaining))));
 					if (!bestAlt.$) {
 						var alt = bestAlt.a;
 						var url = 'data/' + (model.f.z + ('/media/coats/' + alt.aH));
@@ -8710,13 +8728,13 @@ var $author$project$Main$update = F2(
 							continue update;
 						case 0:
 							var idx = action.a;
-							var _v4 = $elm$core$List$head(
+							var _v6 = $elm$core$List$head(
 								A2(
 									$elm$core$List$drop,
 									idx,
 									$author$project$Types$effectiveAlternatives(model.a)));
-							if (!_v4.$) {
-								var alt = _v4.a;
+							if (!_v6.$) {
+								var alt = _v6.a;
 								var $temp$msg = $author$project$Main$SelectAlternativeFile(alt.aH),
 									$temp$model = model;
 								msg = $temp$msg;
@@ -8756,9 +8774,9 @@ var $author$project$Main$update = F2(
 					var withPlace = A3($elm$core$Dict$insert, model.a.W, q, model.h);
 					var withHash = function () {
 						if ((q === 'noisy') || (q === 'missing')) {
-							var _v9 = model.a.bt;
-							if (!_v9.$) {
-								var h = _v9.a;
+							var _v11 = model.a.bt;
+							if (!_v11.$) {
+								var h = _v11.a;
 								return (h !== '') ? A3($elm$core$Dict$insert, '@hash:' + h, q, withPlace) : withPlace;
 							} else {
 								return withPlace;
@@ -8771,9 +8789,9 @@ var $author$project$Main$update = F2(
 						if ((q === 'good') && _Utils_eq(
 							model.a.a9,
 							$elm$core$Maybe$Just('shield'))) {
-							var _v8 = model.a.cd;
-							if (!_v8.$) {
-								var sr = _v8.a;
+							var _v10 = model.a.cd;
+							if (!_v10.$) {
+								var sr = _v10.a;
 								return (sr !== '') ? A3($elm$core$Dict$insert, '@shape-rule:' + sr, 'good', withHash) : withHash;
 							} else {
 								return withHash;
@@ -8787,9 +8805,9 @@ var $author$project$Main$update = F2(
 						$elm$core$Maybe$Just('shield'))) ? A2($elm$core$Maybe$withDefault, '', model.a.cd) : A2($elm$core$Maybe$withDefault, '', model.a.ca));
 					var newOvs = function () {
 						if (q === 'good') {
-							var _v7 = model.a.ca;
-							if (!_v7.$) {
-								var r = _v7.a;
+							var _v9 = model.a.ca;
+							if (!_v9.$) {
+								var r = _v9.a;
 								return (r !== '') ? A3($elm$core$Dict$insert, '@rule:' + r, q, withShape) : withShape;
 							} else {
 								return withShape;
@@ -8821,7 +8839,7 @@ var $author$project$Main$update = F2(
 							C: toast,
 							S: $elm$core$Maybe$Just(model.h)
 						});
-					var _v6 = A2(
+					var _v8 = A2(
 						$author$project$Main$selectPlace,
 						A4(
 							$author$project$Filter$selectAfterQuality,
@@ -8830,8 +8848,8 @@ var $author$project$Main$update = F2(
 							$author$project$Filter$filteredPlaces(model),
 							$author$project$Filter$filteredPlaces(m2)),
 						m2);
-					var m3 = _v6.a;
-					var cmd = _v6.b;
+					var m3 = _v8.a;
+					var cmd = _v8.b;
 					return _Utils_Tuple2(
 						m3,
 						$elm$core$Platform$Cmd$batch(
@@ -8854,9 +8872,9 @@ var $author$project$Main$update = F2(
 									})
 								])));
 				case 12:
-					var _v10 = model.S;
-					if (!_v10.$) {
-						var prev = _v10.a;
+					var _v12 = model.S;
+					if (!_v12.$) {
+						var prev = _v12.a;
 						var m2 = _Utils_update(
 							model,
 							{
