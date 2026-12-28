@@ -18,4 +18,3 @@
 
 ## Next Steps (In Order)
 1. **Step 14 — Secret Key-Combo Global Embed on Live Site (`coats.html` + GitHub Contents API + Actions)**: Add a hidden key combination (e.g., `Ctrl+Shift+E`) on the live site that uses a browser-stored GitHub token to commit `data/<iso2>/quality_overrides.tsv` and `data/<iso2>/places.json` directly to `main` and trigger a `gh-pages` redeploy so manual decisions go live globally without local terminal access.
-2. **Step 18 — Bring Selected Country Name Label to Top Layer on World & Continent Maps (`coats.html`)**: Append/re-order the selected country's SVG label (`<text>`) to the very end of `svg.country-poly-svg` whenever a country is selected or hovered so neighboring country borders and fills never overlap or obscure its name.
