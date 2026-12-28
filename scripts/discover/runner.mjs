@@ -63,7 +63,7 @@ function processImage(buf) {
   const tmpOut = `${tmpIn}.jpg`;
   try {
     fs.writeFileSync(tmpIn, buf);
-    execFileSync("sips", ["-s", "format", "jpeg", "-s", "formatOptions", "90", "-Z", "600", tmpIn, "--out", tmpOut], { stdio: "ignore" });
+    execFileSync("sips", ["-s", "format", "jpeg", "-s", "formatOptions", "95", "-Z", "600", tmpIn, "--out", tmpOut], { stdio: "ignore" });
     if (!fs.existsSync(tmpOut)) return null;
     const out = fs.readFileSync(tmpOut);
     const info = execFileSync("sips", ["-g", "pixelWidth", "-g", "pixelHeight", tmpOut], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
