@@ -159,11 +159,11 @@ function scanDir(dir, kind) {
   if (!fs.existsSync(dir)) return [];
   return fs.readdirSync(dir).filter(f => !f.startsWith(".") && !/\.v\d+\./.test(f)).sort().map(f => {
     const p = path.join(dir, f), isAlt = /\.alt\d+\./.test(f), slug = f.replace(/\.alt\d+\.[^.]+$/, "").replace(/\.[^.]+$/, "");
-    if (f.endsWith(".svg")) return cachedMeta(p, () => ({ kind, slug, file: f, path: p, dim: "SVG", score: 100000000, isAlt, contentHash: isAlt ? "" : computeContentHash(p, "svg", "SVG"), visualKey: kind === "coa" ? computeVisualKey(p, "svg") : "" }));
+    if (f.endsWith(".svg")) return cachedMeta(p, () => ({ kind, slug, file: f, path: p, dim: "SVG", score: 100000000, isAlt, contentHash: computeContentHash(p, "svg", "SVG"), visualKey: computeVisualKey(p, "svg") }));
     try {
       const info = execFileSync("sips", ["-g", "pixelWidth", "-g", "pixelHeight", p], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
       const w = Number((info.match(/pixelWidth:\s*(\d+)/) || [])[1] || 0), h = Number((info.match(/pixelHeight:\s*(\d+)/) || [])[1] || 0);
-      return cachedMeta(p, () => { const dim = `${w}x${h}`; return { kind, slug, file: f, path: p, dim, score: w * h, isAlt, contentHash: isAlt ? "" : computeContentHash(p, "jpg", dim), visualKey: kind === "coa" ? computeVisualKey(p, "jpg") : "" }; });
+      return cachedMeta(p, () => { const dim = `${w}x${h}`; return { kind, slug, file: f, path: p, dim, score: w * h, isAlt, contentHash: computeContentHash(p, "jpg", dim), visualKey: computeVisualKey(p, "jpg") }; });
     } catch { return { kind, slug, file: f, path: p, dim: "0x0", score: 0, isAlt }; }
   }).filter(x => x.score > 0);
 }
@@ -195,7 +195,30 @@ const app = Elm.Main.init({
     targetGood: cfg.targetGood || 1000, coatPrefixes: cfg.coatPrefixes || [],
     rawTsv: fs.readFileSync(rawTsvPath, "utf8").replace(/(?:%[0-9A-Fa-f]{2})+/g, m => { try { return decodeURIComponent(m); } catch { return m; } }),
     overridesTsv: fs.existsSync(`${dataDir}/quality_overrides.tsv`) ? fs.readFileSync(`${dataDir}/quality_overrides.tsv`, "utf8") : "",
-    existingCache: [...scanDir(`${dataDir}/media/coats`, "coa"), ...scanDir(`${dataDir}/media/flags`, "flag")],
+    existingCache: (() => {
+      const coas = scanDir(`${dataDir}/media/coats`, "coa");
+      const flags = scanDir(`${dataDir}/media/flags`, "flag");
+      const flagBySlug = new Map(flags.map(fl => [fl.slug, fl]));
+      const dupKeys = new Set();
+      const filteredCoas = coas.filter(c => {
+        if (overrides[`@dup:${iso2}:${c.file}`]) return false;
+        const fl = flagBySlug.get(c.slug);
+        if (fl && ((c.contentHash && c.contentHash === fl.contentHash) || (c.visualKey && c.visualKey === fl.visualKey))) {
+          dupKeys.add(`@dup:${iso2}:${c.file}`);
+          return false;
+        }
+        return true;
+      });
+      if (dupKeys.size > 0) {
+        const ovPath = `${dataDir}/quality_overrides.tsv`;
+        const lines = fs.existsSync(ovPath) ? fs.readFileSync(ovPath, "utf8").split("\n").filter(Boolean) : [];
+        const existing = new Set(lines.map(l => l.split("\t")[0]));
+        let added = 0;
+        for (const k of dupKeys) { if (!existing.has(k)) { lines.push(`${k}\t1`); added++; } }
+        if (added > 0) fs.writeFileSync(ovPath, lines.join("\n") + "\n");
+      }
+      return [...filteredCoas, ...flags];
+    })(),
     trainingData: loadTrainingData()
   }
 });

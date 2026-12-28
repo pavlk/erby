@@ -63,6 +63,16 @@ case "${1:-}" in
     echo "Built world coats bundle in ./dist (root = coats world page)"
     ;;
   --deploy)
+    node -e '
+      const fs = require("fs"), path = require("path"), { spawnSync } = require("child_process");
+      for (const iso of fs.readdirSync("data").sort()) {
+        const cDir = `data/${iso}/media/coats`, fDir = `data/${iso}/media/flags`;
+        if (!fs.existsSync(cDir) || !fs.existsSync(fDir) || !fs.existsSync(`data/${iso}/places.json`)) continue;
+        const fSlugs = new Set(fs.readdirSync(fDir).filter(f => !f.startsWith(".")).map(f => f.replace(/\.[^.]+$/, "")));
+        const hasOverlap = fs.readdirSync(cDir).some(f => !f.startsWith(".") && fSlugs.has(f.replace(/\.alt\d+\.[^.]+$/, "").replace(/\.[^.]+$/, "")));
+        if (hasOverlap) spawnSync("node", ["scripts/discover/runner.mjs", "--country", iso, "--offline"], { stdio: "ignore" });
+      }
+    '
     ./go --dist
     touch dist/.nojekyll
     REMOTE=$(git remote get-url origin)
