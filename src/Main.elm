@@ -86,7 +86,14 @@ update msg model =
                 activeFile = oldSel.localPath |> Maybe.andThen (\lp -> String.split "/" lp |> List.reverse |> List.head) |> Maybe.withDefault oldSel.file
                 newOvs0 = Dict.insert ("@dup:" ++ model.config.iso2 ++ ":" ++ activeFile) "1" model.overrides
                 remaining = effectiveAlternatives oldSel |> List.filter (\a -> a.file /= activeFile && not (Dict.member ("@dup:" ++ model.config.iso2 ++ ":" ++ a.file) newOvs0))
-                bestAlt = remaining |> List.sortBy (\a -> if String.endsWith ".svg" (String.toLower a.file) then 0 else 1) |> List.head
+                extRank f =
+                    let lf = String.toLower f in
+                    if String.endsWith ".svg" lf then 0
+                    else if String.endsWith ".png" lf then 1
+                    else if String.endsWith ".webp" lf then 2
+                    else if String.endsWith ".jpg" lf || String.endsWith ".jpeg" lf then 3
+                    else 4
+                bestAlt = remaining |> List.indexedMap (\idx a -> ( extRank a.file, idx, a )) |> List.sortBy (\( r, idx, _ ) -> ( r, idx )) |> List.head |> Maybe.map (\( _, _, a ) -> a)
                 slug = normalizeText oldSel.name |> String.replace " " "-"
             in
             case bestAlt of
