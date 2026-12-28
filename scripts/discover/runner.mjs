@@ -248,7 +248,9 @@ app.ports.sendCommand.subscribe(async cmd => {
     process.exit(0);
   }
   const pct = cmd.total > 0 ? Math.floor((cmd.done * 100) / cmd.total) : 0, sec = Math.floor((Date.now() - START) / 1000);
-  process.stdout.write(`\r\x1b[2K  [${iso2.toUpperCase()}] ${String(pct).padStart(3)}% (${cmd.done}/${cmd.total}) | ${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`);
+  const eta = cmd.done > 0 && cmd.total > cmd.done ? Math.round((sec / cmd.done) * (cmd.total - cmd.done)) : 0;
+  const fmtT = t => `${String(Math.floor(t / 60)).padStart(2, "0")}:${String(t % 60).padStart(2, "0")}`;
+  process.stdout.write(`\r\x1b[2K  [${iso2.toUpperCase()}] ${String(pct).padStart(3)}% (${cmd.done}/${cmd.total}) | elapsed ${fmtT(sec)} | ETA ${cmd.done > 0 ? fmtT(eta) : "--:--"}`);
   if (cmd.type === "text" || cmd.type === "html") {
     if (cmd.type === "html" && htmlMemo.has(cmd.url)) return app.ports.recvEvent.send({ type: "html", jid: cmd.jid, body: htmlMemo.get(cmd.url) });
     const res = await fetchTimed(cmd.url, 4000), body = res ? res.buf.toString("utf8") : "";
