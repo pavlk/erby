@@ -275,8 +275,7 @@ viewTile cfg cols idx altCoat =
 
 
 viewSelectionDot : Bool -> Html msg
-viewSelectionDot isSelected
-        , if isDup then span [ style "position" "absolute", style "bottom" "8px", style "left" "8px", style "padding" "2px 6px", style "border-radius" "4px", style "background" "#991b1b", style "color" "#fff", style "font-size" "10px", style "font-weight" "700" ] [ text "DUP (click to restore)" ] else text "" =
+viewSelectionDot isSelected =
     span
         [ style "position" "absolute"
         , style "top" "8px"
