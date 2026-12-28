@@ -16,7 +16,7 @@ type alias ViewState msg =
     { config : CountryConfig, selected : Place, hovered : Maybe Place, searchQuery : String
     , erbCache : Dict String ImageStatus, flagCache : Dict String ImageStatus, wikiCache : Dict String (Maybe WikiInfo)
     , filtered : List Place, nativeCoatSize : Bool, showChessboard : Bool
-    , onSelect : Place -> msg, onStep : Int -> msg, onHover : Maybe Place -> msg, onSearch : String -> msg, onToggleNativeCoat : msg, onToggleChessboard : msg, onSelectAlternativeFile : String -> msg, onSetQuality : String -> msg, ruleToast : Maybe String, onUndoRule : msg, onDismissToast : msg
+    , onSelect : Place -> msg, onStep : Int -> msg, onHover : Maybe Place -> msg, onSearch : String -> msg, onToggleNativeCoat : msg, onToggleChessboard : msg, onSelectAlternativeFile : String -> msg, onMarkDuplicate : msg, duplicateFiles : List String, onSetQuality : String -> msg, ruleToast : Maybe String, onUndoRule : msg, onDismissToast : msg
     }
 
 continentLabel : String -> String
