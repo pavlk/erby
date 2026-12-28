@@ -26,7 +26,7 @@ main =
         { init = init
         , update = update
         , subscriptions = \m -> Sub.batch [ Browser.Events.onKeyDown (D.oneOf [ Chessboard.decodeKeyAction m.showChessboard m.editMode |> D.andThen (\a -> if a == NoKeyAction then D.fail "" else D.succeed (ChessboardKey a)), keyDecoder { step = Step, setQuality = SetQuality, copyOverrides = CopyOverrides, cycleMaxTier = CycleMaxTier } ]), selectByName SelectByName ]
-        , view = \m -> View.view { config = m.config, selected = m.selected, hovered = m.hovered, searchQuery = m.searchQuery, erbCache = m.erbCache, flagCache = m.flagCache, wikiCache = m.wikiCache, filtered = filteredPlaces m, nativeCoatSize = m.nativeCoatSize, showChessboard = m.showChessboard, onToggleChessboard = ToggleChessboard, onSelectAlternativeFile = SelectAlternativeFile, onSelect = Select, onStep = Step, onHover = Hover, onSearch = Search, onToggleNativeCoat = ToggleNativeCoatSize, onSetQuality = SetQuality, ruleToast = m.ruleToast, onUndoRule = UndoRulePropagation, onDismissToast = DismissToast }
+        , view = \m -> View.view { config = m.config, selected = m.selected, hovered = m.hovered, searchQuery = m.searchQuery, erbCache = m.erbCache, flagCache = m.flagCache, wikiCache = m.wikiCache, filtered = filteredPlaces m, nativeCoatSize = m.nativeCoatSize, showChessboard = m.showChessboard, onToggleChessboard = ToggleChessboard, onSelectAlternativeFile = SelectAlternativeFile, onMarkDuplicate = MarkCurrentDuplicate, duplicateFiles = (Dict.keys m.overrides |> List.filterMap (\k -> if String.startsWith ("@dup:" ++ m.config.iso2 ++ ":") k then Just (String.dropLeft (String.length ("@dup:" ++ m.config.iso2 ++ ":")) k) else Nothing)), onSelect = Select, onStep = Step, onHover = Hover, onSearch = Search, onToggleNativeCoat = ToggleNativeCoatSize, onSetQuality = SetQuality, ruleToast = m.ruleToast, onUndoRule = UndoRulePropagation, onDismissToast = DismissToast }
         }
 
 type alias Model =
@@ -36,7 +36,7 @@ type alias Model =
     }
 
 type Msg
-    = Select Place | SelectByName String | Step Int | Hover (Maybe Place) | Search String | ToggleNativeCoatSize | CycleMaxTier | ToggleChessboard | ChessboardKey KeyAction | SelectAlternativeFile String
+    = Select Place | SelectByName String | Step Int | Hover (Maybe Place) | Search String | ToggleNativeCoatSize | CycleMaxTier | ToggleChessboard | ChessboardKey KeyAction | SelectAlternativeFile String | MarkCurrentDuplicate
 
     | SetQuality String | UndoRulePropagation | DismissToast | CopyOverrides | GotErb String (Result Http.Error String) | GotFlag String (Result Http.Error String)
     | GotWiki String Bool (Result Http.Error WikiInfo) | GotInfoboxMedia String (Result Http.Error { erbFile : Maybe String, flagFile : Maybe String })
@@ -73,18 +73,50 @@ update msg model =
                 url = "data/" ++ model.config.iso2 ++ "/media/coats/" ++ fileName
                 slug = normalizeText model.selected.name |> String.replace " " "-"
                 oldSel = model.selected
-                newOvs = Dict.insert oldSel.name "good" model.overrides
+                newOvs = Dict.remove ("@dup:" ++ model.config.iso2 ++ ":" ++ fileName) model.overrides |> Dict.insert oldSel.name "good"
                 newSel = { oldSel | localPath = Just url, coatQuality = Just "good" }
                 newPlaces = applyOverrides newOvs (List.map (\pl -> if pl.name == oldSel.name then newSel else pl) model.places)
             in
             ( { model | selected = newSel, places = newPlaces, overrides = newOvs, erbCache = Dict.insert model.selected.name (Loaded url) model.erbCache }
             , Cmd.batch [ saveOverrides (E.dict identity E.string newOvs), saveOverride { id = model.selected.name, slug = slug, tier = Just 1, selectedCoat = Just fileName } ]
             )
+        MarkCurrentDuplicate ->
+            let
+                oldSel = model.selected
+                activeFile = oldSel.localPath |> Maybe.andThen (\lp -> String.split "/" lp |> List.reverse |> List.head) |> Maybe.withDefault oldSel.file
+                newOvs0 = Dict.insert ("@dup:" ++ model.config.iso2 ++ ":" ++ activeFile) "1" model.overrides
+                remaining = effectiveAlternatives oldSel |> List.filter (\a -> a.file /= activeFile && not (Dict.member ("@dup:" ++ model.config.iso2 ++ ":" ++ a.file) newOvs0))
+                bestAlt = remaining |> List.sortBy (\a -> if String.endsWith ".svg" (String.toLower a.file) then 0 else 1) |> List.head
+                slug = normalizeText oldSel.name |> String.replace " " "-"
+            in
+            case bestAlt of
+                Just alt ->
+                    let
+                        url = "data/" ++ model.config.iso2 ++ "/media/coats/" ++ alt.file
+                        newOvs = Dict.insert oldSel.name "good" newOvs0
+                        newSel = { oldSel | localPath = Just url, coatQuality = Just "good" }
+                        newPlaces = applyOverrides newOvs (List.map (\pl -> if pl.name == oldSel.name then newSel else pl) model.places)
+                    in
+                    ( { model | selected = newSel, places = newPlaces, overrides = newOvs, erbCache = Dict.insert oldSel.name (Loaded url) model.erbCache }
+                    , Cmd.batch [ saveOverrides (E.dict identity E.string newOvs), saveOverride { id = oldSel.name, slug = slug, tier = Just 1, selectedCoat = Just alt.file } ]
+                    )
+
+                Nothing ->
+                    let
+                        newOvs = Dict.insert oldSel.name "missing" newOvs0
+                        newSel = { oldSel | localPath = Nothing, coatQuality = Just "missing" }
+                        newPlaces = applyOverrides newOvs (List.map (\pl -> if pl.name == oldSel.name then newSel else pl) model.places)
+                        m2 = { model | selected = newSel, places = newPlaces, overrides = newOvs }
+                        ( m3, cmd ) = selectPlace (selectAfterQuality "missing" oldSel (filteredPlaces model) (filteredPlaces m2)) m2
+                    in
+                    ( m3, Cmd.batch [ cmd, saveOverrides (E.dict identity E.string newOvs), saveOverride { id = oldSel.name, slug = slug, tier = Just 6, selectedCoat = Nothing } ] )
+
         ChessboardKey action ->
             let slug = normalizeText model.selected.name |> String.replace " " "-"
             in
             case action of
                 CloseChessboard -> ( { model | showChessboard = False }, Cmd.none )
+                MarkDuplicate -> update MarkCurrentDuplicate model
                 SelectAlternativeIndex idx ->
                     case List.drop idx (effectiveAlternatives model.selected) |> List.head of
                         Just alt -> update (SelectAlternativeFile alt.file) model

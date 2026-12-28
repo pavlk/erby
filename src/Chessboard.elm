@@ -21,6 +21,7 @@ type alias AlternativeCoat =
 type KeyAction
     = SelectAlternativeIndex Int
     | SetQualityTier Int
+    | MarkDuplicate
     | CloseChessboard
     | NoKeyAction
 
@@ -39,6 +40,9 @@ decodeKeyAction showChessboard editMode =
 
             else if key == "Escape" then
                 CloseChessboard
+
+            else if key == "7" && not ctrl && not meta && not altShift then
+                MarkDuplicate
 
             else if showChessboard && not meta then
                 case String.toInt key of
@@ -82,12 +86,14 @@ with numbered badges (1..9) in their top-left corner and a selection dot in the 
 viewChessboard :
     { baseMediaUrl : String
     , activeFile : String
+    , duplicateFiles : List String
     , alternatives : List AlternativeCoat
     , nativeCoatSize : Bool
     , onToggleNativeCoat : msg
     , currentQuality : String
     , currentShape : String
     , onSetQuality : String -> msg
+    , onMarkDuplicate : msg
     , onSelectFile : String -> msg
     , onClose : msg
     }
@@ -140,6 +146,7 @@ viewChessboard cfg =
                             ]
                             [ text (String.fromInt idx ++ ":" ++ lbl) ]
                     ) [ ( 1, "good", "Good" ), ( 2, "medium", "Med" ), ( 3, "low", "Low" ), ( 4, "verylow", "VLow" ), ( 5, "noisy", "Noisy" ), ( 6, "missing", "Miss" ) ])
+                , Html.button [ type_ "button", onClick cfg.onMarkDuplicate, title "Mark duplicate (key 7)", style "background" "#7f1d1d", style "color" "#fecaca", style "border" "1px solid #ef4444", style "border-radius" "5px", style "padding" "2px 7px", style "font-size" "11px", style "cursor" "pointer" ] [ text "7:Dup" ]
                 , Html.label
                     [ style "display" "inline-flex"
                     , style "align-items" "center"
@@ -180,7 +187,7 @@ viewChessboard cfg =
         ]
 
 
-viewTile : { cfg | baseMediaUrl : String, activeFile : String, onSelectFile : String -> msg } -> Int -> Int -> AlternativeCoat -> Html msg
+viewTile : { cfg | baseMediaUrl : String, activeFile : String, duplicateFiles : List String, onSelectFile : String -> msg } -> Int -> Int -> AlternativeCoat -> Html msg
 viewTile cfg cols idx altCoat =
     let
         row =
@@ -194,6 +201,9 @@ viewTile cfg cols idx altCoat =
 
         isSelected =
             altCoat.file == cfg.activeFile
+
+        isDup =
+            List.member altCoat.file cfg.duplicateFiles
 
         bgColor =
             if isDarkSquare then
@@ -250,12 +260,14 @@ viewTile cfg cols idx altCoat =
             [ text (String.fromInt (idx + 1)) ]
         , -- Selection dot icon (top-right)
           viewSelectionDot isSelected
+        , if isDup then span [ style "position" "absolute", style "bottom" "8px", style "left" "8px", style "padding" "2px 6px", style "border-radius" "4px", style "background" "#991b1b", style "color" "#fff", style "font-size" "10px", style "font-weight" "700" ] [ text "DUP (click to restore)" ] else text ""
         , img
             [ src (cfg.baseMediaUrl ++ "/" ++ altCoat.file)
             , alt altCoat.commons
             , style "max-width" "100%"
             , style "max-height" "100%"
             , style "object-fit" "contain"
+            , style "opacity" (if isDup then "0.38" else "1")
             , style "pointer-events" "none"
             ]
             []
@@ -263,7 +275,8 @@ viewTile cfg cols idx altCoat =
 
 
 viewSelectionDot : Bool -> Html msg
-viewSelectionDot isSelected =
+viewSelectionDot isSelected
+        , if isDup then span [ style "position" "absolute", style "bottom" "8px", style "left" "8px", style "padding" "2px 6px", style "border-radius" "4px", style "background" "#991b1b", style "color" "#fff", style "font-size" "10px", style "font-weight" "700" ] [ text "DUP (click to restore)" ] else text "" =
     span
         [ style "position" "absolute"
         , style "top" "8px"
