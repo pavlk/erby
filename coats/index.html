@@ -131,12 +131,22 @@
             const iso = p.getAttribute("data-iso");
             const cid = p.getAttribute("data-continent");
             const labelName = p.getAttribute("data-name");
+            const metaItem = items.find(c => c.iso2 === iso);
+            const goodCount = metaItem?.goodCoats || 0;
+            const maxGood = Math.max(1, ...items.map(c => c.goodCoats || 0));
+            const t = goodCount > 0 ? Math.min(1, Math.log1p(goodCount) / Math.log1p(maxGood)) : 0;
             const groupKey = iso;
             clone.setAttribute("class", "country-poly");
             clone.setAttribute("data-iso", iso || "");
             clone.setAttribute("data-group", groupKey || "");
             clone.setAttribute("data-name", labelName || "");
             clone.setAttribute("d", p.getAttribute("d"));
+            if (goodCount > 0) {
+              const r = Math.round(219 - t * 189);
+              const g = Math.round(234 - t * 170);
+              const b = Math.round(254 - t * 79);
+              clone.style.fill = `rgb(${r}, ${g}, ${b})`;
+            }
             clone.addEventListener("mouseenter", () => {
               allClones.forEach(c => c.classList.toggle("hovered", c.getAttribute("data-group") === groupKey));
             });
