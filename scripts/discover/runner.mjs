@@ -63,7 +63,7 @@ function processImage(buf) {
   const tmpOut = `${tmpIn}.jpg`;
   try {
     fs.writeFileSync(tmpIn, buf);
-    execFileSync("sips", ["-s", "format", "jpeg", "-s", "formatOptions", "85", "-Z", "800", tmpIn, "--out", tmpOut], { stdio: "ignore" });
+    execFileSync("sips", ["-s", "format", "jpeg", "-s", "formatOptions", "90", "-Z", "600", tmpIn, "--out", tmpOut], { stdio: "ignore" });
     if (!fs.existsSync(tmpOut)) return null;
     const out = fs.readFileSync(tmpOut);
     const info = execFileSync("sips", ["-g", "pixelWidth", "-g", "pixelHeight", tmpOut], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
@@ -77,13 +77,9 @@ function processImage(buf) {
 }
 
 function saveImageFile(dir, slug, altIdx, img) {
+  if (dir.endsWith("/flags") && altIdx > 0) return "";
   const filename = altIdx === 0 ? `${slug}.${img.ext}` : `${slug}.alt${altIdx}.${img.ext}`;
   const dest = path.join(dir, filename);
-  if (fs.existsSync(dest)) {
-    let v = 1;
-    while (fs.existsSync(path.join(dir, `${slug}.v${v}${path.extname(dest)}`))) v++;
-    fs.renameSync(dest, path.join(dir, `${slug}.v${v}${path.extname(dest)}`));
-  }
   fs.writeFileSync(dest, img.buf);
   return dest;
 }
