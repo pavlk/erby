@@ -6,8 +6,8 @@
   "lat": 65,
   "lon": -19,
   "wikiLang": "is",
-  "defaultCity": "Reykjavík",
-  "maxPlaces": 2500,
+  "defaultCity": "Reykjav\u00edk",
+  "maxPlaces": 5000,
   "mapSvg": "data/is/map.svg",
   "viewBox": "0 0 640 533",
   "bounds": {
@@ -32,12 +32,12 @@
   },
   "pins": [
     {
-      "name": "Reykjavík",
+      "name": "Reykjav\u00edk",
       "lat": 64.1475,
       "lon": -21.935
     }
   ],
-  "targetGood": 1000,
+  "targetGood": 10000,
   "wikiLangs": [
     "is",
     "en"

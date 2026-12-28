@@ -2,8 +2,8 @@
   "iso2": "sk",
   "name": "Slovensko",
   "wikiLang": "sk",
-  "maxPlaces": 3000,
-  "defaultCity": "Banská Bystrica",
+  "maxPlaces": 5000,
+  "defaultCity": "Bansk\u00e1 Bystrica",
   "mapSvg": "data/sk/map.svg",
   "viewBox": "0 0 1032.3127 532.83154",
   "bounds": {
@@ -26,9 +26,9 @@
   "labels": {
     "town": "Mesto",
     "village": "Obec",
-    "searchPlaceholder": "Hľadať ...",
-    "loadingCoat": "Načítavam erb...",
-    "missingFlag": "Vlajka nie je k dispozícii"
+    "searchPlaceholder": "H\u013eada\u0165 ...",
+    "loadingCoat": "Na\u010d\u00edtavam erb...",
+    "missingFlag": "Vlajka nie je k dispoz\u00edcii"
   },
   "pins": [
     {
@@ -42,7 +42,7 @@
       "lon": 17.5883
     },
     {
-      "name": "Trenčín",
+      "name": "Tren\u010d\u00edn",
       "lat": 48.8945,
       "lon": 18.0444
     },
@@ -52,7 +52,7 @@
       "lon": 18.6071
     },
     {
-      "name": "Žilina",
+      "name": "\u017dilina",
       "lat": 49.2231,
       "lon": 18.7394
     },
@@ -62,17 +62,17 @@
       "lon": 19.1532
     },
     {
-      "name": "Banská Bystrica",
+      "name": "Bansk\u00e1 Bystrica",
       "lat": 48.7395,
       "lon": 19.1535
     },
     {
-      "name": "Ružomberok",
+      "name": "Ru\u017eomberok",
       "lat": 49.0748,
       "lon": 19.3075
     },
     {
-      "name": "Lučenec",
+      "name": "Lu\u010denec",
       "lat": 48.3325,
       "lon": 19.6671
     },
@@ -82,7 +82,7 @@
       "lon": 20.2979
     },
     {
-      "name": "Prešov",
+      "name": "Pre\u0161ov",
       "lat": 48.9984,
       "lon": 21.2339
     },
@@ -92,10 +92,11 @@
       "lon": 21.2727
     },
     {
-      "name": "Košice",
+      "name": "Ko\u0161ice",
       "lat": 48.7164,
       "lon": 21.2611
     }
   ],
-  "iso3": "SVK"
+  "iso3": "SVK",
+  "targetGood": 10000
 }

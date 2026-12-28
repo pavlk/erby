@@ -206,7 +206,7 @@ const app = Elm.Main.init({
   flags: {
     iso2, iso3: cfg.iso3 || "", refresh: args.has("--refresh"), offline: args.has("--offline"), slow: args.has("--slow"), limit,
     wikiLang: cfg.wikiLang || "en", wikiLangs: Array.from(new Set([...(cfg.wikiLangs || [cfg.wikiLang || "en"]), "en"])),
-    targetGood: cfg.targetGood || 1000, coatPrefixes: cfg.coatPrefixes || [],
+    targetGood: cfg.targetGood || 10000, coatPrefixes: cfg.coatPrefixes || [],
     rawTsv: fs.readFileSync(rawTsvPath, "utf8").replace(/(?:%[0-9A-Fa-f]{2})+/g, m => { try { return decodeURIComponent(m); } catch { return m; } }),
     overridesTsv: fs.existsSync(`${dataDir}/quality_overrides.tsv`) ? fs.readFileSync(`${dataDir}/quality_overrides.tsv`, "utf8") : "",
     existingCache: (() => {
