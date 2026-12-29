@@ -88,34 +88,53 @@ case "${1:-}" in
     node scripts/discover/runner.mjs --country "$ISO2" --check "${2:-}"
     ;;
   --render)
+    MD_FILE="${2:-roadmap2.md}"
+    HTML_FILE="${MD_FILE%.md}.html"
     python3 -c '
-import html, pathlib, re
-md = pathlib.Path("ROADMAP.md").read_text()
-out = ["<!doctype html><meta charset=\"utf-8\"><title>Roadmap</title><style>body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1e293b}h1,h2{border-bottom:1px solid #e2e8f0;padding-bottom:6px}li{margin:6px 0}code{background:#f1f5f9;padding:2px 5px;border-radius:4px;font-size:.9em}li.done{color:#475569}</style>"]
+import html, pathlib, re, sys
+src = pathlib.Path(sys.argv[1])
+dst = pathlib.Path(sys.argv[2])
+md = src.read_text()
+out = [f"<!doctype html><meta charset=\"utf-8\"><title>{html.escape(src.stem)}</title><style>body{{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1e293b}}h1,h2{{border-bottom:1px solid #e2e8f0;padding-bottom:6px}}h3{{margin-top:24px;color:#0f172a}}li{{margin:6px 0}}code{{background:#f1f5f9;padding:2px 5px;border-radius:4px;font-size:.9em}}li.done{{color:#475569}}blockquote{{border-left:4px solid #3b82f6;background:#f8fafc;margin:12px 0;padding:10px 16px;border-radius:0 6px 6px 0}}hr{{border:0;border-top:1px solid #e2e8f0;margin:24px 0}}</style>"]
 in_ul = False
+in_bq = False
 for line in md.splitlines():
     s = html.escape(line)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"`(.+?)`", r"<code>\1</code>", s)
-    if s.startswith("# "):
+    if line.startswith(">"):
+        if in_ul: out.append("</ul>"); in_ul = False
+        if not in_bq: out.append("<blockquote>"); in_bq = True
+        body = re.sub(r"^&gt;\s?", "", s)
+        out.append(f"<p>{body}</p>" if body.strip() else "")
+        continue
+    if in_bq: out.append("</blockquote>"); in_bq = False
+    if s.strip() == "---":
+        if in_ul: out.append("</ul>"); in_ul = False
+        out.append("<hr>")
+    elif s.startswith("# "):
         if in_ul: out.append("</ul>"); in_ul = False
         out.append(f"<h1>{s[2:]}</h1>")
     elif s.startswith("## "):
         if in_ul: out.append("</ul>"); in_ul = False
         out.append(f"<h2>{s[3:]}</h2>")
-    elif re.match(r"^(- \[[x ]\] |\d+\. )", s):
+    elif s.startswith("### "):
+        if in_ul: out.append("</ul>"); in_ul = False
+        out.append(f"<h3>{s[4:]}</h3>")
+    elif re.match(r"^(\s*- \[[x ]\] |\s*- |\s*\d+\. )", s):
         if not in_ul: out.append("<ul>"); in_ul = True
-        done = " class=\"done\"" if s.startswith("- [x]") else ""
-        item = re.sub(r"^(- \[[x ]\] |\d+\. )", "", s)
-        chk = "&#9745; " if s.startswith("- [x]") else ("&#9744; " if s.startswith("- [ ]") else "")
+        done = " class=\"done\"" if "- [x]" in s else ""
+        item = re.sub(r"^(\s*- \[[x ]\] |\s*- |\s*\d+\. )", "", s)
+        chk = "☑ " if "- [x]" in s else ("☐ " if "- [ ]" in s else "")
         out.append(f"<li{done}>{chk}{item}</li>")
     elif s.strip():
         if in_ul: out.append("</ul>"); in_ul = False
         out.append(f"<p>{s}</p>")
 if in_ul: out.append("</ul>")
-pathlib.Path("roadmap.html").write_text("\n".join(out))
-'
-    open roadmap.html
+if in_bq: out.append("</blockquote>")
+dst.write_text("\n".join(out))
+' "$MD_FILE" "$HTML_FILE"
+    open "$HTML_FILE"
     ;;
   --eval)
     node -e '
