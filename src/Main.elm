@@ -3,6 +3,7 @@ port module Main exposing (main)
 import Api
 import Browser
 import Browser.Events
+import Browser.Navigation
 import Dict exposing (Dict)
 import Filter exposing (..)
 import Chessboard exposing (KeyAction(..))
@@ -14,6 +15,7 @@ import Media
 import Set exposing (Set)
 import Types exposing (..)
 import View
+import WorldMap exposing (CountryPoly, isWorldOrContinent, parsePolys)
 
 port saveOverrides : E.Value -> Cmd msg
 port saveOverride : { id : String, slug : String, tier : Maybe Int, selectedCoat : Maybe String } -> Cmd msg
@@ -26,17 +28,17 @@ main =
         { init = init
         , update = update
         , subscriptions = \m -> Sub.batch [ Browser.Events.onKeyDown (D.oneOf [ Chessboard.decodeKeyAction m.showChessboard m.editMode |> D.andThen (\a -> if a == NoKeyAction then D.fail "" else D.succeed (ChessboardKey a)), keyDecoder { step = Step, setQuality = SetQuality, copyOverrides = CopyOverrides, cycleMaxTier = CycleMaxTier } ]), selectByName SelectByName ]
-        , view = \m -> View.view { config = m.config, selected = m.selected, hovered = m.hovered, searchQuery = m.searchQuery, erbCache = m.erbCache, flagCache = m.flagCache, wikiCache = m.wikiCache, filtered = filteredPlaces m, nativeCoatSize = m.nativeCoatSize, showChessboard = m.showChessboard, onToggleChessboard = ToggleChessboard, onSelectAlternativeFile = SelectAlternativeFile, onMarkDuplicate = MarkCurrentDuplicate, duplicateFiles = (Dict.keys m.overrides |> List.filterMap (\k -> if String.startsWith ("@dup:" ++ m.config.iso2 ++ ":") k then Just (String.dropLeft (String.length ("@dup:" ++ m.config.iso2 ++ ":")) k) else Nothing)), onSelect = Select, onStep = Step, onHover = Hover, onSearch = Search, onToggleNativeCoat = ToggleNativeCoatSize, onSetQuality = SetQuality, ruleToast = m.ruleToast, onUndoRule = UndoRulePropagation, onDismissToast = DismissToast }
+        , view = \m -> View.view { config = m.config, selected = m.selected, hovered = m.hovered, searchQuery = m.searchQuery, erbCache = m.erbCache, flagCache = m.flagCache, wikiCache = m.wikiCache, filtered = filteredPlaces m, nativeCoatSize = m.nativeCoatSize, showChessboard = m.showChessboard, worldPolys = m.worldPolys, hoveredIso = m.hoveredIso, onHoverIso = HoverIso, onSelectIso = SelectIso, onOpenCountry = OpenCountry, onToggleChessboard = ToggleChessboard, onSelectAlternativeFile = SelectAlternativeFile, onMarkDuplicate = MarkCurrentDuplicate, duplicateFiles = (Dict.keys m.overrides |> List.filterMap (\k -> if String.startsWith ("@dup:" ++ m.config.iso2 ++ ":") k then Just (String.dropLeft (String.length ("@dup:" ++ m.config.iso2 ++ ":")) k) else Nothing)), onSelect = Select, onStep = Step, onHover = Hover, onSearch = Search, onToggleNativeCoat = ToggleNativeCoatSize, onSetQuality = SetQuality, ruleToast = m.ruleToast, onUndoRule = UndoRulePropagation, onDismissToast = DismissToast }
         }
 
 type alias Model =
     { config : CountryConfig, places : List Place, selected : Place, hovered : Maybe Place, searchQuery : String
     , erbCache : Dict String ImageStatus, flagCache : Dict String ImageStatus, wikiCache : Dict String (Maybe WikiInfo)
-    , triedInfobox : Set String, nativeCoatSize : Bool, maxTier : Int, overrides : Dict String String, undoOverrides : Maybe (Dict String String), ruleToast : Maybe String, showChessboard : Bool, editMode : Bool
+    , triedInfobox : Set String, nativeCoatSize : Bool, maxTier : Int, overrides : Dict String String, undoOverrides : Maybe (Dict String String), ruleToast : Maybe String, showChessboard : Bool, editMode : Bool, worldPolys : List CountryPoly, hoveredIso : Maybe String
     }
 
 type Msg
-    = Select Place | SelectByName String | Step Int | Hover (Maybe Place) | Search String | ToggleNativeCoatSize | CycleMaxTier | ToggleChessboard | ChessboardKey KeyAction | SelectAlternativeFile String | MarkCurrentDuplicate
+    = Select Place | SelectByName String | Step Int | Hover (Maybe Place) | HoverIso (Maybe String) | SelectIso String | OpenCountry String | GotMapSvg (Result Http.Error String) | Search String | ToggleNativeCoatSize | CycleMaxTier | ToggleChessboard | ChessboardKey KeyAction | SelectAlternativeFile String | MarkCurrentDuplicate
 
     | SetQuality String | UndoRulePropagation | DismissToast | CopyOverrides | GotErb String (Result Http.Error String) | GotFlag String (Result Http.Error String)
     | GotWiki String Bool (Result Http.Error WikiInfo) | GotInfoboxMedia String (Result Http.Error { erbFile : Maybe String, flagFile : Maybe String })
@@ -49,7 +51,11 @@ init rawFlags =
         places = applyOverrides decoded.overrides decoded.places
         sel = List.filter (\p -> p.name == decoded.config.defaultCity) places |> List.head |> Maybe.withDefault (List.head places |> Maybe.withDefault defaultPlace)
     in
-    selectPlace sel { config = decoded.config, places = places, selected = sel, hovered = Nothing, searchQuery = "", erbCache = Dict.empty, flagCache = Dict.empty, wikiCache = Dict.empty, triedInfobox = Set.empty, nativeCoatSize = False, maxTier = 2, overrides = decoded.overrides, undoOverrides = Nothing, ruleToast = Nothing, showChessboard = False, editMode = (D.decodeValue (D.field "editMode" D.bool) rawFlags |> Result.withDefault False) }
+    let
+        ( m0, cmd0 ) = selectPlace sel { config = decoded.config, places = places, selected = sel, hovered = Nothing, searchQuery = "", erbCache = Dict.empty, flagCache = Dict.empty, wikiCache = Dict.empty, triedInfobox = Set.empty, nativeCoatSize = False, maxTier = 2, overrides = decoded.overrides, undoOverrides = Nothing, ruleToast = Nothing, showChessboard = False, editMode = (D.decodeValue (D.field "editMode" D.bool) rawFlags |> Result.withDefault False), worldPolys = [], hoveredIso = Nothing }
+        mapCmd = if isWorldOrContinent decoded.config.iso2 then Http.get { url = decoded.config.mapSvg, expect = Http.expectString GotMapSvg } else Cmd.none
+    in
+    ( m0, Cmd.batch [ cmd0, mapCmd ] )
 
 selectPlace : Place -> Model -> ( Model, Cmd Msg )
 selectPlace p model = Media.loadSelectedMedia (GotErb p.name) (GotFlag p.name) (GotWiki p.name True) p model
@@ -61,6 +67,11 @@ update msg model =
         SelectByName name -> List.filter (\p -> p.name == name) model.places |> List.head |> Maybe.map (\p -> selectPlace p { model | searchQuery = "" }) |> Maybe.withDefault ( model, Cmd.none )
         Step delta -> stepPlace delta model.selected (filteredPlaces model) |> Maybe.map (\n -> selectPlace n model) |> Maybe.withDefault ( model, Cmd.none )
         Hover h -> ( { model | hovered = h }, Cmd.none )
+        HoverIso mIso -> ( { model | hoveredIso = mIso }, Cmd.none )
+        SelectIso iso -> List.filter (\p -> Maybe.map String.toLower p.iso2 == Just (String.toLower iso)) model.places |> List.head |> Maybe.map (\p -> selectPlace p { model | searchQuery = "" }) |> Maybe.withDefault ( model, Cmd.none )
+        OpenCountry iso -> ( model, Browser.Navigation.load ("?country=" ++ String.toLower iso) )
+        GotMapSvg (Ok svgText) -> ( { model | worldPolys = parsePolys svgText }, Cmd.none )
+        GotMapSvg (Err _) -> ( model, Cmd.none )
         Search q -> ( { model | searchQuery = q }, Cmd.none )
         ToggleNativeCoatSize -> ( { model | nativeCoatSize = not model.nativeCoatSize }, Cmd.none )
         CycleMaxTier ->
@@ -195,9 +206,30 @@ update msg model =
         GotResolvedInfoboxErb name (Err _) -> ( { model | erbCache = Dict.insert name (Media.fallbackErbStatus name model.places) model.erbCache }, Cmd.none )
         GotResolvedInfoboxFlag name (Ok url) -> ( { model | flagCache = Dict.insert name (Loaded url) model.flagCache }, Cmd.none )
         GotResolvedInfoboxFlag name (Err _) -> ( { model | flagCache = Dict.insert name (Failed model.config.labels.missingFlag) model.flagCache }, Cmd.none )
-        GotWiki name _ (Ok info) -> ( { model | wikiCache = Dict.insert name (Just info) model.wikiCache }, Cmd.none )
-        GotWiki name _ (Err _) ->
-            ( { model | wikiCache = Dict.insert name Nothing model.wikiCache }, Cmd.none )
+        GotWiki name _ (Ok info) ->
+            if String.trim info.intro == "" && model.config.wikiLang /= "en" then
+                ( model, Api.fetchWikiByTitle "en" (GotWiki name False) name )
+            else
+                ( { model | wikiCache = Dict.insert name (Just info) model.wikiCache }, Cmd.none )
+        GotWiki name True (Err _) ->
+            let
+                altTitle =
+                    List.filter (\p -> p.name == name) model.places
+                        |> List.head
+                        |> Maybe.map .region
+                        |> Maybe.withDefault ""
+            in
+            if altTitle /= "" && altTitle /= name then
+                ( model, Api.fetchWikiByTitle model.config.wikiLang (GotWiki name False) altTitle )
+            else if model.config.wikiLang /= "en" then
+                ( model, Api.fetchWikiByTitle "en" (GotWiki name False) name )
+            else
+                ( { model | wikiCache = Dict.insert name Nothing model.wikiCache }, Cmd.none )
+        GotWiki name False (Err _) ->
+            if model.config.wikiLang /= "en" then
+                ( model, Api.fetchWikiByTitle "en" (GotWiki name False) name )
+            else
+                ( { model | wikiCache = Dict.insert name Nothing model.wikiCache }, Cmd.none )
 
 tierNumber : String -> Int
 tierNumber q =

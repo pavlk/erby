@@ -11,11 +11,13 @@ import Svg
 import Svg.Attributes as SA
 import Svg.Lazy
 import Types exposing (..)
+import WorldMap exposing (CountryPoly, isWorldOrContinent, renderWorldPolys)
 
 type alias ViewState msg =
     { config : CountryConfig, selected : Place, hovered : Maybe Place, searchQuery : String
     , erbCache : Dict String ImageStatus, flagCache : Dict String ImageStatus, wikiCache : Dict String (Maybe WikiInfo)
     , filtered : List Place, nativeCoatSize : Bool, showChessboard : Bool
+    , worldPolys : List CountryPoly, hoveredIso : Maybe String, onHoverIso : Maybe String -> msg, onSelectIso : String -> msg, onOpenCountry : String -> msg
     , onSelect : Place -> msg, onStep : Int -> msg, onHover : Maybe Place -> msg, onSearch : String -> msg, onToggleNativeCoat : msg, onToggleChessboard : msg, onSelectAlternativeFile : String -> msg, onMarkDuplicate : msg, duplicateFiles : List String, onSetQuality : String -> msg, ruleToast : Maybe String, onUndoRule : msg, onDismissToast : msg
     }
 
@@ -95,13 +97,19 @@ viewMap state towns villages =
     in
     div [ class "panel map-panel" ]
         [ div [ class "map-wrapper" ]
-            [ img [ class "base-map", src state.config.mapSvg, Attr.alt state.config.name ] []
+            ([ img [ class "base-map", src state.config.mapSvg, Attr.alt state.config.name ] []
             , Svg.svg [ SA.class "pin-overlay", SA.viewBox state.config.viewBox, SA.preserveAspectRatio "xMidYMid meet" ]
                 [ Svg.Lazy.lazy6 renderPinGroup b state.onSelect state.onHover state.selected False villages
                 , Svg.Lazy.lazy6 renderPinGroup b state.onSelect state.onHover state.selected True towns
                 , Svg.g [] (perms ++ hoverEl ++ [ svgLabel "town-label" (projectCoords b state.selected.lat state.selected.lon) 8 state.selected.name ])
                 ]
             ]
+            ++ (if isWorldOrContinent state.config.iso2 && not (List.isEmpty state.worldPolys) then
+                    [ renderWorldPolys { viewBox = state.config.viewBox, bounds = b, polys = state.worldPolys, places = state.filtered, selectedIso = Maybe.map String.toLower state.selected.iso2, hoveredIso = state.hoveredIso, onHoverIso = state.onHoverIso, onSelectIso = state.onSelectIso, onOpenCountry = state.onOpenCountry } ]
+                else
+                    []
+               )
+            )
         ]
 
 viewTitleNav : ViewState msg -> Html msg
@@ -109,7 +117,19 @@ viewTitleNav state =
     let
         wikiUrl =
             Dict.get state.selected.name state.wikiCache |> Maybe.andThen identity |> Maybe.map .pageUrl |> Maybe.withDefault ""
-                |> (\u -> if u /= "" then Just u else state.selected.wikiUrl)
+                |> (\u ->
+                        if u /= "" then
+                            Just u
+                        else
+                            case state.selected.wikiUrl of
+                                Just su ->
+                                    Just su
+                                Nothing ->
+                                    if isWorldOrContinent state.config.iso2 then
+                                        Just ("https://wikipedia.org" ++ String.replace " " "_" state.selected.name)
+                                    else
+                                        Nothing
+                   )
     in
     div [ class "title-nav-row" ]
         [ button [ type_ "button", class "nav-arrow-btn nav-arrow-prev", title "Previous (←)", onClick (state.onStep -1) ] [ text "←" ]
@@ -142,7 +162,10 @@ viewSearch state =
         [ viewManualButton
         , input [ type_ "text", class "search-box", placeholder state.config.labels.searchPlaceholder, value state.searchQuery, onInput state.onSearch ] []
         , ul [ class "town-list" ]
-            (List.take 80 state.filtered |> List.map (\i -> li [ Attr.classList [ ( "active", isSamePlace state.selected i ) ], preventDefaultOn "mousedown" (D.succeed ( state.onSelect i, True )) ] [ span [] [ text i.name ], small [] [ text (placeKind state.config.labels i ++ " • " ++ i.region) ] ]))
+            (List.take 80 state.filtered |> List.map (\i -> li ([ Attr.classList [ ( "active", isSamePlace state.selected i ) ], preventDefaultOn "mousedown" (D.succeed ( state.onSelect i, True )) ] ++ (case i.iso2 of
+                Just iso -> [ onDoubleClick (state.onOpenCountry iso) ]
+                Nothing -> []
+            )) [ span [] [ text i.name ], small [] [ text (placeKind state.config.labels i ++ " • " ++ i.region) ] ]))
         ]
 
 viewCoat : ViewState msg -> Html msg
