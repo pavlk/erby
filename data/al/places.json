@@ -1,26 +1,5 @@
 [
   {
-    "name": "Amantia",
-    "region": "Albania",
-    "lat": 40.3769,
-    "lon": 19.6997,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/al/media/coats/amantia.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
-    "alternatives": [
-      {
-        "file": "amantia.svg",
-        "commons": "amantia.svg"
-      }
-    ]
-  },
-  {
     "name": "Aulona",
     "region": "Albania",
     "lat": 40.471477,
@@ -36,10 +15,6 @@
     "contentHash": "svg:SVG:396f6d14f779996a",
     "alternatives": [
       {
-        "file": "aulona.alt3.svg",
-        "commons": "aulona.alt3.svg"
-      },
-      {
         "file": "aulona.svg",
         "commons": "aulona.svg"
       },
@@ -52,49 +27,8 @@
         "commons": "aulona.alt4.svg"
       },
       {
-        "file": "aulona.alt6.svg",
-        "commons": "aulona.alt6.svg"
-      },
-      {
-        "file": "aulona.alt5.svg",
-        "commons": "aulona.alt5.svg"
-      },
-      {
-        "file": "aulona.alt7.svg",
-        "commons": "aulona.alt7.svg"
-      },
-      {
-        "file": "aulona.alt2.svg",
-        "commons": "aulona.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ballsh",
-    "region": "Albania",
-    "lat": 40.596417706,
-    "lon": 19.738380002,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/al/media/coats/ballsh.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
-    "alternatives": [
-      {
-        "file": "ballsh.alt1.svg",
-        "commons": "ballsh.alt1.svg"
-      },
-      {
-        "file": "ballsh.svg",
-        "commons": "ballsh.svg"
-      },
-      {
-        "file": "ballsh.jpg",
-        "commons": "ballsh.jpg"
+        "file": "aulona.alt3.svg",
+        "commons": "aulona.alt3.svg"
       }
     ]
   },
@@ -118,41 +52,16 @@
         "commons": "berati.svg"
       },
       {
-        "file": "berati.alt2.svg",
-        "commons": "berati.alt2.svg"
+        "file": "berati.alt3.svg",
+        "commons": "berati.alt3.svg"
       },
       {
         "file": "berati.alt1.svg",
         "commons": "berati.alt1.svg"
       },
       {
-        "file": "berati.alt3.svg",
-        "commons": "berati.alt3.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bilishti",
-    "region": "Albania",
-    "lat": 40.6275,
-    "lon": 20.99,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/al/media/coats/bilishti.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
-    "alternatives": [
-      {
-        "file": "bilishti.svg",
-        "commons": "bilishti.svg"
-      },
-      {
-        "file": "bilishti.jpg",
-        "commons": "bilishti.jpg"
+        "file": "berati.alt2.svg",
+        "commons": "berati.alt2.svg"
       }
     ]
   },
@@ -172,12 +81,12 @@
     "contentHash": "svg:SVG:396f6d14f779996a",
     "alternatives": [
       {
-        "file": "bulqiza.svg",
-        "commons": "bulqiza.svg"
-      },
-      {
         "file": "bulqiza.alt2.svg",
         "commons": "bulqiza.alt2.svg"
+      },
+      {
+        "file": "bulqiza.svg",
+        "commons": "bulqiza.svg"
       },
       {
         "file": "bulqiza.alt4.svg",
@@ -186,35 +95,90 @@
       {
         "file": "bulqiza.alt3.svg",
         "commons": "bulqiza.alt3.svg"
-      },
-      {
-        "file": "bulqiza.alt5.svg",
-        "commons": "bulqiza.alt5.svg"
-      },
-      {
-        "file": "bulqiza.alt1.jpg",
-        "commons": "bulqiza.alt1.jpg"
       }
     ]
   },
   {
-    "name": "Burreli",
+    "name": "Cërrik",
     "region": "Albania",
-    "lat": 41.6,
-    "lon": 20,
-    "file": "",
+    "lat": 41.033333333,
+    "lon": 19.983333333,
+    "file": "Stema e Bashkisë Cërrik.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/al/media/coats/burreli.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
+    "localPath": "data/al/media/coats/cërrik.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a1cd0f6a8cf6048d",
     "alternatives": [
       {
-        "file": "burreli.svg",
-        "commons": "burreli.svg"
+        "file": "cërrik.svg",
+        "commons": "cërrik.svg"
+      }
+    ]
+  },
+  {
+    "name": "Delvinë",
+    "region": "Albania",
+    "lat": 39.949444444,
+    "lon": 20.095833333,
+    "file": "Stema e Bashkisë Delvinë.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/delvinë.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:26b940bfe7af2a86",
+    "alternatives": [
+      {
+        "file": "delvinë.svg",
+        "commons": "delvinë.svg"
+      }
+    ]
+  },
+  {
+    "name": "Divjakë",
+    "region": "Albania",
+    "lat": 40.9964,
+    "lon": 19.5327,
+    "file": "Stema e Bashkisë Divjakë.svg",
+    "flagFile": "Flag of Divjakë.gif",
+    "tier": "town",
+    "localPath": "data/al/media/coats/divjakë.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6e45612651de0338",
+    "alternatives": [
+      {
+        "file": "divjakë.svg",
+        "commons": "divjakë.svg"
+      }
+    ]
+  },
+  {
+    "name": "Durrësi",
+    "region": "Albania",
+    "lat": 41.313333333,
+    "lon": 19.445833333,
+    "file": "Stema e Bashkisë Durrës.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/durrësi.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b37fdf98a97f8cff",
+    "alternatives": [
+      {
+        "file": "durrësi.svg",
+        "commons": "durrësi.svg"
       }
     ]
   },
@@ -248,39 +212,6 @@
     ]
   },
   {
-    "name": "Erseka",
-    "region": "Albania",
-    "lat": 40.333333333,
-    "lon": 20.683333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/al/media/coats/erseka.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
-    "alternatives": [
-      {
-        "file": "erseka.svg",
-        "commons": "erseka.svg"
-      },
-      {
-        "file": "erseka.alt1.svg",
-        "commons": "erseka.alt1.svg"
-      },
-      {
-        "file": "erseka.alt2.jpg",
-        "commons": "erseka.alt2.jpg"
-      },
-      {
-        "file": "erseka.jpg",
-        "commons": "erseka.jpg"
-      }
-    ]
-  },
-  {
     "name": "Fier",
     "region": "Albania",
     "lat": 40.716666666,
@@ -302,6 +233,48 @@
     ]
   },
   {
+    "name": "Fushë-Arrëz",
+    "region": "Albania",
+    "lat": 42.06222,
+    "lon": 20.01667,
+    "file": "Stema e Bashkisë Fushë-Arrëz.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/fushë-arrëz.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c67d7f4c5b2f6555",
+    "alternatives": [
+      {
+        "file": "fushë-arrëz.svg",
+        "commons": "fushë-arrëz.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gjirokastra",
+    "region": "Albania",
+    "lat": 40.07583,
+    "lon": 20.13889,
+    "file": "Stema e Bashkisë Gjirokastër.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/gjirokastra.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:50ea19d119b39e0b",
+    "alternatives": [
+      {
+        "file": "gjirokastra.svg",
+        "commons": "gjirokastra.svg"
+      }
+    ]
+  },
+  {
     "name": "Himara",
     "region": "Albania",
     "lat": 40.116666666,
@@ -310,7 +283,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/al/media/coats/himara.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -338,12 +311,12 @@
     "contentHash": "svg:SVG:7390dc28e82e6715",
     "alternatives": [
       {
-        "file": "kavaja.alt1.svg",
-        "commons": "kavaja.alt1.svg"
-      },
-      {
         "file": "kavaja.svg",
         "commons": "kavaja.svg"
+      },
+      {
+        "file": "kavaja.alt1.svg",
+        "commons": "kavaja.alt1.svg"
       }
     ]
   },
@@ -356,7 +329,7 @@
     "flagFile": "Flag of Klos.gif",
     "tier": "town",
     "localPath": "data/al/media/coats/klos.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -369,114 +342,161 @@
     ]
   },
   {
-    "name": "Konispoli",
+    "name": "Korçë",
     "region": "Albania",
-    "lat": 39.65889,
-    "lon": 20.18139,
-    "file": "Stema e Bashkisë Konispol.svg",
-    "flagFile": "",
+    "lat": 40.616666666,
+    "lon": 20.766666666,
+    "file": "Stema e Bashkisë Korçë.svg",
+    "flagFile": "Flag of Korçë.gif",
     "tier": "town",
-    "localPath": "data/al/media/coats/konispoli.svg",
-    "coatQuality": "noisy",
+    "localPath": "data/al/media/coats/korçë.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
+    "contentHash": "svg:SVG:741d5db68d836593",
     "alternatives": [
       {
-        "file": "konispoli.svg",
-        "commons": "konispoli.svg"
-      },
-      {
-        "file": "konispoli.jpg",
-        "commons": "konispoli.jpg"
+        "file": "korçë.svg",
+        "commons": "korçë.svg"
       }
     ]
   },
   {
-    "name": "Kopliku",
+    "name": "Krujë",
     "region": "Albania",
-    "lat": 42.213611111,
-    "lon": 19.436388888,
-    "file": "",
+    "lat": 41.510833333,
+    "lon": 19.7925,
+    "file": "Stema e Bashkisë Krujë.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/al/media/coats/kopliku.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
+    "localPath": "data/al/media/coats/krujë.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d225d20b766b9bee",
     "alternatives": [
       {
-        "file": "kopliku.svg",
-        "commons": "kopliku.svg"
-      },
-      {
-        "file": "kopliku.jpg",
-        "commons": "kopliku.jpg"
-      },
-      {
-        "file": "kopliku.alt1.jpg",
-        "commons": "kopliku.alt1.jpg"
+        "file": "krujë.svg",
+        "commons": "krujë.svg"
       }
     ]
   },
   {
-    "name": "Krasta",
+    "name": "Kukës",
     "region": "Albania",
-    "lat": 41.42333333,
-    "lon": 20.20361111,
-    "file": "",
+    "lat": 42.0758,
+    "lon": 20.4231,
+    "file": "Stema e Bashkisë Kukës.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/al/media/coats/krasta.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
+    "localPath": "data/al/media/coats/kukës.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e9cf84beb81d15c5",
     "alternatives": [
       {
-        "file": "krasta.svg",
-        "commons": "krasta.svg"
+        "file": "kukës.svg",
+        "commons": "kukës.svg"
       }
     ]
   },
   {
-    "name": "Leskoviku",
+    "name": "Kukësi",
     "region": "Albania",
-    "lat": 40.15,
-    "lon": 20.6,
+    "lat": 42.0802058,
+    "lon": 20.3958262,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/al/media/coats/leskoviku.svg",
+    "localPath": "data/al/media/coats/kukësi.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
+    "contentHash": "svg:SVG:6ba44a7c4b189dd7",
     "alternatives": [
       {
-        "file": "leskoviku.alt2.svg",
-        "commons": "leskoviku.alt2.svg"
+        "file": "kukësi.svg",
+        "commons": "kukësi.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kuçova",
+    "region": "Albania",
+    "lat": 40.803888888,
+    "lon": 19.914444444,
+    "file": "Stema e Bashkisë Kuçovë.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/kuçova.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:723556538191a3b9",
+    "alternatives": [
+      {
+        "file": "kuçova.svg",
+        "commons": "kuçova.svg"
+      }
+    ]
+  },
+  {
+    "name": "Këlcyra",
+    "region": "Albania",
+    "lat": 40.313,
+    "lon": 20.192,
+    "file": "Stema e Bashkisë Këlcyrë.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/këlcyra.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:82bab3223213133b",
+    "alternatives": [
+      {
+        "file": "këlcyra.svg",
+        "commons": "këlcyra.svg"
+      }
+    ]
+  },
+  {
+    "name": "Lezhë",
+    "region": "Albania",
+    "lat": 41.7805,
+    "lon": 19.6434,
+    "file": "Stema e Bashkisë Lezhë.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/lezhë.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1f5bd7f026010dbd",
+    "alternatives": [
+      {
+        "file": "lezhë.svg",
+        "commons": "lezhë.svg"
       },
       {
-        "file": "leskoviku.alt1.svg",
-        "commons": "leskoviku.alt1.svg"
+        "file": "lezhë.alt1.svg",
+        "commons": "lezhë.alt1.svg"
       },
       {
-        "file": "leskoviku.svg",
-        "commons": "leskoviku.svg"
+        "file": "lezhë.alt5.svg",
+        "commons": "lezhë.alt5.svg"
       },
       {
-        "file": "leskoviku.alt3.jpg",
-        "commons": "leskoviku.alt3.jpg"
-      },
-      {
-        "file": "leskoviku.jpg",
-        "commons": "leskoviku.jpg"
+        "file": "lezhë.alt3.svg",
+        "commons": "lezhë.alt3.svg"
       }
     ]
   },
@@ -493,7 +513,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:07a613c5b694fa98",
+    "contentHash": "svg:SVG:d0bb9bf85ede924f",
     "alternatives": [
       {
         "file": "libohova.svg",
@@ -514,81 +534,44 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2036fabc349f60e",
+    "contentHash": "svg:SVG:1eadf78362a9c976",
     "alternatives": [
       {
-        "file": "librazhdi.alt3.svg",
-        "commons": "librazhdi.alt3.svg"
+        "file": "librazhdi.svg",
+        "commons": "librazhdi.svg"
       },
       {
         "file": "librazhdi.alt2.svg",
         "commons": "librazhdi.alt2.svg"
       },
       {
+        "file": "librazhdi.alt3.svg",
+        "commons": "librazhdi.alt3.svg"
+      },
+      {
         "file": "librazhdi.alt1.svg",
         "commons": "librazhdi.alt1.svg"
-      },
-      {
-        "file": "librazhdi.svg",
-        "commons": "librazhdi.svg"
-      },
-      {
-        "file": "librazhdi.alt4.jpg",
-        "commons": "librazhdi.alt4.jpg"
       }
     ]
   },
   {
-    "name": "Maliqi",
+    "name": "Lushnjë",
     "region": "Albania",
-    "lat": 40.70967354,
-    "lon": 20.696916368,
-    "file": "Stema e Bashkisë Maliq.svg",
+    "lat": 40.933333333,
+    "lon": 19.7,
+    "file": "Stema e Bashkisë Lushnje.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/al/media/coats/maliqi.svg",
-    "coatQuality": "noisy",
+    "localPath": "data/al/media/coats/lushnjë.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
+    "contentHash": "svg:SVG:e34ccbd767aa32e8",
     "alternatives": [
       {
-        "file": "maliqi.svg",
-        "commons": "maliqi.svg"
-      },
-      {
-        "file": "maliqi.jpg",
-        "commons": "maliqi.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Mamurras",
-    "region": "Albania",
-    "lat": 41.5775,
-    "lon": 19.69222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/al/media/coats/mamurras.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
-    "alternatives": [
-      {
-        "file": "mamurras.svg",
-        "commons": "mamurras.svg"
-      },
-      {
-        "file": "mamurras.alt1.jpg",
-        "commons": "mamurras.alt1.jpg"
-      },
-      {
-        "file": "mamurras.jpg",
-        "commons": "mamurras.jpg"
+        "file": "lushnjë.svg",
+        "commons": "lushnjë.svg"
       }
     ]
   },
@@ -605,69 +588,19 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9b3c4d72d5381941",
+    "contentHash": "svg:SVG:226b185c7df137d3",
     "alternatives": [
-      {
-        "file": "memaliaj.alt1.svg",
-        "commons": "memaliaj.alt1.svg"
-      },
       {
         "file": "memaliaj.svg",
         "commons": "memaliaj.svg"
       },
       {
+        "file": "memaliaj.alt1.svg",
+        "commons": "memaliaj.alt1.svg"
+      },
+      {
         "file": "memaliaj.alt2.jpg",
         "commons": "memaliaj.alt2.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Milot",
-    "region": "Albania",
-    "lat": 41.6838889,
-    "lon": 19.7155556,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/al/media/coats/milot.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
-    "alternatives": [
-      {
-        "file": "milot.svg",
-        "commons": "milot.svg"
-      },
-      {
-        "file": "milot.jpg",
-        "commons": "milot.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Orikumi",
-    "region": "Albania",
-    "lat": 40.32528,
-    "lon": 19.47139,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/al/media/coats/orikumi.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
-    "alternatives": [
-      {
-        "file": "orikumi.svg",
-        "commons": "orikumi.svg"
-      },
-      {
-        "file": "orikumi.jpg",
-        "commons": "orikumi.jpg"
       }
     ]
   },
@@ -684,7 +617,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:494d088c7813c3d8",
+    "contentHash": "svg:SVG:fa6b93dd95f944d2",
     "alternatives": [
       {
         "file": "patos.svg",
@@ -705,15 +638,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:63bb319a9bdb9251",
+    "contentHash": "svg:SVG:787e9afb88bbb037",
     "alternatives": [
-      {
-        "file": "peqini.alt1.svg",
-        "commons": "peqini.alt1.svg"
-      },
       {
         "file": "peqini.svg",
         "commons": "peqini.svg"
+      },
+      {
+        "file": "peqini.alt1.svg",
+        "commons": "peqini.alt1.svg"
       },
       {
         "file": "peqini.alt2.jpg",
@@ -737,41 +670,37 @@
     "contentHash": "svg:SVG:396f6d14f779996a",
     "alternatives": [
       {
-        "file": "pogradeci.alt1.svg",
-        "commons": "pogradeci.alt1.svg"
-      },
-      {
         "file": "pogradeci.svg",
         "commons": "pogradeci.svg"
       },
       {
         "file": "pogradeci.alt2.svg",
         "commons": "pogradeci.alt2.svg"
+      },
+      {
+        "file": "pogradeci.alt1.svg",
+        "commons": "pogradeci.alt1.svg"
       }
     ]
   },
   {
-    "name": "Prrenjasi",
+    "name": "Poliçan",
     "region": "Albania",
-    "lat": 41.066666666,
-    "lon": 20.55,
-    "file": "Stema e Bashkisë Prrenjas.svg",
-    "flagFile": "Flag of Prrenjas.gif",
+    "lat": 40.612222222,
+    "lon": 20.098055555,
+    "file": "Stema e Bashkisë Poliçan.svg",
+    "flagFile": "",
     "tier": "town",
-    "localPath": "data/al/media/coats/prrenjasi.svg",
-    "coatQuality": "noisy",
+    "localPath": "data/al/media/coats/poliçan.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
+    "contentHash": "svg:SVG:40f1a75838790fa0",
     "alternatives": [
       {
-        "file": "prrenjasi.svg",
-        "commons": "prrenjasi.svg"
-      },
-      {
-        "file": "prrenjasi.jpg",
-        "commons": "prrenjasi.jpg"
+        "file": "poliçan.svg",
+        "commons": "poliçan.svg"
       }
     ]
   },
@@ -784,7 +713,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/al/media/coats/puka.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -801,23 +730,27 @@
     ]
   },
   {
-    "name": "Reps",
+    "name": "Përmeti",
     "region": "Albania",
-    "lat": 41.866111111,
-    "lon": 20.025833333,
-    "file": "",
+    "lat": 40.233333333,
+    "lon": 20.35,
+    "file": "Stema e Bashkisë Përmet.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/al/media/coats/reps.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
+    "localPath": "data/al/media/coats/përmeti.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e6749782b897e7d7",
     "alternatives": [
       {
-        "file": "reps.svg",
-        "commons": "reps.svg"
+        "file": "përmeti.svg",
+        "commons": "përmeti.svg"
+      },
+      {
+        "file": "përmeti.alt1.jpg",
+        "commons": "përmeti.alt1.jpg"
       }
     ]
   },
@@ -834,7 +767,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:38e1c59629f6f53f",
+    "contentHash": "svg:SVG:b11c8287569dcddf",
     "alternatives": [
       {
         "file": "roskovec.svg",
@@ -868,6 +801,39 @@
     ]
   },
   {
+    "name": "Scampa",
+    "region": "Albania",
+    "lat": 41.114616666,
+    "lon": 20.080566666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/scampa.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
+    "alternatives": [
+      {
+        "file": "scampa.svg",
+        "commons": "scampa.svg"
+      },
+      {
+        "file": "scampa.alt4.svg",
+        "commons": "scampa.alt4.svg"
+      },
+      {
+        "file": "scampa.alt2.svg",
+        "commons": "scampa.alt2.svg"
+      },
+      {
+        "file": "scampa.alt1.svg",
+        "commons": "scampa.alt1.svg"
+      }
+    ]
+  },
+  {
     "name": "Selenica",
     "region": "Albania",
     "lat": 40.53056,
@@ -883,12 +849,12 @@
     "contentHash": "svg:SVG:aa0493830050d4d0",
     "alternatives": [
       {
-        "file": "selenica.alt1.svg",
-        "commons": "selenica.alt1.svg"
-      },
-      {
         "file": "selenica.svg",
         "commons": "selenica.svg"
+      },
+      {
+        "file": "selenica.alt1.svg",
+        "commons": "selenica.alt1.svg"
       }
     ]
   },
@@ -905,7 +871,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:01fdb50b045007ba",
+    "contentHash": "svg:SVG:21ae0b16e4eb43d4",
     "alternatives": [
       {
         "file": "shijaku.svg",
@@ -935,6 +901,27 @@
     ]
   },
   {
+    "name": "Tepelenë",
+    "region": "Albania",
+    "lat": 40.2965,
+    "lon": 20.0186,
+    "file": "Stema e Bashkisë Tepelenë.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/tepelenë.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:af75d4dbf35ec327",
+    "alternatives": [
+      {
+        "file": "tepelenë.svg",
+        "commons": "tepelenë.svg"
+      }
+    ]
+  },
+  {
     "name": "Tirana",
     "region": "Albania",
     "lat": 41.328333333,
@@ -947,7 +934,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c9d0ad9ea74abf26",
+    "contentHash": "svg:SVG:da2499c4ab5fa7c4",
     "alternatives": [
       {
         "file": "tirana.svg",
@@ -956,44 +943,23 @@
     ]
   },
   {
-    "name": "Ulza",
+    "name": "Vau i Dejës",
     "region": "Albania",
-    "lat": 41.6807809,
-    "lon": 19.8926889,
-    "file": "",
+    "lat": 42,
+    "lon": 19.633333333,
+    "file": "Stema e Bashkisë Vau i Dejës.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/al/media/coats/ulza.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
-    "alternatives": [
-      {
-        "file": "ulza.svg",
-        "commons": "ulza.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ura Vajgurore",
-    "region": "Albania",
-    "lat": 40.766666666,
-    "lon": 19.883333333,
-    "file": "Stema e Bashkisë Ura Vajgurore.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/al/media/coats/ura-vajgurore.svg",
-    "coatQuality": "noisy",
+    "localPath": "data/al/media/coats/vau-i-dejës.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1a699e1aa6895b9",
+    "contentHash": "svg:SVG:231c4984126e50d4",
     "alternatives": [
       {
-        "file": "ura-vajgurore.svg",
-        "commons": "ura-vajgurore.svg"
+        "file": "vau-i-dejës.svg",
+        "commons": "vau-i-dejës.svg"
       }
     ]
   },
@@ -1010,7 +976,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ea402c6cbcab1e69",
+    "contentHash": "svg:SVG:dfbd5fa1db8cdd68",
     "alternatives": [
       {
         "file": "vlora.svg",
@@ -1031,11 +997,116 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:326dfbbb905c0dd6",
+    "contentHash": "svg:SVG:901940fc675ef41f",
     "alternatives": [
       {
         "file": "vora.svg",
         "commons": "vora.svg"
+      }
+    ]
+  },
+  {
+    "name": "Allias",
+    "region": "Albania",
+    "lat": 41.34694444,
+    "lon": 19.83638889,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/allias.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
+    "alternatives": [
+      {
+        "file": "allias.svg",
+        "commons": "allias.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ana Malit",
+    "region": "Albania",
+    "lat": 42.032525,
+    "lon": 19.41401389,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/ana-malit.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c970f0ed0454bd2c",
+    "alternatives": [
+      {
+        "file": "ana-malit.svg",
+        "commons": "ana-malit.svg"
+      }
+    ]
+  },
+  {
+    "name": "Arrëza",
+    "region": "Albania",
+    "lat": 40.50111111,
+    "lon": 20.83972222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/arrëza.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:067c4c92f1a921fb",
+    "alternatives": [
+      {
+        "file": "arrëza.svg",
+        "commons": "arrëza.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ashraf-3",
+    "region": "Albania",
+    "lat": 41.426667,
+    "lon": 19.573889,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/ashraf-3.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
+    "alternatives": [
+      {
+        "file": "ashraf-3.svg",
+        "commons": "ashraf-3.svg"
+      }
+    ]
+  },
+  {
+    "name": "Barbas",
+    "region": "Albania",
+    "lat": 41.2775,
+    "lon": 19.91027778,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/barbas.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:bcb80e7f85366bc4",
+    "alternatives": [
+      {
+        "file": "barbas.svg",
+        "commons": "barbas.svg"
       }
     ]
   },
@@ -1052,11 +1123,120 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d2bbcac962a54632",
+    "contentHash": "svg:SVG:2a30f4b7959961ac",
     "alternatives": [
       {
         "file": "belsh.svg",
         "commons": "belsh.svg"
+      }
+    ]
+  },
+  {
+    "name": "Borshi",
+    "region": "Albania",
+    "lat": 40.0625,
+    "lon": 19.856666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/borshi.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6ba44a7c4b189dd7",
+    "alternatives": [
+      {
+        "file": "borshi.svg",
+        "commons": "borshi.svg"
+      }
+    ]
+  },
+  {
+    "name": "Butrint",
+    "region": "Albania",
+    "lat": 39.74613,
+    "lon": 20.02121,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/butrint.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6ba44a7c4b189dd7",
+    "alternatives": [
+      {
+        "file": "butrint.alt1.svg",
+        "commons": "butrint.alt1.svg"
+      },
+      {
+        "file": "butrint.svg",
+        "commons": "butrint.svg"
+      }
+    ]
+  },
+  {
+    "name": "Drishti",
+    "region": "Albania",
+    "lat": 42.123055555,
+    "lon": 19.591388888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/drishti.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "drishti.svg",
+        "commons": "drishti.svg"
+      }
+    ]
+  },
+  {
+    "name": "Greve",
+    "region": "Albania",
+    "lat": 40.6583,
+    "lon": 20.3,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/greve.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "greve.svg",
+        "commons": "greve.svg"
+      }
+    ]
+  },
+  {
+    "name": "Hasan",
+    "region": "Albania",
+    "lat": 41.48277778,
+    "lon": 19.69972222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/hasan.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "hasan.svg",
+        "commons": "hasan.svg"
       }
     ]
   },
@@ -1069,7 +1249,7 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/al/media/coats/iljas.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -1082,6 +1262,579 @@
     ]
   },
   {
+    "name": "Javor",
+    "region": "Albania",
+    "lat": 42.53333333,
+    "lon": 19.63833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/javor.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "javor.svg",
+        "commons": "javor.svg"
+      }
+    ]
+  },
+  {
+    "name": "Jube",
+    "region": "Albania",
+    "lat": 41.423055555,
+    "lon": 19.513888888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/jube.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
+    "alternatives": [
+      {
+        "file": "jube.svg",
+        "commons": "jube.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kalush",
+    "region": "Albania",
+    "lat": 41.0717,
+    "lon": 19.5989,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/kalush.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8ba726cc65bddb3c",
+    "alternatives": [
+      {
+        "file": "kalush.svg",
+        "commons": "kalush.svg"
+      },
+      {
+        "file": "kalush.alt1.svg",
+        "commons": "kalush.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kombinati",
+    "region": "Albania",
+    "lat": 41.31416667,
+    "lon": 19.76694444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/kombinati.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
+    "alternatives": [
+      {
+        "file": "kombinati.svg",
+        "commons": "kombinati.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kudhës",
+    "region": "Albania",
+    "lat": 40.09972222,
+    "lon": 19.81722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/kudhës.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6ba44a7c4b189dd7",
+    "alternatives": [
+      {
+        "file": "kudhës.svg",
+        "commons": "kudhës.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kuç",
+    "region": "Albania",
+    "lat": 42.03972222,
+    "lon": 19.52527778,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/kuç.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "kuç.svg",
+        "commons": "kuç.svg"
+      }
+    ]
+  },
+  {
+    "name": "Lapraka",
+    "region": "Albania",
+    "lat": 41.33944444,
+    "lon": 19.79444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/lapraka.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
+    "alternatives": [
+      {
+        "file": "lapraka.svg",
+        "commons": "lapraka.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mullet",
+    "region": "Albania",
+    "lat": 41.267222222,
+    "lon": 19.871666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/mullet.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "mullet.svg",
+        "commons": "mullet.svg"
+      }
+    ]
+  },
+  {
+    "name": "Pinar",
+    "region": "Albania",
+    "lat": 41.4,
+    "lon": 19.81666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/pinar.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "pinar.svg",
+        "commons": "pinar.svg"
+      }
+    ]
+  },
+  {
+    "name": "Qeparo",
+    "region": "Albania",
+    "lat": 40.05305556,
+    "lon": 19.82972222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/qeparo.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6ba44a7c4b189dd7",
+    "alternatives": [
+      {
+        "file": "qeparo.svg",
+        "commons": "qeparo.svg"
+      }
+    ]
+  },
+  {
+    "name": "Qyteza",
+    "region": "Albania",
+    "lat": 40.4975,
+    "lon": 20.89472222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/qyteza.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "qyteza.svg",
+        "commons": "qyteza.svg"
+      }
+    ]
+  },
+  {
+    "name": "Tirana e Re",
+    "region": "Albania",
+    "lat": 41.318866944,
+    "lon": 19.814533711,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/tirana-e-re.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
+    "alternatives": [
+      {
+        "file": "tirana-e-re.svg",
+        "commons": "tirana-e-re.svg"
+      }
+    ]
+  },
+  {
+    "name": "Vale",
+    "region": "Albania",
+    "lat": 40.5667,
+    "lon": 20.1,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/vale.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3cce9fbc4ff13ab5",
+    "alternatives": [
+      {
+        "file": "vale.svg",
+        "commons": "vale.svg"
+      },
+      {
+        "file": "vale.alt2.svg",
+        "commons": "vale.alt2.svg"
+      },
+      {
+        "file": "vale.alt3.svg",
+        "commons": "vale.alt3.svg"
+      },
+      {
+        "file": "vale.alt5.svg",
+        "commons": "vale.alt5.svg"
+      }
+    ]
+  },
+  {
+    "name": "Zogaj",
+    "region": "Albania",
+    "lat": 42.0708,
+    "lon": 19.3992,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/zogaj.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c970f0ed0454bd2c",
+    "alternatives": [
+      {
+        "file": "zogaj.svg",
+        "commons": "zogaj.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bajram Curri",
+    "region": "Albania",
+    "lat": 42.358216666,
+    "lon": 20.076011111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/bajram-curri.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:4c811676ae9624d6",
+    "alternatives": [
+      {
+        "file": "bajram-curri.jpg",
+        "commons": "bajram-curri.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ballsh",
+    "region": "Albania",
+    "lat": 40.596417706,
+    "lon": 19.738380002,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/ballsh.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x375:c4875ebc4545bfbd",
+    "alternatives": [
+      {
+        "file": "ballsh.alt1.svg",
+        "commons": "ballsh.alt1.svg"
+      },
+      {
+        "file": "ballsh.jpg",
+        "commons": "ballsh.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bilishti",
+    "region": "Albania",
+    "lat": 40.6275,
+    "lon": 20.99,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/bilishti.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x399:9c5d7c5009abe183",
+    "alternatives": [
+      {
+        "file": "bilishti.jpg",
+        "commons": "bilishti.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Erseka",
+    "region": "Albania",
+    "lat": 40.333333333,
+    "lon": 20.683333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/erseka.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x399:2e7f2bd2a054e200",
+    "alternatives": [
+      {
+        "file": "erseka.alt1.svg",
+        "commons": "erseka.alt1.svg"
+      },
+      {
+        "file": "erseka.alt2.jpg",
+        "commons": "erseka.alt2.jpg"
+      },
+      {
+        "file": "erseka.jpg",
+        "commons": "erseka.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Konispoli",
+    "region": "Albania",
+    "lat": 39.65889,
+    "lon": 20.18139,
+    "file": "Stema e Bashkisë Konispol.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/konispoli.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:478x600:ee320e9dca948f8e",
+    "alternatives": [
+      {
+        "file": "konispoli.jpg",
+        "commons": "konispoli.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kopliku",
+    "region": "Albania",
+    "lat": 42.213611111,
+    "lon": 19.436388888,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/kopliku.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:478x600:ee320e9dca948f8e",
+    "alternatives": [
+      {
+        "file": "kopliku.jpg",
+        "commons": "kopliku.jpg"
+      },
+      {
+        "file": "kopliku.alt1.jpg",
+        "commons": "kopliku.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Leskoviku",
+    "region": "Albania",
+    "lat": 40.15,
+    "lon": 20.6,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/leskoviku.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x242:1786265602361b5e",
+    "alternatives": [
+      {
+        "file": "leskoviku.alt1.svg",
+        "commons": "leskoviku.alt1.svg"
+      },
+      {
+        "file": "leskoviku.alt2.svg",
+        "commons": "leskoviku.alt2.svg"
+      },
+      {
+        "file": "leskoviku.alt3.jpg",
+        "commons": "leskoviku.alt3.jpg"
+      },
+      {
+        "file": "leskoviku.jpg",
+        "commons": "leskoviku.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Maliqi",
+    "region": "Albania",
+    "lat": 40.70967354,
+    "lon": 20.696916368,
+    "file": "Stema e Bashkisë Maliq.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/maliqi.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:478x600:ee320e9dca948f8e",
+    "alternatives": [
+      {
+        "file": "maliqi.jpg",
+        "commons": "maliqi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mamurras",
+    "region": "Albania",
+    "lat": 41.5775,
+    "lon": 19.69222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/mamurras.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x399:2460f2eabf98ac98",
+    "alternatives": [
+      {
+        "file": "mamurras.alt1.jpg",
+        "commons": "mamurras.alt1.jpg"
+      },
+      {
+        "file": "mamurras.jpg",
+        "commons": "mamurras.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Milot",
+    "region": "Albania",
+    "lat": 41.6838889,
+    "lon": 19.7155556,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/milot.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:478x600:ee320e9dca948f8e",
+    "alternatives": [
+      {
+        "file": "milot.jpg",
+        "commons": "milot.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Orikumi",
+    "region": "Albania",
+    "lat": 40.32528,
+    "lon": 19.47139,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/al/media/coats/orikumi.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:478x600:ee320e9dca948f8e",
+    "alternatives": [
+      {
+        "file": "orikumi.jpg",
+        "commons": "orikumi.jpg"
+      }
+    ]
+  },
+  {
     "name": "Peshkopia",
     "region": "Albania",
     "lat": 41.683055555,
@@ -1090,12 +1843,20 @@
     "flagFile": "Flag of Dibër.gif",
     "tier": "town",
     "localPath": "data/al/media/coats/peshkopia.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:333x500:f41daed807971344",
+    "contentHash": "jpg:399x600:300ab24458bd98a3",
     "alternatives": [
+      {
+        "file": "peshkopia.alt2.svg",
+        "commons": "peshkopia.alt2.svg"
+      },
+      {
+        "file": "peshkopia.alt1.jpg",
+        "commons": "peshkopia.alt1.jpg"
+      },
       {
         "file": "peshkopia.jpg",
         "commons": "peshkopia.jpg"
@@ -1103,23 +1864,198 @@
     ]
   },
   {
-    "name": "Saranda",
+    "name": "Prrenjasi",
     "region": "Albania",
-    "lat": 39.875,
-    "lon": 20.01,
-    "file": "Stema e Bashkisë Sarandë.svg",
-    "flagFile": "",
+    "lat": 41.066666666,
+    "lon": 20.55,
+    "file": "Stema e Bashkisë Prrenjas.svg",
+    "flagFile": "Flag of Prrenjas.gif",
     "tier": "town",
-    "localPath": "data/al/media/coats/saranda.jpg",
+    "localPath": "data/al/media/coats/prrenjasi.jpg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:640x480:cd2417aac8e4b5ee",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:478x600:ee320e9dca948f8e",
     "alternatives": [
       {
-        "file": "saranda.jpg",
-        "commons": "saranda.jpg"
+        "file": "prrenjasi.jpg",
+        "commons": "prrenjasi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Abat",
+    "region": "Albania",
+    "lat": 42.31,
+    "lon": 19.809055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/abat.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:481x600:af46124d1c70eeba",
+    "alternatives": [
+      {
+        "file": "abat.jpg",
+        "commons": "abat.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ashta",
+    "region": "Albania",
+    "lat": 42.01083333,
+    "lon": 19.53555556,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/ashta.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:438x600:7aa9989549edc058",
+    "alternatives": [
+      {
+        "file": "ashta.alt2.svg",
+        "commons": "ashta.alt2.svg"
+      },
+      {
+        "file": "ashta.jpg",
+        "commons": "ashta.jpg"
+      },
+      {
+        "file": "ashta.alt1.jpg",
+        "commons": "ashta.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bezhan",
+    "region": "Albania",
+    "lat": 40.42083333,
+    "lon": 20.73416667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/bezhan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:480x600:9118451da7fd8153",
+    "alternatives": [
+      {
+        "file": "bezhan.jpg",
+        "commons": "bezhan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Fikas",
+    "region": "Albania",
+    "lat": 41.2667,
+    "lon": 19.8833,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/fikas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x588:137e61fbaabc62d1",
+    "alternatives": [
+      {
+        "file": "fikas.jpg",
+        "commons": "fikas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Korite",
+    "region": "Albania",
+    "lat": 40.5484,
+    "lon": 20.2652,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/korite.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x522:5db6e27ea2277dc1",
+    "alternatives": [
+      {
+        "file": "korite.jpg",
+        "commons": "korite.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kus",
+    "region": "Albania",
+    "lat": 41.3333,
+    "lon": 19.7,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/kus.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:481x600:081872405bdf7f91",
+    "alternatives": [
+      {
+        "file": "kus.alt7.svg",
+        "commons": "kus.alt7.svg"
+      },
+      {
+        "file": "kus.alt8.svg",
+        "commons": "kus.alt8.svg"
+      },
+      {
+        "file": "kus.alt3.jpg",
+        "commons": "kus.alt3.jpg"
+      },
+      {
+        "file": "kus.jpg",
+        "commons": "kus.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ure",
+    "region": "Albania",
+    "lat": 41.3167,
+    "lon": 20.1,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/al/media/coats/ure.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:362x600:48b05229fc2e17f3",
+    "alternatives": [
+      {
+        "file": "ure.alt1.svg",
+        "commons": "ure.alt1.svg"
+      },
+      {
+        "file": "ure.alt2.svg",
+        "commons": "ure.alt2.svg"
+      },
+      {
+        "file": "ure.jpg",
+        "commons": "ure.jpg"
       }
     ]
   },
@@ -1140,10 +2076,31 @@
     "alternatives": []
   },
   {
-    "name": "Bajram Curri",
+    "name": "Amantia",
     "region": "Albania",
-    "lat": 42.358216666,
-    "lon": 20.076011111,
+    "lat": 40.3769,
+    "lon": 19.6997,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "amantia.alt1.svg",
+        "commons": "amantia.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bajza",
+    "region": "Albania",
+    "lat": 42.276388888,
+    "lon": 19.432222222,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1156,10 +2113,10 @@
     "alternatives": []
   },
   {
-    "name": "Bajza",
+    "name": "Burreli",
     "region": "Albania",
-    "lat": 42.276388888,
-    "lon": 19.432222222,
+    "lat": 41.6,
+    "lon": 20,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1188,70 +2145,6 @@
     "alternatives": []
   },
   {
-    "name": "Cërrik",
-    "region": "Albania",
-    "lat": 41.033333333,
-    "lon": 19.983333333,
-    "file": "Stema e Bashkisë Cërrik.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Delvinë",
-    "region": "Albania",
-    "lat": 39.949444444,
-    "lon": 20.095833333,
-    "file": "Stema e Bashkisë Delvinë.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Divjakë",
-    "region": "Albania",
-    "lat": 40.9964,
-    "lon": 19.5327,
-    "file": "Stema e Bashkisë Divjakë.svg",
-    "flagFile": "Flag of Divjakë.gif",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Durrësi",
-    "region": "Albania",
-    "lat": 41.313333333,
-    "lon": 19.445833333,
-    "file": "Stema e Bashkisë Durrës.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Fierzë",
     "region": "Albania",
     "lat": 42.265,
@@ -1268,22 +2161,6 @@
     "alternatives": []
   },
   {
-    "name": "Fushë-Arrëz",
-    "region": "Albania",
-    "lat": 42.06222,
-    "lon": 20.01667,
-    "file": "Stema e Bashkisë Fushë-Arrëz.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Fushë-Kruja",
     "region": "Albania",
     "lat": 41.483333333,
@@ -1296,22 +2173,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Gjirokastra",
-    "region": "Albania",
-    "lat": 40.07583,
-    "lon": 20.13889,
-    "file": "Stema e Bashkisë Gjirokastër.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -1364,18 +2225,18 @@
     "alternatives": []
   },
   {
-    "name": "Korçë",
+    "name": "Krasta",
     "region": "Albania",
-    "lat": 40.616666666,
-    "lon": 20.766666666,
-    "file": "Stema e Bashkisë Korçë.svg",
-    "flagFile": "Flag of Korçë.gif",
+    "lat": 41.42333333,
+    "lon": 20.20361111,
+    "file": "",
+    "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -1396,58 +2257,10 @@
     "alternatives": []
   },
   {
-    "name": "Krujë",
-    "region": "Albania",
-    "lat": 41.510833333,
-    "lon": 19.7925,
-    "file": "Stema e Bashkisë Krujë.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Krumë",
     "region": "Albania",
     "lat": 42.1961,
     "lon": 20.4146,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kukës",
-    "region": "Albania",
-    "lat": 42.0758,
-    "lon": 20.4231,
-    "file": "Stema e Bashkisë Kukës.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kukësi",
-    "region": "Albania",
-    "lat": 42.0802058,
-    "lon": 20.3958262,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1476,38 +2289,6 @@
     "alternatives": []
   },
   {
-    "name": "Kuçova",
-    "region": "Albania",
-    "lat": 40.803888888,
-    "lon": 19.914444444,
-    "file": "Stema e Bashkisë Kuçovë.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Këlcyra",
-    "region": "Albania",
-    "lat": 40.313,
-    "lon": 20.192,
-    "file": "Stema e Bashkisë Këlcyrë.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Laç",
     "region": "Albania",
     "lat": 41.635277777,
@@ -1520,38 +2301,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Lezhë",
-    "region": "Albania",
-    "lat": 41.7805,
-    "lon": 19.6434,
-    "file": "Stema e Bashkisë Lezhë.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Lushnjë",
-    "region": "Albania",
-    "lat": 40.933333333,
-    "lon": 19.7,
-    "file": "Stema e Bashkisë Lushnje.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -1588,38 +2337,6 @@
     "alternatives": []
   },
   {
-    "name": "Poliçan",
-    "region": "Albania",
-    "lat": 40.612222222,
-    "lon": 20.098055555,
-    "file": "Stema e Bashkisë Poliçan.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Përmeti",
-    "region": "Albania",
-    "lat": 40.233333333,
-    "lon": 20.35,
-    "file": "Stema e Bashkisë Përmet.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Q122439773",
     "region": "Albania",
     "lat": 40.633333333,
@@ -1640,6 +2357,22 @@
     "region": "Albania",
     "lat": 41.78257,
     "lon": 19.636923,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Reps",
+    "region": "Albania",
+    "lat": 41.866111111,
+    "lon": 20.025833333,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1684,20 +2417,37 @@
     "alternatives": []
   },
   {
-    "name": "Scampa",
+    "name": "Saranda",
     "region": "Albania",
-    "lat": 41.114616666,
-    "lon": 20.080566666,
-    "file": "",
+    "lat": 39.875,
+    "lon": 20.01,
+    "file": "Stema e Bashkisë Sarandë.svg",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
-    "alternatives": []
+    "alternatives": [
+      {
+        "file": "saranda.alt6.svg",
+        "commons": "saranda.alt6.svg"
+      },
+      {
+        "file": "saranda.alt4.svg",
+        "commons": "saranda.alt4.svg"
+      },
+      {
+        "file": "saranda.alt3.svg",
+        "commons": "saranda.alt3.svg"
+      },
+      {
+        "file": "saranda.alt1.svg",
+        "commons": "saranda.alt1.svg"
+      }
+    ]
   },
   {
     "name": "Shëngjin",
@@ -1732,27 +2482,27 @@
     "alternatives": []
   },
   {
-    "name": "Tepelenë",
+    "name": "Ulza",
     "region": "Albania",
-    "lat": 40.2965,
-    "lon": 20.0186,
-    "file": "Stema e Bashkisë Tepelenë.svg",
+    "lat": 41.6807809,
+    "lon": 19.8926889,
+    "file": "",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
   {
-    "name": "Vau i Dejës",
+    "name": "Ura Vajgurore",
     "region": "Albania",
-    "lat": 42,
-    "lon": 19.633333333,
-    "file": "Stema e Bashkisë Vau i Dejës.svg",
+    "lat": 40.766666666,
+    "lon": 19.883333333,
+    "file": "Stema e Bashkisë Ura Vajgurore.svg",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
@@ -1771,22 +2521,6 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Abat",
-    "region": "Albania",
-    "lat": 42.31,
-    "lon": 19.809055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
     "rule": "src:none|pref:none|ext:none",
@@ -1844,38 +2578,6 @@
     "alternatives": []
   },
   {
-    "name": "Allias",
-    "region": "Albania",
-    "lat": 41.34694444,
-    "lon": 19.83638889,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ana Malit",
-    "region": "Albania",
-    "lat": 42.032525,
-    "lon": 19.41401389,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Ansambli i Rrugës \\\"Justin Godar\\\"",
     "region": "Albania",
     "lat": 40.471944444,
@@ -1912,54 +2614,6 @@
     "region": "Albania",
     "lat": 41.26666667,
     "lon": 19.8,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Arrëza",
-    "region": "Albania",
-    "lat": 40.50111111,
-    "lon": 20.83972222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ashraf-3",
-    "region": "Albania",
-    "lat": 41.426667,
-    "lon": 19.573889,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ashta",
-    "region": "Albania",
-    "lat": 42.01083333,
-    "lon": 19.53555556,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2040,22 +2694,6 @@
     "region": "Albania",
     "lat": 41.22355,
     "lon": 19.79935,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Barbas",
-    "region": "Albania",
-    "lat": 41.2775,
-    "lon": 19.91027778,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2196,22 +2834,6 @@
     "alternatives": []
   },
   {
-    "name": "Bezhan",
-    "region": "Albania",
-    "lat": 40.42083333,
-    "lon": 20.73416667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Bickë",
     "region": "Albania",
     "lat": 40.69305556,
@@ -2312,22 +2934,6 @@
     "region": "Albania",
     "lat": 42.13111111,
     "lon": 19.5,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Borshi",
-    "region": "Albania",
-    "lat": 40.0625,
-    "lon": 19.856666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2552,22 +3158,6 @@
     "region": "Albania",
     "lat": 40.43194444,
     "lon": 20.72361111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Butrint",
-    "region": "Albania",
-    "lat": 39.74613,
-    "lon": 20.02121,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3092,22 +3682,6 @@
     "alternatives": []
   },
   {
-    "name": "Drishti",
-    "region": "Albania",
-    "lat": 42.123055555,
-    "lon": 19.591388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Dritas",
     "region": "Albania",
     "lat": 41.4153,
@@ -3272,22 +3846,6 @@
     "region": "Albania",
     "lat": 40.71667,
     "lon": 19.56667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Fikas",
-    "region": "Albania",
-    "lat": 41.2667,
-    "lon": 19.8833,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3828,22 +4386,6 @@
     "alternatives": []
   },
   {
-    "name": "Greve",
-    "region": "Albania",
-    "lat": 40.6583,
-    "lon": 20.3,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Gropaj",
     "region": "Albania",
     "lat": 41.33333333,
@@ -4084,22 +4626,6 @@
     "alternatives": []
   },
   {
-    "name": "Hasan",
-    "region": "Albania",
-    "lat": 41.48277778,
-    "lon": 19.69972222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Hasdushk",
     "region": "Albania",
     "lat": 41.09777778,
@@ -4216,38 +4742,6 @@
     "region": "Albania",
     "lat": 42.28527778,
     "lon": 19.43777778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Javor",
-    "region": "Albania",
-    "lat": 42.53333333,
-    "lon": 19.63833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Jube",
-    "region": "Albania",
-    "lat": 41.423055555,
-    "lon": 19.513888888,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -4424,22 +4918,6 @@
     "region": "Albania",
     "lat": 41.4167,
     "lon": 19.8167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kalush",
-    "region": "Albania",
-    "lat": 41.0717,
-    "lon": 19.5989,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -4676,22 +5154,6 @@
     "alternatives": []
   },
   {
-    "name": "Kombinati",
-    "region": "Albania",
-    "lat": 41.31416667,
-    "lon": 19.76694444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Komuna Buz",
     "region": "Albania",
     "lat": 40.45,
@@ -4728,22 +5190,6 @@
     "region": "Albania",
     "lat": 42.22833333,
     "lon": 19.46666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Korite",
-    "region": "Albania",
-    "lat": 40.5484,
-    "lon": 20.2652,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -4980,22 +5426,6 @@
     "alternatives": []
   },
   {
-    "name": "Kudhës",
-    "region": "Albania",
-    "lat": 40.09972222,
-    "lon": 19.81722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Kurte",
     "region": "Albania",
     "lat": 42.205,
@@ -5012,42 +5442,10 @@
     "alternatives": []
   },
   {
-    "name": "Kus",
-    "region": "Albania",
-    "lat": 41.3333,
-    "lon": 19.7,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Kus, Bërzhitë",
     "region": "Albania",
     "lat": 41.1833,
     "lon": 19.9333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kuç",
-    "region": "Albania",
-    "lat": 42.03972222,
-    "lon": 19.52527778,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -5188,22 +5586,6 @@
     "alternatives": []
   },
   {
-    "name": "Lapraka",
-    "region": "Albania",
-    "lat": 41.33944444,
-    "lon": 19.79444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Lavdar",
     "region": "Albania",
     "lat": 40.5,
@@ -5281,7 +5663,24 @@
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
-    "alternatives": []
+    "alternatives": [
+      {
+        "file": "lin.alt6.svg",
+        "commons": "lin.alt6.svg"
+      },
+      {
+        "file": "lin.alt3.svg",
+        "commons": "lin.alt3.svg"
+      },
+      {
+        "file": "lin.alt4.svg",
+        "commons": "lin.alt4.svg"
+      },
+      {
+        "file": "lin.alt5.svg",
+        "commons": "lin.alt5.svg"
+      }
+    ]
   },
   {
     "name": "Linaj",
@@ -5832,22 +6231,6 @@
     "region": "Albania",
     "lat": 41.4,
     "lon": 19.6833,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mullet",
-    "region": "Albania",
-    "lat": 41.267222222,
-    "lon": 19.871666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -6500,22 +6883,6 @@
     "alternatives": []
   },
   {
-    "name": "Pinar",
-    "region": "Albania",
-    "lat": 41.4,
-    "lon": 19.81666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Pinet",
     "region": "Albania",
     "lat": 41.28333333,
@@ -6884,22 +7251,6 @@
     "alternatives": []
   },
   {
-    "name": "Qeparo",
-    "region": "Albania",
-    "lat": 40.05305556,
-    "lon": 19.82972222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Qerret, Kavajë",
     "region": "Albania",
     "lat": 41.2125,
@@ -6968,22 +7319,6 @@
     "region": "Albania",
     "lat": 41.4333,
     "lon": 19.8167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Qyteza",
-    "region": "Albania",
-    "lat": 40.4975,
-    "lon": 20.89472222,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -8148,22 +8483,6 @@
     "alternatives": []
   },
   {
-    "name": "Tirana e Re",
-    "region": "Albania",
-    "lat": 41.318866944,
-    "lon": 19.814533711,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Tragjasi",
     "region": "Albania",
     "lat": 40.3167,
@@ -8244,22 +8563,6 @@
     "alternatives": []
   },
   {
-    "name": "Ure",
-    "region": "Albania",
-    "lat": 41.3167,
-    "lon": 20.1,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Urë e Shtrenjtë",
     "region": "Albania",
     "lat": 42.145,
@@ -8296,22 +8599,6 @@
     "region": "Albania",
     "lat": 42.4533,
     "lon": 19.8878,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vale",
-    "region": "Albania",
-    "lat": 40.5667,
-    "lon": 20.1,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -9080,22 +9367,6 @@
     "region": "Albania",
     "lat": 40.5575,
     "lon": 20.924166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Zogaj",
-    "region": "Albania",
-    "lat": 42.0708,
-    "lon": 19.3992,
     "file": "",
     "flagFile": "",
     "tier": "village",

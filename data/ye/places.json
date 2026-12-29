@@ -7,53 +7,24 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ye/media/coats/venus.alt1.svg",
+    "localPath": "data/ye/media/coats/venus.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dfea7f1400001eab",
+    "contentHash": "svg:SVG:4e924f25c6b16f1d",
     "alternatives": [
       {
         "file": "venus.alt2.svg",
-        "commons": "Wikispecies-logo.svg"
-      },
-      {
-        "file": "venus.alt1.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "venus.alt2.svg"
       },
       {
         "file": "venus.svg",
-        "commons": "Collaboration_logo_infobox.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kawkab",
-    "region": "مديرية مودية",
-    "lat": 13.91666667,
-    "lon": 46.18333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ye/media/coats/kawkab.alt2.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "kawkab.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "venus.svg"
       },
       {
-        "file": "kawkab.jpg",
-        "commons": "Kawkab_Marrakech_(_KACM_)_Logo_png.png"
-      },
-      {
-        "file": "kawkab.alt1.jpg",
-        "commons": "Kawkab_Marrakech_logo.png"
+        "file": "venus.alt1.svg",
+        "commons": "venus.alt1.svg"
       }
     ]
   },
@@ -74,7 +45,7 @@
     "alternatives": [
       {
         "file": "malikah.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "malikah.svg"
       }
     ]
   },
@@ -91,19 +62,19 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2abaa31b2208ec1d",
+    "contentHash": "svg:SVG:62cb3baab5ac3d31",
     "alternatives": [
       {
         "file": "sah.svg",
-        "commons": "Coat_of_Arms_of_Sahil,_Somaliland.svg"
-      },
-      {
-        "file": "sah.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "sah.svg"
       },
       {
         "file": "sah.alt1.svg",
-        "commons": "Coat_of_Arms_of_Sahagún_(Spain).svg"
+        "commons": "sah.alt1.svg"
+      },
+      {
+        "file": "sah.alt2.svg",
+        "commons": "sah.alt2.svg"
       }
     ]
   },
@@ -120,11 +91,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
     "alternatives": [
       {
         "file": "subaybah.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "subaybah.svg"
       }
     ]
   },
@@ -141,43 +112,52 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6fb29b6538c2f476",
+    "contentHash": "svg:SVG:090f47d1595ccb69",
     "alternatives": [
       {
-        "file": "sudan.alt3.svg",
-        "commons": "Emblem_of_Sudan_(gold).svg"
+        "file": "sudan.svg",
+        "commons": "sudan.svg"
       },
       {
         "file": "sudan.alt5.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "sudan.svg",
-        "commons": "Emblem_of_Sudan.svg"
+        "commons": "sudan.alt5.svg"
       },
       {
         "file": "sudan.alt2.svg",
-        "commons": "Emblem_of_Sudan_(1970–1985).svg"
+        "commons": "sudan.alt2.svg"
       },
       {
-        "file": "sudan.alt1.svg",
-        "commons": "Emblem_of_Sudan_(1956–1970).svg"
+        "file": "sudan.alt3.svg",
+        "commons": "sudan.alt3.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kawkab",
+    "region": "مديرية مودية",
+    "lat": 13.91666667,
+    "lon": 46.18333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ye/media/coats/kawkab.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:f7f1878d21d0c824",
+    "alternatives": [
+      {
+        "file": "kawkab.alt2.svg",
+        "commons": "kawkab.alt2.svg"
       },
       {
-        "file": "sudan.alt4.svg",
-        "commons": "Symbol_star_gold.svg"
+        "file": "kawkab.jpg",
+        "commons": "kawkab.jpg"
       },
       {
-        "file": "sudan.alt7.svg",
-        "commons": "Foodlogo2.svg"
-      },
-      {
-        "file": "sudan.alt8.svg",
-        "commons": "Wikinews-logo.svg"
-      },
-      {
-        "file": "sudan.alt6.svg",
-        "commons": "Collaboration_logo_infobox.svg"
+        "file": "kawkab.alt1.jpg",
+        "commons": "kawkab.alt1.jpg"
       }
     ]
   },
@@ -194,11 +174,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:796x800:918fdda25a7936b3",
+    "contentHash": "jpg:597x600:f26be85a295661bf",
     "alternatives": [
       {
         "file": "hammar.jpg",
-        "commons": "Hammar_Axis-Ouroboros_Symbol_2010.jpg"
+        "commons": "hammar.jpg"
       }
     ]
   },

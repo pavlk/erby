@@ -1,47 +1,5 @@
 [
   {
-    "name": "Adelaide",
-    "region": "Australia",
-    "lat": -34.9275,
-    "lon": 138.6,
-    "file": "COA Adelaide.svg",
-    "flagFile": "Flag of Adelaide.svg",
-    "tier": "town",
-    "localPath": "data/au/media/coats/adelaide.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c0c5108440eebae9",
-    "alternatives": [
-      {
-        "file": "adelaide.svg",
-        "commons": "adelaide.svg"
-      }
-    ]
-  },
-  {
-    "name": "Armidale",
-    "region": "Australia",
-    "lat": -30.5,
-    "lon": 151.666666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/armidale.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4cee09ce084f4be3",
-    "alternatives": [
-      {
-        "file": "armidale.svg",
-        "commons": "armidale.svg"
-      }
-    ]
-  },
-  {
     "name": "Bundaberg",
     "region": "Australia",
     "lat": -24.85,
@@ -50,11 +8,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/au/media/coats/bundaberg.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3782d7e1bdeaef48",
+    "contentHash": "svg:SVG:12326069a78ac8f5",
     "alternatives": [
       {
         "file": "bundaberg.svg",
@@ -63,44 +21,23 @@
     ]
   },
   {
-    "name": "Busselton",
+    "name": "Coffs Harbour",
     "region": "Australia",
-    "lat": -33.647777777,
-    "lon": 115.345833333,
+    "lat": -30.30228,
+    "lon": 153.118896,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/au/media/coats/busselton.svg",
+    "localPath": "data/au/media/coats/coffs-harbour.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:26fce1a113af87aa",
+    "contentHash": "svg:SVG:1b639fd565ca325d",
     "alternatives": [
       {
-        "file": "busselton.svg",
-        "commons": "busselton.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cairns",
-    "region": "Australia",
-    "lat": -16.925555555,
-    "lon": 145.775277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/cairns.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:82692afe621c374f",
-    "alternatives": [
-      {
-        "file": "cairns.svg",
-        "commons": "cairns.svg"
+        "file": "coffs-harbour.svg",
+        "commons": "coffs-harbour.svg"
       }
     ]
   },
@@ -126,44 +63,98 @@
     ]
   },
   {
-    "name": "Dubbo",
+    "name": "Gladstone",
     "region": "Australia",
-    "lat": -32.248333333,
-    "lon": 148.6011111,
+    "lat": -23.843611111,
+    "lon": 151.251944444,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/au/media/coats/dubbo.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aa08d44c9d2553da",
-    "alternatives": [
-      {
-        "file": "dubbo.svg",
-        "commons": "dubbo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Geraldton",
-    "region": "Australia",
-    "lat": -28.779166666,
-    "lon": 114.614444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/geraldton.svg",
+    "localPath": "data/au/media/coats/gladstone.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:26fce1a113af87aa",
+    "contentHash": "svg:SVG:c1a4b2147cdffd78",
     "alternatives": [
       {
-        "file": "geraldton.svg",
-        "commons": "geraldton.svg"
+        "file": "gladstone.alt1.svg",
+        "commons": "gladstone.alt1.svg"
+      },
+      {
+        "file": "gladstone.alt2.svg",
+        "commons": "gladstone.alt2.svg"
+      },
+      {
+        "file": "gladstone.alt3.svg",
+        "commons": "gladstone.alt3.svg"
+      },
+      {
+        "file": "gladstone.svg",
+        "commons": "gladstone.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gold Coast",
+    "region": "Australia",
+    "lat": -28.016666666,
+    "lon": 153.4,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/au/media/coats/gold-coast.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "gold-coast.svg",
+        "commons": "gold-coast.svg"
+      }
+    ]
+  },
+  {
+    "name": "Griffith",
+    "region": "Australia",
+    "lat": -34.281666666,
+    "lon": 146.0344444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/au/media/coats/griffith.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "griffith.svg",
+        "commons": "griffith.svg"
+      }
+    ]
+  },
+  {
+    "name": "Hamilton",
+    "region": "Australia",
+    "lat": -37.7333,
+    "lon": 142.017,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/au/media/coats/hamilton.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "hamilton.svg",
+        "commons": "hamilton.svg"
       }
     ]
   },
@@ -180,7 +171,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ebe3a58436138f1f",
+    "contentHash": "svg:SVG:ab0365fcd7d5ca49",
     "alternatives": [
       {
         "file": "hervey-bay.svg",
@@ -201,11 +192,32 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9a112098cd66f149",
+    "contentHash": "svg:SVG:20b20dc7cfea2c23",
     "alternatives": [
       {
         "file": "ipswich.svg",
         "commons": "ipswich.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kingston",
+    "region": "Australia",
+    "lat": -29.05,
+    "lon": 167.966666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/au/media/coats/kingston.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "kingston.svg",
+        "commons": "kingston.svg"
       }
     ]
   },
@@ -231,128 +243,48 @@
     ]
   },
   {
-    "name": "Mildura",
+    "name": "Portland",
     "region": "Australia",
-    "lat": -34.2111,
-    "lon": 142.1337636,
+    "lat": -38.3462,
+    "lon": 141.60257,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/au/media/coats/mildura.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9f31f687bfacda80",
-    "alternatives": [
-      {
-        "file": "mildura.svg",
-        "commons": "mildura.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mount Isa",
-    "region": "Australia",
-    "lat": -20.725277777,
-    "lon": 139.495,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/mount-isa.svg",
+    "localPath": "data/au/media/coats/portland.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3782d7e1bdeaef48",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "mount-isa.svg",
-        "commons": "mount-isa.svg"
+        "file": "portland.svg",
+        "commons": "portland.svg"
       }
     ]
   },
   {
-    "name": "Port Augusta",
+    "name": "Sale",
     "region": "Australia",
-    "lat": -32.4925,
-    "lon": 137.765833,
+    "lat": -38.1,
+    "lon": 147.067,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/au/media/coats/port-augusta.svg",
+    "localPath": "data/au/media/coats/sale.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5e07b6f80f007ff6",
+    "contentHash": "svg:SVG:cd28663455a65f20",
     "alternatives": [
       {
-        "file": "port-augusta.svg",
-        "commons": "port-augusta.svg"
-      }
-    ]
-  },
-  {
-    "name": "Port Macquarie",
-    "region": "Australia",
-    "lat": -31.431666666,
-    "lon": 152.9177778,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/port-macquarie.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aa08d44c9d2553da",
-    "alternatives": [
+        "file": "sale.alt1.svg",
+        "commons": "sale.alt1.svg"
+      },
       {
-        "file": "port-macquarie.svg",
-        "commons": "port-macquarie.svg"
-      }
-    ]
-  },
-  {
-    "name": "Rockhampton",
-    "region": "Australia",
-    "lat": -23.378972222,
-    "lon": 150.510894444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/rockhampton.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3782d7e1bdeaef48",
-    "alternatives": [
-      {
-        "file": "rockhampton.svg",
-        "commons": "rockhampton.svg"
-      }
-    ]
-  },
-  {
-    "name": "Shepparton",
-    "region": "Australia",
-    "lat": -36.383333333,
-    "lon": 145.4,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/shepparton.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9f31f687bfacda80",
-    "alternatives": [
-      {
-        "file": "shepparton.svg",
-        "commons": "shepparton.svg"
+        "file": "sale.svg",
+        "commons": "sale.svg"
       }
     ]
   },
@@ -399,65 +331,546 @@
     ]
   },
   {
-    "name": "Whyalla",
+    "name": "Tamworth",
     "region": "Australia",
-    "lat": -33.033333333,
-    "lon": 137.066666666,
+    "lat": -31.090555555,
+    "lon": 150.9316667,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/au/media/coats/whyalla.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5e07b6f80f007ff6",
-    "alternatives": [
-      {
-        "file": "whyalla.svg",
-        "commons": "whyalla.svg"
-      }
-    ]
-  },
-  {
-    "name": "Wodonga",
-    "region": "Australia",
-    "lat": -36.121388888,
-    "lon": 146.888055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/wodonga.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:fe53553b1249f8db",
-    "alternatives": [
-      {
-        "file": "wodonga.svg",
-        "commons": "wodonga.svg"
-      }
-    ]
-  },
-  {
-    "name": "Wollongong",
-    "region": "Australia",
-    "lat": -34.433055555,
-    "lon": 150.883055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/wollongong.svg",
+    "localPath": "data/au/media/coats/tamworth.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aa08d44c9d2553da",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "wollongong.svg",
-        "commons": "wollongong.svg"
+        "file": "tamworth.svg",
+        "commons": "tamworth.svg"
+      }
+    ]
+  },
+  {
+    "name": "Alexandria",
+    "region": "Australia",
+    "lat": -33.848333333,
+    "lon": 151.2844444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/alexandria.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:654aa1655d96f7f5",
+    "alternatives": [
+      {
+        "file": "alexandria.alt4.svg",
+        "commons": "alexandria.alt4.svg"
+      },
+      {
+        "file": "alexandria.svg",
+        "commons": "alexandria.svg"
+      },
+      {
+        "file": "alexandria.alt2.svg",
+        "commons": "alexandria.alt2.svg"
+      },
+      {
+        "file": "alexandria.alt1.svg",
+        "commons": "alexandria.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Auburn",
+    "region": "Australia",
+    "lat": -41.9867,
+    "lon": 147.292,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/auburn.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "auburn.svg",
+        "commons": "auburn.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bronte Beach",
+    "region": "Australia",
+    "lat": -33.9036,
+    "lon": 151.268,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/bronte-beach.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "bronte-beach.svg",
+        "commons": "bronte-beach.svg"
+      }
+    ]
+  },
+  {
+    "name": "Campion",
+    "region": "Australia",
+    "lat": -31.027,
+    "lon": 118.501,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/campion.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "campion.svg",
+        "commons": "campion.svg"
+      }
+    ]
+  },
+  {
+    "name": "Cape Roberts Project",
+    "region": "Australia",
+    "lat": -77,
+    "lon": 163.71666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/cape-roberts-project.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:247c603c5c3c66ec",
+    "alternatives": [
+      {
+        "file": "cape-roberts-project.svg",
+        "commons": "cape-roberts-project.svg"
+      },
+      {
+        "file": "cape-roberts-project.alt1.svg",
+        "commons": "cape-roberts-project.alt1.svg"
+      },
+      {
+        "file": "cape-roberts-project.alt2.jpg",
+        "commons": "cape-roberts-project.alt2.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Christmas Creek",
+    "region": "Australia",
+    "lat": -28.1792,
+    "lon": 152.99,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/christmas-creek.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "christmas-creek.svg",
+        "commons": "christmas-creek.svg"
+      }
+    ]
+  },
+  {
+    "name": "Coniston",
+    "region": "Australia",
+    "lat": -22.043,
+    "lon": 132.491,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/coniston.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "coniston.svg",
+        "commons": "coniston.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gainsborough",
+    "region": "Australia",
+    "lat": -34.6333,
+    "lon": 150.85,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/gainsborough.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "gainsborough.svg",
+        "commons": "gainsborough.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gordon",
+    "region": "Australia",
+    "lat": -29.3,
+    "lon": 152.716666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/gordon.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "gordon.svg",
+        "commons": "gordon.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gretna",
+    "region": "Australia",
+    "lat": -42.680833333,
+    "lon": 146.936388888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/gretna.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "gretna.svg",
+        "commons": "gretna.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gular",
+    "region": "Australia",
+    "lat": -31.327222222,
+    "lon": 148.438333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/gular.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "gular.svg",
+        "commons": "gular.svg"
+      }
+    ]
+  },
+  {
+    "name": "Hythe",
+    "region": "Australia",
+    "lat": -43.4167,
+    "lon": 146.983,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/hythe.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "hythe.svg",
+        "commons": "hythe.svg"
+      }
+    ]
+  },
+  {
+    "name": "Lincoln",
+    "region": "Australia",
+    "lat": -32.45,
+    "lon": 149.033,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/lincoln.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:39014838f5b586d4",
+    "alternatives": [
+      {
+        "file": "lincoln.svg",
+        "commons": "lincoln.svg"
+      },
+      {
+        "file": "lincoln.alt1.svg",
+        "commons": "lincoln.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "List of settlements on Christmas Island",
+    "region": "Australia",
+    "lat": -10.428552171,
+    "lon": 105.675941762,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/list-of-settlements-on-christmas-island.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "list-of-settlements-on-christmas-island.svg",
+        "commons": "list-of-settlements-on-christmas-island.svg"
+      }
+    ]
+  },
+  {
+    "name": "Lyra",
+    "region": "Australia",
+    "lat": -28.8317,
+    "lon": 151.865,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/lyra.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "lyra.svg",
+        "commons": "lyra.svg"
+      }
+    ]
+  },
+  {
+    "name": "Magic Point",
+    "region": "Australia",
+    "lat": -33.9667,
+    "lon": 151.267,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/magic-point.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "magic-point.svg",
+        "commons": "magic-point.svg"
+      }
+    ]
+  },
+  {
+    "name": "Maitland",
+    "region": "Australia",
+    "lat": -41.89179513,
+    "lon": 147.253180806,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/maitland.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "maitland.svg",
+        "commons": "maitland.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mallow",
+    "region": "Australia",
+    "lat": -28.63333,
+    "lon": 151.78333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/mallow.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "mallow.svg",
+        "commons": "mallow.svg"
+      }
+    ]
+  },
+  {
+    "name": "Meadow",
+    "region": "Australia",
+    "lat": -26.81632279,
+    "lon": 114.614347134,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/meadow.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "meadow.alt1.svg",
+        "commons": "meadow.alt1.svg"
+      },
+      {
+        "file": "meadow.svg",
+        "commons": "meadow.svg"
+      }
+    ]
+  },
+  {
+    "name": "Memory Cove",
+    "region": "Australia",
+    "lat": -34.9589,
+    "lon": 135.992,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/memory-cove.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "memory-cove.svg",
+        "commons": "memory-cove.svg"
+      }
+    ]
+  },
+  {
+    "name": "Moore",
+    "region": "Australia",
+    "lat": -26.9,
+    "lon": 152.3,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/moore.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "moore.svg",
+        "commons": "moore.svg"
+      }
+    ]
+  },
+  {
+    "name": "Nathan",
+    "region": "Australia",
+    "lat": -27.55,
+    "lon": 153.05,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/nathan.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:98e060c684ddab29",
+    "alternatives": [
+      {
+        "file": "nathan.alt1.svg",
+        "commons": "nathan.alt1.svg"
+      },
+      {
+        "file": "nathan.svg",
+        "commons": "nathan.svg"
+      },
+      {
+        "file": "nathan.alt3.svg",
+        "commons": "nathan.alt3.svg"
+      },
+      {
+        "file": "nathan.alt2.svg",
+        "commons": "nathan.alt2.svg"
+      }
+    ]
+  },
+  {
+    "name": "North Cronulla Beach",
+    "region": "Australia",
+    "lat": -34.051,
+    "lon": 151.156,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/north-cronulla-beach.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "north-cronulla-beach.svg",
+        "commons": "north-cronulla-beach.svg"
       }
     ]
   },
@@ -483,6 +896,336 @@
     ]
   },
   {
+    "name": "Pimlico",
+    "region": "Australia",
+    "lat": -19.2833,
+    "lon": 146.783,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/pimlico.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:223d532156cb263e",
+    "alternatives": [
+      {
+        "file": "pimlico.svg",
+        "commons": "pimlico.svg"
+      },
+      {
+        "file": "pimlico.alt1.svg",
+        "commons": "pimlico.alt1.svg"
+      },
+      {
+        "file": "pimlico.alt2.svg",
+        "commons": "pimlico.alt2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Regents Park",
+    "region": "Australia",
+    "lat": -27.6761,
+    "lon": 153.042,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/regents-park.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "alternatives": [
+      {
+        "file": "regents-park.svg",
+        "commons": "regents-park.svg"
+      }
+    ]
+  },
+  {
+    "name": "Richmond",
+    "region": "Australia",
+    "lat": -37.823824716,
+    "lon": 144.997622279,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/richmond.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "richmond.svg",
+        "commons": "richmond.svg"
+      }
+    ]
+  },
+  {
+    "name": "Silver City",
+    "region": "Australia",
+    "lat": -10.433513888,
+    "lon": 105.683275,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/silver-city.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "silver-city.svg",
+        "commons": "silver-city.svg"
+      }
+    ]
+  },
+  {
+    "name": "Stanmore",
+    "region": "Australia",
+    "lat": -27.75,
+    "lon": 153.216666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/stanmore.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "stanmore.svg",
+        "commons": "stanmore.svg"
+      },
+      {
+        "file": "stanmore.alt1.svg",
+        "commons": "stanmore.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Villeneuve",
+    "region": "Australia",
+    "lat": -26.9617,
+    "lon": 152.632,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/villeneuve.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "villeneuve.svg",
+        "commons": "villeneuve.svg"
+      }
+    ]
+  },
+  {
+    "name": "Virginia",
+    "region": "Australia",
+    "lat": -12.5483,
+    "lon": 131.017,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/virginia.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1b60ee8c55a324fc",
+    "alternatives": [
+      {
+        "file": "virginia.svg",
+        "commons": "virginia.svg"
+      },
+      {
+        "file": "virginia.alt5.svg",
+        "commons": "virginia.alt5.svg"
+      },
+      {
+        "file": "virginia.alt1.svg",
+        "commons": "virginia.alt1.svg"
+      },
+      {
+        "file": "virginia.alt3.svg",
+        "commons": "virginia.alt3.svg"
+      }
+    ]
+  },
+  {
+    "name": "Vuna",
+    "region": "Australia",
+    "lat": -21.37,
+    "lon": 143.5094,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/vuna.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "vuna.svg",
+        "commons": "vuna.svg"
+      }
+    ]
+  },
+  {
+    "name": "Warwick",
+    "region": "Australia",
+    "lat": -31.839,
+    "lon": 115.809,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/warwick.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:661314682b3a1ad5",
+    "alternatives": [
+      {
+        "file": "warwick.svg",
+        "commons": "warwick.svg"
+      }
+    ]
+  },
+  {
+    "name": "Windermere",
+    "region": "Australia",
+    "lat": -20.316666666,
+    "lon": 148.65,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/windermere.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "windermere.svg",
+        "commons": "windermere.svg"
+      }
+    ]
+  },
+  {
+    "name": "Brisbane",
+    "region": "Australia",
+    "lat": -27.467777777,
+    "lon": 153.027777777,
+    "file": "CoA of Brisbane.svg",
+    "flagFile": "Flag of Brisbane.svg",
+    "tier": "town",
+    "localPath": "data/au/media/coats/brisbane.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "alternatives": [
+      {
+        "file": "brisbane.jpg",
+        "commons": "brisbane.jpg"
+      },
+      {
+        "file": "brisbane.alt3.jpg",
+        "commons": "brisbane.alt3.jpg"
+      },
+      {
+        "file": "brisbane.alt2.jpg",
+        "commons": "brisbane.alt2.jpg"
+      },
+      {
+        "file": "brisbane.alt1.jpg",
+        "commons": "brisbane.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bathurst",
+    "region": "Australia",
+    "lat": -33.42,
+    "lon": 149.577777777,
+    "file": "Bathurst, NSW-coat of arms.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/au/media/coats/bathurst.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:538x600:166f91ebc1736455",
+    "alternatives": [
+      {
+        "file": "bathurst.alt1.jpg",
+        "commons": "bathurst.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Gosford",
+    "region": "Australia",
+    "lat": -33.423333333,
+    "lon": 151.3413889,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/au/media/coats/gosford.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x215:74c22b09a5b72b18",
+    "alternatives": [
+      {
+        "file": "gosford.jpg",
+        "commons": "gosford.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Horsham",
+    "region": "Australia",
+    "lat": -36.716666666,
+    "lon": 142.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/au/media/coats/horsham.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x570:3cf6b78b2b43ce99",
+    "alternatives": [
+      {
+        "file": "horsham.jpg",
+        "commons": "horsham.jpg"
+      }
+    ]
+  },
+  {
     "name": "Perth",
     "region": "Australia",
     "lat": -31.955833333,
@@ -491,15 +1234,61 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/au/media/coats/perth.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x600:e55a4d2c9078e4a0",
+    "contentHash": "jpg:600x450:6b6a297acca60da5",
     "alternatives": [
       {
         "file": "perth.jpg",
         "commons": "perth.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Queanbeyan",
+    "region": "Australia",
+    "lat": -35.353333333,
+    "lon": 149.234166666,
+    "file": "",
+    "flagFile": "Flag of Queanbeyan, Australia.svg",
+    "tier": "town",
+    "localPath": "data/au/media/coats/queanbeyan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:598x600:7c617c66cf8e817d",
+    "alternatives": [
+      {
+        "file": "queanbeyan.alt1.svg",
+        "commons": "queanbeyan.alt1.svg"
+      },
+      {
+        "file": "queanbeyan.jpg",
+        "commons": "queanbeyan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Southport",
+    "region": "Australia",
+    "lat": -27.966666666,
+    "lon": 153.4,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/au/media/coats/southport.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:597x600:77b648df56775d86",
+    "alternatives": [
+      {
+        "file": "southport.alt1.jpg",
+        "commons": "southport.alt1.jpg"
       }
     ]
   },
@@ -516,7 +1305,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x673:c31ea15e03fbd183",
+    "contentHash": "jpg:600x504:59f2801efeb9ebc6",
     "alternatives": [
       {
         "file": "wagga-wagga.jpg",
@@ -537,7 +1326,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x534:2e4d52da55d9f162",
+    "contentHash": "jpg:600x400:df14d6b956e66ac5",
     "alternatives": [
       {
         "file": "booroobin.jpg",
@@ -558,7 +1347,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x498:d49e19e638342b46",
+    "contentHash": "jpg:600x373:f8fc4762f7992920",
     "alternatives": [
       {
         "file": "coalstoun-lakes.jpg",
@@ -579,7 +1368,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x534:4f47e091765f1926",
+    "contentHash": "jpg:600x400:9a43e5bf5806dd7a",
     "alternatives": [
       {
         "file": "macknade.jpg",
@@ -588,86 +1377,31 @@
     ]
   },
   {
-    "name": "Bathurst",
+    "name": "Adelaide",
     "region": "Australia",
-    "lat": -33.42,
-    "lon": 149.577777777,
-    "file": "Bathurst, NSW-coat of arms.jpg",
-    "flagFile": "",
+    "lat": -34.9275,
+    "lon": 138.6,
+    "file": "COA Adelaide.svg",
+    "flagFile": "Flag of Adelaide.svg",
     "tier": "town",
-    "localPath": "data/au/media/coats/bathurst.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:322x359:3d6629814afde224",
-    "alternatives": [
-      {
-        "file": "bathurst.jpg",
-        "commons": "bathurst.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Gosford",
-    "region": "Australia",
-    "lat": -33.423333333,
-    "lon": 151.3413889,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/gosford.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x287:69bc335bba226055",
-    "alternatives": [
-      {
-        "file": "gosford.jpg",
-        "commons": "gosford.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Southport",
-    "region": "Australia",
-    "lat": -27.966666666,
-    "lon": 153.4,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/southport.jpg",
-    "coatQuality": "medium",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:mid",
-    "contentHash": "jpg:380x382:45874be153909b7c",
-    "alternatives": [
-      {
-        "file": "southport.jpg",
-        "commons": "southport.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Brisbane",
-    "region": "Australia",
-    "lat": -27.467777777,
-    "lon": 153.027777777,
-    "file": "CoA of Brisbane.svg",
-    "flagFile": "Flag of Brisbane.svg",
-    "tier": "town",
-    "localPath": "data/au/media/coats/brisbane.jpg",
-    "coatQuality": "low",
+    "localPath": null,
+    "coatQuality": "missing",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:mid",
-    "contentHash": "jpg:260x260:7c63bd08cc8f7d65",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": [
       {
-        "file": "brisbane.jpg",
-        "commons": "brisbane.jpg"
+        "file": "adelaide.alt3.svg",
+        "commons": "adelaide.alt3.svg"
+      },
+      {
+        "file": "adelaide.alt2.svg",
+        "commons": "adelaide.alt2.svg"
+      },
+      {
+        "file": "adelaide.alt1.svg",
+        "commons": "adelaide.alt1.svg"
       }
     ]
   },
@@ -692,6 +1426,22 @@
     "region": "Australia",
     "lat": -37.285,
     "lon": 142.933,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Armidale",
+    "region": "Australia",
+    "lat": -30.5,
+    "lon": 151.666666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -816,6 +1566,38 @@
     "alternatives": []
   },
   {
+    "name": "Busselton",
+    "region": "Australia",
+    "lat": -33.647777777,
+    "lon": 115.345833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cairns",
+    "region": "Australia",
+    "lat": -16.925555555,
+    "lon": 145.775277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Canberra",
     "region": "Australia",
     "lat": -35.293055555,
@@ -852,22 +1634,6 @@
     "region": "Australia",
     "lat": -32.833333333,
     "lon": 151.3561111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Coffs Harbour",
-    "region": "Australia",
-    "lat": -30.30228,
-    "lon": 153.118896,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -928,6 +1694,22 @@
     "alternatives": []
   },
   {
+    "name": "Dubbo",
+    "region": "Australia",
+    "lat": -32.248333333,
+    "lon": 148.6011111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Frankston",
     "region": "Australia",
     "lat": -38.158,
@@ -960,26 +1742,10 @@
     "alternatives": []
   },
   {
-    "name": "Gladstone",
+    "name": "Geraldton",
     "region": "Australia",
-    "lat": -23.843611111,
-    "lon": 151.251944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Gold Coast",
-    "region": "Australia",
-    "lat": -28.016666666,
-    "lon": 153.4,
+    "lat": -28.779166666,
+    "lon": 114.614444444,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1024,74 +1790,10 @@
     "alternatives": []
   },
   {
-    "name": "Griffith",
-    "region": "Australia",
-    "lat": -34.281666666,
-    "lon": 146.0344444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Hamilton",
-    "region": "Australia",
-    "lat": -37.7333,
-    "lon": 142.017,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Horsham",
-    "region": "Australia",
-    "lat": -36.716666666,
-    "lon": 142.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Kalgoorlie",
     "region": "Australia",
     "lat": -30.748888888,
     "lon": 121.466111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kingston",
-    "region": "Australia",
-    "lat": -29.05,
-    "lon": 167.966666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1216,10 +1918,42 @@
     "alternatives": []
   },
   {
+    "name": "Mildura",
+    "region": "Australia",
+    "lat": -34.2111,
+    "lon": 142.1337636,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Mount Gambier",
     "region": "Australia",
     "lat": -37.829444444,
     "lon": 140.782777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Mount Isa",
+    "region": "Australia",
+    "lat": -20.725277777,
+    "lon": 139.495,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1328,10 +2062,26 @@
     "alternatives": []
   },
   {
-    "name": "Portland",
+    "name": "Port Augusta",
     "region": "Australia",
-    "lat": -38.3462,
-    "lon": 141.60257,
+    "lat": -32.4925,
+    "lon": 137.765833,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Port Macquarie",
+    "region": "Australia",
+    "lat": -31.431666666,
+    "lon": 152.9177778,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1360,26 +2110,10 @@
     "alternatives": []
   },
   {
-    "name": "Queanbeyan",
+    "name": "Rockhampton",
     "region": "Australia",
-    "lat": -35.353333333,
-    "lon": 149.234166666,
-    "file": "",
-    "flagFile": "Flag of Queanbeyan, Australia.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sale",
-    "region": "Australia",
-    "lat": -38.1,
-    "lon": 147.067,
+    "lat": -23.378972222,
+    "lon": 150.510894444,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1408,10 +2142,10 @@
     "alternatives": []
   },
   {
-    "name": "Tamworth",
+    "name": "Shepparton",
     "region": "Australia",
-    "lat": -31.090555555,
-    "lon": 150.9316667,
+    "lat": -36.383333333,
+    "lon": 145.4,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1520,6 +2254,54 @@
     "alternatives": []
   },
   {
+    "name": "Whyalla",
+    "region": "Australia",
+    "lat": -33.033333333,
+    "lon": 137.066666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Wodonga",
+    "region": "Australia",
+    "lat": -36.121388888,
+    "lon": 146.888055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Wollongong",
+    "region": "Australia",
+    "lat": -34.433055555,
+    "lon": 150.883055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Yarrawonga-Mulwala",
     "region": "Australia",
     "lat": -36.005,
@@ -1552,42 +2334,10 @@
     "alternatives": []
   },
   {
-    "name": "Alexandria",
-    "region": "Australia",
-    "lat": -33.848333333,
-    "lon": 151.2844444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Areyonga",
     "region": "Australia",
     "lat": -24.0731,
     "lon": 132.269,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Auburn",
-    "region": "Australia",
-    "lat": -41.9867,
-    "lon": 147.292,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1821,29 +2571,30 @@
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
-    "alternatives": []
+    "alternatives": [
+      {
+        "file": "botany.alt1.svg",
+        "commons": "botany.alt1.svg"
+      },
+      {
+        "file": "botany.alt3.svg",
+        "commons": "botany.alt3.svg"
+      },
+      {
+        "file": "botany.alt4.svg",
+        "commons": "botany.alt4.svg"
+      },
+      {
+        "file": "botany.alt2.jpg",
+        "commons": "botany.alt2.jpg"
+      }
+    ]
   },
   {
     "name": "Brinsmead",
     "region": "Australia",
     "lat": -16.9028,
     "lon": 145.711,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bronte Beach",
-    "region": "Australia",
-    "lat": -33.9036,
-    "lon": 151.268,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1952,22 +2703,6 @@
     "alternatives": []
   },
   {
-    "name": "Campion",
-    "region": "Australia",
-    "lat": -31.027,
-    "lon": 118.501,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Canteen Creek",
     "region": "Australia",
     "lat": -20.644809833,
@@ -1988,22 +2723,6 @@
     "region": "Australia",
     "lat": -19.384,
     "lon": 147.109,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cape Roberts Project",
-    "region": "Australia",
-    "lat": -77,
-    "lon": 163.71666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2064,22 +2783,6 @@
     "alternatives": []
   },
   {
-    "name": "Christmas Creek",
-    "region": "Australia",
-    "lat": -28.1792,
-    "lon": 152.99,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Coleyville",
     "region": "Australia",
     "lat": -27.7944,
@@ -2100,22 +2803,6 @@
     "region": "Australia",
     "lat": -20.001,
     "lon": 119.377,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Coniston",
-    "region": "Australia",
-    "lat": -22.043,
-    "lon": 132.491,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2576,22 +3263,6 @@
     "alternatives": []
   },
   {
-    "name": "Gainsborough",
-    "region": "Australia",
-    "lat": -34.6333,
-    "lon": 150.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Gapuwiyak",
     "region": "Australia",
     "lat": -12.5032,
@@ -2656,22 +3327,6 @@
     "alternatives": []
   },
   {
-    "name": "Gordon",
-    "region": "Australia",
-    "lat": -29.3,
-    "lon": 152.716666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Gowrie Little Plain",
     "region": "Australia",
     "lat": -27.4167,
@@ -2692,22 +3347,6 @@
     "region": "Australia",
     "lat": -27.0169,
     "lon": 133.521,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Gretna",
-    "region": "Australia",
-    "lat": -42.680833333,
-    "lon": 146.936388888,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2768,22 +3407,6 @@
     "alternatives": []
   },
   {
-    "name": "Gular",
-    "region": "Australia",
-    "lat": -31.327222222,
-    "lon": 148.438333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Gundamaian",
     "region": "Australia",
     "lat": -34.0667,
@@ -2820,22 +3443,6 @@
     "region": "Australia",
     "lat": -38.483333,
     "lon": 143.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Hythe",
-    "region": "Australia",
-    "lat": -43.4167,
-    "lon": 146.983,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3120,38 +3727,6 @@
     "alternatives": []
   },
   {
-    "name": "Lincoln",
-    "region": "Australia",
-    "lat": -32.45,
-    "lon": 149.033,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "List of settlements on Christmas Island",
-    "region": "Australia",
-    "lat": -10.428552171,
-    "lon": 105.675941762,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Little Mountain",
     "region": "Australia",
     "lat": -26.781,
@@ -3232,22 +3807,6 @@
     "alternatives": []
   },
   {
-    "name": "Lyra",
-    "region": "Australia",
-    "lat": -28.8317,
-    "lon": 151.865,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Maclagan",
     "region": "Australia",
     "lat": -27.15,
@@ -3264,58 +3823,10 @@
     "alternatives": []
   },
   {
-    "name": "Magic Point",
-    "region": "Australia",
-    "lat": -33.9667,
-    "lon": 151.267,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Maitland",
-    "region": "Australia",
-    "lat": -41.89179513,
-    "lon": 147.253180806,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Malleevale",
     "region": "Australia",
     "lat": -34.18879,
     "lon": 146.88464,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mallow",
-    "region": "Australia",
-    "lat": -28.63333,
-    "lon": 151.78333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3364,38 +3875,6 @@
     "region": "Australia",
     "lat": -30.15,
     "lon": 131.583,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Meadow",
-    "region": "Australia",
-    "lat": -26.81632279,
-    "lon": 114.614347134,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Memory Cove",
-    "region": "Australia",
-    "lat": -34.9589,
-    "lon": 135.992,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3460,22 +3939,6 @@
     "region": "Australia",
     "lat": -38.75,
     "lon": 144.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Moore",
-    "region": "Australia",
-    "lat": -26.9,
-    "lon": 152.3,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3680,22 +4143,6 @@
     "alternatives": []
   },
   {
-    "name": "Nathan",
-    "region": "Australia",
-    "lat": -27.55,
-    "lon": 153.05,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Newry Station",
     "region": "Australia",
     "lat": -15.9667,
@@ -3716,22 +4163,6 @@
     "region": "Australia",
     "lat": -28.616,
     "lon": 153.202,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "North Cronulla Beach",
-    "region": "Australia",
-    "lat": -34.051,
-    "lon": 151.156,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3860,22 +4291,6 @@
     "region": "Australia",
     "lat": -27.8667,
     "lon": 152.05,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pimlico",
-    "region": "Australia",
-    "lat": -19.2833,
-    "lon": 146.783,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -4448,38 +4863,6 @@
     "alternatives": []
   },
   {
-    "name": "Regents Park",
-    "region": "Australia",
-    "lat": -27.6761,
-    "lon": 153.042,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Richmond",
-    "region": "Australia",
-    "lat": -37.823824716,
-    "lon": 144.997622279,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Ridgewood",
     "region": "Australia",
     "lat": -26.457,
@@ -4672,22 +5055,6 @@
     "alternatives": []
   },
   {
-    "name": "Silver City",
-    "region": "Australia",
-    "lat": -10.433513888,
-    "lon": 105.683275,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "South Durras",
     "region": "Australia",
     "lat": -35.662222222,
@@ -4724,22 +5091,6 @@
     "region": "Australia",
     "lat": -26.6247,
     "lon": 151.7504,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Stanmore",
-    "region": "Australia",
-    "lat": -27.75,
-    "lon": 153.216666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -5120,54 +5471,6 @@
     "alternatives": []
   },
   {
-    "name": "Villeneuve",
-    "region": "Australia",
-    "lat": -26.9617,
-    "lon": 152.632,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Virginia",
-    "region": "Australia",
-    "lat": -12.5483,
-    "lon": 131.017,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vuna",
-    "region": "Australia",
-    "lat": -21.37,
-    "lon": 143.5094,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Waddamana",
     "region": "Australia",
     "lat": -42.116666666,
@@ -5204,22 +5507,6 @@
     "region": "Australia",
     "lat": -27.484,
     "lon": 152.9821,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Warwick",
-    "region": "Australia",
-    "lat": -31.839,
-    "lon": 115.809,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -5316,22 +5603,6 @@
     "region": "Australia",
     "lat": -27.532,
     "lon": 151.926,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Windermere",
-    "region": "Australia",
-    "lat": -20.316666666,
-    "lon": 148.65,
     "file": "",
     "flagFile": "",
     "tier": "village",

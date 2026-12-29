@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="470"
+   height="475"
+   viewBox="0 0 470 475"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <filter
+       style="color-interpolation-filters:sRGB"
+       id="filter2"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 5 -1 "
+         result="colormatrix"
+         id="feColorMatrix2" />
+      <feComposite
+         in2="colormatrix"
+         operator="arithmetic"
+         k2="0.644377"
+         result="fbSourceGraphic"
+         id="feComposite2"
+         k1="0"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix3" />
+      <feColorMatrix
+         id="feColorMatrix4"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 5 -1 "
+         result="colormatrix"
+         in="fbSourceGraphic" />
+      <feComposite
+         id="feComposite4"
+         in2="colormatrix"
+         operator="arithmetic"
+         k2="1"
+         result="composite"
+         k1="0"
+         k3="0"
+         k4="0" />
+    </filter>
+  </defs>
+  <g
+     id="layer1">
+    <path
+       style="fill:#000000;filter:url(#filter2)"
+       d="M 2.0351328,1.9333762 H 468.12499 c 0,0 -53.09873,61.9514718 -47.34495,299.1171838 C 422.8113,384.7774 339.92187,473.62191 237.73209,473.16168 113.7113,472.60313 41.680871,382.89172 47.201044,296.44558 61.111302,78.610355 2.0351328,1.9333762 2.0351328,1.9333762 Z"
+       id="path1" />
+    <path
+       id="path2-8"
+       style="fill:#ffff00;stroke-width:0.897847"
+       d="M 30.794922,4.6054688 V 13.095703 H 438.9668 V 4.6054688 Z M 238.10156,29.802734 68.203125,100.38672 238.10156,170.27539 Z M 237.4654,191.78809 67.566956,262.37402 237.4654,332.2627 Z m 0.53182,164.35049 -143.823273,42.19819 c 33.944883,32.51369 94.501113,63.34428 143.823273,64.74322 z" />
+  </g>
+</svg>

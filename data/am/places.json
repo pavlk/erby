@@ -1,5 +1,177 @@
 [
   {
+    "name": "Գյումրի",
+    "region": "Armenia",
+    "lat": 40.783333333,
+    "lon": 43.833333333,
+    "file": "COA Gyumri.svg",
+    "flagFile": "Gyumri flag.svg",
+    "tier": "town",
+    "localPath": "data/am/media/coats/գյումրի.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c2c0198832b52509",
+    "alternatives": [
+      {
+        "file": "գյումրի.svg",
+        "commons": "գյումրի.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kaler",
+    "region": "Armenia",
+    "lat": 39.06138889,
+    "lon": 46.27583333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/kaler.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "kaler.svg",
+        "commons": "kaler.svg"
+      }
+    ]
+  },
+  {
+    "name": "Khoronk",
+    "region": "Armenia",
+    "lat": 40.93527778,
+    "lon": 44.76361111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/khoronk.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9076229d9c68ce43",
+    "alternatives": [
+      {
+        "file": "khoronk.svg",
+        "commons": "khoronk.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kyurakyan",
+    "region": "Armenia",
+    "lat": 40.18333333,
+    "lon": 44.21666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/kyurakyan.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9076229d9c68ce43",
+    "alternatives": [
+      {
+        "file": "kyurakyan.svg",
+        "commons": "kyurakyan.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mugam",
+    "region": "Armenia",
+    "lat": 40.01666667,
+    "lon": 44.28333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/mugam.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
+    "alternatives": [
+      {
+        "file": "mugam.svg",
+        "commons": "mugam.svg"
+      }
+    ]
+  },
+  {
+    "name": "Pokr Shagriar",
+    "region": "Armenia",
+    "lat": 40.0725,
+    "lon": 44.00833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/pokr-shagriar.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9076229d9c68ce43",
+    "alternatives": [
+      {
+        "file": "pokr-shagriar.svg",
+        "commons": "pokr-shagriar.svg"
+      }
+    ]
+  },
+  {
+    "name": "Shavarut",
+    "region": "Armenia",
+    "lat": 40.08333333,
+    "lon": 43.75,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/shavarut.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9076229d9c68ce43",
+    "alternatives": [
+      {
+        "file": "shavarut.svg",
+        "commons": "shavarut.svg"
+      }
+    ]
+  },
+  {
+    "name": "Spitak",
+    "region": "Armenia",
+    "lat": 40.7925,
+    "lon": 44.27528,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/spitak.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7a7750d1d25df8c0",
+    "alternatives": [
+      {
+        "file": "spitak.svg",
+        "commons": "spitak.svg"
+      },
+      {
+        "file": "spitak.alt1.jpg",
+        "commons": "spitak.alt1.jpg"
+      }
+    ]
+  },
+  {
     "name": "Zhdanov",
     "region": "Armenia",
     "lat": 40.8425,
@@ -17,6 +189,353 @@
       {
         "file": "zhdanov.svg",
         "commons": "zhdanov.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ախթալա",
+    "region": "Armenia",
+    "lat": 41.168056,
+    "lon": 44.7075,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/ախթալա.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7a7750d1d25df8c0",
+    "alternatives": [
+      {
+        "file": "ախթալա.svg",
+        "commons": "ախթալա.svg"
+      }
+    ]
+  },
+  {
+    "name": "Շրեշտ",
+    "region": "Armenia",
+    "lat": 39.26694444,
+    "lon": 46.135,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/շրեշտ.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:06a124754e37252e",
+    "alternatives": [
+      {
+        "file": "շրեշտ.svg",
+        "commons": "շրեշտ.svg"
+      },
+      {
+        "file": "շրեշտ.alt1.svg",
+        "commons": "շրեշտ.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Տավուշ",
+    "region": "Armenia",
+    "lat": 40.914444444,
+    "lon": 45.401111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/տավուշ.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7a7750d1d25df8c0",
+    "alternatives": [
+      {
+        "file": "տավուշ.svg",
+        "commons": "տավուշ.svg"
+      },
+      {
+        "file": "տավուշ.alt1.jpg",
+        "commons": "տավուշ.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Talin",
+    "region": "Armenia",
+    "lat": 40.3822,
+    "lon": 43.8786,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/talin.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:d299dbd58600039a",
+    "alternatives": [
+      {
+        "file": "talin.jpg",
+        "commons": "talin.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Գեղատափ",
+    "region": "Armenia",
+    "lat": 40.68333333,
+    "lon": 45,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/գեղատափ.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:101b6209b8d85f9c",
+    "alternatives": [
+      {
+        "file": "գեղատափ.jpg",
+        "commons": "գեղատափ.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Մովսեսգյուղ",
+    "region": "Armenia",
+    "lat": 40.906388888,
+    "lon": 45.491388888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/մովսեսգյուղ.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:101b6209b8d85f9c",
+    "alternatives": [
+      {
+        "file": "մովսեսգյուղ.jpg",
+        "commons": "մովսեսգյուղ.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Աբովյան",
+    "region": "Armenia",
+    "lat": 40.273888888,
+    "lon": 44.625555555,
+    "file": "Coat of arms of Abovyan.jpg",
+    "flagFile": "Flag of Abovyan.png",
+    "tier": "town",
+    "localPath": "data/am/media/coats/աբովյան.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x372:0c6a1797101eaf93",
+    "alternatives": [
+      {
+        "file": "աբովյան.jpg",
+        "commons": "աբովյան.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Հրազդան",
+    "region": "Armenia",
+    "lat": 40.5,
+    "lon": 44.766666666,
+    "file": "Coat of arms of Hrazdan.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/am/media/coats/հրազդան.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x587:255187eb79c72700",
+    "alternatives": [
+      {
+        "file": "հրազդան.jpg",
+        "commons": "հրազդան.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ամառանոց",
+    "region": "Armenia",
+    "lat": 39.66833333,
+    "lon": 45.34444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/ամառանոց.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x337:19be76e36bde498d",
+    "alternatives": [
+      {
+        "file": "ամառանոց.jpg",
+        "commons": "ամառանոց.jpg"
+      },
+      {
+        "file": "ամառանոց.alt1.jpg",
+        "commons": "ամառանոց.alt1.jpg"
+      },
+      {
+        "file": "ամառանոց.alt3.jpg",
+        "commons": "ամառանոց.alt3.jpg"
+      },
+      {
+        "file": "ամառանոց.alt2.jpg",
+        "commons": "ամառանոց.alt2.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Անի",
+    "region": "Armenia",
+    "lat": 40.82778,
+    "lon": 43.82778,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/անի.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:357x600:454f0a32b5af305e",
+    "alternatives": [
+      {
+        "file": "անի.alt1.svg",
+        "commons": "անի.alt1.svg"
+      },
+      {
+        "file": "անի.alt3.svg",
+        "commons": "անի.alt3.svg"
+      },
+      {
+        "file": "անի.alt2.svg",
+        "commons": "անի.alt2.svg"
+      },
+      {
+        "file": "անի.jpg",
+        "commons": "անի.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Կամխուտ",
+    "region": "Armenia",
+    "lat": 40.9,
+    "lon": 43.7,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/կամխուտ.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x561:b76d31f450c669e5",
+    "alternatives": [
+      {
+        "file": "կամխուտ.jpg",
+        "commons": "կամխուտ.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ձորաշեն",
+    "region": "Armenia",
+    "lat": 40.56666667,
+    "lon": 43.78333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/ձորաշեն.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x561:b76d31f450c669e5",
+    "alternatives": [
+      {
+        "file": "ձորաշեն.jpg",
+        "commons": "ձորաշեն.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Շաղիկ",
+    "region": "Armenia",
+    "lat": 41.05,
+    "lon": 43.58333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/շաղիկ.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x561:b76d31f450c669e5",
+    "alternatives": [
+      {
+        "file": "շաղիկ.jpg",
+        "commons": "շաղիկ.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Պեմզաշեն",
+    "region": "Armenia",
+    "lat": 40.593333333,
+    "lon": 43.94,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/պեմզաշեն.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x561:b76d31f450c669e5",
+    "alternatives": [
+      {
+        "file": "պեմզաշեն.jpg",
+        "commons": "պեմզաշեն.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Վանք",
+    "region": "Armenia",
+    "lat": 39.048333333,
+    "lon": 46.251111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/վանք.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:495x600:e374590754ddd010",
+    "alternatives": [
+      {
+        "file": "վանք.jpg",
+        "commons": "վանք.jpg"
       }
     ]
   },
@@ -49,22 +568,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Աբովյան",
-    "region": "Armenia",
-    "lat": 40.273888888,
-    "lon": 44.625555555,
-    "file": "Coat of arms of Abovyan.jpg",
-    "flagFile": "Flag of Abovyan.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -133,22 +636,6 @@
     "alternatives": []
   },
   {
-    "name": "Գյումրի",
-    "region": "Armenia",
-    "lat": 40.783333333,
-    "lon": 43.833333333,
-    "file": "COA Gyumri.svg",
-    "flagFile": "Gyumri flag.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Դվին",
     "region": "Armenia",
     "lat": 40.004444444,
@@ -209,22 +696,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Հրազդան",
-    "region": "Armenia",
-    "lat": 40.5,
-    "lon": 44.766666666,
-    "file": "Coat of arms of Hrazdan.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -1013,22 +1484,6 @@
     "alternatives": []
   },
   {
-    "name": "Kaler",
-    "region": "Armenia",
-    "lat": 39.06138889,
-    "lon": 46.27583333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Kamyshlu",
     "region": "Armenia",
     "lat": 40.1125,
@@ -1301,22 +1756,6 @@
     "alternatives": []
   },
   {
-    "name": "Khoronk",
-    "region": "Armenia",
-    "lat": 40.93527778,
-    "lon": 44.76361111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Khosrov",
     "region": "Armenia",
     "lat": 40.02222222,
@@ -1477,22 +1916,6 @@
     "alternatives": []
   },
   {
-    "name": "Kyurakyan",
-    "region": "Armenia",
-    "lat": 40.18333333,
-    "lon": 44.21666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Lernakert, Gegharkunik",
     "region": "Armenia",
     "lat": 40.1,
@@ -1577,22 +2000,6 @@
     "region": "Armenia",
     "lat": 40.1,
     "lon": 44.81361111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mugam",
-    "region": "Armenia",
-    "lat": 40.01666667,
-    "lon": 44.28333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1797,22 +2204,6 @@
     "alternatives": []
   },
   {
-    "name": "Pokr Shagriar",
-    "region": "Armenia",
-    "lat": 40.0725,
-    "lon": 44.00833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Poselok Imeni Kalinina",
     "region": "Armenia",
     "lat": 40.00944444,
@@ -2005,22 +2396,6 @@
     "alternatives": []
   },
   {
-    "name": "Shavarut",
-    "region": "Armenia",
-    "lat": 40.08333333,
-    "lon": 43.75,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Shikhlar",
     "region": "Armenia",
     "lat": 39.86666667,
@@ -2057,38 +2432,6 @@
     "region": "Armenia",
     "lat": 39.199444,
     "lon": 46.473333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Spitak",
-    "region": "Armenia",
-    "lat": 40.7925,
-    "lon": 44.27528,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Talin",
-    "region": "Armenia",
-    "lat": 40.3822,
-    "lon": 43.8786,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2341,22 +2684,6 @@
     "alternatives": []
   },
   {
-    "name": "Ախթալա",
-    "region": "Armenia",
-    "lat": 41.168056,
-    "lon": 44.7075,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Ախսու",
     "region": "Armenia",
     "lat": 40.9,
@@ -2389,42 +2716,10 @@
     "alternatives": []
   },
   {
-    "name": "Ամառանոց",
-    "region": "Armenia",
-    "lat": 39.66833333,
-    "lon": 45.34444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Անաստասավան",
     "region": "Armenia",
     "lat": 40.21916667,
     "lon": 44.47944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Անի",
-    "region": "Armenia",
-    "lat": 40.82778,
-    "lon": 43.82778,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2505,22 +2800,6 @@
     "region": "Armenia",
     "lat": 39.83333333,
     "lon": 44.96666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Գեղատափ",
-    "region": "Armenia",
-    "lat": 40.68333333,
-    "lon": 45,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2949,22 +3228,6 @@
     "alternatives": []
   },
   {
-    "name": "Կամխուտ",
-    "region": "Armenia",
-    "lat": 40.9,
-    "lon": 43.7,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Կապույտ",
     "region": "Armenia",
     "lat": 39.625,
@@ -3141,22 +3404,6 @@
     "alternatives": []
   },
   {
-    "name": "Ձորաշեն",
-    "region": "Armenia",
-    "lat": 40.56666667,
-    "lon": 43.78333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Մայիսյան",
     "region": "Armenia",
     "lat": 40.156944444,
@@ -3209,22 +3456,6 @@
     "region": "Armenia",
     "lat": 40.383333333,
     "lon": 44.05,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Մովսեսգյուղ",
-    "region": "Armenia",
-    "lat": 40.906388888,
-    "lon": 45.491388888,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3493,22 +3724,6 @@
     "alternatives": []
   },
   {
-    "name": "Շաղիկ",
-    "region": "Armenia",
-    "lat": 41.05,
-    "lon": 43.58333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Շղարշիկ",
     "region": "Armenia",
     "lat": 39.230931285,
@@ -3529,22 +3744,6 @@
     "region": "Armenia",
     "lat": 39.381726176,
     "lon": 46.39803128,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Շրեշտ",
-    "region": "Armenia",
-    "lat": 39.26694444,
-    "lon": 46.135,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3685,22 +3884,6 @@
     "alternatives": []
   },
   {
-    "name": "Պեմզաշեն",
-    "region": "Armenia",
-    "lat": 40.593333333,
-    "lon": 43.94,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Ջերմանիս (գյուղատեղի)",
     "region": "Armenia",
     "lat": 39.95611111,
@@ -3769,22 +3952,6 @@
     "region": "Armenia",
     "lat": 40.21138889,
     "lon": 44.43916667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Վանք",
-    "region": "Armenia",
-    "lat": 39.048333333,
-    "lon": 46.251111111,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3929,22 +4096,6 @@
     "region": "Armenia",
     "lat": 39.1792,
     "lon": 46.3744,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Տավուշ",
-    "region": "Armenia",
-    "lat": 40.914444444,
-    "lon": 45.401111111,
     "file": "",
     "flagFile": "",
     "tier": "village",

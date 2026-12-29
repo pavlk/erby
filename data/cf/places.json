@@ -96,7 +96,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "bobangui.svg",
@@ -122,27 +122,6 @@
       {
         "file": "bolo.svg",
         "commons": "bolo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Dekoa",
-    "region": "Central African Republic",
-    "lat": 6.31667,
-    "lon": 19.0667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cf/media/coats/dekoa.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:658ff18f2e9d945e",
-    "alternatives": [
-      {
-        "file": "dekoa.svg",
-        "commons": "dekoa.svg"
       }
     ]
   },
@@ -176,7 +155,7 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/cf/media/coats/djemah.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -323,7 +302,7 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/cf/media/coats/zemio.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -344,11 +323,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/cf/media/coats/nola.jpg",
-    "coatQuality": "low",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:mid",
-    "contentHash": "jpg:260x260:7c63bd08cc8f7d65",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:0e28ff5a7037c501",
     "alternatives": [
       {
         "file": "nola.jpg",
@@ -1753,6 +1732,22 @@
     "region": "Central African Republic",
     "lat": 4.85,
     "lon": 21.23333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Dekoa",
+    "region": "Central African Republic",
+    "lat": 6.31667,
+    "lon": 19.0667,
     "file": "",
     "flagFile": "",
     "tier": "village",

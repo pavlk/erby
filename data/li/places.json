@@ -1,47 +1,5 @@
 [
   {
-    "name": "Valüna",
-    "region": "Triesen",
-    "lat": 47.084867,
-    "lon": 9.587985,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/li/media/coats/val-na.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4d249766faee3937",
-    "alternatives": [
-      {
-        "file": "val-na.svg",
-        "commons": "Wappen_Triesen.svg"
-      }
-    ]
-  },
-  {
-    "name": "Alpe Sücka",
-    "region": "Triesenberg",
-    "lat": 47.116388888,
-    "lon": 9.565277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/li/media/coats/alpe-s-cka.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c113f2ebbd73c8b2",
-    "alternatives": [
-      {
-        "file": "alpe-s-cka.svg",
-        "commons": "alpe-s-cka.svg"
-      }
-    ]
-  },
-  {
     "name": "Balzers",
     "region": "Liechtenstein",
     "lat": 47.066666666,
@@ -54,7 +12,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1c4e690811a2eed0",
+    "contentHash": "svg:SVG:372872d82ad813c3",
     "alternatives": [
       {
         "file": "balzers.svg",
@@ -79,7 +37,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7669487ba54e0d61",
+    "contentHash": "svg:SVG:75ec45b4ae7321d3",
     "alternatives": [
       {
         "file": "bendern.svg",
@@ -104,15 +62,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6bc19d9552d5c0cd",
+    "contentHash": "svg:SVG:b20963a35745db8e",
     "alternatives": [
       {
-        "file": "eschen.svg",
-        "commons": "Wappen Eschen.svg"
+        "file": "eschen.alt1.svg",
+        "commons": "eschen.alt1.svg"
       },
       {
-        "file": "eschen.alt1.svg",
-        "commons": "Eschen_Wappen.svg"
+        "file": "eschen.svg",
+        "commons": "eschen.svg"
       }
     ]
   },
@@ -125,11 +83,11 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/li/media/coats/gaflei.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c113f2ebbd73c8b2",
+    "contentHash": "svg:SVG:a445a86ed3013bd4",
     "alternatives": [
       {
         "file": "gaflei.svg",
@@ -150,8 +108,12 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7669487ba54e0d61",
+    "contentHash": "svg:SVG:75ec45b4ae7321d3",
     "alternatives": [
+      {
+        "file": "gamprin.alt2.svg",
+        "commons": "gamprin.alt2.svg"
+      },
       {
         "file": "gamprin.svg",
         "commons": "gamprin.svg"
@@ -159,10 +121,6 @@
       {
         "file": "gamprin.alt1.svg",
         "commons": "gamprin.alt1.svg"
-      },
-      {
-        "file": "gamprin.alt2.svg",
-        "commons": "gamprin.alt2.svg"
       }
     ]
   },
@@ -179,43 +137,27 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cd9eb2f390e2636c",
+    "contentHash": "svg:SVG:9e34ec6ab1eb080a",
     "alternatives": [
       {
         "file": "liechtenstein.alt3.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "liechtenstein.alt2.svg",
-        "commons": "Symbol_portal_class.svg"
+        "commons": "liechtenstein.alt3.svg"
       },
       {
         "file": "liechtenstein.alt8.svg",
-        "commons": "Wikibooks-logo.svg"
+        "commons": "liechtenstein.alt8.svg"
       },
       {
-        "file": "liechtenstein.alt1.svg",
-        "commons": "Coat_of_arms_of_Liechtenstein.svg"
+        "file": "liechtenstein.alt2.svg",
+        "commons": "liechtenstein.alt2.svg"
       },
       {
         "file": "liechtenstein.svg",
-        "commons": "Staatswappen-Liechtensteins.svg"
+        "commons": "liechtenstein.svg"
       },
       {
-        "file": "liechtenstein.alt4.svg",
-        "commons": "Wappen_Deutscher_Bund.svg"
-      },
-      {
-        "file": "liechtenstein.alt6.svg",
-        "commons": "EFTA_logo.svg"
-      },
-      {
-        "file": "liechtenstein.alt5.svg",
-        "commons": "EFTA_logo2.svg"
-      },
-      {
-        "file": "liechtenstein.alt7.svg",
-        "commons": "Wikinews-logo.svg"
+        "file": "liechtenstein.alt1.svg",
+        "commons": "liechtenstein.alt1.svg"
       }
     ]
   },
@@ -232,15 +174,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ee3bbc75b4a3bfaf",
+    "contentHash": "svg:SVG:a6a68bf2ad0ab507",
     "alternatives": [
-      {
-        "file": "mauren.svg",
-        "commons": "mauren.svg"
-      },
       {
         "file": "mauren.alt1.svg",
         "commons": "mauren.alt1.svg"
+      },
+      {
+        "file": "mauren.svg",
+        "commons": "mauren.svg"
       }
     ]
   },
@@ -257,11 +199,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ead9fbf591946c6f",
+    "contentHash": "svg:SVG:e803d383247cf028",
     "alternatives": [
       {
         "file": "planken.svg",
-        "commons": "Wappen Planken.svg"
+        "commons": "planken.svg"
       }
     ]
   },
@@ -278,7 +220,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e20b51d01d74c728",
+    "contentHash": "svg:SVG:5cfe7ad09dd028ed",
     "alternatives": [
       {
         "file": "ruggell.svg",
@@ -299,11 +241,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c6ca91c05d872a32",
+    "contentHash": "svg:SVG:dcbc754882fdd0bd",
     "alternatives": [
       {
         "file": "schaan.svg",
-        "commons": "Wappen Schaan.svg"
+        "commons": "schaan.svg"
       }
     ]
   },
@@ -320,7 +262,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:664253e588aac1d8",
+    "contentHash": "svg:SVG:31d20fce493c0914",
     "alternatives": [
       {
         "file": "schellenberg.svg",
@@ -337,11 +279,11 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/li/media/coats/silum.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c113f2ebbd73c8b2",
+    "contentHash": "svg:SVG:a445a86ed3013bd4",
     "alternatives": [
       {
         "file": "silum.svg",
@@ -366,7 +308,7 @@
     "alternatives": [
       {
         "file": "steg.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "steg.svg"
       }
     ]
   },
@@ -383,11 +325,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4d249766faee3937",
+    "contentHash": "svg:SVG:ff7c6c6991e09bbd",
     "alternatives": [
       {
         "file": "triesen.svg",
-        "commons": "Wappen Triesen.svg"
+        "commons": "triesen.svg"
       }
     ]
   },
@@ -404,19 +346,19 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:272315c282ec592d",
+    "contentHash": "svg:SVG:093afe687a3c834e",
     "alternatives": [
       {
         "file": "triesenberg.svg",
-        "commons": "Wappen Triesenberg.svg"
+        "commons": "triesenberg.svg"
       },
       {
         "file": "triesenberg.alt1.jpg",
-        "commons": "Triesenberg_Wappen_rgb.jpg"
+        "commons": "triesenberg.alt1.jpg"
       },
       {
         "file": "triesenberg.alt2.jpg",
-        "commons": "Wangerberg.jpg"
+        "commons": "triesenberg.alt2.jpg"
       }
     ]
   },
@@ -437,27 +379,19 @@
     "alternatives": [
       {
         "file": "vaduz.svg",
-        "commons": "LIE Vaduz COA HistLex.svg"
-      },
-      {
-        "file": "vaduz.alt2.svg",
-        "commons": "Wappen_Bern_matt.svg"
-      },
-      {
-        "file": "vaduz.alt3.svg",
-        "commons": "Reykjavik_Coat_of_Arms.svg"
+        "commons": "vaduz.svg"
       },
       {
         "file": "vaduz.alt4.svg",
-        "commons": "EFTA_logo2.svg"
+        "commons": "vaduz.alt4.svg"
       },
       {
-        "file": "vaduz.alt5.svg",
-        "commons": "Wikinews-logo.svg"
+        "file": "vaduz.alt2.svg",
+        "commons": "vaduz.alt2.svg"
       },
       {
-        "file": "vaduz.alt1.jpg",
-        "commons": "Vaduz_Wappen_1932.jpg"
+        "file": "vaduz.alt3.svg",
+        "commons": "vaduz.alt3.svg"
       }
     ]
   },
@@ -472,14 +406,46 @@
     "localPath": "data/li/media/coats/erzbistum-vaduz.jpg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:lo",
-    "contentHash": "jpg:100x10:0777f1b8366cb5e4",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:287x600:7ede5bc951970530",
     "alternatives": [
       {
         "file": "erzbistum-vaduz.jpg",
-        "commons": "Erzbistum-Vaduz-wappen.jpg"
+        "commons": "erzbistum-vaduz.jpg"
       }
     ]
+  },
+  {
+    "name": "Valüna",
+    "region": "Triesen",
+    "lat": 47.084867,
+    "lon": 9.587985,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Alpe Sücka",
+    "region": "Triesenberg",
+    "lat": 47.116388888,
+    "lon": 9.565277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   }
 ]

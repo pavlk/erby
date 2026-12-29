@@ -1,5 +1,26 @@
 [
   {
+    "name": "Akmenė",
+    "region": "Lithuania",
+    "lat": 56.25,
+    "lon": 22.75,
+    "file": "Coat of arms of Akmenė (Lithuania).svg",
+    "flagFile": "Akmenės vėliava.svg",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/akmenė.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:348428c362a28f8b",
+    "alternatives": [
+      {
+        "file": "akmenė.svg",
+        "commons": "akmenė.svg"
+      }
+    ]
+  },
+  {
     "name": "Alytus",
     "region": "Lithuania",
     "lat": 54.4,
@@ -12,7 +33,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a7e9659df892544",
+    "contentHash": "svg:SVG:642cf34bfb82356a",
     "alternatives": [
       {
         "file": "alytus.svg",
@@ -41,15 +62,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d7ca288caf62aa9c",
+    "contentHash": "svg:SVG:4ed78565b5f34b98",
     "alternatives": [
-      {
-        "file": "anyksciai.alt1.svg",
-        "commons": "anyksciai.alt1.svg"
-      },
       {
         "file": "anyksciai.svg",
         "commons": "anyksciai.svg"
+      },
+      {
+        "file": "anyksciai.alt1.svg",
+        "commons": "anyksciai.alt1.svg"
       },
       {
         "file": "anyksciai.alt2.jpg",
@@ -74,7 +95,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2c9efea6c5cdf447",
+    "contentHash": "svg:SVG:152631e270d4aaea",
     "alternatives": [
       {
         "file": "ariogala.svg",
@@ -87,6 +108,27 @@
       {
         "file": "ariogala.alt2.jpg",
         "commons": "ariogala.alt2.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Baltoji Vokė",
+    "region": "Lithuania",
+    "lat": 54.45,
+    "lon": 25.116666666,
+    "file": "Herb Białej Waki.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/baltoji-vokė.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:63f011dec9ceab29",
+    "alternatives": [
+      {
+        "file": "baltoji-vokė.svg",
+        "commons": "baltoji-vokė.svg"
       }
     ]
   },
@@ -132,7 +174,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:996fc4df083ac7f3",
+    "contentHash": "svg:SVG:db2c4ce87ecf556e",
     "alternatives": [
       {
         "file": "daugai.svg",
@@ -153,7 +195,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:391176c393b623fc",
+    "contentHash": "svg:SVG:9039e78209797849",
     "alternatives": [
       {
         "file": "druskininkai.svg",
@@ -162,23 +204,44 @@
     ]
   },
   {
-    "name": "Dusetos",
+    "name": "Elektrėnai",
     "region": "Lithuania",
-    "lat": 55.75,
-    "lon": 25.85,
-    "file": "Dusetos COA.gif",
-    "flagFile": "",
+    "lat": 54.788611111,
+    "lon": 24.661230555,
+    "file": "Elektrenai COA.svg",
+    "flagFile": "Flag of Elektrėnai.svg",
     "tier": "town",
-    "localPath": "data/lt/media/coats/dusetos.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "localPath": "data/lt/media/coats/elektrėnai.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9743f780184a60fc",
+    "contentHash": "svg:SVG:86b7744d30395d7d",
     "alternatives": [
       {
-        "file": "dusetos.svg",
-        "commons": "dusetos.svg"
+        "file": "elektrėnai.svg",
+        "commons": "elektrėnai.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ežerėlis",
+    "region": "Lithuania",
+    "lat": 54.883333333,
+    "lon": 23.6,
+    "file": "Ezerelis COA.svg",
+    "flagFile": "Ežerėlio vėliava.svg",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/ezerėlis.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6fddbc59b7d8972a",
+    "alternatives": [
+      {
+        "file": "ezerėlis.svg",
+        "commons": "ezerėlis.svg"
       }
     ]
   },
@@ -195,74 +258,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:83797d62db253ee5",
+    "contentHash": "svg:SVG:32085ca7be01014e",
     "alternatives": [
       {
         "file": "gargzdai.svg",
         "commons": "gargzdai.svg"
-      }
-    ]
-  },
-  {
-    "name": "Garliava",
-    "region": "Lithuania",
-    "lat": 54.816666666,
-    "lon": 23.866666666,
-    "file": "Garliava COA.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/garliava.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9743f780184a60fc",
-    "alternatives": [
-      {
-        "file": "garliava.svg",
-        "commons": "garliava.svg"
-      }
-    ]
-  },
-  {
-    "name": "Gražiškiai",
-    "region": "Lithuania",
-    "lat": 54.46944444,
-    "lon": 22.92222222,
-    "file": "Graziskiai COA.gif",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/graziskiai.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e6eb20b0d50f800b",
-    "alternatives": [
-      {
-        "file": "graziskiai.svg",
-        "commons": "graziskiai.svg"
-      }
-    ]
-  },
-  {
-    "name": "Jonava",
-    "region": "Lithuania",
-    "lat": 55.072222222,
-    "lon": 24.280555555,
-    "file": "Coat of arms of Jonava (Lithuania).svg",
-    "flagFile": "Flag of Jonava (Lithuania).svg",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/jonava.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c1bbec0e4819cc81",
-    "alternatives": [
-      {
-        "file": "jonava.svg",
-        "commons": "jonava.svg"
       }
     ]
   },
@@ -300,32 +300,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b3642c9ad66f6f5d",
+    "contentHash": "svg:SVG:5de43c196028cd21",
     "alternatives": [
       {
         "file": "jurbarkas.svg",
         "commons": "jurbarkas.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kalvarija",
-    "region": "Lithuania",
-    "lat": 54.414722222,
-    "lon": 23.228055555,
-    "file": "Kalvarija COA great.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/kalvarija.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9743f780184a60fc",
-    "alternatives": [
-      {
-        "file": "kalvarija.svg",
-        "commons": "kalvarija.svg"
       }
     ]
   },
@@ -351,23 +330,23 @@
     ]
   },
   {
-    "name": "Kretinga",
+    "name": "Kazlų Rūda",
     "region": "Lithuania",
-    "lat": 55.894211111,
-    "lon": 21.247172222,
-    "file": "Kretinga COA.svg",
-    "flagFile": "Kretingos Vėliava.png",
+    "lat": 54.749188888,
+    "lon": 23.486502777,
+    "file": "Coat of arms of Kazlu Ruda (Lithuania).svg",
+    "flagFile": "",
     "tier": "town",
-    "localPath": "data/lt/media/coats/kretinga.svg",
-    "coatQuality": "noisy",
+    "localPath": "data/lt/media/coats/kazlų-rūda.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:9f12ca05d5efae09",
     "alternatives": [
       {
-        "file": "kretinga.svg",
-        "commons": "kretinga.svg"
+        "file": "kazlų-rūda.svg",
+        "commons": "kazlų-rūda.svg"
       }
     ]
   },
@@ -405,7 +384,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56ba42863562d391",
+    "contentHash": "svg:SVG:c4994a4fb87047a2",
     "alternatives": [
       {
         "file": "kupiskis.svg",
@@ -414,23 +393,23 @@
     ]
   },
   {
-    "name": "Lazdijai",
+    "name": "Kėdainiai",
     "region": "Lithuania",
-    "lat": 54.234722222,
-    "lon": 23.516666666,
-    "file": "Lazdijai COA.svg",
-    "flagFile": "Flag of Lazdijų.png",
+    "lat": 55.283333333,
+    "lon": 23.966666666,
+    "file": "Coat of arms of Kedainiai (Lithuania).svg",
+    "flagFile": "Kėdainių Vėliava.png",
     "tier": "town",
-    "localPath": "data/lt/media/coats/lazdijai.svg",
+    "localPath": "data/lt/media/coats/kėdainiai.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9743f780184a60fc",
+    "contentHash": "svg:SVG:034842ef2b6c680d",
     "alternatives": [
       {
-        "file": "lazdijai.svg",
-        "commons": "lazdijai.svg"
+        "file": "kėdainiai.svg",
+        "commons": "kėdainiai.svg"
       }
     ]
   },
@@ -447,11 +426,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:66e71f0704e360c9",
+    "contentHash": "svg:SVG:a2d7fdabfd17961a",
     "alternatives": [
       {
         "file": "lentvaris.svg",
         "commons": "lentvaris.svg"
+      }
+    ]
+  },
+  {
+    "name": "Marijampolė",
+    "region": "Lithuania",
+    "lat": 54.556666666,
+    "lon": 23.354444444,
+    "file": "Marijampole COA.svg",
+    "flagFile": "Flag of Marijampole.svg",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/marijampolė.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:51d3bb0a91c488ca",
+    "alternatives": [
+      {
+        "file": "marijampolė.svg",
+        "commons": "marijampolė.svg"
       }
     ]
   },
@@ -468,11 +468,53 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62ed239bc3221bc6",
+    "contentHash": "svg:SVG:0f14b941a9920852",
     "alternatives": [
       {
         "file": "mazeikiai.svg",
         "commons": "mazeikiai.svg"
+      }
+    ]
+  },
+  {
+    "name": "Naujoji Akmenė",
+    "region": "Lithuania",
+    "lat": 56.316666666,
+    "lon": 22.883333333,
+    "file": "Naujoji Akmenė COA.svg",
+    "flagFile": "Naujosios Akmenės vėliava.svg",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/naujoji-akmenė.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cf2881cd17b17c19",
+    "alternatives": [
+      {
+        "file": "naujoji-akmenė.svg",
+        "commons": "naujoji-akmenė.svg"
+      }
+    ]
+  },
+  {
+    "name": "Nemenčinė",
+    "region": "Lithuania",
+    "lat": 54.85,
+    "lon": 25.466666666,
+    "file": "Nemenčinė COA.svg",
+    "flagFile": "Flag of Nemenčinė.jpg",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/nemencinė.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:dcd5fbe59f2c29dd",
+    "alternatives": [
+      {
+        "file": "nemencinė.svg",
+        "commons": "nemencinė.svg"
       }
     ]
   },
@@ -489,32 +531,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f372bb4a88d86cbe",
+    "contentHash": "svg:SVG:b08ec96a4f7856fa",
     "alternatives": [
       {
         "file": "obeliai.svg",
         "commons": "obeliai.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pakruojis",
-    "region": "Lithuania",
-    "lat": 55.983333333,
-    "lon": 23.85,
-    "file": "Coat of arms of Pakruojis (Lithuania).svg",
-    "flagFile": "Flag of Pakruojis.gif",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/pakruojis.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9743f780184a60fc",
-    "alternatives": [
-      {
-        "file": "pakruojis.svg",
-        "commons": "pakruojis.svg"
       }
     ]
   },
@@ -531,7 +552,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:649c008c0aa4c2a2",
+    "contentHash": "svg:SVG:e51da9d6c43778a6",
     "alternatives": [
       {
         "file": "pasvalys.svg",
@@ -552,7 +573,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8cfd559658f5446d",
+    "contentHash": "svg:SVG:d1326fc03d70f484",
     "alternatives": [
       {
         "file": "prienai.svg",
@@ -573,7 +594,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "radviliskis.svg",
@@ -594,7 +615,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e3389c2919eeadc",
+    "contentHash": "svg:SVG:2765556a8df650c3",
     "alternatives": [
       {
         "file": "rietavas.svg",
@@ -615,32 +636,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f372bb4a88d86cbe",
+    "contentHash": "svg:SVG:b08ec96a4f7856fa",
     "alternatives": [
       {
         "file": "rokiskis.svg",
         "commons": "rokiskis.svg"
-      }
-    ]
-  },
-  {
-    "name": "Simnas",
-    "region": "Lithuania",
-    "lat": 54.383333333,
-    "lon": 23.65,
-    "file": "Simnas COA.gif",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/simnas.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9743f780184a60fc",
-    "alternatives": [
-      {
-        "file": "simnas.svg",
-        "commons": "simnas.svg"
       }
     ]
   },
@@ -657,7 +657,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:285f873aab681832",
+    "contentHash": "svg:SVG:311fa35835010756",
     "alternatives": [
       {
         "file": "skuodas.svg",
@@ -678,7 +678,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56ba42863562d391",
+    "contentHash": "svg:SVG:c4994a4fb87047a2",
     "alternatives": [
       {
         "file": "subacius.svg",
@@ -699,7 +699,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:40bd7e83e3ddb58d",
+    "contentHash": "svg:SVG:8b8cb68e2b4bc60b",
     "alternatives": [
       {
         "file": "telsiai.svg",
@@ -720,7 +720,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:66e71f0704e360c9",
+    "contentHash": "svg:SVG:a2d7fdabfd17961a",
     "alternatives": [
       {
         "file": "trakai.svg",
@@ -750,27 +750,6 @@
     ]
   },
   {
-    "name": "Viekšniai",
-    "region": "Lithuania",
-    "lat": 56.238888888,
-    "lon": 22.513888888,
-    "file": "LIT Wieksznie COA.jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/vieksniai.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9743f780184a60fc",
-    "alternatives": [
-      {
-        "file": "vieksniai.svg",
-        "commons": "vieksniai.svg"
-      }
-    ]
-  },
-  {
     "name": "Vilkaviškis",
     "region": "Lithuania",
     "lat": 54.666666666,
@@ -783,7 +762,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8f97ac276b245357",
+    "contentHash": "svg:SVG:abc93324897b24c0",
     "alternatives": [
       {
         "file": "vilkaviskis.svg",
@@ -804,7 +783,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c623acb09893e820",
+    "contentHash": "svg:SVG:3b30929b098d15b6",
     "alternatives": [
       {
         "file": "vilkija.svg",
@@ -855,27 +834,6 @@
     ]
   },
   {
-    "name": "Šalčininkai",
-    "region": "Lithuania",
-    "lat": 54.311111111,
-    "lon": 25.380555555,
-    "file": "LIT VL Šalčininkai CoA.svg",
-    "flagFile": "Vaizdas 2024-06-20 150617479.png",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/salcininkai.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9743f780184a60fc",
-    "alternatives": [
-      {
-        "file": "salcininkai.svg",
-        "commons": "salcininkai.svg"
-      }
-    ]
-  },
-  {
     "name": "Šeduva",
     "region": "Lithuania",
     "lat": 55.766666666,
@@ -888,7 +846,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "seduva.svg",
@@ -909,7 +867,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:52496b0df31b3ea8",
+    "contentHash": "svg:SVG:2192536dbe960fb3",
     "alternatives": [
       {
         "file": "siauliai.svg",
@@ -930,7 +888,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d5bb111997b65890",
+    "contentHash": "svg:SVG:cf1c4109b890995a",
     "alternatives": [
       {
         "file": "sirvintos.svg",
@@ -951,7 +909,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2a6e916a907b770",
+    "contentHash": "svg:SVG:6f30784c9ba12582",
     "alternatives": [
       {
         "file": "svencionys.svg",
@@ -972,7 +930,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:eb13af8bce32237e",
+    "contentHash": "svg:SVG:6f4569ba413e8d06",
     "alternatives": [
       {
         "file": "ziezmariai.svg",
@@ -993,32 +951,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62f417de8eab0d1a",
+    "contentHash": "svg:SVG:1e39af4b0dff441c",
     "alternatives": [
       {
         "file": "adomava.svg",
         "commons": "adomava.svg"
-      }
-    ]
-  },
-  {
-    "name": "Akmeniškiai",
-    "region": "Lithuania",
-    "lat": 55.31027778,
-    "lon": 21.84666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/akmeniskiai.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:93558f68b01fbc1f",
-    "alternatives": [
-      {
-        "file": "akmeniskiai.svg",
-        "commons": "akmeniskiai.svg"
       }
     ]
   },
@@ -1035,7 +972,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "aleksandrija-siauliai.svg",
@@ -1077,7 +1014,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:84b047639b4cdfa9",
+    "contentHash": "svg:SVG:86b7744d30395d7d",
     "alternatives": [
       {
         "file": "alesninkai.svg",
@@ -1119,7 +1056,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8cfd559658f5446d",
+    "contentHash": "svg:SVG:d1326fc03d70f484",
     "alternatives": [
       {
         "file": "alsininkai.svg",
@@ -1140,7 +1077,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "amaliai-siauliai.svg",
@@ -1161,7 +1098,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f372bb4a88d86cbe",
+    "contentHash": "svg:SVG:b08ec96a4f7856fa",
     "alternatives": [
       {
         "file": "anapolis-rokiskis.svg",
@@ -1203,7 +1140,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2ec871c93f8f428a",
+    "contentHash": "svg:SVG:72643d4ece75a361",
     "alternatives": [
       {
         "file": "anglininkai.svg",
@@ -1224,7 +1161,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:66e71f0704e360c9",
+    "contentHash": "svg:SVG:a2d7fdabfd17961a",
     "alternatives": [
       {
         "file": "antakalnis-trakai.svg",
@@ -1245,7 +1182,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62ed239bc3221bc6",
+    "contentHash": "svg:SVG:0f14b941a9920852",
     "alternatives": [
       {
         "file": "antanava-mazeikiai.svg",
@@ -1266,7 +1203,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6cde546168ae9588",
+    "contentHash": "svg:SVG:f72427216a5ffbb1",
     "alternatives": [
       {
         "file": "antatilciai.svg",
@@ -1308,7 +1245,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5a9969de544f8bb",
+    "contentHash": "svg:SVG:48cbbc5e63e1b260",
     "alternatives": [
       {
         "file": "apusinai.svg",
@@ -1329,7 +1266,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "armeniskiai.svg",
@@ -1350,7 +1287,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8acb0f348d31a733",
+    "contentHash": "svg:SVG:83267e39ce4108b5",
     "alternatives": [
       {
         "file": "arnionys.svg",
@@ -1371,7 +1308,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "asteikiai.svg",
@@ -1392,7 +1329,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "asteikiai-radviliskis.svg",
@@ -1413,7 +1350,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56ba42863562d391",
+    "contentHash": "svg:SVG:c4994a4fb87047a2",
     "alternatives": [
       {
         "file": "astravai.svg",
@@ -1434,7 +1371,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4952e24d15715bf0",
+    "contentHash": "svg:SVG:f0feec706c51b4c3",
     "alternatives": [
       {
         "file": "aukstadvaris.svg",
@@ -1497,7 +1434,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "aukstuoliai-siauliai.svg",
@@ -1518,7 +1455,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2a6e916a907b770",
+    "contentHash": "svg:SVG:6f30784c9ba12582",
     "alternatives": [
       {
         "file": "aucynos.svg",
@@ -1560,7 +1497,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8cfd559658f5446d",
+    "contentHash": "svg:SVG:d1326fc03d70f484",
     "alternatives": [
       {
         "file": "asminta.svg",
@@ -1581,7 +1518,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d7ca288caf62aa9c",
+    "contentHash": "svg:SVG:4ed78565b5f34b98",
     "alternatives": [
       {
         "file": "azupieciai.svg",
@@ -1602,7 +1539,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "bacaiciai.svg",
@@ -1623,7 +1560,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "bagdonai.svg",
@@ -1665,7 +1602,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56ba42863562d391",
+    "contentHash": "svg:SVG:c4994a4fb87047a2",
     "alternatives": [
       {
         "file": "bagdonys.svg",
@@ -1686,7 +1623,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "bajoraliai.svg",
@@ -1707,7 +1644,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2ec871c93f8f428a",
+    "contentHash": "svg:SVG:72643d4ece75a361",
     "alternatives": [
       {
         "file": "balandiskiai.svg",
@@ -1728,7 +1665,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6cde546168ae9588",
+    "contentHash": "svg:SVG:f72427216a5ffbb1",
     "alternatives": [
       {
         "file": "baleliai.svg",
@@ -1749,7 +1686,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:469e6bb74dc0627a",
+    "contentHash": "svg:SVG:7114db54838bc743",
     "alternatives": [
       {
         "file": "baltrusiai.svg",
@@ -1770,7 +1707,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7e6e388059ccaecc",
+    "contentHash": "svg:SVG:b29e8c54dda71ddd",
     "alternatives": [
       {
         "file": "banioniai.svg",
@@ -1791,7 +1728,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6cde546168ae9588",
+    "contentHash": "svg:SVG:f72427216a5ffbb1",
     "alternatives": [
       {
         "file": "barboriskis.svg",
@@ -1812,7 +1749,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "barkeliai.svg",
@@ -1833,7 +1770,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d5bb111997b65890",
+    "contentHash": "svg:SVG:cf1c4109b890995a",
     "alternatives": [
       {
         "file": "bartkuskis.svg",
@@ -1854,7 +1791,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8f97ac276b245357",
+    "contentHash": "svg:SVG:abc93324897b24c0",
     "alternatives": [
       {
         "file": "bartninkai.svg",
@@ -1896,7 +1833,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4a8688186ec4b191",
+    "contentHash": "svg:SVG:e0a0e77baa25a0af",
     "alternatives": [
       {
         "file": "batniava.svg",
@@ -1917,7 +1854,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "bebirvai.svg",
@@ -1938,7 +1875,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62f417de8eab0d1a",
+    "contentHash": "svg:SVG:1e39af4b0dff441c",
     "alternatives": [
       {
         "file": "bernatoniai.svg",
@@ -1959,7 +1896,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5a9969de544f8bb",
+    "contentHash": "svg:SVG:48cbbc5e63e1b260",
     "alternatives": [
       {
         "file": "berteskiai.svg",
@@ -1980,7 +1917,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6cde546168ae9588",
+    "contentHash": "svg:SVG:f72427216a5ffbb1",
     "alternatives": [
       {
         "file": "berzgainiai.svg",
@@ -2001,7 +1938,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6724d9083b64392a",
+    "contentHash": "svg:SVG:3cda003c1a439572",
     "alternatives": [
       {
         "file": "berstininkai.svg",
@@ -2043,7 +1980,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56ba42863562d391",
+    "contentHash": "svg:SVG:c4994a4fb87047a2",
     "alternatives": [
       {
         "file": "birieciai.svg",
@@ -2064,7 +2001,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6724d9083b64392a",
+    "contentHash": "svg:SVG:3cda003c1a439572",
     "alternatives": [
       {
         "file": "birstoniskiai.svg",
@@ -2085,7 +2022,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2ec871c93f8f428a",
+    "contentHash": "svg:SVG:72643d4ece75a361",
     "alternatives": [
       {
         "file": "bitniskiai.svg",
@@ -2106,7 +2043,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56ba42863562d391",
+    "contentHash": "svg:SVG:c4994a4fb87047a2",
     "alternatives": [
       {
         "file": "brakniai.svg",
@@ -2127,7 +2064,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "bridai.svg",
@@ -2148,7 +2085,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1d784129f2c070d9",
+    "contentHash": "svg:SVG:f7f60efc48631b1c",
     "alternatives": [
       {
         "file": "bubiai-siauliai.svg",
@@ -2190,7 +2127,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "buitkiskiai.svg",
@@ -2211,7 +2148,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:865d7b6da555886b",
+    "contentHash": "svg:SVG:31609165cb3a81ab",
     "alternatives": [
       {
         "file": "bulotai.svg",
@@ -2232,7 +2169,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "bulzgeniskiai.svg",
@@ -2253,7 +2190,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2a6e916a907b770",
+    "contentHash": "svg:SVG:6f30784c9ba12582",
     "alternatives": [
       {
         "file": "burbos.svg",
@@ -2274,7 +2211,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2ec871c93f8f428a",
+    "contentHash": "svg:SVG:72643d4ece75a361",
     "alternatives": [
       {
         "file": "butautai-birzai.svg",
@@ -2316,7 +2253,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2a6e916a907b770",
+    "contentHash": "svg:SVG:6f30784c9ba12582",
     "alternatives": [
       {
         "file": "cirkliskis.svg",
@@ -2337,7 +2274,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56ba42863562d391",
+    "contentHash": "svg:SVG:c4994a4fb87047a2",
     "alternatives": [
       {
         "file": "dabramisliai.svg",
@@ -2358,7 +2295,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "dainiai-ii.svg",
@@ -2379,7 +2316,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "dainos.svg",
@@ -2400,7 +2337,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "dargaiciai-siauliai.svg",
@@ -2442,7 +2379,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "dargiai-jurbarkas.svg",
@@ -2463,7 +2400,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62ed239bc3221bc6",
+    "contentHash": "svg:SVG:0f14b941a9920852",
     "alternatives": [
       {
         "file": "darguziskiai.svg",
@@ -2505,7 +2442,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "degimas-jurbarkas.svg",
@@ -2568,7 +2505,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "dimitravas.svg",
@@ -2589,7 +2526,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "dimsiai.svg",
@@ -2631,7 +2568,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5a9969de544f8bb",
+    "contentHash": "svg:SVG:48cbbc5e63e1b260",
     "alternatives": [
       {
         "file": "dobrastis.svg",
@@ -2652,7 +2589,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "domantai-jurbarkas.svg",
@@ -2673,7 +2610,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2a6e916a907b770",
+    "contentHash": "svg:SVG:6f30784c9ba12582",
     "alternatives": [
       {
         "file": "druziliai.svg",
@@ -2694,7 +2631,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f372bb4a88d86cbe",
+    "contentHash": "svg:SVG:b08ec96a4f7856fa",
     "alternatives": [
       {
         "file": "duokiskis.svg",
@@ -2715,7 +2652,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "dziaugiai.svg",
@@ -2736,7 +2673,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "eimuciai-jurbarkas.svg",
@@ -2757,7 +2694,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06c0fb49fc4dcb6f",
+    "contentHash": "svg:SVG:c0afd0275fefc46f",
     "alternatives": [
       {
         "file": "eivydai.svg",
@@ -2862,7 +2799,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06c0fb49fc4dcb6f",
+    "contentHash": "svg:SVG:c0afd0275fefc46f",
     "alternatives": [
       {
         "file": "gandinga.svg",
@@ -3030,7 +2967,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6724d9083b64392a",
+    "contentHash": "svg:SVG:3cda003c1a439572",
     "alternatives": [
       {
         "file": "giegzdai.svg",
@@ -3051,7 +2988,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "gilaiciai.svg",
@@ -3072,7 +3009,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "gilvyciai.svg",
@@ -3135,7 +3072,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06c0fb49fc4dcb6f",
+    "contentHash": "svg:SVG:c0afd0275fefc46f",
     "alternatives": [
       {
         "file": "glaudziai.svg",
@@ -3156,7 +3093,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:285f873aab681832",
+    "contentHash": "svg:SVG:311fa35835010756",
     "alternatives": [
       {
         "file": "gonaiciai.svg",
@@ -3177,7 +3114,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "gosteliskiai.svg",
@@ -3198,7 +3135,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "grabsyciai.svg",
@@ -3240,7 +3177,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d7ca288caf62aa9c",
+    "contentHash": "svg:SVG:4ed78565b5f34b98",
     "alternatives": [
       {
         "file": "griezionys-anyksciai.svg",
@@ -3261,7 +3198,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6724d9083b64392a",
+    "contentHash": "svg:SVG:3cda003c1a439572",
     "alternatives": [
       {
         "file": "grigolaiciai.svg",
@@ -3303,7 +3240,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8cfd559658f5446d",
+    "contentHash": "svg:SVG:d1326fc03d70f484",
     "alternatives": [
       {
         "file": "griskamurgis.svg",
@@ -3324,7 +3261,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62ed239bc3221bc6",
+    "contentHash": "svg:SVG:0f14b941a9920852",
     "alternatives": [
       {
         "file": "gudai-mazeikiai.svg",
@@ -3345,7 +3282,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5a9969de544f8bb",
+    "contentHash": "svg:SVG:48cbbc5e63e1b260",
     "alternatives": [
       {
         "file": "gudai-raseiniai.svg",
@@ -3366,7 +3303,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5a9969de544f8bb",
+    "contentHash": "svg:SVG:48cbbc5e63e1b260",
     "alternatives": [
       {
         "file": "gyliai-raseiniai.svg",
@@ -3492,7 +3429,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "jusaiciai.svg",
@@ -3513,7 +3450,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6de069aeacb31f25",
+    "contentHash": "svg:SVG:b7b16558ea12a748",
     "alternatives": [
       {
         "file": "juseviciai.svg",
@@ -3534,7 +3471,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d5bb111997b65890",
+    "contentHash": "svg:SVG:cf1c4109b890995a",
     "alternatives": [
       {
         "file": "kabalda.svg",
@@ -3576,7 +3513,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "kalnalis.svg",
@@ -3597,7 +3534,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "kalnelio-grazioniai.svg",
@@ -3618,7 +3555,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:19eb04fdbd9c55ea",
+    "contentHash": "svg:SVG:1b4f2bc5ed538f9a",
     "alternatives": [
       {
         "file": "kalnieciai.svg",
@@ -3660,7 +3597,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "kalno-grikstai.svg",
@@ -3681,7 +3618,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06c0fb49fc4dcb6f",
+    "contentHash": "svg:SVG:c0afd0275fefc46f",
     "alternatives": [
       {
         "file": "kantauciai.svg",
@@ -3723,7 +3660,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aebb6d3ff9c8657b",
+    "contentHash": "svg:SVG:c996e5af542b29d7",
     "alternatives": [
       {
         "file": "karmazinai.svg",
@@ -3744,7 +3681,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e3389c2919eeadc",
+    "contentHash": "svg:SVG:2765556a8df650c3",
     "alternatives": [
       {
         "file": "kaupos.svg",
@@ -3765,7 +3702,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "kavoliai-ii.svg",
@@ -3786,7 +3723,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f372bb4a88d86cbe",
+    "contentHash": "svg:SVG:b08ec96a4f7856fa",
     "alternatives": [
       {
         "file": "kavoliskis.svg",
@@ -3828,7 +3765,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f372bb4a88d86cbe",
+    "contentHash": "svg:SVG:b08ec96a4f7856fa",
     "alternatives": [
       {
         "file": "kiemiskiai.svg",
@@ -3849,7 +3786,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8f97ac276b245357",
+    "contentHash": "svg:SVG:abc93324897b24c0",
     "alternatives": [
       {
         "file": "klausuciai.svg",
@@ -3870,7 +3807,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6724d9083b64392a",
+    "contentHash": "svg:SVG:3cda003c1a439572",
     "alternatives": [
       {
         "file": "kovgiriai.svg",
@@ -3891,7 +3828,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "kretingsodis.svg",
@@ -3912,7 +3849,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9390fee3a3f93b96",
+    "contentHash": "svg:SVG:9b18724e76eae098",
     "alternatives": [
       {
         "file": "kruonis.svg",
@@ -3933,7 +3870,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:285f873aab681832",
+    "contentHash": "svg:SVG:311fa35835010756",
     "alternatives": [
       {
         "file": "kulai-i.svg",
@@ -3954,7 +3891,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:285f873aab681832",
+    "contentHash": "svg:SVG:311fa35835010756",
     "alternatives": [
       {
         "file": "kulaliai.svg",
@@ -3975,7 +3912,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4a8688186ec4b191",
+    "contentHash": "svg:SVG:e0a0e77baa25a0af",
     "alternatives": [
       {
         "file": "kuras-kaimas.svg",
@@ -3996,7 +3933,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a3253162e4d129d8",
+    "contentHash": "svg:SVG:096bfeb0f39ae2e5",
     "alternatives": [
       {
         "file": "lapgirys.svg",
@@ -4017,7 +3954,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e3389c2919eeadc",
+    "contentHash": "svg:SVG:2765556a8df650c3",
     "alternatives": [
       {
         "file": "laurynaiciai.svg",
@@ -4080,7 +4017,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:eb13af8bce32237e",
+    "contentHash": "svg:SVG:6f4569ba413e8d06",
     "alternatives": [
       {
         "file": "lasiniai-kaisiadorys.svg",
@@ -4143,7 +4080,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "lemantiskiai.svg",
@@ -4164,7 +4101,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "lenkciai-i.svg",
@@ -4185,7 +4122,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6cde546168ae9588",
+    "contentHash": "svg:SVG:f72427216a5ffbb1",
     "alternatives": [
       {
         "file": "leonpolis.svg",
@@ -4206,7 +4143,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "liaudiskiai.svg",
@@ -4227,7 +4164,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6724d9083b64392a",
+    "contentHash": "svg:SVG:3cda003c1a439572",
     "alternatives": [
       {
         "file": "lindikai.svg",
@@ -4290,7 +4227,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e3389c2919eeadc",
+    "contentHash": "svg:SVG:2765556a8df650c3",
     "alternatives": [
       {
         "file": "lopaiciai.svg",
@@ -4332,7 +4269,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:83797d62db253ee5",
+    "contentHash": "svg:SVG:32085ca7be01014e",
     "alternatives": [
       {
         "file": "maciuiciai.svg",
@@ -4395,7 +4332,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "mantviliai-ii.svg",
@@ -4416,7 +4353,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "margavoniai.svg",
@@ -4437,7 +4374,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:52496b0df31b3ea8",
+    "contentHash": "svg:SVG:2192536dbe960fb3",
     "alternatives": [
       {
         "file": "margiai-siauliai.svg",
@@ -4479,7 +4416,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6fa48471889fe8db",
+    "contentHash": "svg:SVG:f7be9aea566444bd",
     "alternatives": [
       {
         "file": "mateikonys.svg",
@@ -4500,7 +4437,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "mazieji-zalimai.svg",
@@ -4521,7 +4458,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7e6e388059ccaecc",
+    "contentHash": "svg:SVG:b29e8c54dda71ddd",
     "alternatives": [
       {
         "file": "mediniai.svg",
@@ -4542,7 +4479,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:578adf9e060b9708",
+    "contentHash": "svg:SVG:ce95eafe9a267b83",
     "alternatives": [
       {
         "file": "miskiniai.svg",
@@ -4563,7 +4500,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "motaiciai.svg",
@@ -4584,7 +4521,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7e6e388059ccaecc",
+    "contentHash": "svg:SVG:b29e8c54dda71ddd",
     "alternatives": [
       {
         "file": "narteikiai.svg",
@@ -4626,7 +4563,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5a9969de544f8bb",
+    "contentHash": "svg:SVG:48cbbc5e63e1b260",
     "alternatives": [
       {
         "file": "nemaksciai.svg",
@@ -4647,7 +4584,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f92c840d8dbd1b4b",
+    "contentHash": "svg:SVG:d9b5d122c6922b65",
     "alternatives": [
       {
         "file": "neringa.svg",
@@ -4668,7 +4605,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f8da2984c48c41c",
+    "contentHash": "svg:SVG:3ab0ed8ba262f393",
     "alternatives": [
       {
         "file": "neveronys.svg",
@@ -4689,7 +4626,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "noliskiai.svg",
@@ -4710,7 +4647,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:66e71f0704e360c9",
+    "contentHash": "svg:SVG:a2d7fdabfd17961a",
     "alternatives": [
       {
         "file": "onuskis.svg",
@@ -4794,7 +4731,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "pakalniskiai.svg",
@@ -4815,7 +4752,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6724d9083b64392a",
+    "contentHash": "svg:SVG:3cda003c1a439572",
     "alternatives": [
       {
         "file": "pakamoniai.svg",
@@ -4899,7 +4836,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "paparciai-jurbarkas.svg",
@@ -4920,7 +4857,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "paraudziai-bubiai.svg",
@@ -4941,7 +4878,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:66e71f0704e360c9",
+    "contentHash": "svg:SVG:a2d7fdabfd17961a",
     "alternatives": [
       {
         "file": "pasamavis.svg",
@@ -4983,7 +4920,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2ec871c93f8f428a",
+    "contentHash": "svg:SVG:72643d4ece75a361",
     "alternatives": [
       {
         "file": "pasvalieciai.svg",
@@ -5025,7 +4962,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "paupstaliai.svg",
@@ -5046,7 +4983,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "pavidaujys-ii.svg",
@@ -5067,7 +5004,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "pavidaujys-iii.svg",
@@ -5088,7 +5025,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aebb6d3ff9c8657b",
+    "contentHash": "svg:SVG:c996e5af542b29d7",
     "alternatives": [
       {
         "file": "pavilnojys.svg",
@@ -5109,7 +5046,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "pavisciovys.svg",
@@ -5151,7 +5088,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5a9969de544f8bb",
+    "contentHash": "svg:SVG:48cbbc5e63e1b260",
     "alternatives": [
       {
         "file": "pasaltuonys-i.svg",
@@ -5172,7 +5109,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "pasusvys.svg",
@@ -5193,32 +5130,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1b4fb2408400e6d8",
+    "contentHash": "svg:SVG:aff463fd08e4a5e8",
     "alternatives": [
       {
         "file": "pazeimenys.svg",
         "commons": "pazeimenys.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pervalka",
-    "region": "Lithuania",
-    "lat": 55.41472222,
-    "lon": 21.0975,
-    "file": "Symbols of Neringa (Pervalka).svg",
-    "flagFile": "Symbols of Neringa (Pervalka).svg",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/pervalka.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:035369559cf5aed8",
-    "alternatives": [
-      {
-        "file": "pervalka.svg",
-        "commons": "pervalka.svg"
       }
     ]
   },
@@ -5256,7 +5172,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "petrikaiciai.svg",
@@ -5277,7 +5193,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6cde546168ae9588",
+    "contentHash": "svg:SVG:f72427216a5ffbb1",
     "alternatives": [
       {
         "file": "petronys.svg",
@@ -5298,7 +5214,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2a6e916a907b770",
+    "contentHash": "svg:SVG:6f30784c9ba12582",
     "alternatives": [
       {
         "file": "petruskos-svencionys.svg",
@@ -5361,7 +5277,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "pjauniai.svg",
@@ -5403,7 +5319,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "prysmanciai.svg",
@@ -5424,7 +5340,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:285f873aab681832",
+    "contentHash": "svg:SVG:311fa35835010756",
     "alternatives": [
       {
         "file": "puodkaliai.svg",
@@ -5445,7 +5361,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2388ee56a046da5f",
+    "contentHash": "svg:SVG:cf2881cd17b17c19",
     "alternatives": [
       {
         "file": "purviai.svg",
@@ -5487,7 +5403,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "raguviskiai.svg",
@@ -5508,7 +5424,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4a8688186ec4b191",
+    "contentHash": "svg:SVG:e0a0e77baa25a0af",
     "alternatives": [
       {
         "file": "raziai.svg",
@@ -5529,7 +5445,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "rokoniai.svg",
@@ -5571,32 +5487,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5a9969de544f8bb",
+    "contentHash": "svg:SVG:48cbbc5e63e1b260",
     "alternatives": [
       {
         "file": "rudziai-raseiniai.svg",
         "commons": "rudziai-raseiniai.svg"
-      }
-    ]
-  },
-  {
-    "name": "Rykantai",
-    "region": "Lithuania",
-    "lat": 54.716666666,
-    "lon": 24.983333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/rykantai.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:73d8aab9eb8d0312",
-    "alternatives": [
-      {
-        "file": "rykantai.svg",
-        "commons": "rykantai.svg"
       }
     ]
   },
@@ -5613,7 +5508,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:179dabdc9db661b6",
+    "contentHash": "svg:SVG:8ecafdcf8b315daf",
     "alternatives": [
       {
         "file": "salakas.svg",
@@ -5634,7 +5529,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8acb0f348d31a733",
+    "contentHash": "svg:SVG:83267e39ce4108b5",
     "alternatives": [
       {
         "file": "saukiskiai.svg",
@@ -5676,7 +5571,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "sausgiriai.svg",
@@ -5718,7 +5613,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56ba42863562d391",
+    "contentHash": "svg:SVG:c4994a4fb87047a2",
     "alternatives": [
       {
         "file": "senasis-subacius.svg",
@@ -5739,7 +5634,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "sidabravas.svg",
@@ -5781,7 +5676,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56ba42863562d391",
+    "contentHash": "svg:SVG:c4994a4fb87047a2",
     "alternatives": [
       {
         "file": "skapiskio-gelezinkelio-stotis.svg",
@@ -5802,7 +5697,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "skaudaliai.svg",
@@ -5823,7 +5718,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "skirsnemuniskiai-i.svg",
@@ -5844,7 +5739,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62ed239bc3221bc6",
+    "contentHash": "svg:SVG:0f14b941a9920852",
     "alternatives": [
       {
         "file": "skuodiskiai.svg",
@@ -5886,7 +5781,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "slisukai.svg",
@@ -5907,7 +5802,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6cde546168ae9588",
+    "contentHash": "svg:SVG:f72427216a5ffbb1",
     "alternatives": [
       {
         "file": "sliziai.svg",
@@ -5928,7 +5823,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "spaudziai-siauliai.svg",
@@ -5970,7 +5865,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:66e71f0704e360c9",
+    "contentHash": "svg:SVG:a2d7fdabfd17961a",
     "alternatives": [
       {
         "file": "spindzius-kaimas.svg",
@@ -5991,7 +5886,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2a6e916a907b770",
+    "contentHash": "svg:SVG:6f30784c9ba12582",
     "alternatives": [
       {
         "file": "stanislavavas.svg",
@@ -6012,7 +5907,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "steponava-jurbarkas.svg",
@@ -6096,7 +5991,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8acb0f348d31a733",
+    "contentHash": "svg:SVG:83267e39ce4108b5",
     "alternatives": [
       {
         "file": "suginciai.svg",
@@ -6138,7 +6033,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2a6e916a907b770",
+    "contentHash": "svg:SVG:6f30784c9ba12582",
     "alternatives": [
       {
         "file": "tadarina-i.svg",
@@ -6159,7 +6054,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a3253162e4d129d8",
+    "contentHash": "svg:SVG:096bfeb0f39ae2e5",
     "alternatives": [
       {
         "file": "tarvydai-pakruojis.svg",
@@ -6180,7 +6075,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:748b58f2b50ea855",
+    "contentHash": "svg:SVG:bb929f12b3641e47",
     "alternatives": [
       {
         "file": "taukuociai.svg",
@@ -6201,7 +6096,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6724d9083b64392a",
+    "contentHash": "svg:SVG:3cda003c1a439572",
     "alternatives": [
       {
         "file": "timsriai.svg",
@@ -6222,7 +6117,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4a8688186ec4b191",
+    "contentHash": "svg:SVG:e0a0e77baa25a0af",
     "alternatives": [
       {
         "file": "tirkiliskiai.svg",
@@ -6264,7 +6159,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8acb0f348d31a733",
+    "contentHash": "svg:SVG:83267e39ce4108b5",
     "alternatives": [
       {
         "file": "traniskiai.svg",
@@ -6285,7 +6180,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:412dd523a901c122",
+    "contentHash": "svg:SVG:a1da8f94d2e06a38",
     "alternatives": [
       {
         "file": "trauleiniai.svg",
@@ -6348,7 +6243,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:43abc5f946a9c08c",
+    "contentHash": "svg:SVG:d045fc3732f81a04",
     "alternatives": [
       {
         "file": "tuzai.svg",
@@ -6369,7 +6264,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aebb6d3ff9c8657b",
+    "contentHash": "svg:SVG:c996e5af542b29d7",
     "alternatives": [
       {
         "file": "uosininkai.svg",
@@ -6411,7 +6306,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "uzkalniai-jurbarkas.svg",
@@ -6453,7 +6348,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8cfd559658f5446d",
+    "contentHash": "svg:SVG:d1326fc03d70f484",
     "alternatives": [
       {
         "file": "uzuguostis.svg",
@@ -6495,7 +6390,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5a9969de544f8bb",
+    "contentHash": "svg:SVG:48cbbc5e63e1b260",
     "alternatives": [
       {
         "file": "vailabai.svg",
@@ -6516,7 +6411,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4a8688186ec4b191",
+    "contentHash": "svg:SVG:e0a0e77baa25a0af",
     "alternatives": [
       {
         "file": "valmantiskiai.svg",
@@ -6537,7 +6432,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "valuckai.svg",
@@ -6558,7 +6453,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d95a5fc6e4ec15a4",
+    "contentHash": "svg:SVG:4fcc034d1a3c54ed",
     "alternatives": [
       {
         "file": "velzys.svg",
@@ -6579,7 +6474,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6cde546168ae9588",
+    "contentHash": "svg:SVG:f72427216a5ffbb1",
     "alternatives": [
       {
         "file": "vidiskiai.svg",
@@ -6621,7 +6516,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "vilniskiai.svg",
@@ -6684,7 +6579,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8acb0f348d31a733",
+    "contentHash": "svg:SVG:83267e39ce4108b5",
     "alternatives": [
       {
         "file": "vymanciai.svg",
@@ -6705,7 +6600,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:285f873aab681832",
+    "contentHash": "svg:SVG:311fa35835010756",
     "alternatives": [
       {
         "file": "ylakaiciai.svg",
@@ -6726,7 +6621,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "zagriauzis.svg",
@@ -6768,7 +6663,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "cepaiciai-jurbarkas.svg",
@@ -6831,7 +6726,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6fa48471889fe8db",
+    "contentHash": "svg:SVG:f7be9aea566444bd",
     "alternatives": [
       {
         "file": "salcininkai-kaimas.svg",
@@ -6873,7 +6768,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "sambarava.svg",
@@ -6936,7 +6831,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:285f873aab681832",
+    "contentHash": "svg:SVG:311fa35835010756",
     "alternatives": [
       {
         "file": "satraminiai.svg",
@@ -6957,7 +6852,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56ba42863562d391",
+    "contentHash": "svg:SVG:c4994a4fb87047a2",
     "alternatives": [
       {
         "file": "saukliskiai.svg",
@@ -6978,7 +6873,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:285f873aab681832",
+    "contentHash": "svg:SVG:311fa35835010756",
     "alternatives": [
       {
         "file": "saucikiai-skuodas.svg",
@@ -7062,7 +6957,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4a8688186ec4b191",
+    "contentHash": "svg:SVG:e0a0e77baa25a0af",
     "alternatives": [
       {
         "file": "silelis.svg",
@@ -7104,7 +6999,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "simkaiciai-kaimas.svg",
@@ -7125,7 +7020,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4a8688186ec4b191",
+    "contentHash": "svg:SVG:e0a0e77baa25a0af",
     "alternatives": [
       {
         "file": "siuliai.svg",
@@ -7146,7 +7041,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e3389c2919eeadc",
+    "contentHash": "svg:SVG:2765556a8df650c3",
     "alternatives": [
       {
         "file": "siurnokai.svg",
@@ -7167,7 +7062,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6e5064530f9bb3a0",
+    "contentHash": "svg:SVG:93c4678c297f1714",
     "alternatives": [
       {
         "file": "skerspyliai.svg",
@@ -7188,7 +7083,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4a8688186ec4b191",
+    "contentHash": "svg:SVG:e0a0e77baa25a0af",
     "alternatives": [
       {
         "file": "slienava.svg",
@@ -7251,7 +7146,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2a6e916a907b770",
+    "contentHash": "svg:SVG:6f30784c9ba12582",
     "alternatives": [
       {
         "file": "sutonys.svg",
@@ -7293,7 +7188,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6724d9083b64392a",
+    "contentHash": "svg:SVG:3cda003c1a439572",
     "alternatives": [
       {
         "file": "zagmantai.svg",
@@ -7314,7 +7209,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8acb0f348d31a733",
+    "contentHash": "svg:SVG:83267e39ce4108b5",
     "alternatives": [
       {
         "file": "zankiskiai.svg",
@@ -7377,7 +7272,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:66e71f0704e360c9",
+    "contentHash": "svg:SVG:a2d7fdabfd17961a",
     "alternatives": [
       {
         "file": "zemieji-semeniukai.svg",
@@ -7398,7 +7293,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2a6e916a907b770",
+    "contentHash": "svg:SVG:6f30784c9ba12582",
     "alternatives": [
       {
         "file": "zingiai-svencionys.svg",
@@ -7419,7 +7314,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62ed239bc3221bc6",
+    "contentHash": "svg:SVG:0f14b941a9920852",
     "alternatives": [
       {
         "file": "ziogaiciai.svg",
@@ -7440,7 +7335,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06c0fb49fc4dcb6f",
+    "contentHash": "svg:SVG:c0afd0275fefc46f",
     "alternatives": [
       {
         "file": "zlibinai.svg",
@@ -7470,6 +7365,178 @@
     ]
   },
   {
+    "name": "Žeimelis",
+    "region": "Lithuania",
+    "lat": 56.275,
+    "lon": 23.997,
+    "file": "Coat of arms of Žeimelis.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/zeimelis.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x600:9b1965077676e5b8",
+    "alternatives": [
+      {
+        "file": "zeimelis.jpg",
+        "commons": "zeimelis.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dusetos",
+    "region": "Lithuania",
+    "lat": 55.75,
+    "lon": 25.85,
+    "file": "Dusetos COA.gif",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/dusetos.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:485x600:7f1223f5c5a190a5",
+    "alternatives": [
+      {
+        "file": "dusetos.jpg",
+        "commons": "dusetos.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dūkštas",
+    "region": "Lithuania",
+    "lat": 55.516666666,
+    "lon": 26.316666666,
+    "file": "Dukstoherbas.PNG",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/dūkstas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:501x600:b86a99f1ce86311f",
+    "alternatives": [
+      {
+        "file": "dūkstas.jpg",
+        "commons": "dūkstas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Gelgaudiškis",
+    "region": "Lithuania",
+    "lat": 55.075,
+    "lon": 22.975,
+    "file": "Gelgaudiskis COA.gif",
+    "flagFile": "Flag of Gelgaudiškis.gif",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/gelgaudiskis.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:518x600:ce72f777fa44fe8b",
+    "alternatives": [
+      {
+        "file": "gelgaudiskis.jpg",
+        "commons": "gelgaudiskis.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Gražiškiai",
+    "region": "Lithuania",
+    "lat": 54.46944444,
+    "lon": 22.92222222,
+    "file": "Graziskiai COA.gif",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/graziskiai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:492x600:c2b779b58c600e7a",
+    "alternatives": [
+      {
+        "file": "graziskiai.jpg",
+        "commons": "graziskiai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Joniškėlis",
+    "region": "Lithuania",
+    "lat": 56.025,
+    "lon": 24.169444444,
+    "file": "LIT Johaniszkiele COA.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/joniskėlis.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:496x600:8d412ae283e51726",
+    "alternatives": [
+      {
+        "file": "joniskėlis.jpg",
+        "commons": "joniskėlis.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kaunas",
+    "region": "Lithuania",
+    "lat": 54.9,
+    "lon": 23.933333333,
+    "file": "Coat of Arms of Kaunas.svg",
+    "flagFile": "LTU Kaunas flag.svg",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/kaunas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:507x600:dc4acadfe1c5f05c",
+    "alternatives": [
+      {
+        "file": "kaunas.alt1.svg",
+        "commons": "kaunas.alt1.svg"
+      },
+      {
+        "file": "kaunas.jpg",
+        "commons": "kaunas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kybartai",
+    "region": "Lithuania",
+    "lat": 54.638888888,
+    "lon": 22.755555555,
+    "file": "Kybartai COA.gif",
+    "flagFile": "Flag of Kybartai.gif",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/kybartai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:514x600:5543b3f93027a279",
+    "alternatives": [
+      {
+        "file": "kybartai.jpg",
+        "commons": "kybartai.jpg"
+      }
+    ]
+  },
+  {
     "name": "Linkuva",
     "region": "Lithuania",
     "lat": 56.083333333,
@@ -7482,7 +7549,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:686x800:3572dd368e5f8c4c",
+    "contentHash": "jpg:514x600:a42d691eb484bb01",
     "alternatives": [
       {
         "file": "linkuva.jpg",
@@ -7491,317 +7558,69 @@
     ]
   },
   {
-    "name": "Bijotai",
+    "name": "Salantai",
     "region": "Lithuania",
-    "lat": 55.469,
-    "lon": 22.575,
-    "file": "Bijotuherbas.PNG",
+    "lat": 56.058333333,
+    "lon": 21.566666666,
+    "file": "Salantai COA.gif",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/bijotai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:662x800:96beab77943445ca",
-    "alternatives": [
-      {
-        "file": "bijotai.jpg",
-        "commons": "bijotai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Eržvilkas",
-    "region": "Lithuania",
-    "lat": 55.26388889,
-    "lon": 22.70833333,
-    "file": "Erzvilkas COA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/erzvilkas.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:659x800:a1d902cb4cffe0d8",
-    "alternatives": [
-      {
-        "file": "erzvilkas.jpg",
-        "commons": "erzvilkas.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Imbradas",
-    "region": "Lithuania",
-    "lat": 55.775,
-    "lon": 26.117,
-    "file": "Imbradas COA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/imbradas.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:660x800:ce160777c55de2ab",
-    "alternatives": [
-      {
-        "file": "imbradas.jpg",
-        "commons": "imbradas.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Kirnaičiai",
-    "region": "Lithuania",
-    "lat": 56.181,
-    "lon": 23.586,
-    "file": "Kirnaičiai COA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/kirnaiciai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:661x800:8cc1f19df2886b8a",
-    "alternatives": [
-      {
-        "file": "kirnaiciai.jpg",
-        "commons": "kirnaiciai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Lauksargiai",
-    "region": "Lithuania",
-    "lat": 55.20833333,
-    "lon": 22.16944444,
-    "file": "Lausargiai COA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/lauksargiai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:661x800:6945bd687f1f7c35",
-    "alternatives": [
-      {
-        "file": "lauksargiai.jpg",
-        "commons": "lauksargiai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Mastaičiai",
-    "region": "Lithuania",
-    "lat": 54.819,
-    "lon": 23.844,
-    "file": "Mastaiciuherbas.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/mastaiciai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:674x800:f56a5ab17a65b27a",
-    "alternatives": [
-      {
-        "file": "mastaiciai.jpg",
-        "commons": "mastaiciai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Panoteriai",
-    "region": "Lithuania",
-    "lat": 55.194444444,
-    "lon": 24.427777777,
-    "file": "Panoteriai COA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/panoteriai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:662x800:657d0abcad460efe",
-    "alternatives": [
-      {
-        "file": "panoteriai.jpg",
-        "commons": "panoteriai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Rokai (kaimas)",
-    "region": "Lithuania",
-    "lat": 54.831,
-    "lon": 23.947,
-    "file": "Rokuherbas.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/rokai-kaimas.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:673x800:345b0614d09b71d4",
-    "alternatives": [
-      {
-        "file": "rokai-kaimas.jpg",
-        "commons": "rokai-kaimas.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Saločiai",
-    "region": "Lithuania",
-    "lat": 56.22777778,
-    "lon": 24.41666667,
-    "file": "Salociuherbas.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/salociai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:667x800:411b48d425bb805d",
-    "alternatives": [
-      {
-        "file": "salociai.jpg",
-        "commons": "salociai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Slengiai",
-    "region": "Lithuania",
-    "lat": 55.742,
-    "lon": 21.189,
-    "file": "Slengiuherbas.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/slengiai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:671x800:bf4193e11ad4a090",
-    "alternatives": [
-      {
-        "file": "slengiai.jpg",
-        "commons": "slengiai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Svirkos",
-    "region": "Lithuania",
-    "lat": 55.172,
-    "lon": 26.439,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/svirkos.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:664x800:5227c74be5e55f85",
-    "alternatives": [
-      {
-        "file": "svirkos.jpg",
-        "commons": "svirkos.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Šešuoliai",
-    "region": "Lithuania",
-    "lat": 55.1781,
-    "lon": 24.9719,
-    "file": "Sesuoliai COA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/sesuoliai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:662x800:a0f1e734abb534a7",
-    "alternatives": [
-      {
-        "file": "sesuoliai.jpg",
-        "commons": "sesuoliai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Žadeikiai",
-    "region": "Lithuania",
-    "lat": 56.185,
-    "lon": 21.968,
-    "file": "Zadeikiai COA.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/zadeikiai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:563x681:cef600b681839f72",
-    "alternatives": [
-      {
-        "file": "zadeikiai.jpg",
-        "commons": "zadeikiai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Želva",
-    "region": "Lithuania",
-    "lat": 55.2189,
-    "lon": 25.0969,
-    "file": "Coat of arms of Želva.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/zelva.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:662x800:fad24478c11c1c1d",
-    "alternatives": [
-      {
-        "file": "zelva.jpg",
-        "commons": "zelva.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Ramygala",
-    "region": "Lithuania",
-    "lat": 55.511111111,
-    "lon": 24.302777777,
-    "file": "LIT Remigoła COA.png",
-    "flagFile": "Ramygala flag.gif",
     "tier": "town",
-    "localPath": "data/lt/media/coats/ramygala.jpg",
+    "localPath": "data/lt/media/coats/salantai.jpg",
     "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:77146dc9dd4d8014",
+    "contentHash": "jpg:517x600:30fc292358b12558",
     "alternatives": [
       {
-        "file": "ramygala.jpg",
-        "commons": "ramygala.jpg"
+        "file": "salantai.jpg",
+        "commons": "salantai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Seda",
+    "region": "Lithuania",
+    "lat": 56.163888888,
+    "lon": 22.094444444,
+    "file": "Seda COA.gif",
+    "flagFile": "Flag of Seda (Lithuania).gif",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/seda.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:497x600:58fb42937a141b02",
+    "alternatives": [
+      {
+        "file": "seda.jpg",
+        "commons": "seda.jpg"
+      },
+      {
+        "file": "seda.alt1.jpg",
+        "commons": "seda.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Simnas",
+    "region": "Lithuania",
+    "lat": 54.383333333,
+    "lon": 23.65,
+    "file": "Simnas COA.gif",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/simnas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:497x600:e012e4379c146b72",
+    "alternatives": [
+      {
+        "file": "simnas.jpg",
+        "commons": "simnas.jpg"
       }
     ]
   },
@@ -7818,11 +7637,53 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:435x523:dee25a4c134ca006",
+    "contentHash": "jpg:499x600:b2b57b2d6c932422",
     "alternatives": [
       {
         "file": "smalininkai.jpg",
         "commons": "smalininkai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Užventis",
+    "region": "Lithuania",
+    "lat": 55.783333333,
+    "lon": 22.65,
+    "file": "Uzventis COA.gif",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/uzventis.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:492x600:ac355accd1e3da15",
+    "alternatives": [
+      {
+        "file": "uzventis.jpg",
+        "commons": "uzventis.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Vabalninkas",
+    "region": "Lithuania",
+    "lat": 55.983333333,
+    "lon": 24.75,
+    "file": "Vabalninkas COA.gif",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/vabalninkas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:514x600:9e985aada0dbf676",
+    "alternatives": [
+      {
+        "file": "vabalninkas.jpg",
+        "commons": "vabalninkas.jpg"
       }
     ]
   },
@@ -7838,12 +7699,75 @@
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:300x358:c8d081466da8d072",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:502x600:4e2f2273a5378116",
     "alternatives": [
       {
         "file": "varniai.jpg",
         "commons": "varniai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Venta",
+    "region": "Lithuania",
+    "lat": 56.191666666,
+    "lon": 22.7,
+    "file": "Venta COA.gif",
+    "flagFile": "Flag of Venta.gif",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/venta.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:506x600:8ba17f1578c402b1",
+    "alternatives": [
+      {
+        "file": "venta.jpg",
+        "commons": "venta.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Virbalis",
+    "region": "Lithuania",
+    "lat": 54.624272222,
+    "lon": 22.818061111,
+    "file": "Virbalis COA.gif",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/virbalis.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:511x600:0a7005986039a6eb",
+    "alternatives": [
+      {
+        "file": "virbalis.jpg",
+        "commons": "virbalis.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Šakiai",
+    "region": "Lithuania",
+    "lat": 54.955555555,
+    "lon": 23.044444444,
+    "file": "Sakiai COA.gif",
+    "flagFile": "Šakių Vėliava.png",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/sakiai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:516x600:9b491e584ba982c9",
+    "alternatives": [
+      {
+        "file": "sakiai.jpg",
+        "commons": "sakiai.jpg"
       }
     ]
   },
@@ -7860,7 +7784,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:399x473:cdfbc7f529452166",
+    "contentHash": "jpg:506x600:68f4f8e10b4821e1",
     "alternatives": [
       {
         "file": "aleksandrija-skuodas.jpg",
@@ -7881,11 +7805,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:522x597:488f98fc5c948dee",
+    "contentHash": "jpg:524x600:eaf6b7896ff76296",
     "alternatives": [
       {
         "file": "azuozeriai.jpg",
         "commons": "azuozeriai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bijotai",
+    "region": "Lithuania",
+    "lat": 55.469,
+    "lon": 22.575,
+    "file": "Bijotuherbas.PNG",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/bijotai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:496x600:a950821312dd53b1",
+    "alternatives": [
+      {
+        "file": "bijotai.jpg",
+        "commons": "bijotai.jpg"
       }
     ]
   },
@@ -7902,11 +7847,74 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:426x509:801cdbb0c6d27311",
+    "contentHash": "jpg:502x600:7adde77b824bf730",
     "alternatives": [
       {
         "file": "endriejavas.jpg",
         "commons": "endriejavas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Eržvilkas",
+    "region": "Lithuania",
+    "lat": 55.26388889,
+    "lon": 22.70833333,
+    "file": "Erzvilkas COA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/erzvilkas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:494x600:bce941cdf27b77b6",
+    "alternatives": [
+      {
+        "file": "erzvilkas.jpg",
+        "commons": "erzvilkas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Grinkiškis",
+    "region": "Lithuania",
+    "lat": 55.555555555,
+    "lon": 23.633333333,
+    "file": "Grinkiskis-COA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/grinkiskis.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:496x600:1f1e74d88bac8bf7",
+    "alternatives": [
+      {
+        "file": "grinkiskis.jpg",
+        "commons": "grinkiskis.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Imbradas",
+    "region": "Lithuania",
+    "lat": 55.775,
+    "lon": 26.117,
+    "file": "Imbradas COA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/imbradas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:495x600:36072ffb26306cf6",
+    "alternatives": [
+      {
+        "file": "imbradas.jpg",
+        "commons": "imbradas.jpg"
       }
     ]
   },
@@ -7923,7 +7931,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:522x624:83bd07cb207db136",
+    "contentHash": "jpg:502x600:82102114d1f928df",
     "alternatives": [
       {
         "file": "islauzas.jpg",
@@ -7944,7 +7952,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:433x518:020d3fb5c611010e",
+    "contentHash": "jpg:501x600:1cca64f00aa6d5d6",
     "alternatives": [
       {
         "file": "jurbarkai.jpg",
@@ -7965,7 +7973,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:355x424:b5148c71946dfd0e",
+    "contentHash": "jpg:502x600:d58c766598707ff7",
     "alternatives": [
       {
         "file": "katyciai.jpg",
@@ -7986,11 +7994,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:ec50c487f6054118",
+    "contentHash": "jpg:500x600:0a5c4da2106770a5",
     "alternatives": [
       {
         "file": "kilbisai.jpg",
         "commons": "kilbisai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kirnaičiai",
+    "region": "Lithuania",
+    "lat": 56.181,
+    "lon": 23.586,
+    "file": "Kirnaičiai COA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/kirnaiciai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:495x600:ec5cc307093dc850",
+    "alternatives": [
+      {
+        "file": "kirnaiciai.jpg",
+        "commons": "kirnaiciai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Krosna",
+    "region": "Lithuania",
+    "lat": 54.377777777,
+    "lon": 23.530555555,
+    "file": "Krosna COA.gif",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/krosna.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:499x600:002597151346307f",
+    "alternatives": [
+      {
+        "file": "krosna.jpg",
+        "commons": "krosna.jpg"
       }
     ]
   },
@@ -8007,7 +8057,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:473x573:7a068feae2cfe15a",
+    "contentHash": "jpg:495x600:f96af5a8d1a9b480",
     "alternatives": [
       {
         "file": "kvietiniai.jpg",
@@ -8028,7 +8078,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:411x491:c8414546770e6ca5",
+    "contentHash": "jpg:502x600:fcc873d970c509e2",
     "alternatives": [
       {
         "file": "labanoras.jpg",
@@ -8049,11 +8099,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:501x600:33335601fdbf968c",
+    "contentHash": "jpg:501x600:9023726c59ade69b",
     "alternatives": [
       {
         "file": "laizuva.jpg",
         "commons": "laizuva.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Lauksargiai",
+    "region": "Lithuania",
+    "lat": 55.20833333,
+    "lon": 22.16944444,
+    "file": "Lausargiai COA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/lauksargiai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:495x600:3390c4e81089c8e8",
+    "alternatives": [
+      {
+        "file": "lauksargiai.jpg",
+        "commons": "lauksargiai.jpg"
       }
     ]
   },
@@ -8070,7 +8141,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:ec50c487f6054118",
+    "contentHash": "jpg:500x600:0a5c4da2106770a5",
     "alternatives": [
       {
         "file": "macgaliai.jpg",
@@ -8090,12 +8161,33 @@
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:309x361:c7fdab8a96a50236",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:513x600:1baed51f3326396a",
     "alternatives": [
       {
         "file": "maisiagala.jpg",
         "commons": "maisiagala.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mastaičiai",
+    "region": "Lithuania",
+    "lat": 54.819,
+    "lon": 23.844,
+    "file": "Mastaiciuherbas.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/mastaiciai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:505x600:5d3918197c4318af",
+    "alternatives": [
+      {
+        "file": "mastaiciai.jpg",
+        "commons": "mastaiciai.jpg"
       }
     ]
   },
@@ -8112,7 +8204,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:394x475:70ec3a47f7cbf613",
+    "contentHash": "jpg:497x600:c9d58f27bdbb938a",
     "alternatives": [
       {
         "file": "meironiskiai.jpg",
@@ -8133,7 +8225,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:da5ff8b03bac76cd",
+    "contentHash": "jpg:500x600:5b30c2a521293f2d",
     "alternatives": [
       {
         "file": "naujamiestis.jpg",
@@ -8154,11 +8246,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:521x626:0b2e041324044c87",
+    "contentHash": "jpg:499x600:e77dbadf46c210ce",
     "alternatives": [
       {
         "file": "pabaiskas.jpg",
         "commons": "pabaiskas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Panoteriai",
+    "region": "Lithuania",
+    "lat": 55.194444444,
+    "lon": 24.427777777,
+    "file": "Panoteriai COA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/panoteriai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:496x600:c929686836bf45f2",
+    "alternatives": [
+      {
+        "file": "panoteriai.jpg",
+        "commons": "panoteriai.jpg"
       }
     ]
   },
@@ -8175,7 +8288,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:ec50c487f6054118",
+    "contentHash": "jpg:500x600:0a5c4da2106770a5",
     "alternatives": [
       {
         "file": "paviksrupys.jpg",
@@ -8195,8 +8308,8 @@
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:316x376:20da09f6d3e0fe2b",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:504x600:6ef5f0d944ab285b",
     "alternatives": [
       {
         "file": "piliuona.jpg",
@@ -8217,7 +8330,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:ec50c487f6054118",
+    "contentHash": "jpg:500x600:0a5c4da2106770a5",
     "alternatives": [
       {
         "file": "plaktiniai.jpg",
@@ -8238,11 +8351,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:338x408:6dbe916113c46103",
+    "contentHash": "jpg:497x600:d54d40d1f3cea533",
     "alternatives": [
       {
         "file": "raudondvaris.jpg",
         "commons": "raudondvaris.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Rokai (kaimas)",
+    "region": "Lithuania",
+    "lat": 54.831,
+    "lon": 23.947,
+    "file": "Rokuherbas.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/rokai-kaimas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:504x600:69c479aac916b8b5",
+    "alternatives": [
+      {
+        "file": "rokai-kaimas.jpg",
+        "commons": "rokai-kaimas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Saločiai",
+    "region": "Lithuania",
+    "lat": 56.22777778,
+    "lon": 24.41666667,
+    "file": "Salociuherbas.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/salociai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:500x600:953e2af8203b84d8",
+    "alternatives": [
+      {
+        "file": "salociai.jpg",
+        "commons": "salociai.jpg"
       }
     ]
   },
@@ -8259,7 +8414,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:483x579:3c4a6a9b06953831",
+    "contentHash": "jpg:500x600:8407fe50e7196713",
     "alternatives": [
       {
         "file": "sartininkai.jpg",
@@ -8280,11 +8435,53 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:435x525:17e6c207b1317b62",
+    "contentHash": "jpg:497x600:63224f24ba29ce12",
     "alternatives": [
       {
         "file": "senieji-trakai.jpg",
         "commons": "senieji-trakai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Seredžius",
+    "region": "Lithuania",
+    "lat": 55.083333333,
+    "lon": 23.416666666,
+    "file": "Seredzius COA.gif",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/seredzius.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:497x600:172d388f0815c48b",
+    "alternatives": [
+      {
+        "file": "seredzius.jpg",
+        "commons": "seredzius.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Slengiai",
+    "region": "Lithuania",
+    "lat": 55.742,
+    "lon": 21.189,
+    "file": "Slengiuherbas.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/slengiai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:503x600:fee4e46754dc6b38",
+    "alternatives": [
+      {
+        "file": "slengiai.jpg",
+        "commons": "slengiai.jpg"
       }
     ]
   },
@@ -8301,11 +8498,53 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:526x634:dc1781f92e20f175",
+    "contentHash": "jpg:497x600:bc8adf7b4f170c06",
     "alternatives": [
       {
         "file": "suzionys.jpg",
         "commons": "suzionys.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Svirkos",
+    "region": "Lithuania",
+    "lat": 55.172,
+    "lon": 26.439,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/svirkos.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:498x600:299c1d41ba143b20",
+    "alternatives": [
+      {
+        "file": "svirkos.jpg",
+        "commons": "svirkos.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tryškiai",
+    "region": "Lithuania",
+    "lat": 56.0667,
+    "lon": 22.5833,
+    "file": "Tryskiai COA.gif",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/tryskiai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:499x600:ec4b34d61342090a",
+    "alternatives": [
+      {
+        "file": "tryskiai.jpg",
+        "commons": "tryskiai.jpg"
       }
     ]
   },
@@ -8322,7 +8561,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:405x483:c074ce91a480fcd6",
+    "contentHash": "jpg:503x600:45ab63b7a418b1e9",
     "alternatives": [
       {
         "file": "vaiguva.jpg",
@@ -8343,7 +8582,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:ec50c487f6054118",
+    "contentHash": "jpg:500x600:0a5c4da2106770a5",
     "alternatives": [
       {
         "file": "vainikai.jpg",
@@ -8364,7 +8603,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:527x623:aad8bf8ddb8df470",
+    "contentHash": "jpg:507x600:141bf6e40261cdb1",
     "alternatives": [
       {
         "file": "vandziogala.jpg",
@@ -8385,11 +8624,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:519x624:b1d3975173488580",
+    "contentHash": "jpg:499x600:9cfd03ea39247cc6",
     "alternatives": [
       {
         "file": "veiveriai.jpg",
         "commons": "veiveriai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Vištytis",
+    "region": "Lithuania",
+    "lat": 54.455555555,
+    "lon": 22.719444444,
+    "file": "Vistytis COA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/vistytis.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:470x600:fb9224b3f8e18446",
+    "alternatives": [
+      {
+        "file": "vistytis.jpg",
+        "commons": "vistytis.jpg"
       }
     ]
   },
@@ -8406,7 +8666,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:394x475:70ec3a47f7cbf613",
+    "contentHash": "jpg:497x600:c9d58f27bdbb938a",
     "alternatives": [
       {
         "file": "vosbuciai.jpg",
@@ -8427,11 +8687,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:524x624:399eb12180c80911",
+    "contentHash": "jpg:504x600:df5bca35c7517384",
     "alternatives": [
       {
         "file": "zapyskis.jpg",
         "commons": "zapyskis.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Šakyna",
+    "region": "Lithuania",
+    "lat": 56.177777777,
+    "lon": 23.122222222,
+    "file": "Coat of Arms of Sakyna.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/sakyna.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:499x600:10aedd792685479f",
+    "alternatives": [
+      {
+        "file": "sakyna.jpg",
+        "commons": "sakyna.jpg"
       }
     ]
   },
@@ -8447,12 +8728,33 @@
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:308x364:cb7fa6f552622f0e",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:507x600:19f6e6fa87b31c1e",
     "alternatives": [
       {
         "file": "sestokai.jpg",
         "commons": "sestokai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Šešuoliai",
+    "region": "Lithuania",
+    "lat": 55.1781,
+    "lon": 24.9719,
+    "file": "Sesuoliai COA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/sesuoliai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:496x600:9017a5ab0976498c",
+    "alternatives": [
+      {
+        "file": "sesuoliai.jpg",
+        "commons": "sesuoliai.jpg"
       }
     ]
   },
@@ -8469,7 +8771,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:394x475:70ec3a47f7cbf613",
+    "contentHash": "jpg:497x600:c9d58f27bdbb938a",
     "alternatives": [
       {
         "file": "spitolpievis.jpg",
@@ -8478,23 +8780,44 @@
     ]
   },
   {
-    "name": "Žeimelis",
+    "name": "Žadeikiai",
     "region": "Lithuania",
-    "lat": 56.275,
-    "lon": 23.997,
-    "file": "Coat of arms of Žeimelis.svg",
+    "lat": 56.185,
+    "lon": 21.968,
+    "file": "Zadeikiai COA.jpg",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/lt/media/coats/zeimelis.jpg",
-    "coatQuality": "medium",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:595x595:55a2ed34c219269a",
+    "localPath": "data/lt/media/coats/zadeikiai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:496x600:49a24a30a56798e4",
     "alternatives": [
       {
-        "file": "zeimelis.jpg",
-        "commons": "zeimelis.jpg"
+        "file": "zadeikiai.jpg",
+        "commons": "zadeikiai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Želva",
+    "region": "Lithuania",
+    "lat": 55.2189,
+    "lon": 25.0969,
+    "file": "Coat of arms of Želva.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/zelva.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:496x600:856b030580f9f649",
+    "alternatives": [
+      {
+        "file": "zelva.jpg",
+        "commons": "zelva.jpg"
       }
     ]
   },
@@ -8511,7 +8834,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:492x594:8a2e467cc913c438",
+    "contentHash": "jpg:497x600:7831db4de98bb374",
     "alternatives": [
       {
         "file": "zygaiciai.jpg",
@@ -8520,363 +8843,11 @@
     ]
   },
   {
-    "name": "Kybartai",
+    "name": "Garliava",
     "region": "Lithuania",
-    "lat": 54.638888888,
-    "lon": 22.755555555,
-    "file": "Kybartai COA.gif",
-    "flagFile": "Flag of Kybartai.gif",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/kybartai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:174x203:7a49e754af73def7",
-    "alternatives": [
-      {
-        "file": "kybartai.jpg",
-        "commons": "kybartai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Salantai",
-    "region": "Lithuania",
-    "lat": 56.058333333,
-    "lon": 21.566666666,
-    "file": "Salantai COA.gif",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/salantai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:174x202:636a71363346c443",
-    "alternatives": [
-      {
-        "file": "salantai.jpg",
-        "commons": "salantai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Seda",
-    "region": "Lithuania",
-    "lat": 56.163888888,
-    "lon": 22.094444444,
-    "file": "Seda COA.gif",
-    "flagFile": "Flag of Seda (Lithuania).gif",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/seda.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:174x210:8b0d614afd167c02",
-    "alternatives": [
-      {
-        "file": "seda.jpg",
-        "commons": "seda.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Užventis",
-    "region": "Lithuania",
-    "lat": 55.783333333,
-    "lon": 22.65,
-    "file": "Uzventis COA.gif",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/uzventis.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:174x212:84885a0025dd1466",
-    "alternatives": [
-      {
-        "file": "uzventis.jpg",
-        "commons": "uzventis.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Vabalninkas",
-    "region": "Lithuania",
-    "lat": 55.983333333,
-    "lon": 24.75,
-    "file": "Vabalninkas COA.gif",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/vabalninkas.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:174x203:8cd2f1b1a30cac4e",
-    "alternatives": [
-      {
-        "file": "vabalninkas.jpg",
-        "commons": "vabalninkas.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Venta",
-    "region": "Lithuania",
-    "lat": 56.191666666,
-    "lon": 22.7,
-    "file": "Venta COA.gif",
-    "flagFile": "Flag of Venta.gif",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/venta.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:179x212:34ccbf07c04cb55e",
-    "alternatives": [
-      {
-        "file": "venta.jpg",
-        "commons": "venta.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Virbalis",
-    "region": "Lithuania",
-    "lat": 54.624272222,
-    "lon": 22.818061111,
-    "file": "Virbalis COA.gif",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/virbalis.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:174x204:d10782575e4b51f6",
-    "alternatives": [
-      {
-        "file": "virbalis.jpg",
-        "commons": "virbalis.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Šakiai",
-    "region": "Lithuania",
-    "lat": 54.955555555,
-    "lon": 23.044444444,
-    "file": "Sakiai COA.gif",
-    "flagFile": "Šakių Vėliava.png",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/sakiai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:265x308:252be9825281749e",
-    "alternatives": [
-      {
-        "file": "sakiai.jpg",
-        "commons": "sakiai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Grinkiškis",
-    "region": "Lithuania",
-    "lat": 55.555555555,
-    "lon": 23.633333333,
-    "file": "Grinkiskis-COA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/grinkiskis.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:200x242:3c4ae0f7a9e754e2",
-    "alternatives": [
-      {
-        "file": "grinkiskis.jpg",
-        "commons": "grinkiskis.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Krosna",
-    "region": "Lithuania",
-    "lat": 54.377777777,
-    "lon": 23.530555555,
-    "file": "Krosna COA.gif",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/krosna.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:174x209:8a334b65c7737872",
-    "alternatives": [
-      {
-        "file": "krosna.jpg",
-        "commons": "krosna.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Seredžius",
-    "region": "Lithuania",
-    "lat": 55.083333333,
-    "lon": 23.416666666,
-    "file": "Seredzius COA.gif",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/seredzius.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:174x210:7667249aef3a97e2",
-    "alternatives": [
-      {
-        "file": "seredzius.jpg",
-        "commons": "seredzius.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Tryškiai",
-    "region": "Lithuania",
-    "lat": 56.0667,
-    "lon": 22.5833,
-    "file": "Tryskiai COA.gif",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/tryskiai.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:174x209:be01b6c820ec3ca1",
-    "alternatives": [
-      {
-        "file": "tryskiai.jpg",
-        "commons": "tryskiai.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Vištytis",
-    "region": "Lithuania",
-    "lat": 54.455555555,
-    "lon": 22.719444444,
-    "file": "Vistytis COA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/vistytis.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:174x222:4bc6876f15296dd4",
-    "alternatives": [
-      {
-        "file": "vistytis.jpg",
-        "commons": "vistytis.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Šakyna",
-    "region": "Lithuania",
-    "lat": 56.177777777,
-    "lon": 23.122222222,
-    "file": "Coat of Arms of Sakyna.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/sakyna.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:179x215:4ed1c98d4abeeda0",
-    "alternatives": [
-      {
-        "file": "sakyna.jpg",
-        "commons": "sakyna.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Gelgaudiškis",
-    "region": "Lithuania",
-    "lat": 55.075,
-    "lon": 22.975,
-    "file": "Gelgaudiskis COA.gif",
-    "flagFile": "Flag of Gelgaudiškis.gif",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/gelgaudiskis.jpg",
-    "coatQuality": "verylow",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:lo",
-    "contentHash": "jpg:102x118:7c6b578a096c9fb2",
-    "alternatives": [
-      {
-        "file": "gelgaudiskis.jpg",
-        "commons": "gelgaudiskis.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Kaunas",
-    "region": "Lithuania",
-    "lat": 54.9,
-    "lon": 23.933333333,
-    "file": "Coat of Arms of Kaunas.svg",
-    "flagFile": "LTU Kaunas flag.svg",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/kaunas.jpg",
-    "coatQuality": "verylow",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:lo",
-    "contentHash": "jpg:77x91:5bf23051f8e4c944",
-    "alternatives": [
-      {
-        "file": "kaunas.jpg",
-        "commons": "kaunas.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Akmenė",
-    "region": "Lithuania",
-    "lat": 56.25,
-    "lon": 22.75,
-    "file": "Coat of arms of Akmenė (Lithuania).svg",
-    "flagFile": "Akmenės vėliava.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Baltoji Vokė",
-    "region": "Lithuania",
-    "lat": 54.45,
-    "lon": 25.116666666,
-    "file": "Herb Białej Waki.svg",
+    "lat": 54.816666666,
+    "lon": 23.866666666,
+    "file": "Garliava COA.svg",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
@@ -8888,28 +8859,12 @@
     "alternatives": []
   },
   {
-    "name": "Dūkštas",
+    "name": "Jonava",
     "region": "Lithuania",
-    "lat": 55.516666666,
-    "lon": 26.316666666,
-    "file": "Dukstoherbas.PNG",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Elektrėnai",
-    "region": "Lithuania",
-    "lat": 54.788611111,
-    "lon": 24.661230555,
-    "file": "Elektrenai COA.svg",
-    "flagFile": "Flag of Elektrėnai.svg",
+    "lat": 55.072222222,
+    "lon": 24.280555555,
+    "file": "Coat of arms of Jonava (Lithuania).svg",
+    "flagFile": "Flag of Jonava (Lithuania).svg",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
@@ -8920,43 +8875,11 @@
     "alternatives": []
   },
   {
-    "name": "Ežerėlis",
+    "name": "Kalvarija",
     "region": "Lithuania",
-    "lat": 54.883333333,
-    "lon": 23.6,
-    "file": "Ezerelis COA.svg",
-    "flagFile": "Ežerėlio vėliava.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Joniškėlis",
-    "region": "Lithuania",
-    "lat": 56.025,
-    "lon": 24.169444444,
-    "file": "LIT Johaniszkiele COA.jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kazlų Rūda",
-    "region": "Lithuania",
-    "lat": 54.749188888,
-    "lon": 23.486502777,
-    "file": "Coat of arms of Kazlu Ruda (Lithuania).svg",
+    "lat": 54.414722222,
+    "lon": 23.228055555,
+    "file": "Kalvarija COA great.svg",
     "flagFile": "",
     "tier": "town",
     "localPath": null,
@@ -9000,6 +8923,22 @@
     "alternatives": []
   },
   {
+    "name": "Kretinga",
+    "region": "Lithuania",
+    "lat": 55.894211111,
+    "lon": 21.247172222,
+    "file": "Kretinga COA.svg",
+    "flagFile": "Kretingos Vėliava.png",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Kuršėnai",
     "region": "Lithuania",
     "lat": 56,
@@ -9016,28 +8955,12 @@
     "alternatives": []
   },
   {
-    "name": "Kėdainiai",
+    "name": "Lazdijai",
     "region": "Lithuania",
-    "lat": 55.283333333,
-    "lon": 23.966666666,
-    "file": "Coat of arms of Kedainiai (Lithuania).svg",
-    "flagFile": "Kėdainių Vėliava.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Marijampolė",
-    "region": "Lithuania",
-    "lat": 54.556666666,
-    "lon": 23.354444444,
-    "file": "Marijampole COA.svg",
-    "flagFile": "Flag of Marijampole.svg",
+    "lat": 54.234722222,
+    "lon": 23.516666666,
+    "file": "Lazdijai COA.svg",
+    "flagFile": "Flag of Lazdijų.png",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
@@ -9064,44 +8987,28 @@
     "alternatives": []
   },
   {
-    "name": "Naujoji Akmenė",
-    "region": "Lithuania",
-    "lat": 56.316666666,
-    "lon": 22.883333333,
-    "file": "Naujoji Akmenė COA.svg",
-    "flagFile": "Naujosios Akmenės vėliava.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Nemenčinė",
-    "region": "Lithuania",
-    "lat": 54.85,
-    "lon": 25.466666666,
-    "file": "Nemenčinė COA.svg",
-    "flagFile": "Flag of Nemenčinė.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Pabradė",
     "region": "Lithuania",
     "lat": 54.983333333,
     "lon": 25.766666666,
     "file": "Pabradesherbas.svg",
     "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Pakruojis",
+    "region": "Lithuania",
+    "lat": 55.983333333,
+    "lon": 23.85,
+    "file": "Coat of arms of Pakruojis (Lithuania).svg",
+    "flagFile": "Flag of Pakruojis.gif",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
@@ -9170,6 +9077,22 @@
     "localPath": null,
     "coatQuality": "missing",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ramygala",
+    "region": "Lithuania",
+    "lat": 55.511111111,
+    "lon": 24.302777777,
+    "file": "LIT Remigoła COA.png",
+    "flagFile": "Ramygala flag.gif",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
@@ -9262,6 +9185,38 @@
     "lon": 24.566666666,
     "file": "Varėna COA.svg",
     "flagFile": "Varėnos vėliava.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Viekšniai",
+    "region": "Lithuania",
+    "lat": 56.238888888,
+    "lon": 22.513888888,
+    "file": "LIT Wieksznie COA.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Šalčininkai",
+    "region": "Lithuania",
+    "lat": 54.311111111,
+    "lon": 25.380555555,
+    "file": "LIT VL Šalčininkai CoA.svg",
+    "flagFile": "Vaizdas 2024-06-20 150617479.png",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
@@ -9516,6 +9471,22 @@
     "region": "Lithuania",
     "lat": 55.208,
     "lon": 24.114,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Akmeniškiai",
+    "region": "Lithuania",
+    "lat": 55.31027778,
+    "lon": 21.84666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -29480,6 +29451,22 @@
     "alternatives": []
   },
   {
+    "name": "Pervalka",
+    "region": "Lithuania",
+    "lat": 55.41472222,
+    "lon": 21.0975,
+    "file": "Symbols of Neringa (Pervalka).svg",
+    "flagFile": "Symbols of Neringa (Pervalka).svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Pesiai",
     "region": "Lithuania",
     "lat": 55.585,
@@ -31900,6 +31887,22 @@
     "region": "Lithuania",
     "lat": 55.289,
     "lon": 22.792,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Rykantai",
+    "region": "Lithuania",
+    "lat": 54.716666666,
+    "lon": 24.983333333,
     "file": "",
     "flagFile": "",
     "tier": "village",

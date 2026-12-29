@@ -12,8 +12,12 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b61c6e7eafc0811f",
+    "contentHash": "svg:SVG:4805705fb5fa0e96",
     "alternatives": [
+      {
+        "file": "aberdeen.svg",
+        "commons": "aberdeen.svg"
+      },
       {
         "file": "aberdeen.alt2.svg",
         "commons": "aberdeen.alt2.svg"
@@ -21,10 +25,6 @@
       {
         "file": "aberdeen.alt1.svg",
         "commons": "aberdeen.alt1.svg"
-      },
-      {
-        "file": "aberdeen.svg",
-        "commons": "aberdeen.svg"
       },
       {
         "file": "aberdeen.alt3.svg",
@@ -45,7 +45,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c0c5108440eebae9",
+    "contentHash": "svg:SVG:e9f078ce7fefdf66",
     "alternatives": [
       {
         "file": "adelaide.alt1.svg",
@@ -78,7 +78,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f29395f798d2ee99",
+    "contentHash": "svg:SVG:39f6085c63eae80e",
     "alternatives": [
       {
         "file": "albertville.alt1.svg",
@@ -141,7 +141,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "east-london.svg",
@@ -171,90 +171,6 @@
     ]
   },
   {
-    "name": "Germiston",
-    "region": "City of Ekurhuleni Metropolitan Municipality",
-    "lat": -26.216666666,
-    "lon": 28.166666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/za/media/coats/germiston.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:887adf45519771ff",
-    "alternatives": [
-      {
-        "file": "germiston.svg",
-        "commons": "germiston.svg"
-      }
-    ]
-  },
-  {
-    "name": "Gqeberha",
-    "region": "Nelson Mandela Bay Metropolitan Municipality",
-    "lat": -33.958055555,
-    "lon": 25.6,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/za/media/coats/gqeberha.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:887adf45519771ff",
-    "alternatives": [
-      {
-        "file": "gqeberha.svg",
-        "commons": "gqeberha.svg"
-      }
-    ]
-  },
-  {
-    "name": "Heidelberg",
-    "region": "Lesedi Local Municipality",
-    "lat": -26.500555555,
-    "lon": 28.358333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/za/media/coats/heidelberg.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3686b0093dfcac9f",
-    "alternatives": [
-      {
-        "file": "heidelberg.svg",
-        "commons": "heidelberg.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ivory Park",
-    "region": "City of Johannesburg Metropolitan Municipality",
-    "lat": -25.999,
-    "lon": 28.196,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/za/media/coats/ivory-park.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:24f8cacf65f2c849",
-    "alternatives": [
-      {
-        "file": "ivory-park.svg",
-        "commons": "ivory-park.svg"
-      }
-    ]
-  },
-  {
     "name": "Johannesburg",
     "region": "Transvaal Province",
     "lat": -26.204361111,
@@ -276,27 +192,6 @@
     ]
   },
   {
-    "name": "Kalbaskraal",
-    "region": "Swartland Local Municipality",
-    "lat": -33.5667,
-    "lon": 18.65,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/za/media/coats/kalbaskraal.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4afc96a31aeaf04b",
-    "alternatives": [
-      {
-        "file": "kalbaskraal.svg",
-        "commons": "kalbaskraal.svg"
-      }
-    ]
-  },
-  {
     "name": "Kensington",
     "region": "City of Johannesburg Metropolitan Municipality",
     "lat": -26.193333333,
@@ -314,27 +209,6 @@
       {
         "file": "kensington.svg",
         "commons": "kensington.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mbombela",
-    "region": "Mbombela Local Municipality",
-    "lat": -25.465833333,
-    "lon": 30.985277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/za/media/coats/mbombela.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:887adf45519771ff",
-    "alternatives": [
-      {
-        "file": "mbombela.svg",
-        "commons": "mbombela.svg"
       }
     ]
   },
@@ -372,7 +246,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "paarl.svg",
@@ -389,7 +263,7 @@
     "flagFile": "South African Burgers Flag.svg",
     "tier": "town",
     "localPath": "data/za/media/coats/potchefstroom.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -423,27 +297,6 @@
     ]
   },
   {
-    "name": "Rustenburg",
-    "region": "Rustenburg Local Municipality",
-    "lat": -25.666666666,
-    "lon": 27.233611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/za/media/coats/rustenburg.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:887adf45519771ff",
-    "alternatives": [
-      {
-        "file": "rustenburg.svg",
-        "commons": "rustenburg.svg"
-      }
-    ]
-  },
-  {
     "name": "Soweto",
     "region": "City of Johannesburg Metropolitan Municipality",
     "lat": -26.267777777,
@@ -456,7 +309,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "soweto.svg",
@@ -498,7 +351,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4afc96a31aeaf04b",
+    "contentHash": "svg:SVG:5b5a0009d2b0e678",
     "alternatives": [
       {
         "file": "strandfontein.svg",
@@ -519,7 +372,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "upington.svg",
@@ -540,7 +393,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:692bea93d54d3841",
+    "contentHash": "svg:SVG:496470cc9990ef8e",
     "alternatives": [
       {
         "file": "waterval.svg",
@@ -654,27 +507,6 @@
     ]
   },
   {
-    "name": "Belgravia",
-    "region": "Gauteng",
-    "lat": -26.204444,
-    "lon": 28.075556,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/belgravia.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:223d532156cb263e",
-    "alternatives": [
-      {
-        "file": "belgravia.svg",
-        "commons": "belgravia.svg"
-      }
-    ]
-  },
-  {
     "name": "Bella Vista",
     "region": "Witzenberg Local Municipality",
     "lat": -33.329444,
@@ -780,27 +612,6 @@
     ]
   },
   {
-    "name": "Croydon",
-    "region": "Gauteng",
-    "lat": -26.1275,
-    "lon": 28.195833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/croydon.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:29fc34984f0ff2fa",
-    "alternatives": [
-      {
-        "file": "croydon.svg",
-        "commons": "croydon.svg"
-      }
-    ]
-  },
-  {
     "name": "Dargle",
     "region": "KwaZulu-Natal",
     "lat": -29.5,
@@ -813,7 +624,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b120f86e7676ff8a",
+    "contentHash": "svg:SVG:53f3f60ccc09b9fd",
     "alternatives": [
       {
         "file": "dargle.svg",
@@ -969,48 +780,6 @@
     ]
   },
   {
-    "name": "Fort Hare",
-    "region": "South Africa",
-    "lat": -32.786944444,
-    "lon": 26.848611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/fort-hare.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:887adf45519771ff",
-    "alternatives": [
-      {
-        "file": "fort-hare.svg",
-        "commons": "fort-hare.svg"
-      }
-    ]
-  },
-  {
-    "name": "Framton",
-    "region": "City of Johannesburg Metropolitan Municipality",
-    "lat": -26.227778,
-    "lon": 28.019444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/framton.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:24f8cacf65f2c849",
-    "alternatives": [
-      {
-        "file": "framton.svg",
-        "commons": "framton.svg"
-      }
-    ]
-  },
-  {
     "name": "Ga-Ramela",
     "region": "Mogalakwena Local Municipality",
     "lat": -23.516,
@@ -1023,7 +792,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:761749f8b13a84cb",
+    "contentHash": "svg:SVG:62ca9d1554d2c754",
     "alternatives": [
       {
         "file": "ga-ramela.svg",
@@ -1044,7 +813,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8999b2ad30d52c28",
+    "contentHash": "svg:SVG:9f474c403a83d965",
     "alternatives": [
       {
         "file": "giba.svg",
@@ -1107,7 +876,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:761749f8b13a84cb",
+    "contentHash": "svg:SVG:62ca9d1554d2c754",
     "alternatives": [
       {
         "file": "lekhureng.svg",
@@ -1305,69 +1074,6 @@
     ]
   },
   {
-    "name": "N2 Gateway",
-    "region": "South Africa",
-    "lat": -33.949,
-    "lon": 18.525,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/n2-gateway.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:887adf45519771ff",
-    "alternatives": [
-      {
-        "file": "n2-gateway.svg",
-        "commons": "n2-gateway.svg"
-      }
-    ]
-  },
-  {
-    "name": "North Parkwood",
-    "region": "Johannesburg",
-    "lat": -26.1397,
-    "lon": 28.028,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/north-parkwood.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:24f8cacf65f2c849",
-    "alternatives": [
-      {
-        "file": "north-parkwood.svg",
-        "commons": "north-parkwood.svg"
-      }
-    ]
-  },
-  {
-    "name": "Onrus",
-    "region": "Western Cape",
-    "lat": -34.416666666,
-    "lon": 19.183333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/onrus.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:09b90d7102e6bb4d",
-    "alternatives": [
-      {
-        "file": "onrus.svg",
-        "commons": "onrus.svg"
-      }
-    ]
-  },
-  {
     "name": "Paballelo",
     "region": "Dawid Kruiper Local Municipality",
     "lat": -28.444167,
@@ -1380,7 +1086,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "paballelo.svg",
@@ -1401,32 +1107,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:761749f8b13a84cb",
+    "contentHash": "svg:SVG:62ca9d1554d2c754",
     "alternatives": [
       {
         "file": "phagameng.svg",
         "commons": "phagameng.svg"
-      }
-    ]
-  },
-  {
-    "name": "Philadelphia",
-    "region": "City of Cape Town",
-    "lat": -33.666,
-    "lon": 18.582,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/philadelphia.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ebe3a58436138f1f",
-    "alternatives": [
-      {
-        "file": "philadelphia.svg",
-        "commons": "philadelphia.svg"
       }
     ]
   },
@@ -1506,7 +1191,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:761749f8b13a84cb",
+    "contentHash": "svg:SVG:62ca9d1554d2c754",
     "alternatives": [
       {
         "file": "rapotokwane.svg",
@@ -1527,53 +1212,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:761749f8b13a84cb",
+    "contentHash": "svg:SVG:62ca9d1554d2c754",
     "alternatives": [
       {
         "file": "sekgakgapeng-mokopane.svg",
         "commons": "sekgakgapeng-mokopane.svg"
-      }
-    ]
-  },
-  {
-    "name": "Sterkfontein",
-    "region": "Elias Motsoaledi Local Municipality",
-    "lat": -25.049,
-    "lon": 29.607,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/sterkfontein.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:887adf45519771ff",
-    "alternatives": [
-      {
-        "file": "sterkfontein.svg",
-        "commons": "sterkfontein.svg"
-      }
-    ]
-  },
-  {
-    "name": "Syferskuil",
-    "region": "Moretele Local Municipality",
-    "lat": -25.074,
-    "lon": 28.233,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/syferskuil.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:887adf45519771ff",
-    "alternatives": [
-      {
-        "file": "syferskuil.svg",
-        "commons": "syferskuil.svg"
       }
     ]
   },
@@ -1590,32 +1233,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:09b90d7102e6bb4d",
+    "contentHash": "svg:SVG:043681adb51c5245",
     "alternatives": [
       {
         "file": "tesselaarsdal.svg",
         "commons": "tesselaarsdal.svg"
-      }
-    ]
-  },
-  {
-    "name": "Thomas River",
-    "region": "South Africa",
-    "lat": -32.45972222,
-    "lon": 27.26833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/thomas-river.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:26fce1a113af87aa",
-    "alternatives": [
-      {
-        "file": "thomas-river.svg",
-        "commons": "thomas-river.svg"
       }
     ]
   },
@@ -1632,7 +1254,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:761749f8b13a84cb",
+    "contentHash": "svg:SVG:62ca9d1554d2c754",
     "alternatives": [
       {
         "file": "villa-nora.svg",
@@ -1653,32 +1275,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:761749f8b13a84cb",
+    "contentHash": "svg:SVG:62ca9d1554d2c754",
     "alternatives": [
       {
         "file": "vingerkraal.svg",
         "commons": "vingerkraal.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vorna Valley",
-    "region": "City of Johannesburg Metropolitan Municipality",
-    "lat": -25.99833,
-    "lon": 28.10722,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/vorna-valley.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:24f8cacf65f2c849",
-    "alternatives": [
-      {
-        "file": "vorna-valley.svg",
-        "commons": "vorna-valley.svg"
       }
     ]
   },
@@ -1695,7 +1296,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:761749f8b13a84cb",
+    "contentHash": "svg:SVG:62ca9d1554d2c754",
     "alternatives": [
       {
         "file": "warmbaths.svg",
@@ -1716,11 +1317,61 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "waterford.svg",
         "commons": "waterford.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bloemfontein",
+    "region": "Mangaung Metropolitan Municipality",
+    "lat": -29.1,
+    "lon": 26.216666666,
+    "file": "Bloemfontein Coat of Arms.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/za/media/coats/bloemfontein.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x486:6298fb2dfbc7d996",
+    "alternatives": [
+      {
+        "file": "bloemfontein.alt2.svg",
+        "commons": "bloemfontein.alt2.svg"
+      },
+      {
+        "file": "bloemfontein.alt1.jpg",
+        "commons": "bloemfontein.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Durban",
+    "region": "eThekwini Metropolitan Municipality",
+    "lat": -29.858333333,
+    "lon": 31.025,
+    "file": "DurbanCoatOfArms.jpg",
+    "flagFile": "Flag of Durban, South Africa.svg",
+    "tier": "town",
+    "localPath": "data/za/media/coats/durban.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:382x600:e2410f2e6e3b519b",
+    "alternatives": [
+      {
+        "file": "durban.jpg",
+        "commons": "durban.jpg"
+      },
+      {
+        "file": "durban.alt1.jpg",
+        "commons": "durban.alt1.jpg"
       }
     ]
   },
@@ -1733,11 +1384,11 @@
     "flagFile": "Flag of Stellenbosch.png",
     "tier": "town",
     "localPath": "data/za/media/coats/stellenbosch.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:508x800:0b27850c45c8cbd2",
+    "contentHash": "jpg:381x600:fcd7fcb2cecc6d42",
     "alternatives": [
       {
         "file": "stellenbosch.jpg",
@@ -1758,86 +1409,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:724x800:be32ea01db0c2534",
+    "contentHash": "jpg:543x600:2c16887f60b3e3e8",
     "alternatives": [
       {
         "file": "vredefort.alt1.jpg",
         "commons": "vredefort.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Coalville",
-    "region": "South Africa",
-    "lat": -26.033333333,
-    "lon": 29.166666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/za/media/coats/coalville.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:738x800:4ff885b6861113b1",
-    "alternatives": [
-      {
-        "file": "coalville.jpg",
-        "commons": "coalville.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Bloemfontein",
-    "region": "Mangaung Metropolitan Municipality",
-    "lat": -29.1,
-    "lon": 26.216666666,
-    "file": "Bloemfontein Coat of Arms.jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/za/media/coats/bloemfontein.jpg",
-    "coatQuality": "medium",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:mid",
-    "contentHash": "jpg:374x303:5b5952c0c90022f3",
-    "alternatives": [
-      {
-        "file": "bloemfontein.alt2.svg",
-        "commons": "bloemfontein.alt2.svg"
-      },
-      {
-        "file": "bloemfontein.alt1.jpg",
-        "commons": "bloemfontein.alt1.jpg"
-      },
-      {
-        "file": "bloemfontein.jpg",
-        "commons": "bloemfontein.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Durban",
-    "region": "eThekwini Metropolitan Municipality",
-    "lat": -29.858333333,
-    "lon": 31.025,
-    "file": "DurbanCoatOfArms.jpg",
-    "flagFile": "Flag of Durban, South Africa.svg",
-    "tier": "town",
-    "localPath": "data/za/media/coats/durban.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:353x554:30648a9f72b08e07",
-    "alternatives": [
-      {
-        "file": "durban.alt1.jpg",
-        "commons": "durban.alt1.jpg"
-      },
-      {
-        "file": "durban.jpg",
-        "commons": "durban.jpg"
       }
     ]
   },
@@ -1854,11 +1430,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:497x619:0c321a3c9635f6f3",
+    "contentHash": "jpg:481x600:67cd59a788727550",
     "alternatives": [
       {
         "file": "cape-town.jpg",
         "commons": "cape-town.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Coalville",
+    "region": "South Africa",
+    "lat": -26.033333333,
+    "lon": 29.166666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/za/media/coats/coalville.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:553x600:3ea3a2eff615a4b9",
+    "alternatives": [
+      {
+        "file": "coalville.jpg",
+        "commons": "coalville.jpg"
       }
     ]
   },
@@ -8983,6 +8580,22 @@
     "alternatives": []
   },
   {
+    "name": "Germiston",
+    "region": "City of Ekurhuleni Metropolitan Municipality",
+    "lat": -26.216666666,
+    "lon": 28.166666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Geysdorp",
     "region": "Tswaing Local Municipality",
     "lat": -26.533,
@@ -9451,6 +9064,22 @@
     "region": "Hessequa Local Municipality",
     "lat": -34.34972222,
     "lon": 21.87861111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Gqeberha",
+    "region": "Nelson Mandela Bay Metropolitan Municipality",
+    "lat": -33.958055555,
+    "lon": 25.6,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -10283,6 +9912,22 @@
     "region": "Nkomazi Local Municipality",
     "lat": -25.433333333,
     "lon": 31.683333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Heidelberg",
+    "region": "Lesedi Local Municipality",
+    "lat": -26.500555555,
+    "lon": 28.358333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -11431,6 +11076,22 @@
     "alternatives": []
   },
   {
+    "name": "Ivory Park",
+    "region": "City of Johannesburg Metropolitan Municipality",
+    "lat": -25.999,
+    "lon": 28.196,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Izingolweni",
     "region": "Ezingoleni Local Municipality",
     "lat": -30.783333333,
@@ -11851,6 +11512,22 @@
     "region": "Mbombela Local Municipality",
     "lat": -25.337,
     "lon": 31.135,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kalbaskraal",
+    "region": "Swartland Local Municipality",
+    "lat": -33.5667,
+    "lon": 18.65,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -15851,6 +15528,22 @@
     "region": "Dr JS Moroka Local Municipality",
     "lat": -25.173,
     "lon": 28.895,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Mbombela",
+    "region": "Mbombela Local Municipality",
+    "lat": -25.465833333,
+    "lon": 30.985277777,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -21335,6 +21028,22 @@
     "alternatives": []
   },
   {
+    "name": "Rustenburg",
+    "region": "Rustenburg Local Municipality",
+    "lat": -25.666666666,
+    "lon": 27.233611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Saaiplaas",
     "region": "Elias Motsoaledi Local Municipality",
     "lat": -25.162,
@@ -26663,6 +26372,22 @@
     "alternatives": []
   },
   {
+    "name": "Belgravia",
+    "region": "Gauteng",
+    "lat": -26.204444,
+    "lon": 28.075556,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Bellaire, Durban",
     "region": "eThekwini Metropolitan Municipality",
     "lat": -29.8855,
@@ -27307,6 +27032,22 @@
     "region": "Bushbuckridge Local Municipality",
     "lat": -24.846111,
     "lon": 31.25,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Croydon",
+    "region": "Gauteng",
+    "lat": -26.1275,
+    "lon": 28.195833333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -28219,6 +27960,38 @@
     "region": "Mangaung Metropolitan Municipality",
     "lat": -29.157,
     "lon": 26.195,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Fort Hare",
+    "region": "South Africa",
+    "lat": -32.786944444,
+    "lon": 26.848611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Framton",
+    "region": "City of Johannesburg Metropolitan Municipality",
+    "lat": -26.227778,
+    "lon": 28.019444,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -33719,6 +33492,22 @@
     "alternatives": []
   },
   {
+    "name": "N2 Gateway",
+    "region": "South Africa",
+    "lat": -33.949,
+    "lon": 18.525,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Naledi, Aganang",
     "region": "Aganang Local Municipality",
     "lat": -23.826111,
@@ -34135,6 +33924,22 @@
     "alternatives": []
   },
   {
+    "name": "North Parkwood",
+    "region": "Johannesburg",
+    "lat": -26.1397,
+    "lon": 28.028,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Nozizwe",
     "region": "Walter Sisulu Local Municipality",
     "lat": -30.76430556,
@@ -34267,6 +34072,22 @@
     "region": "City of Tshwane Metropolitan Municipality",
     "lat": -25.8,
     "lon": 28.333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Onrus",
+    "region": "Western Cape",
+    "lat": -34.416666666,
+    "lon": 19.183333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -34619,6 +34440,22 @@
     "region": "Aganang Local Municipality",
     "lat": -23.811389,
     "lon": 28.983889,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Philadelphia",
+    "region": "City of Cape Town",
+    "lat": -33.666,
+    "lon": 18.582,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -36439,6 +36276,22 @@
     "alternatives": []
   },
   {
+    "name": "Sterkfontein",
+    "region": "Elias Motsoaledi Local Municipality",
+    "lat": -25.049,
+    "lon": 29.607,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Sterkwater",
     "region": "Mogalakwena Local Municipality",
     "lat": -24.056,
@@ -36695,6 +36548,22 @@
     "alternatives": []
   },
   {
+    "name": "Syferskuil",
+    "region": "Moretele Local Municipality",
+    "lat": -25.074,
+    "lon": 28.233,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Taaiboschgroet",
     "region": "Blouberg Local Municipality",
     "lat": -22.846,
@@ -36923,6 +36792,22 @@
     "region": "Maruleng Local Municipality",
     "lat": -24.341,
     "lon": 30.579,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Thomas River",
+    "region": "South Africa",
+    "lat": -32.45972222,
+    "lon": 27.26833333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -37835,6 +37720,22 @@
     "region": "Nkomazi Local Municipality",
     "lat": -25.638,
     "lon": 31.726,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Vorna Valley",
+    "region": "City of Johannesburg Metropolitan Municipality",
+    "lat": -25.99833,
+    "lon": 28.10722,
     "file": "",
     "flagFile": "",
     "tier": "village",

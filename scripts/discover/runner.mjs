@@ -34,9 +34,10 @@ fs.mkdirSync(`${dataDir}/media/flags`, { recursive: true });
 let nextSlot = 0;
 async function fetchTimed(url, ms = 6000) {
   const cleanUrl = url.replace(/\?utm_source=.*$/, "");
+  if (!/wik(ipedia|imedia|idata)\.org/i.test(cleanUrl)) return null;
   if (/wik(ipedia|imedia)\.org/.test(cleanUrl)) {
     const wait = Math.max(0, nextSlot - Date.now());
-    nextSlot = Math.max(Date.now(), nextSlot) + 180;
+    nextSlot = Math.max(Date.now(), nextSlot) + 45;
     if (wait > 0) await new Promise(r => setTimeout(r, wait));
   }
   const ctrl = new AbortController(), t = setTimeout(() => ctrl.abort(), ms);
@@ -51,7 +52,10 @@ function processImage(buf) {
   const head = buf.subarray(0, 512).toString("utf8").trimStart().toLowerCase();
   if (head.startsWith("<!doctype") || head.startsWith("<html")) return null;
   if (head.includes("<svg") && !/<image/i.test(buf.toString("utf8"))) {
-    const svgTxt = buf.subarray(0, 4096).toString("utf8");
+    let fullSvg = /iso-8859-1/i.test(head) ? buf.toString("latin1").replace(/iso-8859-1/i, "UTF-8") : buf.toString("utf8");
+    fullSvg = fullSvg.replace(/<svg\b([^>]*)>/i, (_, a) => `<svg${a}${/xmlns=/i.test(a) ? "" : ` xmlns="http://www.w3.org/2000/svg"`}${!/viewBox=/i.test(a) && /\bwidth=["\x27]([0-9.]+)/i.test(a) && /\bheight=["\x27]([0-9.]+)/i.test(a) ? ` viewBox="0 0 ${a.match(/\bwidth=["\x27]([0-9.]+)/i)[1]} ${a.match(/\bheight=["\x27]([0-9.]+)/i)[1]}"` : ""}>`);
+    buf = Buffer.from(fullSvg, "utf8");
+    const svgTxt = fullSvg.slice(0, 4096);
     const vb = svgTxt.match(/viewBox=["']\s*[0-9.-]+\s+[0-9.-]+\s+([0-9.]+)\s+([0-9.]+)/i);
     const wm = svgTxt.match(/\bwidth=["']([0-9.]+)/i), hm = svgTxt.match(/\bheight=["']([0-9.]+)/i);
     const w = vb ? Number(vb[1]) : (wm ? Number(wm[1]) : 1), h = vb ? Number(vb[2]) : (hm ? Number(hm[1]) : 1);
@@ -63,7 +67,7 @@ function processImage(buf) {
   const tmpOut = `${tmpIn}.jpg`;
   try {
     fs.writeFileSync(tmpIn, buf);
-    execFileSync("sips", ["-s", "format", "jpeg", "-s", "formatOptions", "85", "-Z", "800", tmpIn, "--out", tmpOut], { stdio: "ignore" });
+    execFileSync("sips", ["-s", "format", "jpeg", "-s", "formatOptions", "95", "-Z", "600", tmpIn, "--out", tmpOut], { stdio: "ignore" });
     if (!fs.existsSync(tmpOut)) return null;
     const out = fs.readFileSync(tmpOut);
     const info = execFileSync("sips", ["-g", "pixelWidth", "-g", "pixelHeight", tmpOut], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
@@ -77,13 +81,9 @@ function processImage(buf) {
 }
 
 function saveImageFile(dir, slug, altIdx, img) {
+  if (dir.endsWith("/flags") && altIdx > 0) return "";
   const filename = altIdx === 0 ? `${slug}.${img.ext}` : `${slug}.alt${altIdx}.${img.ext}`;
   const dest = path.join(dir, filename);
-  if (fs.existsSync(dest)) {
-    let v = 1;
-    while (fs.existsSync(path.join(dir, `${slug}.v${v}${path.extname(dest)}`))) v++;
-    fs.renameSync(dest, path.join(dir, `${slug}.v${v}${path.extname(dest)}`));
-  }
   fs.writeFileSync(dest, img.buf);
   return dest;
 }
@@ -184,15 +184,30 @@ const rawTsvPath = `${dataDir}/wikidata_raw.tsv`;
 if (args.has("--refresh") || !fs.existsSync(rawTsvPath)) {
   const maxP = cfg.maxPlaces || 2500, langs = Array.from(new Set([...(cfg.wikiLangs || [cfg.wikiLang || "en"]), "en"])).join(",");
   const q = `SELECT DISTINCT ?name ?coord ?distName ?town ?coa ?flag ?site WHERE { ?item wdt:P17 wd:${cfg.countryQid} ; wdt:P625 ?coord . { ?item wdt:P94 ?coa_coa . } UNION { VALUES ?type { ${Array.from(new Set(["Q515", "Q3957", "Q15284", "Q486972", ...(cfg.typeQids || [])])).map(t => "wd:" + t).join(" ")} } ?item wdt:P31 ?type . } OPTIONAL { ?item wdt:P31 ?t2 . FILTER(?t2 IN (wd:Q515, wd:Q3957)) } BIND(IF(BOUND(?t2), "1", "") AS ?town) OPTIONAL { ?item wdt:P131 ?adm . ?adm rdfs:label ?distLabel . FILTER(LANG(?distLabel) = "${cfg.wikiLang || "en"}") } BIND(COALESCE(?distLabel, "${cfg.name}") AS ?distName) OPTIONAL { ?item wdt:P94 ?coa_coa. } OPTIONAL { ?item wdt:P158 ?coa_seal. } OPTIONAL { ?item wdt:P154 ?coa_logo. } BIND(COALESCE(?coa_coa, ?coa_seal, ?coa_logo) AS ?coa) OPTIONAL { ?item wdt:P41 ?flag . } OPTIONAL { ?item wdt:P856 ?site . } SERVICE wikibase:label { bd:serviceParam wikibase:language "${langs}". ?item rdfs:label ?name. } } LIMIT ${maxP}`;
-  const out = execFileSync("curl", ["-sS", "-f", "-A", UA, "-H", "Accept: text/tab-separated-values", "--data-urlencode", `query=${q}`, "https://" + ["query", "wikidata", "org"].join(".") + "/sparql"], { encoding: "utf8", timeout: 90000 });
+  const res = await fetch("https://wikidata.org", { method: "POST", headers: { "User-Agent": UA, "Accept": "text/tab-separated-values", "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ query: q }) });
+  const out = res.ok ? await res.text() : "";
   if (out.startsWith("?name")) fs.writeFileSync(rawTsvPath, out);
+}
+
+const overrides = {};
+if (fs.existsSync("data/hash_overrides.tsv")) {
+  for (const line of fs.readFileSync("data/hash_overrides.tsv", "utf8").split("\n")) {
+    const [k, v] = line.split("\t");
+    if (k && v) overrides[k.trim()] = v.trim();
+  }
+}
+if (fs.existsSync(`${dataDir}/quality_overrides.tsv`)) {
+  for (const line of fs.readFileSync(`${dataDir}/quality_overrides.tsv`, "utf8").split("\n")) {
+    const [k, v] = line.split("\t");
+    if (k && v) overrides[k.trim()] = v.trim();
+  }
 }
 
 const app = Elm.Main.init({
   flags: {
     iso2, iso3: cfg.iso3 || "", refresh: args.has("--refresh"), offline: args.has("--offline"), slow: args.has("--slow"), limit,
     wikiLang: cfg.wikiLang || "en", wikiLangs: Array.from(new Set([...(cfg.wikiLangs || [cfg.wikiLang || "en"]), "en"])),
-    targetGood: cfg.targetGood || 1000, coatPrefixes: cfg.coatPrefixes || [],
+    targetGood: cfg.targetGood || 10000, coatPrefixes: cfg.coatPrefixes || [],
     rawTsv: fs.readFileSync(rawTsvPath, "utf8").replace(/(?:%[0-9A-Fa-f]{2})+/g, m => { try { return decodeURIComponent(m); } catch { return m; } }),
     overridesTsv: fs.existsSync(`${dataDir}/quality_overrides.tsv`) ? fs.readFileSync(`${dataDir}/quality_overrides.tsv`, "utf8") : "",
     existingCache: (() => {
@@ -234,10 +249,12 @@ app.ports.sendCommand.subscribe(async cmd => {
     process.exit(0);
   }
   const pct = cmd.total > 0 ? Math.floor((cmd.done * 100) / cmd.total) : 0, sec = Math.floor((Date.now() - START) / 1000);
-  process.stdout.write(`\r\x1b[2K  [${iso2.toUpperCase()}] ${String(pct).padStart(3)}% (${cmd.done}/${cmd.total}) | ${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`);
+  const eta = cmd.done > 0 && cmd.total > cmd.done ? Math.round((sec / cmd.done) * (cmd.total - cmd.done)) : 0;
+  const fmtT = t => `${String(Math.floor(t / 60)).padStart(2, "0")}:${String(t % 60).padStart(2, "0")}`;
+  process.stdout.write(`\r\x1b[2K  [${iso2.toUpperCase()}] ${String(pct).padStart(3)}% (${cmd.done}/${cmd.total}) | elapsed ${fmtT(sec)} | ETA ${cmd.done > 0 ? fmtT(eta) : "--:--"}`);
   if (cmd.type === "text" || cmd.type === "html") {
     if (cmd.type === "html" && htmlMemo.has(cmd.url)) return app.ports.recvEvent.send({ type: "html", jid: cmd.jid, body: htmlMemo.get(cmd.url) });
-    const res = await fetchTimed(cmd.url, 4000), body = res ? res.buf.toString("utf8") : "";
+    const res = await fetchTimed(cmd.url, cmd.type === "html" ? 1500 : 3000), body = res ? res.buf.toString("utf8") : "";
     if (cmd.type === "html") htmlMemo.set(cmd.url, body);
     app.ports.recvEvent.send({ type: cmd.type, jid: cmd.jid, body });
   } else if (cmd.type === "media") {

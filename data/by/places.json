@@ -1,26 +1,5 @@
 [
   {
-    "name": "43-і вузел сувязі ВМФ Расіі",
-    "region": "Вілейскі раён",
-    "lat": 54.463257,
-    "lon": 26.778139,
-    "file": "Great emblem of the 43rd Communications Center.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/by/media/coats/43.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:704194de95b3e047",
-    "alternatives": [
-      {
-        "file": "43.svg",
-        "commons": "Great emblem of the 43rd Communications Center.svg"
-      }
-    ]
-  },
-  {
     "name": "Order of Friars Minor",
     "region": "Belarus",
     "lat": 41.898046132,
@@ -36,41 +15,20 @@
     "contentHash": "svg:SVG:bf20c67237f9792f",
     "alternatives": [
       {
-        "file": "order-of-friars-minor.alt1.svg",
-        "commons": "Symbol_category_class.svg"
+        "file": "order-of-friars-minor.alt2.svg",
+        "commons": "order-of-friars-minor.alt2.svg"
       },
       {
         "file": "order-of-friars-minor.alt3.svg",
-        "commons": "Emblem_of_the_Papacy_SE.svg"
+        "commons": "order-of-friars-minor.alt3.svg"
+      },
+      {
+        "file": "order-of-friars-minor.alt1.svg",
+        "commons": "order-of-friars-minor.alt1.svg"
       },
       {
         "file": "order-of-friars-minor.svg",
-        "commons": "Franciscan Order - Heraldry.svg"
-      },
-      {
-        "file": "order-of-friars-minor.alt2.svg",
-        "commons": "Coat_of_Arms_of_the_Order_of_Friars_Minor.svg"
-      }
-    ]
-  },
-  {
-    "name": "Вулька 2",
-    "region": "Вулькаўскі сельсавет",
-    "lat": 52.346944444,
-    "lon": 26.988055555,
-    "file": "Coat of arms of Vuĺka-2.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/by/media/coats/2.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:666x800:26d20521141cb172",
-    "alternatives": [
-      {
-        "file": "2.jpg",
-        "commons": "Coat of arms of Vuĺka-2.png"
+        "commons": "order-of-friars-minor.svg"
       }
     ]
   },
@@ -103,6 +61,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "43-і вузел сувязі ВМФ Расіі",
+    "region": "Вілейскі раён",
+    "lat": 54.463257,
+    "lon": 26.778139,
+    "file": "Great emblem of the 43rd Communications Center.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -1424,6 +1398,22 @@
     "lat": 53.368611111,
     "lon": 24.361944444,
     "file": "BIA Wołpa COA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Вулька 2",
+    "region": "Вулькаўскі сельсавет",
+    "lat": 52.346944444,
+    "lon": 26.988055555,
+    "file": "Coat of arms of Vuĺka-2.png",
     "flagFile": "",
     "tier": "village",
     "localPath": null,

@@ -1,5 +1,34 @@
 [
   {
+    "name": "Debe",
+    "region": "Penal-Debe Regional Corporation",
+    "lat": 10.2,
+    "lon": -61.45,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tt/media/coats/debe.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:108b21cb5460547f",
+    "alternatives": [
+      {
+        "file": "debe.svg",
+        "commons": "debe.svg"
+      },
+      {
+        "file": "debe.alt2.jpg",
+        "commons": "debe.alt2.jpg"
+      },
+      {
+        "file": "debe.alt1.jpg",
+        "commons": "debe.alt1.jpg"
+      }
+    ]
+  },
+  {
     "name": "Endeavour",
     "region": "Chaguanas",
     "lat": 10.5382,
@@ -16,7 +45,7 @@
     "alternatives": [
       {
         "file": "endeavour.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "endeavour.svg"
       }
     ]
   },
@@ -37,44 +66,7 @@
     "alternatives": [
       {
         "file": "hermitage.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Port of Spain",
-    "region": "Trinidad and Tobago",
-    "lat": 10.666666666,
-    "lon": -61.516666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tt/media/coats/port-of-spain.alt1.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "port-of-spain.alt4.svg",
-        "commons": "Wikiversity_logo_2017.svg"
-      },
-      {
-        "file": "port-of-spain.alt2.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "port-of-spain.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "port-of-spain.alt3.svg",
-        "commons": "Wikibooks-logo.svg"
-      },
-      {
-        "file": "port-of-spain.jpg",
-        "commons": "Brasão_Port_of_Spain.png"
+        "commons": "hermitage.svg"
       }
     ]
   },
@@ -91,27 +83,23 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5f51876e91871fff",
+    "contentHash": "svg:SVG:42aeaade99e3db9b",
     "alternatives": [
       {
-        "file": "saint-joseph.alt1.svg",
-        "commons": "Symbol_category_class.svg"
+        "file": "saint-joseph.svg",
+        "commons": "saint-joseph.svg"
       },
       {
-        "file": "saint-joseph.svg",
-        "commons": "Emblem_of_the_Papacy_SE.svg"
+        "file": "saint-joseph.alt1.svg",
+        "commons": "saint-joseph.alt1.svg"
       },
       {
         "file": "saint-joseph.alt2.svg",
-        "commons": "Symbol_portal_class.svg"
+        "commons": "saint-joseph.alt2.svg"
       },
       {
         "file": "saint-joseph.alt4.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "saint-joseph.alt3.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "saint-joseph.alt4.svg"
       }
     ]
   },
@@ -128,19 +116,19 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9df71af97e929566",
+    "contentHash": "svg:SVG:902f0a0ec612a3fc",
     "alternatives": [
       {
+        "file": "san-fernando.alt1.svg",
+        "commons": "san-fernando.alt1.svg"
+      },
+      {
         "file": "san-fernando.svg",
-        "commons": "Coat_of_Arms_of_San_Fernando_(Cádiz).svg"
+        "commons": "san-fernando.svg"
       },
       {
         "file": "san-fernando.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "san-fernando.alt1.svg",
-        "commons": "Coat_of_Arms_of_San_Fernando_de_Henares.svg"
+        "commons": "san-fernando.alt2.svg"
       }
     ]
   },
@@ -161,11 +149,11 @@
     "alternatives": [
       {
         "file": "spring-village.alt1.svg",
-        "commons": "Wikiquote-logo.svg"
+        "commons": "spring-village.alt1.svg"
       },
       {
         "file": "spring-village.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "spring-village.svg"
       }
     ]
   },
@@ -186,7 +174,7 @@
     "alternatives": [
       {
         "file": "trinidad-and-tobago.svg",
-        "commons": "Coat of arms of Trinidad and Tobago (2025).svg"
+        "commons": "trinidad-and-tobago.svg"
       }
     ]
   },
@@ -203,68 +191,23 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a905765f6df63ab",
+    "contentHash": "svg:SVG:f635bb2dddbba248",
     "alternatives": [
       {
-        "file": "valencia.svg",
-        "commons": "Coat_of_Arms_of_Valencia_%28Spain%29.svg"
-      },
-      {
-        "file": "valencia.alt3.svg",
-        "commons": "Coat_of_Arms_of_Valencia_de_Don_Juan.svg"
+        "file": "valencia.alt7.svg",
+        "commons": "valencia.alt7.svg"
       },
       {
         "file": "valencia.alt1.svg",
-        "commons": "Coat_of_Arms_of_Valencia_(14th-16th_Centuries).svg"
+        "commons": "valencia.alt1.svg"
       },
       {
-        "file": "valencia.alt7.svg",
-        "commons": "Wikiquote-logo.svg"
+        "file": "valencia.alt3.svg",
+        "commons": "valencia.alt3.svg"
       },
       {
-        "file": "valencia.alt4.svg",
-        "commons": "Coat_of_Arms_of_Valencia_(1503,_Spain).svg"
-      },
-      {
-        "file": "valencia.alt6.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "valencia.alt2.svg",
-        "commons": "Coat_of_Arms_of_Valencia_(16th-18th_Centuries).svg"
-      },
-      {
-        "file": "valencia.alt5.svg",
-        "commons": "Coat_of_Arms_of_Valencia_Province.svg"
-      }
-    ]
-  },
-  {
-    "name": "Debe",
-    "region": "Penal-Debe Regional Corporation",
-    "lat": 10.2,
-    "lon": -61.45,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tt/media/coats/debe.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:8de41bcc574d85c8",
-    "alternatives": [
-      {
-        "file": "debe.svg",
-        "commons": "Coat_of_Arms_of_Debessky_rayon_(Udmurtia).svg"
-      },
-      {
-        "file": "debe.alt2.jpg",
-        "commons": "Coat_of_Arms_of_Debessky_rayon_(Udmurtia).jpg"
-      },
-      {
-        "file": "debe.alt1.jpg",
-        "commons": "Coat_of_Arms_of_Debessky_rayon_(Udmurtia).png"
+        "file": "valencia.svg",
+        "commons": "valencia.svg"
       }
     ]
   },
@@ -281,11 +224,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:869475db28af3015",
+    "contentHash": "jpg:600x600:3d56d6ceabccc26b",
     "alternatives": [
       {
         "file": "siparia.jpg",
-        "commons": "Brasão_de_Siparia.png"
+        "commons": "siparia.jpg"
       }
     ]
   },
@@ -302,11 +245,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x800:048f9c40f4ddddf0",
+    "contentHash": "jpg:600x600:a0ae2a77ef778627",
     "alternatives": [
       {
         "file": "princes-town.jpg",
-        "commons": "Brasão de Princess Town.png"
+        "commons": "princes-town.jpg"
       }
     ]
   },
@@ -485,6 +428,39 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Port of Spain",
+    "region": "Trinidad and Tobago",
+    "lat": 10.666666666,
+    "lon": -61.516666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "port-of-spain.alt4.svg",
+        "commons": "port-of-spain.alt4.svg"
+      },
+      {
+        "file": "port-of-spain.alt3.svg",
+        "commons": "port-of-spain.alt3.svg"
+      },
+      {
+        "file": "port-of-spain.alt2.svg",
+        "commons": "port-of-spain.alt2.svg"
+      },
+      {
+        "file": "port-of-spain.alt1.svg",
+        "commons": "port-of-spain.alt1.svg"
+      }
+    ]
   },
   {
     "name": "Q120694206",

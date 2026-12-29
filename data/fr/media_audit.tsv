@@ -1,8 +1,8 @@
 name	region	lat	lon	tier	coa_file	coa_url	coa_dim	flag_file	flag_url	flag_dim
 Ajaccio	France	41.925555555	8.736388888	town	Blason ville fr Ajaccio.svg	data/fr/media/coats/ajaccio.svg	SVG	Flag of Ajaccio.svg	data/fr/media/flags/ajaccio.svg	SVG
-Angers	France	47.471111111	-0.551944444	town	Blason d'Angers.svg	data/fr/media/coats/angers.svg	SVG	Flag of Angers.gif	data/fr/media/flags/angers.jpg	324x216
+Angers	France	47.471111111	-0.551944444	town	Blason d'Angers.svg	data/fr/media/coats/angers.svg	SVG	Flag of Angers.gif	data/fr/media/flags/angers.jpg	600x400
 Antibes	France	43.58	7.123055555	town	Blason Antibes.svg	data/fr/media/coats/antibes.svg	SVG	Flag of the Commune of Antibes-Juan-les-Pins.svg	data/fr/media/flags/antibes.svg	SVG
-Avignon	France	43.948611111	4.808333333	town	Blason ville fr Avignon (Vaucluse).svg	data/fr/media/coats/avignon.svg	SVG	Avignon ville logo.jpg	data/fr/media/flags/avignon.jpg	546x152
+Avignon	France	43.948611111	4.808333333	town	Blason ville fr Avignon (Vaucluse).svg	data/fr/media/coats/avignon.svg	SVG	Avignon ville logo.jpg	data/fr/media/flags/avignon.jpg	600x167
 Blois	France	47.593055555	1.327222222	town	Blason ville fr Blois (LoirCher).svg	data/fr/media/coats/blois.svg	SVG		data/fr/media/flags/blois.svg	SVG
 Béziers	France	43.343333333	3.216111111	town	Blason Béziers.svg	data/fr/media/coats/beziers.svg	SVG	Drapeau de Beziers.png	data/fr/media/flags/beziers.svg	SVG
 Calais	France	50.9475	1.855555555	town	Blason ville fr Calais (Pas-de-Calais).svg	data/fr/media/coats/calais.svg	SVG	Flag of Calais.svg	data/fr/media/flags/calais.svg	SVG
@@ -15,7 +15,7 @@ Fort-de-France	France	14.6	-61.066666666	town	Blason ville fr Fort-de-France (Ma
 Le Tampon	France	-21.278055555	55.515277777	town	Ville du Tampon (Réunion).png	data/fr/media/coats/le-tampon.svg	SVG		data/fr/media/flags/le-tampon.svg	SVG
 Nanterre	France	48.890555555	2.203611111	town	Blason ville fr Nanterre (Hauts-de-Seine).svg	data/fr/media/coats/nanterre.svg	SVG		data/fr/media/flags/nanterre.svg	SVG
 Orly	France	48.743611111	2.392777777	town	Blason Orly 94.svg	data/fr/media/coats/orly.svg	SVG		data/fr/media/flags/orly.svg	SVG
-Papeete	France	-17.539722222	-149.568888888	town		data/fr/media/coats/papeete.svg	SVG	Flag of Papeete, France (FP).png	data/fr/media/flags/papeete.jpg	800x533
+Papeete	France	-17.539722222	-149.568888888	town		data/fr/media/coats/papeete.svg	SVG	Flag of Papeete, France (FP).png	data/fr/media/flags/papeete.jpg	600x399
 Pau	France	43.300833333	-0.37	town	Blason ville fr Pau (64).svg	data/fr/media/coats/pau.svg	SVG		data/fr/media/flags/pau.svg	SVG
 Poitiers	France	46.581111111	0.335277777	town	Blason ville fr Poitiers (Vienne).svg	data/fr/media/coats/poitiers.svg	SVG		data/fr/media/flags/poitiers.svg	SVG
 Roubaix	France	50.69	3.181666666	town	Blason ville fr Roubaix (Nord).svg	data/fr/media/coats/roubaix.svg	SVG		data/fr/media/flags/roubaix.svg	SVG
@@ -295,7 +295,7 @@ Issensac	France	43.84333333	3.70083333	village		data/fr/media/coats/issensac.svg
 Issé	France	47.623888888	-1.451111111	village	Blason issé.svg	data/fr/media/coats/isse.svg	SVG			0x0
 Jeoffrécourt	France	49.539	3.965	village		data/fr/media/coats/jeoffrecourt.svg	SVG		data/fr/media/flags/jeoffrecourt.svg	SVG
 Kerfourn	France	48.043611111	-2.833055555	village		data/fr/media/coats/kerfourn.svg	SVG			0x0
-Kerlouan	France	48.645	-4.365555555	village		data/fr/media/coats/kerlouan.svg	SVG		data/fr/media/flags/kerlouan.jpg	324x216
+Kerlouan	France	48.645	-4.365555555	village		data/fr/media/coats/kerlouan.svg	SVG		data/fr/media/flags/kerlouan.jpg	600x400
 Kermaria-Sulard	France	48.772222222	-3.370277777	village		data/fr/media/coats/kermaria-sulard.svg	SVG		data/fr/media/flags/kermaria-sulard.svg	SVG
 Kernascléden	France	48.006111111	-3.319722222	village		data/fr/media/coats/kernascleden.svg	SVG			0x0
 Kersaint-Plabennec	France	48.471666666	-4.372222222	village		data/fr/media/coats/kersaint-plabennec.svg	SVG			0x0
@@ -430,7 +430,7 @@ Le Bosquel	France	49.739444444	2.217777777	village		data/fr/media/coats/le-bosqu
 Le Buret	France	47.922222222	-0.513611111	village		data/fr/media/coats/le-buret.svg	SVG		data/fr/media/flags/le-buret.svg	SVG
 Le Busseau	France	46.58	-0.594166666	village		data/fr/media/coats/le-busseau.svg	SVG			0x0
 Le Cellier	France	47.32	-1.345833333	village		data/fr/media/coats/le-cellier.svg	SVG			0x0
-Le Conquet	France	48.36053	-4.77086	village		data/fr/media/coats/le-conquet.svg	SVG		data/fr/media/flags/le-conquet.jpg	324x216
+Le Conquet	France	48.36053	-4.77086	village		data/fr/media/coats/le-conquet.svg	SVG		data/fr/media/flags/le-conquet.jpg	600x400
 Le Creusot	France	46.807222222	4.416388888	village		data/fr/media/coats/le-creusot.svg	SVG		data/fr/media/flags/le-creusot.svg	SVG
 Le Fay	France	46.667222222	5.329722222	village		data/fr/media/coats/le-fay.svg	SVG			0x0
 Le Fayet	France	45.9051	6.7035	village		data/fr/media/coats/le-fayet.svg	SVG		data/fr/media/flags/le-fayet.svg	SVG
@@ -551,7 +551,7 @@ Montgésin	France	45.52333333	6.62611111	village		data/fr/media/coats/montgesin.
 Neuville Saint Jean	France	49.2721	3.37548	village		data/fr/media/coats/neuville-saint-jean.svg	SVG			0x0
 Nivillac	France	47.533888888	-2.2825	village	Blason ville fr Nivillac 01 (Morbihan).svg	data/fr/media/coats/nivillac.svg	SVG		data/fr/media/flags/nivillac.svg	SVG
 Opme	France	45.706917	3.093797	village		data/fr/media/coats/opme.svg	SVG		data/fr/media/flags/opme.svg	SVG
-Passy-Kéli	France	-12.986111111	45.127222222	village		data/fr/media/coats/passy-keli.svg	SVG		data/fr/media/flags/passy-keli.jpg	368x500
+Passy-Kéli	France	-12.986111111	45.127222222	village		data/fr/media/coats/passy-keli.svg	SVG		data/fr/media/flags/passy-keli.jpg	441x600
 Perguet	France	47.883333	-4.05	village		data/fr/media/coats/perguet.svg	SVG		data/fr/media/flags/perguet.svg	SVG
 Piton Sainte-Rose	France	-21.15638889	55.82333333	village		data/fr/media/coats/piton-sainte-rose.svg	SVG		data/fr/media/flags/piton-sainte-rose.svg	SVG
 Plan-du-Var	France	43.857415	7.19654	village		data/fr/media/coats/plan-du-var.svg	SVG		data/fr/media/flags/plan-du-var.svg	SVG
@@ -605,19 +605,20 @@ abbaye de Quincy	France	47.863050246	4.101614511	village		data/fr/media/coats/ab
 bois de Laigny	France	49.8715483	3.8690962	village		data/fr/media/coats/bois-de-laigny.svg	SVG		data/fr/media/flags/bois-de-laigny.svg	SVG
 ligne des Bambous	France	-21.30277778	55.49388889	village		data/fr/media/coats/ligne-des-bambous.svg	SVG			0x0
 préceptorerie des Antonins	France	47.9023	7.24957	village		data/fr/media/coats/preceptorerie-des-antonins.svg	SVG		data/fr/media/flags/preceptorerie-des-antonins.svg	SVG
-La Rochelle	France	46.159444444	-1.151388888	town	Blason de La Rochelle.png	data/fr/media/coats/la-rochelle.jpg	688x800		data/fr/media/flags/la-rochelle.svg	SVG
-Canari	France	42.85	9.35	village		data/fr/media/coats/canari.jpg	800x600			0x0
-Chaudefonds-sur-Layon	France	47.325555555	-0.706388888	village		data/fr/media/coats/chaudefonds-sur-layon.jpg	575x735		data/fr/media/flags/chaudefonds-sur-layon.svg	SVG
-La Chapelle-Erbrée	France	48.133333333	-1.1	village		data/fr/media/coats/la-chapelle-erbree.jpg	600x800		data/fr/media/flags/la-chapelle-erbree.svg	SVG
-La Chapelle-Thémer	France	46.557777777	-0.955277777	village		data/fr/media/coats/la-chapelle-themer.jpg	658x800			0x0
-Lagord	France	46.188333333	-1.153611111	village		data/fr/media/coats/lagord.jpg	688x800			0x0
-Lanrodec	France	48.516111111	-3.031111111	village		data/fr/media/coats/lanrodec.jpg	800x560		data/fr/media/flags/lanrodec.svg	SVG
-Lanvénégen	France	47.998055555	-3.541388888	village		data/fr/media/coats/lanvenegen.jpg	800x600			0x0
-Saint-Agnan	France	43.696111111	1.734444444	village	Blason ville fr Saint-Agnan (Tarn).svg	data/fr/media/coats/saint-agnan.jpg	800x533			0x0
-Mahalon	France	48.034444444	-4.435	village		data/fr/media/coats/mahalon.jpg	248x336			0x0
-Le Lamentin	France	14.615277777	-61.001944444	town	Blason ville fr Le Lamentin (Martinique).svg	data/fr/media/coats/le-lamentin.jpg	96x129		data/fr/media/flags/le-lamentin.svg	SVG
-Le Robert	France	14.67751	-60.94228	village		data/fr/media/coats/le-robert.jpg	96x129		data/fr/media/flags/le-robert.svg	SVG
-Luc-la-Primaube	France	44.31439	2.53552	village		data/fr/media/coats/luc-la-primaube.jpg	10x10			0x0
+Luc-la-Primaube	France	44.31439	2.53552	village		data/fr/media/coats/luc-la-primaube.jpg	600x600			0x0
+La Rochelle	France	46.159444444	-1.151388888	town	Blason de La Rochelle.png	data/fr/media/coats/la-rochelle.jpg	516x600		data/fr/media/flags/la-rochelle.svg	SVG
+Le Lamentin	France	14.615277777	-61.001944444	town	Blason ville fr Le Lamentin (Martinique).svg	data/fr/media/coats/le-lamentin.jpg	446x600		data/fr/media/flags/le-lamentin.svg	SVG
+Canari	France	42.85	9.35	village		data/fr/media/coats/canari.jpg	600x450			0x0
+Chaudefonds-sur-Layon	France	47.325555555	-0.706388888	village		data/fr/media/coats/chaudefonds-sur-layon.jpg	469x600		data/fr/media/flags/chaudefonds-sur-layon.svg	SVG
+La Chapelle-Erbrée	France	48.133333333	-1.1	village		data/fr/media/coats/la-chapelle-erbree.jpg	450x600		data/fr/media/flags/la-chapelle-erbree.svg	SVG
+La Chapelle-Thémer	France	46.557777777	-0.955277777	village		data/fr/media/coats/la-chapelle-themer.jpg	493x600			0x0
+Lagord	France	46.188333333	-1.153611111	village		data/fr/media/coats/lagord.jpg	516x600			0x0
+Lanrodec	France	48.516111111	-3.031111111	village		data/fr/media/coats/lanrodec.jpg	600x420		data/fr/media/flags/lanrodec.svg	SVG
+Lanvénégen	France	47.998055555	-3.541388888	village		data/fr/media/coats/lanvenegen.jpg	600x450			0x0
+Le Robert	France	14.67751	-60.94228	village		data/fr/media/coats/le-robert.jpg	446x600		data/fr/media/flags/le-robert.svg	SVG
+Mahalon	France	48.034444444	-4.435	village		data/fr/media/coats/mahalon.jpg	443x600			0x0
+Saint-Agnan	France	43.696111111	1.734444444	village	Blason ville fr Saint-Agnan (Tarn).svg	data/fr/media/coats/saint-agnan.jpg	600x399			0x0
+parc archéologique européen de Bliesbruck-Reinheim	France	49.132339	7.180086	village		data/fr/media/coats/parc-archeologique-europeen-de-bliesbruck-reinheim.jpg	600x400			0x0
 Cherbourg	France	49.63333333	-1.6	town			0x0		data/fr/media/flags/cherbourg.svg	SVG
 Divodurum Mediomatricorum	France	49.12030029	6.17780018	town			0x0			0x0
 Laval	France	48.06667	-0.76667	town			0x0			0x0
@@ -2102,7 +2103,7 @@ Nort-sur-Erdre	France	47.438888888	-1.498333333	village	Blason ville fr Nort-sur
 Nozay	France	47.564444444	-1.625277777	village	Blason ville fr Nozay (Loire-Atlantique).svg		0x0			0x0
 Noërs	France	49.43361	5.58222	village			0x0			0x0
 Nuku	France	-14.2891	-178.1667	village			0x0		data/fr/media/flags/nuku.svg	SVG
-Nyambadao	France	-12.893611111	45.202222222	village			0x0		data/fr/media/flags/nyambadao.jpg	368x500
+Nyambadao	France	-12.893611111	45.202222222	village			0x0		data/fr/media/flags/nyambadao.jpg	441x600
 Obermodern	France	48.844692	7.539532	village	Blason ville fr Obermodern Bas-Rhin.svg		0x0			0x0
 Obersteigen	France	48.6415	7.3035	village			0x0			0x0
 Ocenys	France	42.56853889	2.23433056	village			0x0			0x0
@@ -2135,7 +2136,7 @@ Piène-Haute	France	43.90216944	7.51481389	village			0x0			0x0
 Plaine des Chicots – Plaine d'Affouches Important Bird Area	France	-20.9667	55.45	village			0x0			0x0
 Ploubalay	France	48.580277777	-2.140277777	village	CoA fr Ploubalay.svg		0x0			0x0
 Ploumanac'h	France	48.83111111	-3.48555556	village			0x0			0x0
-Plum, New Caledonia	France	-22.27277778	166.635	village			0x0		data/fr/media/flags/plum-new-caledonia.jpg	800x531
+Plum, New Caledonia	France	-22.27277778	166.635	village			0x0		data/fr/media/flags/plum-new-caledonia.jpg	600x398
 Pompierre	France	15.871944444	-61.570833333	village			0x0			0x0
 Pons	France	44.71704	2.55243	village			0x0			0x0
 Pont de Neuville	France	50.74028	3.16806	village			0x0			0x0
@@ -2374,7 +2375,6 @@ abbaye de Beaupré	France	48.55361111	6.53277778	village			0x0			0x0
 canton des Saintes	France	15.858333333	-61.607777777	village			0x0			0x0
 chartreuse des Dames de Gosnay	France	50.5089	2.57833	village			0x0			0x0
 citadelle de Montmédy	France	49.51667	5.36111	village			0x0			0x0
-parc archéologique européen de Bliesbruck-Reinheim	France	49.132339	7.180086	village			0x0			0x0
 paroisse des Saints-Nicolas-Raphaël-et-Irène	France	48.767083	2.284278	village			0x0			0x0
 plateau d'Assy	France	45.9375	6.70555556	village			0x0			0x0
 quartier Saint-Pierre	France	50.94444	1.85917	village			0x0			0x0

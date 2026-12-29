@@ -16,11 +16,11 @@
     "alternatives": [
       {
         "file": "portsmouth.alt1.svg",
-        "commons": "Symbol_support_vote.svg"
+        "commons": "portsmouth.alt1.svg"
       },
       {
         "file": "portsmouth.svg",
-        "commons": "Coat_of_Arms_of_Portsmouth.svg"
+        "commons": "portsmouth.svg"
       }
     ]
   },
@@ -37,7 +37,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "roseau.svg",
@@ -100,7 +100,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b120f86e7676ff8a",
+    "contentHash": "svg:SVG:53f3f60ccc09b9fd",
     "alternatives": [
       {
         "file": "capucin.svg",
@@ -137,28 +137,28 @@
     "file": "Coat of arms of Dominica.svg",
     "flagFile": "Flag of Dominica.svg",
     "tier": "village",
-    "localPath": "data/dm/media/coats/dominica.alt1.svg",
+    "localPath": "data/dm/media/coats/dominica.svg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
+    "contentHash": "svg:SVG:1f32d4aecf812ba3",
     "alternatives": [
       {
+        "file": "dominica.svg",
+        "commons": "dominica.svg"
+      },
+      {
         "file": "dominica.alt1.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "dominica.alt1.svg"
       },
       {
         "file": "dominica.alt3.svg",
-        "commons": "Wikiquote-logo.svg"
+        "commons": "dominica.alt3.svg"
       },
       {
         "file": "dominica.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "dominica.svg",
-        "commons": "Coat of arms of Dominica.svg"
+        "commons": "dominica.alt2.svg"
       }
     ]
   },
@@ -175,7 +175,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "hampstead.svg",
@@ -301,7 +301,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5f51876e91871fff",
+    "contentHash": "svg:SVG:42aeaade99e3db9b",
     "alternatives": [
       {
         "file": "saint-joseph.svg",
@@ -322,32 +322,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:760966cc320ddad0",
+    "contentHash": "svg:SVG:c7f31e5bb4da9dec",
     "alternatives": [
       {
         "file": "salisbury.svg",
         "commons": "salisbury.svg"
-      }
-    ]
-  },
-  {
-    "name": "Soufrière",
-    "region": "Saint Mark Parish",
-    "lat": 15.23222222,
-    "lon": -61.35972222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dm/media/coats/soufri-re.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "soufri-re.svg",
-        "commons": "soufri-re.svg"
       }
     ]
   },
@@ -1182,6 +1161,22 @@
     "region": "Saint Mark Parish",
     "lat": 15.2125,
     "lon": -61.366666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Soufrière",
+    "region": "Saint Mark Parish",
+    "lat": 15.23222222,
+    "lon": -61.35972222,
     "file": "",
     "flagFile": "",
     "tier": "village",

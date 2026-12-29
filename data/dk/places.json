@@ -12,7 +12,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b5010e5ba7ac7c70",
+    "contentHash": "svg:SVG:d289ef7f4eb4d61c",
     "alternatives": [
       {
         "file": "esbjerg.svg",
@@ -80,27 +80,6 @@
       {
         "file": "horsens.svg",
         "commons": "horsens.svg"
-      }
-    ]
-  },
-  {
-    "name": "Middelfart",
-    "region": "Denmark",
-    "lat": 55.505833333,
-    "lon": 9.730555555,
-    "file": "Coat of arms of Middelfart.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dk/media/coats/middelfart.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f27c3fa734ea66c6",
-    "alternatives": [
-      {
-        "file": "middelfart.svg",
-        "commons": "middelfart.svg"
       }
     ]
   },
@@ -453,7 +432,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:97d862072304bcfc",
+    "contentHash": "svg:SVG:49ab04b9dfd77591",
     "alternatives": [
       {
         "file": "hessel.svg",
@@ -537,7 +516,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62d63dc547c5e0dc",
+    "contentHash": "svg:SVG:2a142ae7e0840146",
     "alternatives": [
       {
         "file": "morre.svg",
@@ -600,7 +579,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:593x764:70f8246447f911a5",
+    "contentHash": "jpg:465x600:db02bbaf1185d3cd",
     "alternatives": [
       {
         "file": "kirkerup.jpg",
@@ -1037,6 +1016,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Middelfart",
+    "region": "Denmark",
+    "lat": 55.505833333,
+    "lon": 9.730555555,
+    "file": "Coat of arms of Middelfart.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },

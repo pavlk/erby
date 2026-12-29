@@ -12,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "butare.alt4.svg",
@@ -29,14 +29,6 @@
       {
         "file": "butare.alt3.jpg",
         "commons": "butare.alt3.jpg"
-      },
-      {
-        "file": "butare.alt1.jpg",
-        "commons": "butare.alt1.jpg"
-      },
-      {
-        "file": "butare.jpg",
-        "commons": "butare.jpg"
       }
     ]
   },
@@ -81,20 +73,16 @@
         "commons": "masaka.svg"
       },
       {
+        "file": "masaka.alt1.jpg",
+        "commons": "masaka.alt1.jpg"
+      },
+      {
         "file": "masaka.alt3.jpg",
         "commons": "masaka.alt3.jpg"
       },
       {
         "file": "masaka.alt2.jpg",
         "commons": "masaka.alt2.jpg"
-      },
-      {
-        "file": "masaka.alt1.jpg",
-        "commons": "masaka.alt1.jpg"
-      },
-      {
-        "file": "masaka.alt4.jpg",
-        "commons": "masaka.alt4.jpg"
       }
     ]
   },
@@ -136,7 +124,7 @@
     "alternatives": [
       {
         "file": "musha.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "musha.svg"
       }
     ]
   },
@@ -153,11 +141,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c07a549cedbb0bed",
+    "contentHash": "svg:SVG:345b5c3487e59a73",
     "alternatives": [
       {
         "file": "rwanda.svg",
-        "commons": "Coat of arms of Rwanda.svg"
+        "commons": "rwanda.svg"
       }
     ]
   },
@@ -174,27 +162,23 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2fe578c92b5b3898",
+    "contentHash": "svg:SVG:2bd76bd91307f723",
     "alternatives": [
       {
+        "file": "sake.alt1.svg",
+        "commons": "sake.alt1.svg"
+      },
+      {
         "file": "sake.svg",
-        "commons": "Emblem_of_Sakegawa,_Yamagata.svg"
+        "commons": "sake.svg"
       },
       {
         "file": "sake.alt2.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "sake.alt2.svg"
       },
       {
         "file": "sake.alt4.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "sake.alt1.svg",
-        "commons": "Symbol_list_class.svg"
-      },
-      {
-        "file": "sake.alt3.jpg",
-        "commons": "Emblem_of_Sakegawa,_Yamagata.jpg"
+        "commons": "sake.alt4.svg"
       }
     ]
   },
@@ -240,7 +224,7 @@
     "alternatives": [
       {
         "file": "tare.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "tare.svg"
       }
     ]
   },
@@ -266,6 +250,27 @@
     ]
   },
   {
+    "name": "Waoservanti",
+    "region": "Rwanda",
+    "lat": 41.898046132,
+    "lon": 12.445600596,
+    "file": "Coat of Arms of the Order of Friars Minor.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/rw/media/coats/waoservanti.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:14135f517d8cb1a0",
+    "alternatives": [
+      {
+        "file": "waoservanti.svg",
+        "commons": "waoservanti.svg"
+      }
+    ]
+  },
+  {
     "name": "Zaza",
     "region": "Rwanda",
     "lat": -2.16965,
@@ -287,48 +292,6 @@
     ]
   },
   {
-    "name": "Kabuga",
-    "region": "Kigali",
-    "lat": -1.97649,
-    "lon": 30.2247,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/rw/media/coats/kabuga.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x461:5bd18be3b3fd2b26",
-    "alternatives": [
-      {
-        "file": "kabuga.jpg",
-        "commons": "kabuga.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Waoservanti",
-    "region": "Rwanda",
-    "lat": 41.898046132,
-    "lon": 12.445600596,
-    "file": "Coat of Arms of the Order of Friars Minor.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/rw/media/coats/waoservanti.svg",
-    "coatQuality": "low",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:438467b7563d8030",
-    "alternatives": [
-      {
-        "file": "waoservanti.svg",
-        "commons": "Coat of Arms of the Order of Friars Minor.svg"
-      }
-    ]
-  },
-  {
     "name": "Byumba",
     "region": "Wilaya ya Gicumbi",
     "lat": -1.579444444,
@@ -341,7 +304,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:603x530:ee375422b3d0198b",
+    "contentHash": "jpg:600x527:c7394b83472a118d",
     "alternatives": [
       {
         "file": "byumba.jpg",
@@ -362,15 +325,15 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:603x530:3233a5351d04721a",
+    "contentHash": "jpg:600x527:1ae717395c27b362",
     "alternatives": [
-      {
-        "file": "gikongoro.alt1.jpg",
-        "commons": "gikongoro.alt1.jpg"
-      },
       {
         "file": "gikongoro.jpg",
         "commons": "gikongoro.jpg"
+      },
+      {
+        "file": "gikongoro.alt1.jpg",
+        "commons": "gikongoro.alt1.jpg"
       }
     ]
   },
@@ -387,19 +350,40 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:603x530:3d35a73e57a11ea6",
+    "contentHash": "jpg:600x527:cd67a579024a3bc8",
     "alternatives": [
       {
         "file": "gisenyi.alt2.svg",
         "commons": "gisenyi.alt2.svg"
       },
       {
-        "file": "gisenyi.alt1.jpg",
-        "commons": "gisenyi.alt1.jpg"
-      },
-      {
         "file": "gisenyi.jpg",
         "commons": "gisenyi.jpg"
+      },
+      {
+        "file": "gisenyi.alt1.jpg",
+        "commons": "gisenyi.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kabuga",
+    "region": "Kigali",
+    "lat": -1.97649,
+    "lon": 30.2247,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/rw/media/coats/kabuga.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x345:00ec4f9dd8368d5b",
+    "alternatives": [
+      {
+        "file": "kabuga.jpg",
+        "commons": "kabuga.jpg"
       }
     ]
   },
@@ -412,11 +396,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/rw/media/coats/kamembe.jpg",
-    "coatQuality": "medium",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:483x400:445a3031109d9f43",
+    "contentHash": "jpg:600x497:42260c0558db0e6c",
     "alternatives": [
       {
         "file": "kamembe.jpg",

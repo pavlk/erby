@@ -1,30 +1,5 @@
 [
   {
-    "name": "Cap-Haïtien",
-    "region": "Nord",
-    "lat": 19.75,
-    "lon": -72.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ht/media/coats/cap-ha-tien.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1839f769ab67dc58",
-    "alternatives": [
-      {
-        "file": "cap-ha-tien.svg",
-        "commons": "Blason_ville_fr_Suresnes_%28Hauts-de-Seine%29.svg"
-      },
-      {
-        "file": "cap-ha-tien.alt1.jpg",
-        "commons": "Cap-Haitien_Coat_Of_Arms.png"
-      }
-    ]
-  },
-  {
     "name": "Carrefour",
     "region": "Port-au-Prince",
     "lat": 18.53333,
@@ -32,28 +7,28 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ht/media/coats/carrefour.alt1.svg",
+    "localPath": "data/ht/media/coats/carrefour.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:934a39fcd8820e2c",
+    "contentHash": "svg:SVG:14a4d81fdea5c38f",
     "alternatives": [
       {
+        "file": "carrefour.svg",
+        "commons": "carrefour.svg"
+      },
+      {
         "file": "carrefour.alt2.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "carrefour.alt2.svg"
       },
       {
         "file": "carrefour.alt1.svg",
-        "commons": "Symbol_portal_class.svg"
+        "commons": "carrefour.alt1.svg"
       },
       {
         "file": "carrefour.alt3.svg",
-        "commons": "Foodlogo2.svg"
-      },
-      {
-        "file": "carrefour.svg",
-        "commons": "Carrefour-Mobile-logo.svg"
+        "commons": "carrefour.alt3.svg"
       }
     ]
   },
@@ -74,116 +49,7 @@
     "alternatives": [
       {
         "file": "croix-des-bouquets.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kenscoff",
-    "region": "Port-au-Prince",
-    "lat": 18.4521371,
-    "lon": -72.2867105,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ht/media/coats/kenscoff.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ad0d213668a81b00",
-    "alternatives": [
-      {
-        "file": "kenscoff.svg",
-        "commons": "kenscoff.svg"
-      }
-    ]
-  },
-  {
-    "name": "Les Cayes",
-    "region": "arrondissement des Cayes",
-    "lat": 18.2,
-    "lon": -73.75,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ht/media/coats/les-cayes.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:755099b8c97dd57c",
-    "alternatives": [
-      {
-        "file": "les-cayes.svg",
-        "commons": "les-cayes.svg"
-      }
-    ]
-  },
-  {
-    "name": "Les Gonaïves",
-    "region": "Les Gonaïves",
-    "lat": 19.445555555,
-    "lon": -72.688333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ht/media/coats/les-gona-ves.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:755099b8c97dd57c",
-    "alternatives": [
-      {
-        "file": "les-gona-ves.svg",
-        "commons": "les-gona-ves.svg"
-      }
-    ]
-  },
-  {
-    "name": "Léogâne",
-    "region": "Léogâne",
-    "lat": 18.510833333,
-    "lon": -72.633888888,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ht/media/coats/leog-ne.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:755099b8c97dd57c",
-    "alternatives": [
-      {
-        "file": "leog-ne.svg",
-        "commons": "leog-ne.svg"
-      }
-    ]
-  },
-  {
-    "name": "Petit-Goâve",
-    "region": "Léogâne",
-    "lat": 18.431388888,
-    "lon": -72.866944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ht/media/coats/petit-go-ve.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8d8b8f4a68f84310",
-    "alternatives": [
-      {
-        "file": "petit-go-ve.svg",
-        "commons": "Coat_of_arms_of_Haiti_%281849%E2%80%931859%29.svg"
-      },
-      {
-        "file": "petit-go-ve.alt1.jpg",
-        "commons": "Maire_de_Petit-Goave_logo.jpg"
+        "commons": "croix-des-bouquets.svg"
       }
     ]
   },
@@ -196,7 +62,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ht/media/coats/port-de-paix.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -209,27 +75,6 @@
     ]
   },
   {
-    "name": "Saint-Marc",
-    "region": "Saint-Marc",
-    "lat": 19.116666666,
-    "lon": -72.7,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ht/media/coats/saint-marc.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b3642c9ad66f6f5d",
-    "alternatives": [
-      {
-        "file": "saint-marc.svg",
-        "commons": "saint-marc.svg"
-      }
-    ]
-  },
-  {
     "name": "André",
     "region": "Arcahaie",
     "lat": 18.9356,
@@ -237,45 +82,24 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ht/media/coats/andre.alt1.svg",
+    "localPath": "data/ht/media/coats/andre.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c4514a1d20735f5b",
+    "contentHash": "svg:SVG:ab7ba3bc38d44d19",
     "alternatives": [
       {
         "file": "andre.alt2.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "andre.alt2.svg"
       },
       {
         "file": "andre.alt1.svg",
-        "commons": "Coat_of_Arms_of_Andrés_Costilludo_Gómez.svg"
+        "commons": "andre.alt1.svg"
       },
       {
         "file": "andre.svg",
-        "commons": "Coat_of_Arms_of_Andrés_Pastrana_(Order_of_Isabella_the_Catholic).svg"
-      }
-    ]
-  },
-  {
-    "name": "Barradères",
-    "region": "Nippes",
-    "lat": 18.516666666,
-    "lon": -73.35,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/barrad-res.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ad0d213668a81b00",
-    "alternatives": [
-      {
-        "file": "barrad-res.svg",
-        "commons": "barrad-res.svg"
+        "commons": "andre.svg"
       }
     ]
   },
@@ -296,7 +120,7 @@
     "alternatives": [
       {
         "file": "bayard.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "bayard.svg"
       }
     ]
   },
@@ -317,7 +141,7 @@
     "alternatives": [
       {
         "file": "bel-air.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "bel-air.svg"
       }
     ]
   },
@@ -338,7 +162,7 @@
     "alternatives": [
       {
         "file": "cabaret.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "cabaret.svg"
       }
     ]
   },
@@ -359,7 +183,7 @@
     "alternatives": [
       {
         "file": "cadette.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "cadette.svg"
       }
     ]
   },
@@ -380,7 +204,7 @@
     "alternatives": [
       {
         "file": "campagne.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "campagne.svg"
       }
     ]
   },
@@ -401,40 +225,19 @@
     "alternatives": [
       {
         "file": "canaan.alt3.svg",
-        "commons": "Wikiversity_logo_2017.svg"
-      },
-      {
-        "file": "canaan.alt1.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "canaan.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "canaan.alt3.svg"
       },
       {
         "file": "canaan.alt2.svg",
-        "commons": "Wikibooks-logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cange",
-    "region": "Mirebalais",
-    "lat": 18.933333333,
-    "lon": -71.991666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/cange.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:031b7bebb493d69f",
-    "alternatives": [
+        "commons": "canaan.alt2.svg"
+      },
       {
-        "file": "cange.svg",
-        "commons": "cange.svg"
+        "file": "canaan.alt1.svg",
+        "commons": "canaan.alt1.svg"
+      },
+      {
+        "file": "canaan.svg",
+        "commons": "canaan.svg"
       }
     ]
   },
@@ -451,53 +254,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:102a60ae00b82315",
+    "contentHash": "svg:SVG:b672ff97431d4761",
     "alternatives": [
       {
         "file": "carcasse.svg",
-        "commons": "BotOp-logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cazale",
-    "region": "Arcahaie",
-    "lat": 18.8014,
-    "lon": -72.3836,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/cazale.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:755099b8c97dd57c",
-    "alternatives": [
-      {
-        "file": "cazale.svg",
-        "commons": "cazale.svg"
-      }
-    ]
-  },
-  {
-    "name": "Croix-des-Missions",
-    "region": "Ouest",
-    "lat": 18.58333333,
-    "lon": -72.28333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/croix-des-missions.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ad0d213668a81b00",
-    "alternatives": [
-      {
-        "file": "croix-des-missions.svg",
-        "commons": "croix-des-missions.svg"
+        "commons": "carcasse.svg"
       }
     ]
   },
@@ -518,77 +279,7 @@
     "alternatives": [
       {
         "file": "dasse.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Deschapelles",
-    "region": "Artibonite",
-    "lat": 19.08333333,
-    "lon": -72.5,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/deschapelles.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ad0d213668a81b00",
-    "alternatives": [
-      {
-        "file": "deschapelles.svg",
-        "commons": "deschapelles.svg"
-      }
-    ]
-  },
-  {
-    "name": "Haïti",
-    "region": "Haiti",
-    "lat": 19,
-    "lon": -72.8,
-    "file": "Coat of arms of Haiti.svg",
-    "flagFile": "Flag of Haiti.svg",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/ha-ti.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:540196ad5a4676c7",
-    "alternatives": [
-      {
-        "file": "ha-ti.alt6.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
-      },
-      {
-        "file": "ha-ti.alt7.svg",
-        "commons": "Wikiversity_logo_2017.svg"
-      },
-      {
-        "file": "ha-ti.alt2.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "ha-ti.svg",
-        "commons": "Coat of arms of Haiti.svg"
-      },
-      {
-        "file": "ha-ti.alt4.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "ha-ti.alt3.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "ha-ti.alt1.svg",
-        "commons": "Emblem_of_La_Francophonie.svg"
-      },
-      {
-        "file": "ha-ti.alt5.svg",
-        "commons": "Wikibooks-logo.svg"
+        "commons": "dasse.svg"
       }
     ]
   },
@@ -609,28 +300,7 @@
     "alternatives": [
       {
         "file": "justin.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "La Navidad",
-    "region": "Haiti",
-    "lat": 19.690555555,
-    "lon": -72.015833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/la-navidad.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:755099b8c97dd57c",
-    "alternatives": [
-      {
-        "file": "la-navidad.svg",
-        "commons": "la-navidad.svg"
+        "commons": "justin.svg"
       }
     ]
   },
@@ -647,23 +317,23 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4db4a096325cbf4c",
+    "contentHash": "svg:SVG:f2d575465191d6ac",
     "alternatives": [
       {
         "file": "le-jardin.alt3.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "le-jardin.alt3.svg"
       },
       {
         "file": "le-jardin.alt2.svg",
-        "commons": "Logo-Mairie.svg"
-      },
-      {
-        "file": "le-jardin.svg",
-        "commons": "Blason_ville_fr_Le-Jardin_%28Corr%C3%A8ze%29.svg"
+        "commons": "le-jardin.alt2.svg"
       },
       {
         "file": "le-jardin.alt1.svg",
-        "commons": "Blason_d%C3%A9partement_fr_Corr%C3%A8ze.svg"
+        "commons": "le-jardin.alt1.svg"
+      },
+      {
+        "file": "le-jardin.svg",
+        "commons": "le-jardin.svg"
       }
     ]
   },
@@ -680,73 +350,23 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:22a781e07807eb84",
+    "contentHash": "svg:SVG:f8f4c0e49d887800",
     "alternatives": [
       {
-        "file": "leopold.alt1.svg",
-        "commons": "Coat_of_Arms_of_Leopold_III_and_Baudouin_of_the_Belgium_(Order_of_Merit_of_Chile).svg"
-      },
-      {
-        "file": "leopold.svg",
-        "commons": "Coat_of_Arms_of_Leopold_III_of_Belgium_(Order_of_the_Elephant_Variant).svg"
-      },
-      {
         "file": "leopold.alt2.svg",
-        "commons": "Coat_of_Arms_of_Leopold,_Duke_of_Albany.svg"
+        "commons": "leopold.alt2.svg"
+      },
+      {
+        "file": "leopold.alt1.svg",
+        "commons": "leopold.alt1.svg"
       },
       {
         "file": "leopold.alt4.svg",
-        "commons": "Coat_of_Arms_of_Leopold_I,_Holy_Roman_Emperor-Or_shield_variant.svg"
+        "commons": "leopold.alt4.svg"
       },
       {
-        "file": "leopold.alt5.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "leopold.alt3.svg",
-        "commons": "Coat_of_Arms_of_Leopold_III_of_Belgium_(Golden_Fleece_Variant).svg"
-      }
-    ]
-  },
-  {
-    "name": "Les Palmes",
-    "region": "Petit-Goâve",
-    "lat": 18.33333333,
-    "lon": -72.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/les-palmes.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:755099b8c97dd57c",
-    "alternatives": [
-      {
-        "file": "les-palmes.svg",
-        "commons": "les-palmes.svg"
-      }
-    ]
-  },
-  {
-    "name": "Malpasse",
-    "region": "Ouest",
-    "lat": 18.495,
-    "lon": -71.89055556,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/malpasse.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ad0d213668a81b00",
-    "alternatives": [
-      {
-        "file": "malpasse.svg",
-        "commons": "malpasse.svg"
+        "file": "leopold.svg",
+        "commons": "leopold.svg"
       }
     ]
   },
@@ -763,27 +383,23 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d2cb08dcd74fe9a3",
+    "contentHash": "svg:SVG:e0b3b7f814ef232a",
     "alternatives": [
       {
         "file": "marin.alt4.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "marin.alt4.svg"
       },
       {
         "file": "marin.svg",
-        "commons": "Coat_of_Arms_of_Marina_of_Greece_and_Denmark,_Duchess_of_Kent.svg"
+        "commons": "marin.svg"
       },
       {
         "file": "marin.alt1.jpg",
-        "commons": "Coat_of_Arms_of_Marinskaja.png"
+        "commons": "marin.alt1.jpg"
       },
       {
         "file": "marin.alt3.jpg",
-        "commons": "Coat_of_Arms_of_Marino_(municipality_in_Moscow,_2020).png"
-      },
-      {
-        "file": "marin.alt2.jpg",
-        "commons": "Coat_of_Arms_of_Marino_(municipality_in_Moscow)_proposal.png"
+        "commons": "marin.alt3.jpg"
       }
     ]
   },
@@ -804,7 +420,7 @@
     "alternatives": [
       {
         "file": "modeste.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "modeste.svg"
       }
     ]
   },
@@ -825,7 +441,7 @@
     "alternatives": [
       {
         "file": "passe.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "passe.svg"
       }
     ]
   },
@@ -846,28 +462,7 @@
     "alternatives": [
       {
         "file": "phaeton.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pont-Sondé",
-    "region": "Saint-Marc",
-    "lat": 19.15,
-    "lon": -72.61,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/pont-sonde.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ad0d213668a81b00",
-    "alternatives": [
-      {
-        "file": "pont-sonde.svg",
-        "commons": "pont-sonde.svg"
+        "commons": "phaeton.svg"
       }
     ]
   },
@@ -888,65 +483,11 @@
     "alternatives": [
       {
         "file": "port-au-prince.alt1.svg",
-        "commons": "Coat_of_arms_of_Montevideo_Department.svg"
+        "commons": "port-au-prince.alt1.svg"
       },
       {
         "file": "port-au-prince.svg",
-        "commons": "Armes de la Ville de Port-au-Prince.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pâques",
-    "region": "Croix-des-Bouquets",
-    "lat": 18.3596,
-    "lon": -72.177,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/p-ques.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a3a203ccaef00d56",
-    "alternatives": [
-      {
-        "file": "p-ques.alt1.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "p-ques.alt3.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "p-ques.svg",
-        "commons": "Coat_of_arms_of_Vatican_City_(2023–present).svg"
-      },
-      {
-        "file": "p-ques.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pétionville",
-    "region": "Pétion-Ville",
-    "lat": 18.5125,
-    "lon": -72.285280555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/petionville.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:755099b8c97dd57c",
-    "alternatives": [
-      {
-        "file": "petionville.svg",
-        "commons": "petionville.svg"
+        "commons": "port-au-prince.svg"
       }
     ]
   },
@@ -966,12 +507,12 @@
     "contentHash": "svg:SVG:da6681cc00cdb996",
     "alternatives": [
       {
-        "file": "saint-medard.svg",
-        "commons": "Blason_Evêques_de_Noyon.svg"
+        "file": "saint-medard.alt1.svg",
+        "commons": "saint-medard.alt1.svg"
       },
       {
-        "file": "saint-medard.alt1.svg",
-        "commons": "Blason_département_fr_Oise.svg"
+        "file": "saint-medard.svg",
+        "commons": "saint-medard.svg"
       }
     ]
   },
@@ -992,7 +533,7 @@
     "alternatives": [
       {
         "file": "saint-louis-du-sud.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "saint-louis-du-sud.svg"
       }
     ]
   },
@@ -1013,7 +554,7 @@
     "alternatives": [
       {
         "file": "saint-pierre.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "saint-pierre.svg"
       }
     ]
   },
@@ -1030,27 +571,23 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cdd7d5aad71906b7",
+    "contentHash": "svg:SVG:eeb366410b01f2d7",
     "alternatives": [
       {
         "file": "santo.alt4.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "santo.svg",
-        "commons": "Coat_of_Arms_of_Santo_Domingo_de_Silos.svg"
+        "commons": "santo.alt4.svg"
       },
       {
         "file": "santo.alt1.svg",
-        "commons": "Coat_of_Arms_of_Santo_Domingo_de_la_Calzada.svg"
+        "commons": "santo.alt1.svg"
+      },
+      {
+        "file": "santo.svg",
+        "commons": "santo.svg"
       },
       {
         "file": "santo.alt2.svg",
-        "commons": "Coat_of_Arms_of_Santorcaz.svg"
-      },
-      {
-        "file": "santo.alt3.jpg",
-        "commons": "Coat_of_Arms_of_Santo_Domingo_de_Guzmán_(C._XVII).png"
+        "commons": "santo.alt2.svg"
       }
     ]
   },
@@ -1071,7 +608,7 @@
     "alternatives": [
       {
         "file": "sassier.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "sassier.svg"
       }
     ]
   },
@@ -1088,15 +625,15 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aac3d15d4514c543",
+    "contentHash": "svg:SVG:faac375bce86d9be",
     "alternatives": [
       {
         "file": "thomas.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "thomas.alt1.svg"
       },
       {
         "file": "thomas.svg",
-        "commons": "Coat_of_Arms_of_Thomas_Barton.svg"
+        "commons": "thomas.svg"
       }
     ]
   },
@@ -1117,70 +654,7 @@
     "alternatives": [
       {
         "file": "trouin.svg",
-        "commons": "Symbol_category_class.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vieux-Bourg d'Aquin",
-    "region": "Aquin",
-    "lat": 18.2989,
-    "lon": -73.3428,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/vieux-bourg-d-aquin.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ad0d213668a81b00",
-    "alternatives": [
-      {
-        "file": "vieux-bourg-d-aquin.svg",
-        "commons": "vieux-bourg-d-aquin.svg"
-      }
-    ]
-  },
-  {
-    "name": "arrondissement de Bainet",
-    "region": "département du Sud-Est",
-    "lat": 18.1831,
-    "lon": -72.75,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/arrondissement-de-bainet.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:755099b8c97dd57c",
-    "alternatives": [
-      {
-        "file": "arrondissement-de-bainet.svg",
-        "commons": "arrondissement-de-bainet.svg"
-      }
-    ]
-  },
-  {
-    "name": "arrondissement de Belle-Anse",
-    "region": "département du Sud-Est",
-    "lat": 18.2331,
-    "lon": -72.0669,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ht/media/coats/arrondissement-de-belle-anse.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:755099b8c97dd57c",
-    "alternatives": [
-      {
-        "file": "arrondissement-de-belle-anse.svg",
-        "commons": "arrondissement-de-belle-anse.svg"
+        "commons": "trouin.svg"
       }
     ]
   },
@@ -1197,11 +671,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:612x800:5bd54090933d4400",
+    "contentHash": "jpg:459x600:357603a5c10e8e4d",
     "alternatives": [
       {
         "file": "babino.jpg",
-        "commons": "Coat_of_Arms_of_Babinovichi.png"
+        "commons": "babino.jpg"
       }
     ]
   },
@@ -1218,11 +692,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:727x800:5b76fceac0b947a8",
+    "contentHash": "jpg:545x600:42b3cb57751c94ca",
     "alternatives": [
       {
         "file": "marotte.jpg",
-        "commons": "Bajazz_mit_der_Laterne_von_der_Mainzer_K%C3%BCnstlerin_Inge_Blum%2C_eine_Symbolfigur_des_Mainzer_Karnevals_-_panoramio.jpg"
+        "commons": "marotte.jpg"
       }
     ]
   },
@@ -1231,6 +705,22 @@
     "region": "Beaumont",
     "lat": 18.4783,
     "lon": -73.9558,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cap-Haïtien",
+    "region": "Nord",
+    "lat": 19.75,
+    "lon": -72.2,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1275,10 +765,90 @@
     "alternatives": []
   },
   {
+    "name": "Kenscoff",
+    "region": "Port-au-Prince",
+    "lat": 18.4521371,
+    "lon": -72.2867105,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Les Cayes",
+    "region": "arrondissement des Cayes",
+    "lat": 18.2,
+    "lon": -73.75,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Les Gonaïves",
+    "region": "Les Gonaïves",
+    "lat": 19.445555555,
+    "lon": -72.688333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Léogâne",
+    "region": "Léogâne",
+    "lat": 18.510833333,
+    "lon": -72.633888888,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Pestèl",
     "region": "Corail",
     "lat": 18.54111111,
     "lon": -73.79472222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Petit-Goâve",
+    "region": "Léogâne",
+    "lat": 18.431388888,
+    "lon": -72.866944444,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1311,6 +881,22 @@
     "region": "Roseaux",
     "lat": 18.6003,
     "lon": -74.0192,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Saint-Marc",
+    "region": "Saint-Marc",
+    "lat": 19.116666666,
+    "lon": -72.7,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1583,6 +1169,22 @@
     "region": "Arrondissement d'Aquin",
     "lat": 18.38361111,
     "lon": -73.55055556,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Barradères",
+    "region": "Nippes",
+    "lat": 18.516666666,
+    "lon": -73.35,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2027,6 +1629,22 @@
     "alternatives": []
   },
   {
+    "name": "Cange",
+    "region": "Mirebalais",
+    "lat": 18.933333333,
+    "lon": -71.991666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Caprau, Torbeck, Haiti",
     "region": "arrondissement des Cayes",
     "lat": 18.2939,
@@ -2143,6 +1761,22 @@
     "region": "Cayes-Jacmel",
     "lat": 18.231111111,
     "lon": -72.395555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cazale",
+    "region": "Arcahaie",
+    "lat": 18.8014,
+    "lon": -72.3836,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2315,6 +1949,22 @@
     "alternatives": []
   },
   {
+    "name": "Croix-des-Missions",
+    "region": "Ouest",
+    "lat": 18.58333333,
+    "lon": -72.28333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Côteaux, Côteaux, Haiti",
     "region": "arrondissement des Côteaux",
     "lat": 18.2052,
@@ -2463,6 +2113,22 @@
     "region": "Arcahaie",
     "lat": 18.7458,
     "lon": -72.4343,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Deschapelles",
+    "region": "Artibonite",
+    "lat": 19.08333333,
+    "lon": -72.5,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3275,6 +2941,22 @@
     "alternatives": []
   },
   {
+    "name": "Haïti",
+    "region": "Haiti",
+    "lat": 19,
+    "lon": -72.8,
+    "file": "Coat of arms of Haiti.svg",
+    "flagFile": "Flag of Haiti.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Hinche",
     "region": "Hinche",
     "lat": 19.144636,
@@ -3503,6 +3185,22 @@
     "region": "Arrondissement d'Aquin",
     "lat": 18.2425,
     "lon": -73.6375,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "La Navidad",
+    "region": "Haiti",
+    "lat": 19.690555555,
+    "lon": -72.015833333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3883,6 +3581,22 @@
     "alternatives": []
   },
   {
+    "name": "Les Palmes",
+    "region": "Petit-Goâve",
+    "lat": 18.33333333,
+    "lon": -72.85,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Limo, Les Anglais, Haiti",
     "region": "arrondissement des Chardonnières",
     "lat": 18.3307,
@@ -4015,6 +3729,22 @@
     "region": "Arrondissement d'Aquin",
     "lat": 18.2272,
     "lon": -73.2131,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Malpasse",
+    "region": "Ouest",
+    "lat": 18.495,
+    "lon": -71.89055556,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -4811,6 +4541,22 @@
     "alternatives": []
   },
   {
+    "name": "Pont-Sondé",
+    "region": "Saint-Marc",
+    "lat": 19.15,
+    "lon": -72.61,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Port-Salut, Port-Salut, Sud",
     "region": "arrondissement de Port-Salut",
     "lat": 18.1,
@@ -4895,6 +4641,38 @@
     "region": "Arrondissement d'Aquin",
     "lat": 18.2181,
     "lon": -73.1119,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Pâques",
+    "region": "Croix-des-Bouquets",
+    "lat": 18.3596,
+    "lon": -72.177,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Pétionville",
+    "region": "Pétion-Ville",
+    "lat": 18.5125,
+    "lon": -72.285280555,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -6987,6 +6765,22 @@
     "alternatives": []
   },
   {
+    "name": "Vieux-Bourg d'Aquin",
+    "region": "Aquin",
+    "lat": 18.2989,
+    "lon": -73.3428,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Vincent, Sud, Haiti",
     "region": "Arrondissement d'Aquin",
     "lat": 18.3125,
@@ -7039,6 +6833,38 @@
     "region": "Saint-Louis-du-Sud",
     "lat": 18.2667,
     "lon": -73.45,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "arrondissement de Bainet",
+    "region": "département du Sud-Est",
+    "lat": 18.1831,
+    "lon": -72.75,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "arrondissement de Belle-Anse",
+    "region": "département du Sud-Est",
+    "lat": 18.2331,
+    "lon": -72.0669,
     "file": "",
     "flagFile": "",
     "tier": "village",

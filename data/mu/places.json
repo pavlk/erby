@@ -1,89 +1,5 @@
 [
   {
-    "name": "Cap Malheureux",
-    "region": "Mauritius",
-    "lat": -19.984166666,
-    "lon": 57.614166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mu/media/coats/cap-malheureux.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "cap-malheureux.svg",
-        "commons": "cap-malheureux.svg"
-      }
-    ]
-  },
-  {
-    "name": "Grand Baie",
-    "region": "Mauritius",
-    "lat": -20.013055555,
-    "lon": 57.584444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mu/media/coats/grand-baie.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "grand-baie.svg",
-        "commons": "grand-baie.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pamplemousses",
-    "region": "Mauritius",
-    "lat": -20.110558,
-    "lon": 57.578072,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mu/media/coats/pamplemousses.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b923a41e0a05cd61",
-    "alternatives": [
-      {
-        "file": "pamplemousses.svg",
-        "commons": "pamplemousses.svg"
-      }
-    ]
-  },
-  {
-    "name": "Port Mathurin",
-    "region": "Mauritius",
-    "lat": -19.683333333,
-    "lon": 63.421111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mu/media/coats/port-mathurin.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "port-mathurin.svg",
-        "commons": "port-mathurin.svg"
-      }
-    ]
-  },
-  {
     "name": "Port-Louis",
     "region": "Mauritius",
     "lat": -20.161944444,
@@ -96,32 +12,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ca3058605a8c17ce",
+    "contentHash": "svg:SVG:fff23c893de2c250",
     "alternatives": [
       {
         "file": "port-louis.svg",
         "commons": "port-louis.svg"
-      }
-    ]
-  },
-  {
-    "name": "Sainte-Croix",
-    "region": "Mauritius",
-    "lat": -20.15,
-    "lon": 57.525,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mu/media/coats/sainte-croix.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b3642c9ad66f6f5d",
-    "alternatives": [
-      {
-        "file": "sainte-croix.svg",
-        "commons": "sainte-croix.svg"
       }
     ]
   },
@@ -138,53 +33,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3c4082e7fb570b16",
+    "contentHash": "svg:SVG:c2ae58b6edf8b7f6",
     "alternatives": [
       {
         "file": "souillac.svg",
         "commons": "souillac.svg"
-      }
-    ]
-  },
-  {
-    "name": "centre de Flacq",
-    "region": "Mauritius",
-    "lat": -20.2002,
-    "lon": 57.717658333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mu/media/coats/centre-de-flacq.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b923a41e0a05cd61",
-    "alternatives": [
-      {
-        "file": "centre-de-flacq.svg",
-        "commons": "centre-de-flacq.svg"
-      }
-    ]
-  },
-  {
-    "name": "quartier Militaire",
-    "region": "Mauritius",
-    "lat": -20.25,
-    "lon": 57.55,
-    "file": "",
-    "flagFile": "Flag of Mauritius.svg",
-    "tier": "town",
-    "localPath": "data/mu/media/coats/quartier-militaire.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b923a41e0a05cd61",
-    "alternatives": [
-      {
-        "file": "quartier-militaire.svg",
-        "commons": "quartier-militaire.svg"
       }
     ]
   },
@@ -210,132 +63,6 @@
     ]
   },
   {
-    "name": "Baie du Tombeau",
-    "region": "Mauritius",
-    "lat": -20.113831,
-    "lon": 57.506576,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/baie-du-tombeau.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "baie-du-tombeau.svg",
-        "commons": "baie-du-tombeau.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bambous",
-    "region": "Mauritius",
-    "lat": -20.26,
-    "lon": 57.414833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/bambous.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "bambous.svg",
-        "commons": "bambous.svg"
-      }
-    ]
-  },
-  {
-    "name": "Beau Vallon",
-    "region": "Mauritius",
-    "lat": -20.42492222,
-    "lon": 57.70271389,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/beau-vallon.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b923a41e0a05cd61",
-    "alternatives": [
-      {
-        "file": "beau-vallon.svg",
-        "commons": "beau-vallon.svg"
-      }
-    ]
-  },
-  {
-    "name": "Beau-Bassin Rose-Hill",
-    "region": "Mauritius",
-    "lat": -20.233333333,
-    "lon": 57.466666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/beau-bassin-rose-hill.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "beau-bassin-rose-hill.svg",
-        "commons": "beau-bassin-rose-hill.svg"
-      }
-    ]
-  },
-  {
-    "name": "Calodyne",
-    "region": "Mauritius",
-    "lat": -20.003,
-    "lon": 57.642,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/calodyne.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "calodyne.svg",
-        "commons": "calodyne.svg"
-      }
-    ]
-  },
-  {
-    "name": "Chamarel",
-    "region": "Mauritius",
-    "lat": -20.425,
-    "lon": 57.391111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/chamarel.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b923a41e0a05cd61",
-    "alternatives": [
-      {
-        "file": "chamarel.svg",
-        "commons": "chamarel.svg"
-      }
-    ]
-  },
-  {
     "name": "Chamouny",
     "region": "Mauritius",
     "lat": -20.482222222,
@@ -348,7 +75,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b48105de923083bb",
+    "contentHash": "svg:SVG:07e2a8501478f396",
     "alternatives": [
       {
         "file": "chamouny.svg",
@@ -369,32 +96,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c6e84d5712e32474",
+    "contentHash": "svg:SVG:42d3f74c8993b203",
     "alternatives": [
       {
         "file": "cluny.svg",
         "commons": "cluny.svg"
-      }
-    ]
-  },
-  {
-    "name": "Curepipe",
-    "region": "Mauritius",
-    "lat": -20.316666666,
-    "lon": 57.516666666,
-    "file": "Coat of arms of Curepipe.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/curepipe.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f0c64958d1ef631e",
-    "alternatives": [
-      {
-        "file": "curepipe.svg",
-        "commons": "curepipe.svg"
       }
     ]
   },
@@ -420,69 +126,6 @@
     ]
   },
   {
-    "name": "Flic-en-Flac",
-    "region": "Mauritius",
-    "lat": -20.279780555,
-    "lon": 57.366452777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/flic-en-flac.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "flic-en-flac.svg",
-        "commons": "flic-en-flac.svg"
-      }
-    ]
-  },
-  {
-    "name": "Fond du Sac",
-    "region": "Mauritius",
-    "lat": -20.045555555,
-    "lon": 57.584722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/fond-du-sac.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b923a41e0a05cd61",
-    "alternatives": [
-      {
-        "file": "fond-du-sac.svg",
-        "commons": "fond-du-sac.svg"
-      }
-    ]
-  },
-  {
-    "name": "Grand Gaube",
-    "region": "Mauritius",
-    "lat": -20.016666666,
-    "lon": 57.666666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/grand-gaube.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "grand-gaube.svg",
-        "commons": "grand-gaube.svg"
-      }
-    ]
-  },
-  {
     "name": "Grand River",
     "region": "Mauritius",
     "lat": -20.283333333,
@@ -504,48 +147,6 @@
     ]
   },
   {
-    "name": "Le Hochet",
-    "region": "Mauritius",
-    "lat": -20.135,
-    "lon": 57.5211,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/le-hochet.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b923a41e0a05cd61",
-    "alternatives": [
-      {
-        "file": "le-hochet.svg",
-        "commons": "le-hochet.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mare Chicose",
-    "region": "Mauritius",
-    "lat": -20.37944,
-    "lon": 57.6275,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/mare-chicose.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b923a41e0a05cd61",
-    "alternatives": [
-      {
-        "file": "mare-chicose.svg",
-        "commons": "mare-chicose.svg"
-      }
-    ]
-  },
-  {
     "name": "Montagne Blanche",
     "region": "Mauritius",
     "lat": -20.28538,
@@ -558,32 +159,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:668e3928849a1510",
+    "contentHash": "svg:SVG:2286c96ee82d94e9",
     "alternatives": [
       {
         "file": "montagne-blanche.svg",
         "commons": "montagne-blanche.svg"
-      }
-    ]
-  },
-  {
-    "name": "Plaine Magnien",
-    "region": "Mauritius",
-    "lat": -20.4286,
-    "lon": 57.6531,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/plaine-magnien.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "plaine-magnien.svg",
-        "commons": "plaine-magnien.svg"
       }
     ]
   },
@@ -621,7 +201,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:14ce3eda75437bf0",
+    "contentHash": "svg:SVG:912d5b37b478906f",
     "alternatives": [
       {
         "file": "quatre-bornes.svg",
@@ -651,27 +231,6 @@
     ]
   },
   {
-    "name": "Rose-Belle",
-    "region": "Mauritius",
-    "lat": -20.40028,
-    "lon": 57.59667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/rose-belle.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b923a41e0a05cd61",
-    "alternatives": [
-      {
-        "file": "rose-belle.svg",
-        "commons": "rose-belle.svg"
-      }
-    ]
-  },
-  {
     "name": "Saint Hubert",
     "region": "Mauritius",
     "lat": -20.36417,
@@ -684,7 +243,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f688265145174b63",
+    "contentHash": "svg:SVG:eccbe1f0e1a0bbb3",
     "alternatives": [
       {
         "file": "saint-hubert.svg",
@@ -714,25 +273,84 @@
     ]
   },
   {
-    "name": "chemin Grenier",
+    "name": "Cap Malheureux",
     "region": "Mauritius",
-    "lat": -20.48932222,
-    "lon": 57.46535,
+    "lat": -19.984166666,
+    "lon": 57.614166666,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/chemin-grenier.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:066004c99ee9610a",
-    "alternatives": [
-      {
-        "file": "chemin-grenier.svg",
-        "commons": "chemin-grenier.svg"
-      }
-    ]
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Grand Baie",
+    "region": "Mauritius",
+    "lat": -20.013055555,
+    "lon": 57.584444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Pamplemousses",
+    "region": "Mauritius",
+    "lat": -20.110558,
+    "lon": 57.578072,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Port Mathurin",
+    "region": "Mauritius",
+    "lat": -19.683333333,
+    "lon": 63.421111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Sainte-Croix",
+    "region": "Mauritius",
+    "lat": -20.15,
+    "lon": 57.525,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Triolet",
@@ -741,6 +359,38 @@
     "lon": 57.54528,
     "file": "",
     "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "centre de Flacq",
+    "region": "Mauritius",
+    "lat": -20.2002,
+    "lon": 57.717658333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "quartier Militaire",
+    "region": "Mauritius",
+    "lat": -20.25,
+    "lon": 57.55,
+    "file": "",
+    "flagFile": "Flag of Mauritius.svg",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
@@ -783,6 +433,38 @@
     "alternatives": []
   },
   {
+    "name": "Baie du Tombeau",
+    "region": "Mauritius",
+    "lat": -20.113831,
+    "lon": 57.506576,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bambous",
+    "region": "Mauritius",
+    "lat": -20.26,
+    "lon": 57.414833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Bambous Virieux",
     "region": "Mauritius",
     "lat": -20.34278,
@@ -803,6 +485,38 @@
     "region": "Mauritius",
     "lat": -20.346666666,
     "lon": 57.588611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Beau Vallon",
+    "region": "Mauritius",
+    "lat": -20.42492222,
+    "lon": 57.70271389,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Beau-Bassin Rose-Hill",
+    "region": "Mauritius",
+    "lat": -20.233333333,
+    "lon": 57.466666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -943,6 +657,22 @@
     "alternatives": []
   },
   {
+    "name": "Calodyne",
+    "region": "Mauritius",
+    "lat": -20.003,
+    "lon": 57.642,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Camp Diable",
     "region": "Mauritius",
     "lat": -20.462777777,
@@ -1023,6 +753,22 @@
     "alternatives": []
   },
   {
+    "name": "Chamarel",
+    "region": "Mauritius",
+    "lat": -20.425,
+    "lon": 57.391111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Clémencia",
     "region": "Mauritius",
     "lat": -20.263888888,
@@ -1087,6 +833,22 @@
     "alternatives": []
   },
   {
+    "name": "Curepipe",
+    "region": "Mauritius",
+    "lat": -20.316666666,
+    "lon": 57.516666666,
+    "file": "Coat of arms of Curepipe.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Ecroignard",
     "region": "Mauritius",
     "lat": -20.22611,
@@ -1107,6 +869,38 @@
     "region": "Mauritius",
     "lat": -20.069722222,
     "lon": 57.641944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Flic-en-Flac",
+    "region": "Mauritius",
+    "lat": -20.279780555,
+    "lon": 57.366452777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Fond du Sac",
+    "region": "Mauritius",
+    "lat": -20.045555555,
+    "lon": 57.584722222,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1155,6 +949,22 @@
     "region": "Mauritius",
     "lat": -20.418888888,
     "lon": 57.544166666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Grand Gaube",
+    "region": "Mauritius",
+    "lat": -20.016666666,
+    "lon": 57.666666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1327,6 +1137,22 @@
     "alternatives": []
   },
   {
+    "name": "Le Hochet",
+    "region": "Mauritius",
+    "lat": -20.135,
+    "lon": 57.5211,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Le Morne VCA",
     "region": "Mauritius",
     "lat": -20.4606,
@@ -1363,6 +1189,22 @@
     "region": "Mauritius",
     "lat": -20.079166666,
     "lon": 57.608611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Mare Chicose",
+    "region": "Mauritius",
+    "lat": -20.37944,
+    "lon": 57.6275,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1615,6 +1457,22 @@
     "alternatives": []
   },
   {
+    "name": "Plaine Magnien",
+    "region": "Mauritius",
+    "lat": -20.4286,
+    "lon": 57.6531,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Plaine des Papayes",
     "region": "Mauritius",
     "lat": -20.06841,
@@ -1823,6 +1681,22 @@
     "alternatives": []
   },
   {
+    "name": "Rose-Belle",
+    "region": "Mauritius",
+    "lat": -20.40028,
+    "lon": 57.59667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Saint Aubin",
     "region": "Mauritius",
     "lat": -20.496,
@@ -1987,6 +1861,22 @@
     "region": "Mauritius",
     "lat": -10.38889,
     "lon": 56.61944,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "chemin Grenier",
+    "region": "Mauritius",
+    "lat": -20.48932222,
+    "lon": 57.46535,
     "file": "",
     "flagFile": "",
     "tier": "village",

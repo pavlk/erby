@@ -12,40 +12,19 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:12eba1e008c8920f",
+    "contentHash": "svg:SVG:0a76eeb630270054",
     "alternatives": [
       {
         "file": "brunei.svg",
-        "commons": "Emblem of Brunei.svg"
+        "commons": "brunei.svg"
       },
       {
         "file": "brunei.alt1.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "brunei.alt1.svg"
       },
       {
         "file": "brunei.alt2.svg",
-        "commons": "Wikinews-logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kampong Sungai Duhon",
-    "region": "Mukim Kuala Belait",
-    "lat": 4.566666666,
-    "lon": 114.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bn/media/coats/kampong-sungai-duhon.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d1b58eea9adc88a7",
-    "alternatives": [
-      {
-        "file": "kampong-sungai-duhon.svg",
-        "commons": "kampong-sungai-duhon.svg"
+        "commons": "brunei.alt2.svg"
       }
     ]
   },
@@ -66,7 +45,7 @@
     "alternatives": [
       {
         "file": "kerahiban-saudara-lelaki-kecil.svg",
-        "commons": "Franciscan Order - Heraldry.svg"
+        "commons": "kerahiban-saudara-lelaki-kecil.svg"
       }
     ]
   },
@@ -87,32 +66,11 @@
     "alternatives": [
       {
         "file": "lumut.svg",
-        "commons": "Wikispecies-logo.svg"
+        "commons": "lumut.svg"
       },
       {
         "file": "lumut.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mentiri",
-    "region": "Brunei",
-    "lat": 4.968111111,
-    "lon": 115.025694444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bn/media/coats/mentiri.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d1b58eea9adc88a7",
-    "alternatives": [
-      {
-        "file": "mentiri.svg",
-        "commons": "mentiri.svg"
+        "commons": "lumut.alt1.svg"
       }
     ]
   },
@@ -201,6 +159,38 @@
     "region": "Daerah Brunei dan Muara",
     "lat": 4.8825,
     "lon": 114.9425,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kampong Sungai Duhon",
+    "region": "Mukim Kuala Belait",
+    "lat": 4.566666666,
+    "lon": 114.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Mentiri",
+    "region": "Brunei",
+    "lat": 4.968111111,
+    "lon": 115.025694444,
     "file": "",
     "flagFile": "",
     "tier": "village",

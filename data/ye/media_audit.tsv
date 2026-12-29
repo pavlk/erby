@@ -1,12 +1,12 @@
 name	region	lat	lon	tier	coa_file	coa_url	coa_dim	flag_file	flag_url	flag_dim
-Venus	اليمن	32.4334742	-97.1025077	town		data/ye/media/coats/venus.alt1.svg	SVG			0x0
-Kawkab	مديرية مودية	13.91666667	46.18333333	village		data/ye/media/coats/kawkab.alt2.svg	SVG			0x0
+Venus	اليمن	32.4334742	-97.1025077	town		data/ye/media/coats/venus.svg	SVG			0x0
 Malikah	محافظة صنعاء	15.45	44.28333333	village		data/ye/media/coats/malikah.svg	SVG			0x0
 Sah	محافظة حضرموت	15.58333333	48.85	village		data/ye/media/coats/sah.svg	SVG			0x0
 Subaybah	محافظة أبين	13.3333	45.3	village		data/ye/media/coats/subaybah.svg	SVG			0x0
-Sudan	محافظة صنعاء	15.9333	44.1	village		data/ye/media/coats/sudan.svg	SVG		data/ye/media/flags/sudan.svg	SVG_WIDE
-Hammar	محافظة صنعاء	15.93333333	44.3	village		data/ye/media/coats/hammar.jpg	796x800			0x0
-Aqan	Yemen	39.2096937	40.3305879	town			0x0		data/ye/media/flags/aqan.svg	SVG_WIDE
+Sudan	محافظة صنعاء	15.9333	44.1	village		data/ye/media/coats/sudan.svg	SVG		data/ye/media/flags/sudan.svg	SVG
+Kawkab	مديرية مودية	13.91666667	46.18333333	village		data/ye/media/coats/kawkab.jpg	600x600			0x0
+Hammar	محافظة صنعاء	15.93333333	44.3	village		data/ye/media/coats/hammar.jpg	597x600			0x0
+Aqan	Yemen	39.2096937	40.3305879	town			0x0		data/ye/media/flags/aqan.svg	SVG
 Azzan	Yemen	14.3267791	47.4475743	town			0x0			0x0
 Bijan	Yemen	39.2106231	44.3985804	town			0x0			0x0
 Hayes	Yemen	49.1672142	6.366144	town			0x0			0x0
@@ -82,104 +82,104 @@ Al Baslan	محافظة صنعاء	15.98333333	43.98333333	village			0x0			0x0
 Al Fisirah	محافظة صنعاء	16	43.91666667	village			0x0			0x0
 Al Hamam	محافظة أبين	13.88333333	46.18333333	village			0x0			0x0
 Al Harrah	محافظة صنعاء	15.55	44.38333333	village			0x0			0x0
-Al `Idiz	محافظة صنعاء	15.16666667	43.8	village			0x0		data/ye/media/flags/al-idiz.svg	SVG_WIDE
-Al-Buqayrayn	محافظة حضرموت	14.55	49.13333333	village			0x0		data/ye/media/flags/al-buqayrayn.svg	SVG_WIDE
-Al-Ghaydah al-Khadra'	محافظة حضرموت	14.216666666	48.8	village			0x0		data/ye/media/flags/al-ghaydah-al-khadra.svg	SVG_WIDE
-Al-Ghuyaydah	محافظة حضرموت	16.206	52.18	village			0x0		data/ye/media/flags/al-ghuyaydah.svg	SVG_WIDE
-Al-Hadiyah	محافظة حضرموت	14.526	43.569	village			0x0		data/ye/media/flags/al-hadiyah.svg	SVG_WIDE
-Al-Hawi, Hadhramaut	محافظة حضرموت	15.917	48.671	village			0x0		data/ye/media/flags/al-hawi-hadhramaut.svg	SVG_WIDE
-Al-Hawwa'	محافظة حضرموت	14.83333333	49.51666667	village			0x0		data/ye/media/flags/al-hawwa.svg	SVG_WIDE
-Al-Huwaylah	محافظة حضرموت	15.48333333	48.33333333	village			0x0		data/ye/media/flags/al-huwaylah.svg	SVG_WIDE
-Al-Ja'If	محافظة صنعاء	15.63333333	44.06666667	village			0x0		data/ye/media/flags/al-ja-if.svg	SVG_WIDE
+Al `Idiz	محافظة صنعاء	15.16666667	43.8	village			0x0		data/ye/media/flags/al-idiz.svg	SVG
+Al-Buqayrayn	محافظة حضرموت	14.55	49.13333333	village			0x0		data/ye/media/flags/al-buqayrayn.svg	SVG
+Al-Ghaydah al-Khadra'	محافظة حضرموت	14.216666666	48.8	village			0x0		data/ye/media/flags/al-ghaydah-al-khadra.svg	SVG
+Al-Ghuyaydah	محافظة حضرموت	16.206	52.18	village			0x0		data/ye/media/flags/al-ghuyaydah.svg	SVG
+Al-Hadiyah	محافظة حضرموت	14.526	43.569	village			0x0		data/ye/media/flags/al-hadiyah.svg	SVG
+Al-Hawi, Hadhramaut	محافظة حضرموت	15.917	48.671	village			0x0		data/ye/media/flags/al-hawi-hadhramaut.svg	SVG
+Al-Hawwa'	محافظة حضرموت	14.83333333	49.51666667	village			0x0		data/ye/media/flags/al-hawwa.svg	SVG
+Al-Huwaylah	محافظة حضرموت	15.48333333	48.33333333	village			0x0		data/ye/media/flags/al-huwaylah.svg	SVG
+Al-Ja'If	محافظة صنعاء	15.63333333	44.06666667	village			0x0		data/ye/media/flags/al-ja-if.svg	SVG
 Al-Jabin	مديرية الجبين	14.673056	43.587778	village			0x0			0x0
-Al-Jannat	محافظة صنعاء	15.68333333	43.95	village			0x0		data/ye/media/flags/al-jannat.svg	SVG_WIDE
-Al-Jurn	محافظة صنعاء	15.25	44.01666667	village			0x0		data/ye/media/flags/al-jurn.svg	SVG_WIDE
-Al-Lisb	محافظة حضرموت	14.68333333	49.11666667	village			0x0		data/ye/media/flags/al-lisb.svg	SVG_WIDE
-Al-Masani`, Hadhramaut	محافظة حضرموت	13.789166666	44.327777777	village			0x0		data/ye/media/flags/al-masani-hadhramaut.svg	SVG_WIDE
-Al-Miqyadah	محافظة صنعاء	15.7	43.75	village			0x0		data/ye/media/flags/al-miqyadah.svg	SVG_WIDE
+Al-Jannat	محافظة صنعاء	15.68333333	43.95	village			0x0		data/ye/media/flags/al-jannat.svg	SVG
+Al-Jurn	محافظة صنعاء	15.25	44.01666667	village			0x0		data/ye/media/flags/al-jurn.svg	SVG
+Al-Lisb	محافظة حضرموت	14.68333333	49.11666667	village			0x0		data/ye/media/flags/al-lisb.svg	SVG
+Al-Masani`, Hadhramaut	محافظة حضرموت	13.789166666	44.327777777	village			0x0		data/ye/media/flags/al-masani-hadhramaut.svg	SVG
+Al-Miqyadah	محافظة صنعاء	15.7	43.75	village			0x0		data/ye/media/flags/al-miqyadah.svg	SVG
 Al-Qasim, San‘a’	محافظة صنعاء	16.133333333	43.933333333	village			0x0			0x0
 Al-Qatn	محافظة حضرموت	15.83333333	48.45	village			0x0			0x0
-Al-`Uqaymah	محافظة حضرموت	14.48333333	48.23333333	village			0x0		data/ye/media/flags/al-uqaymah.svg	SVG_WIDE
-Anqorah	محافظة حضرموت	15.58333333	48.86666667	village			0x0		data/ye/media/flags/anqorah.svg	SVG_WIDE
-Ar Rabwah	محافظة حضرموت	15.86666667	49.01666667	village			0x0		data/ye/media/flags/ar-rabwah.svg	SVG_WIDE
-Ar Ramlah	محافظة حضرموت	16.03707	49.00819	village			0x0		data/ye/media/flags/ar-ramlah.svg	SVG_WIDE
-Ar Rawnah	محافظة صنعاء	15.933333333	44.066666666	village			0x0		data/ye/media/flags/ar-rawnah.svg	SVG_WIDE
-Ar Rawuk	محافظة حضرموت	15.7	48.88333333	village			0x0		data/ye/media/flags/ar-rawuk.svg	SVG_WIDE
-Ar Rihib	محافظة حضرموت	15.4	48.03333333	village			0x0		data/ye/media/flags/ar-rihib.svg	SVG_WIDE
-Ar Rujaydah	محافظة حضرموت	16.01666667	48.85	village			0x0		data/ye/media/flags/ar-rujaydah.svg	SVG_WIDE
-Ar Rukayb	محافظة حضرموت	14.56666667	49.21666667	village			0x0		data/ye/media/flags/ar-rukayb.svg	SVG_WIDE
-Ar Ujaydah	محافظة حضرموت	15.06666667	50.28333333	village			0x0		data/ye/media/flags/ar-ujaydah.svg	SVG_WIDE
-As Sabikhat	محافظة حضرموت	14.6	49.16666667	village			0x0		data/ye/media/flags/as-sabikhat.svg	SVG_WIDE
-As Salahi	محافظة صنعاء	15.5	44.45	village			0x0		data/ye/media/flags/as-salahi.svg	SVG_WIDE
-As Simah	محافظة حضرموت	15.5	48.41666667	village			0x0		data/ye/media/flags/as-simah.svg	SVG_WIDE
-As Suqayyan	محافظة لحج	12.75194444	43.59666667	village			0x0		data/ye/media/flags/as-suqayyan.svg	SVG_WIDE
-As Suwayri	محافظة حضرموت	15.98333333	49.01666667	village			0x0		data/ye/media/flags/as-suwayri.svg	SVG_WIDE
-Ash Shahar, Hadhramaut	محافظة حضرموت	14.76666667	49.6	village			0x0		data/ye/media/flags/ash-shahar-hadhramaut.svg	SVG_WIDE
-Ash Shi`B al-Aswad	محافظة صنعاء	15.31666667	44.63333333	village			0x0		data/ye/media/flags/ash-shi-b-al-aswad.svg	SVG_WIDE
-Az Zafir	محافظة صنعاء	15.78333333	43.66666667	village			0x0		data/ye/media/flags/az-zafir.svg	SVG_WIDE
-Bayt Arhab	محافظة صنعاء	15.7	44.31666667	village			0x0		data/ye/media/flags/bayt-arhab.svg	SVG_WIDE
-Bayt Az Zaydah	محافظة صنعاء	14.96666667	44.26666667	village			0x0		data/ye/media/flags/bayt-az-zaydah.svg	SVG_WIDE
-Bayt Az Zubdani	محافظة صنعاء	15.16666667	43.91666667	village			0x0		data/ye/media/flags/bayt-az-zubdani.svg	SVG_WIDE
-Bayt Ghawbar	محافظة صنعاء	15.15	43.93333333	village			0x0		data/ye/media/flags/bayt-ghawbar.svg	SVG_WIDE
-Bayt Habis	محافظة صنعاء	15.31666667	43.96666667	village			0x0		data/ye/media/flags/bayt-habis.svg	SVG_WIDE
-Bayt Mahdam	محافظة صنعاء	15.2	44	village			0x0		data/ye/media/flags/bayt-mahdam.svg	SVG_WIDE
-Bayt Majraz	محافظة صنعاء	15.36666667	44.2	village			0x0		data/ye/media/flags/bayt-majraz.svg	SVG_WIDE
-Bayt Rijal	محافظة صنعاء	15.233333333	44.116666666	village			0x0		data/ye/media/flags/bayt-rijal.svg	SVG_WIDE
-Bayt Samnah	محافظة أبين	14.01666667	45.8	village			0x0		data/ye/media/flags/bayt-samnah.svg	SVG_WIDE
-Bayt Suwa	محافظة صنعاء	15.666666666	44.25	village			0x0		data/ye/media/flags/bayt-suwa.svg	SVG_WIDE
-Bayt al-Hamra'	محافظة صنعاء	15.56666667	44.11666667	village			0x0		data/ye/media/flags/bayt-al-hamra.svg	SVG_WIDE
-Bayt al-Jiddi	محافظة صنعاء	15.23333333	43.93333333	village			0x0		data/ye/media/flags/bayt-al-jiddi.svg	SVG_WIDE
-Bayt al-Mifdal	محافظة صنعاء	15.21666667	43.98333333	village			0x0		data/ye/media/flags/bayt-al-mifdal.svg	SVG_WIDE
-Bayt al-Yisri	محافظة صنعاء	15.35	43.95	village			0x0		data/ye/media/flags/bayt-al-yisri.svg	SVG_WIDE
-Bi'R al-Hudhayl	محافظة صنعاء	15.216666666	44.216666666	village			0x0		data/ye/media/flags/bi-r-al-hudhayl.svg	SVG_WIDE
-Ghulah Dhayfan	محافظة صنعاء	15.75	44.066666666	village			0x0		data/ye/media/flags/ghulah-dhayfan.svg	SVG_WIDE
-Hadbat As Suq`An	محافظة حضرموت	16.05	48.31666667	village			0x0		data/ye/media/flags/hadbat-as-suq-an.svg	SVG_WIDE
+Al-`Uqaymah	محافظة حضرموت	14.48333333	48.23333333	village			0x0		data/ye/media/flags/al-uqaymah.svg	SVG
+Anqorah	محافظة حضرموت	15.58333333	48.86666667	village			0x0		data/ye/media/flags/anqorah.svg	SVG
+Ar Rabwah	محافظة حضرموت	15.86666667	49.01666667	village			0x0		data/ye/media/flags/ar-rabwah.svg	SVG
+Ar Ramlah	محافظة حضرموت	16.03707	49.00819	village			0x0		data/ye/media/flags/ar-ramlah.svg	SVG
+Ar Rawnah	محافظة صنعاء	15.933333333	44.066666666	village			0x0		data/ye/media/flags/ar-rawnah.svg	SVG
+Ar Rawuk	محافظة حضرموت	15.7	48.88333333	village			0x0		data/ye/media/flags/ar-rawuk.svg	SVG
+Ar Rihib	محافظة حضرموت	15.4	48.03333333	village			0x0		data/ye/media/flags/ar-rihib.svg	SVG
+Ar Rujaydah	محافظة حضرموت	16.01666667	48.85	village			0x0		data/ye/media/flags/ar-rujaydah.svg	SVG
+Ar Rukayb	محافظة حضرموت	14.56666667	49.21666667	village			0x0		data/ye/media/flags/ar-rukayb.svg	SVG
+Ar Ujaydah	محافظة حضرموت	15.06666667	50.28333333	village			0x0		data/ye/media/flags/ar-ujaydah.svg	SVG
+As Sabikhat	محافظة حضرموت	14.6	49.16666667	village			0x0		data/ye/media/flags/as-sabikhat.svg	SVG
+As Salahi	محافظة صنعاء	15.5	44.45	village			0x0		data/ye/media/flags/as-salahi.svg	SVG
+As Simah	محافظة حضرموت	15.5	48.41666667	village			0x0		data/ye/media/flags/as-simah.svg	SVG
+As Suqayyan	محافظة لحج	12.75194444	43.59666667	village			0x0		data/ye/media/flags/as-suqayyan.svg	SVG
+As Suwayri	محافظة حضرموت	15.98333333	49.01666667	village			0x0		data/ye/media/flags/as-suwayri.svg	SVG
+Ash Shahar, Hadhramaut	محافظة حضرموت	14.76666667	49.6	village			0x0		data/ye/media/flags/ash-shahar-hadhramaut.svg	SVG
+Ash Shi`B al-Aswad	محافظة صنعاء	15.31666667	44.63333333	village			0x0		data/ye/media/flags/ash-shi-b-al-aswad.svg	SVG
+Az Zafir	محافظة صنعاء	15.78333333	43.66666667	village			0x0		data/ye/media/flags/az-zafir.svg	SVG
+Bayt Arhab	محافظة صنعاء	15.7	44.31666667	village			0x0		data/ye/media/flags/bayt-arhab.svg	SVG
+Bayt Az Zaydah	محافظة صنعاء	14.96666667	44.26666667	village			0x0		data/ye/media/flags/bayt-az-zaydah.svg	SVG
+Bayt Az Zubdani	محافظة صنعاء	15.16666667	43.91666667	village			0x0		data/ye/media/flags/bayt-az-zubdani.svg	SVG
+Bayt Ghawbar	محافظة صنعاء	15.15	43.93333333	village			0x0		data/ye/media/flags/bayt-ghawbar.svg	SVG
+Bayt Habis	محافظة صنعاء	15.31666667	43.96666667	village			0x0		data/ye/media/flags/bayt-habis.svg	SVG
+Bayt Mahdam	محافظة صنعاء	15.2	44	village			0x0		data/ye/media/flags/bayt-mahdam.svg	SVG
+Bayt Majraz	محافظة صنعاء	15.36666667	44.2	village			0x0		data/ye/media/flags/bayt-majraz.svg	SVG
+Bayt Rijal	محافظة صنعاء	15.233333333	44.116666666	village			0x0		data/ye/media/flags/bayt-rijal.svg	SVG
+Bayt Samnah	محافظة أبين	14.01666667	45.8	village			0x0		data/ye/media/flags/bayt-samnah.svg	SVG
+Bayt Suwa	محافظة صنعاء	15.666666666	44.25	village			0x0		data/ye/media/flags/bayt-suwa.svg	SVG
+Bayt al-Hamra'	محافظة صنعاء	15.56666667	44.11666667	village			0x0		data/ye/media/flags/bayt-al-hamra.svg	SVG
+Bayt al-Jiddi	محافظة صنعاء	15.23333333	43.93333333	village			0x0		data/ye/media/flags/bayt-al-jiddi.svg	SVG
+Bayt al-Mifdal	محافظة صنعاء	15.21666667	43.98333333	village			0x0		data/ye/media/flags/bayt-al-mifdal.svg	SVG
+Bayt al-Yisri	محافظة صنعاء	15.35	43.95	village			0x0		data/ye/media/flags/bayt-al-yisri.svg	SVG
+Bi'R al-Hudhayl	محافظة صنعاء	15.216666666	44.216666666	village			0x0		data/ye/media/flags/bi-r-al-hudhayl.svg	SVG
+Ghulah Dhayfan	محافظة صنعاء	15.75	44.066666666	village			0x0		data/ye/media/flags/ghulah-dhayfan.svg	SVG
+Hadbat As Suq`An	محافظة حضرموت	16.05	48.31666667	village			0x0		data/ye/media/flags/hadbat-as-suq-an.svg	SVG
 Hadir	محافظة صنعاء	15.35	44.33333333	village			0x0			0x0
-Husn Mashmal	محافظة صنعاء	15.05	44.55	village			0x0		data/ye/media/flags/husn-mashmal.svg	SVG_WIDE
-Husun Bin Humam	محافظة حضرموت	14.78333333	49.35	village			0x0		data/ye/media/flags/husun-bin-humam.svg	SVG_WIDE
-Ja'far, Hadhramaut	محافظة حضرموت	15.7528	48.3097	village			0x0		data/ye/media/flags/ja-far-hadhramaut.svg	SVG_WIDE
-Jirban	محافظة صنعاء	15.58319	44.0663	village			0x0		data/ye/media/flags/jirban.svg	SVG_WIDE
-Ju`aymah	محافظة حضرموت	15.98333333	48.66666667	village			0x0		data/ye/media/flags/ju-aymah.svg	SVG_WIDE
-Juwat al-al-Muhanna	محافظة حضرموت	15.83333333	48.36666667	village			0x0		data/ye/media/flags/juwat-al-al-muhanna.svg	SVG_WIDE
-Khadarah	محافظة صنعاء	14.98333333	44.25	village			0x0		data/ye/media/flags/khadarah.svg	SVG_WIDE
-Khamar	محافظة صنعاء	15.21666667	44.56666667	village			0x0		data/ye/media/flags/khamar.svg	SVG_WIDE
+Husn Mashmal	محافظة صنعاء	15.05	44.55	village			0x0		data/ye/media/flags/husn-mashmal.svg	SVG
+Husun Bin Humam	محافظة حضرموت	14.78333333	49.35	village			0x0		data/ye/media/flags/husun-bin-humam.svg	SVG
+Ja'far, Hadhramaut	محافظة حضرموت	15.7528	48.3097	village			0x0		data/ye/media/flags/ja-far-hadhramaut.svg	SVG
+Jirban	محافظة صنعاء	15.58319	44.0663	village			0x0		data/ye/media/flags/jirban.svg	SVG
+Ju`aymah	محافظة حضرموت	15.98333333	48.66666667	village			0x0		data/ye/media/flags/ju-aymah.svg	SVG
+Juwat al-al-Muhanna	محافظة حضرموت	15.83333333	48.36666667	village			0x0		data/ye/media/flags/juwat-al-al-muhanna.svg	SVG
+Khadarah	محافظة صنعاء	14.98333333	44.25	village			0x0		data/ye/media/flags/khadarah.svg	SVG
+Khamar	محافظة صنعاء	15.21666667	44.56666667	village			0x0		data/ye/media/flags/khamar.svg	SVG
 Khanfar	مديرية خنفر	13.21194444	45.30555556	village			0x0			0x0
-Khiwan	محافظة صنعاء	16.28333333	44.06666667	village			0x0		data/ye/media/flags/khiwan.svg	SVG_WIDE
-Lubayb	محافظة حضرموت	14.68333333	49.08333333	village			0x0		data/ye/media/flags/lubayb.svg	SVG_WIDE
-Maryamah	محافظة حضرموت	15.96666667	48.83333333	village			0x0		data/ye/media/flags/maryamah.svg	SVG_WIDE
-Masham	محافظة صنعاء	15.61666667	44.28333333	village			0x0		data/ye/media/flags/masham.svg	SVG_WIDE
+Khiwan	محافظة صنعاء	16.28333333	44.06666667	village			0x0		data/ye/media/flags/khiwan.svg	SVG
+Lubayb	محافظة حضرموت	14.68333333	49.08333333	village			0x0		data/ye/media/flags/lubayb.svg	SVG
+Maryamah	محافظة حضرموت	15.96666667	48.83333333	village			0x0		data/ye/media/flags/maryamah.svg	SVG
+Masham	محافظة صنعاء	15.61666667	44.28333333	village			0x0		data/ye/media/flags/masham.svg	SVG
 Mughrabi	محافظة صنعاء	15.46666667	44.35	village			0x0			0x0
-Nafhun	محافظة حضرموت	15.48333333	48.05	village			0x0		data/ye/media/flags/nafhun.svg	SVG_WIDE
-Nusayl Zirajah	محافظة صنعاء	15.133333333	44.4	village			0x0		data/ye/media/flags/nusayl-zirajah.svg	SVG_WIDE
+Nafhun	محافظة حضرموت	15.48333333	48.05	village			0x0		data/ye/media/flags/nafhun.svg	SVG
+Nusayl Zirajah	محافظة صنعاء	15.133333333	44.4	village			0x0		data/ye/media/flags/nusayl-zirajah.svg	SVG
 Q12645376	Yemen	14.51666667	46.88333333	village			0x0			0x0
 Q20303499	محافظة البيضاء	14.299166666	45.085	village			0x0			0x0
-Qahir	محافظة حضرموت	16.06666667	49.1	village			0x0		data/ye/media/flags/qahir.svg	SVG_WIDE
-Qarn Hashim	محافظة صنعاء	15.05	43.633333333	village			0x0		data/ye/media/flags/qarn-hashim.svg	SVG_WIDE
-Qaryat Husayn Umm Muhammad	محافظة أبين	14.01666667	45.8	village			0x0		data/ye/media/flags/qaryat-husayn-umm-muhammad.svg	SVG_WIDE
-Qusay`ir	محافظة حضرموت	14.93333333	50.33333333	village			0x0		data/ye/media/flags/qusay-ir.svg	SVG_WIDE
+Qahir	محافظة حضرموت	16.06666667	49.1	village			0x0		data/ye/media/flags/qahir.svg	SVG
+Qarn Hashim	محافظة صنعاء	15.05	43.633333333	village			0x0		data/ye/media/flags/qarn-hashim.svg	SVG
+Qaryat Husayn Umm Muhammad	محافظة أبين	14.01666667	45.8	village			0x0		data/ye/media/flags/qaryat-husayn-umm-muhammad.svg	SVG
+Qusay`ir	محافظة حضرموت	14.93333333	50.33333333	village			0x0		data/ye/media/flags/qusay-ir.svg	SVG
 Qusayr	محافظة صنعاء	15.6	44.31666667	village			0x0			0x0
-Quwayrat al-Khazab	محافظة حضرموت	15.18333333	48.33333333	village			0x0		data/ye/media/flags/quwayrat-al-khazab.svg	SVG_WIDE
-Rahabah	محافظة صنعاء	13.38333333	44.15	village			0x0		data/ye/media/flags/rahabah.svg	SVG_WIDE
+Quwayrat al-Khazab	محافظة حضرموت	15.18333333	48.33333333	village			0x0		data/ye/media/flags/quwayrat-al-khazab.svg	SVG
+Rahabah	محافظة صنعاء	13.38333333	44.15	village			0x0		data/ye/media/flags/rahabah.svg	SVG
 Raju	محافظة صنعاء	15.88333333	44.21666667	village			0x0			0x0
-Rashnit	محافظة حضرموت	14.75	49.25	village			0x0		data/ye/media/flags/rashnit.svg	SVG_WIDE
-Raymah	محافظة صنعاء	14.900888888	43.54175	village			0x0		data/ye/media/flags/raymah.svg	SVG_WIDE
-Rudayh	محافظة حضرموت	15.88333333	49	village			0x0		data/ye/media/flags/rudayh.svg	SVG_WIDE
-Sakin Ahl Hidran	محافظة أبين	13.7	45.91666667	village			0x0		data/ye/media/flags/sakin-ahl-hidran.svg	SVG_WIDE
-Sakin Ahl Wuhaysh	محافظة أبين	14.13333333	45.9	village			0x0		data/ye/media/flags/sakin-ahl-wuhaysh.svg	SVG_WIDE
-Sakin Wu`ays	محافظة أبين	13.21666667	45.28333333	village			0x0		data/ye/media/flags/sakin-wu-ays.svg	SVG_WIDE
-Salilah	محافظة حضرموت	16	48.81666667	village			0x0		data/ye/media/flags/salilah.svg	SVG_WIDE
-Sharj al-Az Zu`	محافظة حضرموت	15.85	48.4	village			0x0		data/ye/media/flags/sharj-al-az-zu.svg	SVG_WIDE
-Sharj al-Bin Salim	محافظة حضرموت	15.56666667	48.21666667	village			0x0		data/ye/media/flags/sharj-al-bin-salim.svg	SVG_WIDE
-Shi`B An Nur	محافظة حضرموت	14.95	49.5	village			0x0		data/ye/media/flags/shi-b-an-nur.svg	SVG_WIDE
-Shubram	محافظة أبين	13.81666667	45.86666667	village			0x0		data/ye/media/flags/shubram.svg	SVG_WIDE
-Shuhayr	محافظة حضرموت	14.68333333	49.4	village			0x0		data/ye/media/flags/shuhayr.svg	SVG_WIDE
-Subaykh	محافظة حضرموت	15.2333	48.3667	village			0x0		data/ye/media/flags/subaykh.svg	SVG_WIDE
-`Adab	محافظة حضرموت	15.6167	48.3167	village			0x0		data/ye/media/flags/adab.svg	SVG_WIDE
-`Ajlaniyah	محافظة حضرموت	15.8	48.3167	village			0x0		data/ye/media/flags/ajlaniyah.svg	SVG_WIDE
-`Artam	محافظة صنعاء	16.0833	44.0667	village			0x0		data/ye/media/flags/artam.svg	SVG_WIDE
-`Asam	محافظة حضرموت	16.139097	49.352308	village			0x0		data/ye/media/flags/asam.svg	SVG_WIDE
-`Atud	محافظة حضرموت	14.8833	48.15	village			0x0		data/ye/media/flags/atud.svg	SVG_WIDE
-`Ayn Barad	محافظة حضرموت	14.4833	48.1333	village			0x0		data/ye/media/flags/ayn-barad.svg	SVG_WIDE
+Rashnit	محافظة حضرموت	14.75	49.25	village			0x0		data/ye/media/flags/rashnit.svg	SVG
+Raymah	محافظة صنعاء	14.900888888	43.54175	village			0x0		data/ye/media/flags/raymah.svg	SVG
+Rudayh	محافظة حضرموت	15.88333333	49	village			0x0		data/ye/media/flags/rudayh.svg	SVG
+Sakin Ahl Hidran	محافظة أبين	13.7	45.91666667	village			0x0		data/ye/media/flags/sakin-ahl-hidran.svg	SVG
+Sakin Ahl Wuhaysh	محافظة أبين	14.13333333	45.9	village			0x0		data/ye/media/flags/sakin-ahl-wuhaysh.svg	SVG
+Sakin Wu`ays	محافظة أبين	13.21666667	45.28333333	village			0x0		data/ye/media/flags/sakin-wu-ays.svg	SVG
+Salilah	محافظة حضرموت	16	48.81666667	village			0x0		data/ye/media/flags/salilah.svg	SVG
+Sharj al-Az Zu`	محافظة حضرموت	15.85	48.4	village			0x0		data/ye/media/flags/sharj-al-az-zu.svg	SVG
+Sharj al-Bin Salim	محافظة حضرموت	15.56666667	48.21666667	village			0x0		data/ye/media/flags/sharj-al-bin-salim.svg	SVG
+Shi`B An Nur	محافظة حضرموت	14.95	49.5	village			0x0		data/ye/media/flags/shi-b-an-nur.svg	SVG
+Shubram	محافظة أبين	13.81666667	45.86666667	village			0x0		data/ye/media/flags/shubram.svg	SVG
+Shuhayr	محافظة حضرموت	14.68333333	49.4	village			0x0		data/ye/media/flags/shuhayr.svg	SVG
+Subaykh	محافظة حضرموت	15.2333	48.3667	village			0x0		data/ye/media/flags/subaykh.svg	SVG
+`Adab	محافظة حضرموت	15.6167	48.3167	village			0x0		data/ye/media/flags/adab.svg	SVG
+`Ajlaniyah	محافظة حضرموت	15.8	48.3167	village			0x0		data/ye/media/flags/ajlaniyah.svg	SVG
+`Artam	محافظة صنعاء	16.0833	44.0667	village			0x0		data/ye/media/flags/artam.svg	SVG
+`Asam	محافظة حضرموت	16.139097	49.352308	village			0x0		data/ye/media/flags/asam.svg	SVG
+`Atud	محافظة حضرموت	14.8833	48.15	village			0x0		data/ye/media/flags/atud.svg	SVG
+`Ayn Barad	محافظة حضرموت	14.4833	48.1333	village			0x0		data/ye/media/flags/ayn-barad.svg	SVG
 آل أبو عليا	مديرية الصفراء	16.89	43.8125	village			0x0			0x0
 آل أبو نعير	مديرية رجوزة	16.735555555	44.402222222	village			0x0			0x0
 آل الجلال	مديرية سحار	16.924722222	43.739166666	village			0x0			0x0

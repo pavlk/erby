@@ -16,15 +16,15 @@
     "alternatives": [
       {
         "file": "lesotho.alt2.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "lesotho.alt2.svg"
       },
       {
         "file": "lesotho.alt1.svg",
-        "commons": "Symbol_portal_class.svg"
+        "commons": "lesotho.alt1.svg"
       },
       {
         "file": "lesotho.svg",
-        "commons": "Coat of arms of Lesotho.svg"
+        "commons": "lesotho.svg"
       }
     ]
   },
@@ -36,20 +36,20 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ls/media/coats/nazareth.alt1.svg",
+    "localPath": "data/ls/media/coats/nazareth.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:618b48e5435ad616",
+    "contentHash": "svg:SVG:427f99d65acdc1bf",
     "alternatives": [
       {
-        "file": "nazareth.alt1.svg",
-        "commons": "Coat_of_Arms_of_Nazareth_Illit.svg"
+        "file": "nazareth.svg",
+        "commons": "nazareth.svg"
       },
       {
-        "file": "nazareth.svg",
-        "commons": "Coat_of_Arms_of_Nazareth.svg"
+        "file": "nazareth.alt1.svg",
+        "commons": "nazareth.alt1.svg"
       }
     ]
   },
@@ -61,73 +61,20 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ls/media/coats/peka.alt1.svg",
+    "localPath": "data/ls/media/coats/peka.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a70ab8605ab4f856",
+    "contentHash": "svg:SVG:2d2578cd3e34d975",
     "alternatives": [
-      {
-        "file": "peka.alt1.svg",
-        "commons": "Coat_of_Arms_of_Pekalongan_(1931_-_shield).svg"
-      },
       {
         "file": "peka.svg",
-        "commons": "Coat_of_Arms_of_Pekalongan_(1931?).svg"
-      }
-    ]
-  },
-  {
-    "name": "Roma",
-    "region": "Setereke sa Maseru",
-    "lat": -29.44666667,
-    "lon": 27.70805556,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ls/media/coats/roma.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2fb97dc9de40f4d6",
-    "alternatives": [
-      {
-        "file": "roma.alt1.svg",
-        "commons": "Coat_of_Arms_of_Roman_Catholic_Archdiocese_of_Québec_City.svg"
+        "commons": "peka.svg"
       },
       {
-        "file": "roma.alt4.svg",
-        "commons": "Emblem_of_Romania_Lodge,_1907.svg"
-      },
-      {
-        "file": "roma.alt6.svg",
-        "commons": "Coat_of_Arms_of_Roman_Prince_of_Canino_(bends_sinister).svg"
-      },
-      {
-        "file": "roma.alt5.svg",
-        "commons": "Coat_of_Arms_of_Roman_Prince_of_Canino.svg"
-      },
-      {
-        "file": "roma.alt2.svg",
-        "commons": "Emblem_of_Romania_(de_facto,_1990-1992).svg"
-      },
-      {
-        "file": "roma.alt3.svg",
-        "commons": "Emblem_of_Roman_Republic_1849.svg"
-      },
-      {
-        "file": "roma.alt8.jpg",
-        "commons": "Symbol_of_Romania_by_Helmut_Blažej,_Bleiburg.jpg"
-      },
-      {
-        "file": "roma.jpg",
-        "commons": "Symbol_of_Roman_Way_to_the_Gods.PNG"
-      },
-      {
-        "file": "roma.alt7.jpg",
-        "commons": "Symbol_of_Roman_Catholic_Diocese_of_Gubbio.jpg"
+        "file": "peka.alt1.svg",
+        "commons": "peka.alt1.svg"
       }
     ]
   },
@@ -850,6 +797,39 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Roma",
+    "region": "Setereke sa Maseru",
+    "lat": -29.44666667,
+    "lon": 27.70805556,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "roma.alt4.svg",
+        "commons": "roma.alt4.svg"
+      },
+      {
+        "file": "roma.alt1.svg",
+        "commons": "roma.alt1.svg"
+      },
+      {
+        "file": "roma.alt6.svg",
+        "commons": "roma.alt6.svg"
+      },
+      {
+        "file": "roma.alt5.svg",
+        "commons": "roma.alt5.svg"
+      }
+    ]
   },
   {
     "name": "Sefikeng",

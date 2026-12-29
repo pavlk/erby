@@ -1,22 +1,34 @@
 [
   {
-    "name": "Port Elizabeth",
-    "region": "Grenadines Parish",
-    "lat": 13.011111111,
-    "lon": -61.234444444,
+    "name": "Villa",
+    "region": "Saint Vincent and the Grenadines",
+    "lat": 13.139438333,
+    "lon": -61.201111666,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/vc/media/coats/port-elizabeth.svg",
+    "localPath": "data/vc/media/coats/villa.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:887adf45519771ff",
+    "contentHash": "svg:SVG:1ffaf5a13e0cd204",
     "alternatives": [
       {
-        "file": "port-elizabeth.svg",
-        "commons": "port-elizabeth.svg"
+        "file": "villa.alt2.svg",
+        "commons": "villa.alt2.svg"
+      },
+      {
+        "file": "villa.svg",
+        "commons": "villa.svg"
+      },
+      {
+        "file": "villa.alt1.svg",
+        "commons": "villa.alt1.svg"
+      },
+      {
+        "file": "villa.alt3.jpg",
+        "commons": "villa.alt3.jpg"
       }
     ]
   },
@@ -84,90 +96,6 @@
     ]
   },
   {
-    "name": "Biabou",
-    "region": "Charlotte Parish",
-    "lat": 13.197777777,
-    "lon": -61.138333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/biabou.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "biabou.svg",
-        "commons": "biabou.svg"
-      }
-    ]
-  },
-  {
-    "name": "Byera Hill",
-    "region": "Charlotte Parish",
-    "lat": 13.259119444,
-    "lon": -61.118019444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/byera-hill.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "byera-hill.svg",
-        "commons": "byera-hill.svg"
-      }
-    ]
-  },
-  {
-    "name": "Byera Village",
-    "region": "Charlotte Parish",
-    "lat": 13.25,
-    "lon": -61.11666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/byera-village.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "byera-village.svg",
-        "commons": "byera-village.svg"
-      }
-    ]
-  },
-  {
-    "name": "Calliaqua",
-    "region": "Saint George Parish",
-    "lat": 13.130833333,
-    "lon": -61.192777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/calliaqua.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "calliaqua.svg",
-        "commons": "calliaqua.svg"
-      }
-    ]
-  },
-  {
     "name": "Charlestown",
     "region": "Grenadines Parish",
     "lat": 12.700833333,
@@ -184,49 +112,7 @@
     "alternatives": [
       {
         "file": "charlestown.svg",
-        "commons": "Coat_of_Arms_of_Charlestown,_RI.svg"
-      }
-    ]
-  },
-  {
-    "name": "Chateaubelair",
-    "region": "Saint David Parish",
-    "lat": 13.288333333,
-    "lon": -61.240277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/chateaubelair.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "chateaubelair.svg",
-        "commons": "chateaubelair.svg"
-      }
-    ]
-  },
-  {
-    "name": "Clare Valley",
-    "region": "Saint Andrew Parish",
-    "lat": 13.179722222,
-    "lon": -61.256666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/clare-valley.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5e07b6f80f007ff6",
-    "alternatives": [
-      {
-        "file": "clare-valley.svg",
-        "commons": "clare-valley.svg"
+        "commons": "charlestown.svg"
       }
     ]
   },
@@ -248,48 +134,6 @@
       {
         "file": "clifton.svg",
         "commons": "clifton.svg"
-      }
-    ]
-  },
-  {
-    "name": "Colonarie",
-    "region": "Charlotte Parish",
-    "lat": 13.233333333,
-    "lon": -61.116666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/colonarie.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "colonarie.svg",
-        "commons": "colonarie.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cumberland",
-    "region": "Saint Patrick Parish",
-    "lat": 13.262222222,
-    "lon": -61.251944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/cumberland.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:074bfd4340b24173",
-    "alternatives": [
-      {
-        "file": "cumberland.svg",
-        "commons": "cumberland.svg"
       }
     ]
   },
@@ -348,11 +192,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2eed7d35115acbe4",
+    "contentHash": "svg:SVG:fcff25fa49af00f8",
     "alternatives": [
       {
         "file": "francois.svg",
-        "commons": "Coat_of_Arms_of_Francoist_Spain_-_Phylactery_Variant.svg"
+        "commons": "francois.svg"
       }
     ]
   },
@@ -373,32 +217,11 @@
     "alternatives": [
       {
         "file": "friendship.alt1.svg",
-        "commons": "Wikiquote-logo.svg"
+        "commons": "friendship.alt1.svg"
       },
       {
         "file": "friendship.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Greiggs",
-    "region": "Charlotte Parish",
-    "lat": 13.21128,
-    "lon": -61.16284,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/greiggs.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "greiggs.svg",
-        "commons": "greiggs.svg"
+        "commons": "friendship.svg"
       }
     ]
   },
@@ -424,136 +247,6 @@
     ]
   },
   {
-    "name": "Mesopotamia",
-    "region": "Saint George Parish",
-    "lat": 13.166666666,
-    "lon": -61.166666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/mesopotamia.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e335d894aef9a908",
-    "alternatives": [
-      {
-        "file": "mesopotamia.svg",
-        "commons": "mesopotamia.svg"
-      }
-    ]
-  },
-  {
-    "name": "North Leeward",
-    "region": "Saint Vincent and the Grenadines",
-    "lat": 13.3,
-    "lon": -61.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/north-leeward.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "north-leeward.svg",
-        "commons": "north-leeward.svg"
-      }
-    ]
-  },
-  {
-    "name": "Owia",
-    "region": "Charlotte Parish",
-    "lat": 13.3753,
-    "lon": -61.1436,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/owia.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "owia.svg",
-        "commons": "owia.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pembroke",
-    "region": "Saint Andrew Parish",
-    "lat": 13.183333333,
-    "lon": -61.25,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/pembroke.alt1.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "pembroke.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "pembroke.jpg",
-        "commons": "Coat_of_Arms_of_Pembroke,_Ontario.png"
-      }
-    ]
-  },
-  {
-    "name": "Peruvian Vale",
-    "region": "Charlotte Parish",
-    "lat": 13.176944444,
-    "lon": -61.145833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/peruvian-vale.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "peruvian-vale.svg",
-        "commons": "peruvian-vale.svg"
-      }
-    ]
-  },
-  {
-    "name": "Questelles",
-    "region": "Saint Andrew Parish",
-    "lat": 13.16666667,
-    "lon": -61.23333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/questelles.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "questelles.svg",
-        "commons": "questelles.svg"
-      }
-    ]
-  },
-  {
     "name": "Retreat",
     "region": "Grenadines Parish",
     "lat": 12.99918,
@@ -571,27 +264,6 @@
       {
         "file": "retreat.svg",
         "commons": "retreat.svg"
-      }
-    ]
-  },
-  {
-    "name": "Richland Park",
-    "region": "Charlotte Parish",
-    "lat": 13.2,
-    "lon": -61.166666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/richland-park.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e4c203f5c4c6e9a9",
-    "alternatives": [
-      {
-        "file": "richland-park.svg",
-        "commons": "richland-park.svg"
       }
     ]
   },
@@ -633,28 +305,7 @@
     "alternatives": [
       {
         "file": "roman-catholic-diocese-of-kingstown.svg",
-        "commons": "Coat of arms of the Diocese of Kingstown.svg"
-      }
-    ]
-  },
-  {
-    "name": "Rose Bank",
-    "region": "Saint David Parish",
-    "lat": 13.284722222,
-    "lon": -61.253611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/rose-bank.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "rose-bank.svg",
-        "commons": "rose-bank.svg"
+        "commons": "roman-catholic-diocese-of-kingstown.svg"
       }
     ]
   },
@@ -671,31 +322,27 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d4c5135ed60d1a15",
+    "contentHash": "svg:SVG:5e67670ead988204",
     "alternatives": [
       {
         "file": "saint-vincent-and-the-grenadines.alt1.svg",
-        "commons": "Emblem_of_the_Bolivarian_Alliance_for_the_Americas.svg"
+        "commons": "saint-vincent-and-the-grenadines.alt1.svg"
       },
       {
         "file": "saint-vincent-and-the-grenadines.alt5.svg",
-        "commons": "Wikiversity_logo_2017.svg"
-      },
-      {
-        "file": "saint-vincent-and-the-grenadines.alt3.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "saint-vincent-and-the-grenadines.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "saint-vincent-and-the-grenadines.alt4.svg",
-        "commons": "Wikibooks-logo.svg"
+        "commons": "saint-vincent-and-the-grenadines.alt5.svg"
       },
       {
         "file": "saint-vincent-and-the-grenadines.svg",
-        "commons": "Coat_of_arms_of_Saint_Vincent_and_the_Grenadines.svg"
+        "commons": "saint-vincent-and-the-grenadines.svg"
+      },
+      {
+        "file": "saint-vincent-and-the-grenadines.alt3.svg",
+        "commons": "saint-vincent-and-the-grenadines.alt3.svg"
+      },
+      {
+        "file": "saint-vincent-and-the-grenadines.alt2.svg",
+        "commons": "saint-vincent-and-the-grenadines.alt2.svg"
       }
     ]
   },
@@ -716,32 +363,11 @@
     "alternatives": [
       {
         "file": "spring-village.alt1.svg",
-        "commons": "Wikiquote-logo.svg"
+        "commons": "spring-village.alt1.svg"
       },
       {
         "file": "spring-village.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Troumaka",
-    "region": "Saint David Parish",
-    "lat": 13.281666666,
-    "lon": -61.256944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/troumaka.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8391116acf0443e0",
-    "alternatives": [
-      {
-        "file": "troumaka.svg",
-        "commons": "troumaka.svg"
+        "commons": "spring-village.svg"
       }
     ]
   },
@@ -758,72 +384,52 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a5945fd0e6f8f505",
+    "contentHash": "svg:SVG:400f41cbd28b986f",
     "alternatives": [
       {
-        "file": "vermont.alt6.svg",
-        "commons": "Wikiversity_logo_2017.svg"
-      },
-      {
         "file": "vermont.alt2.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "vermont.alt2.svg"
       },
       {
-        "file": "vermont.alt1.svg",
-        "commons": "State_Seal_of_Vermont.svg"
-      },
-      {
-        "file": "vermont.alt4.svg",
-        "commons": "Wikiquote-logo.svg"
+        "file": "vermont.alt6.svg",
+        "commons": "vermont.alt6.svg"
       },
       {
         "file": "vermont.svg",
-        "commons": "Coat_of_arms_of_Vermont.svg"
+        "commons": "vermont.svg"
       },
       {
-        "file": "vermont.alt3.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "file": "vermont.alt1.svg",
+        "commons": "vermont.alt1.svg"
       },
       {
-        "file": "vermont.alt5.svg",
-        "commons": "Wikibooks-logo.svg"
+        "file": "vermont.alt4.svg",
+        "commons": "vermont.alt4.svg"
       }
     ]
   },
   {
-    "name": "Villa",
-    "region": "Saint Vincent and the Grenadines",
-    "lat": 13.139438333,
-    "lon": -61.201111666,
+    "name": "Pembroke",
+    "region": "Saint Andrew Parish",
+    "lat": 13.183333333,
+    "lon": -61.25,
     "file": "",
     "flagFile": "",
-    "tier": "town",
-    "localPath": "data/vc/media/coats/villa.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:59951afbcf6b4d5a",
+    "tier": "village",
+    "localPath": "data/vc/media/coats/pembroke.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x598:dcbe86d42e7f237c",
     "alternatives": [
       {
-        "file": "villa.svg",
-        "commons": "Coat_of_Arms_of_Villafranca_del_Bierzo.svg"
+        "file": "pembroke.alt1.svg",
+        "commons": "pembroke.alt1.svg"
       },
       {
-        "file": "villa.alt1.svg",
-        "commons": "Coat_of_Arms_of_Villafáfila.svg"
-      },
-      {
-        "file": "villa.alt2.svg",
-        "commons": "Coat_of_Arms_of_Villajoyosa.svg"
-      },
-      {
-        "file": "villa.alt3.jpg",
-        "commons": "Emblem_of_Village_Medical_Cadres_of_South_Vietnam_(Cán_Bộ_Y-Tế_Xã).png"
-      },
-      {
-        "file": "villa.alt4.jpg",
-        "commons": "Coat_of_Arms_of_Villa_Rica_of_Veracruz.png"
+        "file": "pembroke.jpg",
+        "commons": "pembroke.jpg"
       }
     ]
   },
@@ -924,6 +530,22 @@
     "alternatives": []
   },
   {
+    "name": "Port Elizabeth",
+    "region": "Grenadines Parish",
+    "lat": 13.011111111,
+    "lon": -61.234444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Q32322858",
     "region": "Mayreau",
     "lat": 12.63854,
@@ -944,6 +566,22 @@
     "region": "Grenadines Parish",
     "lat": 13.00639,
     "lon": -61.23639,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Biabou",
+    "region": "Charlotte Parish",
+    "lat": 13.197777777,
+    "lon": -61.138333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -988,6 +626,54 @@
     "alternatives": []
   },
   {
+    "name": "Byera Hill",
+    "region": "Charlotte Parish",
+    "lat": 13.259119444,
+    "lon": -61.118019444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Byera Village",
+    "region": "Charlotte Parish",
+    "lat": 13.25,
+    "lon": -61.11666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Calliaqua",
+    "region": "Saint George Parish",
+    "lat": 13.130833333,
+    "lon": -61.192777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Camden Park",
     "region": "Saint Andrew Parish",
     "lat": 13.166666666,
@@ -1004,10 +690,74 @@
     "alternatives": []
   },
   {
+    "name": "Chateaubelair",
+    "region": "Saint David Parish",
+    "lat": 13.288333333,
+    "lon": -61.240277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Chauncey",
     "region": "Saint Andrew Parish",
     "lat": 13.166666666,
     "lon": -61.233333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Clare Valley",
+    "region": "Saint Andrew Parish",
+    "lat": 13.179722222,
+    "lon": -61.256666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Colonarie",
+    "region": "Charlotte Parish",
+    "lat": 13.233333333,
+    "lon": -61.116666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cumberland",
+    "region": "Saint Patrick Parish",
+    "lat": 13.262222222,
+    "lon": -61.251944444,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1084,6 +834,22 @@
     "alternatives": []
   },
   {
+    "name": "Greiggs",
+    "region": "Charlotte Parish",
+    "lat": 13.21128,
+    "lon": -61.16284,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Hamilton, Grenadinen",
     "region": "Grenadines Parish",
     "lat": 13.01282,
@@ -1132,6 +898,22 @@
     "alternatives": []
   },
   {
+    "name": "Mesopotamia",
+    "region": "Saint George Parish",
+    "lat": 13.166666666,
+    "lon": -61.166666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Montrose (St. Vincent)",
     "region": "Saint Andrew Parish",
     "lat": 13.166666666,
@@ -1164,10 +946,58 @@
     "alternatives": []
   },
   {
+    "name": "North Leeward",
+    "region": "Saint Vincent and the Grenadines",
+    "lat": 13.3,
+    "lon": -61.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Orange Hill",
     "region": "Charlotte Parish",
     "lat": 13.3136,
     "lon": -61.11999,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Owia",
+    "region": "Charlotte Parish",
+    "lat": 13.3753,
+    "lon": -61.1436,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Peruvian Vale",
+    "region": "Charlotte Parish",
+    "lat": 13.176944444,
+    "lon": -61.145833333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1436,6 +1266,22 @@
     "alternatives": []
   },
   {
+    "name": "Questelles",
+    "region": "Saint Andrew Parish",
+    "lat": 13.16666667,
+    "lon": -61.23333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Redemption",
     "region": "Saint George Parish",
     "lat": 13.166666666,
@@ -1468,10 +1314,42 @@
     "alternatives": []
   },
   {
+    "name": "Richland Park",
+    "region": "Charlotte Parish",
+    "lat": 13.2,
+    "lon": -61.166666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Richmond Vale",
     "region": "Saint David Parish",
     "lat": 13.283333333,
     "lon": -61.233333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Rose Bank",
+    "region": "Saint David Parish",
+    "lat": 13.284722222,
+    "lon": -61.253611111,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1552,6 +1430,22 @@
     "region": "Saint George Parish",
     "lat": 13.149166666,
     "lon": -61.159722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Troumaka",
+    "region": "Saint David Parish",
+    "lat": 13.281666666,
+    "lon": -61.256944444,
     "file": "",
     "flagFile": "",
     "tier": "village",

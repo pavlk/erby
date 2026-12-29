@@ -12,7 +12,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d7e3fd644259ba7c",
+    "contentHash": "svg:SVG:8447ea191c502333",
     "alternatives": [
       {
         "file": "keelung.svg",
@@ -54,7 +54,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b4a4effd9d44857a",
+    "contentHash": "svg:SVG:0a1fb4eca007d8f7",
     "alternatives": [
       {
         "file": "tainan.svg",
@@ -96,7 +96,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e5c393747585149",
+    "contentHash": "svg:SVG:79abb5c0a5073a63",
     "alternatives": [
       {
         "file": "taoyuan.svg",
@@ -126,27 +126,6 @@
     ]
   },
   {
-    "name": "Nan'ao Township",
-    "region": "Taiwan",
-    "lat": 24.466666666,
-    "lon": 121.8,
-    "file": "108年南澳鄉鄉徽.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tw/media/coats/nan-ao-township.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:800x668:e8aff1568cfcf6ed",
-    "alternatives": [
-      {
-        "file": "nan-ao-township.jpg",
-        "commons": "nan-ao-township.jpg"
-      }
-    ]
-  },
-  {
     "name": "Toufen City",
     "region": "Taiwan",
     "lat": 24.683333333,
@@ -159,11 +138,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:736x736:dafd72a28f766b2d",
+    "contentHash": "jpg:600x600:765b8c121600368d",
     "alternatives": [
       {
         "file": "toufen-city.jpg",
         "commons": "toufen-city.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Nan'ao Township",
+    "region": "Taiwan",
+    "lat": 24.466666666,
+    "lon": 121.8,
+    "file": "108年南澳鄉鄉徽.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tw/media/coats/nan-ao-township.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x501:a1975c61a1c60e3c",
+    "alternatives": [
+      {
+        "file": "nan-ao-township.jpg",
+        "commons": "nan-ao-township.jpg"
       }
     ]
   },

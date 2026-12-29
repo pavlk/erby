@@ -1,34 +1,5 @@
 [
   {
-    "name": "Bissau",
-    "region": "Bissau",
-    "lat": 11.86,
-    "lon": -15.583333333,
-    "file": "Bissau City Emblem.png",
-    "flagFile": "Bissau City Flag.png",
-    "tier": "town",
-    "localPath": "data/gw/media/coats/bissau.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:36fcc678b395b87e",
-    "alternatives": [
-      {
-        "file": "bissau.alt1.svg",
-        "commons": "Coat_of_Arms_of_Bissau_(1941-1974).svg"
-      },
-      {
-        "file": "bissau.alt2.svg",
-        "commons": "Symbol_portal_class.svg"
-      },
-      {
-        "file": "bissau.jpg",
-        "commons": "Bissau City Emblem.png"
-      }
-    ]
-  },
-  {
     "name": "Barro",
     "region": "Região de Cacheu",
     "lat": 12.3893,
@@ -41,15 +12,15 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:692bea93d54d3841",
+    "contentHash": "svg:SVG:496470cc9990ef8e",
     "alternatives": [
       {
         "file": "barro.svg",
-        "commons": "Wiktionary-logo.svg"
+        "commons": "barro.svg"
       },
       {
         "file": "barro.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "barro.alt1.svg"
       }
     ]
   },
@@ -66,19 +37,19 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8db586c1ebb240b0",
+    "contentHash": "svg:SVG:323e6be0d2ae154b",
     "alternatives": [
       {
         "file": "co.svg",
-        "commons": "Coat_of_Arms_of_Córdoba_(Spain).svg"
+        "commons": "co.svg"
       },
       {
         "file": "co.alt1.svg",
-        "commons": "Coat_of_Arms_of_Córdoba_(Spain)_-_Variant.svg"
+        "commons": "co.alt1.svg"
       },
       {
         "file": "co.alt2.svg",
-        "commons": "Coat_of_Arms_of_Córdoba_Province_(Spain).svg"
+        "commons": "co.alt2.svg"
       }
     ]
   },
@@ -99,7 +70,7 @@
     "alternatives": [
       {
         "file": "geba.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "geba.svg"
       }
     ]
   },
@@ -120,19 +91,19 @@
     "alternatives": [
       {
         "file": "guine-bissau.alt3.svg",
-        "commons": "Coat_of_arms_of_Guinea-Bissau_%28variant%29.svg"
+        "commons": "guine-bissau.alt3.svg"
       },
       {
         "file": "guine-bissau.alt1.svg",
-        "commons": "Lesser_coat_of_arms_of_Portuguese_Guinea.svg"
+        "commons": "guine-bissau.alt1.svg"
       },
       {
         "file": "guine-bissau.alt2.svg",
-        "commons": "Symbol_portal_class.svg"
+        "commons": "guine-bissau.alt2.svg"
       },
       {
         "file": "guine-bissau.svg",
-        "commons": "Emblem of Guinea-Bissau.svg"
+        "commons": "guine-bissau.svg"
       }
     ]
   },
@@ -152,87 +123,49 @@
     "contentHash": "svg:SVG:bf20c67237f9792f",
     "alternatives": [
       {
-        "file": "ordem-dos-frades-menores.alt3.svg",
-        "commons": "Symbol_category_class.svg"
+        "file": "ordem-dos-frades-menores.alt1.svg",
+        "commons": "ordem-dos-frades-menores.alt1.svg"
       },
       {
         "file": "ordem-dos-frades-menores.alt2.svg",
-        "commons": "Emblem_of_the_Papacy_SE.svg"
+        "commons": "ordem-dos-frades-menores.alt2.svg"
+      },
+      {
+        "file": "ordem-dos-frades-menores.alt3.svg",
+        "commons": "ordem-dos-frades-menores.alt3.svg"
       },
       {
         "file": "ordem-dos-frades-menores.svg",
-        "commons": "Franciscan Order - Heraldry.svg"
-      },
-      {
-        "file": "ordem-dos-frades-menores.alt1.svg",
-        "commons": "Coat_of_Arms_of_the_Order_of_Friars_Minor.svg"
+        "commons": "ordem-dos-frades-menores.svg"
       }
     ]
   },
   {
-    "name": "São Vicente",
-    "region": "Bula",
-    "lat": 12.2325,
-    "lon": -15.7561,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/s-o-vicente.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "s-o-vicente.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "s-o-vicente.jpg",
-        "commons": "Coat_of_Arms_of_São_Vicente.png"
-      }
-    ]
-  },
-  {
-    "name": "Bissorã",
-    "region": "Oio",
-    "lat": 12.216666666,
-    "lon": -15.45,
-    "file": "Bissorã.PNG",
-    "flagFile": "Flag of Bissorã.gif",
+    "name": "Bissau",
+    "region": "Bissau",
+    "lat": 11.86,
+    "lon": -15.583333333,
+    "file": "Bissau City Emblem.png",
+    "flagFile": "Bissau City Flag.png",
     "tier": "town",
-    "localPath": "data/gw/media/coats/bissor.jpg",
+    "localPath": "data/gw/media/coats/bissau.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x782:075919c7782ad125",
+    "contentHash": "jpg:600x600:bd82318f8e055ab9",
     "alternatives": [
       {
-        "file": "bissor.jpg",
-        "commons": "Bissorã.PNG"
-      }
-    ]
-  },
-  {
-    "name": "Canchungo",
-    "region": "Região de Cacheu",
-    "lat": 12.067222222,
-    "lon": -16.033333333,
-    "file": "Canchungo.PNG",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/gw/media/coats/canchungo.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x793:ae00934b8cc673e2",
-    "alternatives": [
+        "file": "bissau.alt1.svg",
+        "commons": "bissau.alt1.svg"
+      },
       {
-        "file": "canchungo.jpg",
-        "commons": "Canchungo.PNG"
+        "file": "bissau.alt2.svg",
+        "commons": "bissau.alt2.svg"
+      },
+      {
+        "file": "bissau.jpg",
+        "commons": "bissau.jpg"
       }
     ]
   },
@@ -249,11 +182,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x800:c299a26f693be282",
+    "contentHash": "jpg:600x600:ff5407d88e707532",
     "alternatives": [
       {
         "file": "catio.jpg",
-        "commons": "Catió.PNG"
+        "commons": "catio.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Canchungo",
+    "region": "Região de Cacheu",
+    "lat": 12.067222222,
+    "lon": -16.033333333,
+    "file": "Canchungo.PNG",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/gw/media/coats/canchungo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x594:2a1ba0be3b39342a",
+    "alternatives": [
+      {
+        "file": "canchungo.jpg",
+        "commons": "canchungo.jpg"
       }
     ]
   },
@@ -270,11 +224,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x789:5e81752f3bfe518e",
+    "contentHash": "jpg:600x591:7bd7e1eabd9cd7a1",
     "alternatives": [
       {
         "file": "farim.jpg",
-        "commons": "Farim.PNG"
+        "commons": "farim.jpg"
       }
     ]
   },
@@ -291,11 +245,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x770:e2ddb1b38c6298f1",
+    "contentHash": "jpg:600x577:9bdd9b35aa1f779d",
     "alternatives": [
       {
         "file": "gabu.jpg",
-        "commons": "Gabu.PNG"
+        "commons": "gabu.jpg"
       }
     ]
   },
@@ -311,16 +265,16 @@
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:lo",
-    "contentHash": "jpg:100x10:3c94035fc39579ef",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x189:0a26e213d3819e5e",
     "alternatives": [
       {
         "file": "blom.alt1.jpg",
-        "commons": "Blom_logo.jpg"
+        "commons": "blom.alt1.jpg"
       },
       {
         "file": "blom.jpg",
-        "commons": "Blom_ASA_logo.png"
+        "commons": "blom.jpg"
       }
     ]
   },
@@ -336,12 +290,12 @@
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:lo",
-    "contentHash": "jpg:100x10:f11ea3322b8f309f",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x99:3697546c94c4c037",
     "alternatives": [
       {
         "file": "susana.jpg",
-        "commons": "Susana_(revista)_logotipo.png"
+        "commons": "susana.jpg"
       }
     ]
   },
@@ -358,6 +312,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bissorã",
+    "region": "Oio",
+    "lat": 12.216666666,
+    "lon": -15.45,
+    "file": "Bissorã.PNG",
+    "flagFile": "Flag of Bissorã.gif",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -1086,6 +1056,22 @@
     "region": "Guinea-Bissau",
     "lat": 12.171944,
     "lon": -14.6575,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "São Vicente",
+    "region": "Bula",
+    "lat": 12.2325,
+    "lon": -15.7561,
     "file": "",
     "flagFile": "",
     "tier": "village",

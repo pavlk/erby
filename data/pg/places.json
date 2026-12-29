@@ -12,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "alotau.svg",
@@ -37,7 +37,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "goroka.svg",
@@ -66,7 +66,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "kavieng.svg",
@@ -91,7 +91,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "pot-mosbi.svg",
@@ -120,7 +120,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6d706c537df56e99",
+    "contentHash": "svg:SVG:a89711afdf512fe4",
     "alternatives": [
       {
         "file": "amto.svg",
@@ -141,7 +141,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "friedrich-wilhelmshafen.svg",
@@ -217,31 +217,6 @@
     ]
   },
   {
-    "name": "Madang",
-    "region": "Papua New Guinea",
-    "lat": -5.216666666,
-    "lon": 145.8,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pg/media/coats/madang.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b1e8c26facaf5d2d",
-    "alternatives": [
-      {
-        "file": "madang.svg",
-        "commons": "madang.svg"
-      },
-      {
-        "file": "madang.jpg",
-        "commons": "madang.jpg"
-      }
-    ]
-  },
-  {
     "name": "Moro",
     "region": "Papua New Guinea",
     "lat": -6,
@@ -305,23 +280,23 @@
     ]
   },
   {
-    "name": "Lae",
+    "name": "Madang",
     "region": "Papua New Guinea",
-    "lat": -6.730277777,
-    "lon": 147.000833333,
+    "lat": -5.216666666,
+    "lon": 145.8,
     "file": "",
     "flagFile": "",
-    "tier": "town",
-    "localPath": "data/pg/media/coats/lae.jpg",
+    "tier": "village",
+    "localPath": "data/pg/media/coats/madang.jpg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x534:11317a60f78f0ff1",
+    "contentHash": "jpg:600x404:592ccb43e083a80e",
     "alternatives": [
       {
-        "file": "lae.jpg",
-        "commons": "lae.jpg"
+        "file": "madang.jpg",
+        "commons": "madang.jpg"
       }
     ]
   },
@@ -442,6 +417,22 @@
     "region": "Papua New Guinea",
     "lat": -4.35,
     "lon": 152.273611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Lae",
+    "region": "Papua New Guinea",
+    "lat": -6.730277777,
+    "lon": 147.000833333,
     "file": "",
     "flagFile": "",
     "tier": "town",

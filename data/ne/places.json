@@ -16,7 +16,7 @@
     "alternatives": [
       {
         "file": "lido.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "lido.svg"
       }
     ]
   },
@@ -37,11 +37,11 @@
     "alternatives": [
       {
         "file": "niamey.svg",
-        "commons": "Symbol_support_vote.svg"
+        "commons": "niamey.svg"
       },
       {
         "file": "niamey.alt1.jpg",
-        "commons": "City_of_Niamey_logo.png"
+        "commons": "niamey.alt1.jpg"
       }
     ]
   },
@@ -62,7 +62,53 @@
     "alternatives": [
       {
         "file": "tera.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "tera.svg"
+      }
+    ]
+  },
+  {
+    "name": "Marradi",
+    "region": "Tchirozérine (gari)",
+    "lat": 17.0222,
+    "lon": 8.3501,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ne/media/coats/marradi.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:847a30db4518c67b",
+    "alternatives": [
+      {
+        "file": "marradi.svg",
+        "commons": "marradi.svg"
+      }
+    ]
+  },
+  {
+    "name": "Nijar",
+    "region": "Niger",
+    "lat": 17,
+    "lon": 10,
+    "file": "Coat of arms of Niger.svg",
+    "flagFile": "Flag of Niger.svg",
+    "tier": "village",
+    "localPath": "data/ne/media/coats/nijar.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4592115ae8ef981f",
+    "alternatives": [
+      {
+        "file": "nijar.svg",
+        "commons": "nijar.svg"
+      },
+      {
+        "file": "nijar.alt1.svg",
+        "commons": "nijar.alt1.svg"
       }
     ]
   },
@@ -79,57 +125,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:725x800:47d77cad27d78627",
+    "contentHash": "jpg:543x600:24db446de95a0357",
     "alternatives": [
       {
         "file": "bilma.jpg",
-        "commons": "Coat_of_Arms_of_Bilmak_raion.png"
-      }
-    ]
-  },
-  {
-    "name": "Marradi",
-    "region": "Tchirozérine (gari)",
-    "lat": 17.0222,
-    "lon": 8.3501,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ne/media/coats/marradi.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:d0027723277b261a",
-    "alternatives": [
-      {
-        "file": "marradi.svg",
-        "commons": "Provincia_di_Firenze-Stemma.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nijar",
-    "region": "Niger",
-    "lat": 17,
-    "lon": 10,
-    "file": "Coat of arms of Niger.svg",
-    "flagFile": "Flag of Niger.svg",
-    "tier": "village",
-    "localPath": "data/ne/media/coats/nijar.svg",
-    "coatQuality": "low",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:4592115ae8ef981f",
-    "alternatives": [
-      {
-        "file": "nijar.svg",
-        "commons": "Coat of arms of Niger.svg"
-      },
-      {
-        "file": "nijar.alt1.svg",
-        "commons": "Escudo_de_N%C3%ADjar_%28Almer%C3%ADa%29.svg"
+        "commons": "bilma.jpg"
       }
     ]
   },

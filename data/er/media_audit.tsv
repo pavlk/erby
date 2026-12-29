@@ -1,22 +1,22 @@
 name	region	lat	lon	tier	coa_file	coa_url	coa_dim	flag_file	flag_url	flag_dim
 Edd	Eritrea	13.933333333	41.7	town		data/er/media/coats/edd.svg	SVG			0x0
-Ameli	Eritrea	14.793333333	36.935277777	village		data/er/media/coats/ameli.alt3.svg	SVG			0x0
+Ameli	Eritrea	14.793333333	36.935277777	village		data/er/media/coats/ameli.svg	SVG			0x0
 Aula	Eritrea	15.2	37.716666666	village		data/er/media/coats/aula.svg	SVG			0x0
 Gura	Eritrea	15.0133	39.0606	village		data/er/media/coats/gura.svg	SVG			0x0
 Halhal	Eritrea	15.93916667	38.28194444	village		data/er/media/coats/halhal.svg	SVG		data/er/media/flags/halhal.svg	SVG
 Matara	ዞባ ደቡብ	14.674722222	39.424722222	village		data/er/media/coats/matara.svg	SVG			0x0
-Zula	Eritrea	15.25	39.666666666	town		data/er/media/coats/zula.jpg	800x630		data/er/media/flags/zula.svg	SVG_WIDE
-Adulis	Eritrea	15.263611111	39.660555555	village		data/er/media/coats/adulis.jpg	800x600			0x0
-Tiyo	ዞባ ደቡባዊ ቀይሕ ባሕሪ	14.690833333	40.965555555	village		data/er/media/coats/tiyo.jpg	800x800		data/er/media/flags/tiyo.svg	SVG
-Logo Anseba	Eritrea	15.3979	38.7126	town		data/er/media/coats/logo-anseba.jpg	100x10		data/er/media/flags/logo-anseba.svg	SVG
-Bure	Eritrea	12.6167	42.2	village		data/er/media/coats/bure.jpg	100x10			0x0
+Tiyo	ዞባ ደቡባዊ ቀይሕ ባሕሪ	14.690833333	40.965555555	village		data/er/media/coats/tiyo.jpg	600x600		data/er/media/flags/tiyo.svg	SVG
+Logo Anseba	Eritrea	15.3979	38.7126	town		data/er/media/coats/logo-anseba.jpg	600x411		data/er/media/flags/logo-anseba.svg	SVG
+Zula	Eritrea	15.25	39.666666666	town		data/er/media/coats/zula.jpg	600x472		data/er/media/flags/zula.svg	SVG
+Adulis	Eritrea	15.263611111	39.660555555	village		data/er/media/coats/adulis.jpg	600x450			0x0
+Bure	Eritrea	12.6167	42.2	village		data/er/media/coats/bure.jpg	600x433			0x0
 Adi Quala	Eritrea	14.638333333	38.829444444	town			0x0		data/er/media/flags/adi-quala.svg	SVG
 Agordat	Eritrea	15.55	37.883333333	town			0x0			0x0
 Dogali	ዞባ ሰሜናዊ ቀይሕ ባሕሪ	15.601666666	39.305555555	town			0x0		data/er/media/flags/dogali.svg	SVG
 Emahmime	ዞባ ሰሜናዊ ቀይሕ ባሕሪ	17.38262	38.548646	town			0x0			0x0
 Forto	Eritrea	15.6954	36.9713	town			0x0		data/er/media/flags/forto.svg	SVG
 Nefasit	Eritrea	15.333333333	39.061944444	town			0x0		data/er/media/flags/nefasit.svg	SVG
-Quatit	ዞባ ደቡብ	14.813888888	39.220555555	town			0x0		data/er/media/flags/quatit.svg	SVG_WIDE
+Quatit	ዞባ ደቡብ	14.813888888	39.220555555	town			0x0		data/er/media/flags/quatit.svg	SVG
 መንደፈራ	Eritrea	14.883333333	38.816666666	town			0x0			0x0
 ምጽዋዕ	Eritrea	15.6	39.433333333	town			0x0			0x0
 ሰንዓፈ	Eritrea	14.7	39.416666666	town			0x0			0x0
@@ -43,7 +43,7 @@ Baresa	Eritrea	15.4	39.2	village			0x0			0x0
 Bishia	Eritrea	15.483888888	37.544722222	village			0x0		data/er/media/flags/bishia.svg	SVG
 Carobel	ዞባ ዓንሰባ	15.566666666	37.95	village			0x0		data/er/media/flags/carobel.svg	SVG
 Dairo Paulos	Eritrea	15.278055555	38.869722222	village			0x0		data/er/media/flags/dairo-paulos.svg	SVG
-Debarwa	Eritrea	15.091630555	38.833	village			0x0		data/er/media/flags/debarwa.svg	SVG_WIDE
+Debarwa	Eritrea	15.091630555	38.833	village			0x0		data/er/media/flags/debarwa.svg	SVG
 Eiraeiro prison	Eritrea	15.709482	38.958349	village			0x0			0x0
 Elabered Subregion	ዞባ ዓንሰባ	15.7106	38.6286	village			0x0		data/er/media/flags/elabered-subregion.svg	SVG
 Elabored	Eritrea	15.7106	38.6286	village			0x0		data/er/media/flags/elabored.svg	SVG
@@ -55,7 +55,7 @@ Gogne	Eritrea	15.085	37.401944444	village			0x0		data/er/media/flags/gogne.svg	S
 Golluj	Eritrea	14.75	36.71666667	village			0x0		data/er/media/flags/golluj.svg	SVG
 Hagaz	Eritrea	15.70222222	38.27611111	village			0x0			0x0
 Halib Mentel	ዞባ ዓንሰባ	15.743888888	38.551111111	village			0x0		data/er/media/flags/halib-mentel.svg	SVG
-Haykota	Eritrea	15.181666666	37.074722222	village			0x0	Flag of Eritrea.svg	data/er/media/flags/haykota.svg	SVG_WIDE
+Haykota	Eritrea	15.181666666	37.074722222	village			0x0	Flag of Eritrea.svg	data/er/media/flags/haykota.svg	SVG
 Himberti	ዞባ ማእከል	15.26	38.73472222	village			0x0			0x0
 Keren Subregion	ዞባ ዓንሰባ	15.783333333	38.45	village			0x0		data/er/media/flags/keren-subregion.svg	SVG
 Kerkebet	ዞባ ዓንሰባ	16.3	37.4	village			0x0		data/er/media/flags/kerkebet.svg	SVG

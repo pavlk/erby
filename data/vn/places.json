@@ -1,26 +1,5 @@
 [
   {
-    "name": "Huế",
-    "region": "Việt Nam",
-    "lat": 16.463888888,
-    "lon": 107.586666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/vn/media/coats/hu.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "hu.svg",
-        "commons": "hu.svg"
-      }
-    ]
-  },
-  {
     "name": "Indrapura",
     "region": "Vietnam",
     "lat": 15.666944444,
@@ -37,158 +16,7 @@
     "alternatives": [
       {
         "file": "indrapura.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Đà Nẵng",
-    "region": "Việt Nam",
-    "lat": 16.069444444,
-    "lon": 108.209722222,
-    "file": "Emblem of Danang City.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/vn/media/coats/n-ng.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0c33de2ec27a2b2c",
-    "alternatives": [
-      {
-        "file": "n-ng.svg",
-        "commons": "n-ng.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ba Vì",
-    "region": "Hà Nội",
-    "lat": 21.198881,
-    "lon": 105.423683,
-    "file": "Logo huyện Ba Vì, thủ đô Hà Nội, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ba-v.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3835c008eddcaf2e",
-    "alternatives": [
-      {
-        "file": "ba-v.svg",
-        "commons": "Logo huyện Ba Vì, thủ đô Hà Nội, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bình Liêu",
-    "region": "Quảng Ninh",
-    "lat": 21.583,
-    "lon": 107.417,
-    "file": "Biểu trưng huyện Bình Liêu, tỉnh Quảng Ninh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/b-nh-li-u.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:80ca47848964673d",
-    "alternatives": [
-      {
-        "file": "b-nh-li-u.svg",
-        "commons": "Biểu trưng huyện Bình Liêu, tỉnh Quảng Ninh, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bình Lục",
-    "region": "Hà Nam",
-    "lat": 20.5,
-    "lon": 106.029166666,
-    "file": "Biểu trưng huyện Bình Lục, tỉnh Hà Nam, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/b-nh-l-c.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c2170af4a013085e",
-    "alternatives": [
-      {
-        "file": "b-nh-l-c.svg",
-        "commons": "Biểu trưng huyện Bình Lục, tỉnh Hà Nam, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bạch Thông",
-    "region": "Bắc Kạn",
-    "lat": 22.2575,
-    "lon": 105.833055555,
-    "file": "Biểu trưng huyện Bạch Thông, tỉnh Bắc Kạn, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/b-ch-thong.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:58d282c1b8f11ef6",
-    "alternatives": [
-      {
-        "file": "b-ch-thong.svg",
-        "commons": "Biểu trưng huyện Bạch Thông, tỉnh Bắc Kạn, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bảo Lâm",
-    "region": "Lâm Đồng",
-    "lat": 11.641944,
-    "lon": 107.723611,
-    "file": "Logo huyện Bảo Lâm, tỉnh Lâm Đồng, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/b-o-l-m.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a8e89901224a46c9",
-    "alternatives": [
-      {
-        "file": "b-o-l-m.svg",
-        "commons": "Logo huyện Bảo Lâm, tỉnh Lâm Đồng, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bảo Lộc",
-    "region": "Lâm Đồng",
-    "lat": 11.547980555,
-    "lon": 107.807719444,
-    "file": "Biểu trưng thành phố Bảo Lộc, tỉnh Lâm Đồng, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/b-o-l-c.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4513046a9fc454cb",
-    "alternatives": [
-      {
-        "file": "b-o-l-c.svg",
-        "commons": "Biểu trưng thành phố Bảo Lộc, tỉnh Lâm Đồng, Việt Nam.svg"
-      },
-      {
-        "file": "b-o-l-c.alt1.svg",
-        "commons": "Logo_thành_phố_Bảo_Lộc.svg"
+        "commons": "indrapura.svg"
       }
     ]
   },
@@ -201,7 +29,7 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/vn/media/coats/cam-ranh.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -209,267 +37,7 @@
     "alternatives": [
       {
         "file": "cam-ranh.svg",
-        "commons": "Emblem_of_Khanhhoa_Province.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cao Lộc",
-    "region": "Lạng Sơn",
-    "lat": 21.9058,
-    "lon": 106.8405,
-    "file": "Logo huyện Cao Lộc, tỉnh Lạng Sơn, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/cao-l-c.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e6aa75b26f634f84",
-    "alternatives": [
-      {
-        "file": "cao-l-c.svg",
-        "commons": "Logo huyện Cao Lộc, tỉnh Lạng Sơn, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam",
-    "region": "Vietnam",
-    "lat": 10.75,
-    "lon": 106.666666666,
-    "file": "Emblem of Viet Cong.svg",
-    "flagFile": "Flag of the National Liberation Front of South Vietnam, Flag of South Vietnam (1975–1976).svg",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/chinh-ph-cach-m-ng-l-m-th-i-c-ng-h-a-mi-n-nam-vi-t-nam.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3318cef47d576a65",
-    "alternatives": [
-      {
-        "file": "chinh-ph-cach-m-ng-l-m-th-i-c-ng-h-a-mi-n-nam-vi-t-nam.svg",
-        "commons": "Emblem of Viet Cong.svg"
-      }
-    ]
-  },
-  {
-    "name": "Chợ Lách",
-    "region": "Bến Tre",
-    "lat": 10.261462,
-    "lon": 106.119711,
-    "file": "Logo huyện Chợ Lách, tỉnh Bến Tre, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ch-lach.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1da267c3e4702450",
-    "alternatives": [
-      {
-        "file": "ch-lach.svg",
-        "commons": "Logo huyện Chợ Lách, tỉnh Bến Tre, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cù lao Giêng",
-    "region": "An Giang",
-    "lat": 10.483333333,
-    "lon": 105.533333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/c-lao-gi-ng.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "c-lao-gi-ng.svg",
-        "commons": "c-lao-gi-ng.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cần Thơ",
-    "region": "Việt Nam",
-    "lat": 10.1547298,
-    "lon": 105.5005357,
-    "file": "Emblem of Cantho City.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/c-n-th.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4d4048637e42d513",
-    "alternatives": [
-      {
-        "file": "c-n-th.svg",
-        "commons": "Emblem of Cantho City.svg"
-      },
-      {
-        "file": "c-n-th.alt2.svg",
-        "commons": "Wiktionary-logo-vi.svg"
-      },
-      {
-        "file": "c-n-th.alt1.jpg",
-        "commons": "Logo_thành_phố_Cần_Thơ_(2026).png"
-      }
-    ]
-  },
-  {
-    "name": "Cẩm Lệ",
-    "region": "Đà Nẵng",
-    "lat": 16.016962,
-    "lon": 108.204685,
-    "file": "Biểu trưng quận Cẩm Lệ, thành phố Đà Nẵng, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/c-m-l.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dc42d74b8fd83849",
-    "alternatives": [
-      {
-        "file": "c-m-l.svg",
-        "commons": "Biểu trưng quận Cẩm Lệ, thành phố Đà Nẵng, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cẩm Xuyên",
-    "region": "Hà Tĩnh",
-    "lat": 18.191666666,
-    "lon": 106,
-    "file": "Biểu trưng huyện Cẩm Xuyên, tỉnh Hà Tĩnh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/c-m-xuy-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5383208f991f6f21",
-    "alternatives": [
-      {
-        "file": "c-m-xuy-n.svg",
-        "commons": "Biểu trưng huyện Cẩm Xuyên, tỉnh Hà Tĩnh, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cửa khẩu Na Mèo",
-    "region": "Thanh Hóa",
-    "lat": 19.916666666,
-    "lon": 104.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/c-a-kh-u-na-m-o.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "c-a-kh-u-na-m-o.svg",
-        "commons": "c-a-kh-u-na-m-o.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cửa khẩu Quốc tế Mộc Bài",
-    "region": "Vietnam",
-    "lat": 11.07722222,
-    "lon": 106.17611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/c-a-kh-u-qu-c-t-m-c-b-i.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "c-a-kh-u-qu-c-t-m-c-b-i.svg",
-        "commons": "c-a-kh-u-qu-c-t-m-c-b-i.svg"
-      }
-    ]
-  },
-  {
-    "name": "Diễn Châu",
-    "region": "Nghệ An",
-    "lat": 19,
-    "lon": 105.55,
-    "file": "Logo huyện Diễn Châu, tỉnh Nghệ An, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/di-n-ch-u.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f7298b63c4693426",
-    "alternatives": [
-      {
-        "file": "di-n-ch-u.svg",
-        "commons": "Logo huyện Diễn Châu, tỉnh Nghệ An, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Dĩ An",
-    "region": "Bình Dương",
-    "lat": 10.892749,
-    "lon": 106.763446,
-    "file": "Logo of Dĩ An City, Bình Dương Province, Viet Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/d-an.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:544f137c91c47274",
-    "alternatives": [
-      {
-        "file": "d-an.svg",
-        "commons": "Logo of Dĩ An City, Bình Dương Province, Viet Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Dĩnh Trì",
-    "region": "Bắc Giang",
-    "lat": 21.285555555,
-    "lon": 106.240555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/d-nh-tr.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "d-nh-tr.svg",
-        "commons": "d-nh-tr.svg"
+        "commons": "cam-ranh.svg"
       }
     ]
   },
@@ -490,650 +58,28 @@
     "alternatives": [
       {
         "file": "ea-sup.svg",
-        "commons": "Biểu trưng huyện Ea Súp, tỉnh Đắk Lắk, Việt Nam.svg"
+        "commons": "ea-sup.svg"
       }
     ]
   },
   {
-    "name": "Giáo phận Bà Rịa",
+    "name": "Hang Pác Bó",
     "region": "Vietnam",
-    "lat": 10.4971,
-    "lon": 107.17,
-    "file": "Coat of arms of Emmanuel Nguyễn Hồng Sơn.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-b-r-a.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b193ff4cb141c0ef",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-b-r-a.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      },
-      {
-        "file": "giao-ph-n-b-r-a.svg",
-        "commons": "Coat of arms of Emmanuel Nguyễn Hồng Sơn.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Bùi Chu",
-    "region": "Vietnam",
-    "lat": 20.307667,
-    "lon": 106.330028,
-    "file": "Coat of arms of Thomas Aquinas Vũ Đình Hiệu.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-b-i-chu.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f48cf9f9634c7b5c",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-b-i-chu.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      },
-      {
-        "file": "giao-ph-n-b-i-chu.svg",
-        "commons": "Coat of arms of Thomas Aquinas Vũ Đình Hiệu.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Bắc Ninh",
-    "region": "Vietnam",
-    "lat": 21.1801,
-    "lon": 106.062,
-    "file": "Episcopal Coat of Arms of Joseph Đỗ Quang Khang.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-b-c-ninh.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a040756f91eeefc4",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-b-c-ninh.svg",
-        "commons": "Episcopal Coat of Arms of Joseph Đỗ Quang Khang.svg"
-      },
-      {
-        "file": "giao-ph-n-b-c-ninh.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Hà Tĩnh",
-    "region": "Vietnam",
-    "lat": 18.37473,
-    "lon": 105.87799,
-    "file": "Coat of arms of Louis Nguyễn Anh Tuấn.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-h-t-nh.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4cf3f6bb8f0cd713",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-h-t-nh.svg",
-        "commons": "Coat of arms of Louis Nguyễn Anh Tuấn.svg"
-      },
-      {
-        "file": "giao-ph-n-h-t-nh.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Hưng Hóa",
-    "region": "Vietnam",
-    "lat": 21.14295,
-    "lon": 105.50585,
-    "file": "Coat of arms of Dominic Hoàng Minh Tiến.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-h-ng-hoa.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4ab88ab3431c9390",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-h-ng-hoa.svg",
-        "commons": "Coat of arms of Dominic Hoàng Minh Tiến.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Hải Phòng",
-    "region": "Vietnam",
-    "lat": 20.861,
-    "lon": 106.6807,
-    "file": "Coat of arms of Vincent Nguyễn Văn Bản.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-h-i-ph-ng.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6a47c16fda267c81",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-h-i-ph-ng.svg",
-        "commons": "Coat of arms of Vincent Nguyễn Văn Bản.svg"
-      },
-      {
-        "file": "giao-ph-n-h-i-ph-ng.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Long Xuyên",
-    "region": "Vietnam",
-    "lat": 10.3814,
-    "lon": 105.439825,
-    "file": "Coat of arms of bishop tran van toan-01.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-long-xuy-n.alt1.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b08ae0e42552a9c8",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-long-xuy-n.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      },
-      {
-        "file": "giao-ph-n-long-xuy-n.jpg",
-        "commons": "Coat of arms of bishop tran van toan-01.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Mỹ Tho",
-    "region": "Vietnam",
-    "lat": 10.3614,
-    "lon": 106.364725,
-    "file": "Episcopal Coat of Arms of Peter Nguyễn Văn Khảm.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-m-tho.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c70c10b2b77a5e7f",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-m-tho.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      },
-      {
-        "file": "giao-ph-n-m-tho.svg",
-        "commons": "Episcopal Coat of Arms of Peter Nguyễn Văn Khảm.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Nha Trang",
-    "region": "Vietnam",
-    "lat": 12.24695,
-    "lon": 109.18805,
-    "file": "Coat of arms of Giuse Huynh Van Sy.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-nha-trang.alt1.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b08ae0e42552a9c8",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-nha-trang.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      },
-      {
-        "file": "giao-ph-n-nha-trang.jpg",
-        "commons": "Coat of arms of Giuse Huynh Van Sy.png"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Phan Thiết",
-    "region": "Vietnam",
-    "lat": 10.922,
-    "lon": 108.09495,
-    "file": "Coat of arms of Joseph Đỗ Mạnh Hùng.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-phan-thi-t.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:362aa6678f6fa3c6",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-phan-thi-t.svg",
-        "commons": "Coat of arms of Joseph Đỗ Mạnh Hùng.svg"
-      },
-      {
-        "file": "giao-ph-n-phan-thi-t.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Phú Cường",
-    "region": "Vietnam",
-    "lat": 10.981244,
-    "lon": 106.653704,
-    "file": "Coat of arms of Joseph Nguyễn Tấn Tước.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-phu-c-ng.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e674a9cf3e271e26",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-phu-c-ng.svg",
-        "commons": "Coat of arms of Joseph Nguyễn Tấn Tước.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Vĩnh Long",
-    "region": "Vietnam",
-    "lat": 10.25306241,
-    "lon": 105.963923635,
-    "file": "Huy hieu giam muc phero huynh van hai.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-v-nh-long.alt1.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b08ae0e42552a9c8",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-v-nh-long.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      },
-      {
-        "file": "giao-ph-n-v-nh-long.jpg",
-        "commons": "Huy hieu giam muc phero huynh van hai.png"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Xuân Lộc",
-    "region": "Vietnam",
-    "lat": 10.931906,
-    "lon": 107.2432,
-    "file": "Coat of arms of John Đỗ Văn Ngân.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-xu-n-l-c.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:326b893a8f917f6c",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-xu-n-l-c.svg",
-        "commons": "Coat of arms of John Đỗ Văn Ngân.svg"
-      },
-      {
-        "file": "giao-ph-n-xu-n-l-c.alt1.svg",
-        "commons": "Emblem_of_the_Holy_See_usual.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Đà Lạt",
-    "region": "Vietnam",
-    "lat": 11.93645,
-    "lon": 108.437625,
-    "file": "Coat of arms of Dominic Nguyễn Văn Mạnh.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-l-t.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:739732c75ed417fd",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-l-t.svg",
-        "commons": "Coat of arms of Dominic Nguyễn Văn Mạnh.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hà Tĩnh",
-    "region": "Hà Tĩnh",
-    "lat": 18.343055555,
-    "lon": 105.905833333,
-    "file": "Biểu trưng thành phố Hà Tĩnh, tỉnh Hà Tĩnh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-t-nh.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7cacd22fe0442f75",
-    "alternatives": [
-      {
-        "file": "h-t-nh.alt1.svg",
-        "commons": "Logo_tỉnh_Hà_Tĩnh.svg"
-      },
-      {
-        "file": "h-t-nh.alt2.svg",
-        "commons": "Logo_tỉnh_Hà_Tĩnh.svg"
-      },
-      {
-        "file": "h-t-nh.svg",
-        "commons": "Biểu trưng thành phố Hà Tĩnh, tỉnh Hà Tĩnh, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hà Đông",
-    "region": "Hà Nội",
-    "lat": 20.97148,
-    "lon": 105.776421,
-    "file": "Biểu trưng quận Hà Đông, thủ đô Hà Nội, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-ong.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a5e0d0553b2bf615",
-    "alternatives": [
-      {
-        "file": "h-ong.svg",
-        "commons": "Biểu trưng quận Hà Đông, thủ đô Hà Nội, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hòa Vang",
-    "region": "Đà Nẵng",
-    "lat": 15.986715,
-    "lon": 108.140683,
-    "file": "Biểu trưng huyện Hoà Vang, thành phố Đà Nẵng, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-a-vang.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f862ac4da35c2f8b",
-    "alternatives": [
-      {
-        "file": "h-a-vang.svg",
-        "commons": "Biểu trưng huyện Hoà Vang, thành phố Đà Nẵng, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hưng Yên",
-    "region": "Hưng Yên",
-    "lat": 20.646388888,
-    "lon": 106.051111111,
+    "lat": 22.978,
+    "lon": 106.054,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/vn/media/coats/h-ng-y-n.svg",
-    "coatQuality": "noisy",
+    "localPath": "data/vn/media/coats/hang-pac-bo.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
+    "contentHash": "svg:SVG:adf73d6c1066267c",
     "alternatives": [
       {
-        "file": "h-ng-y-n.svg",
-        "commons": "h-ng-y-n.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hương Sơn",
-    "region": "Hà Tĩnh",
-    "lat": 18.475,
-    "lon": 105.329166666,
-    "file": "Biểu trưng huyện Hương Sơn, tỉnh Hà Tĩnh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-ng-s-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cceab37e98ec465c",
-    "alternatives": [
-      {
-        "file": "h-ng-s-n.svg",
-        "commons": "Biểu trưng huyện Hương Sơn, tỉnh Hà Tĩnh, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hướng Hóa",
-    "region": "Quảng Trị",
-    "lat": 16.75,
-    "lon": 106.667,
-    "file": "Biểu trưng huyện Hướng Hoá, tỉnh Quảng Trị, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-ng-hoa.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:766c9cd622a2c0f3",
-    "alternatives": [
-      {
-        "file": "h-ng-hoa.svg",
-        "commons": "Biểu trưng huyện Hướng Hoá, tỉnh Quảng Trị, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hải Châu",
-    "region": "Đà Nẵng",
-    "lat": 16.061845,
-    "lon": 108.222875,
-    "file": "Biểu trưng quận Hải Châu, TP. Đà Nẵng, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-i-ch-u.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:31874eb9a022fc47",
-    "alternatives": [
-      {
-        "file": "h-i-ch-u.svg",
-        "commons": "Biểu trưng quận Hải Châu, TP. Đà Nẵng, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hải Hà",
-    "region": "Quảng Ninh",
-    "lat": 21.450849,
-    "lon": 107.757077,
-    "file": "Biểu trưng huyện Hải Hà, tỉnh Quảng Ninh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-i-h.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b5968c5e4182189a",
-    "alternatives": [
-      {
-        "file": "h-i-h.alt1.svg",
-        "commons": "Logo_Hải_Hà,_Quảng_Ninh.svg"
-      },
-      {
-        "file": "h-i-h.svg",
-        "commons": "Biểu trưng huyện Hải Hà, tỉnh Quảng Ninh, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hồ Cốc",
-    "region": "Bà Rịa - Vũng Tàu",
-    "lat": 10.49964,
-    "lon": 107.47866,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-c-c.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "h-c-c.svg",
-        "commons": "h-c-c.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hội An",
-    "region": "Quảng Nam",
-    "lat": 15.877669444,
-    "lon": 108.33265,
-    "file": "Emblem of Hoian City.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-i-an.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b911f164f0aa3878",
-    "alternatives": [
-      {
-        "file": "h-i-an.alt1.svg",
-        "commons": "Symbol_star_gold.svg"
-      },
-      {
-        "file": "h-i-an.alt2.svg",
-        "commons": "World_Heritage_Logo_global.svg"
-      },
-      {
-        "file": "h-i-an.jpg",
-        "commons": "Emblem of Hoian City.png"
-      }
-    ]
-  },
-  {
-    "name": "Hớn Quản",
-    "region": "Bình Phước",
-    "lat": 11.563219444,
-    "lon": 106.616822222,
-    "file": "Biểu trưng huyện Hớn Quản, tỉnh Bình Phước, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-n-qu-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7f6e74da5850ec6a",
-    "alternatives": [
-      {
-        "file": "h-n-qu-n.svg",
-        "commons": "Biểu trưng huyện Hớn Quản, tỉnh Bình Phước, Việt Nam.svg"
-      },
-      {
-        "file": "h-n-qu-n.alt1.svg",
-        "commons": "Logo_Dong_Nai.svg"
-      }
-    ]
-  },
-  {
-    "name": "Khánh Hòa",
-    "region": "Việt Nam",
-    "lat": 12.333333333,
-    "lon": 109,
-    "file": "Emblem of Khanhhoa Province.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/khanh-h-a.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9ec659634c9714f1",
-    "alternatives": [
-      {
-        "file": "khanh-h-a.svg",
-        "commons": "Emblem of Khanhhoa Province.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kiên Hải",
-    "region": "Kiên Giang",
-    "lat": 9.971486,
-    "lon": 104.848154,
-    "file": "Biểu trưng huyện Kiên Hải, tỉnh Kiên Giang, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ki-n-h-i.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1ed72e178d98eeb6",
-    "alternatives": [
-      {
-        "file": "ki-n-h-i.svg",
-        "commons": "Biểu trưng huyện Kiên Hải, tỉnh Kiên Giang, Việt Nam.svg"
-      },
-      {
-        "file": "ki-n-h-i.alt2.svg",
-        "commons": "Logo_tỉnh_An_Giang.svg"
-      },
-      {
-        "file": "ki-n-h-i.alt1.svg",
-        "commons": "Logo_tỉnh_An_Giang.svg"
+        "file": "hang-pac-bo.svg",
+        "commons": "hang-pac-bo.svg"
       }
     ]
   },
@@ -1154,538 +100,7 @@
     "alternatives": [
       {
         "file": "krong-buk.svg",
-        "commons": "Biểu trưng huyện Krông Búk, tỉnh Đắk Lắk, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kỳ An",
-    "region": "Hà Tĩnh",
-    "lat": 18.058333333,
-    "lon": 106.245833333,
-    "file": "Logo huyện Kỳ Anh, tỉnh Hà Tĩnh.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/k-an.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d0605dc373e11cd5",
-    "alternatives": [
-      {
-        "file": "k-an.svg",
-        "commons": "Logo huyện Kỳ Anh, tỉnh Hà Tĩnh.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kỳ Anh",
-    "region": "Hà Tĩnh",
-    "lat": 18.0678388,
-    "lon": 106.2968022,
-    "file": "Biểu trưng thị xã Kỳ Anh, tỉnh Hà Tĩnh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/k-anh.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:71950544917ab4ba",
-    "alternatives": [
-      {
-        "file": "k-anh.svg",
-        "commons": "Biểu trưng thị xã Kỳ Anh, tỉnh Hà Tĩnh, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Long Điền",
-    "region": "Bà Rịa - Vũng Tàu",
-    "lat": 10.45,
-    "lon": 107.225,
-    "file": "Logo huyện Long Điền, tỉnh Bà Rịa - Vũng Tàu, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/long-i-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7c80ca46d79456e",
-    "alternatives": [
-      {
-        "file": "long-i-n.svg",
-        "commons": "Logo huyện Long Điền, tỉnh Bà Rịa - Vũng Tàu, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lâm Hà",
-    "region": "Lâm Đồng",
-    "lat": 11.833,
-    "lon": 108.167,
-    "file": "Biểu trưng huyện Lâm Hà, tỉnh Lâm Đồng, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/l-m-h.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f9f4809e0f47676e",
-    "alternatives": [
-      {
-        "file": "l-m-h.svg",
-        "commons": "Biểu trưng huyện Lâm Hà, tỉnh Lâm Đồng, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lạng Giang",
-    "region": "Bắc Giang",
-    "lat": 21.37743,
-    "lon": 106.25866,
-    "file": "Logo huyện Lạng Giang, tỉnh Bắc Giang, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/l-ng-giang.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9e60b5bca7511524",
-    "alternatives": [
-      {
-        "file": "l-ng-giang.svg",
-        "commons": "Logo huyện Lạng Giang, tỉnh Bắc Giang, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nghĩa Lộ",
-    "region": "Yên Bái",
-    "lat": 21.575833333,
-    "lon": 104.519166666,
-    "file": "Logo of Nghĩa Lộ Town, Yên Bái Province, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ngh-a-l.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2f321364285b4287",
-    "alternatives": [
-      {
-        "file": "ngh-a-l.svg",
-        "commons": "Logo of Nghĩa Lộ Town, Yên Bái Province, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ninh Bình",
-    "region": "Ninh Bình",
-    "lat": 20.25388889,
-    "lon": 105.975,
-    "file": "Biểu trưng thành phố Ninh Bình, tỉnh Ninh Bình, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ninh-b-nh.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:abbae5c5c6397d76",
-    "alternatives": [
-      {
-        "file": "ninh-b-nh.alt1.svg",
-        "commons": "Logo_tỉnh_Ninh_Bình.svg"
-      },
-      {
-        "file": "ninh-b-nh.svg",
-        "commons": "Biểu trưng thành phố Ninh Bình, tỉnh Ninh Bình, Việt Nam.svg"
-      },
-      {
-        "file": "ninh-b-nh.alt2.svg",
-        "commons": "Logo_tỉnh_Ninh_Bình.svg"
-      },
-      {
-        "file": "ninh-b-nh.alt3.jpg",
-        "commons": "Ninh_Bình_Province_seal_-_VietKings.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Ninh Thuận",
-    "region": "Việt Nam",
-    "lat": 11.75,
-    "lon": 108.833333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ninh-thu-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:966a10ff275748fe",
-    "alternatives": [
-      {
-        "file": "ninh-thu-n.alt1.svg",
-        "commons": "Logo_tỉnh_Ninh_Thuận.svg"
-      },
-      {
-        "file": "ninh-thu-n.svg",
-        "commons": "Logo_tỉnh_Ninh_Thuận.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nậm Pồ",
-    "region": "Điện Biên",
-    "lat": 21.92,
-    "lon": 102.777222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/n-m-p.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "n-m-p.svg",
-        "commons": "n-m-p.svg"
-      }
-    ]
-  },
-  {
-    "name": "Phong Châu",
-    "region": "Việt Trì",
-    "lat": 21.2817,
-    "lon": 105.442,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/phong-ch-u.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ae451667bb4cf769",
-    "alternatives": [
-      {
-        "file": "phong-ch-u.alt1.svg",
-        "commons": "Logo_tỉnh_Phú_Thọ.svg"
-      },
-      {
-        "file": "phong-ch-u.svg",
-        "commons": "Logo_tỉnh_Phú_Thọ.svg"
-      }
-    ]
-  },
-  {
-    "name": "Phong Điền",
-    "region": "Cần Thơ",
-    "lat": 10,
-    "lon": 105.670833333,
-    "file": "Logo of Phong Điền District, Cần Thơ City.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/phong-i-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:08f31ef5424c25f1",
-    "alternatives": [
-      {
-        "file": "phong-i-n.svg",
-        "commons": "Logo of Phong Điền District, Cần Thơ City.svg"
-      }
-    ]
-  },
-  {
-    "name": "Phù Cát",
-    "region": "Bình Định",
-    "lat": 13.998061,
-    "lon": 109.059295,
-    "file": "Biểu trưng huyện Phù Cát, tỉnh Bình Định, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ph-cat.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9dae5ba02ebd4d05",
-    "alternatives": [
-      {
-        "file": "ph-cat.svg",
-        "commons": "Biểu trưng huyện Phù Cát, tỉnh Bình Định, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Phúc Yên",
-    "region": "Vĩnh Phúc",
-    "lat": 21.233333333,
-    "lon": 105.7,
-    "file": "Logo thành phố Phúc Yên, tỉnh Vĩnh Phúc, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/phuc-y-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:36be61a6dd16f9b0",
-    "alternatives": [
-      {
-        "file": "phuc-y-n.svg",
-        "commons": "Logo thành phố Phúc Yên, tỉnh Vĩnh Phúc, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Phước Tích",
-    "region": "Huế",
-    "lat": 16.638055555,
-    "lon": 107.310277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ph-c-tich.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "ph-c-tich.svg",
-        "commons": "ph-c-tich.svg"
-      }
-    ]
-  },
-  {
-    "name": "Phổ Yên",
-    "region": "Thái Nguyên",
-    "lat": 21.4155251,
-    "lon": 105.873903,
-    "file": "Logo TP. Phổ Yên, Thái Nguyên.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ph-y-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:90e03ac42fa5aa8e",
-    "alternatives": [
-      {
-        "file": "ph-y-n.svg",
-        "commons": "Logo TP. Phổ Yên, Thái Nguyên.svg"
-      }
-    ]
-  },
-  {
-    "name": "Phụng Hiệp",
-    "region": "Hậu Giang",
-    "lat": 9.8,
-    "lon": 105.704166666,
-    "file": "Logo huyện Phụng Hiệp, tỉnh Hậu Giang, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ph-ng-hi-p.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b87c9b1e5976b6a2",
-    "alternatives": [
-      {
-        "file": "ph-ng-hi-p.svg",
-        "commons": "Logo huyện Phụng Hiệp, tỉnh Hậu Giang, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Quy hoạch vùng thủ đô Hà Nội",
-    "region": "Hà Nội",
-    "lat": 21.016666666,
-    "lon": 105.833333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/quy-ho-ch-v-ng-th-o-h-n-i.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "quy-ho-ch-v-ng-th-o-h-n-i.svg",
-        "commons": "quy-ho-ch-v-ng-th-o-h-n-i.svg"
-      }
-    ]
-  },
-  {
-    "name": "Quân khu 2, Quân đội Nhân dân Việt Nam",
-    "region": "Vietnam",
-    "lat": 21.3324419,
-    "lon": 105.3035595,
-    "file": "Quân khu 2.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/qu-n-khu-2-qu-n-i-nh-n-d-n-vi-t-nam.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:258d24a874f7f6cb",
-    "alternatives": [
-      {
-        "file": "qu-n-khu-2-qu-n-i-nh-n-d-n-vi-t-nam.alt1.svg",
-        "commons": "Emblem_VPA.svg"
-      },
-      {
-        "file": "qu-n-khu-2-qu-n-i-nh-n-d-n-vi-t-nam.alt2.svg",
-        "commons": "Emblem_of_the_People%27s_Army_of_Vietnam_%28Kepi_Variant%29.svg"
-      },
-      {
-        "file": "qu-n-khu-2-qu-n-i-nh-n-d-n-vi-t-nam.jpg",
-        "commons": "Quân khu 2.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Quảng Ninh",
-    "region": "Quảng Bình",
-    "lat": 17.233,
-    "lon": 106.55,
-    "file": "Biểu trưng huyện Quảng Ninh, tỉnh Quảng Bình.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/qu-ng-ninh.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:75c27445c64b2621",
-    "alternatives": [
-      {
-        "file": "qu-ng-ninh.svg",
-        "commons": "Biểu trưng huyện Quảng Ninh, tỉnh Quảng Bình.svg"
-      },
-      {
-        "file": "qu-ng-ninh.alt3.svg",
-        "commons": "Wiktionary-logo-vi.svg"
-      },
-      {
-        "file": "qu-ng-ninh.alt2.jpg",
-        "commons": "Logo_Thành_phố_Quảng_Ninh.png"
-      },
-      {
-        "file": "qu-ng-ninh.alt1.jpg",
-        "commons": "Logo_tỉnh_Quảng_Ninh_(không_chính_thức).png"
-      }
-    ]
-  },
-  {
-    "name": "Quảng Sơn",
-    "region": "Ba Đồn",
-    "lat": 17.710277777,
-    "lon": 106.312222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/qu-ng-s-n.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "qu-ng-s-n.svg",
-        "commons": "qu-ng-s-n.svg"
-      }
-    ]
-  },
-  {
-    "name": "Quảng Trị",
-    "region": "Quảng Trị",
-    "lat": 16.751162,
-    "lon": 107.185691,
-    "file": "Emblem of Quảng Trị district-level town, Quảng Trị Province, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/qu-ng-tr.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a2b9493004998e6b",
-    "alternatives": [
-      {
-        "file": "qu-ng-tr.svg",
-        "commons": "Emblem of Quảng Trị district-level town, Quảng Trị Province, Việt Nam.svg"
-      },
-      {
-        "file": "qu-ng-tr.alt1.svg",
-        "commons": "Logo_tỉnh_Quảng_Trị.svg"
-      },
-      {
-        "file": "qu-ng-tr.alt2.svg",
-        "commons": "Logo_tỉnh_Quảng_Trị.svg"
-      }
-    ]
-  },
-  {
-    "name": "Quần thể Danh thắng Tràng An",
-    "region": "Ninh Bình",
-    "lat": 20.256667,
-    "lon": 105.896389,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/qu-n-th-danh-th-ng-tr-ng-an.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d6574c14d23ff9de",
-    "alternatives": [
-      {
-        "file": "qu-n-th-danh-th-ng-tr-ng-an.svg",
-        "commons": "World_Heritage_Logo_global.svg"
-      }
-    ]
-  },
-  {
-    "name": "Quốc Oai",
-    "region": "Hà Nội",
-    "lat": 20.972968,
-    "lon": 105.614738,
-    "file": "Biểu trưng huyện Quốc Oai, thủ đô Hà Nội, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/qu-c-oai.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:844c64f31c1ae44b",
-    "alternatives": [
-      {
-        "file": "qu-c-oai.svg",
-        "commons": "Biểu trưng huyện Quốc Oai, thủ đô Hà Nội, Việt Nam.svg"
+        "commons": "krong-buk.svg"
       }
     ]
   },
@@ -1706,11 +121,11 @@
     "alternatives": [
       {
         "file": "song-hinh.svg",
-        "commons": "Biểu trưng huyện Sông Hinh, tỉnh Phú Yên, Việt Nam.svg"
+        "commons": "song-hinh.svg"
       },
       {
         "file": "song-hinh.alt1.svg",
-        "commons": "Logo_tỉnh_Đắk_Lắk_(2026).svg"
+        "commons": "song-hinh.alt1.svg"
       }
     ]
   },
@@ -1723,7 +138,7 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/vn/media/coats/song-pha.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -1731,70 +146,7 @@
     "alternatives": [
       {
         "file": "song-pha.svg",
-        "commons": "Emblem_of_Khanhhoa_Province.svg"
-      }
-    ]
-  },
-  {
-    "name": "Sông Đà",
-    "region": "Mường Lay",
-    "lat": 22.075,
-    "lon": 103.1141667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/song.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "song.svg",
-        "commons": "song.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tam Đảo",
-    "region": "Vĩnh Phúc",
-    "lat": 21.4569,
-    "lon": 105.5946,
-    "file": "Biểu trưng huyện Tam Đảo, tỉnh Vĩnh Phúc, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/tam-o.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dfa8fd5052888b2e",
-    "alternatives": [
-      {
-        "file": "tam-o.svg",
-        "commons": "Biểu trưng huyện Tam Đảo, tỉnh Vĩnh Phúc, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Thanh Hưng",
-    "region": "Điện Biên",
-    "lat": 21.38055556,
-    "lon": 102.9547222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/thanh-h-ng.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "thanh-h-ng.svg",
-        "commons": "thanh-h-ng.svg"
+        "commons": "song-pha.svg"
       }
     ]
   },
@@ -1815,49 +167,7 @@
     "alternatives": [
       {
         "file": "thanh-oai.svg",
-        "commons": "Biểu trưng huyện Thanh Oai, thủ đô Hà Nội, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tháp Mười",
-    "region": "Đồng Tháp",
-    "lat": 10.583,
-    "lon": 105.8,
-    "file": "Biểu trưng huyện Tháp Mười, tỉnh Đồng Tháp, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/thap-m-i.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:86b14a11ff9000b7",
-    "alternatives": [
-      {
-        "file": "thap-m-i.svg",
-        "commons": "Biểu trưng huyện Tháp Mười, tỉnh Đồng Tháp, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Thạch Hà",
-    "region": "Hà Tĩnh",
-    "lat": 18.35,
-    "lon": 105.8125,
-    "file": "Biểu trưng huyện Thạch Hà, tỉnh Hà Tĩnh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/th-ch-h.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:270c883ab7a44ff7",
-    "alternatives": [
-      {
-        "file": "th-ch-h.svg",
-        "commons": "Biểu trưng huyện Thạch Hà, tỉnh Hà Tĩnh, Việt Nam.svg"
+        "commons": "thanh-oai.svg"
       }
     ]
   },
@@ -1878,28 +188,7 @@
     "alternatives": [
       {
         "file": "tri-ton.svg",
-        "commons": "Logo Tri Tôn, An Giang, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Trảng Bom",
-    "region": "Đồng Nai",
-    "lat": 10.952982,
-    "lon": 107.003985,
-    "file": "Logo huyện Trảng Bom, tỉnh Đồng Nai, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/tr-ng-bom.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3693f7b204c05034",
-    "alternatives": [
-      {
-        "file": "tr-ng-bom.svg",
-        "commons": "Logo huyện Trảng Bom, tỉnh Đồng Nai, Việt Nam.svg"
+        "commons": "tri-ton.svg"
       }
     ]
   },
@@ -1920,692 +209,7 @@
     "alternatives": [
       {
         "file": "tanh-linh.svg",
-        "commons": "Biểu trưng huyện Tánh Linh, tỉnh Bình Thuận, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tân Châu",
-    "region": "An Giang",
-    "lat": 10.800472,
-    "lon": 105.24251,
-    "file": "Biểu trưng thị xã Tân Châu, tỉnh An Giang, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/t-n-ch-u.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56a879196b2627e7",
-    "alternatives": [
-      {
-        "file": "t-n-ch-u.svg",
-        "commons": "Biểu trưng thị xã Tân Châu, tỉnh An Giang, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tân Hưng Tây",
-    "region": "Phú Tân",
-    "lat": 8.89472222,
-    "lon": 104.9119444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/t-n-h-ng-t-y.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "t-n-h-ng-t-y.svg",
-        "commons": "t-n-h-ng-t-y.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tân Lạc",
-    "region": "Hòa Bình",
-    "lat": 20.616727,
-    "lon": 105.278825,
-    "file": "Logo huyện Tân Lạc, tỉnh Hoà Bình, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/t-n-l-c.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0e50828d9cdafcf0",
-    "alternatives": [
-      {
-        "file": "t-n-l-c.svg",
-        "commons": "Logo huyện Tân Lạc, tỉnh Hoà Bình, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tây Ninh",
-    "region": "Việt Nam",
-    "lat": 11.333333333,
-    "lon": 106.166666666,
-    "file": "Biểu trưng tỉnh Tây Ninh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/t-y-ninh.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d9d9a9f89f222e67",
-    "alternatives": [
-      {
-        "file": "t-y-ninh.svg",
-        "commons": "Biểu trưng tỉnh Tây Ninh, Việt Nam.svg"
-      },
-      {
-        "file": "t-y-ninh.alt1.jpg",
-        "commons": "Logo_tỉnh_Tây_Ninh_(2026).png"
-      }
-    ]
-  },
-  {
-    "name": "Từ Sơn",
-    "region": "Bắc Ninh",
-    "lat": 21.115893,
-    "lon": 105.955919,
-    "file": "Biểu trưng thành phố Từ Sơn, tỉnh Bắc Ninh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/t-s-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0b218c2911076e25",
-    "alternatives": [
-      {
-        "file": "t-s-n.svg",
-        "commons": "Biểu trưng thành phố Từ Sơn, tỉnh Bắc Ninh, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Việt Nam",
-    "region": "Vietnam",
-    "lat": 16,
-    "lon": 108,
-    "file": "Emblem of Vietnam.svg",
-    "flagFile": "Flag of Vietnam.svg",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/vi-t-nam.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:17a21436b84733e3",
-    "alternatives": [
-      {
-        "file": "vi-t-nam.svg",
-        "commons": "Emblem of Vietnam.svg"
-      },
-      {
-        "file": "vi-t-nam.alt1.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "vi-t-nam.alt5.svg",
-        "commons": "Definition_of_Free_Cultural_Works_logo_notext.svg"
-      },
-      {
-        "file": "vi-t-nam.alt2.svg",
-        "commons": "Symbol_portal_class.svg"
-      },
-      {
-        "file": "vi-t-nam.alt7.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "vi-t-nam.alt4.svg",
-        "commons": "Vietnam_Television_logo_from_2013.svg"
-      },
-      {
-        "file": "vi-t-nam.alt6.svg",
-        "commons": "Wikinews-logo.svg"
-      },
-      {
-        "file": "vi-t-nam.alt3.jpg",
-        "commons": "Việt_Nam_Hồn_logo_(1926).jpg"
-      }
-    ]
-  },
-  {
-    "name": "Việt Nam Cộng hòa",
-    "region": "Vietnam",
-    "lat": 10.776944444,
-    "lon": 106.695277777,
-    "file": "Coat of arms of the Republic of Vietnam (1957–1963).svg",
-    "flagFile": "Flag of South Vietnam.svg",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/vi-t-nam-c-ng-h-a.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ac93cc84310afd23",
-    "alternatives": [
-      {
-        "file": "vi-t-nam-c-ng-h-a.alt5.svg",
-        "commons": "Seal_of_the_President_of_the_Republic_of_Vietnam_%281963%E2%80%931975%29.svg"
-      },
-      {
-        "file": "vi-t-nam-c-ng-h-a.alt1.svg",
-        "commons": "Symbol_book_class2.svg"
-      },
-      {
-        "file": "vi-t-nam-c-ng-h-a.svg",
-        "commons": "Coat of arms of the Republic of Vietnam (1957–1963).svg"
-      },
-      {
-        "file": "vi-t-nam-c-ng-h-a.alt4.svg",
-        "commons": "Seal_of_the_President_of_the_Republic_of_Vietnam_%281955%E2%80%931963%29.svg"
-      },
-      {
-        "file": "vi-t-nam-c-ng-h-a.alt3.svg",
-        "commons": "Coat_of_arms_of_the_Republic_of_Vietnam_%281967%E2%80%931975%29.svg"
-      },
-      {
-        "file": "vi-t-nam-c-ng-h-a.alt2.svg",
-        "commons": "Symbol_question.svg"
-      }
-    ]
-  },
-  {
-    "name": "Việt Nam Dân chủ Cộng hòa",
-    "region": "Vietnam",
-    "lat": 21.033333,
-    "lon": 105.85,
-    "file": "Emblem of North Vietnam.svg",
-    "flagFile": "Flag of North Vietnam (1955–1976).svg",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/vi-t-nam-d-n-ch-c-ng-h-a.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:136169a0c2f91658",
-    "alternatives": [
-      {
-        "file": "vi-t-nam-d-n-ch-c-ng-h-a.svg",
-        "commons": "Emblem of North Vietnam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Việt Yên",
-    "region": "Bắc Giang",
-    "lat": 21.27493,
-    "lon": 106.08998,
-    "file": "Biểu trưng huyện Việt Yên, tỉnh Bắc Giang, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/vi-t-y-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3815cd6d0d9fa70f",
-    "alternatives": [
-      {
-        "file": "vi-t-y-n.svg",
-        "commons": "Biểu trưng huyện Việt Yên, tỉnh Bắc Giang, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Văn Yên",
-    "region": "Yên Bái",
-    "lat": 21.833,
-    "lon": 104.583,
-    "file": "Logo huyện Văn Yên, tỉnh Yên Bái, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/v-n-y-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:83982c8a7859ace5",
-    "alternatives": [
-      {
-        "file": "v-n-y-n.svg",
-        "commons": "Logo huyện Văn Yên, tỉnh Yên Bái, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vĩnh Tường",
-    "region": "Vĩnh Phúc",
-    "lat": 21.244444444,
-    "lon": 105.496944444,
-    "file": "Biểu trưng huyện Vĩnh Tường, tỉnh Vĩnh Phúc, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/v-nh-t-ng.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4b625f8f25649f6f",
-    "alternatives": [
-      {
-        "file": "v-nh-t-ng.svg",
-        "commons": "Biểu trưng huyện Vĩnh Tường, tỉnh Vĩnh Phúc, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vĩnh Yên",
-    "region": "Vĩnh Phúc",
-    "lat": 21.31,
-    "lon": 105.596666666,
-    "file": "Biểu trưng thành phố Vĩnh Yên, tỉnh Vĩnh Phúc, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/v-nh-y-n.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:94d60264789ea456",
-    "alternatives": [
-      {
-        "file": "v-nh-y-n.svg",
-        "commons": "Biểu trưng thành phố Vĩnh Yên, tỉnh Vĩnh Phúc, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vạn Khánh",
-    "region": "Vạn Ninh",
-    "lat": 12.76666667,
-    "lon": 109.3,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/v-n-khanh.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:55cdff82288fb05e",
-    "alternatives": [
-      {
-        "file": "v-n-khanh.svg",
-        "commons": "v-n-khanh.svg"
-      }
-    ]
-  },
-  {
-    "name": "Yên Dũng",
-    "region": "Bắc Giang",
-    "lat": 21.216944444,
-    "lon": 106.25,
-    "file": "Logo huyện Yên Dũng, tỉnh Bắc Giang, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/y-n-d-ng.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c2a7a491ece5763f",
-    "alternatives": [
-      {
-        "file": "y-n-d-ng.svg",
-        "commons": "Logo huyện Yên Dũng, tỉnh Bắc Giang, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Yên Lạc",
-    "region": "Vĩnh Phúc",
-    "lat": 21.235331,
-    "lon": 105.574799,
-    "file": "Biểu trưng huyện Yên Lạc, tỉnh Vĩnh Phúc, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/y-n-l-c.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0cb568c03b6764af",
-    "alternatives": [
-      {
-        "file": "y-n-l-c.svg",
-        "commons": "Biểu trưng huyện Yên Lạc, tỉnh Vĩnh Phúc, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Yên Thành",
-    "region": "Nghệ An",
-    "lat": 19,
-    "lon": 105.417,
-    "file": "Biểu trưng huyện Yên Thành, tỉnh Nghệ An, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/y-n-th-nh.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0a4ad634a0279e1e",
-    "alternatives": [
-      {
-        "file": "y-n-th-nh.svg",
-        "commons": "Biểu trưng huyện Yên Thành, tỉnh Nghệ An, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Đà Lạt",
-    "region": "Lâm Đồng",
-    "lat": 11.94,
-    "lon": 108.4375,
-    "file": "Petit Guide illustré de Dalat (Coat of Arms).svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/l-t.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:19d9f36f3911ec8c",
-    "alternatives": [
-      {
-        "file": "l-t.svg",
-        "commons": "Petit Guide illustré de Dalat (Coat of Arms).svg"
-      },
-      {
-        "file": "l-t.alt1.svg",
-        "commons": "Symbol_star_gold.svg"
-      },
-      {
-        "file": "l-t.alt2.jpg",
-        "commons": "Seal_of_Đà_Lạt.png"
-      }
-    ]
-  },
-  {
-    "name": "Đầm Hà",
-    "region": "Quảng Ninh",
-    "lat": 21.351231,
-    "lon": 107.599756,
-    "file": "Biểu trưng huyện Đầm Hà, tỉnh Quảng Ninh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/m-h.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1186818834281483",
-    "alternatives": [
-      {
-        "file": "m-h.svg",
-        "commons": "Biểu trưng huyện Đầm Hà, tỉnh Quảng Ninh, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Đắk R'lấp",
-    "region": "Đắk Nông",
-    "lat": 11.994909,
-    "lon": 107.511306,
-    "file": "Biểu trưng huyện Đắk R'lấp, tỉnh Đắk Nông, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/k-r-l-p.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:518666b9a1045683",
-    "alternatives": [
-      {
-        "file": "k-r-l-p.svg",
-        "commons": "Biểu trưng huyện Đắk R'lấp, tỉnh Đắk Nông, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Đức Cơ",
-    "region": "Gia Lai",
-    "lat": 13.783333333,
-    "lon": 107.670833333,
-    "file": "Biểu trưng huyện Đức Cơ, tỉnh Gia Lai, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/c-c.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:23289590cfca36c4",
-    "alternatives": [
-      {
-        "file": "c-c.svg",
-        "commons": "Biểu trưng huyện Đức Cơ, tỉnh Gia Lai, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Đức Thọ",
-    "region": "Hà Tĩnh",
-    "lat": 18.534966,
-    "lon": 105.585917,
-    "file": "Logo huyện Đức Thọ, tỉnh Hà Tĩnh, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/c-th.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9b6d1c37715ce787",
-    "alternatives": [
-      {
-        "file": "c-th.svg",
-        "commons": "Logo huyện Đức Thọ, tỉnh Hà Tĩnh, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Dòng Anh Em Hèn Mọn",
-    "region": "Vietnam",
-    "lat": 41.898046132,
-    "lon": 12.445600596,
-    "file": "Coat of Arms of the Order of Friars Minor.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/d-ng-anh-em-h-n-m-n.svg",
-    "coatQuality": "low",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:438467b7563d8030",
-    "alternatives": [
-      {
-        "file": "d-ng-anh-em-h-n-m-n.svg",
-        "commons": "Coat of Arms of the Order of Friars Minor.svg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Ban Mê Thuột",
-    "region": "Vietnam",
-    "lat": 12.6808,
-    "lon": 108.045,
-    "file": "Huy hiệu Giám mục Gioan Baotixita Nguyễn Huy Bắc.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-ban-m-thu-t.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:680x800:00fdc4317859aecf",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-ban-m-thu-t.jpg",
-        "commons": "Huy hiệu Giám mục Gioan Baotixita Nguyễn Huy Bắc.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Cần Thơ",
-    "region": "Vietnam",
-    "lat": 10.027111,
-    "lon": 105.784833,
-    "file": "Coat of arms of Phero Le Tan Loi-01.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-c-n-th.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:750x800:0dca7d4f31c4e496",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-c-n-th.jpg",
-        "commons": "Coat of arms of Phero Le Tan Loi-01.png"
-      }
-    ]
-  },
-  {
-    "name": "Giáo phận Phát Diệm",
-    "region": "Kim Sơn",
-    "lat": 20.0943063,
-    "lon": 106.0789944,
-    "file": "Huy hieu GM-Phero Kieu Cong Tung.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/giao-ph-n-phat-di-m.alt1.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x783:61f5643ea0ebeb82",
-    "alternatives": [
-      {
-        "file": "giao-ph-n-phat-di-m.alt1.jpg",
-        "commons": "COA_Bishop_Nguyen_Nang.jpg"
-      },
-      {
-        "file": "giao-ph-n-phat-di-m.jpg",
-        "commons": "Huy hieu GM-Phero Kieu Cong Tung.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Hang Pác Bó",
-    "region": "Vietnam",
-    "lat": 22.978,
-    "lon": 106.054,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/hang-pac-bo.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:adf73d6c1066267c",
-    "alternatives": [
-      {
-        "file": "hang-pac-bo.svg",
-        "commons": "Logo_tỉnh_Cao_Bằng.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hà Tiên",
-    "region": "Kiên Giang",
-    "lat": 10.383333,
-    "lon": 104.483333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-ti-n.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:f00a1cf53264c965",
-    "alternatives": [
-      {
-        "file": "h-ti-n.alt1.svg",
-        "commons": "Logo_tỉnh_An_Giang.svg"
-      },
-      {
-        "file": "h-ti-n.svg",
-        "commons": "Logo_tỉnh_An_Giang.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hòn Thơm",
-    "region": "Kiên Giang",
-    "lat": 9.956388888,
-    "lon": 104.015833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/h-n-th-m.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:f00a1cf53264c965",
-    "alternatives": [
-      {
-        "file": "h-n-th-m.alt1.svg",
-        "commons": "Logo_tỉnh_An_Giang.svg"
-      },
-      {
-        "file": "h-n-th-m.svg",
-        "commons": "Logo_tỉnh_An_Giang.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kiên Giang",
-    "region": "Việt Nam",
-    "lat": 10,
-    "lon": 105.166666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/ki-n-giang.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:f59f1cee605aeca4",
-    "alternatives": [
-      {
-        "file": "ki-n-giang.svg",
-        "commons": "Logo_tỉnh_Kiên_Giang.svg"
-      },
-      {
-        "file": "ki-n-giang.alt1.jpg",
-        "commons": "Logo_tỉnh_Kiên_Giang.png"
+        "commons": "tanh-linh.svg"
       }
     ]
   },
@@ -2622,95 +226,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:9e47b3576042e438",
+    "contentHash": "jpg:600x600:a9ddba988ef81285",
     "alternatives": [
       {
         "file": "nam-sach.jpg",
-        "commons": "Seal_of_Haiphong.png"
-      }
-    ]
-  },
-  {
-    "name": "Phú Khương",
-    "region": "Vietnam",
-    "lat": 11.283333333,
-    "lon": 106.133333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/phu-kh-ng.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:3cccc1006e33a221",
-    "alternatives": [
-      {
-        "file": "phu-kh-ng.jpg",
-        "commons": "Logo_tỉnh_Vĩnh_Long_(2026).png"
-      }
-    ]
-  },
-  {
-    "name": "Quỳ Hợp",
-    "region": "Nghệ An",
-    "lat": 19.333,
-    "lon": 105.167,
-    "file": "Biểu trưng huyện Quỳ Hợp, tỉnh Nghệ An, Việt Nam.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/qu-h-p.svg",
-    "coatQuality": "low",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:8efe6e961e38c760",
-    "alternatives": [
-      {
-        "file": "qu-h-p.svg",
-        "commons": "Biểu trưng huyện Quỳ Hợp, tỉnh Nghệ An, Việt Nam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Trung Hà",
-    "region": "Bắc Giang",
-    "lat": 21.262,
-    "lon": 106.0574,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/trung-h.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:e03a450ed641e741",
-    "alternatives": [
-      {
-        "file": "trung-h.jpg",
-        "commons": "Logo_t%E1%BB%89nh_Tuy%C3%AAn_Quang.png"
-      }
-    ]
-  },
-  {
-    "name": "Tân Nghiệp",
-    "region": "Vietnam",
-    "lat": 9,
-    "lon": 105,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vn/media/coats/t-n-nghi-p.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:cf06fd7c36a5f639",
-    "alternatives": [
-      {
-        "file": "t-n-nghi-p.jpg",
-        "commons": "Seal_of_Ph%C3%BA_T%C3%A2n_District%2C_C%C3%A0_Mau_Province.png"
+        "commons": "nam-sach.jpg"
       }
     ]
   },
@@ -2763,6 +283,22 @@
     "alternatives": []
   },
   {
+    "name": "Huế",
+    "region": "Việt Nam",
+    "lat": 16.463888888,
+    "lon": 107.586666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Thủ Đức",
     "region": "Thành phố Hồ Chí Minh",
     "lat": 10.792402,
@@ -2779,6 +315,134 @@
     "alternatives": []
   },
   {
+    "name": "Đà Nẵng",
+    "region": "Việt Nam",
+    "lat": 16.069444444,
+    "lon": 108.209722222,
+    "file": "Emblem of Danang City.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ba Vì",
+    "region": "Hà Nội",
+    "lat": 21.198881,
+    "lon": 105.423683,
+    "file": "Logo huyện Ba Vì, thủ đô Hà Nội, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bình Liêu",
+    "region": "Quảng Ninh",
+    "lat": 21.583,
+    "lon": 107.417,
+    "file": "Biểu trưng huyện Bình Liêu, tỉnh Quảng Ninh, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bình Lục",
+    "region": "Hà Nam",
+    "lat": 20.5,
+    "lon": 106.029166666,
+    "file": "Biểu trưng huyện Bình Lục, tỉnh Hà Nam, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bạch Thông",
+    "region": "Bắc Kạn",
+    "lat": 22.2575,
+    "lon": 105.833055555,
+    "file": "Biểu trưng huyện Bạch Thông, tỉnh Bắc Kạn, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bảo Lâm",
+    "region": "Lâm Đồng",
+    "lat": 11.641944,
+    "lon": 107.723611,
+    "file": "Logo huyện Bảo Lâm, tỉnh Lâm Đồng, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bảo Lộc",
+    "region": "Lâm Đồng",
+    "lat": 11.547980555,
+    "lon": 107.807719444,
+    "file": "Biểu trưng thành phố Bảo Lộc, tỉnh Lâm Đồng, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cao Lộc",
+    "region": "Lạng Sơn",
+    "lat": 21.9058,
+    "lon": 106.8405,
+    "file": "Logo huyện Cao Lộc, tỉnh Lạng Sơn, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Chan May Port",
     "region": "Huế",
     "lat": 16.266666666,
@@ -2791,6 +455,38 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam",
+    "region": "Vietnam",
+    "lat": 10.75,
+    "lon": 106.666666666,
+    "file": "Emblem of Viet Cong.svg",
+    "flagFile": "Flag of the National Liberation Front of South Vietnam, Flag of South Vietnam (1975–1976).svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Chợ Lách",
+    "region": "Bến Tre",
+    "lat": 10.261462,
+    "lon": 106.119711,
+    "file": "Logo huyện Chợ Lách, tỉnh Bến Tre, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -2859,6 +555,22 @@
     "alternatives": []
   },
   {
+    "name": "Cù lao Giêng",
+    "region": "An Giang",
+    "lat": 10.483333333,
+    "lon": 105.533333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Cù lao Phố",
     "region": "Đồng Nai",
     "lat": 10.9325,
@@ -2871,6 +583,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cần Thơ",
+    "region": "Việt Nam",
+    "lat": 10.1547298,
+    "lon": 105.5005357,
+    "file": "Emblem of Cantho City.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -2891,6 +619,22 @@
     "alternatives": []
   },
   {
+    "name": "Cẩm Lệ",
+    "region": "Đà Nẵng",
+    "lat": 16.016962,
+    "lon": 108.204685,
+    "file": "Biểu trưng quận Cẩm Lệ, thành phố Đà Nẵng, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Cẩm Phả Mines",
     "region": "Vietnam",
     "lat": 21.016666666,
@@ -2907,10 +651,122 @@
     "alternatives": []
   },
   {
+    "name": "Cẩm Xuyên",
+    "region": "Hà Tĩnh",
+    "lat": 18.191666666,
+    "lon": 106,
+    "file": "Biểu trưng huyện Cẩm Xuyên, tỉnh Hà Tĩnh, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Cửa Thuận An",
     "region": "Vietnam",
     "lat": 16.5675,
     "lon": 107.623888888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cửa khẩu Na Mèo",
+    "region": "Thanh Hóa",
+    "lat": 19.916666666,
+    "lon": 104.85,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cửa khẩu Quốc tế Mộc Bài",
+    "region": "Vietnam",
+    "lat": 11.07722222,
+    "lon": 106.17611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Diễn Châu",
+    "region": "Nghệ An",
+    "lat": 19,
+    "lon": 105.55,
+    "file": "Logo huyện Diễn Châu, tỉnh Nghệ An, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Dòng Anh Em Hèn Mọn",
+    "region": "Vietnam",
+    "lat": 41.898046132,
+    "lon": 12.445600596,
+    "file": "Coat of Arms of the Order of Friars Minor.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Dĩ An",
+    "region": "Bình Dương",
+    "lat": 10.892749,
+    "lon": 106.763446,
+    "file": "Logo of Dĩ An City, Bình Dương Province, Viet Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Dĩnh Trì",
+    "region": "Bắc Giang",
+    "lat": 21.285555555,
+    "lon": 106.240555555,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2939,6 +795,278 @@
     "alternatives": []
   },
   {
+    "name": "Giáo phận Ban Mê Thuột",
+    "region": "Vietnam",
+    "lat": 12.6808,
+    "lon": 108.045,
+    "file": "Huy hiệu Giám mục Gioan Baotixita Nguyễn Huy Bắc.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Bà Rịa",
+    "region": "Vietnam",
+    "lat": 10.4971,
+    "lon": 107.17,
+    "file": "Coat of arms of Emmanuel Nguyễn Hồng Sơn.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Bùi Chu",
+    "region": "Vietnam",
+    "lat": 20.307667,
+    "lon": 106.330028,
+    "file": "Coat of arms of Thomas Aquinas Vũ Đình Hiệu.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Bắc Ninh",
+    "region": "Vietnam",
+    "lat": 21.1801,
+    "lon": 106.062,
+    "file": "Episcopal Coat of Arms of Joseph Đỗ Quang Khang.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Cần Thơ",
+    "region": "Vietnam",
+    "lat": 10.027111,
+    "lon": 105.784833,
+    "file": "Coat of arms of Phero Le Tan Loi-01.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Hà Tĩnh",
+    "region": "Vietnam",
+    "lat": 18.37473,
+    "lon": 105.87799,
+    "file": "Coat of arms of Louis Nguyễn Anh Tuấn.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Hưng Hóa",
+    "region": "Vietnam",
+    "lat": 21.14295,
+    "lon": 105.50585,
+    "file": "Coat of arms of Dominic Hoàng Minh Tiến.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Hải Phòng",
+    "region": "Vietnam",
+    "lat": 20.861,
+    "lon": 106.6807,
+    "file": "Coat of arms of Vincent Nguyễn Văn Bản.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Long Xuyên",
+    "region": "Vietnam",
+    "lat": 10.3814,
+    "lon": 105.439825,
+    "file": "Coat of arms of bishop tran van toan-01.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Mỹ Tho",
+    "region": "Vietnam",
+    "lat": 10.3614,
+    "lon": 106.364725,
+    "file": "Episcopal Coat of Arms of Peter Nguyễn Văn Khảm.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Nha Trang",
+    "region": "Vietnam",
+    "lat": 12.24695,
+    "lon": 109.18805,
+    "file": "Coat of arms of Giuse Huynh Van Sy.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Phan Thiết",
+    "region": "Vietnam",
+    "lat": 10.922,
+    "lon": 108.09495,
+    "file": "Coat of arms of Joseph Đỗ Mạnh Hùng.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Phát Diệm",
+    "region": "Kim Sơn",
+    "lat": 20.0943063,
+    "lon": 106.0789944,
+    "file": "Huy hieu GM-Phero Kieu Cong Tung.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Phú Cường",
+    "region": "Vietnam",
+    "lat": 10.981244,
+    "lon": 106.653704,
+    "file": "Coat of arms of Joseph Nguyễn Tấn Tước.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Vĩnh Long",
+    "region": "Vietnam",
+    "lat": 10.25306241,
+    "lon": 105.963923635,
+    "file": "Huy hieu giam muc phero huynh van hai.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Xuân Lộc",
+    "region": "Vietnam",
+    "lat": 10.931906,
+    "lon": 107.2432,
+    "file": "Coat of arms of John Đỗ Văn Ngân.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Giáo phận Đà Lạt",
+    "region": "Vietnam",
+    "lat": 11.93645,
+    "lon": 108.437625,
+    "file": "Coat of arms of Dominic Nguyễn Văn Mạnh.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Hoàng Long",
     "region": "Hoa Lư",
     "lat": 20.3,
@@ -2951,6 +1079,54 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hà Tiên",
+    "region": "Kiên Giang",
+    "lat": 10.383333,
+    "lon": 104.483333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hà Tĩnh",
+    "region": "Hà Tĩnh",
+    "lat": 18.343055555,
+    "lon": 105.905833333,
+    "file": "Biểu trưng thành phố Hà Tĩnh, tỉnh Hà Tĩnh, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hà Đông",
+    "region": "Hà Nội",
+    "lat": 20.97148,
+    "lon": 105.776421,
+    "file": "Biểu trưng quận Hà Đông, thủ đô Hà Nội, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -2971,6 +1147,22 @@
     "alternatives": []
   },
   {
+    "name": "Hòa Vang",
+    "region": "Đà Nẵng",
+    "lat": 15.986715,
+    "lon": 108.140683,
+    "file": "Biểu trưng huyện Hoà Vang, thành phố Đà Nẵng, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Hòn Chông",
     "region": "Kiên Lương",
     "lat": 10.139444444,
@@ -2987,6 +1179,102 @@
     "alternatives": []
   },
   {
+    "name": "Hòn Thơm",
+    "region": "Kiên Giang",
+    "lat": 9.956388888,
+    "lon": 104.015833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hưng Yên",
+    "region": "Hưng Yên",
+    "lat": 20.646388888,
+    "lon": 106.051111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hương Sơn",
+    "region": "Hà Tĩnh",
+    "lat": 18.475,
+    "lon": 105.329166666,
+    "file": "Biểu trưng huyện Hương Sơn, tỉnh Hà Tĩnh, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hướng Hóa",
+    "region": "Quảng Trị",
+    "lat": 16.75,
+    "lon": 106.667,
+    "file": "Biểu trưng huyện Hướng Hoá, tỉnh Quảng Trị, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hải Châu",
+    "region": "Đà Nẵng",
+    "lat": 16.061845,
+    "lon": 108.222875,
+    "file": "Biểu trưng quận Hải Châu, TP. Đà Nẵng, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hải Hà",
+    "region": "Quảng Ninh",
+    "lat": 21.450849,
+    "lon": 107.757077,
+    "file": "Biểu trưng huyện Hải Hà, tỉnh Quảng Ninh, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Hải Thủy",
     "region": "Vietnam",
     "lat": 11.183333333,
@@ -2999,6 +1287,102 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hồ Cốc",
+    "region": "Bà Rịa - Vũng Tàu",
+    "lat": 10.49964,
+    "lon": 107.47866,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hội An",
+    "region": "Quảng Nam",
+    "lat": 15.877669444,
+    "lon": 108.33265,
+    "file": "Emblem of Hoian City.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hớn Quản",
+    "region": "Bình Phước",
+    "lat": 11.563219444,
+    "lon": 106.616822222,
+    "file": "Biểu trưng huyện Hớn Quản, tỉnh Bình Phước, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Khánh Hòa",
+    "region": "Việt Nam",
+    "lat": 12.333333333,
+    "lon": 109,
+    "file": "Emblem of Khanhhoa Province.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kiên Giang",
+    "region": "Việt Nam",
+    "lat": 10,
+    "lon": 105.166666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kiên Hải",
+    "region": "Kiên Giang",
+    "lat": 9.971486,
+    "lon": 104.848154,
+    "file": "Biểu trưng huyện Kiên Hải, tỉnh Kiên Giang, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -3024,6 +1408,38 @@
     "lat": 12.333,
     "lon": 107.833,
     "file": "Logo huyện Krông Nô, tỉnh Đắk Nông, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kỳ An",
+    "region": "Hà Tĩnh",
+    "lat": 18.058333333,
+    "lon": 106.245833333,
+    "file": "Logo huyện Kỳ Anh, tỉnh Hà Tĩnh.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kỳ Anh",
+    "region": "Hà Tĩnh",
+    "lat": 18.0678388,
+    "lon": 106.2968022,
+    "file": "Biểu trưng thị xã Kỳ Anh, tỉnh Hà Tĩnh, Việt Nam.svg",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
@@ -3063,6 +1479,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Long Điền",
+    "region": "Bà Rịa - Vũng Tàu",
+    "lat": 10.45,
+    "lon": 107.225,
+    "file": "Logo huyện Long Điền, tỉnh Bà Rịa - Vũng Tàu, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -3131,6 +1563,54 @@
     "alternatives": []
   },
   {
+    "name": "Lâm Hà",
+    "region": "Lâm Đồng",
+    "lat": 11.833,
+    "lon": 108.167,
+    "file": "Biểu trưng huyện Lâm Hà, tỉnh Lâm Đồng, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Lạng Giang",
+    "region": "Bắc Giang",
+    "lat": 21.37743,
+    "lon": 106.25866,
+    "file": "Logo huyện Lạng Giang, tỉnh Bắc Giang, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nghĩa Lộ",
+    "region": "Yên Bái",
+    "lat": 21.575833333,
+    "lon": 104.519166666,
+    "file": "Logo of Nghĩa Lộ Town, Yên Bái Province, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Ngư Thủy",
     "region": "Lệ Thủy",
     "lat": 17.176388888,
@@ -3147,6 +1627,22 @@
     "alternatives": []
   },
   {
+    "name": "Ninh Bình",
+    "region": "Ninh Bình",
+    "lat": 20.25388889,
+    "lon": 105.975,
+    "file": "Biểu trưng thành phố Ninh Bình, tỉnh Ninh Bình, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Ninh Lợi",
     "region": "Vietnam",
     "lat": 9.33333333,
@@ -3159,6 +1655,86 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ninh Thuận",
+    "region": "Việt Nam",
+    "lat": 11.75,
+    "lon": 108.833333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nậm Pồ",
+    "region": "Điện Biên",
+    "lat": 21.92,
+    "lon": 102.777222222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Phong Châu",
+    "region": "Việt Trì",
+    "lat": 21.2817,
+    "lon": 105.442,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Phong Điền",
+    "region": "Cần Thơ",
+    "lat": 10,
+    "lon": 105.670833333,
+    "file": "Logo of Phong Điền District, Cần Thơ City.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Phù Cát",
+    "region": "Bình Định",
+    "lat": 13.998061,
+    "lon": 109.059295,
+    "file": "Biểu trưng huyện Phù Cát, tỉnh Bình Định, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -3183,6 +1759,22 @@
     "region": "Vietnam",
     "lat": 10.69722,
     "lon": 105.19306,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Phú Khương",
+    "region": "Vietnam",
+    "lat": 11.283333333,
+    "lon": 106.133333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3239,6 +1831,70 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Phúc Yên",
+    "region": "Vĩnh Phúc",
+    "lat": 21.233333333,
+    "lon": 105.7,
+    "file": "Logo thành phố Phúc Yên, tỉnh Vĩnh Phúc, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Phước Tích",
+    "region": "Huế",
+    "lat": 16.638055555,
+    "lon": 107.310277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Phổ Yên",
+    "region": "Thái Nguyên",
+    "lat": 21.4155251,
+    "lon": 105.873903,
+    "file": "Logo TP. Phổ Yên, Thái Nguyên.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Phụng Hiệp",
+    "region": "Hậu Giang",
+    "lat": 9.8,
+    "lon": 105.704166666,
+    "file": "Logo huyện Phụng Hiệp, tỉnh Hậu Giang, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -3419,10 +2075,74 @@
     "alternatives": []
   },
   {
+    "name": "Quy hoạch vùng thủ đô Hà Nội",
+    "region": "Hà Nội",
+    "lat": 21.016666666,
+    "lon": 105.833333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Quân khu 2, Quân đội Nhân dân Việt Nam",
+    "region": "Vietnam",
+    "lat": 21.3324419,
+    "lon": 105.3035595,
+    "file": "Quân khu 2.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Quảng Ninh",
+    "region": "Quảng Bình",
+    "lat": 17.233,
+    "lon": 106.55,
+    "file": "Biểu trưng huyện Quảng Ninh, tỉnh Quảng Bình.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Quảng Phúc",
     "region": "Ba Đồn",
     "lat": 20.15,
     "lon": 106.016666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Quảng Sơn",
+    "region": "Ba Đồn",
+    "lat": 17.710277777,
+    "lon": 106.312222222,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3447,6 +2167,102 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Quảng Trị",
+    "region": "Quảng Trị",
+    "lat": 16.751162,
+    "lon": 107.185691,
+    "file": "Emblem of Quảng Trị district-level town, Quảng Trị Province, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Quần thể Danh thắng Tràng An",
+    "region": "Ninh Bình",
+    "lat": 20.256667,
+    "lon": 105.896389,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Quốc Oai",
+    "region": "Hà Nội",
+    "lat": 20.972968,
+    "lon": 105.614738,
+    "file": "Biểu trưng huyện Quốc Oai, thủ đô Hà Nội, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Quỳ Hợp",
+    "region": "Nghệ An",
+    "lat": 19.333,
+    "lon": 105.167,
+    "file": "Biểu trưng huyện Quỳ Hợp, tỉnh Nghệ An, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Sông Đà",
+    "region": "Mường Lay",
+    "lat": 22.075,
+    "lon": 103.1141667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Tam Đảo",
+    "region": "Vĩnh Phúc",
+    "lat": 21.4569,
+    "lon": 105.5946,
+    "file": "Biểu trưng huyện Tam Đảo, tỉnh Vĩnh Phúc, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -3483,6 +2299,54 @@
     "alternatives": []
   },
   {
+    "name": "Thanh Hưng",
+    "region": "Điện Biên",
+    "lat": 21.38055556,
+    "lon": 102.9547222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Tháp Mười",
+    "region": "Đồng Tháp",
+    "lat": 10.583,
+    "lon": 105.8,
+    "file": "Biểu trưng huyện Tháp Mười, tỉnh Đồng Tháp, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Thạch Hà",
+    "region": "Hà Tĩnh",
+    "lat": 18.35,
+    "lon": 105.8125,
+    "file": "Biểu trưng huyện Thạch Hà, tỉnh Hà Tĩnh, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Thổ Hà",
     "region": "Bắc Giang",
     "lat": 21.2,
@@ -3515,6 +2379,70 @@
     "alternatives": []
   },
   {
+    "name": "Trung Hà",
+    "region": "Bắc Giang",
+    "lat": 21.262,
+    "lon": 106.0574,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Trảng Bom",
+    "region": "Đồng Nai",
+    "lat": 10.952982,
+    "lon": 107.003985,
+    "file": "Logo huyện Trảng Bom, tỉnh Đồng Nai, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Tân Châu",
+    "region": "An Giang",
+    "lat": 10.800472,
+    "lon": 105.24251,
+    "file": "Biểu trưng thị xã Tân Châu, tỉnh An Giang, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Tân Hưng Tây",
+    "region": "Phú Tân",
+    "lat": 8.89472222,
+    "lon": 104.9119444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Tân Hải",
     "region": "Phú Tân",
     "lat": 8.898611111,
@@ -3531,10 +2459,42 @@
     "alternatives": []
   },
   {
+    "name": "Tân Lạc",
+    "region": "Hòa Bình",
+    "lat": 20.616727,
+    "lon": 105.278825,
+    "file": "Logo huyện Tân Lạc, tỉnh Hoà Bình, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Tân Mỹ",
     "region": "Bắc Giang",
     "lat": 21.24222,
     "lon": 106.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Tân Nghiệp",
+    "region": "Vietnam",
+    "lat": 9,
+    "lon": 105,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3559,6 +2519,38 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Tây Ninh",
+    "region": "Việt Nam",
+    "lat": 11.333333333,
+    "lon": 106.166666666,
+    "file": "Biểu trưng tỉnh Tây Ninh, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Từ Sơn",
+    "region": "Bắc Ninh",
+    "lat": 21.115893,
+    "lon": 105.955919,
+    "file": "Biểu trưng thành phố Từ Sơn, tỉnh Bắc Ninh, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -3627,6 +2619,54 @@
     "alternatives": []
   },
   {
+    "name": "Việt Nam",
+    "region": "Vietnam",
+    "lat": 16,
+    "lon": 108,
+    "file": "Emblem of Vietnam.svg",
+    "flagFile": "Flag of Vietnam.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Việt Nam Cộng hòa",
+    "region": "Vietnam",
+    "lat": 10.776944444,
+    "lon": 106.695277777,
+    "file": "Coat of arms of the Republic of Vietnam (1957–1963).svg",
+    "flagFile": "Flag of South Vietnam.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Việt Nam Dân chủ Cộng hòa",
+    "region": "Vietnam",
+    "lat": 21.033333,
+    "lon": 105.85,
+    "file": "Emblem of North Vietnam.svg",
+    "flagFile": "Flag of North Vietnam (1955–1976).svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Việt Thắng",
     "region": "Phú Tân",
     "lat": 21.55,
@@ -3643,10 +2683,90 @@
     "alternatives": []
   },
   {
+    "name": "Việt Yên",
+    "region": "Bắc Giang",
+    "lat": 21.27493,
+    "lon": 106.08998,
+    "file": "Biểu trưng huyện Việt Yên, tỉnh Bắc Giang, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Vân Hồ",
     "region": "Sơn La",
     "lat": 20.806403,
     "lon": 104.770712,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Văn Yên",
+    "region": "Yên Bái",
+    "lat": 21.833,
+    "lon": 104.583,
+    "file": "Logo huyện Văn Yên, tỉnh Yên Bái, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Vĩnh Tường",
+    "region": "Vĩnh Phúc",
+    "lat": 21.244444444,
+    "lon": 105.496944444,
+    "file": "Biểu trưng huyện Vĩnh Tường, tỉnh Vĩnh Phúc, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Vĩnh Yên",
+    "region": "Vĩnh Phúc",
+    "lat": 21.31,
+    "lon": 105.596666666,
+    "file": "Biểu trưng thành phố Vĩnh Yên, tỉnh Vĩnh Phúc, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Vạn Khánh",
+    "region": "Vạn Ninh",
+    "lat": 12.76666667,
+    "lon": 109.3,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3675,6 +2795,54 @@
     "alternatives": []
   },
   {
+    "name": "Yên Dũng",
+    "region": "Bắc Giang",
+    "lat": 21.216944444,
+    "lon": 106.25,
+    "file": "Logo huyện Yên Dũng, tỉnh Bắc Giang, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Yên Lạc",
+    "region": "Vĩnh Phúc",
+    "lat": 21.235331,
+    "lon": 105.574799,
+    "file": "Biểu trưng huyện Yên Lạc, tỉnh Vĩnh Phúc, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Yên Thành",
+    "region": "Nghệ An",
+    "lat": 19,
+    "lon": 105.417,
+    "file": "Biểu trưng huyện Yên Thành, tỉnh Nghệ An, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Yên Thượng",
     "region": "Chợ Đồn",
     "lat": 22.167222222,
@@ -3691,6 +2859,70 @@
     "alternatives": []
   },
   {
+    "name": "Đà Lạt",
+    "region": "Lâm Đồng",
+    "lat": 11.94,
+    "lon": 108.4375,
+    "file": "Petit Guide illustré de Dalat (Coat of Arms).svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Đầm Hà",
+    "region": "Quảng Ninh",
+    "lat": 21.351231,
+    "lon": 107.599756,
+    "file": "Biểu trưng huyện Đầm Hà, tỉnh Quảng Ninh, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Đắk R'lấp",
+    "region": "Đắk Nông",
+    "lat": 11.994909,
+    "lon": 107.511306,
+    "file": "Biểu trưng huyện Đắk R'lấp, tỉnh Đắk Nông, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Đức Cơ",
+    "region": "Gia Lai",
+    "lat": 13.783333333,
+    "lon": 107.670833333,
+    "file": "Biểu trưng huyện Đức Cơ, tỉnh Gia Lai, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Đức Hóa",
     "region": "Quảng Bình",
     "lat": 10.8167,
@@ -3703,6 +2935,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Đức Thọ",
+    "region": "Hà Tĩnh",
+    "lat": 18.534966,
+    "lon": 105.585917,
+    "file": "Logo huyện Đức Thọ, tỉnh Hà Tĩnh, Việt Nam.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   }

@@ -138,7 +138,7 @@ recordResult p kind res alts model =
 
 fillPool : List (Cmd Msg) -> Model -> ( Model, Cmd Msg )
 fillPool cmds model =
-    if Dict.size model.jobs >= 24 then
+    if Dict.size model.jobs >= 48 then
         ( model, Cmd.batch cmds )
     else
         case model.pending of
@@ -220,9 +220,12 @@ expandFileUrls langs files =
 
 stepJob : String -> Job -> Model -> ( Model, Cmd Msg )
 stepJob jid job model =
+    let
+        maxAlts = if model.goodCount >= 1000 then 2 else 4
+    in
     if job.kind == Flag && job.best.score >= 100000000 then
         completeJob jid job model
-    else if job.kind == Coat && List.length job.alts >= 9 then
+    else if job.kind == Coat && (job.best.score >= 100000000 || List.length job.alts >= maxAlts) then
         completeJob jid job model
     else
         case job.stage of
@@ -250,7 +253,7 @@ stepJob jid job model =
 
             CheckPrefixApi [] ->
                 let ranked = Wiki.rankFiles model.iso2 model.iso3 model.weights job.place job.rawFiles
-                in stepJob jid { job | stage = CheckWikiFiles (expandFileUrls model.wikiLangs ranked) } model
+                in stepJob jid { job | stage = CheckWikiFiles (expandFileUrls model.wikiLangs (List.take 4 ranked)) } model
 
             CheckWikiFiles (( fn, apiUrl ) :: rest) ->
                 let nextJob = { job | stage = CheckWikiFiles rest, currentFile = fn }

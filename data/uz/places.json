@@ -1,26 +1,5 @@
 [
   {
-    "name": "Almalıq",
-    "region": "Tashkent wálayatı",
-    "lat": 40.85,
-    "lon": 69.6,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/almal-q.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b0b5842ee4016c04",
-    "alternatives": [
-      {
-        "file": "almal-q.svg",
-        "commons": "almal-q.svg"
-      }
-    ]
-  },
-  {
     "name": "Asaka",
     "region": "Asaka rayonı",
     "lat": 40.633333333,
@@ -37,15 +16,15 @@
     "alternatives": [
       {
         "file": "asaka.svg",
-        "commons": "Emblem_of_Asakawa,_Tokyo_(1928–1959).svg"
+        "commons": "asaka.svg"
       },
       {
         "file": "asaka.alt1.svg",
-        "commons": "Emblem_of_Asaka,_Saitama.svg"
+        "commons": "asaka.alt1.svg"
       },
       {
         "file": "asaka.alt2.svg",
-        "commons": "Emblem_of_Asakawa,_Fukushima.svg"
+        "commons": "asaka.alt2.svg"
       }
     ]
   },
@@ -66,28 +45,7 @@
     "alternatives": [
       {
         "file": "bostan.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Buxara",
-    "region": "Buxara wálayatı",
-    "lat": 39.774722222,
-    "lon": 64.428611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/buxara.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b0b5842ee4016c04",
-    "alternatives": [
-      {
-        "file": "buxara.svg",
-        "commons": "buxara.svg"
+        "commons": "bostan.svg"
       }
     ]
   },
@@ -108,7 +66,7 @@
     "alternatives": [
       {
         "file": "gulistan.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "gulistan.svg"
       }
     ]
   },
@@ -129,28 +87,7 @@
     "alternatives": [
       {
         "file": "kagan.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nókis",
-    "region": "Qaraqalpaqstan",
-    "lat": 42.464722222,
-    "lon": 59.602222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/nokis.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0d3896a8497bbc77",
-    "alternatives": [
-      {
-        "file": "nokis.svg",
-        "commons": "nokis.svg"
+        "commons": "kagan.svg"
       }
     ]
   },
@@ -167,31 +104,23 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:37e5a2f5093021bb",
+    "contentHash": "svg:SVG:a9f93a203b641845",
     "alternatives": [
       {
-        "file": "pop.alt1.svg",
-        "commons": "Coat_of_Arms_of_Pope_Emeritus_Benedict_XVI_(alternative_version).svg"
-      },
-      {
-        "file": "pop.svg",
-        "commons": "Coat_of_Arms_of_Pope_Callixtus_III.svg"
-      },
-      {
         "file": "pop.alt2.svg",
-        "commons": "Coat_of_Arms_of_Pope_Francis_(first_version).svg"
+        "commons": "pop.alt2.svg"
+      },
+      {
+        "file": "pop.alt1.svg",
+        "commons": "pop.alt1.svg"
       },
       {
         "file": "pop.alt5.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "pop.alt5.svg"
       },
       {
-        "file": "pop.alt3.jpg",
-        "commons": "Coat_of_Arms_of_Pope_Emeritus_Benedict_XVI_(alternative_version).png"
-      },
-      {
-        "file": "pop.alt4.jpg",
-        "commons": "Coat_of_Arms_of_Pope_Alexander_VI_Borgia_-_Castel_Sant'Angelo,_Rome.JPG"
+        "file": "pop.svg",
+        "commons": "pop.svg"
       }
     ]
   },
@@ -208,7 +137,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:16dd7ce0b605831c",
+    "contentHash": "svg:SVG:26b841df3b118b5c",
     "alternatives": [
       {
         "file": "rishtan.svg",
@@ -229,95 +158,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "tashkent.svg",
         "commons": "tashkent.svg"
-      }
-    ]
-  },
-  {
-    "name": "Termiz",
-    "region": "Surxandárya wálayatı",
-    "lat": 37.224166666,
-    "lon": 67.278333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/termiz.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b0b5842ee4016c04",
-    "alternatives": [
-      {
-        "file": "termiz.svg",
-        "commons": "termiz.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tórtkúl",
-    "region": "Tórtkúl rayonı",
-    "lat": 41.55,
-    "lon": 61,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/tortkul.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5aca676545866064",
-    "alternatives": [
-      {
-        "file": "tortkul.svg",
-        "commons": "tortkul.svg"
-      }
-    ]
-  },
-  {
-    "name": "Xojeli",
-    "region": "Xojeli rayonı",
-    "lat": 42.413888888,
-    "lon": 59.452777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/xojeli.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5aca676545866064",
-    "alternatives": [
-      {
-        "file": "xojeli.svg",
-        "commons": "xojeli.svg"
-      }
-    ]
-  },
-  {
-    "name": "Yangiyo‘l",
-    "region": "Jańajol rayonı",
-    "lat": 41.1125,
-    "lon": 69.046666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/yangiyo-l.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
-    "alternatives": [
-      {
-        "file": "yangiyo-l.svg",
-        "commons": "Emblem_of_Tashkent.svg"
       }
     ]
   },
@@ -334,11 +179,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "akkurgan.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "akkurgan.svg"
       }
     ]
   },
@@ -355,11 +200,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "alimkent.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "alimkent.svg"
       }
     ]
   },
@@ -376,11 +221,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "almazar-town.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "almazar-town.svg"
       }
     ]
   },
@@ -397,11 +242,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
     "alternatives": [
       {
         "file": "bayaut.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "bayaut.svg"
       }
     ]
   },
@@ -418,11 +263,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "bekabad.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "bekabad.svg"
       }
     ]
   },
@@ -439,32 +284,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "bogustan.svg",
-        "commons": "Emblem_of_Tashkent.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bo‘zsuv",
-    "region": "Jańajol rayonı",
-    "lat": 41.1275,
-    "lon": 68.850833,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/uz/media/coats/bo-zsuv.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
-    "alternatives": [
-      {
-        "file": "bo-zsuv.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "bogustan.svg"
       }
     ]
   },
@@ -481,11 +305,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "brichmulla.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "brichmulla.svg"
       }
     ]
   },
@@ -502,11 +326,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "chigirik.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "chigirik.svg"
       }
     ]
   },
@@ -523,11 +347,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "chorvoq.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "chorvoq.svg"
       }
     ]
   },
@@ -544,11 +368,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8ef798fde5754a66",
+    "contentHash": "svg:SVG:2bcd35497635766d",
     "alternatives": [
       {
         "file": "dagistan.svg",
-        "commons": "Coat_of_arms_of_Dagestan.svg"
+        "commons": "dagistan.svg"
       }
     ]
   },
@@ -569,7 +393,7 @@
     "alternatives": [
       {
         "file": "dasht.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "dasht.svg"
       }
     ]
   },
@@ -586,11 +410,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "dustobod.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "dustobod.svg"
       }
     ]
   },
@@ -607,11 +431,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "eshanguzar.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "eshanguzar.svg"
       }
     ]
   },
@@ -632,48 +456,7 @@
     "alternatives": [
       {
         "file": "farish.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Gagarin",
-    "region": "Jizzaq wálayatı",
-    "lat": 40.661944444,
-    "lon": 68.172222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/uz/media/coats/gagarin.alt4.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1dcf8b197ea5e0c2",
-    "alternatives": [
-      {
-        "file": "gagarin.alt4.svg",
-        "commons": "Symbol_support_vote.svg"
-      },
-      {
-        "file": "gagarin.alt5.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "gagarin.alt2.jpg",
-        "commons": "Coat_of_Arms_of_Gagariny_family_(1798).png"
-      },
-      {
-        "file": "gagarin.jpg",
-        "commons": "Coat_of_Arms_of_Gagarin_city.png"
-      },
-      {
-        "file": "gagarin.alt1.jpg",
-        "commons": "Coat_of_Arms_of_Gagarinskoe.png"
-      },
-      {
-        "file": "gagarin.alt3.jpg",
-        "commons": "Coat_of_Arms_of_Gagarinsky_(municipality_in_Moscow).png"
+        "commons": "farish.svg"
       }
     ]
   },
@@ -690,11 +473,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "gazalkent.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "gazalkent.svg"
       }
     ]
   },
@@ -711,11 +494,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "gulbakhor.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "gulbakhor.svg"
       }
     ]
   },
@@ -736,7 +519,7 @@
     "alternatives": [
       {
         "file": "hishrau.svg",
-        "commons": "Emblem_of_Samarkand.svg"
+        "commons": "hishrau.svg"
       }
     ]
   },
@@ -757,7 +540,7 @@
     "alternatives": [
       {
         "file": "iskandar.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "iskandar.svg"
       }
     ]
   },
@@ -774,11 +557,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "iskandar-town.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "iskandar-town.svg"
       }
     ]
   },
@@ -799,7 +582,7 @@
     "alternatives": [
       {
         "file": "lesxoz.svg",
-        "commons": "Emblem_of_Kyrgyzstan.svg"
+        "commons": "lesxoz.svg"
       }
     ]
   },
@@ -820,7 +603,7 @@
     "alternatives": [
       {
         "file": "nanay.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "nanay.svg"
       }
     ]
   },
@@ -837,11 +620,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "parkent.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "parkent.svg"
       }
     ]
   },
@@ -858,11 +641,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "piskent.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "piskent.svg"
       }
     ]
   },
@@ -879,15 +662,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:64446a77390df9fe",
+    "contentHash": "svg:SVG:85e17b3a3756343e",
     "alternatives": [
       {
         "file": "qaraqalpaqstan.svg",
-        "commons": "Emblem of Karakalpakstan.svg"
+        "commons": "qaraqalpaqstan.svg"
       },
       {
         "file": "qaraqalpaqstan.alt1.jpg",
-        "commons": "Qaraqalpaqstan_Respublikasi_aymaqliq_elektr_tarmaqlari_imarati.jpg"
+        "commons": "qaraqalpaqstan.alt1.jpg"
       }
     ]
   },
@@ -908,7 +691,7 @@
     "alternatives": [
       {
         "file": "qarluq.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "qarluq.svg"
       }
     ]
   },
@@ -929,7 +712,7 @@
     "alternatives": [
       {
         "file": "qashqadaryo.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "qashqadaryo.svg"
       }
     ]
   },
@@ -950,7 +733,7 @@
     "alternatives": [
       {
         "file": "ravan.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "ravan.svg"
       }
     ]
   },
@@ -971,7 +754,7 @@
     "alternatives": [
       {
         "file": "salar.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "salar.svg"
       }
     ]
   },
@@ -992,7 +775,7 @@
     "alternatives": [
       {
         "file": "samarqand.svg",
-        "commons": "Emblem of Samarkand.svg"
+        "commons": "samarqand.svg"
       }
     ]
   },
@@ -1009,15 +792,15 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "sergeli.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "sergeli.svg"
       },
       {
         "file": "sergeli.alt1.jpg",
-        "commons": "Tashkent_emblem.jpg"
+        "commons": "sergeli.alt1.jpg"
       }
     ]
   },
@@ -1034,15 +817,15 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f4c50d71b2dd8a24",
+    "contentHash": "svg:SVG:ff90e9003adc1203",
     "alternatives": [
       {
         "file": "suzak.svg",
-        "commons": "Emblem_of_Suzaka,_Nagano.svg"
+        "commons": "suzak.svg"
       },
       {
         "file": "suzak.alt1.jpg",
-        "commons": "Emblem_of_Suzaka,_Nagano.jpg"
+        "commons": "suzak.alt1.jpg"
       }
     ]
   },
@@ -1063,31 +846,19 @@
     "alternatives": [
       {
         "file": "tash.alt1.svg",
-        "commons": "Emblem_of_Tashiro,_Akita_(1958–2005).svg"
-      },
-      {
-        "file": "tash.alt2.svg",
-        "commons": "Emblem_of_Tashkent.svg"
-      },
-      {
-        "file": "tash.alt3.svg",
-        "commons": "Coat_of_Arms_of_Tashar1.svg"
+        "commons": "tash.alt1.svg"
       },
       {
         "file": "tash.svg",
-        "commons": "Emblem_of_Tashar1.svg"
+        "commons": "tash.svg"
       },
       {
-        "file": "tash.alt6.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "file": "tash.alt3.svg",
+        "commons": "tash.alt3.svg"
       },
       {
-        "file": "tash.alt4.jpg",
-        "commons": "Emblem_of_Tashar.jpg"
-      },
-      {
-        "file": "tash.alt5.jpg",
-        "commons": "Coat_of_Arms_of_Tashla_Rayon.gif"
+        "file": "tash.alt2.svg",
+        "commons": "tash.alt2.svg"
       }
     ]
   },
@@ -1104,11 +875,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06768500f79950f0",
+    "contentHash": "svg:SVG:7a7750d1d25df8c0",
     "alternatives": [
       {
         "file": "tavush.svg",
-        "commons": "Coat_of_arms_of_Armenia.svg"
+        "commons": "tavush.svg"
       }
     ]
   },
@@ -1129,15 +900,15 @@
     "alternatives": [
       {
         "file": "tokmak.svg",
-        "commons": "Coat_of_Arms_of_Tokmak.svg"
+        "commons": "tokmak.svg"
       },
       {
         "file": "tokmak.alt2.jpg",
-        "commons": "Polohivskiy_rayon_gerb.png"
+        "commons": "tokmak.alt2.jpg"
       },
       {
         "file": "tokmak.alt1.jpg",
-        "commons": "Coat_of_Arms_of_Tokmaksky_Municipal_District.png"
+        "commons": "tokmak.alt1.jpg"
       }
     ]
   },
@@ -1154,11 +925,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a6d6ce9efb0f5a9",
+    "contentHash": "svg:SVG:e52b80eb33853fac",
     "alternatives": [
       {
         "file": "yangiabad.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "yangiabad.svg"
       }
     ]
   },
@@ -1179,7 +950,7 @@
     "alternatives": [
       {
         "file": "zafar.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "zafar.svg"
       }
     ]
   },
@@ -1200,7 +971,7 @@
     "alternatives": [
       {
         "file": "zafarobod.svg",
-        "commons": "Emblem_of_Tajikistan.svg"
+        "commons": "zafarobod.svg"
       }
     ]
   },
@@ -1221,7 +992,7 @@
     "alternatives": [
       {
         "file": "zamin.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "zamin.svg"
       }
     ]
   },
@@ -1238,32 +1009,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:16dd7ce0b605831c",
+    "contentHash": "svg:SVG:26b841df3b118b5c",
     "alternatives": [
       {
         "file": "ozbekstan.svg",
-        "commons": "Emblem of Uzbekistan.svg"
+        "commons": "ozbekstan.svg"
       }
     ]
   },
   {
-    "name": "Nawayı",
-    "region": "Karmana rayonı",
-    "lat": 40.083333333,
-    "lon": 65.383333333,
-    "file": "Navoiy Gerbi.png",
+    "name": "Jizzaq",
+    "region": "Jizzaq wálayatı",
+    "lat": 40.116666666,
+    "lon": 67.85,
+    "file": "Jizzax gerb.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/uz/media/coats/naway.jpg",
-    "coatQuality": "noisy",
+    "localPath": "data/uz/media/coats/jizzaq.jpg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:573x800:5fa67cdd48a16bde",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x600:9b20bb56a72bf1ab",
     "alternatives": [
       {
-        "file": "naway.jpg",
-        "commons": "naway.jpg"
+        "file": "jizzaq.jpg",
+        "commons": "jizzaq.jpg"
       }
     ]
   },
@@ -1280,48 +1051,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:707e3704fabb13e6",
+    "contentHash": "jpg:600x600:16d6784c24e28caf",
     "alternatives": [
       {
         "file": "chinar.jpg",
-        "commons": "AzadKashmirSeal.png"
-      }
-    ]
-  },
-  {
-    "name": "Karmana",
-    "region": "Nawayı wálayatı",
-    "lat": 40.140055555,
-    "lon": 65.360166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/uz/media/coats/karmana.alt1.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x600:f859a7398d2d019c",
-    "alternatives": [
-      {
-        "file": "karmana.alt3.jpg",
-        "commons": "Karmana_Matbuot_uyi_03.jpg"
-      },
-      {
-        "file": "karmana.alt2.jpg",
-        "commons": "Karmana_Matbuot_uyi_02.jpg"
-      },
-      {
-        "file": "karmana.alt4.jpg",
-        "commons": "Karmana_Nuriddin_Shayx_maqbarasi_01.jpg"
-      },
-      {
-        "file": "karmana.alt1.jpg",
-        "commons": "Karmana%2C_Uzbekistan_Bebop_Drone_2015-09-06T075635%2B0000_112062.jpg"
-      },
-      {
-        "file": "karmana.jpg",
-        "commons": "Karmana_District,_Uzbekistan_-_panoramio.jpg"
+        "commons": "chinar.jpg"
       }
     ]
   },
@@ -1338,11 +1072,65 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:818f3b904ff3cba9",
+    "contentHash": "jpg:600x600:223ea115c8d44608",
     "alternatives": [
       {
         "file": "karshi.jpg",
-        "commons": "Logo_of_Karshi_City.png"
+        "commons": "karshi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Alat",
+    "region": "Uzbekistan",
+    "lat": 39.416666666,
+    "lon": 63.8,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/uz/media/coats/alat.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:387x600:161ad81deaaa6f45",
+    "alternatives": [
+      {
+        "file": "alat.jpg",
+        "commons": "alat.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Gagarin",
+    "region": "Jizzaq wálayatı",
+    "lat": 40.661944444,
+    "lon": 68.172222222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/uz/media/coats/gagarin.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:531x600:48f6d32a8293a4ec",
+    "alternatives": [
+      {
+        "file": "gagarin.alt4.svg",
+        "commons": "gagarin.alt4.svg"
+      },
+      {
+        "file": "gagarin.alt5.svg",
+        "commons": "gagarin.alt5.svg"
+      },
+      {
+        "file": "gagarin.alt2.jpg",
+        "commons": "gagarin.alt2.jpg"
+      },
+      {
+        "file": "gagarin.jpg",
+        "commons": "gagarin.jpg"
       }
     ]
   },
@@ -1359,11 +1147,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:798x800:ac57a7e16651da45",
+    "contentHash": "jpg:598x600:1662734988725b51",
     "alternatives": [
       {
         "file": "keles.jpg",
-        "commons": "Keles_District_seal.png"
+        "commons": "keles.jpg"
       }
     ]
   },
@@ -1380,32 +1168,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x719:b4062d5e61fe7b69",
+    "contentHash": "jpg:600x539:9afdd925c8fc7988",
     "alternatives": [
       {
         "file": "mitan.jpg",
-        "commons": "Emblem_of_Mitane,_Akita.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Jizzaq",
-    "region": "Jizzaq wálayatı",
-    "lat": 40.116666666,
-    "lon": 67.85,
-    "file": "Jizzax gerb.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/jizzaq.jpg",
-    "coatQuality": "medium",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:453x453:1907d7493c5a258e",
-    "alternatives": [
-      {
-        "file": "jizzaq.jpg",
-        "commons": "jizzaq.jpg"
+        "commons": "mitan.jpg"
       }
     ]
   },
@@ -1421,54 +1188,12 @@
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:300x385:e12a964e22445357",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:467x600:e4e5862292d3e0f7",
     "alternatives": [
       {
         "file": "nurabat.jpg",
         "commons": "nurabat.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Ferǵana",
-    "region": "Ózbek Sovet Socialistlik Respublikası",
-    "lat": 40.386388888,
-    "lon": 71.786388888,
-    "file": "Coat of arms of Fergana.gif",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/fer-ana.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:151x200:05a40ee9ee820edd",
-    "alternatives": [
-      {
-        "file": "fer-ana.jpg",
-        "commons": "fer-ana.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Alat",
-    "region": "Uzbekistan",
-    "lat": 39.416666666,
-    "lon": 63.8,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/uz/media/coats/alat.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:lo",
-    "contentHash": "jpg:100x10:e95b0104a618878d",
-    "alternatives": [
-      {
-        "file": "alat.jpg",
-        "commons": "Coat_of_Arms_of_Alatyrsky_Rayon_(with_crown).gif"
       }
     ]
   },
@@ -1484,14 +1209,30 @@
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:lo",
-    "contentHash": "jpg:100x10:eb1b1d12a5af9779",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x170:c39e576f278ce499",
     "alternatives": [
       {
         "file": "vori.jpg",
-        "commons": "Vori_Research_logo.png"
+        "commons": "vori.jpg"
       }
     ]
+  },
+  {
+    "name": "Almalıq",
+    "region": "Tashkent wálayatı",
+    "lat": 40.85,
+    "lon": 69.6,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Angren",
@@ -1590,6 +1331,22 @@
     "alternatives": []
   },
   {
+    "name": "Buxara",
+    "region": "Buxara wálayatı",
+    "lat": 39.774722222,
+    "lon": 64.428611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Bóke",
     "region": "Bóke rayonı",
     "lat": 40.811111111,
@@ -1650,6 +1407,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ferǵana",
+    "region": "Ózbek Sovet Socialistlik Respublikası",
+    "lat": 40.386388888,
+    "lon": 71.786388888,
+    "file": "Coat of arms of Fergana.gif",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -1958,6 +1731,22 @@
     "alternatives": []
   },
   {
+    "name": "Nawayı",
+    "region": "Karmana rayonı",
+    "lat": 40.083333333,
+    "lon": 65.383333333,
+    "file": "Navoiy Gerbi.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Nurafshan",
     "region": "Orta Shırshıq rayonı",
     "lat": 41.040277777,
@@ -1994,6 +1783,22 @@
     "region": "Gúrlen rayonı",
     "lat": 41.940702,
     "lon": 60.309502,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nókis",
+    "region": "Qaraqalpaqstan",
+    "lat": 42.464722222,
+    "lon": 59.602222222,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -2310,10 +2115,42 @@
     "alternatives": []
   },
   {
+    "name": "Termiz",
+    "region": "Surxandárya wálayatı",
+    "lat": 37.224166666,
+    "lon": 67.278333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Tinchlik",
     "region": "Altıariq",
     "lat": 40.426388888,
     "lon": 71.495555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Tórtkúl",
+    "region": "Tórtkúl rayonı",
+    "lat": 41.55,
+    "lon": 61,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -2390,6 +2227,22 @@
     "alternatives": []
   },
   {
+    "name": "Xojeli",
+    "region": "Xojeli rayonı",
+    "lat": 42.413888888,
+    "lon": 59.452777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Xonqa",
     "region": "Xanqa rayonı",
     "lat": 41.466666666,
@@ -2426,6 +2279,22 @@
     "region": "Uzbekistan",
     "lat": 41.315,
     "lon": 69.525277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Yangiyo‘l",
+    "region": "Jańajol rayonı",
+    "lat": 41.1125,
+    "lon": 69.046666666,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -2922,6 +2791,22 @@
     "region": "Zarbdar rayonı",
     "lat": 40.1,
     "lon": 68.043055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bo‘zsuv",
+    "region": "Jańajol rayonı",
+    "lat": 41.1275,
+    "lon": 68.850833,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -4004,6 +3889,39 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Karmana",
+    "region": "Nawayı wálayatı",
+    "lat": 40.140055555,
+    "lon": 65.360166666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "karmana.alt2.jpg",
+        "commons": "karmana.alt2.jpg"
+      },
+      {
+        "file": "karmana.alt3.jpg",
+        "commons": "karmana.alt3.jpg"
+      },
+      {
+        "file": "karmana.alt4.jpg",
+        "commons": "karmana.alt4.jpg"
+      },
+      {
+        "file": "karmana.alt1.jpg",
+        "commons": "karmana.alt1.jpg"
+      }
+    ]
   },
   {
     "name": "Kashgar",

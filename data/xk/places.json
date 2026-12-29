@@ -1,26 +1,5 @@
 [
   {
-    "name": "Dardana",
-    "region": "Kosovo",
-    "lat": 42.566666666,
-    "lon": 21.566666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/xk/media/coats/dardana.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6d7f117da37da451",
-    "alternatives": [
-      {
-        "file": "dardana.svg",
-        "commons": "dardana.svg"
-      }
-    ]
-  },
-  {
     "name": "Ferizaj",
     "region": "Kosovo",
     "lat": 42.37,
@@ -80,27 +59,6 @@
       {
         "file": "han-i-elezit.svg",
         "commons": "han-i-elezit.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mitrovica",
-    "region": "Kosovo",
-    "lat": 42.883333333,
-    "lon": 20.866666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/xk/media/coats/mitrovica.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6d7f117da37da451",
-    "alternatives": [
-      {
-        "file": "mitrovica.svg",
-        "commons": "mitrovica.svg"
       }
     ]
   },
@@ -189,27 +147,6 @@
     ]
   },
   {
-    "name": "Suhareka",
-    "region": "Kosovo",
-    "lat": 42.38,
-    "lon": 20.821944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/xk/media/coats/suhareka.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6d7f117da37da451",
-    "alternatives": [
-      {
-        "file": "suhareka.svg",
-        "commons": "suhareka.svg"
-      }
-    ]
-  },
-  {
     "name": "Zubin Potoku",
     "region": "Kosovo",
     "lat": 42.916666666,
@@ -239,36 +176,15 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/xk/media/coats/komuna-e-gjilanit.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6d7f117da37da451",
-    "alternatives": [
-      {
-        "file": "komuna-e-gjilanit.svg",
-        "commons": "komuna-e-gjilanit.svg"
-      }
-    ]
-  },
-  {
-    "name": "Krusheva",
-    "region": "Kosovo",
-    "lat": 43.0939,
-    "lon": 20.7767,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/xk/media/coats/krusheva.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:79ba538779c7051a",
+    "contentHash": "svg:SVG:3f33516c63d2194b",
     "alternatives": [
       {
-        "file": "krusheva.svg",
-        "commons": "krusheva.svg"
+        "file": "komuna-e-gjilanit.svg",
+        "commons": "komuna-e-gjilanit.svg"
       }
     ]
   },
@@ -306,13 +222,29 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:637x800:7609f8ed55448981",
+    "contentHash": "jpg:477x600:babd0946b28d8b37",
     "alternatives": [
       {
         "file": "gjakova.jpg",
         "commons": "gjakova.jpg"
       }
     ]
+  },
+  {
+    "name": "Dardana",
+    "region": "Kosovo",
+    "lat": 42.566666666,
+    "lon": 21.566666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Fushë Kosova",
@@ -363,6 +295,22 @@
     "alternatives": []
   },
   {
+    "name": "Mitrovica",
+    "region": "Kosovo",
+    "lat": 42.883333333,
+    "lon": 20.866666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Podujevë",
     "region": "Kosovo",
     "lat": 42.91166667,
@@ -383,6 +331,22 @@
     "region": "Kosovo",
     "lat": 42.7475,
     "lon": 20.78805556,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Suhareka",
+    "region": "Kosovo",
+    "lat": 42.38,
+    "lon": 20.821944444,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -879,6 +843,22 @@
     "region": "Kosovo",
     "lat": 42.9167,
     "lon": 21.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Krusheva",
+    "region": "Kosovo",
+    "lat": 43.0939,
+    "lon": 20.7767,
     "file": "",
     "flagFile": "",
     "tier": "village",

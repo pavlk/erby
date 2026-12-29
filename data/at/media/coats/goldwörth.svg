@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="428" height="532" viewBox="0 0 428 532">
+  <title>Wappen der Gemeinde Goldwörth</title>
+  <desc>Über einem goldenen Wellenbalken ein waagrechtes silbernes Schwert in Grün,
+    darunter ein langgestreckter silberner Fisch in Blau.</desc>
+  <!-- Entwurf: Herbert Wagner. Nachzeichnung nach Wappen at goldwoerth.svg von Alexander Hetzmannseder
+       und der Darstellung am Gemeindeamt. Farben nach der Commons-Palette für Oberösterreich.
+       https://commons.wikimedia.org/wiki/File:Wappen_at_goldwoerth.svg -->
+  <defs>
+    <path id="schild" d="M3 3H425V315C425 434 332 529 214 529S3 434 3 315Z"/>
+    <clipPath id="schildgrenze">
+      <use xlink:href="#schild"/>
+    </clipPath>
+  </defs>
+  <use xlink:href="#schild" fill="#057843"/>
+  <g clip-path="url(#schildgrenze)">
+    <path fill="#02739F" d="M-8 311 3 317
+      C18 329 31 337 45 337 76 337 103 294 128 294
+      S188 337 214 337 275 294 300 294 352 337 383 337
+      C397 337 410 329 425 317L436 311V540H-8Z"/>
+    <path fill="#F5C801" stroke="#000" stroke-width="5" d="M-8 186 3 192
+      C18 204 31 212 45 212 76 212 103 169 128 169
+      S188 212 214 212 275 169 300 169 352 212 383 212
+      C397 212 410 204 425 192L436 186V311L425 317
+      C410 329 397 337 383 337 352 337 325 294 300 294
+      S240 337 214 337 153 294 128 294 76 337 45 337
+      C31 337 18 329 3 317L-8 311Z"/>
+  </g>
+  <use xlink:href="#schild" fill="none" stroke="#000" stroke-width="6"/>
+  <g id="schwert" fill="#FFF" stroke="#000" stroke-width="5" stroke-linejoin="round">
+    <path d="M86 82H141V106H86Z"/>
+    <path d="M146 73H349C376 73 394 82 397 94 394 106 376 115 349 115H146Z"/>
+    <path d="M150 44 159 53 149 65V123L159 135 150 144 129 127V61Z"/>
+    <circle cx="61" cy="94" r="28"/>
+    <circle cx="61" cy="94" r="12"/>
+    <path d="M149 94H362" fill="none" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g id="fisch" fill="#FFF" stroke="#000" stroke-width="5"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M275 372 296 356Q307 354 318 366 320 370 303 384Z"/>
+    <path d="M220 419Q228 431 236 433 244 434 251 431 250 425 243 418Z"/>
+    <path d="M283 419Q293 430 303 428 311 427 319 422 315 414 301 410Z"/>
+    <path d="M55 389C77 384 88 372 110 370 143 368 241 368 274 370
+      291 371 306 386 324 385L340 383Q354 373 366 364
+      C371 360 364 380 363 394 363 406 369 424 369 430
+      Q368 432 341 413L322 411C305 411 302 419 278 421
+      L161 422Q157 423 159 429 150 431 144 425L132 418
+      Q123 423 104 421C89 420 77 414 62 411Q49 409 48 404
+      L48 396Q48 391 55 389Z"/>
+    <path d="M340 383 350 398 341 413M49 398Q63 402 80 405
+      M129 395Q132 408 119 418M143 410 159 422" fill="none" stroke-width="3.5"/>
+    <circle cx="98" cy="388" r="3.5" stroke-width="2.5"/>
+  </g>
+</svg>

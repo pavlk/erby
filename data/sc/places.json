@@ -1,30 +1,5 @@
 [
   {
-    "name": "Victoria",
-    "region": "Seychelles",
-    "lat": -4.623611111,
-    "lon": 55.454444444,
-    "file": "Victoria, seychelles seal.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/sc/media/coats/victoria.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "victoria.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "victoria.jpg",
-        "commons": "Victoria, seychelles seal.png"
-      }
-    ]
-  },
-  {
     "name": "Seychelles",
     "region": "Seychelles",
     "lat": -7.1,
@@ -37,35 +12,52 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cfbf60d61884b934",
+    "contentHash": "svg:SVG:81801deae822da59",
     "alternatives": [
       {
         "file": "seychelles.alt3.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "seychelles.alt4.svg",
-        "commons": "Symbol_portal_class.svg"
-      },
-      {
-        "file": "seychelles.alt6.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "seychelles.alt5.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "seychelles.alt2.svg",
-        "commons": "Emblem_of_La_Francophonie.svg"
+        "commons": "seychelles.alt3.svg"
       },
       {
         "file": "seychelles.svg",
-        "commons": "Coat of arms of Seychelles.svg"
+        "commons": "seychelles.svg"
       },
       {
-        "file": "seychelles.alt1.jpg",
-        "commons": "Gama_armada_of_1502_%28Livro_de_Lisuarte_de_Abreu%29.jpg"
+        "file": "seychelles.alt6.svg",
+        "commons": "seychelles.alt6.svg"
+      },
+      {
+        "file": "seychelles.alt5.svg",
+        "commons": "seychelles.alt5.svg"
+      },
+      {
+        "file": "seychelles.alt4.svg",
+        "commons": "seychelles.alt4.svg"
+      }
+    ]
+  },
+  {
+    "name": "Victoria",
+    "region": "Seychelles",
+    "lat": -4.623611111,
+    "lon": 55.454444444,
+    "file": "Victoria, seychelles seal.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/sc/media/coats/victoria.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:481x600:73274bd70a585421",
+    "alternatives": [
+      {
+        "file": "victoria.alt1.svg",
+        "commons": "victoria.alt1.svg"
+      },
+      {
+        "file": "victoria.jpg",
+        "commons": "victoria.jpg"
       }
     ]
   },
@@ -82,11 +74,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x683:37c456dbbb9b5258",
+    "contentHash": "jpg:600x512:f9e497de82f09f69",
     "alternatives": [
       {
         "file": "anse-royale.jpg",
-        "commons": "Anse_royale_emblem.png"
+        "commons": "anse-royale.jpg"
       }
     ]
   },

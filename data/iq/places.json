@@ -12,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "al-diwaniyah.svg",
@@ -75,32 +75,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b120f86e7676ff8a",
+    "contentHash": "svg:SVG:53f3f60ccc09b9fd",
     "alternatives": [
       {
         "file": "nehardea.svg",
         "commons": "nehardea.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ranye",
-    "region": "Iraq",
-    "lat": 36.255,
-    "lon": 44.882222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/iq/media/coats/ranye.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9f31f687bfacda80",
-    "alternatives": [
-      {
-        "file": "ranye.svg",
-        "commons": "ranye.svg"
       }
     ]
   },
@@ -138,7 +117,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b120f86e7676ff8a",
+    "contentHash": "svg:SVG:53f3f60ccc09b9fd",
     "alternatives": [
       {
         "file": "anah.svg",
@@ -189,23 +168,23 @@
     ]
   },
   {
-    "name": "Rewandiz",
+    "name": "Kerbela",
     "region": "Iraq",
-    "lat": 36.611944444,
-    "lon": 44.524722222,
+    "lat": 32.616666666,
+    "lon": 44.033333333,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/iq/media/coats/rewandiz.svg",
+    "tier": "town",
+    "localPath": "data/iq/media/coats/kerbela.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:99d0f8bfba50235d",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:8822acaa87be7904",
     "alternatives": [
       {
-        "file": "rewandiz.svg",
-        "commons": "rewandiz.svg"
+        "file": "kerbela.jpg",
+        "commons": "kerbela.jpg"
       }
     ]
   },
@@ -222,7 +201,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x600:239609b018145ff0",
+    "contentHash": "jpg:600x450:fd7f267bdfd1ad50",
     "alternatives": [
       {
         "file": "dihok.jpg",
@@ -243,7 +222,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x600:239609b018145ff0",
+    "contentHash": "jpg:600x450:fd7f267bdfd1ad50",
     "alternatives": [
       {
         "file": "helebce.jpg",
@@ -252,23 +231,23 @@
     ]
   },
   {
-    "name": "Kerbela",
+    "name": "Ur Tourist City",
     "region": "Iraq",
-    "lat": 32.616666666,
-    "lon": 44.033333333,
+    "lat": 30.987401,
+    "lon": 46.091737,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/iq/media/coats/kerbela.jpg",
+    "localPath": "data/iq/media/coats/ur-tourist-city.jpg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:720x720:0bbd9a2d1a24ad92",
+    "contentHash": "jpg:600x598:9e8555568a7b8187",
     "alternatives": [
       {
-        "file": "kerbela.jpg",
-        "commons": "kerbela.jpg"
+        "file": "ur-tourist-city.jpg",
+        "commons": "ur-tourist-city.jpg"
       }
     ]
   },
@@ -285,7 +264,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x600:239609b018145ff0",
+    "contentHash": "jpg:600x450:fd7f267bdfd1ad50",
     "alternatives": [
       {
         "file": "zaxo.jpg",
@@ -302,36 +281,15 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/iq/media/coats/derkar-ecem.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x619:ef3e359120ac1893",
+    "contentHash": "jpg:600x464:89eeb849a49086d5",
     "alternatives": [
       {
         "file": "derkar-ecem.jpg",
         "commons": "derkar-ecem.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Ur Tourist City",
-    "region": "Iraq",
-    "lat": 30.987401,
-    "lon": 46.091737,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/iq/media/coats/ur-tourist-city.jpg",
-    "coatQuality": "medium",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:mid",
-    "contentHash": "jpg:316x315:261c7eaec096e1eb",
-    "alternatives": [
-      {
-        "file": "ur-tourist-city.jpg",
-        "commons": "ur-tourist-city.jpg"
       }
     ]
   },
@@ -1140,6 +1098,22 @@
     "region": "Iraq",
     "lat": 33.425833333,
     "lon": 43.299166666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ranye",
+    "region": "Iraq",
+    "lat": 36.255,
+    "lon": 44.882222222,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -4932,6 +4906,22 @@
     "region": "Iraq",
     "lat": 36.804722222,
     "lon": 42.088888888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Rewandiz",
+    "region": "Iraq",
+    "lat": 36.611944444,
+    "lon": 44.524722222,
     "file": "",
     "flagFile": "",
     "tier": "village",

@@ -21,35 +21,6 @@
     ]
   },
   {
-    "name": "Brighton",
-    "region": "Saint George",
-    "lat": 13.123,
-    "lon": -59.53,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/bb/media/coats/brighton.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
-    "alternatives": [
-      {
-        "file": "brighton.alt1.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "brighton.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "brighton.jpg",
-        "commons": "Brighton_and_Hove_City_Crest.png"
-      }
-    ]
-  },
-  {
     "name": "Warrens",
     "region": "Saint Michael",
     "lat": 13.15,
@@ -66,7 +37,7 @@
     "alternatives": [
       {
         "file": "warrens.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "warrens.svg"
       }
     ]
   },
@@ -83,52 +54,23 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8905d42764cf5560",
+    "contentHash": "svg:SVG:f01214d866f9a143",
     "alternatives": [
       {
-        "file": "barbados.alt1.svg",
-        "commons": "Coat_of_arms_of_Barbados_(3).svg"
-      },
-      {
         "file": "barbados.alt5.svg",
-        "commons": "Wikiversity_logo_2017.svg"
+        "commons": "barbados.alt5.svg"
       },
       {
-        "file": "barbados.svg",
-        "commons": "Coat of arms of Barbados (2).svg"
+        "file": "barbados.alt1.svg",
+        "commons": "barbados.alt1.svg"
       },
       {
         "file": "barbados.alt3.svg",
-        "commons": "Wikiquote-logo.svg"
+        "commons": "barbados.alt3.svg"
       },
       {
-        "file": "barbados.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "barbados.alt4.svg",
-        "commons": "Wikibooks-logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Baxters, Saint Andrew, Barbados",
-    "region": "Barbados",
-    "lat": 13.223888888,
-    "lon": -59.568333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/baxters-saint-andrew-barbados.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:85ba0b3ff5f7b7a2",
-    "alternatives": [
-      {
-        "file": "baxters-saint-andrew-barbados.svg",
-        "commons": "baxters-saint-andrew-barbados.svg"
+        "file": "barbados.svg",
+        "commons": "barbados.svg"
       }
     ]
   },
@@ -154,132 +96,6 @@
     ]
   },
   {
-    "name": "Belleplaine",
-    "region": "Saint Andrew",
-    "lat": 13.25,
-    "lon": -59.566666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/belleplaine.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "belleplaine.svg",
-        "commons": "belleplaine.svg"
-      }
-    ]
-  },
-  {
-    "name": "Blades Hill",
-    "region": "Barbados",
-    "lat": 13.15,
-    "lon": -59.45,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/blades-hill.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "blades-hill.svg",
-        "commons": "blades-hill.svg"
-      }
-    ]
-  },
-  {
-    "name": "Blades, Saint Philip, Barbados",
-    "region": "Barbados",
-    "lat": 13.1,
-    "lon": -59.466666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/blades-saint-philip-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "blades-saint-philip-barbados.svg",
-        "commons": "blades-saint-philip-barbados.svg"
-      }
-    ]
-  },
-  {
-    "name": "Blue Waters, Christ Church, Barbados",
-    "region": "Barbados",
-    "lat": 13.06666667,
-    "lon": -59.58333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/blue-waters-christ-church-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "blue-waters-christ-church-barbados.svg",
-        "commons": "blue-waters-christ-church-barbados.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bowmanston",
-    "region": "Barbados",
-    "lat": 13.16666667,
-    "lon": -59.51666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/bowmanston.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "bowmanston.svg",
-        "commons": "bowmanston.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bruce Vale",
-    "region": "Barbados",
-    "lat": 13.233333333,
-    "lon": -59.55,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/bruce-vale.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "bruce-vale.svg",
-        "commons": "bruce-vale.svg"
-      }
-    ]
-  },
-  {
     "name": "Bushy Park",
     "region": "Barbados",
     "lat": 13.133333333,
@@ -292,7 +108,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:179daa0fbcf3f21f",
+    "contentHash": "svg:SVG:ee3727fb178b54b1",
     "alternatives": [
       {
         "file": "bushy-park.svg",
@@ -313,179 +129,11 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:71ea928d91c6e841",
+    "contentHash": "svg:SVG:a727c06dd7748cf5",
     "alternatives": [
       {
         "file": "cambridge.svg",
         "commons": "cambridge.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cane Vale",
-    "region": "Barbados",
-    "lat": 13.05,
-    "lon": -59.53333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/cane-vale.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "cane-vale.svg",
-        "commons": "cane-vale.svg"
-      }
-    ]
-  },
-  {
-    "name": "Carrington, Saint Philip, Barbados",
-    "region": "Barbados",
-    "lat": 13.1976,
-    "lon": -59.5796,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/carrington-saint-philip-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "carrington-saint-philip-barbados.svg",
-        "commons": "carrington-saint-philip-barbados.svg"
-      }
-    ]
-  },
-  {
-    "name": "Chalky Mount, Saint Andrew, Barbados",
-    "region": "Barbados",
-    "lat": 13.233333333,
-    "lon": -59.55,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/chalky-mount-saint-andrew-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "chalky-mount-saint-andrew-barbados.svg",
-        "commons": "chalky-mount-saint-andrew-barbados.svg"
-      }
-    ]
-  },
-  {
-    "name": "Checker Hall",
-    "region": "Barbados",
-    "lat": 13.28333333,
-    "lon": -59.63333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/checker-hall.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "checker-hall.svg",
-        "commons": "checker-hall.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cherry Tree Hill, Saint Andrew, Barbados",
-    "region": "Barbados",
-    "lat": 13.266666666,
-    "lon": -59.583333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/cherry-tree-hill-saint-andrew-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "cherry-tree-hill-saint-andrew-barbados.svg",
-        "commons": "cherry-tree-hill-saint-andrew-barbados.svg"
-      }
-    ]
-  },
-  {
-    "name": "Church Village, Saint Philip, Barbados",
-    "region": "Barbados",
-    "lat": 13.133333333,
-    "lon": -59.483333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/church-village-saint-philip-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "church-village-saint-philip-barbados.svg",
-        "commons": "church-village-saint-philip-barbados.svg"
-      }
-    ]
-  },
-  {
-    "name": "French Village, Barbados",
-    "region": "Barbados",
-    "lat": 13.264,
-    "lon": -59.6065,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/french-village-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "french-village-barbados.svg",
-        "commons": "french-village-barbados.svg"
-      }
-    ]
-  },
-  {
-    "name": "Goodland, Barbados",
-    "region": "Barbados",
-    "lat": 13.05,
-    "lon": -59.51666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/goodland-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "goodland-barbados.svg",
-        "commons": "goodland-barbados.svg"
       }
     ]
   },
@@ -511,27 +159,6 @@
     ]
   },
   {
-    "name": "Hopewell, Christ Church",
-    "region": "Barbados",
-    "lat": 13.05,
-    "lon": -59.516666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/hopewell-christ-church.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "hopewell-christ-church.svg",
-        "commons": "hopewell-christ-church.svg"
-      }
-    ]
-  },
-  {
     "name": "Husbands",
     "region": "Barbados",
     "lat": 13.15,
@@ -549,27 +176,6 @@
       {
         "file": "husbands.svg",
         "commons": "husbands.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kendal, Saint John, Barbados",
-    "region": "Barbados",
-    "lat": 13.15,
-    "lon": -59.5,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/kendal-saint-john-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "kendal-saint-john-barbados.svg",
-        "commons": "kendal-saint-john-barbados.svg"
       }
     ]
   },
@@ -595,27 +201,6 @@
     ]
   },
   {
-    "name": "Maxwell Hill",
-    "region": "Barbados",
-    "lat": 13.066666666,
-    "lon": -59.566666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/maxwell-hill.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2290a19ea916763e",
-    "alternatives": [
-      {
-        "file": "maxwell-hill.svg",
-        "commons": "maxwell-hill.svg"
-      }
-    ]
-  },
-  {
     "name": "Newbury",
     "region": "Barbados",
     "lat": 13.15,
@@ -637,27 +222,6 @@
     ]
   },
   {
-    "name": "Rock Hall, Barbados",
-    "region": "Barbados",
-    "lat": 13.1901,
-    "lon": -59.6067,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/rock-hall-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "rock-hall-barbados.svg",
-        "commons": "rock-hall-barbados.svg"
-      }
-    ]
-  },
-  {
     "name": "Roman Catholic Diocese of Bridgetown",
     "region": "Barbados",
     "lat": 13.091833,
@@ -674,49 +238,7 @@
     "alternatives": [
       {
         "file": "roman-catholic-diocese-of-bridgetown.svg",
-        "commons": "Coat of arms of the Diocese of Bridgetown.svg"
-      }
-    ]
-  },
-  {
-    "name": "Saint Lawrence Gap",
-    "region": "Christ Church",
-    "lat": 13.07,
-    "lon": -59.57139,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/saint-lawrence-gap.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "saint-lawrence-gap.svg",
-        "commons": "saint-lawrence-gap.svg"
-      }
-    ]
-  },
-  {
-    "name": "Sherbourne, Barbados",
-    "region": "Barbados",
-    "lat": 13.16666667,
-    "lon": -59.51666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/sherbourne-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "sherbourne-barbados.svg",
-        "commons": "sherbourne-barbados.svg"
+        "commons": "roman-catholic-diocese-of-bridgetown.svg"
       }
     ]
   },
@@ -742,65 +264,52 @@
     ]
   },
   {
-    "name": "West Terrace",
-    "region": "Barbados",
-    "lat": 13.1482,
-    "lon": -59.6332,
+    "name": "Brighton",
+    "region": "Saint George",
+    "lat": 13.123,
+    "lon": -59.53,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/west-terrace.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "west-terrace.svg",
-        "commons": "west-terrace.svg"
-      }
-    ]
-  },
-  {
-    "name": "White Hill, Saint Andrew, Barbados",
-    "region": "Barbados",
-    "lat": 13.2,
-    "lon": -59.566666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/white-hill-saint-andrew-barbados.svg",
+    "tier": "town",
+    "localPath": "data/bb/media/coats/brighton.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:85ba0b3ff5f7b7a2",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:0a881749b53d8f72",
     "alternatives": [
       {
-        "file": "white-hill-saint-andrew-barbados.svg",
-        "commons": "white-hill-saint-andrew-barbados.svg"
+        "file": "brighton.alt1.svg",
+        "commons": "brighton.alt1.svg"
+      },
+      {
+        "file": "brighton.alt2.svg",
+        "commons": "brighton.alt2.svg"
+      },
+      {
+        "file": "brighton.jpg",
+        "commons": "brighton.jpg"
       }
     ]
   },
   {
-    "name": "Wildey, Saint Michael, Barbados",
+    "name": "Clapham",
     "region": "Barbados",
-    "lat": 13.1,
-    "lon": -59.566666666,
+    "lat": 13.083333333,
+    "lon": -59.583333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/bb/media/coats/wildey-saint-michael-barbados.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
+    "localPath": "data/bb/media/coats/clapham.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:0e28ff5a7037c501",
     "alternatives": [
       {
-        "file": "wildey-saint-michael-barbados.svg",
-        "commons": "wildey-saint-michael-barbados.svg"
+        "file": "clapham.jpg",
+        "commons": "clapham.jpg"
       }
     ]
   },
@@ -817,32 +326,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:338x437:0c39e9c5a9e0772f",
+    "contentHash": "jpg:464x600:23d55c116f7b5291",
     "alternatives": [
       {
         "file": "worthing.jpg",
         "commons": "worthing.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Clapham",
-    "region": "Barbados",
-    "lat": 13.083333333,
-    "lon": -59.583333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/clapham.jpg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:mid",
-    "contentHash": "jpg:260x260:7c63bd08cc8f7d65",
-    "alternatives": [
-      {
-        "file": "clapham.jpg",
-        "commons": "clapham.jpg"
       }
     ]
   },
@@ -991,6 +479,22 @@
     "alternatives": []
   },
   {
+    "name": "Baxters, Saint Andrew, Barbados",
+    "region": "Barbados",
+    "lat": 13.223888888,
+    "lon": -59.568333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Bayfield",
     "region": "Barbados",
     "lat": 13.15,
@@ -1011,6 +515,22 @@
     "region": "Barbados",
     "lat": 13.15,
     "lon": -59.45,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Belleplaine",
+    "region": "Saint Andrew",
+    "lat": 13.25,
+    "lon": -59.566666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1055,10 +575,74 @@
     "alternatives": []
   },
   {
+    "name": "Blades Hill",
+    "region": "Barbados",
+    "lat": 13.15,
+    "lon": -59.45,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Blades, Saint Philip, Barbados",
+    "region": "Barbados",
+    "lat": 13.1,
+    "lon": -59.466666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Blue Waters, Christ Church, Barbados",
+    "region": "Barbados",
+    "lat": 13.06666667,
+    "lon": -59.58333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Boarded Hall",
     "region": "Barbados",
     "lat": 13.108055555,
     "lon": -59.541944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bowmanston",
+    "region": "Barbados",
+    "lat": 13.16666667,
+    "lon": -59.51666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1091,6 +675,54 @@
     "region": "Barbados",
     "lat": 13.116666666,
     "lon": -59.5,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bruce Vale",
+    "region": "Barbados",
+    "lat": 13.233333333,
+    "lon": -59.55,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cane Vale",
+    "region": "Barbados",
+    "lat": 13.05,
+    "lon": -59.53333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Carrington, Saint Philip, Barbados",
+    "region": "Barbados",
+    "lat": 13.1976,
+    "lon": -59.5796,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1151,6 +783,22 @@
     "alternatives": []
   },
   {
+    "name": "Chalky Mount, Saint Andrew, Barbados",
+    "region": "Barbados",
+    "lat": 13.233333333,
+    "lon": -59.55,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Chancery Lane",
     "region": "Barbados",
     "lat": 13.066666666,
@@ -1183,6 +831,54 @@
     "alternatives": []
   },
   {
+    "name": "Checker Hall",
+    "region": "Barbados",
+    "lat": 13.28333333,
+    "lon": -59.63333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cherry Tree Hill, Saint Andrew, Barbados",
+    "region": "Barbados",
+    "lat": 13.266666666,
+    "lon": -59.583333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Church Village, Saint Philip, Barbados",
+    "region": "Barbados",
+    "lat": 13.133333333,
+    "lon": -59.483333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Four Roads",
     "region": "Barbados",
     "lat": 13.1,
@@ -1199,10 +895,74 @@
     "alternatives": []
   },
   {
+    "name": "French Village, Barbados",
+    "region": "Barbados",
+    "lat": 13.264,
+    "lon": -59.6065,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Goodland, Barbados",
+    "region": "Barbados",
+    "lat": 13.05,
+    "lon": -59.51666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Hillcrest",
     "region": "Saint Joseph",
     "lat": 13.210555555,
     "lon": -59.514722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Hopewell, Christ Church",
+    "region": "Barbados",
+    "lat": 13.05,
+    "lon": -59.516666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kendal, Saint John, Barbados",
+    "region": "Barbados",
+    "lat": 13.15,
+    "lon": -59.5,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1235,6 +995,22 @@
     "region": "Barbados",
     "lat": 13.116666666,
     "lon": -59.466666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Maxwell Hill",
+    "region": "Barbados",
+    "lat": 13.066666666,
+    "lon": -59.566666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1359,6 +1135,22 @@
     "alternatives": []
   },
   {
+    "name": "Rock Hall, Barbados",
+    "region": "Barbados",
+    "lat": 13.1901,
+    "lon": -59.6067,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Rockley",
     "region": "Christ Church",
     "lat": 13.07528,
@@ -1375,10 +1167,42 @@
     "alternatives": []
   },
   {
+    "name": "Saint Lawrence Gap",
+    "region": "Christ Church",
+    "lat": 13.07,
+    "lon": -59.57139,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Saint Martins",
     "region": "Barbados",
     "lat": 13.083333333,
     "lon": -59.466666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Sherbourne, Barbados",
+    "region": "Barbados",
+    "lat": 13.16666667,
+    "lon": -59.51666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -1443,6 +1267,54 @@
     "region": "Barbados",
     "lat": 13.05,
     "lon": -59.55,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "West Terrace",
+    "region": "Barbados",
+    "lat": 13.1482,
+    "lon": -59.6332,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "White Hill, Saint Andrew, Barbados",
+    "region": "Barbados",
+    "lat": 13.2,
+    "lon": -59.566666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Wildey, Saint Michael, Barbados",
+    "region": "Barbados",
+    "lat": 13.1,
+    "lon": -59.566666666,
     "file": "",
     "flagFile": "",
     "tier": "village",

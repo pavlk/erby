@@ -12,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:89a1ca9cb65db351",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
     "alternatives": [
       {
         "file": "blackrock.svg",
@@ -33,7 +33,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:fe7429939ac2ac34",
+    "contentHash": "svg:SVG:6693d2b734deb065",
     "alternatives": [
       {
         "file": "donegal.svg",
@@ -75,7 +75,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:019a2044e323d23b",
+    "contentHash": "svg:SVG:7a55294575de455f",
     "alternatives": [
       {
         "file": "kilkenny.svg",
@@ -96,32 +96,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:80f4d2ffc5e928af",
+    "contentHash": "svg:SVG:c70907b2e62df4d9",
     "alternatives": [
       {
         "file": "limerick.svg",
         "commons": "limerick.svg"
-      }
-    ]
-  },
-  {
-    "name": "An Caladh",
-    "region": "Republic of Ireland",
-    "lat": 53.9718,
-    "lon": -9.03639,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/an-caladh.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ea6d06fe21600665",
-    "alternatives": [
-      {
-        "file": "an-caladh.svg",
-        "commons": "an-caladh.svg"
       }
     ]
   },
@@ -159,7 +138,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:80f4d2ffc5e928af",
+    "contentHash": "svg:SVG:c70907b2e62df4d9",
     "alternatives": [
       {
         "file": "castletroy.svg",
@@ -180,7 +159,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:89a1ca9cb65db351",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
     "alternatives": [
       {
         "file": "harold-s-cross.svg",
@@ -201,7 +180,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7a0b851d0fe0a89d",
+    "contentHash": "svg:SVG:1b8329564a259677",
     "alternatives": [
       {
         "file": "monknewton.svg",
@@ -222,7 +201,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:80f4d2ffc5e928af",
+    "contentHash": "svg:SVG:c70907b2e62df4d9",
     "alternatives": [
       {
         "file": "moyross.svg",
@@ -243,11 +222,53 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:89a1ca9cb65db351",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
     "alternatives": [
       {
         "file": "rockbrook.svg",
         "commons": "rockbrook.svg"
+      }
+    ]
+  },
+  {
+    "name": "Roscommon",
+    "region": "Republic of Ireland",
+    "lat": 53.6333,
+    "lon": -8.1833,
+    "file": "Logo-contea-Roscommon.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/roscommon.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x600:094f73dfb8e1c3b2",
+    "alternatives": [
+      {
+        "file": "roscommon.jpg",
+        "commons": "roscommon.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Waterford",
+    "region": "Republic of Ireland",
+    "lat": 52.2583,
+    "lon": -7.119,
+    "file": "Waterford coa.png",
+    "flagFile": "Flag of County Waterford.svg",
+    "tier": "town",
+    "localPath": "data/ie/media/coats/waterford.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:485x600:2934e9d3a13eb082",
+    "alternatives": [
+      {
+        "file": "waterford.jpg",
+        "commons": "waterford.jpg"
       }
     ]
   },
@@ -264,7 +285,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:348x600:7e62debf3e284fdd",
     "alternatives": [
       {
         "file": "ballindine.jpg",
@@ -285,11 +306,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:348x600:7e62debf3e284fdd",
     "alternatives": [
       {
         "file": "ballintubber.jpg",
         "commons": "ballintubber.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Banagher",
+    "region": "Republic of Ireland",
+    "lat": 53.183333,
+    "lon": -7.983333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/banagher.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x403:cbd684b44442d65f",
+    "alternatives": [
+      {
+        "file": "banagher.jpg",
+        "commons": "banagher.jpg"
       }
     ]
   },
@@ -306,7 +348,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:735x800:f5242c03be3f7781",
+    "contentHash": "jpg:551x600:8d10a7d64eb17692",
     "alternatives": [
       {
         "file": "bandon.jpg",
@@ -327,7 +369,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:773x800:cb8dbdb02c8c6362",
+    "contentHash": "jpg:579x600:621151e5eeecac7e",
     "alternatives": [
       {
         "file": "buncrana.jpg",
@@ -348,7 +390,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:348x600:7e62debf3e284fdd",
     "alternatives": [
       {
         "file": "ceathru-thaidhg.jpg",
@@ -369,7 +411,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:348x600:7e62debf3e284fdd",
     "alternatives": [
       {
         "file": "glenhest.jpg",
@@ -390,7 +432,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:348x600:7e62debf3e284fdd",
     "alternatives": [
       {
         "file": "killala.jpg",
@@ -411,7 +453,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:737x800:ae65af4baf35958f",
+    "contentHash": "jpg:552x600:13c95f70a742a2fc",
     "alternatives": [
       {
         "file": "kilrush.jpg",
@@ -432,7 +474,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:348x600:7e62debf3e284fdd",
     "alternatives": [
       {
         "file": "lecanvey.jpg",
@@ -453,7 +495,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:799x800:8f04c6926a01a1f1",
+    "contentHash": "jpg:599x600:f2bd0988b0975310",
     "alternatives": [
       {
         "file": "letterkenny.jpg",
@@ -470,11 +512,11 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ie/media/coats/murroe.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x600:88f60221c0812cac",
+    "contentHash": "jpg:600x450:58787c2540f5c096",
     "alternatives": [
       {
         "file": "murroe.jpg",
@@ -495,74 +537,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:348x600:7e62debf3e284fdd",
     "alternatives": [
       {
         "file": "shrule.jpg",
         "commons": "shrule.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Banagher",
-    "region": "Republic of Ireland",
-    "lat": 53.183333,
-    "lon": -7.983333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/banagher.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:640x430:12df17ca75354b8a",
-    "alternatives": [
-      {
-        "file": "banagher.jpg",
-        "commons": "banagher.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Waterford",
-    "region": "Republic of Ireland",
-    "lat": 52.2583,
-    "lon": -7.119,
-    "file": "Waterford coa.png",
-    "flagFile": "Flag of County Waterford.svg",
-    "tier": "town",
-    "localPath": "data/ie/media/coats/waterford.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:173x214:d8fe560c7b8335d8",
-    "alternatives": [
-      {
-        "file": "waterford.jpg",
-        "commons": "waterford.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Roscommon",
-    "region": "Republic of Ireland",
-    "lat": 53.6333,
-    "lon": -8.1833,
-    "file": "Logo-contea-Roscommon.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/roscommon.jpg",
-    "coatQuality": "low",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:mid",
-    "contentHash": "jpg:250x250:4db86e978f6a0479",
-    "alternatives": [
-      {
-        "file": "roscommon.jpg",
-        "commons": "roscommon.jpg"
       }
     ]
   },
@@ -1323,6 +1302,22 @@
     "region": "Republic of Ireland",
     "lat": 55.060833333,
     "lon": -8.300555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "An Caladh",
+    "region": "Republic of Ireland",
+    "lat": 53.9718,
+    "lon": -9.03639,
     "file": "",
     "flagFile": "",
     "tier": "village",

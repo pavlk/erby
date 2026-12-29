@@ -1,26 +1,5 @@
 [
   {
-    "name": "Berane",
-    "region": "Montenegro",
-    "lat": 42.847272222,
-    "lon": 19.869413888,
-    "file": "BeraneCoatOfArms.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/me/media/coats/berane.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3d22b5c1833dbbcf",
-    "alternatives": [
-      {
-        "file": "berane.svg",
-        "commons": "berane.svg"
-      }
-    ]
-  },
-  {
     "name": "Cetinje",
     "region": "Montenegro",
     "lat": 42.389444444,
@@ -84,27 +63,6 @@
     ]
   },
   {
-    "name": "Pljevlja",
-    "region": "Montenegro",
-    "lat": 43.356616666,
-    "lon": 19.350208333,
-    "file": "Pljevlja-grb.png",
-    "flagFile": "Flag of Pljevlja.svg",
-    "tier": "town",
-    "localPath": "data/me/media/coats/pljevlja.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3d22b5c1833dbbcf",
-    "alternatives": [
-      {
-        "file": "pljevlja.svg",
-        "commons": "pljevlja.svg"
-      }
-    ]
-  },
-  {
     "name": "Plužine",
     "region": "Montenegro",
     "lat": 43.15278,
@@ -159,7 +117,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cd628937215907f3",
+    "contentHash": "svg:SVG:c970f0ed0454bd2c",
     "alternatives": [
       {
         "file": "ulcinj.svg",
@@ -180,7 +138,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cd628937215907f3",
+    "contentHash": "svg:SVG:c970f0ed0454bd2c",
     "alternatives": [
       {
         "file": "ambula.svg",
@@ -243,7 +201,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cd628937215907f3",
+    "contentHash": "svg:SVG:c970f0ed0454bd2c",
     "alternatives": [
       {
         "file": "brajse.svg",
@@ -390,7 +348,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cd628937215907f3",
+    "contentHash": "svg:SVG:c970f0ed0454bd2c",
     "alternatives": [
       {
         "file": "donji-stoj.svg",
@@ -458,27 +416,6 @@
       {
         "file": "jagnjilo.svg",
         "commons": "jagnjilo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kaludra",
-    "region": "Montenegro",
-    "lat": 42.77222222,
-    "lon": 19.84361111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/me/media/coats/kaludra.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3d22b5c1833dbbcf",
-    "alternatives": [
-      {
-        "file": "kaludra.svg",
-        "commons": "kaludra.svg"
       }
     ]
   },
@@ -600,7 +537,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cd628937215907f3",
+    "contentHash": "svg:SVG:c970f0ed0454bd2c",
     "alternatives": [
       {
         "file": "rec.svg",
@@ -684,7 +621,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cd628937215907f3",
+    "contentHash": "svg:SVG:c970f0ed0454bd2c",
     "alternatives": [
       {
         "file": "sas.svg",
@@ -701,11 +638,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/me/media/coats/acruvium.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:551x800:ab75e67e62ed41f2",
+    "contentHash": "jpg:413x600:adb90569f16ddc42",
     "alternatives": [
       {
         "file": "acruvium.jpg",
@@ -714,65 +651,23 @@
     ]
   },
   {
-    "name": "Bijelo Polje",
+    "name": "Andrijevica",
     "region": "Montenegro",
-    "lat": 43.029166666,
-    "lon": 19.745555555,
-    "file": "BijeloPoljeWeapon.png",
+    "lat": 42.733888888,
+    "lon": 19.791944444,
+    "file": "CoatAN.jpg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/me/media/coats/bijelo-polje.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "localPath": "data/me/media/coats/andrijevica.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:525x800:ac0102e5324a36d9",
+    "contentHash": "jpg:427x600:81ff0a89d5b53f15",
     "alternatives": [
       {
-        "file": "bijelo-polje.jpg",
-        "commons": "bijelo-polje.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Rožaje",
-    "region": "Montenegro",
-    "lat": 42.844227777,
-    "lon": 20.167877777,
-    "file": "Rozaje-grb.png",
-    "flagFile": "Flag of Rozaje.svg",
-    "tier": "town",
-    "localPath": "data/me/media/coats/rozaje.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:647x800:f15254be10c9dad9",
-    "alternatives": [
-      {
-        "file": "rozaje.jpg",
-        "commons": "rozaje.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Petnjica",
-    "region": "Montenegro",
-    "lat": 42.9077662,
-    "lon": 19.9484681,
-    "file": "Cost of Arms of Petnjica.png",
-    "flagFile": "Flag of Petnjica.png",
-    "tier": "village",
-    "localPath": "data/me/media/coats/petnjica.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:752x800:96714fff3b1ca2ca",
-    "alternatives": [
-      {
-        "file": "petnjica.jpg",
-        "commons": "petnjica.jpg"
+        "file": "andrijevica.jpg",
+        "commons": "andrijevica.jpg"
       }
     ]
   },
@@ -789,11 +684,53 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "contentHash": "jpg:600x480:827f3dceadfde03c",
     "alternatives": [
       {
         "file": "bar.jpg",
         "commons": "bar.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bijelo Polje",
+    "region": "Montenegro",
+    "lat": 43.029166666,
+    "lon": 19.745555555,
+    "file": "BijeloPoljeWeapon.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/me/media/coats/bijelo-polje.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:393x600:9a7785b2ffa22e10",
+    "alternatives": [
+      {
+        "file": "bijelo-polje.jpg",
+        "commons": "bijelo-polje.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Budva",
+    "region": "Montenegro",
+    "lat": 42.284722222,
+    "lon": 18.845277777,
+    "file": "Budva-grb.gif",
+    "flagFile": "Flag of Budva, Montenegro.svg",
+    "tier": "town",
+    "localPath": "data/me/media/coats/budva.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x395:0f55b8cf1fdecce8",
+    "alternatives": [
+      {
+        "file": "budva.jpg",
+        "commons": "budva.jpg"
       }
     ]
   },
@@ -806,11 +743,11 @@
     "flagFile": "Flag of Herceg Novi, Montenegro.svg",
     "tier": "town",
     "localPath": "data/me/media/coats/herceg-novi.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:567x445:4441ec6b2293f273",
+    "contentHash": "jpg:600x471:be8ff4038d898d8e",
     "alternatives": [
       {
         "file": "herceg-novi.jpg",
@@ -827,11 +764,11 @@
     "flagFile": "Flag of Kotor, Montenegro.jpg",
     "tier": "town",
     "localPath": "data/me/media/coats/kotor.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:400x300:9aabccb28b5859c3",
+    "contentHash": "jpg:600x450:d21db46628357ab8",
     "alternatives": [
       {
         "file": "kotor.jpg",
@@ -851,12 +788,33 @@
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:298x390:704c2c1c99abc31a",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:458x600:8057f97ddddd9424",
     "alternatives": [
       {
         "file": "plav.jpg",
         "commons": "plav.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Rožaje",
+    "region": "Montenegro",
+    "lat": 42.844227777,
+    "lon": 20.167877777,
+    "file": "Rozaje-grb.png",
+    "flagFile": "Flag of Rozaje.svg",
+    "tier": "town",
+    "localPath": "data/me/media/coats/rozaje.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:485x600:b1f0b26ff9e66354",
+    "alternatives": [
+      {
+        "file": "rozaje.jpg",
+        "commons": "rozaje.jpg"
       }
     ]
   },
@@ -873,7 +831,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "contentHash": "jpg:600x480:827f3dceadfde03c",
     "alternatives": [
       {
         "file": "arbnez.jpg",
@@ -893,8 +851,8 @@
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:483x600:af0a53057260aefc",
     "alternatives": [
       {
         "file": "beran-selo.jpg",
@@ -915,7 +873,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "contentHash": "jpg:600x480:827f3dceadfde03c",
     "alternatives": [
       {
         "file": "bjelisi.jpg",
@@ -935,8 +893,8 @@
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:298x390:704c2c1c99abc31a",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:458x600:8057f97ddddd9424",
     "alternatives": [
       {
         "file": "brezojevica.jpg",
@@ -956,8 +914,8 @@
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:483x600:af0a53057260aefc",
     "alternatives": [
       {
         "file": "budimlja.jpg",
@@ -978,7 +936,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "contentHash": "jpg:600x480:827f3dceadfde03c",
     "alternatives": [
       {
         "file": "burtaisi.jpg",
@@ -998,8 +956,8 @@
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:483x600:af0a53057260aefc",
     "alternatives": [
       {
         "file": "donja-rzanica.jpg",
@@ -1019,8 +977,8 @@
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:483x600:af0a53057260aefc",
     "alternatives": [
       {
         "file": "donje-luge.jpg",
@@ -1041,7 +999,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "contentHash": "jpg:600x480:827f3dceadfde03c",
     "alternatives": [
       {
         "file": "godinje.jpg",
@@ -1058,11 +1016,11 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/mataguzi.jpg",
-    "coatQuality": "medium",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x340:58744ffe0ebf55ed",
+    "contentHash": "jpg:600x510:c206507cfb26271f",
     "alternatives": [
       {
         "file": "mataguzi.jpg",
@@ -1079,15 +1037,36 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/perast.jpg",
-    "coatQuality": "medium",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:500x461:a66342fd632b9089",
+    "contentHash": "jpg:600x553:20de59d5bb9871a9",
     "alternatives": [
       {
         "file": "perast.jpg",
         "commons": "perast.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Petnjica",
+    "region": "Montenegro",
+    "lat": 42.9077662,
+    "lon": 19.9484681,
+    "file": "Cost of Arms of Petnjica.png",
+    "flagFile": "Flag of Petnjica.png",
+    "tier": "village",
+    "localPath": "data/me/media/coats/petnjica.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:564x600:b28414808a37cc8a",
+    "alternatives": [
+      {
+        "file": "petnjica.jpg",
+        "commons": "petnjica.jpg"
       }
     ]
   },
@@ -1103,8 +1082,8 @@
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:483x600:af0a53057260aefc",
     "alternatives": [
       {
         "file": "petnjik.jpg",
@@ -1124,8 +1103,8 @@
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:295x366:1b2b2a586f7be2d8",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:483x600:af0a53057260aefc",
     "alternatives": [
       {
         "file": "pesca.jpg",
@@ -1146,11 +1125,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "contentHash": "jpg:600x480:827f3dceadfde03c",
     "alternatives": [
       {
         "file": "stari-bar.jpg",
         "commons": "stari-bar.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Trešnjevo, Andrijevica",
+    "region": "Montenegro",
+    "lat": 42.7583,
+    "lon": 19.7931,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/me/media/coats/tresnjevo-andrijevica.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:427x600:81ff0a89d5b53f15",
+    "alternatives": [
+      {
+        "file": "tresnjevo-andrijevica.jpg",
+        "commons": "tresnjevo-andrijevica.jpg"
       }
     ]
   },
@@ -1167,7 +1167,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "contentHash": "jpg:600x480:827f3dceadfde03c",
     "alternatives": [
       {
         "file": "velembusi.jpg",
@@ -1188,7 +1188,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "contentHash": "jpg:600x480:827f3dceadfde03c",
     "alternatives": [
       {
         "file": "virpazar.jpg",
@@ -1205,11 +1205,11 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/me/media/coats/vranjina.jpg",
-    "coatQuality": "medium",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x340:58744ffe0ebf55ed",
+    "contentHash": "jpg:600x510:c206507cfb26271f",
     "alternatives": [
       {
         "file": "vranjina.jpg",
@@ -1230,7 +1230,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "contentHash": "jpg:600x480:827f3dceadfde03c",
     "alternatives": [
       {
         "file": "celuga.jpg",
@@ -1251,7 +1251,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:400x320:85db7f2f8b66bcda",
+    "contentHash": "jpg:600x480:827f3dceadfde03c",
     "alternatives": [
       {
         "file": "susanj.jpg",
@@ -1260,67 +1260,20 @@
     ]
   },
   {
-    "name": "Andrijevica",
+    "name": "Berane",
     "region": "Montenegro",
-    "lat": 42.733888888,
-    "lon": 19.791944444,
-    "file": "CoatAN.jpg",
+    "lat": 42.847272222,
+    "lon": 19.869413888,
+    "file": "BeraneCoatOfArms.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/me/media/coats/andrijevica.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "jpg:139x195:5fa1d6e65e822393",
-    "alternatives": [
-      {
-        "file": "andrijevica.jpg",
-        "commons": "andrijevica.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Budva",
-    "region": "Montenegro",
-    "lat": 42.284722222,
-    "lon": 18.845277777,
-    "file": "Budva-grb.gif",
-    "flagFile": "Flag of Budva, Montenegro.svg",
-    "tier": "town",
-    "localPath": "data/me/media/coats/budva.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:mid",
-    "contentHash": "jpg:328x216:23ebccafee7be911",
-    "alternatives": [
-      {
-        "file": "budva.jpg",
-        "commons": "budva.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Trešnjevo, Andrijevica",
-    "region": "Montenegro",
-    "lat": 42.7583,
-    "lon": 19.7931,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/me/media/coats/tresnjevo-andrijevica.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:lo",
-    "contentHash": "jpg:139x195:5fa1d6e65e822393",
-    "alternatives": [
-      {
-        "file": "tresnjevo-andrijevica.jpg",
-        "commons": "tresnjevo-andrijevica.jpg"
-      }
-    ]
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Doclea",
@@ -1365,6 +1318,22 @@
     "localPath": null,
     "coatQuality": "missing",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Pljevlja",
+    "region": "Montenegro",
+    "lat": 43.356616666,
+    "lon": 19.350208333,
+    "file": "Pljevlja-grb.png",
+    "flagFile": "Flag of Pljevlja.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
@@ -2063,6 +2032,22 @@
     "region": "Montenegro",
     "lat": 42.85944444,
     "lon": 20.09388889,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kaludra",
+    "region": "Montenegro",
+    "lat": 42.77222222,
+    "lon": 19.84361111,
     "file": "",
     "flagFile": "",
     "tier": "village",

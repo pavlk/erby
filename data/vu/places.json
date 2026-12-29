@@ -16,7 +16,7 @@
     "alternatives": [
       {
         "file": "amok.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "amok.svg"
       }
     ]
   },
@@ -28,24 +28,24 @@
     "file": "Coat of arms of New Hebrides.svg",
     "flagFile": "Flag of New Hebrides.svg",
     "tier": "village",
-    "localPath": "data/vu/media/coats/new-hebrides.alt1.svg",
+    "localPath": "data/vu/media/coats/new-hebrides.svg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
+    "contentHash": "svg:SVG:8d94959d58c6d94a",
     "alternatives": [
       {
         "file": "new-hebrides.alt1.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "new-hebrides.alt2.svg",
-        "commons": "Symbol_portal_class.svg"
+        "commons": "new-hebrides.alt1.svg"
       },
       {
         "file": "new-hebrides.svg",
-        "commons": "Coat of arms of New Hebrides.svg"
+        "commons": "new-hebrides.svg"
+      },
+      {
+        "file": "new-hebrides.alt2.svg",
+        "commons": "new-hebrides.alt2.svg"
       }
     ]
   },
@@ -62,19 +62,19 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
+    "contentHash": "svg:SVG:20551ef2a7a204e3",
     "alternatives": [
       {
-        "file": "pango.alt2.svg",
-        "commons": "Free_and_open-source_software_logo_%282009%29.svg"
+        "file": "pango.svg",
+        "commons": "pango.svg"
       },
       {
-        "file": "pango.svg",
-        "commons": "Symbol_category_class.svg"
+        "file": "pango.alt2.svg",
+        "commons": "pango.alt2.svg"
       },
       {
         "file": "pango.alt1.svg",
-        "commons": "Freedesktop-logo-for-template.svg"
+        "commons": "pango.alt1.svg"
       }
     ]
   },
@@ -95,7 +95,7 @@
     "alternatives": [
       {
         "file": "sola.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "sola.svg"
       }
     ]
   },
@@ -115,28 +115,20 @@
     "contentHash": "svg:SVG:279238a56d7cc3cd",
     "alternatives": [
       {
+        "file": "vanuatu.alt1.svg",
+        "commons": "vanuatu.alt1.svg"
+      },
+      {
         "file": "vanuatu.svg",
-        "commons": "Coat of arms of Vanuatu.svg"
+        "commons": "vanuatu.svg"
       },
       {
         "file": "vanuatu.alt5.svg",
-        "commons": "Wikiversity_logo_2017.svg"
-      },
-      {
-        "file": "vanuatu.alt1.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "vanuatu.alt5.svg"
       },
       {
         "file": "vanuatu.alt3.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "vanuatu.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "vanuatu.alt4.svg",
-        "commons": "Wikibooks-logo.svg"
+        "commons": "vanuatu.alt3.svg"
       }
     ]
   },
@@ -149,11 +141,11 @@
     "flagFile": "Flag of Port Vila.svg",
     "tier": "town",
     "localPath": "data/vu/media/coats/port-vila.jpg",
-    "coatQuality": "verylow",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:lo",
-    "contentHash": "jpg:89x86:ba4575238b013cb4",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x579:8ec0980d708b96e4",
     "alternatives": [
       {
         "file": "port-vila.jpg",

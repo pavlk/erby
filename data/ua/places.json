@@ -1,26 +1,5 @@
 [
   {
-    "name": "160 км",
-    "region": "Кам'янське",
-    "lat": 48.4828,
-    "lon": 34.6789,
-    "file": "Coat of arms Kamianske.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ua/media/coats/160.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ab75f36d80eff6b0",
-    "alternatives": [
-      {
-        "file": "160.svg",
-        "commons": "Coat of arms Kamianske.svg"
-      }
-    ]
-  },
-  {
     "name": "Order of Friars Minor",
     "region": "Ukraine",
     "lat": 41.898046132,
@@ -33,65 +12,23 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:bf20c67237f9792f",
+    "contentHash": "svg:SVG:88e275eb80ed4787",
     "alternatives": [
       {
+        "file": "order-of-friars-minor.alt1.svg",
+        "commons": "order-of-friars-minor.alt1.svg"
+      },
+      {
         "file": "order-of-friars-minor.alt3.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "order-of-friars-minor.alt3.svg"
       },
       {
         "file": "order-of-friars-minor.alt2.svg",
-        "commons": "Emblem_of_the_Papacy_SE.svg"
+        "commons": "order-of-friars-minor.alt2.svg"
       },
       {
         "file": "order-of-friars-minor.svg",
-        "commons": "Franciscan Order - Heraldry.svg"
-      },
-      {
-        "file": "order-of-friars-minor.alt1.svg",
-        "commons": "Coat_of_Arms_of_the_Order_of_Friars_Minor.svg"
-      }
-    ]
-  },
-  {
-    "name": "Гімназія № 191",
-    "region": "Дніпровський район",
-    "lat": 50.430242498,
-    "lon": 30.600817834,
-    "file": "Logo for the Gymnasium 191.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ua/media/coats/191.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:690x800:6376e1fa27dfc709",
-    "alternatives": [
-      {
-        "file": "191.jpg",
-        "commons": "Logo for the Gymnasium 191.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Сватівський район (1923—2020)",
-    "region": "Луганська область",
-    "lat": 49.46111111,
-    "lon": 38.20472222,
-    "file": "Coat of Arms of Svativskiy raion.png",
-    "flagFile": "Flag of Svativskiy raion.png",
-    "tier": "village",
-    "localPath": "data/ua/media/coats/1923-2020.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:732x800:d84eac6fa2bcf16d",
-    "alternatives": [
-      {
-        "file": "1923-2020.jpg",
-        "commons": "Coat of Arms of Svativskiy raion.png"
+        "commons": "order-of-friars-minor.svg"
       }
     ]
   },
@@ -727,6 +664,22 @@
     "file": "Coat of Arms of Jasynuvata.svg",
     "flagFile": "Ясинувата прапор.png",
     "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "160 км",
+    "region": "Кам'янське",
+    "lat": 48.4828,
+    "lon": 34.6789,
+    "file": "Coat of arms Kamianske.svg",
+    "flagFile": "",
+    "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
@@ -3370,6 +3323,22 @@
     "localPath": null,
     "coatQuality": "missing",
     "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Гімназія № 191",
+    "region": "Дніпровський район",
+    "lat": 50.430242498,
+    "lon": 30.600817834,
+    "file": "Logo for the Gymnasium 191.jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
@@ -7924,6 +7893,22 @@
     "region": "Луганська область",
     "lat": 49.585612,
     "lon": 38.396809,
+    "file": "Coat of Arms of Svativskiy raion.png",
+    "flagFile": "Flag of Svativskiy raion.png",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Сватівський район (1923—2020)",
+    "region": "Луганська область",
+    "lat": 49.46111111,
+    "lon": 38.20472222,
     "file": "Coat of Arms of Svativskiy raion.png",
     "flagFile": "Flag of Svativskiy raion.png",
     "tier": "village",

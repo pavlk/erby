@@ -12,23 +12,23 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aa2af91f55be971d",
+    "contentHash": "svg:SVG:247c603c5c3c66ec",
     "alternatives": [
       {
         "file": "bikini.alt1.svg",
-        "commons": "Symbol_support_vote.svg"
+        "commons": "bikini.alt1.svg"
       },
       {
         "file": "bikini.alt2.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "bikini.alt3.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "bikini.alt2.svg"
       },
       {
         "file": "bikini.svg",
-        "commons": "Symbol_list_class.svg"
+        "commons": "bikini.svg"
+      },
+      {
+        "file": "bikini.alt3.svg",
+        "commons": "bikini.alt3.svg"
       }
     ]
   },
@@ -45,44 +45,23 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aa2af91f55be971d",
+    "contentHash": "svg:SVG:247c603c5c3c66ec",
     "alternatives": [
       {
         "file": "enubirr.alt1.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "enubirr.alt2.svg",
-        "commons": "Symbol_portal_class.svg"
+        "commons": "enubirr.alt1.svg"
       },
       {
         "file": "enubirr.svg",
-        "commons": "Symbol_list_class.svg"
+        "commons": "enubirr.svg"
       },
       {
         "file": "enubirr.alt3.svg",
-        "commons": "Logo_of_the_United_States_National_Park_Service.svg"
-      }
-    ]
-  },
-  {
-    "name": "M̧ajeļ",
-    "region": "Marshall Islands",
-    "lat": 9.82,
-    "lon": 169.29,
-    "file": "Seal of the Marshall Islands.svg",
-    "flagFile": "Flag of the Marshall Islands.svg",
-    "tier": "village",
-    "localPath": "data/mh/media/coats/m-aje.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2bdad499296e1afc",
-    "alternatives": [
+        "commons": "enubirr.alt3.svg"
+      },
       {
-        "file": "m-aje.svg",
-        "commons": "Seal of the Marshall Islands.svg"
+        "file": "enubirr.alt2.svg",
+        "commons": "enubirr.alt2.svg"
       }
     ]
   },
@@ -227,6 +206,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "M̧ajeļ",
+    "region": "Marshall Islands",
+    "lat": 9.82,
+    "lon": 169.29,
+    "file": "Seal of the Marshall Islands.svg",
+    "flagFile": "Flag of the Marshall Islands.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },

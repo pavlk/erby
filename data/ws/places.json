@@ -1,26 +1,5 @@
 [
   {
-    "name": "Apia",
-    "region": "Samoa",
-    "lat": -13.833333333,
-    "lon": -171.833333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ws/media/coats/apia.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:44fe844b1d254134",
-    "alternatives": [
-      {
-        "file": "apia.svg",
-        "commons": "apia.svg"
-      }
-    ]
-  },
-  {
     "name": "Levi",
     "region": "Samoa",
     "lat": -13.797777777,
@@ -33,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b120f86e7676ff8a",
+    "contentHash": "svg:SVG:53f3f60ccc09b9fd",
     "alternatives": [
       {
         "file": "levi.svg",
@@ -126,27 +105,6 @@
     ]
   },
   {
-    "name": "Salelologa",
-    "region": "Samoa",
-    "lat": -13.738051086,
-    "lon": -172.220306396,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ws/media/coats/salelologa.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d59e1c5d8bb4b79e",
-    "alternatives": [
-      {
-        "file": "salelologa.svg",
-        "commons": "salelologa.svg"
-      }
-    ]
-  },
-  {
     "name": "Vavau",
     "region": "Samoa",
     "lat": -14.016666666,
@@ -159,7 +117,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "contentHash": "svg:SVG:3f139a3db680ea93",
     "alternatives": [
       {
         "file": "vavau.svg",
@@ -180,13 +138,29 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:600x800:acd191005c4fdf06",
+    "contentHash": "jpg:450x600:0a97acfad795ac6f",
     "alternatives": [
       {
         "file": "lefaga.jpg",
         "commons": "lefaga.jpg"
       }
     ]
+  },
+  {
+    "name": "Apia",
+    "region": "Samoa",
+    "lat": -13.833333333,
+    "lon": -171.833333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "A'ufaga",
@@ -2625,6 +2599,22 @@
     "region": "Samoa",
     "lat": -13.883611111,
     "lon": -171.625833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Salelologa",
+    "region": "Samoa",
+    "lat": -13.738051086,
+    "lon": -172.220306396,
     "file": "",
     "flagFile": "",
     "tier": "village",
