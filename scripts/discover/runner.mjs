@@ -34,6 +34,7 @@ fs.mkdirSync(`${dataDir}/media/flags`, { recursive: true });
 let nextSlot = 0;
 async function fetchTimed(url, ms = 6000) {
   const cleanUrl = url.replace(/\?utm_source=.*$/, "");
+  if (!/wik(ipedia|imedia|idata)\.org/i.test(cleanUrl)) return null;
   if (/wik(ipedia|imedia)\.org/.test(cleanUrl)) {
     const wait = Math.max(0, nextSlot - Date.now());
     nextSlot = Math.max(Date.now(), nextSlot) + 45;
