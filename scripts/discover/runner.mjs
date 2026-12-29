@@ -51,7 +51,10 @@ function processImage(buf) {
   const head = buf.subarray(0, 512).toString("utf8").trimStart().toLowerCase();
   if (head.startsWith("<!doctype") || head.startsWith("<html")) return null;
   if (head.includes("<svg") && !/<image/i.test(buf.toString("utf8"))) {
-    const svgTxt = buf.subarray(0, 4096).toString("utf8");
+    let fullSvg = /iso-8859-1/i.test(head) ? buf.toString("latin1").replace(/iso-8859-1/i, "UTF-8") : buf.toString("utf8");
+    fullSvg = fullSvg.replace(/<svg\b([^>]*)>/i, (_, a) => `<svg${a}${/xmlns=/i.test(a) ? "" : ` xmlns="http://www.w3.org/2000/svg"`}${!/viewBox=/i.test(a) && /\bwidth=["\x27]([0-9.]+)/i.test(a) && /\bheight=["\x27]([0-9.]+)/i.test(a) ? ` viewBox="0 0 ${a.match(/\bwidth=["\x27]([0-9.]+)/i)[1]} ${a.match(/\bheight=["\x27]([0-9.]+)/i)[1]}"` : ""}>`);
+    buf = Buffer.from(fullSvg, "utf8");
+    const svgTxt = fullSvg.slice(0, 4096);
     const vb = svgTxt.match(/viewBox=["']\s*[0-9.-]+\s+[0-9.-]+\s+([0-9.]+)\s+([0-9.]+)/i);
     const wm = svgTxt.match(/\bwidth=["']([0-9.]+)/i), hm = svgTxt.match(/\bheight=["']([0-9.]+)/i);
     const w = vb ? Number(vb[1]) : (wm ? Number(wm[1]) : 1), h = vb ? Number(vb[2]) : (hm ? Number(hm[1]) : 1);
