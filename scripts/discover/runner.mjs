@@ -36,7 +36,7 @@ async function fetchTimed(url, ms = 6000) {
   const cleanUrl = url.replace(/\?utm_source=.*$/, "");
   if (/wik(ipedia|imedia)\.org/.test(cleanUrl)) {
     const wait = Math.max(0, nextSlot - Date.now());
-    nextSlot = Math.max(Date.now(), nextSlot) + 180;
+    nextSlot = Math.max(Date.now(), nextSlot) + 45;
     if (wait > 0) await new Promise(r => setTimeout(r, wait));
   }
   const ctrl = new AbortController(), t = setTimeout(() => ctrl.abort(), ms);
@@ -253,7 +253,7 @@ app.ports.sendCommand.subscribe(async cmd => {
   process.stdout.write(`\r\x1b[2K  [${iso2.toUpperCase()}] ${String(pct).padStart(3)}% (${cmd.done}/${cmd.total}) | elapsed ${fmtT(sec)} | ETA ${cmd.done > 0 ? fmtT(eta) : "--:--"}`);
   if (cmd.type === "text" || cmd.type === "html") {
     if (cmd.type === "html" && htmlMemo.has(cmd.url)) return app.ports.recvEvent.send({ type: "html", jid: cmd.jid, body: htmlMemo.get(cmd.url) });
-    const res = await fetchTimed(cmd.url, 4000), body = res ? res.buf.toString("utf8") : "";
+    const res = await fetchTimed(cmd.url, cmd.type === "html" ? 1500 : 3000), body = res ? res.buf.toString("utf8") : "";
     if (cmd.type === "html") htmlMemo.set(cmd.url, body);
     app.ports.recvEvent.send({ type: cmd.type, jid: cmd.jid, body });
   } else if (cmd.type === "media") {
