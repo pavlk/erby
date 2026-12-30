@@ -364,12 +364,12 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/mz/media/coats/ancuabe.png",
+    "localPath": "data/mz/media/coats/ancuabe.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:0161d9e7335f82b8",
+    "contentHash": "jpg:600x600:5ef53c9686809356",
     "alternatives": [
       {
         "file": "ancuabe.alt2.svg",
@@ -380,41 +380,8 @@
         "commons": "ancuabe.alt1.svg"
       },
       {
-        "file": "ancuabe.png",
-        "commons": "ancuabe.png"
-      }
-    ]
-  },
-  {
-    "name": "Angoche",
-    "region": "Mozambique",
-    "lat": -16.230829,
-    "lon": 39.910549,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/angoche.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:532x800:d409daaa6ae716e4",
-    "alternatives": [
-      {
-        "file": "angoche.png",
-        "commons": "angoche.png"
-      },
-      {
-        "file": "angoche.alt2.jpg",
-        "commons": "angoche.alt2.jpg"
-      },
-      {
-        "file": "angoche.alt3.jpg",
-        "commons": "angoche.alt3.jpg"
-      },
-      {
-        "file": "angoche.alt1.jpg",
-        "commons": "angoche.alt1.jpg"
+        "file": "ancuabe.jpg",
+        "commons": "ancuabe.jpg"
       }
     ]
   },
@@ -426,12 +393,12 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/mz/media/coats/chicualacuala.png",
+    "localPath": "data/mz/media/coats/chicualacuala.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:0161d9e7335f82b8",
+    "contentHash": "jpg:600x600:5ef53c9686809356",
     "alternatives": [
       {
         "file": "chicualacuala.alt2.svg",
@@ -442,8 +409,8 @@
         "commons": "chicualacuala.alt1.svg"
       },
       {
-        "file": "chicualacuala.png",
-        "commons": "chicualacuala.png"
+        "file": "chicualacuala.jpg",
+        "commons": "chicualacuala.jpg"
       }
     ]
   },
@@ -460,11 +427,44 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:373ac391ac73d113",
+    "contentHash": "jpg:600x600:8b1f8e4894b3467c",
     "alternatives": [
       {
         "file": "tete.jpg",
         "commons": "tete.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Angoche",
+    "region": "Mozambique",
+    "lat": -16.230829,
+    "lon": 39.910549,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mz/media/coats/angoche.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:399x600:f003ea06a01a21ea",
+    "alternatives": [
+      {
+        "file": "angoche.alt2.jpg",
+        "commons": "angoche.alt2.jpg"
+      },
+      {
+        "file": "angoche.alt3.jpg",
+        "commons": "angoche.alt3.jpg"
+      },
+      {
+        "file": "angoche.alt1.jpg",
+        "commons": "angoche.alt1.jpg"
+      },
+      {
+        "file": "angoche.jpg",
+        "commons": "angoche.jpg"
       }
     ]
   },
@@ -481,7 +481,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:572x600:71becc16522934f5",
+    "contentHash": "jpg:572x600:ae4beb0317fcc5f7",
     "alternatives": [
       {
         "file": "catandica.jpg",
@@ -510,7 +510,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x400:95bcd1902be60ed6",
+    "contentHash": "jpg:600x400:f4dabc412c14cfe1",
     "alternatives": [
       {
         "file": "chibuto.jpg",
@@ -531,7 +531,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x360:968a5099aca45144",
+    "contentHash": "jpg:600x360:72bc8ee93c3b2e19",
     "alternatives": [
       {
         "file": "chimoio.alt1.jpg",
@@ -556,7 +556,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:b28cb185022e9178",
+    "contentHash": "jpg:600x450:331341f79270ec8a",
     "alternatives": [
       {
         "file": "chinde.alt2.svg",
@@ -585,7 +585,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:f2978092c8d4ad27",
+    "contentHash": "jpg:600x450:66d179ab2c14a748",
     "alternatives": [
       {
         "file": "cuamba.jpg",
@@ -606,7 +606,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x273:bf5c1a7c179fad8b",
+    "contentHash": "jpg:600x273:4f6e19c2f36e02c2",
     "alternatives": [
       {
         "file": "gurue.jpg",
@@ -627,7 +627,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x551:da66e66b48d27c79",
+    "contentHash": "jpg:600x551:f2e81be7815fdaa1",
     "alternatives": [
       {
         "file": "kwekwe.jpg",

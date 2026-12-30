@@ -4557,23 +4557,23 @@
     ]
   },
   {
-    "name": "Avadi",
+    "name": "Mumbai",
     "region": "India",
-    "lat": 13.12,
-    "lon": 80.1,
-    "file": "",
+    "lat": 19.075833333,
+    "lon": 72.8775,
+    "file": "Emblem of Mumbai.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/in/media/coats/avadi.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:729x800:4943b6065fdaf82c",
+    "localPath": "data/in/media/coats/mumbai.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x600:0a3b58c0815427e6",
     "alternatives": [
       {
-        "file": "avadi.png",
-        "commons": "avadi.png"
+        "file": "mumbai.jpg",
+        "commons": "mumbai.jpg"
       }
     ]
   },
@@ -4590,242 +4590,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:799cabec56195d2d",
+    "contentHash": "jpg:600x600:fc44f11299b8bd42",
     "alternatives": [
       {
         "file": "noida.jpg",
         "commons": "noida.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Tambaram",
-    "region": "India",
-    "lat": 12.93,
-    "lon": 80.11,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/in/media/coats/tambaram.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:729x800:4943b6065fdaf82c",
-    "alternatives": [
-      {
-        "file": "tambaram.png",
-        "commons": "tambaram.png"
-      }
-    ]
-  },
-  {
-    "name": "Tiruchirappalli",
-    "region": "India",
-    "lat": 10.826944444,
-    "lon": 78.692777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/in/media/coats/tiruchirappalli.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:729x800:4943b6065fdaf82c",
-    "alternatives": [
-      {
-        "file": "tiruchirappalli.png",
-        "commons": "tiruchirappalli.png"
-      }
-    ]
-  },
-  {
-    "name": "Tiruppur",
-    "region": "India",
-    "lat": 11.1075,
-    "lon": 77.3398,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/in/media/coats/tiruppur.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:729x800:4943b6065fdaf82c",
-    "alternatives": [
-      {
-        "file": "tiruppur.png",
-        "commons": "tiruppur.png"
-      }
-    ]
-  },
-  {
-    "name": "Anakaputhur",
-    "region": "India",
-    "lat": 12.9828,
-    "lon": 80.1264,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/in/media/coats/anakaputhur.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:729x800:4943b6065fdaf82c",
-    "alternatives": [
-      {
-        "file": "anakaputhur.png",
-        "commons": "anakaputhur.png"
-      }
-    ]
-  },
-  {
-    "name": "Dhandera",
-    "region": "India",
-    "lat": 29.84,
-    "lon": 77.89,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/in/media/coats/dhandera.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:793x800:8a124b789f26d216",
-    "alternatives": [
-      {
-        "file": "dhandera.png",
-        "commons": "dhandera.png"
-      }
-    ]
-  },
-  {
-    "name": "Dineshpur",
-    "region": "India",
-    "lat": 28.98,
-    "lon": 79.4,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/in/media/coats/dineshpur.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:793x800:8a124b789f26d216",
-    "alternatives": [
-      {
-        "file": "dineshpur.png",
-        "commons": "dineshpur.png"
-      }
-    ]
-  },
-  {
-    "name": "Dogadda",
-    "region": "India",
-    "lat": 29.8,
-    "lon": 78.62,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/in/media/coats/dogadda.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:793x800:8a124b789f26d216",
-    "alternatives": [
-      {
-        "file": "dogadda.png",
-        "commons": "dogadda.png"
-      }
-    ]
-  },
-  {
-    "name": "Dum Dum",
-    "region": "India",
-    "lat": 22.633333333,
-    "lon": 88.422777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/in/media/coats/dum-dum.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x663:169006f433479814",
-    "alternatives": [
-      {
-        "file": "dum-dum.png",
-        "commons": "dum-dum.png"
-      }
-    ]
-  },
-  {
-    "name": "Gadarpur",
-    "region": "India",
-    "lat": 29.0437,
-    "lon": 79.2465,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/in/media/coats/gadarpur.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:793x800:8a124b789f26d216",
-    "alternatives": [
-      {
-        "file": "gadarpur.png",
-        "commons": "gadarpur.png"
-      }
-    ]
-  },
-  {
-    "name": "Krishnagiri",
-    "region": "India",
-    "lat": 12.533333333,
-    "lon": 78.233333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/in/media/coats/krishnagiri.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:729x800:4943b6065fdaf82c",
-    "alternatives": [
-      {
-        "file": "krishnagiri.png",
-        "commons": "krishnagiri.png"
-      }
-    ]
-  },
-  {
-    "name": "Madambakkam",
-    "region": "India",
-    "lat": 12.903848,
-    "lon": 80.15861,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/in/media/coats/madambakkam.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:729x800:4943b6065fdaf82c",
-    "alternatives": [
-      {
-        "file": "madambakkam.png",
-        "commons": "madambakkam.png"
       }
     ]
   },
@@ -4842,11 +4611,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:484ead9e4a40aa74",
+    "contentHash": "jpg:600x600:385031857a50f7df",
     "alternatives": [
       {
         "file": "raebareli.jpg",
         "commons": "raebareli.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Avadi",
+    "region": "India",
+    "lat": 13.12,
+    "lon": 80.1,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/in/media/coats/avadi.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:546x600:bc81673a5c9f7f0f",
+    "alternatives": [
+      {
+        "file": "avadi.jpg",
+        "commons": "avadi.jpg"
       }
     ]
   },
@@ -4863,7 +4653,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x273:3ce4dc2d5e4078d3",
+    "contentHash": "jpg:600x273:dcf3eff2f96a84d0",
     "alternatives": [
       {
         "file": "barwani.jpg",
@@ -4884,7 +4674,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x399:109d81f4aee2d0bd",
+    "contentHash": "jpg:600x399:ffd71509bc11c3f2",
     "alternatives": [
       {
         "file": "bathinda.jpg",
@@ -4905,7 +4695,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x360:ebd7c6a76515b530",
+    "contentHash": "jpg:600x360:bd0278ff2e978663",
     "alternatives": [
       {
         "file": "bhuj.jpg",
@@ -4921,16 +4711,16 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/in/media/coats/malappuram.png",
+    "localPath": "data/in/media/coats/malappuram.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x416:b0d7bc6eb14dbf06",
+    "contentHash": "jpg:600x312:c1874ec39003672d",
     "alternatives": [
       {
-        "file": "malappuram.png",
-        "commons": "malappuram.png"
+        "file": "malappuram.jpg",
+        "commons": "malappuram.jpg"
       }
     ]
   },
@@ -4947,7 +4737,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:ad327acc9e95b77e",
+    "contentHash": "jpg:600x337:40aee32739dade61",
     "alternatives": [
       {
         "file": "moradabad.jpg",
@@ -4968,8 +4758,12 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:569x600:07c46242fe4ea996",
+    "contentHash": "jpg:569x600:af55a7a4c8154362",
     "alternatives": [
+      {
+        "file": "navi-mumbai.alt1.jpg",
+        "commons": "navi-mumbai.alt1.jpg"
+      },
       {
         "file": "navi-mumbai.jpg",
         "commons": "navi-mumbai.jpg"
@@ -4989,7 +4783,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x399:109d81f4aee2d0bd",
+    "contentHash": "jpg:600x399:ffd71509bc11c3f2",
     "alternatives": [
       {
         "file": "phagwara.jpg",
@@ -5010,7 +4804,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:571x600:b66221f6665c6eab",
+    "contentHash": "jpg:571x600:b358f4197df9b8e7",
     "alternatives": [
       {
         "file": "pondicherry.jpg",
@@ -5031,7 +4825,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x596:97cf46e06ce71282",
+    "contentHash": "jpg:600x596:d857c3c10e82098b",
     "alternatives": [
       {
         "file": "rampur.jpg",
@@ -5052,11 +4846,74 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x399:19d9e551c0b89eba",
+    "contentHash": "jpg:600x399:7f89a6d462609649",
     "alternatives": [
       {
         "file": "rishikesh.jpg",
         "commons": "rishikesh.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tambaram",
+    "region": "India",
+    "lat": 12.93,
+    "lon": 80.11,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/in/media/coats/tambaram.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:546x600:bc81673a5c9f7f0f",
+    "alternatives": [
+      {
+        "file": "tambaram.jpg",
+        "commons": "tambaram.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tiruchirappalli",
+    "region": "India",
+    "lat": 10.826944444,
+    "lon": 78.692777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/in/media/coats/tiruchirappalli.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:546x600:bc81673a5c9f7f0f",
+    "alternatives": [
+      {
+        "file": "tiruchirappalli.jpg",
+        "commons": "tiruchirappalli.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tiruppur",
+    "region": "India",
+    "lat": 11.1075,
+    "lon": 77.3398,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/in/media/coats/tiruppur.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:546x600:bc81673a5c9f7f0f",
+    "alternatives": [
+      {
+        "file": "tiruppur.jpg",
+        "commons": "tiruppur.jpg"
       }
     ]
   },
@@ -5073,11 +4930,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:489x600:5a929d3cdfc6aef1",
+    "contentHash": "jpg:489x600:223f00e4b39b7ee3",
     "alternatives": [
       {
         "file": "vasco-da-gama.jpg",
         "commons": "vasco-da-gama.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Anakaputhur",
+    "region": "India",
+    "lat": 12.9828,
+    "lon": 80.1264,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/in/media/coats/anakaputhur.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:546x600:bc81673a5c9f7f0f",
+    "alternatives": [
+      {
+        "file": "anakaputhur.jpg",
+        "commons": "anakaputhur.jpg"
       }
     ]
   },
@@ -5094,11 +4972,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x378:22ecc95816cc344e",
+    "contentHash": "jpg:600x378:65e3d5fbdbf502dd",
     "alternatives": [
       {
         "file": "bangarmau.jpg",
         "commons": "bangarmau.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dhandera",
+    "region": "India",
+    "lat": 29.84,
+    "lon": 77.89,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/in/media/coats/dhandera.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:594x600:f414f28b52550cf4",
+    "alternatives": [
+      {
+        "file": "dhandera.jpg",
+        "commons": "dhandera.jpg"
       }
     ]
   },
@@ -5115,11 +5014,137 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x548:0663d0728b0270f4",
+    "contentHash": "jpg:600x548:3661d0f268f8a24a",
     "alternatives": [
       {
         "file": "dhrangadhra.jpg",
         "commons": "dhrangadhra.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dineshpur",
+    "region": "India",
+    "lat": 28.98,
+    "lon": 79.4,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/in/media/coats/dineshpur.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:594x600:f414f28b52550cf4",
+    "alternatives": [
+      {
+        "file": "dineshpur.jpg",
+        "commons": "dineshpur.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dogadda",
+    "region": "India",
+    "lat": 29.8,
+    "lon": 78.62,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/in/media/coats/dogadda.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:594x600:f414f28b52550cf4",
+    "alternatives": [
+      {
+        "file": "dogadda.jpg",
+        "commons": "dogadda.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dum Dum",
+    "region": "India",
+    "lat": 22.633333333,
+    "lon": 88.422777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/in/media/coats/dum-dum.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x497:42ca6e61075eea8d",
+    "alternatives": [
+      {
+        "file": "dum-dum.jpg",
+        "commons": "dum-dum.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Gadarpur",
+    "region": "India",
+    "lat": 29.0437,
+    "lon": 79.2465,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/in/media/coats/gadarpur.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:594x600:f414f28b52550cf4",
+    "alternatives": [
+      {
+        "file": "gadarpur.jpg",
+        "commons": "gadarpur.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Krishnagiri",
+    "region": "India",
+    "lat": 12.533333333,
+    "lon": 78.233333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/in/media/coats/krishnagiri.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:546x600:bc81673a5c9f7f0f",
+    "alternatives": [
+      {
+        "file": "krishnagiri.jpg",
+        "commons": "krishnagiri.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Madambakkam",
+    "region": "India",
+    "lat": 12.903848,
+    "lon": 80.15861,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/in/media/coats/madambakkam.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:546x600:bc81673a5c9f7f0f",
+    "alternatives": [
+      {
+        "file": "madambakkam.jpg",
+        "commons": "madambakkam.jpg"
       }
     ]
   },
@@ -5136,7 +5161,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x466:5d468e5ee1941a3f",
+    "contentHash": "jpg:600x466:e84b8a592b8847ee",
     "alternatives": [
       {
         "file": "tirukoilur.jpg",
@@ -9285,22 +9310,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mumbai",
-    "region": "India",
-    "lat": 19.075833333,
-    "lon": 72.8775,
-    "file": "Emblem of Mumbai.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },

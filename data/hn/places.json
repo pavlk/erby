@@ -2331,27 +2331,6 @@
     ]
   },
   {
-    "name": "Lepaterique",
-    "region": "Honduras",
-    "lat": 14.064147222,
-    "lon": -87.469894444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/hn/media/coats/lepaterique.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:587x800:a6b90b00e0811ef3",
-    "alternatives": [
-      {
-        "file": "lepaterique.png",
-        "commons": "lepaterique.png"
-      }
-    ]
-  },
-  {
     "name": "Comayagua",
     "region": "Honduras",
     "lat": 14.452766666,
@@ -2364,7 +2343,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:417x600:9dfc7b96df16f046",
+    "contentHash": "jpg:417x600:dd28638c6803e85e",
     "alternatives": [
       {
         "file": "comayagua.jpg",
@@ -2385,7 +2364,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:565x600:64c4825609927fe1",
+    "contentHash": "jpg:565x600:c83a096faf11abc7",
     "alternatives": [
       {
         "file": "santa-rosa-de-copan.jpg",
@@ -2406,11 +2385,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:492x600:d8239b4fb316db20",
+    "contentHash": "jpg:492x600:68420d7f97a123ce",
     "alternatives": [
       {
         "file": "jesus-de-otoro.jpg",
         "commons": "jesus-de-otoro.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Lepaterique",
+    "region": "Honduras",
+    "lat": 14.064147222,
+    "lon": -87.469894444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/hn/media/coats/lepaterique.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:440x600:76e79c2852cf4266",
+    "alternatives": [
+      {
+        "file": "lepaterique.jpg",
+        "commons": "lepaterique.jpg"
       }
     ]
   },
@@ -2427,7 +2427,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:520x600:e9960c70c88b8993",
+    "contentHash": "jpg:520x600:7058b5813f81b18e",
     "alternatives": [
       {
         "file": "llano-largo.jpg",
@@ -2448,7 +2448,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:528x600:e00fba3573ff1ddf",
+    "contentHash": "jpg:528x600:e984ae8eb119e621",
     "alternatives": [
       {
         "file": "trojas.jpg",

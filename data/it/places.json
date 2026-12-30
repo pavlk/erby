@@ -19,8 +19,8 @@
         "commons": "alviano.svg"
       },
       {
-        "file": "alviano.alt1.png",
-        "commons": "alviano.alt1.png"
+        "file": "alviano.alt1.jpg",
+        "commons": "alviano.alt1.jpg"
       }
     ]
   },
@@ -156,8 +156,8 @@
         "commons": "avigliano-umbro.svg"
       },
       {
-        "file": "avigliano-umbro.alt1.png",
-        "commons": "avigliano-umbro.alt1.png"
+        "file": "avigliano-umbro.alt1.jpg",
+        "commons": "avigliano-umbro.alt1.jpg"
       }
     ]
   },
@@ -433,6 +433,27 @@
     ]
   },
   {
+    "name": "Forlì",
+    "region": "provincia di Forlì-Cesena",
+    "lat": 44.222777777,
+    "lon": 12.041388888,
+    "file": "Forlì-Stemma.svg",
+    "flagFile": "Flag of Forlì.svg",
+    "tier": "town",
+    "localPath": "data/it/media/coats/forlì.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6f600b047b0966cf",
+    "alternatives": [
+      {
+        "file": "forlì.svg",
+        "commons": "forlì.svg"
+      }
+    ]
+  },
+  {
     "name": "Imola",
     "region": "città metropolitana di Bologna",
     "lat": 44.353055555,
@@ -458,6 +479,69 @@
       {
         "file": "imola.alt2.svg",
         "commons": "imola.alt2.svg"
+      }
+    ]
+  },
+  {
+    "name": "L'Aquila",
+    "region": "provincia dell'Aquila",
+    "lat": 42.354008333,
+    "lon": 13.391991666,
+    "file": "L'Aquila-Stemma.svg",
+    "flagFile": "Flag of L'Aquila.svg",
+    "tier": "town",
+    "localPath": "data/it/media/coats/l-aquila.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:beced265d7d29c77",
+    "alternatives": [
+      {
+        "file": "l-aquila.svg",
+        "commons": "l-aquila.svg"
+      }
+    ]
+  },
+  {
+    "name": "Loreto",
+    "region": "Governo del Commissariato della S. Casa di Loreto",
+    "lat": 43.4403,
+    "lon": 13.607430555,
+    "file": "Loreto-Stemma.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/it/media/coats/loreto.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:bdb0640eb8936ebe",
+    "alternatives": [
+      {
+        "file": "loreto.svg",
+        "commons": "loreto.svg"
+      }
+    ]
+  },
+  {
+    "name": "Merano",
+    "region": "provincia autonoma di Bolzano",
+    "lat": 46.669555,
+    "lon": 11.159419,
+    "file": "ITA Merano COA.svg",
+    "flagFile": "Flagge Meran.svg",
+    "tier": "town",
+    "localPath": "data/it/media/coats/merano.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:398b874fa8639155",
+    "alternatives": [
+      {
+        "file": "merano.svg",
+        "commons": "merano.svg"
       }
     ]
   },
@@ -500,6 +584,27 @@
       {
         "file": "milano.svg",
         "commons": "milano.svg"
+      }
+    ]
+  },
+  {
+    "name": "Molfetta",
+    "region": "città metropolitana di Bari",
+    "lat": 41.2,
+    "lon": 16.6,
+    "file": "Molfetta-Stemma.svg",
+    "flagFile": "Flag of Molfetta.png",
+    "tier": "town",
+    "localPath": "data/it/media/coats/molfetta.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:fc12704e5944365c",
+    "alternatives": [
+      {
+        "file": "molfetta.svg",
+        "commons": "molfetta.svg"
       }
     ]
   },
@@ -773,6 +878,27 @@
       {
         "file": "caggiole.svg",
         "commons": "caggiole.svg"
+      }
+    ]
+  },
+  {
+    "name": "Candia Lomellina",
+    "region": "provincia di Pavia",
+    "lat": 45.183333333,
+    "lon": 8.6,
+    "file": "Candia-Stema.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/candia-lomellina.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b502ff05f743f8fe",
+    "alternatives": [
+      {
+        "file": "candia-lomellina.svg",
+        "commons": "candia-lomellina.svg"
       }
     ]
   },
@@ -1176,6 +1302,132 @@
     ]
   },
   {
+    "name": "Ville d'Anaunia",
+    "region": "provincia autonoma di Trento",
+    "lat": 46.316666666,
+    "lon": 11.05,
+    "file": "Ville d'Anaunia-Stemma.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/ville-d-anaunia.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f1ef545600c0727a",
+    "alternatives": [
+      {
+        "file": "ville-d-anaunia.svg",
+        "commons": "ville-d-anaunia.svg"
+      }
+    ]
+  },
+  {
+    "name": "Vimercate",
+    "region": "provincia di Monza e della Brianza",
+    "lat": 45.616666666,
+    "lon": 9.366666666,
+    "file": "Vimercate-Stemma.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/vimercate.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4e5f211af242d515",
+    "alternatives": [
+      {
+        "file": "vimercate.svg",
+        "commons": "vimercate.svg"
+      }
+    ]
+  },
+  {
+    "name": "Vinadio",
+    "region": "provincia di Cuneo",
+    "lat": 44.3,
+    "lon": 7.166666666,
+    "file": "Vinadio-Stemma.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/vinadio.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cce7afb2dd43c2eb",
+    "alternatives": [
+      {
+        "file": "vinadio.svg",
+        "commons": "vinadio.svg"
+      }
+    ]
+  },
+  {
+    "name": "Vinchio",
+    "region": "provincia di Asti",
+    "lat": 44.811944444,
+    "lon": 8.321944444,
+    "file": "Vinchio-Stemma.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/vinchio.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c3cf93d6c989d4d0",
+    "alternatives": [
+      {
+        "file": "vinchio.svg",
+        "commons": "vinchio.svg"
+      }
+    ]
+  },
+  {
+    "name": "Viola",
+    "region": "provincia di Cuneo",
+    "lat": 44.283333333,
+    "lon": 7.966666666,
+    "file": "Viola (Italia)-Stemma.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/viola.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:88c7d82b577b0441",
+    "alternatives": [
+      {
+        "file": "viola.svg",
+        "commons": "viola.svg"
+      }
+    ]
+  },
+  {
+    "name": "Vipiteno",
+    "region": "provincia autonoma di Bolzano",
+    "lat": 46.896324,
+    "lon": 11.43194,
+    "file": "Vipiteno-Stemma.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/vipiteno.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b4ef3aa43a091cb9",
+    "alternatives": [
+      {
+        "file": "vipiteno.svg",
+        "commons": "vipiteno.svg"
+      }
+    ]
+  },
+  {
     "name": "abbazia di San Lorenzo a Coltibuono",
     "region": "Gaiole in Chianti",
     "lat": 43.49494,
@@ -1218,6 +1470,48 @@
     ]
   },
   {
+    "name": "città metropolitana di Palermo",
+    "region": "Sicilia",
+    "lat": 38.11555556,
+    "lon": 13.36138889,
+    "file": "Provincia di Palermo-Stemma.svg",
+    "flagFile": "Flag of the Province of Palermo.svg",
+    "tier": "village",
+    "localPath": "data/it/media/coats/città-metropolitana-di-palermo.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f5c65c83037b89e7",
+    "alternatives": [
+      {
+        "file": "città-metropolitana-di-palermo.svg",
+        "commons": "città-metropolitana-di-palermo.svg"
+      }
+    ]
+  },
+  {
+    "name": "libero consorzio comunale di Agrigento",
+    "region": "Sicilia",
+    "lat": 37.32166667,
+    "lon": 13.58944444,
+    "file": "Provincia di Agrigento-Stemma.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/libero-consorzio-comunale-di-agrigento.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8e314c6dff626ac1",
+    "alternatives": [
+      {
+        "file": "libero-consorzio-comunale-di-agrigento.svg",
+        "commons": "libero-consorzio-comunale-di-agrigento.svg"
+      }
+    ]
+  },
+  {
     "name": "passo Pordoi",
     "region": "Canazei",
     "lat": 46.48772,
@@ -1239,48 +1533,6 @@
     ]
   },
   {
-    "name": "Alessandria",
-    "region": "provincia di Alessandria",
-    "lat": 44.913330555,
-    "lon": 8.62,
-    "file": "Alessandria-Stemma.svg",
-    "flagFile": "Flag of Alessandria.svg",
-    "tier": "town",
-    "localPath": "data/it/media/coats/alessandria.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:800x677:15f6297ba0d14fc6",
-    "alternatives": [
-      {
-        "file": "alessandria.png",
-        "commons": "alessandria.png"
-      }
-    ]
-  },
-  {
-    "name": "Arrone",
-    "region": "governo di Terni",
-    "lat": 42.58283625,
-    "lon": 12.76915771,
-    "file": "Arrone-Stemma.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/it/media/coats/arrone.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:526x800:c17d3dd2f2fe0936",
-    "alternatives": [
-      {
-        "file": "arrone.alt1.png",
-        "commons": "arrone.alt1.png"
-      }
-    ]
-  },
-  {
     "name": "Avellino",
     "region": "Avellino",
     "lat": 40.91494,
@@ -1293,7 +1545,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "avellino.alt3.svg",
@@ -1318,52 +1570,6 @@
     ]
   },
   {
-    "name": "Biella",
-    "region": "provincia di Biella",
-    "lat": 45.566388888,
-    "lon": 8.053333333,
-    "file": "Biella-Stemma.svg",
-    "flagFile": "Biella-Bandiera.svg",
-    "tier": "town",
-    "localPath": "data/it/media/coats/biella.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:624x800:963db102a18a7a31",
-    "alternatives": [
-      {
-        "file": "biella.png",
-        "commons": "biella.png"
-      }
-    ]
-  },
-  {
-    "name": "Bressanone",
-    "region": "Bressanone",
-    "lat": 46.716413,
-    "lon": 11.657792,
-    "file": "Bressanone-Stemma.svg",
-    "flagFile": "Bandiera di Bressanone.png",
-    "tier": "town",
-    "localPath": "data/it/media/coats/bressanone.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:689x800:a15ab927db1a86bc",
-    "alternatives": [
-      {
-        "file": "bressanone.alt1.svg",
-        "commons": "bressanone.alt1.svg"
-      },
-      {
-        "file": "bressanone.png",
-        "commons": "bressanone.png"
-      }
-    ]
-  },
-  {
     "name": "Caserta",
     "region": "provincia di Caserta",
     "lat": 41.066667,
@@ -1376,7 +1582,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "caserta.alt3.svg",
@@ -1413,7 +1619,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "castellammare-di-stabia.alt1.svg",
@@ -1422,64 +1628,6 @@
       {
         "file": "castellammare-di-stabia.jpg",
         "commons": "castellammare-di-stabia.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Cesena",
-    "region": "provincia di Forlì-Cesena",
-    "lat": 44.133333333,
-    "lon": 12.233333333,
-    "file": "Cesena-Stemma (Ufficiale).svg",
-    "flagFile": "Flag of Cesena.svg",
-    "tier": "town",
-    "localPath": "data/it/media/coats/cesena.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:668x800:a8c748a2473f367a",
-    "alternatives": [
-      {
-        "file": "cesena.alt2.svg",
-        "commons": "cesena.alt2.svg"
-      },
-      {
-        "file": "cesena.alt1.svg",
-        "commons": "cesena.alt1.svg"
-      },
-      {
-        "file": "cesena.png",
-        "commons": "cesena.png"
-      }
-    ]
-  },
-  {
-    "name": "Cortina d'Ampezzo",
-    "region": "provincia di Belluno",
-    "lat": 46.538333,
-    "lon": 12.137351,
-    "file": "Cortina d'Ampezzo-Stemma.svg",
-    "flagFile": "Cortina d'Ampezzo-Bandiera.svg",
-    "tier": "town",
-    "localPath": "data/it/media/coats/cortina-d-ampezzo.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:594x800:df650b0c47cff4d3",
-    "alternatives": [
-      {
-        "file": "cortina-d-ampezzo.alt2.svg",
-        "commons": "cortina-d-ampezzo.alt2.svg"
-      },
-      {
-        "file": "cortina-d-ampezzo.alt1.png",
-        "commons": "cortina-d-ampezzo.alt1.png"
-      },
-      {
-        "file": "cortina-d-ampezzo.png",
-        "commons": "cortina-d-ampezzo.png"
       }
     ]
   },
@@ -1496,7 +1644,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "crotone.alt1.svg",
@@ -1525,7 +1673,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "faenza.alt1.svg",
@@ -1550,74 +1698,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "imperia.jpg",
         "commons": "imperia.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Lecce",
-    "region": "provincia di Lecce",
-    "lat": 40.352011111,
-    "lon": 18.169138888,
-    "file": "Lecce-Stemma.svg",
-    "flagFile": "Flag of Lecce.svg",
-    "tier": "town",
-    "localPath": "data/it/media/coats/lecce.png",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:463x800:4dec0a279c9323d5",
-    "alternatives": [
-      {
-        "file": "lecce.png",
-        "commons": "lecce.png"
-      }
-    ]
-  },
-  {
-    "name": "Modena",
-    "region": "provincia di Modena",
-    "lat": 44.64582,
-    "lon": 10.92572,
-    "file": "Modena-Stemma.svg",
-    "flagFile": "Flag of Modena.svg",
-    "tier": "town",
-    "localPath": "data/it/media/coats/modena.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:717x800:c835d76fd7076d6f",
-    "alternatives": [
-      {
-        "file": "modena.png",
-        "commons": "modena.png"
-      }
-    ]
-  },
-  {
-    "name": "Nocera Umbra",
-    "region": "governo di Nocera",
-    "lat": 43.11128406,
-    "lon": 12.79009171,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/it/media/coats/nocera-umbra.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:526x800:c17d3dd2f2fe0936",
-    "alternatives": [
-      {
-        "file": "nocera-umbra.png",
-        "commons": "nocera-umbra.png"
       }
     ]
   },
@@ -1634,7 +1719,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "pisa.jpg",
@@ -1655,95 +1740,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "trieste.jpg",
         "commons": "trieste.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Verbania",
-    "region": "provincia del Verbano-Cusio-Ossola",
-    "lat": 45.922777777,
-    "lon": 8.551944444,
-    "file": "Verbania-Stemma.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/it/media/coats/verbania.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:481x800:4ddb208692ad7d86",
-    "alternatives": [
-      {
-        "file": "verbania.png",
-        "commons": "verbania.png"
-      }
-    ]
-  },
-  {
-    "name": "Campitelli",
-    "region": "Roma Capitale",
-    "lat": 41.88803,
-    "lon": 12.486391,
-    "file": "CoA Rione X Campitelli.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/it/media/coats/campitelli.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:660x800:fa3313542d49b942",
-    "alternatives": [
-      {
-        "file": "campitelli.png",
-        "commons": "campitelli.png"
-      }
-    ]
-  },
-  {
-    "name": "Cardinale",
-    "region": "provincia di Catanzaro",
-    "lat": 38.65,
-    "lon": 16.383333333,
-    "file": "Cardinale (Italia)-Stemma.svg",
-    "flagFile": "Cardinale (Italia)-Gonfalone.svg",
-    "tier": "village",
-    "localPath": "data/it/media/coats/cardinale.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:650x800:619487fafdd98ccf",
-    "alternatives": [
-      {
-        "file": "cardinale.png",
-        "commons": "cardinale.png"
-      }
-    ]
-  },
-  {
-    "name": "Isola di Linosa",
-    "region": "provincia di Agrigento",
-    "lat": 35.85918,
-    "lon": 12.86272,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/it/media/coats/isola-di-linosa.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:522x800:1dbd2a94091af93f",
-    "alternatives": [
-      {
-        "file": "isola-di-linosa.png",
-        "commons": "isola-di-linosa.png"
       }
     ]
   },
@@ -1760,32 +1761,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:babc8650bb81f88e",
+    "contentHash": "jpg:600x600:3fe4b91a45d9dc79",
     "alternatives": [
       {
         "file": "lavagna.jpg",
         "commons": "lavagna.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Ognina",
-    "region": "Siracusa",
-    "lat": 36.982,
-    "lon": 15.2587,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/it/media/coats/ognina.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:644x800:5b90775f5198edba",
-    "alternatives": [
-      {
-        "file": "ognina.png",
-        "commons": "ognina.png"
       }
     ]
   },
@@ -1802,7 +1782,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:87a749d00f78989e",
+    "contentHash": "jpg:600x600:7dbedf70157d4dab",
     "alternatives": [
       {
         "file": "saint-christophe.jpg",
@@ -1811,23 +1791,44 @@
     ]
   },
   {
-    "name": "San Benedetto del Querceto",
-    "region": "Monterenzio",
-    "lat": 44.25588,
-    "lon": 11.37635,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/it/media/coats/san-benedetto-del-querceto.png",
+    "name": "Alessandria",
+    "region": "provincia di Alessandria",
+    "lat": 44.913330555,
+    "lon": 8.62,
+    "file": "Alessandria-Stemma.svg",
+    "flagFile": "Flag of Alessandria.svg",
+    "tier": "town",
+    "localPath": "data/it/media/coats/alessandria.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:624x800:f5cb52235edecf86",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x507:afe896bd62d0fa0e",
     "alternatives": [
       {
-        "file": "san-benedetto-del-querceto.png",
-        "commons": "san-benedetto-del-querceto.png"
+        "file": "alessandria.jpg",
+        "commons": "alessandria.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Arrone",
+    "region": "governo di Terni",
+    "lat": 42.58283625,
+    "lon": 12.76915771,
+    "file": "Arrone-Stemma.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/it/media/coats/arrone.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:394x600:d9fe7ef87cef80fd",
+    "alternatives": [
+      {
+        "file": "arrone.alt1.jpg",
+        "commons": "arrone.alt1.jpg"
       }
     ]
   },
@@ -1839,12 +1840,12 @@
     "file": "Benevento-Stemma.svg",
     "flagFile": "Flag of Benevento.svg",
     "tier": "town",
-    "localPath": "data/it/media/coats/benevento.png",
+    "localPath": "data/it/media/coats/benevento.jpg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:800x398:a6f4141fd0ad96c7",
+    "contentHash": "jpg:600x298:2a35080039c96e6a",
     "alternatives": [
       {
         "file": "benevento.alt3.svg",
@@ -1859,8 +1860,112 @@
         "commons": "benevento.alt2.svg"
       },
       {
-        "file": "benevento.png",
-        "commons": "benevento.png"
+        "file": "benevento.jpg",
+        "commons": "benevento.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Biella",
+    "region": "provincia di Biella",
+    "lat": 45.566388888,
+    "lon": 8.053333333,
+    "file": "Biella-Stemma.svg",
+    "flagFile": "Biella-Bandiera.svg",
+    "tier": "town",
+    "localPath": "data/it/media/coats/biella.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:468x600:141a49a4aa1a5325",
+    "alternatives": [
+      {
+        "file": "biella.jpg",
+        "commons": "biella.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bressanone",
+    "region": "Bressanone",
+    "lat": 46.716413,
+    "lon": 11.657792,
+    "file": "Bressanone-Stemma.svg",
+    "flagFile": "Bandiera di Bressanone.png",
+    "tier": "town",
+    "localPath": "data/it/media/coats/bressanone.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:516x600:6b257bf1db9f3c5d",
+    "alternatives": [
+      {
+        "file": "bressanone.alt1.svg",
+        "commons": "bressanone.alt1.svg"
+      },
+      {
+        "file": "bressanone.jpg",
+        "commons": "bressanone.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cesena",
+    "region": "provincia di Forlì-Cesena",
+    "lat": 44.133333333,
+    "lon": 12.233333333,
+    "file": "Cesena-Stemma (Ufficiale).svg",
+    "flagFile": "Flag of Cesena.svg",
+    "tier": "town",
+    "localPath": "data/it/media/coats/cesena.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:501x600:cc042d1c8b73d5d8",
+    "alternatives": [
+      {
+        "file": "cesena.alt2.svg",
+        "commons": "cesena.alt2.svg"
+      },
+      {
+        "file": "cesena.alt1.svg",
+        "commons": "cesena.alt1.svg"
+      },
+      {
+        "file": "cesena.jpg",
+        "commons": "cesena.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cortina d'Ampezzo",
+    "region": "provincia di Belluno",
+    "lat": 46.538333,
+    "lon": 12.137351,
+    "file": "Cortina d'Ampezzo-Stemma.svg",
+    "flagFile": "Cortina d'Ampezzo-Bandiera.svg",
+    "tier": "town",
+    "localPath": "data/it/media/coats/cortina-d-ampezzo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:445x600:2eb2d0c79cfcc727",
+    "alternatives": [
+      {
+        "file": "cortina-d-ampezzo.alt2.svg",
+        "commons": "cortina-d-ampezzo.alt2.svg"
+      },
+      {
+        "file": "cortina-d-ampezzo.alt1.jpg",
+        "commons": "cortina-d-ampezzo.alt1.jpg"
+      },
+      {
+        "file": "cortina-d-ampezzo.jpg",
+        "commons": "cortina-d-ampezzo.jpg"
       }
     ]
   },
@@ -1877,11 +1982,74 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:394x600:1177b36d66c7f250",
+    "contentHash": "jpg:394x600:8281bd5569acfb13",
     "alternatives": [
       {
         "file": "heraclia.jpg",
         "commons": "heraclia.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Lecce",
+    "region": "provincia di Lecce",
+    "lat": 40.352011111,
+    "lon": 18.169138888,
+    "file": "Lecce-Stemma.svg",
+    "flagFile": "Flag of Lecce.svg",
+    "tier": "town",
+    "localPath": "data/it/media/coats/lecce.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:347x600:1d21323e5b30c41b",
+    "alternatives": [
+      {
+        "file": "lecce.jpg",
+        "commons": "lecce.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Modena",
+    "region": "provincia di Modena",
+    "lat": 44.64582,
+    "lon": 10.92572,
+    "file": "Modena-Stemma.svg",
+    "flagFile": "Flag of Modena.svg",
+    "tier": "town",
+    "localPath": "data/it/media/coats/modena.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:537x600:e96546916871578d",
+    "alternatives": [
+      {
+        "file": "modena.jpg",
+        "commons": "modena.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Nocera Umbra",
+    "region": "governo di Nocera",
+    "lat": 43.11128406,
+    "lon": 12.79009171,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/it/media/coats/nocera-umbra.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:394x600:d9fe7ef87cef80fd",
+    "alternatives": [
+      {
+        "file": "nocera-umbra.jpg",
+        "commons": "nocera-umbra.jpg"
       }
     ]
   },
@@ -1898,11 +2066,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:394x600:1177b36d66c7f250",
+    "contentHash": "jpg:394x600:8281bd5569acfb13",
     "alternatives": [
       {
         "file": "venezia.jpg",
         "commons": "venezia.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Verbania",
+    "region": "provincia del Verbano-Cusio-Ossola",
+    "lat": 45.922777777,
+    "lon": 8.551944444,
+    "file": "Verbania-Stemma.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/it/media/coats/verbania.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:360x600:e6316bf5a4033d39",
+    "alternatives": [
+      {
+        "file": "verbania.jpg",
+        "commons": "verbania.jpg"
       }
     ]
   },
@@ -1919,7 +2108,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:394x600:1177b36d66c7f250",
+    "contentHash": "jpg:394x600:8281bd5569acfb13",
     "alternatives": [
       {
         "file": "ammiana.jpg",
@@ -1940,11 +2129,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:394x600:1177b36d66c7f250",
+    "contentHash": "jpg:394x600:8281bd5569acfb13",
     "alternatives": [
       {
         "file": "bibione.jpg",
         "commons": "bibione.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Campitelli",
+    "region": "Roma Capitale",
+    "lat": 41.88803,
+    "lon": 12.486391,
+    "file": "CoA Rione X Campitelli.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/campitelli.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:495x600:31dc175c2f943f84",
+    "alternatives": [
+      {
+        "file": "campitelli.jpg",
+        "commons": "campitelli.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cardinale",
+    "region": "provincia di Catanzaro",
+    "lat": 38.65,
+    "lon": 16.383333333,
+    "file": "Cardinale (Italia)-Stemma.svg",
+    "flagFile": "Cardinale (Italia)-Gonfalone.svg",
+    "tier": "village",
+    "localPath": "data/it/media/coats/cardinale.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:487x600:fe82764a6dca1253",
+    "alternatives": [
+      {
+        "file": "cardinale.jpg",
+        "commons": "cardinale.jpg"
       }
     ]
   },
@@ -1961,11 +2192,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:596x600:5f963d3d9d120b49",
+    "contentHash": "jpg:596x600:10c7f2976ac9894d",
     "alternatives": [
       {
         "file": "cosio-di-arroscia.jpg",
         "commons": "cosio-di-arroscia.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Isola di Linosa",
+    "region": "provincia di Agrigento",
+    "lat": 35.85918,
+    "lon": 12.86272,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/isola-di-linosa.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:391x600:7a3e6063ed8da2ac",
+    "alternatives": [
+      {
+        "file": "isola-di-linosa.jpg",
+        "commons": "isola-di-linosa.jpg"
       }
     ]
   },
@@ -1982,11 +2234,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:19960e7348638c7a",
+    "contentHash": "jpg:461x600:affc50be70e1fd91",
     "alternatives": [
       {
         "file": "nocera-dei-pagani.jpg",
         "commons": "nocera-dei-pagani.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ognina",
+    "region": "Siracusa",
+    "lat": 36.982,
+    "lon": 15.2587,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/ognina.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:483x600:3532947e614f152e",
+    "alternatives": [
+      {
+        "file": "ognina.jpg",
+        "commons": "ognina.jpg"
       }
     ]
   },
@@ -2003,7 +2276,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:397x600:e96499c235253b05",
+    "contentHash": "jpg:397x600:c09f578cb6fb6aa2",
     "alternatives": [
       {
         "file": "oristano.jpg",
@@ -2024,7 +2297,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:1db7cb1273f597a4",
+    "contentHash": "jpg:600x450:db626901bf9c2008",
     "alternatives": [
       {
         "file": "pistoia.jpg",
@@ -2045,7 +2318,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:83ecf80aa2b66d72",
+    "contentHash": "jpg:600x337:1be99771ce937ac4",
     "alternatives": [
       {
         "file": "quattro-castella.jpg",
@@ -2066,7 +2339,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:467x600:239b01770ee4fa38",
+    "contentHash": "jpg:467x600:940ed5b97c2bf920",
     "alternatives": [
       {
         "file": "rezzo.jpg",
@@ -2087,7 +2360,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x399:4610431cd5f1d2c6",
+    "contentHash": "jpg:600x399:654037ab18515ff6",
     "alternatives": [
       {
         "file": "rodengo-saiano.jpg",
@@ -2108,11 +2381,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x270:58fb2dbb3a38367c",
+    "contentHash": "jpg:600x270:bda7912c1c0e5c71",
     "alternatives": [
       {
         "file": "saint-nicolas.jpg",
         "commons": "saint-nicolas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Benedetto del Querceto",
+    "region": "Monterenzio",
+    "lat": 44.25588,
+    "lon": 11.37635,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/it/media/coats/san-benedetto-del-querceto.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:468x600:0c4833878c709957",
+    "alternatives": [
+      {
+        "file": "san-benedetto-del-querceto.jpg",
+        "commons": "san-benedetto-del-querceto.jpg"
       }
     ]
   },
@@ -2129,7 +2423,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x424:8397ae8ccb888da3",
+    "contentHash": "jpg:600x424:25aaa6dbefbcf756",
     "alternatives": [
       {
         "file": "settala.jpg",
@@ -2150,7 +2444,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:c3573c2e66eb515e",
+    "contentHash": "jpg:600x337:3ecece6074913598",
     "alternatives": [
       {
         "file": "zibido-san-giacomo.jpg",
@@ -2171,7 +2465,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x120:bb0065e8e86b5cd2",
+    "contentHash": "jpg:600x120:81a831093c1e6cd7",
     "alternatives": [
       {
         "file": "provincia-del-verbano-cusio-ossola.jpg",
@@ -2592,22 +2886,6 @@
     "alternatives": []
   },
   {
-    "name": "Forlì",
-    "region": "provincia di Forlì-Cesena",
-    "lat": 44.222777777,
-    "lon": 12.041388888,
-    "file": "Forlì-Stemma.svg",
-    "flagFile": "Flag of Forlì.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Giove",
     "region": "governo di Amelia",
     "lat": 42.50929184,
@@ -2720,22 +2998,6 @@
     "alternatives": []
   },
   {
-    "name": "L'Aquila",
-    "region": "provincia dell'Aquila",
-    "lat": 42.354008333,
-    "lon": 13.391991666,
-    "file": "L'Aquila-Stemma.svg",
-    "flagFile": "Flag of L'Aquila.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Latina",
     "region": "provincia di Latina",
     "lat": 41.467222222,
@@ -2780,22 +3042,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Loreto",
-    "region": "Governo del Commissariato della S. Casa di Loreto",
-    "lat": 43.4403,
-    "lon": 13.607430555,
-    "file": "Loreto-Stemma.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -2854,38 +3100,6 @@
     "lon": 13.453333333,
     "file": "Macerata-Stemma.svg",
     "flagFile": "Macerata-Bandiera (var).svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Merano",
-    "region": "provincia autonoma di Bolzano",
-    "lat": 46.669555,
-    "lon": 11.159419,
-    "file": "ITA Merano COA.svg",
-    "flagFile": "Flagge Meran.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Molfetta",
-    "region": "città metropolitana di Bari",
-    "lat": 41.2,
-    "lon": 16.6,
-    "file": "Molfetta-Stemma.svg",
-    "flagFile": "Flag of Molfetta.png",
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
@@ -9909,22 +10123,6 @@
     "lat": 46.476881,
     "lon": 11.771075,
     "file": "Canazei-Stemma.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Candia Lomellina",
-    "region": "provincia di Pavia",
-    "lat": 45.183333333,
-    "lon": 8.6,
-    "file": "Candia-Stema.svg",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
@@ -34176,43 +34374,11 @@
     "alternatives": []
   },
   {
-    "name": "Ville d'Anaunia",
-    "region": "provincia autonoma di Trento",
-    "lat": 46.316666666,
-    "lon": 11.05,
-    "file": "Ville d'Anaunia-Stemma.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Villeneuve",
     "region": "Valle d'Aosta",
     "lat": 45.702436111,
     "lon": 7.207591666,
     "file": "Villeneuve-Stemma.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vimercate",
-    "region": "provincia di Monza e della Brianza",
-    "lat": 45.616666666,
-    "lon": 9.366666666,
-    "file": "Vimercate-Stemma.svg",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
@@ -34230,70 +34396,6 @@
     "lon": 9.284444444,
     "file": "Vimodrone-Stemma.svg",
     "flagFile": "Vimodrone-Gonfalone.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vinadio",
-    "region": "provincia di Cuneo",
-    "lat": 44.3,
-    "lon": 7.166666666,
-    "file": "Vinadio-Stemma.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vinchio",
-    "region": "provincia di Asti",
-    "lat": 44.811944444,
-    "lon": 8.321944444,
-    "file": "Vinchio-Stemma.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Viola",
-    "region": "provincia di Cuneo",
-    "lat": 44.283333333,
-    "lon": 7.966666666,
-    "file": "Viola (Italia)-Stemma.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vipiteno",
-    "region": "provincia autonoma di Bolzano",
-    "lat": 46.896324,
-    "lon": 11.43194,
-    "file": "Vipiteno-Stemma.svg",
-    "flagFile": "",
     "tier": "village",
     "localPath": null,
     "coatQuality": "missing",
@@ -34784,22 +34886,6 @@
     "alternatives": []
   },
   {
-    "name": "città metropolitana di Palermo",
-    "region": "Sicilia",
-    "lat": 38.11555556,
-    "lon": 13.36138889,
-    "file": "Provincia di Palermo-Stemma.svg",
-    "flagFile": "Flag of the Province of Palermo.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "città metropolitana di Reggio Calabria",
     "region": "Calabria",
     "lat": 38.111111111,
@@ -34892,22 +34978,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "libero consorzio comunale di Agrigento",
-    "region": "Sicilia",
-    "lat": 37.32166667,
-    "lon": 13.58944444,
-    "file": "Provincia di Agrigento-Stemma.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },

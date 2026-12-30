@@ -145,8 +145,8 @@
         "commons": "alcobendas.svg"
       },
       {
-        "file": "alcobendas.alt1.png",
-        "commons": "alcobendas.alt1.png"
+        "file": "alcobendas.alt1.jpg",
+        "commons": "alcobendas.alt1.jpg"
       }
     ]
   },
@@ -333,8 +333,8 @@
         "commons": "aranjuez.svg"
       },
       {
-        "file": "aranjuez.alt1.png",
-        "commons": "aranjuez.alt1.png"
+        "file": "aranjuez.alt1.jpg",
+        "commons": "aranjuez.alt1.jpg"
       }
     ]
   },
@@ -442,8 +442,8 @@
         "commons": "arrecife.svg"
       },
       {
-        "file": "arrecife.alt1.png",
-        "commons": "arrecife.alt1.png"
+        "file": "arrecife.alt1.jpg",
+        "commons": "arrecife.alt1.jpg"
       }
     ]
   },
@@ -467,8 +467,8 @@
         "commons": "arroyomolinos.svg"
       },
       {
-        "file": "arroyomolinos.alt1.png",
-        "commons": "arroyomolinos.alt1.png"
+        "file": "arroyomolinos.alt1.jpg",
+        "commons": "arroyomolinos.alt1.jpg"
       }
     ]
   },
@@ -1082,6 +1082,27 @@
     ]
   },
   {
+    "name": "Canalda",
+    "region": "Odén",
+    "lat": 42.123016666,
+    "lon": 1.519138888,
+    "file": "Escut de Canalda.svg",
+    "flagFile": "Bandera de Canalda.svg",
+    "tier": "village",
+    "localPath": "data/es/media/coats/canalda.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:daecd553b12cacd2",
+    "alternatives": [
+      {
+        "file": "canalda.svg",
+        "commons": "canalda.svg"
+      }
+    ]
+  },
+  {
     "name": "Esquíroz",
     "region": "Galar",
     "lat": 42.77527778,
@@ -1208,224 +1229,6 @@
     ]
   },
   {
-    "name": "Alcántara",
-    "region": "provincia de Cáceres",
-    "lat": 39.718611111,
-    "lon": -6.883888888,
-    "file": "Escudo de Alcántara.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/es/media/coats/alcantara.png",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:451x800:98fd2162daa4005b",
-    "alternatives": [
-      {
-        "file": "alcantara.alt1.png",
-        "commons": "alcantara.alt1.png"
-      }
-    ]
-  },
-  {
-    "name": "Aranaz",
-    "region": "Merindad de Pamplona",
-    "lat": 43.196111111,
-    "lon": -1.724722222,
-    "file": "Escudo de Vera de Bidasoa.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/es/media/coats/aranaz.png",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:451x800:7c7adc144659ece1",
-    "alternatives": [
-      {
-        "file": "aranaz.alt1.png",
-        "commons": "aranaz.alt1.png"
-      }
-    ]
-  },
-  {
-    "name": "Arguedas",
-    "region": "Navarra",
-    "lat": 42.176944444,
-    "lon": -1.598333333,
-    "file": "Escudo de Arguedas.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/es/media/coats/arguedas.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:631x800:33d5f3c02b5b1bf9",
-    "alternatives": [
-      {
-        "file": "arguedas.alt1.png",
-        "commons": "arguedas.alt1.png"
-      }
-    ]
-  },
-  {
-    "name": "Arruazu",
-    "region": "Navarra",
-    "lat": 42.922,
-    "lon": -1.999,
-    "file": "Escudo de Arruazu.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/es/media/coats/arruazu.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:667x800:edfd60448520e64e",
-    "alternatives": [
-      {
-        "file": "arruazu.png",
-        "commons": "arruazu.png"
-      },
-      {
-        "file": "arruazu.alt1.png",
-        "commons": "arruazu.alt1.png"
-      }
-    ]
-  },
-  {
-    "name": "Arróniz",
-    "region": "Navarra",
-    "lat": 42.5888239,
-    "lon": -2.091308,
-    "file": "Escudo de Arroniz.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/es/media/coats/arroniz.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:667x800:ec710b2519ccc72b",
-    "alternatives": [
-      {
-        "file": "arroniz.alt2.png",
-        "commons": "arroniz.alt2.png"
-      },
-      {
-        "file": "arroniz.alt1.jpg",
-        "commons": "arroniz.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Ciudad de Jaén",
-    "region": "Jaén",
-    "lat": 37.7651913,
-    "lon": -3.7903594,
-    "file": "Escudo de la ciudad de Jaén.svg",
-    "flagFile": "Bandera de Jaén.svg",
-    "tier": "town",
-    "localPath": "data/es/media/coats/ciudad-de-jaen.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:667x800:6bb3e3563de81a23",
-    "alternatives": [
-      {
-        "file": "ciudad-de-jaen.png",
-        "commons": "ciudad-de-jaen.png"
-      }
-    ]
-  },
-  {
-    "name": "Hellín",
-    "region": "Hellín",
-    "lat": 38.51218953,
-    "lon": -1.70344921,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/es/media/coats/hellin.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:461x800:0b1faafcbc50d4f3",
-    "alternatives": [
-      {
-        "file": "hellin.png",
-        "commons": "hellin.png"
-      }
-    ]
-  },
-  {
-    "name": "Leganés",
-    "region": "Comunidad de Madrid",
-    "lat": 40.32825,
-    "lon": -3.765402777,
-    "file": "Escudo de Leganés (Madrid).svg",
-    "flagFile": "Bandera de Leganes.svg",
-    "tier": "town",
-    "localPath": "data/es/media/coats/leganes.png",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:451x800:15d8d336b78405da",
-    "alternatives": [
-      {
-        "file": "leganes.png",
-        "commons": "leganes.png"
-      }
-    ]
-  },
-  {
-    "name": "Olite",
-    "region": "Zona Media",
-    "lat": 42.480805361,
-    "lon": -1.650091089,
-    "file": "Escudo de Olite.svg",
-    "flagFile": "Bandera de Olite.svg",
-    "tier": "town",
-    "localPath": "data/es/media/coats/olite.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:630x800:e308bdae3f1a4eef",
-    "alternatives": [
-      {
-        "file": "olite.png",
-        "commons": "olite.png"
-      }
-    ]
-  },
-  {
-    "name": "Plasencia",
-    "region": "provincia de Cáceres",
-    "lat": 40.0275,
-    "lon": -6.090833333,
-    "file": "Escudo de Plasencia.svg",
-    "flagFile": "Bandera de Plasencia.svg",
-    "tier": "town",
-    "localPath": "data/es/media/coats/plasencia.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:692x800:dcb1a7a1adfd5615",
-    "alternatives": [
-      {
-        "file": "plasencia.png",
-        "commons": "plasencia.png"
-      }
-    ]
-  },
-  {
     "name": "Castellet y Gornal",
     "region": "Alto Panadés",
     "lat": 41.254323,
@@ -1447,48 +1250,6 @@
     ]
   },
   {
-    "name": "El Médano",
-    "region": "Granadilla de Abona",
-    "lat": 28.045677395,
-    "lon": -16.537190871,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/es/media/coats/el-medano.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:451x800:dffce2fa91901bf7",
-    "alternatives": [
-      {
-        "file": "el-medano.png",
-        "commons": "el-medano.png"
-      }
-    ]
-  },
-  {
-    "name": "Playa de las Américas",
-    "region": "Spain",
-    "lat": 28.0675,
-    "lon": -16.7325,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/es/media/coats/playa-de-las-americas.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:451x800:dffce2fa91901bf7",
-    "alternatives": [
-      {
-        "file": "playa-de-las-americas.png",
-        "commons": "playa-de-las-americas.png"
-      }
-    ]
-  },
-  {
     "name": "Agaete",
     "region": "Agaete",
     "lat": 28.10023,
@@ -1501,11 +1262,124 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:441x600:43cf290bfa353af7",
+    "contentHash": "jpg:441x600:0adbb4f59f94180c",
     "alternatives": [
       {
         "file": "agaete.jpg",
         "commons": "agaete.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Alcántara",
+    "region": "provincia de Cáceres",
+    "lat": 39.718611111,
+    "lon": -6.883888888,
+    "file": "Escudo de Alcántara.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/es/media/coats/alcantara.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:338x600:b0843d4df8e35c7f",
+    "alternatives": [
+      {
+        "file": "alcantara.alt1.jpg",
+        "commons": "alcantara.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Aranaz",
+    "region": "Merindad de Pamplona",
+    "lat": 43.196111111,
+    "lon": -1.724722222,
+    "file": "Escudo de Vera de Bidasoa.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/es/media/coats/aranaz.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:338x600:bdd88e2fd2bf3eef",
+    "alternatives": [
+      {
+        "file": "aranaz.alt1.jpg",
+        "commons": "aranaz.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Arguedas",
+    "region": "Navarra",
+    "lat": 42.176944444,
+    "lon": -1.598333333,
+    "file": "Escudo de Arguedas.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/es/media/coats/arguedas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:473x600:a425f8c75e75ad39",
+    "alternatives": [
+      {
+        "file": "arguedas.alt1.jpg",
+        "commons": "arguedas.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Arruazu",
+    "region": "Navarra",
+    "lat": 42.922,
+    "lon": -1.999,
+    "file": "Escudo de Arruazu.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/es/media/coats/arruazu.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:500x600:311f27e056a457b3",
+    "alternatives": [
+      {
+        "file": "arruazu.alt1.jpg",
+        "commons": "arruazu.alt1.jpg"
+      },
+      {
+        "file": "arruazu.jpg",
+        "commons": "arruazu.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Arróniz",
+    "region": "Navarra",
+    "lat": 42.5888239,
+    "lon": -2.091308,
+    "file": "Escudo de Arroniz.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/es/media/coats/arroniz.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:500x600:1892e9b53e7681fe",
+    "alternatives": [
+      {
+        "file": "arroniz.alt1.jpg",
+        "commons": "arroniz.alt1.jpg"
+      },
+      {
+        "file": "arroniz.alt2.jpg",
+        "commons": "arroniz.alt2.jpg"
       }
     ]
   },
@@ -1522,11 +1396,74 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:382c5c3a7fe7fb38",
+    "contentHash": "jpg:600x450:6b122b35adbc4387",
     "alternatives": [
       {
         "file": "azpeitia.jpg",
         "commons": "azpeitia.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ciudad de Jaén",
+    "region": "Jaén",
+    "lat": 37.7651913,
+    "lon": -3.7903594,
+    "file": "Escudo de la ciudad de Jaén.svg",
+    "flagFile": "Bandera de Jaén.svg",
+    "tier": "town",
+    "localPath": "data/es/media/coats/ciudad-de-jaen.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:500x600:ce80872a580d3727",
+    "alternatives": [
+      {
+        "file": "ciudad-de-jaen.jpg",
+        "commons": "ciudad-de-jaen.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Hellín",
+    "region": "Hellín",
+    "lat": 38.51218953,
+    "lon": -1.70344921,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/es/media/coats/hellin.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:345x600:60233ed42d96161e",
+    "alternatives": [
+      {
+        "file": "hellin.jpg",
+        "commons": "hellin.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Leganés",
+    "region": "Comunidad de Madrid",
+    "lat": 40.32825,
+    "lon": -3.765402777,
+    "file": "Escudo de Leganés (Madrid).svg",
+    "flagFile": "Bandera de Leganes.svg",
+    "tier": "town",
+    "localPath": "data/es/media/coats/leganes.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:338x600:ab0b0d08b47962a1",
+    "alternatives": [
+      {
+        "file": "leganes.jpg",
+        "commons": "leganes.jpg"
       }
     ]
   },
@@ -1543,11 +1480,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:78ed6fddf2147c65",
+    "contentHash": "jpg:600x450:cca2641eaaa985d9",
     "alternatives": [
       {
         "file": "maspalomas.jpg",
         "commons": "maspalomas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Olite",
+    "region": "Zona Media",
+    "lat": 42.480805361,
+    "lon": -1.650091089,
+    "file": "Escudo de Olite.svg",
+    "flagFile": "Bandera de Olite.svg",
+    "tier": "town",
+    "localPath": "data/es/media/coats/olite.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:472x600:be1f437af58a1a23",
+    "alternatives": [
+      {
+        "file": "olite.jpg",
+        "commons": "olite.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Plasencia",
+    "region": "provincia de Cáceres",
+    "lat": 40.0275,
+    "lon": -6.090833333,
+    "file": "Escudo de Plasencia.svg",
+    "flagFile": "Bandera de Plasencia.svg",
+    "tier": "town",
+    "localPath": "data/es/media/coats/plasencia.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:519x600:4314fe64de4f34e3",
+    "alternatives": [
+      {
+        "file": "plasencia.jpg",
+        "commons": "plasencia.jpg"
       }
     ]
   },
@@ -1564,7 +1543,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x175:869391c024e8f8cb",
+    "contentHash": "jpg:600x175:585f0415962233eb",
     "alternatives": [
       {
         "file": "alpuente.jpg",
@@ -1585,7 +1564,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x424:d31d46be3d0bd7e7",
+    "contentHash": "jpg:600x424:9a23c93abace2b50",
     "alternatives": [
       {
         "file": "casas-altas.jpg",
@@ -1606,11 +1585,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x424:d4411cdca9225674",
+    "contentHash": "jpg:600x424:b398000043a80f89",
     "alternatives": [
       {
         "file": "casas-bajas.jpg",
         "commons": "casas-bajas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "El Médano",
+    "region": "Granadilla de Abona",
+    "lat": 28.045677395,
+    "lon": -16.537190871,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/es/media/coats/el-medano.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:338x600:d5fbf4825248382f",
+    "alternatives": [
+      {
+        "file": "el-medano.jpg",
+        "commons": "el-medano.jpg"
       }
     ]
   },
@@ -1622,16 +1622,37 @@
     "file": "Escudo de La Alberca.svg",
     "flagFile": "Bandera de La Alberca.svg",
     "tier": "village",
-    "localPath": "data/es/media/coats/la-alberca.png",
+    "localPath": "data/es/media/coats/la-alberca.jpg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:436x800:1ccec706d0ef0538",
+    "contentHash": "jpg:327x600:caade0c349ac9bfa",
     "alternatives": [
       {
-        "file": "la-alberca.png",
-        "commons": "la-alberca.png"
+        "file": "la-alberca.jpg",
+        "commons": "la-alberca.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Playa de las Américas",
+    "region": "Spain",
+    "lat": 28.0675,
+    "lon": -16.7325,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/es/media/coats/playa-de-las-americas.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:338x600:d5fbf4825248382f",
+    "alternatives": [
+      {
+        "file": "playa-de-las-americas.jpg",
+        "commons": "playa-de-las-americas.jpg"
       }
     ]
   },
@@ -1648,7 +1669,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x424:d31d46be3d0bd7e7",
+    "contentHash": "jpg:600x424:9a23c93abace2b50",
     "alternatives": [
       {
         "file": "tuejar.jpg",
@@ -1669,7 +1690,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:432x600:723383795a1f3faa",
+    "contentHash": "jpg:432x600:9175331980c445de",
     "alternatives": [
       {
         "file": "vilajuïga.jpg",
@@ -11608,22 +11629,6 @@
     "localPath": null,
     "coatQuality": "missing",
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Canalda",
-    "region": "Odén",
-    "lat": 42.123016666,
-    "lon": 1.519138888,
-    "file": "Escut de Canalda.svg",
-    "flagFile": "Bandera de Canalda.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",

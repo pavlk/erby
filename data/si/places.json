@@ -6846,27 +6846,6 @@
     ]
   },
   {
-    "name": "Ševnica",
-    "region": "Slovenia",
-    "lat": 45.947222,
-    "lon": 15.028889,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/si/media/coats/sevnica.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:588x800:0e432702deeb9b4c",
-    "alternatives": [
-      {
-        "file": "sevnica.png",
-        "commons": "sevnica.png"
-      }
-    ]
-  },
-  {
     "name": "Bled",
     "region": "Slovenia",
     "lat": 46.368333333,
@@ -6879,15 +6858,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:472x600:fdd846cb47304c74",
+    "contentHash": "jpg:472x600:f77b0d044be45c83",
     "alternatives": [
+      {
+        "file": "bled.alt2.jpg",
+        "commons": "bled.alt2.jpg"
+      },
       {
         "file": "bled.alt1.jpg",
         "commons": "bled.alt1.jpg"
-      },
-      {
-        "file": "bled.jpg",
-        "commons": "bled.jpg"
       }
     ]
   },
@@ -6904,7 +6883,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:501x600:8722e2909925c5de",
+    "contentHash": "jpg:501x600:101d21a0e8932f70",
     "alternatives": [
       {
         "file": "borovnica.jpg",
@@ -6925,11 +6904,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:544d311c97aadde0",
+    "contentHash": "jpg:494x600:008a8fa8557c5cfa",
     "alternatives": [
       {
-        "file": "cerknica.jpg",
-        "commons": "cerknica.jpg"
+        "file": "cerknica.alt1.jpg",
+        "commons": "cerknica.alt1.jpg"
       }
     ]
   },
@@ -6946,7 +6925,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "ilirska-bistrica.jpg",
@@ -6967,7 +6946,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x271:857add9b146447e9",
+    "contentHash": "jpg:600x271:7019c8b75c39d594",
     "alternatives": [
       {
         "file": "kranj.alt1.jpg",
@@ -6992,8 +6971,12 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:9c9f8ee828e1cef7",
+    "contentHash": "jpg:500x600:0484789cded3dd12",
     "alternatives": [
+      {
+        "file": "kranjska-gora.jpg",
+        "commons": "kranjska-gora.jpg"
+      },
       {
         "file": "kranjska-gora.alt1.jpg",
         "commons": "kranjska-gora.alt1.jpg"
@@ -7013,7 +6996,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:591x600:5c22562bdbe9296e",
+    "contentHash": "jpg:591x600:16d0f91f145a1c31",
     "alternatives": [
       {
         "file": "loz.jpg",
@@ -7034,8 +7017,12 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:424x600:f6f80c26743a9e49",
+    "contentHash": "jpg:424x600:95b8a893c3c70d5a",
     "alternatives": [
+      {
+        "file": "obcina-kanal-ob-soci.alt1.jpg",
+        "commons": "obcina-kanal-ob-soci.alt1.jpg"
+      },
       {
         "file": "obcina-kanal-ob-soci.jpg",
         "commons": "obcina-kanal-ob-soci.jpg"
@@ -7055,11 +7042,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:9c9f8ee828e1cef7",
+    "contentHash": "jpg:500x600:0484789cded3dd12",
     "alternatives": [
       {
         "file": "obcina-kranjska-gora.alt1.jpg",
         "commons": "obcina-kranjska-gora.alt1.jpg"
+      },
+      {
+        "file": "obcina-kranjska-gora.jpg",
+        "commons": "obcina-kranjska-gora.jpg"
       }
     ]
   },
@@ -7076,7 +7067,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:495x600:b028f71f13fcd558",
+    "contentHash": "jpg:495x600:5bf31071f526b48e",
     "alternatives": [
       {
         "file": "obcina-zavrc.jpg",
@@ -7097,7 +7088,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:385x600:1d13f4479049f767",
+    "contentHash": "jpg:385x600:e624d9223fef49d5",
     "alternatives": [
       {
         "file": "postojna.jpg",
@@ -7118,7 +7109,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:526x600:ebc2da48699fd72b",
+    "contentHash": "jpg:526x600:c8b672d0bf0fe7f8",
     "alternatives": [
       {
         "file": "ptuj.jpg",
@@ -7139,15 +7130,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:483x600:41ba313dfd2c7128",
+    "contentHash": "jpg:483x600:cdcdc75c7d9e201a",
     "alternatives": [
-      {
-        "file": "velenje.alt1.jpg",
-        "commons": "velenje.alt1.jpg"
-      },
       {
         "file": "velenje.jpg",
         "commons": "velenje.jpg"
+      },
+      {
+        "file": "velenje.alt1.jpg",
+        "commons": "velenje.alt1.jpg"
       }
     ]
   },
@@ -7164,7 +7155,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x535:8c399dbb64f52725",
+    "contentHash": "jpg:600x535:e006e8c8f2a6ab6e",
     "alternatives": [
       {
         "file": "zagorje-ob-savi.jpg",
@@ -7185,7 +7176,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:508x600:c3b6c1c973db6b41",
+    "contentHash": "jpg:508x600:fe3d93ed34309bc4",
     "alternatives": [
       {
         "file": "ambroz-pod-krvavcem.jpg",
@@ -7206,7 +7197,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:444x600:d353557c24582bcd",
+    "contentHash": "jpg:444x600:58c4189d6e871f35",
     "alternatives": [
       {
         "file": "beznovci.jpg",
@@ -7227,7 +7218,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:aadd1018aa2b2d81",
+    "contentHash": "jpg:525x600:51d5aaf79d849423",
     "alternatives": [
       {
         "file": "borje.jpg",
@@ -7248,7 +7239,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "brce.jpg",
@@ -7269,7 +7260,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:e5aad3105a68eee8",
+    "contentHash": "jpg:494x600:bc402dd2fe28280f",
     "alternatives": [
       {
         "file": "brestovica-pri-komnu.jpg",
@@ -7290,7 +7281,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:475x600:6cbb7f996819a870",
+    "contentHash": "jpg:475x600:962849a39182b1b7",
     "alternatives": [
       {
         "file": "brezni-vrh.jpg",
@@ -7311,7 +7302,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:427x600:aaa10575c9471f7a",
+    "contentHash": "jpg:427x600:5eb6b00f58beaa33",
     "alternatives": [
       {
         "file": "cenkova.jpg",
@@ -7332,7 +7323,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:0cd692167a406729",
+    "contentHash": "jpg:519x600:d16c4d510a67695f",
     "alternatives": [
       {
         "file": "delnice.jpg",
@@ -7353,7 +7344,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:1da856d9660c8fdd",
+    "contentHash": "jpg:494x600:6d1ce43529d76b65",
     "alternatives": [
       {
         "file": "dobrna.jpg",
@@ -7374,7 +7365,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:e5aad3105a68eee8",
+    "contentHash": "jpg:494x600:bc402dd2fe28280f",
     "alternatives": [
       {
         "file": "dolanci.jpg",
@@ -7395,7 +7386,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "dolnja-bitnja.jpg",
@@ -7416,7 +7407,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:501x600:8722e2909925c5de",
+    "contentHash": "jpg:501x600:101d21a0e8932f70",
     "alternatives": [
       {
         "file": "drazica.jpg",
@@ -7437,7 +7428,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "fabci.jpg",
@@ -7458,7 +7449,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:424x600:acbcd7efc4a4f211",
+    "contentHash": "jpg:424x600:5c1a797bd25d524b",
     "alternatives": [
       {
         "file": "gabrce.jpg",
@@ -7479,7 +7470,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "gornja-bitnja.jpg",
@@ -7500,7 +7491,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:427x600:aaa10575c9471f7a",
+    "contentHash": "jpg:427x600:5eb6b00f58beaa33",
     "alternatives": [
       {
         "file": "grabonoski-vrh.jpg",
@@ -7521,7 +7512,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:aadd1018aa2b2d81",
+    "contentHash": "jpg:525x600:51d5aaf79d849423",
     "alternatives": [
       {
         "file": "hrastnik-pri-trojanah.jpg",
@@ -7542,7 +7533,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:aadd1018aa2b2d81",
+    "contentHash": "jpg:525x600:51d5aaf79d849423",
     "alternatives": [
       {
         "file": "izlake.jpg",
@@ -7563,7 +7554,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "janezevo-brdo.jpg",
@@ -7584,7 +7575,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "jelsane.jpg",
@@ -7605,7 +7596,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:aadd1018aa2b2d81",
+    "contentHash": "jpg:525x600:51d5aaf79d849423",
     "alternatives": [
       {
         "file": "jesenovo.jpg",
@@ -7626,7 +7617,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:e5aad3105a68eee8",
+    "contentHash": "jpg:494x600:bc402dd2fe28280f",
     "alternatives": [
       {
         "file": "klanec-pri-komnu.jpg",
@@ -7647,7 +7638,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:e5aad3105a68eee8",
+    "contentHash": "jpg:494x600:bc402dd2fe28280f",
     "alternatives": [
       {
         "file": "kobjeglava.jpg",
@@ -7668,7 +7659,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:e5aad3105a68eee8",
+    "contentHash": "jpg:494x600:bc402dd2fe28280f",
     "alternatives": [
       {
         "file": "komen.jpg",
@@ -7689,7 +7680,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:aadd1018aa2b2d81",
+    "contentHash": "jpg:525x600:51d5aaf79d849423",
     "alternatives": [
       {
         "file": "konjsica.jpg",
@@ -7710,7 +7701,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:711a5a4bc54feeb1",
+    "contentHash": "jpg:494x600:b7b616c3776afff2",
     "alternatives": [
       {
         "file": "kopivnik.jpg",
@@ -7731,7 +7722,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:aadd1018aa2b2d81",
+    "contentHash": "jpg:525x600:51d5aaf79d849423",
     "alternatives": [
       {
         "file": "kostrevnica.jpg",
@@ -7752,7 +7743,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:eaeb1669cf65a760",
+    "contentHash": "jpg:494x600:e8b73cac5a9af851",
     "alternatives": [
       {
         "file": "kocice.jpg",
@@ -7773,7 +7764,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:424x600:acbcd7efc4a4f211",
+    "contentHash": "jpg:424x600:5c1a797bd25d524b",
     "alternatives": [
       {
         "file": "male-rodne.jpg",
@@ -7794,7 +7785,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:81771433d199fafd",
+    "contentHash": "jpg:559x600:bfbc9f4cb72734d8",
     "alternatives": [
       {
         "file": "matavun.jpg",
@@ -7815,7 +7806,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:497x600:59c750b8b94763ec",
+    "contentHash": "jpg:497x600:692c18bc33054079",
     "alternatives": [
       {
         "file": "mozirje.jpg",
@@ -7836,7 +7827,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:81771433d199fafd",
+    "contentHash": "jpg:559x600:bfbc9f4cb72734d8",
     "alternatives": [
       {
         "file": "otosce.jpg",
@@ -7857,7 +7848,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:1da856d9660c8fdd",
+    "contentHash": "jpg:494x600:6d1ce43529d76b65",
     "alternatives": [
       {
         "file": "paroz.jpg",
@@ -7878,7 +7869,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:427x600:aaa10575c9471f7a",
+    "contentHash": "jpg:427x600:5eb6b00f58beaa33",
     "alternatives": [
       {
         "file": "pesceni-vrh.jpg",
@@ -7899,7 +7890,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:aadd1018aa2b2d81",
+    "contentHash": "jpg:525x600:51d5aaf79d849423",
     "alternatives": [
       {
         "file": "potoska-vas.jpg",
@@ -7920,7 +7911,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:444x600:d353557c24582bcd",
+    "contentHash": "jpg:444x600:58c4189d6e871f35",
     "alternatives": [
       {
         "file": "predanovci.jpg",
@@ -7941,7 +7932,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:424x600:acbcd7efc4a4f211",
+    "contentHash": "jpg:424x600:5c1a797bd25d524b",
     "alternatives": [
       {
         "file": "prnek.jpg",
@@ -7962,7 +7953,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:aadd1018aa2b2d81",
+    "contentHash": "jpg:525x600:51d5aaf79d849423",
     "alternatives": [
       {
         "file": "razbor-pri-cemseniku.jpg",
@@ -7983,7 +7974,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:502x600:29def03a237d097f",
+    "contentHash": "jpg:502x600:d2d35a517281c73c",
     "alternatives": [
       {
         "file": "retje.jpg",
@@ -8004,7 +7995,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "rjavce.jpg",
@@ -8025,7 +8016,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:81771433d199fafd",
+    "contentHash": "jpg:559x600:bfbc9f4cb72734d8",
     "alternatives": [
       {
         "file": "senadole.jpg",
@@ -8046,7 +8037,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:475x600:6cbb7f996819a870",
+    "contentHash": "jpg:475x600:962849a39182b1b7",
     "alternatives": [
       {
         "file": "spodnja-vizinga.jpg",
@@ -8067,7 +8058,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:508x600:c3b6c1c973db6b41",
+    "contentHash": "jpg:508x600:fe3d93ed34309bc4",
     "alternatives": [
       {
         "file": "spodnji-brnik.jpg",
@@ -8088,7 +8079,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "starod.jpg",
@@ -8109,7 +8100,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:444x600:d353557c24582bcd",
+    "contentHash": "jpg:444x600:58c4189d6e871f35",
     "alternatives": [
       {
         "file": "strukovci.jpg",
@@ -8130,7 +8121,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:e5aad3105a68eee8",
+    "contentHash": "jpg:494x600:bc402dd2fe28280f",
     "alternatives": [
       {
         "file": "tomacevica.jpg",
@@ -8151,7 +8142,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:e5aad3105a68eee8",
+    "contentHash": "jpg:494x600:bc402dd2fe28280f",
     "alternatives": [
       {
         "file": "trebizani.jpg",
@@ -8172,7 +8163,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:e5aad3105a68eee8",
+    "contentHash": "jpg:494x600:bc402dd2fe28280f",
     "alternatives": [
       {
         "file": "tupelce.jpg",
@@ -8193,7 +8184,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x504:5762f06234a7aa86",
+    "contentHash": "jpg:600x504:057c473836b1a277",
     "alternatives": [
       {
         "file": "vas.jpg",
@@ -8214,7 +8205,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "veliko-brdo.jpg",
@@ -8235,7 +8226,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:12b64e3473f4c687",
+    "contentHash": "jpg:500x600:a1beaf2dc9283330",
     "alternatives": [
       {
         "file": "viselnica.jpg",
@@ -8256,7 +8247,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:eb4887dbd99c0edc",
+    "contentHash": "jpg:494x600:24319635bb3c1fa2",
     "alternatives": [
       {
         "file": "vnanje-gorice.jpg",
@@ -8277,7 +8268,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:81771433d199fafd",
+    "contentHash": "jpg:559x600:bfbc9f4cb72734d8",
     "alternatives": [
       {
         "file": "vremski-britof.jpg",
@@ -8298,7 +8289,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:501x600:8722e2909925c5de",
+    "contentHash": "jpg:501x600:101d21a0e8932f70",
     "alternatives": [
       {
         "file": "zabocevo.jpg",
@@ -8319,7 +8310,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:d910523568e2e45d",
+    "contentHash": "jpg:461x600:e2f94ad76b945df5",
     "alternatives": [
       {
         "file": "zajelsje.jpg",
@@ -8340,7 +8331,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:424x600:acbcd7efc4a4f211",
+    "contentHash": "jpg:424x600:5c1a797bd25d524b",
     "alternatives": [
       {
         "file": "zgornja-kostrivnica.jpg",
@@ -8361,7 +8352,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:12b64e3473f4c687",
+    "contentHash": "jpg:500x600:a1beaf2dc9283330",
     "alternatives": [
       {
         "file": "zgornje-laze.jpg",
@@ -8382,7 +8373,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:424x600:acbcd7efc4a4f211",
+    "contentHash": "jpg:424x600:5c1a797bd25d524b",
     "alternatives": [
       {
         "file": "zgornje-negonje.jpg",
@@ -8403,7 +8394,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:aadd1018aa2b2d81",
+    "contentHash": "jpg:525x600:51d5aaf79d849423",
     "alternatives": [
       {
         "file": "zgornji-prhovec.jpg",
@@ -8424,11 +8415,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:aadd1018aa2b2d81",
+    "contentHash": "jpg:525x600:51d5aaf79d849423",
     "alternatives": [
       {
         "file": "sentgotard.jpg",
         "commons": "sentgotard.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ševnica",
+    "region": "Slovenia",
+    "lat": 45.947222,
+    "lon": 15.028889,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/si/media/coats/sevnica.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:441x600:458f909752c11add",
+    "alternatives": [
+      {
+        "file": "sevnica.jpg",
+        "commons": "sevnica.jpg"
       }
     ]
   },
@@ -8445,7 +8457,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x36:e0d39b657d07875a",
+    "contentHash": "jpg:600x36:52ea18f05bb9470b",
     "alternatives": [
       {
         "file": "dolenja-vas-pri-mirni-peci.jpg",
@@ -8466,7 +8478,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x36:e0d39b657d07875a",
+    "contentHash": "jpg:600x36:52ea18f05bb9470b",
     "alternatives": [
       {
         "file": "orkljevec.jpg",

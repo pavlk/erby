@@ -524,31 +524,6 @@
     ]
   },
   {
-    "name": "Dar es Salaam",
-    "region": "Tanzania",
-    "lat": -6.816111111,
-    "lon": 39.280277777,
-    "file": "Emblem of Dar es Salaam.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tz/media/coats/dar-es-salaam.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:730x800:b697376731e78745",
-    "alternatives": [
-      {
-        "file": "dar-es-salaam.png",
-        "commons": "dar-es-salaam.png"
-      },
-      {
-        "file": "dar-es-salaam.alt1.jpg",
-        "commons": "dar-es-salaam.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Kibaha",
     "region": "Tanzania",
     "lat": -6.781796,
@@ -561,7 +536,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:95fd8bf076c7332e",
+    "contentHash": "jpg:600x600:25851629cfd805d7",
     "alternatives": [
       {
         "file": "kibaha.jpg",
@@ -582,7 +557,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "konde.jpg",
@@ -603,7 +578,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "lugalo.jpg",
@@ -624,7 +599,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x480:9ae4e3b48f6cb1be",
+    "contentHash": "jpg:600x480:acb1510b1ef6b46f",
     "alternatives": [
       {
         "file": "babati.jpg",
@@ -633,6 +608,31 @@
       {
         "file": "babati.alt1.jpg",
         "commons": "babati.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dar es Salaam",
+    "region": "Tanzania",
+    "lat": -6.816111111,
+    "lon": 39.280277777,
+    "file": "Emblem of Dar es Salaam.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tz/media/coats/dar-es-salaam.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:547x600:85c0c6c2cf9e2819",
+    "alternatives": [
+      {
+        "file": "dar-es-salaam.alt1.jpg",
+        "commons": "dar-es-salaam.alt1.jpg"
+      },
+      {
+        "file": "dar-es-salaam.jpg",
+        "commons": "dar-es-salaam.jpg"
       }
     ]
   },
@@ -649,7 +649,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:432x600:e7844f9f85621cac",
+    "contentHash": "jpg:432x600:f120c7f4c97a709e",
     "alternatives": [
       {
         "file": "kasanga.jpg",

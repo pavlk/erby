@@ -4939,27 +4939,6 @@
     ]
   },
   {
-    "name": "Estelí",
-    "region": "Nicaragua",
-    "lat": 13.092930555,
-    "lon": -86.356158333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ni/media/coats/esteli.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x717:7fb72325fe13e98b",
-    "alternatives": [
-      {
-        "file": "esteli.png",
-        "commons": "esteli.png"
-      }
-    ]
-  },
-  {
     "name": "Waslala",
     "region": "Nicaragua",
     "lat": 13.336305555,
@@ -4972,95 +4951,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:7d0dd14bababf052",
+    "contentHash": "jpg:600x600:06415bbbcf1d4603",
     "alternatives": [
       {
         "file": "waslala.jpg",
         "commons": "waslala.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Canadá",
-    "region": "Nicaragua",
-    "lat": 12.13627,
-    "lon": -86.18802,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/canada.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:580x800:050e6383d7970c84",
-    "alternatives": [
-      {
-        "file": "canada.png",
-        "commons": "canada.png"
-      }
-    ]
-  },
-  {
-    "name": "Dinamarca",
-    "region": "Nicaragua",
-    "lat": 13.63064,
-    "lon": -86.4914,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/dinamarca.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:456x800:23ec391bbced7da5",
-    "alternatives": [
-      {
-        "file": "dinamarca.png",
-        "commons": "dinamarca.png"
-      }
-    ]
-  },
-  {
-    "name": "El Alto",
-    "region": "Nicaragua",
-    "lat": 12.2608953,
-    "lon": -85.7211739,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/el-alto.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:575x800:42eb82d0ef2d5fbf",
-    "alternatives": [
-      {
-        "file": "el-alto.png",
-        "commons": "el-alto.png"
-      }
-    ]
-  },
-  {
-    "name": "El Hornillo",
-    "region": "Nicaragua",
-    "lat": 12.9690815,
-    "lon": -86.3005361,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/el-hornillo.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:456x800:a1351292e796223d",
-    "alternatives": [
-      {
-        "file": "el-hornillo.png",
-        "commons": "el-hornillo.png"
       }
     ]
   },
@@ -5072,142 +4967,100 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ni/media/coats/florida.png",
+    "localPath": "data/ni/media/coats/florida.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:257cdb75c679247c",
+    "contentHash": "jpg:600x600:7d753dab58959171",
     "alternatives": [
       {
-        "file": "florida.png",
-        "commons": "florida.png"
+        "file": "florida.jpg",
+        "commons": "florida.jpg"
       }
     ]
   },
   {
-    "name": "Fátima",
+    "name": "Estelí",
     "region": "Nicaragua",
-    "lat": 12.4510408,
-    "lon": -86.8725212,
+    "lat": 13.092930555,
+    "lon": -86.356158333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ni/media/coats/esteli.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x537:8a96a044a12bfd34",
+    "alternatives": [
+      {
+        "file": "esteli.jpg",
+        "commons": "esteli.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Canadá",
+    "region": "Nicaragua",
+    "lat": 12.13627,
+    "lon": -86.18802,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ni/media/coats/fatima.png",
+    "localPath": "data/ni/media/coats/canada.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:769x800:2a7e9bc1fb234272",
+    "contentHash": "jpg:435x600:14fb6da5ceb65e89",
     "alternatives": [
       {
-        "file": "fatima.png",
-        "commons": "fatima.png"
+        "file": "canada.jpg",
+        "commons": "canada.jpg"
       }
     ]
   },
   {
-    "name": "Las Segovias",
+    "name": "Dinamarca",
     "region": "Nicaragua",
-    "lat": 13.62234,
-    "lon": -86.48241,
+    "lat": 13.63064,
+    "lon": -86.4914,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ni/media/coats/las-segovias.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:622x800:d86d58f8fe9fc987",
-    "alternatives": [
-      {
-        "file": "las-segovias.png",
-        "commons": "las-segovias.png"
-      }
-    ]
-  },
-  {
-    "name": "Liburia",
-    "region": "Nicaragua",
-    "lat": 12.61531,
-    "lon": -87.13842,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/liburia.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "localPath": "data/ni/media/coats/dinamarca.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:558x800:6aadca950cc0f826",
+    "contentHash": "jpg:342x600:a73bec2ddc481d90",
     "alternatives": [
       {
-        "file": "liburia.png",
-        "commons": "liburia.png"
+        "file": "dinamarca.jpg",
+        "commons": "dinamarca.jpg"
       }
     ]
   },
   {
-    "name": "Palma Real",
+    "name": "El Alto",
     "region": "Nicaragua",
-    "lat": 12.4167187,
-    "lon": -86.8643645,
+    "lat": 12.2608953,
+    "lon": -85.7211739,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ni/media/coats/palma-real.png",
+    "localPath": "data/ni/media/coats/el-alto.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:711x800:7f7759b7f4c67fde",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:431x600:4441ec001b478426",
     "alternatives": [
       {
-        "file": "palma-real.png",
-        "commons": "palma-real.png"
-      }
-    ]
-  },
-  {
-    "name": "Venezuela",
-    "region": "Nicaragua",
-    "lat": 12.1366483,
-    "lon": -86.236089,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/venezuela.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:734x800:587e635e105d8a2c",
-    "alternatives": [
-      {
-        "file": "venezuela.png",
-        "commons": "venezuela.png"
-      }
-    ]
-  },
-  {
-    "name": "Zaragoza",
-    "region": "Nicaragua",
-    "lat": 11.3191854,
-    "lon": -85.7753384,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/zaragoza.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x718:0fb6e26f51a9923c",
-    "alternatives": [
-      {
-        "file": "zaragoza.png",
-        "commons": "zaragoza.png"
+        "file": "el-alto.jpg",
+        "commons": "el-alto.jpg"
       }
     ]
   },
@@ -5224,11 +5077,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:552x600:a301a6fc4fdc6057",
+    "contentHash": "jpg:552x600:8eac48e4d8e7bb57",
     "alternatives": [
       {
         "file": "el-charco.jpg",
         "commons": "el-charco.jpg"
+      }
+    ]
+  },
+  {
+    "name": "El Hornillo",
+    "region": "Nicaragua",
+    "lat": 12.9690815,
+    "lon": -86.3005361,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ni/media/coats/el-hornillo.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:342x600:d35f42f047005442",
+    "alternatives": [
+      {
+        "file": "el-hornillo.jpg",
+        "commons": "el-hornillo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Fátima",
+    "region": "Nicaragua",
+    "lat": 12.4510408,
+    "lon": -86.8725212,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ni/media/coats/fatima.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:576x600:066c9ca1d79e6750",
+    "alternatives": [
+      {
+        "file": "fatima.jpg",
+        "commons": "fatima.jpg"
       }
     ]
   },
@@ -5245,7 +5140,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x597:c406bc7a3a8c263b",
+    "contentHash": "jpg:600x597:c672bc8e1b806199",
     "alternatives": [
       {
         "file": "la-bodega.jpg",
@@ -5266,11 +5161,116 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x594:fb7c435c587dc5cf",
+    "contentHash": "jpg:600x594:c6d5cb1e04951159",
     "alternatives": [
       {
         "file": "la-ceiba.jpg",
         "commons": "la-ceiba.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Las Segovias",
+    "region": "Nicaragua",
+    "lat": 13.62234,
+    "lon": -86.48241,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ni/media/coats/las-segovias.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:466x600:ba7b44c4258db88c",
+    "alternatives": [
+      {
+        "file": "las-segovias.jpg",
+        "commons": "las-segovias.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Liburia",
+    "region": "Nicaragua",
+    "lat": 12.61531,
+    "lon": -87.13842,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ni/media/coats/liburia.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:418x600:2179e0e1510b4482",
+    "alternatives": [
+      {
+        "file": "liburia.jpg",
+        "commons": "liburia.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Palma Real",
+    "region": "Nicaragua",
+    "lat": 12.4167187,
+    "lon": -86.8643645,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ni/media/coats/palma-real.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:533x600:d2a5cbfa114d1cf7",
+    "alternatives": [
+      {
+        "file": "palma-real.jpg",
+        "commons": "palma-real.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Venezuela",
+    "region": "Nicaragua",
+    "lat": 12.1366483,
+    "lon": -86.236089,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ni/media/coats/venezuela.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:550x600:fcf550accd88d2e7",
+    "alternatives": [
+      {
+        "file": "venezuela.jpg",
+        "commons": "venezuela.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Zaragoza",
+    "region": "Nicaragua",
+    "lat": 11.3191854,
+    "lon": -85.7753384,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ni/media/coats/zaragoza.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x538:07c52deae26e04a5",
+    "alternatives": [
+      {
+        "file": "zaragoza.jpg",
+        "commons": "zaragoza.jpg"
       }
     ]
   },

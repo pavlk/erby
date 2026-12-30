@@ -18,10 +18,21 @@
   },
   "countryQid": "Q668",
   "typeQids": [
+    "Q13390680",
+    "Q467745",
+    "Q15648836",
+    "Q15284",
+    "Q515",
+    "Q1549591",
     "Q486972"
   ],
   "townQids": [
-    "Q515"
+    "Q13390680",
+    "Q467745",
+    "Q15648836",
+    "Q515",
+    "Q1549591",
+    "Q3957"
   ],
   "labels": {
     "town": "City",
@@ -42,5 +53,11 @@
     "en",
     "hi"
   ],
-  "iso3": "IND"
+  "iso3": "IND",
+  "coatPrefixes": [
+    "Emblem_of_{place}",
+    "Seal_of_{place}",
+    "Logo_of_{place}",
+    "Coat_of_Arms_of_{place}"
+  ]
 }

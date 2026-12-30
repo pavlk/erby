@@ -105,27 +105,6 @@
     ]
   },
   {
-    "name": "Tainan",
-    "region": "Taiwan",
-    "lat": 22.99,
-    "lon": 120.185,
-    "file": "Tainan City Government Logo.svg",
-    "flagFile": "Flag of Tainan City.svg",
-    "tier": "town",
-    "localPath": "data/tw/media/coats/tainan.png",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:800x468:08527fa87468e754",
-    "alternatives": [
-      {
-        "file": "tainan.png",
-        "commons": "tainan.png"
-      }
-    ]
-  },
-  {
     "name": "Toufen City",
     "region": "Taiwan",
     "lat": 24.683333333,
@@ -138,7 +117,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:765b8c121600368d",
+    "contentHash": "jpg:600x600:87e2fe91a5b23455",
     "alternatives": [
       {
         "file": "toufen-city.jpg",
@@ -159,11 +138,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x501:a1975c61a1c60e3c",
+    "contentHash": "jpg:600x501:5c96df7e7be123dc",
     "alternatives": [
       {
         "file": "nan-ao-township.jpg",
         "commons": "nan-ao-township.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tainan",
+    "region": "Taiwan",
+    "lat": 22.99,
+    "lon": 120.185,
+    "file": "Tainan City Government Logo.svg",
+    "flagFile": "Flag of Tainan City.svg",
+    "tier": "town",
+    "localPath": "data/tw/media/coats/tainan.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x351:cac840a7cf684603",
+    "alternatives": [
+      {
+        "file": "tainan.jpg",
+        "commons": "tainan.jpg"
       }
     ]
   },

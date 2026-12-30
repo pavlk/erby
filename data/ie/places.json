@@ -154,37 +154,16 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ie/media/coats/blackrock.png",
+    "localPath": "data/ie/media/coats/blackrock.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:e3f0f027718db37c",
+    "contentHash": "jpg:600x600:76ad4a448281b5a7",
     "alternatives": [
       {
-        "file": "blackrock.png",
-        "commons": "blackrock.png"
-      }
-    ]
-  },
-  {
-    "name": "Kilkenny",
-    "region": "Republic of Ireland",
-    "lat": 52.650555555,
-    "lon": -7.251388888,
-    "file": "COA IRL Kilkenny City.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ie/media/coats/kilkenny.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:665x800:70dd556651f8098b",
-    "alternatives": [
-      {
-        "file": "kilkenny.png",
-        "commons": "kilkenny.png"
+        "file": "blackrock.jpg",
+        "commons": "blackrock.jpg"
       }
     ]
   },
@@ -196,16 +175,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ie/media/coats/harold-s-cross.png",
+    "localPath": "data/ie/media/coats/harold-s-cross.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:e3f0f027718db37c",
+    "contentHash": "jpg:600x600:76ad4a448281b5a7",
     "alternatives": [
       {
-        "file": "harold-s-cross.png",
-        "commons": "harold-s-cross.png"
+        "file": "harold-s-cross.jpg",
+        "commons": "harold-s-cross.jpg"
       }
     ]
   },
@@ -217,16 +196,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ie/media/coats/rockbrook.png",
+    "localPath": "data/ie/media/coats/rockbrook.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:e3f0f027718db37c",
+    "contentHash": "jpg:600x600:76ad4a448281b5a7",
     "alternatives": [
       {
-        "file": "rockbrook.png",
-        "commons": "rockbrook.png"
+        "file": "rockbrook.jpg",
+        "commons": "rockbrook.jpg"
       }
     ]
   },
@@ -243,11 +222,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:094f73dfb8e1c3b2",
+    "contentHash": "jpg:600x600:b57e655d0716d61a",
     "alternatives": [
       {
         "file": "roscommon.jpg",
         "commons": "roscommon.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kilkenny",
+    "region": "Republic of Ireland",
+    "lat": 52.650555555,
+    "lon": -7.251388888,
+    "file": "COA IRL Kilkenny City.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ie/media/coats/kilkenny.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:498x600:74c4f193a1f85b89",
+    "alternatives": [
+      {
+        "file": "kilkenny.jpg",
+        "commons": "kilkenny.jpg"
       }
     ]
   },
@@ -264,7 +264,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:485x600:2934e9d3a13eb082",
+    "contentHash": "jpg:485x600:1872e2b68d7747d3",
     "alternatives": [
       {
         "file": "waterford.jpg",
@@ -285,7 +285,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:348x600:7e62debf3e284fdd",
+    "contentHash": "jpg:348x600:1a7f0f2519033790",
     "alternatives": [
       {
         "file": "ballindine.jpg",
@@ -306,7 +306,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:348x600:7e62debf3e284fdd",
+    "contentHash": "jpg:348x600:1a7f0f2519033790",
     "alternatives": [
       {
         "file": "ballintubber.jpg",
@@ -327,7 +327,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x403:cbd684b44442d65f",
+    "contentHash": "jpg:600x403:c6debb28b4cc724c",
     "alternatives": [
       {
         "file": "banagher.jpg",
@@ -348,7 +348,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:551x600:8d10a7d64eb17692",
+    "contentHash": "jpg:551x600:5e5094ce4e5b77b0",
     "alternatives": [
       {
         "file": "bandon.jpg",
@@ -369,7 +369,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:579x600:621151e5eeecac7e",
+    "contentHash": "jpg:579x600:cd675224f43a96ea",
     "alternatives": [
       {
         "file": "buncrana.jpg",
@@ -390,7 +390,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:348x600:7e62debf3e284fdd",
+    "contentHash": "jpg:348x600:1a7f0f2519033790",
     "alternatives": [
       {
         "file": "ceathru-thaidhg.jpg",
@@ -411,7 +411,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:348x600:7e62debf3e284fdd",
+    "contentHash": "jpg:348x600:1a7f0f2519033790",
     "alternatives": [
       {
         "file": "glenhest.jpg",
@@ -432,7 +432,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:348x600:7e62debf3e284fdd",
+    "contentHash": "jpg:348x600:1a7f0f2519033790",
     "alternatives": [
       {
         "file": "killala.jpg",
@@ -453,7 +453,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:552x600:13c95f70a742a2fc",
+    "contentHash": "jpg:552x600:9b96acb1ee50224f",
     "alternatives": [
       {
         "file": "kilrush.jpg",
@@ -474,7 +474,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:348x600:7e62debf3e284fdd",
+    "contentHash": "jpg:348x600:1a7f0f2519033790",
     "alternatives": [
       {
         "file": "lecanvey.jpg",
@@ -495,7 +495,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:599x600:f2bd0988b0975310",
+    "contentHash": "jpg:599x600:5bf35c7af321e4bb",
     "alternatives": [
       {
         "file": "letterkenny.jpg",
@@ -516,7 +516,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:58787c2540f5c096",
+    "contentHash": "jpg:600x450:2fa9f90f1a686287",
     "alternatives": [
       {
         "file": "murroe.jpg",
@@ -537,7 +537,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:348x600:7e62debf3e284fdd",
+    "contentHash": "jpg:348x600:1a7f0f2519033790",
     "alternatives": [
       {
         "file": "shrule.jpg",

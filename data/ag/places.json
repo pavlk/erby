@@ -189,31 +189,6 @@
     ]
   },
   {
-    "name": "Carlisle",
-    "region": "Barbuda",
-    "lat": 17.1167,
-    "lon": -61.7833,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/carlisle.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x622:f44d23022913a2dd",
-    "alternatives": [
-      {
-        "file": "carlisle.alt1.svg",
-        "commons": "carlisle.alt1.svg"
-      },
-      {
-        "file": "carlisle.png",
-        "commons": "carlisle.png"
-      }
-    ]
-  },
-  {
     "name": "Freetown",
     "region": "Saint Philip",
     "lat": 17.05,
@@ -226,7 +201,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x462:34c77de9f626d305",
+    "contentHash": "jpg:600x462:f1af37708b60ba13",
     "alternatives": [
       {
         "file": "freetown.alt1.svg",
@@ -235,6 +210,31 @@
       {
         "file": "freetown.alt1.jpg",
         "commons": "freetown.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Carlisle",
+    "region": "Barbuda",
+    "lat": 17.1167,
+    "lon": -61.7833,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ag/media/coats/carlisle.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x466:f7bc6d0c38bc1148",
+    "alternatives": [
+      {
+        "file": "carlisle.alt1.svg",
+        "commons": "carlisle.alt1.svg"
+      },
+      {
+        "file": "carlisle.jpg",
+        "commons": "carlisle.jpg"
       }
     ]
   },
@@ -251,7 +251,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:5bbf562bf32f618d",
+    "contentHash": "jpg:600x450:25eae636e7b25f42",
     "alternatives": [
       {
         "file": "herberts.jpg",
@@ -272,7 +272,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:98bf60e48eba28b0",
+    "contentHash": "jpg:600x337:d6a8d3dcd8d52cd6",
     "alternatives": [
       {
         "file": "montpelier.jpg",
@@ -293,7 +293,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x127:b9119a2ee0192f1b",
+    "contentHash": "jpg:600x127:9d19d49db94678a9",
     "alternatives": [
       {
         "file": "freemans.jpg",

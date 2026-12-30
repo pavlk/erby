@@ -432,56 +432,6 @@
     ]
   },
   {
-    "name": "Gheorgheni",
-    "region": "Harghita",
-    "lat": 46.72,
-    "lon": 25.59,
-    "file": "Coa Romania Town Gyergyószentmiklós 2.svg",
-    "flagFile": "ROU HR Gheorgheni Flag.png",
-    "tier": "town",
-    "localPath": "data/ro/media/coats/gheorgheni.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:527x800:e5d6a4e6d5a2ea98",
-    "alternatives": [
-      {
-        "file": "gheorgheni.png",
-        "commons": "gheorgheni.png"
-      }
-    ]
-  },
-  {
-    "name": "Abrud",
-    "region": "Alba",
-    "lat": 46.273888888,
-    "lon": 23.05,
-    "file": "ROU AB Abrud CoA.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ro/media/coats/abrud.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:505x800:8f52fc8848a152c5",
-    "alternatives": [
-      {
-        "file": "abrud.alt1.png",
-        "commons": "abrud.alt1.png"
-      },
-      {
-        "file": "abrud.alt2.jpg",
-        "commons": "abrud.alt2.jpg"
-      },
-      {
-        "file": "abrud.alt1.jpg",
-        "commons": "abrud.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Babadag",
     "region": "Tulcea",
     "lat": 44.893333333,
@@ -494,7 +444,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:408x600:3cedc43920528678",
+    "contentHash": "jpg:408x600:38efd5add35c9bae",
     "alternatives": [
       {
         "file": "babadag.alt2.jpg",
@@ -523,7 +473,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:392x600:4b83cc1f6b00831d",
+    "contentHash": "jpg:392x600:a0cde7e8fc151645",
     "alternatives": [
       {
         "file": "baia-mare.alt3.svg",
@@ -560,7 +510,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:585x600:bcd13592f5c8ed0a",
+    "contentHash": "jpg:585x600:05af8815262f256c",
     "alternatives": [
       {
         "file": "băilești.jpg",
@@ -581,7 +531,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:359x600:7314d2add4ee30ff",
+    "contentHash": "jpg:359x600:1f3ec9462f2177d5",
     "alternatives": [
       {
         "file": "cluj-napoca.alt6.svg",
@@ -618,11 +568,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:590x600:5752e5c94612a354",
+    "contentHash": "jpg:590x600:78511ef27d64547a",
     "alternatives": [
       {
         "file": "constanța.jpg",
         "commons": "constanța.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Gheorgheni",
+    "region": "Harghita",
+    "lat": 46.72,
+    "lon": 25.59,
+    "file": "Coa Romania Town Gyergyószentmiklós 2.svg",
+    "flagFile": "ROU HR Gheorgheni Flag.png",
+    "tier": "town",
+    "localPath": "data/ro/media/coats/gheorgheni.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:395x600:29f6fc2b1bd8f1ef",
+    "alternatives": [
+      {
+        "file": "gheorgheni.jpg",
+        "commons": "gheorgheni.jpg"
       }
     ]
   },
@@ -639,7 +610,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:439x600:9a2537fd5d617e71",
+    "contentHash": "jpg:439x600:a141092b92981992",
     "alternatives": [
       {
         "file": "huși.jpg",
@@ -660,7 +631,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:382x600:6c85bcf261305928",
+    "contentHash": "jpg:382x600:4e3210913efd4970",
     "alternatives": [
       {
         "file": "mediaș.jpg",
@@ -681,7 +652,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:457x600:7cab6cd5807fba5e",
+    "contentHash": "jpg:457x600:53a231a1d235288f",
     "alternatives": [
       {
         "file": "petroșani.jpg",
@@ -702,7 +673,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:541x600:49e335c3fc004980",
+    "contentHash": "jpg:541x600:5b1e010dd63bf76f",
     "alternatives": [
       {
         "file": "râmnicu-sărat.jpg",
@@ -723,7 +694,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:380x600:c63f362c61564c8d",
+    "contentHash": "jpg:380x600:64cd88ff452a99de",
     "alternatives": [
       {
         "file": "rădăuți.jpg",
@@ -744,7 +715,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:431x600:3e8f13d084c51021",
+    "contentHash": "jpg:431x600:65977156457f3387",
     "alternatives": [
       {
         "file": "toplița.jpg",
@@ -765,7 +736,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:419x600:457217c5789470d5",
+    "contentHash": "jpg:419x600:f2b7c552567d5a08",
     "alternatives": [
       {
         "file": "1-decembrie.alt1.svg",
@@ -790,7 +761,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:511x600:2df4102397369a3e",
+    "contentHash": "jpg:511x600:c0edc7e5dabb1e4e",
     "alternatives": [
       {
         "file": "1st-cimic-battalion.alt1.jpg",
@@ -811,7 +782,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:509x600:cbda78fd48dad34b",
+    "contentHash": "jpg:509x600:294d23f468ddd989",
     "alternatives": [
       {
         "file": "1st-maneuver-support-brigade.alt1.jpg",
@@ -832,7 +803,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:398x600:408512af2c5f83ec",
+    "contentHash": "jpg:398x600:3f54505ab5958c1e",
     "alternatives": [
       {
         "file": "23-august.alt2.jpg",
@@ -857,7 +828,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:561x600:8f0a2603f715106e",
+    "contentHash": "jpg:561x600:46c5ae7f440d8895",
     "alternatives": [
       {
         "file": "634th-infantry-battalion.alt1.jpg",
@@ -878,11 +849,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:512x600:80a924427bc9fdcc",
+    "contentHash": "jpg:512x600:bbc00b504841daee",
     "alternatives": [
       {
         "file": "8th-tactical-operational-missile-brigade.alt1.jpg",
         "commons": "8th-tactical-operational-missile-brigade.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Abrud",
+    "region": "Alba",
+    "lat": 46.273888888,
+    "lon": 23.05,
+    "file": "ROU AB Abrud CoA.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ro/media/coats/abrud.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:378x600:df938cccf6852286",
+    "alternatives": [
+      {
+        "file": "abrud.alt2.jpg",
+        "commons": "abrud.alt2.jpg"
+      },
+      {
+        "file": "abrud.alt1.jpg",
+        "commons": "abrud.alt1.jpg"
       }
     ]
   },
@@ -899,7 +895,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:393x600:7e709feda59839b6",
+    "contentHash": "jpg:393x600:7c87edf902bed9cb",
     "alternatives": [
       {
         "file": "acățari.jpg",
@@ -920,7 +916,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:399x600:cffeb51bcfea32b6",
+    "contentHash": "jpg:399x600:0afd355f0b008bbb",
     "alternatives": [
       {
         "file": "adjud.jpg",
@@ -941,7 +937,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:477x600:c05a02c8fe2369e1",
+    "contentHash": "jpg:477x600:3db553eaf97eb1c8",
     "alternatives": [
       {
         "file": "adunați.jpg",
@@ -962,7 +958,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:405x600:74185a696d5d96ff",
+    "contentHash": "jpg:405x600:daca63bc8f461dfc",
     "alternatives": [
       {
         "file": "adâncata.jpg",
@@ -983,7 +979,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:393x600:4edb3f29b873aa32",
+    "contentHash": "jpg:393x600:12c671aed353f012",
     "alternatives": [
       {
         "file": "agigea.jpg",
@@ -1004,7 +1000,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:484x600:082a33fb39e4e19d",
+    "contentHash": "jpg:484x600:7107226f6ddab37a",
     "alternatives": [
       {
         "file": "agnita.jpg",
@@ -1025,7 +1021,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:403x600:7825e9044419107c",
+    "contentHash": "jpg:403x600:8c3cfcee41c4c480",
     "alternatives": [
       {
         "file": "aita-mare.jpg",
@@ -1046,7 +1042,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:412x600:72dfa58ac1a9d305",
+    "contentHash": "jpg:412x600:d2b28c4bc1c5d323",
     "alternatives": [
       {
         "file": "aiton.jpg",
@@ -1067,7 +1063,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:530x600:e7287337b1a5605b",
+    "contentHash": "jpg:530x600:6510e88d01ccc432",
     "alternatives": [
       {
         "file": "anina.jpg",
@@ -1088,7 +1084,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:508x600:b04368ee1ae3f591",
+    "contentHash": "jpg:508x600:ce811c8a7d5bc6fb",
     "alternatives": [
       {
         "file": "avrig.jpg",
@@ -1109,7 +1105,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:421x600:9cdabe407717ce7a",
+    "contentHash": "jpg:421x600:bd8b5d5fc5313623",
     "alternatives": [
       {
         "file": "baia-sprie.jpg",
@@ -1130,7 +1126,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:526x600:179cba0ab95d3cd0",
+    "contentHash": "jpg:526x600:431f8941f879ad26",
     "alternatives": [
       {
         "file": "bechet.jpg",
@@ -1151,7 +1147,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:412x600:72dfa58ac1a9d305",
+    "contentHash": "jpg:412x600:d2b28c4bc1c5d323",
     "alternatives": [
       {
         "file": "beliș.jpg",
@@ -1172,7 +1168,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:383x600:7d8a738a4a22e270",
+    "contentHash": "jpg:383x600:f7a445be8ee72ea5",
     "alternatives": [
       {
         "file": "borsec.jpg",
@@ -1193,7 +1189,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:400x600:1ff117cbfae8704c",
+    "contentHash": "jpg:400x600:942a9c257d19b7f9",
     "alternatives": [
       {
         "file": "buftea.jpg",
@@ -1214,7 +1210,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:508x600:7ccfb98bffc3a162",
+    "contentHash": "jpg:508x600:f2ba8a23eb401c4e",
     "alternatives": [
       {
         "file": "bughea-de-sus.jpg",
@@ -1235,7 +1231,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:404x600:73b1e54fb0f8fff0",
+    "contentHash": "jpg:404x600:9feca0bf54afd53b",
     "alternatives": [
       {
         "file": "cajvana.jpg",
@@ -1256,7 +1252,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:428x600:5a4734b982db3c8c",
+    "contentHash": "jpg:428x600:392d3f5fe4e88d50",
     "alternatives": [
       {
         "file": "casinu-nou.jpg",
@@ -1277,7 +1273,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:389x600:ace151ed8cad81eb",
+    "contentHash": "jpg:389x600:7822dc58b2fae699",
     "alternatives": [
       {
         "file": "cenad.jpg",
@@ -1298,7 +1294,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:390x600:fad57b464841c887",
+    "contentHash": "jpg:390x600:64bcfb114bff4c45",
     "alternatives": [
       {
         "file": "cernatu-de-sus.jpg",
@@ -1319,7 +1315,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:368x600:e8f4d6acf9e53ea0",
+    "contentHash": "jpg:368x600:16d7886f21f5a787",
     "alternatives": [
       {
         "file": "chilia-veche.jpg",
@@ -1340,7 +1336,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:400x600:fba058b50855bc73",
+    "contentHash": "jpg:400x600:dc78d74a0090cadc",
     "alternatives": [
       {
         "file": "ciuhoi.jpg",
@@ -1361,7 +1357,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:408x600:2ba4cb020f4fc6e7",
+    "contentHash": "jpg:408x600:7492d02f75be6af3",
     "alternatives": [
       {
         "file": "comarnic.jpg",
@@ -1382,7 +1378,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:408x600:df31472655be0aa1",
+    "contentHash": "jpg:408x600:cc8e41228b4b52a7",
     "alternatives": [
       {
         "file": "cugir.jpg",
@@ -1403,7 +1399,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:528x600:e00fba3573ff1ddf",
+    "contentHash": "jpg:528x600:e984ae8eb119e621",
     "alternatives": [
       {
         "file": "curtici.jpg",
@@ -1424,7 +1420,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:395x600:a5994081656a3f5b",
+    "contentHash": "jpg:395x600:ea1308b625bfa177",
     "alternatives": [
       {
         "file": "drobeta-turnu-severin.jpg",
@@ -1445,7 +1441,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:404x600:c3673054c4803f1d",
+    "contentHash": "jpg:404x600:c4e5d3097b4d0de5",
     "alternatives": [
       {
         "file": "frasin.jpg",
@@ -1466,7 +1462,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:408x600:41329c173f8ac19f",
+    "contentHash": "jpg:408x600:de3bde107554fdf3",
     "alternatives": [
       {
         "file": "ghimbav.jpg",
@@ -1487,7 +1483,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:486x600:8237a85cf4f0f966",
+    "contentHash": "jpg:486x600:f4ef659df2be679d",
     "alternatives": [
       {
         "file": "ineu.jpg",
@@ -1508,7 +1504,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:396x600:5e8cfd64409887ac",
+    "contentHash": "jpg:396x600:ed1fe44b8d85e60c",
     "alternatives": [
       {
         "file": "isaccea.jpg",
@@ -1529,7 +1525,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:417x600:dfa0811de4c87a1c",
+    "contentHash": "jpg:417x600:ad942ff71ee91768",
     "alternatives": [
       {
         "file": "jimbolia.jpg",
@@ -1550,7 +1546,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:da8cf9cc8b5defa7",
+    "contentHash": "jpg:519x600:c289fab30ce49ef7",
     "alternatives": [
       {
         "file": "laz.jpg",
@@ -1571,7 +1567,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:da8cf9cc8b5defa7",
+    "contentHash": "jpg:519x600:c289fab30ce49ef7",
     "alternatives": [
       {
         "file": "lipova.jpg",
@@ -1592,7 +1588,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:394x600:5a884520bce9b5f6",
+    "contentHash": "jpg:394x600:7f4e90c7c74ad581",
     "alternatives": [
       {
         "file": "liteni.jpg",
@@ -1613,7 +1609,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:404x600:dd58c36109c83e3b",
+    "contentHash": "jpg:404x600:46edbf1350fb59c8",
     "alternatives": [
       {
         "file": "marginea.jpg",
@@ -1634,7 +1630,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:405x600:056950e0cc8ff6dc",
+    "contentHash": "jpg:405x600:7b384931dcee6773",
     "alternatives": [
       {
         "file": "miercurea-ciuc.jpg",
@@ -1655,7 +1651,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:508x600:6391c77bf806374a",
+    "contentHash": "jpg:508x600:6ff288b2df25bc21",
     "alternatives": [
       {
         "file": "miercurea-nirajului.jpg",
@@ -1676,7 +1672,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:508x600:7ccfb98bffc3a162",
+    "contentHash": "jpg:508x600:f2ba8a23eb401c4e",
     "alternatives": [
       {
         "file": "mioveni.jpg",
@@ -1697,7 +1693,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:398x600:8e347242a667beda",
+    "contentHash": "jpg:398x600:7d496ce5acbe71d7",
     "alternatives": [
       {
         "file": "moeciu-de-jos.jpg",
@@ -1718,7 +1714,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:526x600:1e8a57d1f989a5af",
+    "contentHash": "jpg:526x600:de0b518a638790c4",
     "alternatives": [
       {
         "file": "murfatlar.jpg",
@@ -1739,7 +1735,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:462x600:c9dd094dd7cc319d",
+    "contentHash": "jpg:462x600:39a603aeee71b191",
     "alternatives": [
       {
         "file": "nehoiu.jpg",
@@ -1760,7 +1756,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:357x600:a48976f24921290e",
+    "contentHash": "jpg:357x600:6248d19cd3af1889",
     "alternatives": [
       {
         "file": "novaci.jpg",
@@ -1781,7 +1777,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:426x600:bf9810cbb3d28e79",
+    "contentHash": "jpg:426x600:0dec97108f531345",
     "alternatives": [
       {
         "file": "nucet.jpg",
@@ -1802,7 +1798,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:390x600:866f85cf0228ea29",
+    "contentHash": "jpg:390x600:106254c2dca0cc44",
     "alternatives": [
       {
         "file": "ocna-sibiului.jpg",
@@ -1823,7 +1819,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:528x600:6a5e406ac5001bf3",
+    "contentHash": "jpg:528x600:81aeb835afb5518e",
     "alternatives": [
       {
         "file": "ocnele-mari.jpg",
@@ -1844,7 +1840,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:400x600:38e4c031b2965615",
+    "contentHash": "jpg:400x600:ce0fc161849746f3",
     "alternatives": [
       {
         "file": "otopeni.jpg",
@@ -1865,7 +1861,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:394x600:42895651bb9e06c6",
+    "contentHash": "jpg:394x600:9b001064c884439b",
     "alternatives": [
       {
         "file": "ovidiu.jpg",
@@ -1886,7 +1882,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:454x600:fe21d9c219d70745",
+    "contentHash": "jpg:454x600:d1e23064968221cb",
     "alternatives": [
       {
         "file": "panciu.jpg",
@@ -1907,7 +1903,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:381x600:333c3a62722da66e",
+    "contentHash": "jpg:381x600:2286da7446ce2e6f",
     "alternatives": [
       {
         "file": "pantelimon.jpg",
@@ -1928,7 +1924,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:483x600:b00f72d32e40db3d",
+    "contentHash": "jpg:483x600:3ba65f5a468ca49b",
     "alternatives": [
       {
         "file": "plopeni.jpg",
@@ -1949,7 +1945,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:419x600:601e9d770913351d",
+    "contentHash": "jpg:419x600:f0900c951d9a1139",
     "alternatives": [
       {
         "file": "pucioasa.jpg",
@@ -1970,7 +1966,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:388x600:a24c46e0a3fc3109",
+    "contentHash": "jpg:388x600:1e328ad58be52cee",
     "alternatives": [
       {
         "file": "rupea.jpg",
@@ -1991,7 +1987,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:394x600:7202f2474f6f4262",
+    "contentHash": "jpg:394x600:5cdf0c3efcdc384d",
     "alternatives": [
       {
         "file": "salcea.jpg",
@@ -2012,7 +2008,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:396x600:df3888290ac0b011",
+    "contentHash": "jpg:396x600:8afecd6a547ba2e0",
     "alternatives": [
       {
         "file": "satu-mare.jpg",
@@ -2033,7 +2029,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:421x600:6601504761b4c1f9",
+    "contentHash": "jpg:421x600:9868c4d6248bc217",
     "alternatives": [
       {
         "file": "sibiu.jpg",
@@ -2054,7 +2050,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:404x600:26e9454b8a25c18d",
+    "contentHash": "jpg:404x600:d8221d9e53e49e6e",
     "alternatives": [
       {
         "file": "solca.jpg",
@@ -2075,7 +2071,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:344x600:ca6657108b57765b",
+    "contentHash": "jpg:344x600:9a34ebc0ddea3068",
     "alternatives": [
       {
         "file": "suceava.jpg",
@@ -2096,7 +2092,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:526x600:1e8a57d1f989a5af",
+    "contentHash": "jpg:526x600:de0b518a638790c4",
     "alternatives": [
       {
         "file": "techirghiol.jpg",
@@ -2117,7 +2113,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:496x600:54bc8d6af3db06b3",
+    "contentHash": "jpg:496x600:0266e0c95ef019ed",
     "alternatives": [
       {
         "file": "tismana.jpg",
@@ -2138,7 +2134,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:454x600:7bd8faa1e6bfc48f",
+    "contentHash": "jpg:454x600:e7de41763299f254",
     "alternatives": [
       {
         "file": "titu.jpg",
@@ -2159,7 +2155,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:422x600:eb8df7b7a6cbab2d",
+    "contentHash": "jpg:422x600:7411aadc9b0c673a",
     "alternatives": [
       {
         "file": "topoloveni.jpg",
@@ -2180,7 +2176,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:393x600:2836a8f7797386a6",
+    "contentHash": "jpg:393x600:f6d16f9f178e6253",
     "alternatives": [
       {
         "file": "turda.jpg",
@@ -2201,7 +2197,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:424x600:6744adab43f457a0",
+    "contentHash": "jpg:424x600:a8e7aaa2d425f26c",
     "alternatives": [
       {
         "file": "vaslui.jpg",
@@ -2222,7 +2218,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:412x600:3fed8704acad59cd",
+    "contentHash": "jpg:412x600:d0e7897220846f82",
     "alternatives": [
       {
         "file": "vicovu-de-sus.jpg",
@@ -2243,7 +2239,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:400x600:786ff0bd9d247e86",
+    "contentHash": "jpg:400x600:b603301d690cb645",
     "alternatives": [
       {
         "file": "zimnicea.jpg",
@@ -2264,7 +2260,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:412x600:33c65045c6b6b175",
+    "contentHash": "jpg:412x600:629164263be96ab1",
     "alternatives": [
       {
         "file": "zlatna.jpg",

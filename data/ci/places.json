@@ -2441,76 +2441,6 @@
     ]
   },
   {
-    "name": "Bingerville",
-    "region": "Ivory Coast",
-    "lat": 5.35,
-    "lon": -3.9,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ci/media/coats/bingerville.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:792x800:9841034a6574d256",
-    "alternatives": [
-      {
-        "file": "bingerville.alt1.svg",
-        "commons": "bingerville.alt1.svg"
-      },
-      {
-        "file": "bingerville.alt2.svg",
-        "commons": "bingerville.alt2.svg"
-      },
-      {
-        "file": "bingerville.alt3.svg",
-        "commons": "bingerville.alt3.svg"
-      },
-      {
-        "file": "bingerville.png",
-        "commons": "bingerville.png"
-      }
-    ]
-  },
-  {
-    "name": "Bregbo",
-    "region": "Ivory Coast",
-    "lat": 5.3,
-    "lon": -3.8333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ci/media/coats/bregbo.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:792x800:9841034a6574d256",
-    "alternatives": [
-      {
-        "file": "bregbo.alt4.svg",
-        "commons": "bregbo.alt4.svg"
-      },
-      {
-        "file": "bregbo.alt1.svg",
-        "commons": "bregbo.alt1.svg"
-      },
-      {
-        "file": "bregbo.alt3.svg",
-        "commons": "bregbo.alt3.svg"
-      },
-      {
-        "file": "bregbo.alt2.svg",
-        "commons": "bregbo.alt2.svg"
-      },
-      {
-        "file": "bregbo.png",
-        "commons": "bregbo.png"
-      }
-    ]
-  },
-  {
     "name": "Agboville",
     "region": "Ivory Coast",
     "lat": 5.9227,
@@ -2523,7 +2453,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x336:d12b42505e3d188b",
+    "contentHash": "jpg:600x336:bf12542f73803e1c",
     "alternatives": [
       {
         "file": "agboville.alt7.svg",
@@ -2560,7 +2490,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x398:8d0faf557ad209ad",
+    "contentHash": "jpg:600x398:a11395feb6230558",
     "alternatives": [
       {
         "file": "arrah.alt1.jpg",
@@ -2581,6 +2511,39 @@
     ]
   },
   {
+    "name": "Bingerville",
+    "region": "Ivory Coast",
+    "lat": 5.35,
+    "lon": -3.9,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ci/media/coats/bingerville.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:594x600:fb92ab4015692f07",
+    "alternatives": [
+      {
+        "file": "bingerville.alt1.svg",
+        "commons": "bingerville.alt1.svg"
+      },
+      {
+        "file": "bingerville.alt2.svg",
+        "commons": "bingerville.alt2.svg"
+      },
+      {
+        "file": "bingerville.alt3.svg",
+        "commons": "bingerville.alt3.svg"
+      },
+      {
+        "file": "bingerville.jpg",
+        "commons": "bingerville.jpg"
+      }
+    ]
+  },
+  {
     "name": "Boundiali",
     "region": "Ivory Coast",
     "lat": 9.52187,
@@ -2593,11 +2556,48 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x435:73a032194f7cb5c0",
+    "contentHash": "jpg:600x435:f72c7d75c0d5dcdd",
     "alternatives": [
       {
         "file": "boundiali.jpg",
         "commons": "boundiali.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bregbo",
+    "region": "Ivory Coast",
+    "lat": 5.3,
+    "lon": -3.8333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ci/media/coats/bregbo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:594x600:fb92ab4015692f07",
+    "alternatives": [
+      {
+        "file": "bregbo.alt4.svg",
+        "commons": "bregbo.alt4.svg"
+      },
+      {
+        "file": "bregbo.alt1.svg",
+        "commons": "bregbo.alt1.svg"
+      },
+      {
+        "file": "bregbo.alt3.svg",
+        "commons": "bregbo.alt3.svg"
+      },
+      {
+        "file": "bregbo.alt2.svg",
+        "commons": "bregbo.alt2.svg"
+      },
+      {
+        "file": "bregbo.jpg",
+        "commons": "bregbo.jpg"
       }
     ]
   },
@@ -2614,7 +2614,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x347:35a47a470036f4b0",
+    "contentHash": "jpg:600x347:1a9a89770e4620d4",
     "alternatives": [
       {
         "file": "daoukro.alt2.svg",
@@ -2643,7 +2643,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:35d361f9acb275b5",
+    "contentHash": "jpg:600x337:f4c4e3c354138b4c",
     "alternatives": [
       {
         "file": "dimbokro.jpg",
@@ -2664,7 +2664,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:591x600:b4bb04045dc7764d",
+    "contentHash": "jpg:591x600:00b61f543a70578c",
     "alternatives": [
       {
         "file": "gagnoa.jpg",
@@ -2685,7 +2685,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x399:6422bdb9813782fa",
+    "contentHash": "jpg:600x399:95dc72872bcbd3f7",
     "alternatives": [
       {
         "file": "katiola.alt2.svg",
@@ -2714,7 +2714,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x272:38c326905834439e",
+    "contentHash": "jpg:600x272:198ec76f7b1d1709",
     "alternatives": [
       {
         "file": "daloa.alt4.svg",

@@ -490,37 +490,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/py/media/coats/florida.png",
+    "localPath": "data/py/media/coats/florida.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:257cdb75c679247c",
+    "contentHash": "jpg:600x600:7d753dab58959171",
     "alternatives": [
       {
-        "file": "florida.png",
-        "commons": "florida.png"
-      }
-    ]
-  },
-  {
-    "name": "La Paz",
-    "region": "Paraguay",
-    "lat": -27.01667,
-    "lon": -55.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/py/media/coats/la-paz.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:575x800:42eb82d0ef2d5fbf",
-    "alternatives": [
-      {
-        "file": "la-paz.png",
-        "commons": "la-paz.png"
+        "file": "florida.jpg",
+        "commons": "florida.jpg"
       }
     ]
   },
@@ -532,16 +511,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/py/media/coats/lima.png",
+    "localPath": "data/py/media/coats/lima.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:ff439a428913d7ce",
+    "contentHash": "jpg:600x600:5e89d8299b7249bf",
     "alternatives": [
       {
-        "file": "lima.png",
-        "commons": "lima.png"
+        "file": "lima.jpg",
+        "commons": "lima.jpg"
       }
     ]
   },
@@ -558,7 +537,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:570x600:34bbe17f95e77c40",
+    "contentHash": "jpg:570x600:2e1ed17d01361084",
     "alternatives": [
       {
         "file": "ciudad-del-este.jpg",
@@ -579,7 +558,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:489x600:4c5a630c2d8bd421",
+    "contentHash": "jpg:489x600:2d4e6d5abc1f9020",
     "alternatives": [
       {
         "file": "encarnacion.jpg",
@@ -600,7 +579,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:460x600:682e2f34db5c9873",
+    "contentHash": "jpg:460x600:b5750f6e005c0b71",
     "alternatives": [
       {
         "file": "san-ignacio-guazu.jpg",
@@ -621,11 +600,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x400:ec20efefcb7953c6",
+    "contentHash": "jpg:600x400:1d70201578c09e6d",
     "alternatives": [
       {
         "file": "hohenau.jpg",
         "commons": "hohenau.jpg"
+      }
+    ]
+  },
+  {
+    "name": "La Paz",
+    "region": "Paraguay",
+    "lat": -27.01667,
+    "lon": -55.85,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/py/media/coats/la-paz.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:431x600:4441ec001b478426",
+    "alternatives": [
+      {
+        "file": "la-paz.jpg",
+        "commons": "la-paz.jpg"
       }
     ]
   },

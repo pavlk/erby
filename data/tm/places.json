@@ -294,27 +294,6 @@
     ]
   },
   {
-    "name": "Leningrad",
-    "region": "Turkmenistan",
-    "lat": 42.40965441,
-    "lon": 58.799343945,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/tm/media/coats/leningrad.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:747x800:e5687cdb266db93e",
-    "alternatives": [
-      {
-        "file": "leningrad.png",
-        "commons": "leningrad.png"
-      }
-    ]
-  },
-  {
     "name": "Merw",
     "region": "Turkmenistan",
     "lat": 37.662777777,
@@ -327,11 +306,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:5467c26da51798a3",
+    "contentHash": "jpg:600x337:50c2d6501cabfc3a",
     "alternatives": [
       {
         "file": "merw.jpg",
         "commons": "merw.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Leningrad",
+    "region": "Turkmenistan",
+    "lat": 42.40965441,
+    "lon": 58.799343945,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/tm/media/coats/leningrad.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:560x600:985c7d4c54e001a6",
+    "alternatives": [
+      {
+        "file": "leningrad.jpg",
+        "commons": "leningrad.jpg"
       }
     ]
   },

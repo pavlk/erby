@@ -361,37 +361,8 @@
         "commons": "republique-du-congo.svg"
       },
       {
-        "file": "republique-du-congo.alt3.png",
-        "commons": "republique-du-congo.alt3.png"
-      },
-      {
-        "file": "republique-du-congo.alt2.png",
-        "commons": "republique-du-congo.alt2.png"
-      }
-    ]
-  },
-  {
-    "name": "Ngo",
-    "region": "Republic of the Congo",
-    "lat": -2.485278,
-    "lon": 15.747222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cg/media/coats/ngo.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
-    "alternatives": [
-      {
-        "file": "ngo.alt1.svg",
-        "commons": "ngo.alt1.svg"
-      },
-      {
-        "file": "ngo.png",
-        "commons": "ngo.png"
+        "file": "republique-du-congo.alt3.jpg",
+        "commons": "republique-du-congo.alt3.jpg"
       }
     ]
   },
@@ -408,19 +379,44 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x586:1aed6d7bbe5831f4",
+    "contentHash": "jpg:600x586:b43b74b8b5dca656",
     "alternatives": [
       {
         "file": "komono.alt1.svg",
         "commons": "komono.alt1.svg"
       },
       {
-        "file": "komono.alt2.png",
-        "commons": "komono.alt2.png"
+        "file": "komono.alt2.jpg",
+        "commons": "komono.alt2.jpg"
       },
       {
         "file": "komono.jpg",
         "commons": "komono.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ngo",
+    "region": "Republic of the Congo",
+    "lat": -2.485278,
+    "lon": 15.747222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cg/media/coats/ngo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "alternatives": [
+      {
+        "file": "ngo.alt1.svg",
+        "commons": "ngo.alt1.svg"
+      },
+      {
+        "file": "ngo.jpg",
+        "commons": "ngo.jpg"
       }
     ]
   },

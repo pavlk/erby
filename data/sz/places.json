@@ -21,39 +21,6 @@
     ]
   },
   {
-    "name": "Macnab",
-    "region": "Eswatini",
-    "lat": -26.416666666,
-    "lon": 31.583333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sz/media/coats/macnab.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x729:b83937ee112a66ef",
-    "alternatives": [
-      {
-        "file": "macnab.png",
-        "commons": "macnab.png"
-      },
-      {
-        "file": "macnab.jpg",
-        "commons": "macnab.jpg"
-      },
-      {
-        "file": "macnab.alt1.jpg",
-        "commons": "macnab.alt1.jpg"
-      },
-      {
-        "file": "macnab.alt2.jpg",
-        "commons": "macnab.alt2.jpg"
-      }
-    ]
-  },
-  {
     "name": "Hlatikulu",
     "region": "Shiselweni",
     "lat": -26.966666666,
@@ -66,7 +33,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:475x600:e8bf270c1463721f",
+    "contentHash": "jpg:475x600:7c1aea1394c87e85",
     "alternatives": [
       {
         "file": "hlatikulu.jpg",
@@ -87,7 +54,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:476x600:5402ee19ef518fcd",
+    "contentHash": "jpg:476x600:b1f3a1355e5b211c",
     "alternatives": [
       {
         "file": "ekukhanyeni.jpg",
@@ -108,7 +75,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:476x600:e9cc818692c649c8",
+    "contentHash": "jpg:476x600:d5fbcfffcffd9adb",
     "alternatives": [
       {
         "file": "gege.jpg",
@@ -129,11 +96,40 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:476x600:e9cc818692c649c8",
+    "contentHash": "jpg:476x600:d5fbcfffcffd9adb",
     "alternatives": [
       {
         "file": "inkhundla-kubuta.jpg",
         "commons": "inkhundla-kubuta.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Macnab",
+    "region": "Eswatini",
+    "lat": -26.416666666,
+    "lon": 31.583333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sz/media/coats/macnab.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x546:3f6b65dd0ce48c67",
+    "alternatives": [
+      {
+        "file": "macnab.jpg",
+        "commons": "macnab.jpg"
+      },
+      {
+        "file": "macnab.alt1.jpg",
+        "commons": "macnab.alt1.jpg"
+      },
+      {
+        "file": "macnab.alt2.jpg",
+        "commons": "macnab.alt2.jpg"
       }
     ]
   },
@@ -1521,12 +1517,12 @@
         "commons": "umbuso-weswatini.alt3.svg"
       },
       {
-        "file": "umbuso-weswatini.alt1.png",
-        "commons": "umbuso-weswatini.alt1.png"
+        "file": "umbuso-weswatini.alt1.jpg",
+        "commons": "umbuso-weswatini.alt1.jpg"
       },
       {
-        "file": "umbuso-weswatini.alt2.png",
-        "commons": "umbuso-weswatini.alt2.png"
+        "file": "umbuso-weswatini.alt2.jpg",
+        "commons": "umbuso-weswatini.alt2.jpg"
       }
     ]
   },

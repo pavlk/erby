@@ -4858,6 +4858,27 @@
     ]
   },
   {
+    "name": "Puerto Cárdenas",
+    "region": "Chile",
+    "lat": -43.1764,
+    "lon": -72.4303,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cl/media/coats/puerto-cardenas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:984c60e24ccea424",
+    "alternatives": [
+      {
+        "file": "puerto-cardenas.jpg",
+        "commons": "puerto-cardenas.jpg"
+      }
+    ]
+  },
+  {
     "name": "Ancud",
     "region": "Chile",
     "lat": -41.8682,
@@ -4865,28 +4886,28 @@
     "file": "Escudo de Ancud.svg",
     "flagFile": "Bandera de Ancud.svg",
     "tier": "town",
-    "localPath": "data/cl/media/coats/ancud.png",
+    "localPath": "data/cl/media/coats/ancud.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:758x800:a573a305af1ec90b",
+    "contentHash": "jpg:568x600:d982c89ddd9f4f3a",
     "alternatives": [
       {
         "file": "ancud.alt2.svg",
         "commons": "ancud.alt2.svg"
       },
       {
-        "file": "ancud.png",
-        "commons": "ancud.png"
-      },
-      {
-        "file": "ancud.alt1.png",
-        "commons": "ancud.alt1.png"
+        "file": "ancud.jpg",
+        "commons": "ancud.jpg"
       },
       {
         "file": "ancud.alt3.jpg",
         "commons": "ancud.alt3.jpg"
+      },
+      {
+        "file": "ancud.alt1.jpg",
+        "commons": "ancud.alt1.jpg"
       }
     ]
   },
@@ -4898,16 +4919,16 @@
     "file": "Escudo de Andacollo.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/cl/media/coats/andacollo.png",
+    "localPath": "data/cl/media/coats/andacollo.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:511x800:7b24578ae4534cd3",
+    "contentHash": "jpg:383x600:948cecaafd2e9a9a",
     "alternatives": [
       {
-        "file": "andacollo.png",
-        "commons": "andacollo.png"
+        "file": "andacollo.jpg",
+        "commons": "andacollo.jpg"
       }
     ]
   },
@@ -4919,12 +4940,12 @@
     "file": "Escudo de Calle Larga.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/cl/media/coats/calle-larga.png",
+    "localPath": "data/cl/media/coats/calle-larga.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:511x800:88889b90abda677e",
+    "contentHash": "jpg:383x600:05d4e2dd57a1ee29",
     "alternatives": [
       {
         "file": "calle-larga.alt1.svg",
@@ -4935,12 +4956,12 @@
         "commons": "calle-larga.alt3.svg"
       },
       {
-        "file": "calle-larga.png",
-        "commons": "calle-larga.png"
-      },
-      {
         "file": "calle-larga.alt2.jpg",
         "commons": "calle-larga.alt2.jpg"
+      },
+      {
+        "file": "calle-larga.jpg",
+        "commons": "calle-larga.jpg"
       }
     ]
   },
@@ -4952,16 +4973,16 @@
     "file": "",
     "flagFile": "Bandera carahue.jpg",
     "tier": "town",
-    "localPath": "data/cl/media/coats/carahue.png",
+    "localPath": "data/cl/media/coats/carahue.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x759:48f1fad0d841450a",
+    "contentHash": "jpg:600x569:c34356778c1678a8",
     "alternatives": [
       {
-        "file": "carahue.png",
-        "commons": "carahue.png"
+        "file": "carahue.jpg",
+        "commons": "carahue.jpg"
       }
     ]
   },
@@ -4973,16 +4994,16 @@
     "file": "Escudo de Coelemu.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/cl/media/coats/coelemu.png",
+    "localPath": "data/cl/media/coats/coelemu.jpg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:460x800:cd9c98bffaacfa65",
+    "contentHash": "jpg:345x600:466cf7131d6d98a1",
     "alternatives": [
       {
-        "file": "coelemu.png",
-        "commons": "coelemu.png"
+        "file": "coelemu.jpg",
+        "commons": "coelemu.jpg"
       }
     ]
   },
@@ -4994,16 +5015,16 @@
     "file": "Escudo de Copiapó.svg",
     "flagFile": "Bandera de Copiapó.png",
     "tier": "town",
-    "localPath": "data/cl/media/coats/copiapo.png",
+    "localPath": "data/cl/media/coats/copiapo.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:748x800:a8d97f3f04d1cf0c",
+    "contentHash": "jpg:561x600:e9146b3d36fffdb8",
     "alternatives": [
       {
-        "file": "copiapo.png",
-        "commons": "copiapo.png"
+        "file": "copiapo.jpg",
+        "commons": "copiapo.jpg"
       }
     ]
   },
@@ -5015,16 +5036,16 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/cl/media/coats/lautaro.png",
+    "localPath": "data/cl/media/coats/lautaro.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x554:ad1d1ba1277bb07f",
+    "contentHash": "jpg:600x415:f27afc0585400323",
     "alternatives": [
       {
-        "file": "lautaro.png",
-        "commons": "lautaro.png"
+        "file": "lautaro.jpg",
+        "commons": "lautaro.jpg"
       }
     ]
   },
@@ -5036,142 +5057,16 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/cl/media/coats/monte-aguila.png",
+    "localPath": "data/cl/media/coats/monte-aguila.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x554:ad1d1ba1277bb07f",
+    "contentHash": "jpg:600x415:f27afc0585400323",
     "alternatives": [
       {
-        "file": "monte-aguila.png",
-        "commons": "monte-aguila.png"
-      }
-    ]
-  },
-  {
-    "name": "Quillota",
-    "region": "Chile",
-    "lat": -32.8799,
-    "lon": -71.2474,
-    "file": "Escudo de Quillota.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/cl/media/coats/quillota.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:748x800:a8d97f3f04d1cf0c",
-    "alternatives": [
-      {
-        "file": "quillota.png",
-        "commons": "quillota.png"
-      }
-    ]
-  },
-  {
-    "name": "Requínoa",
-    "region": "Chile",
-    "lat": -34.283333333,
-    "lon": -70.833333333,
-    "file": "Escudo de Requínoa.svg",
-    "flagFile": "Bandera de Requínoa.svg",
-    "tier": "town",
-    "localPath": "data/cl/media/coats/requinoa.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:511x800:1fcf5d8d239e57d0",
-    "alternatives": [
-      {
-        "file": "requinoa.png",
-        "commons": "requinoa.png"
-      }
-    ]
-  },
-  {
-    "name": "Santa Juana",
-    "region": "Chile",
-    "lat": -37.166666666,
-    "lon": -72.933333333,
-    "file": "Escudo de Santa Juana.svg",
-    "flagFile": "Bandera de Santa Juana.svg",
-    "tier": "town",
-    "localPath": "data/cl/media/coats/santa-juana.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:511x800:0afb9824e7fc15d4",
-    "alternatives": [
-      {
-        "file": "santa-juana.png",
-        "commons": "santa-juana.png"
-      }
-    ]
-  },
-  {
-    "name": "Treguaco",
-    "region": "Chile",
-    "lat": -36.433333333,
-    "lon": -72.666666666,
-    "file": "Escudo de Trehuaco.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/cl/media/coats/treguaco.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:511x800:fb6990cb5c4042df",
-    "alternatives": [
-      {
-        "file": "treguaco.png",
-        "commons": "treguaco.png"
-      }
-    ]
-  },
-  {
-    "name": "Canteras",
-    "region": "Chile",
-    "lat": -37.401708333,
-    "lon": -72.011633333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cl/media/coats/canteras.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:671x800:b7002b77732f6424",
-    "alternatives": [
-      {
-        "file": "canteras.png",
-        "commons": "canteras.png"
-      }
-    ]
-  },
-  {
-    "name": "Puerto Cárdenas",
-    "region": "Chile",
-    "lat": -43.1764,
-    "lon": -72.4303,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cl/media/coats/puerto-cardenas.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:37a75a88ada17ed4",
-    "alternatives": [
-      {
-        "file": "puerto-cardenas.png",
-        "commons": "puerto-cardenas.png"
+        "file": "monte-aguila.jpg",
+        "commons": "monte-aguila.jpg"
       }
     ]
   },
@@ -5188,11 +5083,116 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:337x600:46648117299cd8c8",
+    "contentHash": "jpg:337x600:1b221cd4d530781b",
     "alternatives": [
       {
         "file": "quellon.jpg",
         "commons": "quellon.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Quillota",
+    "region": "Chile",
+    "lat": -32.8799,
+    "lon": -71.2474,
+    "file": "Escudo de Quillota.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cl/media/coats/quillota.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:561x600:e9146b3d36fffdb8",
+    "alternatives": [
+      {
+        "file": "quillota.jpg",
+        "commons": "quillota.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Requínoa",
+    "region": "Chile",
+    "lat": -34.283333333,
+    "lon": -70.833333333,
+    "file": "Escudo de Requínoa.svg",
+    "flagFile": "Bandera de Requínoa.svg",
+    "tier": "town",
+    "localPath": "data/cl/media/coats/requinoa.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:383x600:3efbbcb4c919985b",
+    "alternatives": [
+      {
+        "file": "requinoa.jpg",
+        "commons": "requinoa.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Santa Juana",
+    "region": "Chile",
+    "lat": -37.166666666,
+    "lon": -72.933333333,
+    "file": "Escudo de Santa Juana.svg",
+    "flagFile": "Bandera de Santa Juana.svg",
+    "tier": "town",
+    "localPath": "data/cl/media/coats/santa-juana.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:383x600:92db6c64111f1964",
+    "alternatives": [
+      {
+        "file": "santa-juana.jpg",
+        "commons": "santa-juana.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Treguaco",
+    "region": "Chile",
+    "lat": -36.433333333,
+    "lon": -72.666666666,
+    "file": "Escudo de Trehuaco.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cl/media/coats/treguaco.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:383x600:b6ee0a450d45ac30",
+    "alternatives": [
+      {
+        "file": "treguaco.jpg",
+        "commons": "treguaco.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Canteras",
+    "region": "Chile",
+    "lat": -37.401708333,
+    "lon": -72.011633333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cl/media/coats/canteras.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:503x600:171da87f49392ec8",
+    "alternatives": [
+      {
+        "file": "canteras.jpg",
+        "commons": "canteras.jpg"
       }
     ]
   },
@@ -5209,7 +5209,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:365x600:74d94a73e5dc99c9",
+    "contentHash": "jpg:365x600:c932885936baaea3",
     "alternatives": [
       {
         "file": "colbun.jpg",
@@ -5230,7 +5230,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:386x600:02c84920fecaff49",
+    "contentHash": "jpg:386x600:d1fcce857a6309f8",
     "alternatives": [
       {
         "file": "rauco.jpg",

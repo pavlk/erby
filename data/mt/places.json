@@ -463,12 +463,12 @@
         "commons": "malta.alt1.svg"
       },
       {
-        "file": "malta.alt3.png",
-        "commons": "malta.alt3.png"
+        "file": "malta.alt3.jpg",
+        "commons": "malta.alt3.jpg"
       },
       {
-        "file": "malta.alt4.png",
-        "commons": "malta.alt4.png"
+        "file": "malta.alt4.jpg",
+        "commons": "malta.alt4.jpg"
       }
     ]
   },
@@ -513,8 +513,8 @@
         "commons": "mdina.svg"
       },
       {
-        "file": "mdina.alt1.png",
-        "commons": "mdina.alt1.png"
+        "file": "mdina.alt1.jpg",
+        "commons": "mdina.alt1.jpg"
       }
     ]
   },
@@ -563,8 +563,8 @@
         "commons": "order-of-friars-minor.alt2.svg"
       },
       {
-        "file": "order-of-friars-minor.alt1.png",
-        "commons": "order-of-friars-minor.alt1.png"
+        "file": "order-of-friars-minor.alt1.jpg",
+        "commons": "order-of-friars-minor.alt1.jpg"
       }
     ]
   },
@@ -665,27 +665,6 @@
     ]
   },
   {
-    "name": "Ordni Militari Sovran ta' Malta",
-    "region": "Malta",
-    "lat": 41.90541,
-    "lon": 12.48061,
-    "file": "Coat of arms of the Sovereign Military Order of Malta (variant).svg",
-    "flagFile": "Flag of the Order of St. John (various).svg",
-    "tier": "village",
-    "localPath": "data/mt/media/coats/ordni-militari-sovran-ta-malta.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:627x800:74a651156934e634",
-    "alternatives": [
-      {
-        "file": "ordni-militari-sovran-ta-malta.png",
-        "commons": "ordni-militari-sovran-ta-malta.png"
-      }
-    ]
-  },
-  {
     "name": "Is-Swieqi",
     "region": "Reġjun tal-Lvant",
     "lat": 35.920833333,
@@ -698,11 +677,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:538x600:f26facead813e13d",
+    "contentHash": "jpg:538x600:85fce16efdaf9b00",
     "alternatives": [
       {
         "file": "is-swieqi.jpg",
         "commons": "is-swieqi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ordni Militari Sovran ta' Malta",
+    "region": "Malta",
+    "lat": 41.90541,
+    "lon": 12.48061,
+    "file": "Coat of arms of the Sovereign Military Order of Malta (variant).svg",
+    "flagFile": "Flag of the Order of St. John (various).svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/ordni-militari-sovran-ta-malta.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:470x600:3a923ff43f9c93b3",
+    "alternatives": [
+      {
+        "file": "ordni-militari-sovran-ta-malta.jpg",
+        "commons": "ordni-militari-sovran-ta-malta.jpg"
       }
     ]
   },
@@ -719,7 +719,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:4874f136f183eb02",
+    "contentHash": "jpg:525x600:c3ae79e974e46159",
     "alternatives": [
       {
         "file": "qala.alt1.svg",
@@ -744,7 +744,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:543x600:055b8f0809edacef",
+    "contentHash": "jpg:543x600:dff9016c0682b773",
     "alternatives": [
       {
         "file": "san-lawrenz.jpg",
@@ -765,7 +765,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:399x600:2b7f943fa3a4a87e",
+    "contentHash": "jpg:399x600:fea95ed56c15277d",
     "alternatives": [
       {
         "file": "ta-xbiex.alt1.jpg",
@@ -790,7 +790,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:64e9e52f8e63896b",
+    "contentHash": "jpg:519x600:4fa9a93f7159ff03",
     "alternatives": [
       {
         "file": "xewkija.alt1.jpg",
@@ -815,7 +815,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:399x600:0c1e96ad94356bbc",
+    "contentHash": "jpg:399x600:0ed206eca5783d4f",
     "alternatives": [
       {
         "file": "xlendi.jpg",

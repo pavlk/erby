@@ -2401,106 +2401,6 @@
     ]
   },
   {
-    "name": "Mariluz",
-    "region": "Paraná",
-    "lat": -24.001944444,
-    "lon": -53.145833333,
-    "file": "Brasão de Mariluz - PR.svg",
-    "flagFile": "Bandeira de Mariluz - PR.svg",
-    "tier": "town",
-    "localPath": "data/br/media/coats/mariluz.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x737:5d67149b1e22d15c",
-    "alternatives": [
-      {
-        "file": "mariluz.alt1.png",
-        "commons": "mariluz.alt1.png"
-      },
-      {
-        "file": "mariluz.alt1.jpg",
-        "commons": "mariluz.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Recife",
-    "region": "Pernambuco",
-    "lat": -8.053888888,
-    "lon": -34.880833333,
-    "file": "Coat of arms of Recife.svg",
-    "flagFile": "Bandeira de Recife.svg",
-    "tier": "town",
-    "localPath": "data/br/media/coats/recife.png",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:800x585:486e7383c18bac4e",
-    "alternatives": [
-      {
-        "file": "recife.alt5.svg",
-        "commons": "recife.alt5.svg"
-      },
-      {
-        "file": "recife.alt1.svg",
-        "commons": "recife.alt1.svg"
-      },
-      {
-        "file": "recife.alt2.svg",
-        "commons": "recife.alt2.svg"
-      },
-      {
-        "file": "recife.png",
-        "commons": "recife.png"
-      }
-    ]
-  },
-  {
-    "name": "Orleans",
-    "region": "Santa Catarina",
-    "lat": -28.358888888,
-    "lon": -49.290833333,
-    "file": "BrasaoOrlenas.jpg",
-    "flagFile": "Bandeira orleans.png",
-    "tier": "village",
-    "localPath": "data/br/media/coats/orleans.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x744:65287505dd6a6864",
-    "alternatives": [
-      {
-        "file": "orleans.png",
-        "commons": "orleans.png"
-      }
-    ]
-  },
-  {
-    "name": "Porto Rico",
-    "region": "Paraná",
-    "lat": -22.771944444,
-    "lon": -53.266944444,
-    "file": "Brasão de armas de Porto Rico, Paraná, Brasil.png",
-    "flagFile": "Band Porto rico.jpg",
-    "tier": "village",
-    "localPath": "data/br/media/coats/porto-rico.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:641x800:ab2a0c87a022b5d7",
-    "alternatives": [
-      {
-        "file": "porto-rico.png",
-        "commons": "porto-rico.png"
-      }
-    ]
-  },
-  {
     "name": "Barbacena",
     "region": "Minas Gerais",
     "lat": -21.225833333,
@@ -2513,7 +2413,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x489:683d2325e918b969",
+    "contentHash": "jpg:600x489:9e446ec84af449e8",
     "alternatives": [
       {
         "file": "barbacena.alt1.jpg",
@@ -2534,7 +2434,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:547x600:cd76ed7349ae61d9",
+    "contentHash": "jpg:547x600:8161c72b43236007",
     "alternatives": [
       {
         "file": "caruaru.alt2.svg",
@@ -2571,7 +2471,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x556:b31b84c0caf8c4ed",
+    "contentHash": "jpg:600x556:21f5b2e6c141a560",
     "alternatives": [
       {
         "file": "floriano.alt1.jpg",
@@ -2592,7 +2492,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:565x600:f324155844d791dc",
+    "contentHash": "jpg:565x600:93cf58ce9ef2d4e2",
     "alternatives": [
       {
         "file": "manga.alt3.svg",
@@ -2613,6 +2513,27 @@
     ]
   },
   {
+    "name": "Mariluz",
+    "region": "Paraná",
+    "lat": -24.001944444,
+    "lon": -53.145833333,
+    "file": "Brasão de Mariluz - PR.svg",
+    "flagFile": "Bandeira de Mariluz - PR.svg",
+    "tier": "town",
+    "localPath": "data/br/media/coats/mariluz.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x552:518a4195e90e0877",
+    "alternatives": [
+      {
+        "file": "mariluz.alt1.jpg",
+        "commons": "mariluz.alt1.jpg"
+      }
+    ]
+  },
+  {
     "name": "Monteiro",
     "region": "Monteiro",
     "lat": -7.88944,
@@ -2625,7 +2546,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:451x600:36d8c6ca6ba056f4",
+    "contentHash": "jpg:451x600:f4fdb8a6a64de7b4",
     "alternatives": [
       {
         "file": "monteiro.alt1.svg",
@@ -2634,6 +2555,39 @@
       {
         "file": "monteiro.alt1.jpg",
         "commons": "monteiro.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Recife",
+    "region": "Pernambuco",
+    "lat": -8.053888888,
+    "lon": -34.880833333,
+    "file": "Coat of arms of Recife.svg",
+    "flagFile": "Bandeira de Recife.svg",
+    "tier": "town",
+    "localPath": "data/br/media/coats/recife.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x438:6d909e8b4e19cd80",
+    "alternatives": [
+      {
+        "file": "recife.alt5.svg",
+        "commons": "recife.alt5.svg"
+      },
+      {
+        "file": "recife.alt1.svg",
+        "commons": "recife.alt1.svg"
+      },
+      {
+        "file": "recife.alt2.svg",
+        "commons": "recife.alt2.svg"
+      },
+      {
+        "file": "recife.jpg",
+        "commons": "recife.jpg"
       }
     ]
   },
@@ -2650,7 +2604,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x520:df0badbdb5aea22e",
+    "contentHash": "jpg:600x520:96da42777d8acbee",
     "alternatives": [
       {
         "file": "alto-alegre-dos-parecis.jpg",
@@ -2671,7 +2625,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:66e08412ca0aea2b",
+    "contentHash": "jpg:525x600:84ffb22487bd9c82",
     "alternatives": [
       {
         "file": "amapa.jpg",
@@ -2692,7 +2646,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x536:72dd48e39fb6eb7c",
+    "contentHash": "jpg:600x536:52b498ff72bcddfe",
     "alternatives": [
       {
         "file": "atalaia-do-norte.jpg",
@@ -2713,7 +2667,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:561x600:1a8fe4f33f0d4469",
+    "contentHash": "jpg:561x600:0a6bfba39e2d7390",
     "alternatives": [
       {
         "file": "barra-da-estiva.jpg",
@@ -2734,7 +2688,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:504x600:4643cb6d86553074",
+    "contentHash": "jpg:504x600:ef5a5496cc2be2bc",
     "alternatives": [
       {
         "file": "borda-da-mata.jpg",
@@ -2755,7 +2709,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:16c46f3041e11243",
+    "contentHash": "jpg:600x450:003baca63545150b",
     "alternatives": [
       {
         "file": "cacoal.jpg",
@@ -2776,7 +2730,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:251x600:1c279598a08a4ee8",
+    "contentHash": "jpg:251x600:8fcffe17f381754f",
     "alternatives": [
       {
         "file": "comodoro.jpg",
@@ -2797,7 +2751,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x544:e41c29f9faf684b9",
+    "contentHash": "jpg:600x544:a21b90f9c936501c",
     "alternatives": [
       {
         "file": "dionisio-cerqueira.jpg",
@@ -2818,7 +2772,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:webp",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:541x600:aa8d30f48b66c56c",
+    "contentHash": "jpg:541x600:3377ddd71ad9431c",
     "alternatives": [
       {
         "file": "feijo.jpg",
@@ -2839,7 +2793,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x459:dd2e2bef9b9cf303",
+    "contentHash": "jpg:600x459:5218e0a1d827b6d9",
     "alternatives": [
       {
         "file": "ibia.jpg",
@@ -2860,7 +2814,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpeg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:560x600:fcd6875dac6fdf5b",
+    "contentHash": "jpg:560x600:7f5ed375a7d2feb6",
     "alternatives": [
       {
         "file": "ico.jpg",
@@ -2881,7 +2835,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:566x600:771efb970963f6e7",
+    "contentHash": "jpg:566x600:9ca0596e282836a5",
     "alternatives": [
       {
         "file": "iranduba.jpg",
@@ -2902,7 +2856,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:573x600:90f8cd16608f1fa4",
+    "contentHash": "jpg:573x600:cc1b53fbe7df0982",
     "alternatives": [
       {
         "file": "itapui.jpg",
@@ -2923,7 +2877,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x574:d494761e3982e45e",
+    "contentHash": "jpg:600x574:b395d0d39c751c65",
     "alternatives": [
       {
         "file": "juatuba.jpg",
@@ -2944,7 +2898,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:b0f64fee429b7128",
+    "contentHash": "jpg:600x450:a60b7e0424c56c40",
     "alternatives": [
       {
         "file": "mairinque.jpg",
@@ -2965,7 +2919,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x531:f2fb4c888a473513",
+    "contentHash": "jpg:600x531:c14876de74143099",
     "alternatives": [
       {
         "file": "marialva.jpg",
@@ -2986,7 +2940,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x561:bb5a40a4afe207b0",
+    "contentHash": "jpg:600x561:4c91d7bcc4450ae3",
     "alternatives": [
       {
         "file": "muzambinho.jpg",
@@ -3007,7 +2961,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x347:4b9ee53c9c53d05a",
+    "contentHash": "jpg:600x347:4ee56c0810c53a6a",
     "alternatives": [
       {
         "file": "nova-lima.jpg",
@@ -3028,11 +2982,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:573x600:3c6d6128a187c3dc",
+    "contentHash": "jpg:573x600:077e455a72ae507d",
     "alternatives": [
       {
         "file": "novo-machado.jpg",
         "commons": "novo-machado.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Orleans",
+    "region": "Santa Catarina",
+    "lat": -28.358888888,
+    "lon": -49.290833333,
+    "file": "BrasaoOrlenas.jpg",
+    "flagFile": "Bandeira orleans.png",
+    "tier": "village",
+    "localPath": "data/br/media/coats/orleans.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x558:8dd143f8f1879ca7",
+    "alternatives": [
+      {
+        "file": "orleans.jpg",
+        "commons": "orleans.jpg"
       }
     ]
   },
@@ -3049,11 +3024,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:550x600:4dd4f5101639c9a6",
+    "contentHash": "jpg:550x600:2559f5456e1eb366",
     "alternatives": [
       {
         "file": "pedras-altas.jpg",
         "commons": "pedras-altas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Porto Rico",
+    "region": "Paraná",
+    "lat": -22.771944444,
+    "lon": -53.266944444,
+    "file": "Brasão de armas de Porto Rico, Paraná, Brasil.png",
+    "flagFile": "Band Porto rico.jpg",
+    "tier": "village",
+    "localPath": "data/br/media/coats/porto-rico.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:480x600:536d82fce4d72efe",
+    "alternatives": [
+      {
+        "file": "porto-rico.jpg",
+        "commons": "porto-rico.jpg"
       }
     ]
   },
@@ -3070,7 +3066,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:371x600:fc132381ae388149",
+    "contentHash": "jpg:371x600:46204a37f6039df9",
     "alternatives": [
       {
         "file": "rodrigues-alves.jpg",
@@ -3091,7 +3087,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x509:cdfa1a7ecf117c03",
+    "contentHash": "jpg:600x509:c36c571b535987dc",
     "alternatives": [
       {
         "file": "santo-antonio-do-sudoeste.jpg",
@@ -3112,7 +3108,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:560x600:63bcd800ac63b673",
+    "contentHash": "jpg:560x600:cc5cdeb04c1fb46b",
     "alternatives": [
       {
         "file": "touros.jpg",
@@ -3133,7 +3129,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x520:3e80ada417e3ba9e",
+    "contentHash": "jpg:600x520:1cbcee9ebaff84cb",
     "alternatives": [
       {
         "file": "xapuri.jpg",

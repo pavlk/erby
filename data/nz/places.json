@@ -757,8 +757,8 @@
         "commons": "order-of-friars-minor.alt1.svg"
       },
       {
-        "file": "order-of-friars-minor.alt2.png",
-        "commons": "order-of-friars-minor.alt2.png"
+        "file": "order-of-friars-minor.alt2.jpg",
+        "commons": "order-of-friars-minor.alt2.jpg"
       }
     ]
   },
@@ -838,194 +838,19 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0a881749b53d8f72",
+    "contentHash": "jpg:600x600:9deb9111cb34312c",
     "alternatives": [
       {
         "file": "brighton.alt2.svg",
         "commons": "brighton.alt2.svg"
       },
       {
-        "file": "brighton.alt1.png",
-        "commons": "brighton.alt1.png"
-      },
-      {
         "file": "brighton.jpg",
         "commons": "brighton.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Christchurch",
-    "region": "Christchurch City",
-    "lat": -43.531111111,
-    "lon": 172.636111111,
-    "file": "Christchurch Coat of Arms with supporters, mantle, crest, motto.svg",
-    "flagFile": "Flag of Christchurch.svg",
-    "tier": "town",
-    "localPath": "data/nz/media/coats/christchurch.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:800x665:6b5a96f10283f109",
-    "alternatives": [
-      {
-        "file": "christchurch.png",
-        "commons": "christchurch.png"
-      }
-    ]
-  },
-  {
-    "name": "Clive",
-    "region": "Hawke's Bay Region",
-    "lat": -39.583333333,
-    "lon": 176.916666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/nz/media/coats/clive.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:650x800:6bfe0b052670d6dc",
-    "alternatives": [
-      {
-        "file": "clive.alt1.svg",
-        "commons": "clive.alt1.svg"
       },
       {
-        "file": "clive.png",
-        "commons": "clive.png"
-      }
-    ]
-  },
-  {
-    "name": "Thames",
-    "region": "Thames-Coromandel District",
-    "lat": -37.1384,
-    "lon": 175.5405,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/nz/media/coats/thames.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x749:fb7772f859bfe715",
-    "alternatives": [
-      {
-        "file": "thames.png",
-        "commons": "thames.png"
-      }
-    ]
-  },
-  {
-    "name": "Colony of New Zealand",
-    "region": "New Zealand",
-    "lat": -41.2889,
-    "lon": 174.7772,
-    "file": "Coat of arms of the United Kingdom (1901–1952).svg",
-    "flagFile": "Flag of New Zealand.svg",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/colony-of-new-zealand.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
-    "alternatives": [
-      {
-        "file": "colony-of-new-zealand.alt1.png",
-        "commons": "colony-of-new-zealand.alt1.png"
-      },
-      {
-        "file": "colony-of-new-zealand.png",
-        "commons": "colony-of-new-zealand.png"
-      }
-    ]
-  },
-  {
-    "name": "Dominion of New Zealand",
-    "region": "New Zealand",
-    "lat": -41.288888888,
-    "lon": 174.777222222,
-    "file": "Coat of arms of New Zealand (1911–1956).svg",
-    "flagFile": "Flag of New Zealand.svg",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/dominion-of-new-zealand.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
-    "alternatives": [
-      {
-        "file": "dominion-of-new-zealand.alt1.png",
-        "commons": "dominion-of-new-zealand.alt1.png"
-      },
-      {
-        "file": "dominion-of-new-zealand.png",
-        "commons": "dominion-of-new-zealand.png"
-      }
-    ]
-  },
-  {
-    "name": "New Zealand",
-    "region": "New Zealand",
-    "lat": -41.2,
-    "lon": 174,
-    "file": "Coat of arms of New Zealand.svg",
-    "flagFile": "Flag of New Zealand.svg",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/new-zealand.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x771:a7d1287d3b0c1e8e",
-    "alternatives": [
-      {
-        "file": "new-zealand.alt2.svg",
-        "commons": "new-zealand.alt2.svg"
-      },
-      {
-        "file": "new-zealand.alt3.svg",
-        "commons": "new-zealand.alt3.svg"
-      },
-      {
-        "file": "new-zealand.png",
-        "commons": "new-zealand.png"
-      },
-      {
-        "file": "new-zealand.alt1.jpg",
-        "commons": "new-zealand.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Reserve Bank of New Zealand",
-    "region": "New Zealand",
-    "lat": -41.278813888,
-    "lon": 174.775030555,
-    "file": "Coat of Arms of the Reserve Bank of New Zealand.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/reserve-bank-of-new-zealand.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x700:786030fd25c7dcb2",
-    "alternatives": [
-      {
-        "file": "reserve-bank-of-new-zealand.alt1.svg",
-        "commons": "reserve-bank-of-new-zealand.alt1.svg"
-      },
-      {
-        "file": "reserve-bank-of-new-zealand.png",
-        "commons": "reserve-bank-of-new-zealand.png"
+        "file": "brighton.alt1.jpg",
+        "commons": "brighton.alt1.jpg"
       }
     ]
   },
@@ -1037,28 +862,74 @@
     "file": "Badge of Tokelau.svg",
     "flagFile": "Flag of Tokelau.svg",
     "tier": "village",
-    "localPath": "data/nz/media/coats/tokelau.png",
+    "localPath": "data/nz/media/coats/tokelau.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x800:75cf19d75bc3b59a",
+    "contentHash": "jpg:600x600:293ffcebd32a38da",
     "alternatives": [
       {
         "file": "tokelau.alt3.svg",
         "commons": "tokelau.alt3.svg"
       },
       {
-        "file": "tokelau.png",
-        "commons": "tokelau.png"
+        "file": "tokelau.jpg",
+        "commons": "tokelau.jpg"
       },
       {
-        "file": "tokelau.alt2.png",
-        "commons": "tokelau.alt2.png"
+        "file": "tokelau.alt2.jpg",
+        "commons": "tokelau.alt2.jpg"
       },
       {
-        "file": "tokelau.alt1.png",
-        "commons": "tokelau.alt1.png"
+        "file": "tokelau.alt1.jpg",
+        "commons": "tokelau.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Christchurch",
+    "region": "Christchurch City",
+    "lat": -43.531111111,
+    "lon": 172.636111111,
+    "file": "Christchurch Coat of Arms with supporters, mantle, crest, motto.svg",
+    "flagFile": "Flag of Christchurch.svg",
+    "tier": "town",
+    "localPath": "data/nz/media/coats/christchurch.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x498:467aa546a93e000f",
+    "alternatives": [
+      {
+        "file": "christchurch.jpg",
+        "commons": "christchurch.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clive",
+    "region": "Hawke's Bay Region",
+    "lat": -39.583333333,
+    "lon": 176.916666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/nz/media/coats/clive.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:487x600:ea34de5c46a0ec28",
+    "alternatives": [
+      {
+        "file": "clive.alt1.svg",
+        "commons": "clive.alt1.svg"
+      },
+      {
+        "file": "clive.jpg",
+        "commons": "clive.jpg"
       }
     ]
   },
@@ -1075,7 +946,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:464x600:49233b63256c6eef",
+    "contentHash": "jpg:464x600:2fa91f985cef5374",
     "alternatives": [
       {
         "file": "masterton.jpg",
@@ -1096,7 +967,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:2121664030b8ed25",
+    "contentHash": "jpg:600x450:25ad62666ea94722",
     "alternatives": [
       {
         "file": "new-plymouth.jpg",
@@ -1117,11 +988,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:579x600:03f844982d2cf0da",
+    "contentHash": "jpg:579x600:8ace3da55c6a2bd0",
     "alternatives": [
       {
         "file": "rotorua.jpg",
         "commons": "rotorua.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Thames",
+    "region": "Thames-Coromandel District",
+    "lat": -37.1384,
+    "lon": 175.5405,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/nz/media/coats/thames.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x561:d6ee79bec09cb61c",
+    "alternatives": [
+      {
+        "file": "thames.jpg",
+        "commons": "thames.jpg"
       }
     ]
   },
@@ -1138,7 +1030,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:460x600:d1cd848256473a1b",
+    "contentHash": "jpg:460x600:8d64fa036f73b7b2",
     "alternatives": [
       {
         "file": "burnbrae.jpg",
@@ -1159,11 +1051,61 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:490x600:c47572f57bb59c4f",
+    "contentHash": "jpg:490x600:a390a22e79d5cabb",
     "alternatives": [
       {
         "file": "christ-s-college-christchurch.jpg",
         "commons": "christ-s-college-christchurch.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Colony of New Zealand",
+    "region": "New Zealand",
+    "lat": -41.2889,
+    "lon": 174.7772,
+    "file": "Coat of arms of the United Kingdom (1901–1952).svg",
+    "flagFile": "Flag of New Zealand.svg",
+    "tier": "village",
+    "localPath": "data/nz/media/coats/colony-of-new-zealand.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "alternatives": [
+      {
+        "file": "colony-of-new-zealand.alt1.jpg",
+        "commons": "colony-of-new-zealand.alt1.jpg"
+      },
+      {
+        "file": "colony-of-new-zealand.jpg",
+        "commons": "colony-of-new-zealand.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dominion of New Zealand",
+    "region": "New Zealand",
+    "lat": -41.288888888,
+    "lon": 174.777222222,
+    "file": "Coat of arms of New Zealand (1911–1956).svg",
+    "flagFile": "Flag of New Zealand.svg",
+    "tier": "village",
+    "localPath": "data/nz/media/coats/dominion-of-new-zealand.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "alternatives": [
+      {
+        "file": "dominion-of-new-zealand.alt1.jpg",
+        "commons": "dominion-of-new-zealand.alt1.jpg"
+      },
+      {
+        "file": "dominion-of-new-zealand.jpg",
+        "commons": "dominion-of-new-zealand.jpg"
       }
     ]
   },
@@ -1180,11 +1122,69 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:345x600:d01e3ecaf75d167e",
+    "contentHash": "jpg:345x600:2733337831e81fd1",
     "alternatives": [
       {
         "file": "manawa-o-te-wheke.jpg",
         "commons": "manawa-o-te-wheke.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Zealand",
+    "region": "New Zealand",
+    "lat": -41.2,
+    "lon": 174,
+    "file": "Coat of arms of New Zealand.svg",
+    "flagFile": "Flag of New Zealand.svg",
+    "tier": "village",
+    "localPath": "data/nz/media/coats/new-zealand.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x578:e2800c1c1ed3790f",
+    "alternatives": [
+      {
+        "file": "new-zealand.alt2.svg",
+        "commons": "new-zealand.alt2.svg"
+      },
+      {
+        "file": "new-zealand.alt3.svg",
+        "commons": "new-zealand.alt3.svg"
+      },
+      {
+        "file": "new-zealand.alt1.jpg",
+        "commons": "new-zealand.alt1.jpg"
+      },
+      {
+        "file": "new-zealand.jpg",
+        "commons": "new-zealand.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Reserve Bank of New Zealand",
+    "region": "New Zealand",
+    "lat": -41.278813888,
+    "lon": 174.775030555,
+    "file": "Coat of Arms of the Reserve Bank of New Zealand.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/nz/media/coats/reserve-bank-of-new-zealand.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x525:4040a6208e8d40dd",
+    "alternatives": [
+      {
+        "file": "reserve-bank-of-new-zealand.alt1.svg",
+        "commons": "reserve-bank-of-new-zealand.alt1.svg"
+      },
+      {
+        "file": "reserve-bank-of-new-zealand.jpg",
+        "commons": "reserve-bank-of-new-zealand.jpg"
       }
     ]
   },

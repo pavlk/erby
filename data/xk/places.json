@@ -168,27 +168,6 @@
     ]
   },
   {
-    "name": "Ferizaj",
-    "region": "Kosovo",
-    "lat": 42.37,
-    "lon": 21.155,
-    "file": "Stema e Komunës Ferizaj.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/xk/media/coats/ferizaj.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:574x800:bb7c316f229a98ab",
-    "alternatives": [
-      {
-        "file": "ferizaj.png",
-        "commons": "ferizaj.png"
-      }
-    ]
-  },
-  {
     "name": "Prizreni",
     "region": "Kosovo",
     "lat": 42.23,
@@ -196,16 +175,37 @@
     "file": "Stema e Komunës Prizren.svg",
     "flagFile": "Flag of Prizren.png",
     "tier": "town",
-    "localPath": "data/xk/media/coats/prizreni.png",
+    "localPath": "data/xk/media/coats/prizreni.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x800:011c85755809855f",
+    "contentHash": "jpg:600x600:5a5edc0bfbff1d30",
     "alternatives": [
       {
-        "file": "prizreni.png",
-        "commons": "prizreni.png"
+        "file": "prizreni.jpg",
+        "commons": "prizreni.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ferizaj",
+    "region": "Kosovo",
+    "lat": 42.37,
+    "lon": 21.155,
+    "file": "Stema e Komunës Ferizaj.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/xk/media/coats/ferizaj.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:430x600:f7eaf15661f9b91f",
+    "alternatives": [
+      {
+        "file": "ferizaj.jpg",
+        "commons": "ferizaj.jpg"
       }
     ]
   },
@@ -222,7 +222,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:477x600:babd0946b28d8b37",
+    "contentHash": "jpg:477x600:36b9660df36ed2ff",
     "alternatives": [
       {
         "file": "gjakova.jpg",

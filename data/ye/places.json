@@ -73,8 +73,8 @@
         "commons": "sah.alt2.svg"
       },
       {
-        "file": "sah.alt1.png",
-        "commons": "sah.alt1.png"
+        "file": "sah.alt1.jpg",
+        "commons": "sah.alt1.jpg"
       }
     ]
   },
@@ -106,8 +106,8 @@
         "commons": "sudan.alt3.svg"
       },
       {
-        "file": "sudan.alt5.png",
-        "commons": "sudan.alt5.png"
+        "file": "sudan.alt5.jpg",
+        "commons": "sudan.alt5.jpg"
       }
     ]
   },
@@ -124,7 +124,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:f7f1878d21d0c824",
+    "contentHash": "jpg:600x600:64e92103280fab28",
     "alternatives": [
       {
         "file": "kawkab.alt2.svg",
@@ -141,27 +141,6 @@
     ]
   },
   {
-    "name": "Subaybah",
-    "region": "محافظة أبين",
-    "lat": 13.3333,
-    "lon": 45.3,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ye/media/coats/subaybah.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
-    "alternatives": [
-      {
-        "file": "subaybah.png",
-        "commons": "subaybah.png"
-      }
-    ]
-  },
-  {
     "name": "Hammar",
     "region": "محافظة صنعاء",
     "lat": 15.93333333,
@@ -174,11 +153,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:597x600:f26be85a295661bf",
+    "contentHash": "jpg:597x600:9e272b388e4763ca",
     "alternatives": [
       {
         "file": "hammar.jpg",
         "commons": "hammar.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Subaybah",
+    "region": "محافظة أبين",
+    "lat": 13.3333,
+    "lon": 45.3,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ye/media/coats/subaybah.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "alternatives": [
+      {
+        "file": "subaybah.jpg",
+        "commons": "subaybah.jpg"
       }
     ]
   },

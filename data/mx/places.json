@@ -3486,48 +3486,6 @@
     ]
   },
   {
-    "name": "Ciudad de México",
-    "region": "Mexico",
-    "lat": 19.353773,
-    "lon": -99.13589,
-    "file": "Coat of arms of Mexico City, Mexico.svg",
-    "flagFile": "Flag of Mexico City (variant).svg",
-    "tier": "town",
-    "localPath": "data/mx/media/coats/ciudad-de-mexico.png",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:666x800:0ef1efb4b7b4d37b",
-    "alternatives": [
-      {
-        "file": "ciudad-de-mexico.png",
-        "commons": "ciudad-de-mexico.png"
-      }
-    ]
-  },
-  {
-    "name": "Córdoba",
-    "region": "Mexico",
-    "lat": 18.894166666,
-    "lon": -96.934722222,
-    "file": "Royal Coat of Arms of Cordoba of Veracruz.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mx/media/coats/cordoba.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:629x800:97dc10aaa5a85b83",
-    "alternatives": [
-      {
-        "file": "cordoba.png",
-        "commons": "cordoba.png"
-      }
-    ]
-  },
-  {
     "name": "Real de Asientos",
     "region": "Mexico",
     "lat": 22.239722222,
@@ -3540,137 +3498,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:53974aa395f871b3",
+    "contentHash": "jpg:600x600:980f7589ddf96261",
     "alternatives": [
       {
         "file": "real-de-asientos.jpg",
         "commons": "real-de-asientos.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Francisco de Campeche",
-    "region": "Mexico",
-    "lat": 19.844814166,
-    "lon": -90.539649166,
-    "file": "Coat of arms of Campeche.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mx/media/coats/san-francisco-de-campeche.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:524x800:f2952e018dc55e41",
-    "alternatives": [
-      {
-        "file": "san-francisco-de-campeche.png",
-        "commons": "san-francisco-de-campeche.png"
-      }
-    ]
-  },
-  {
-    "name": "Zacatecas",
-    "region": "Mexico",
-    "lat": 22.771666666,
-    "lon": -102.575277777,
-    "file": "Escudo de armas de la Ciudad y Estado de Zacatecas.svg",
-    "flagFile": "Flag of Zacatecas.svg",
-    "tier": "town",
-    "localPath": "data/mx/media/coats/zacatecas.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:731x800:8a285d8558442d12",
-    "alternatives": [
-      {
-        "file": "zacatecas.png",
-        "commons": "zacatecas.png"
-      }
-    ]
-  },
-  {
-    "name": "Absalón Castellanos Domínguez",
-    "region": "Mexico",
-    "lat": 15.98889,
-    "lon": -93.21389,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mx/media/coats/absalon-castellanos-dominguez.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:513x800:622c2d45378d5784",
-    "alternatives": [
-      {
-        "file": "absalon-castellanos-dominguez.png",
-        "commons": "absalon-castellanos-dominguez.png"
-      }
-    ]
-  },
-  {
-    "name": "Adolfo Ruiz Cortines",
-    "region": "Mexico",
-    "lat": 19.9025,
-    "lon": -100.9775,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mx/media/coats/adolfo-ruiz-cortines.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:666x800:0ef1efb4b7b4d37b",
-    "alternatives": [
-      {
-        "file": "adolfo-ruiz-cortines.png",
-        "commons": "adolfo-ruiz-cortines.png"
-      }
-    ]
-  },
-  {
-    "name": "Colonia Guerrero",
-    "region": "Mexico",
-    "lat": 17.03972,
-    "lon": -98.52333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mx/media/coats/colonia-guerrero.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:666x800:0ef1efb4b7b4d37b",
-    "alternatives": [
-      {
-        "file": "colonia-guerrero.png",
-        "commons": "colonia-guerrero.png"
-      }
-    ]
-  },
-  {
-    "name": "Colonia Lindavista",
-    "region": "Mexico",
-    "lat": 19.62139,
-    "lon": -104.45444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mx/media/coats/colonia-lindavista.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:666x800:0ef1efb4b7b4d37b",
-    "alternatives": [
-      {
-        "file": "colonia-lindavista.png",
-        "commons": "colonia-lindavista.png"
       }
     ]
   },
@@ -3682,37 +3514,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/mx/media/coats/el-vampiro.png",
+    "localPath": "data/mx/media/coats/el-vampiro.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:f22d46eca664cb1f",
+    "contentHash": "jpg:600x600:d6cdff9ffdecedb5",
     "alternatives": [
       {
-        "file": "el-vampiro.png",
-        "commons": "el-vampiro.png"
-      }
-    ]
-  },
-  {
-    "name": "Los Álamos",
-    "region": "Mexico",
-    "lat": 16.17056,
-    "lon": -93.41194,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mx/media/coats/los-alamos.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:511x800:3acc94f5819fc995",
-    "alternatives": [
-      {
-        "file": "los-alamos.png",
-        "commons": "los-alamos.png"
+        "file": "el-vampiro.jpg",
+        "commons": "el-vampiro.jpg"
       }
     ]
   },
@@ -3729,32 +3540,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:e3f771a6c446bc51",
+    "contentHash": "jpg:600x600:1ba4b60942f98d9a",
     "alternatives": [
       {
         "file": "saltillo.jpg",
         "commons": "saltillo.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Viaducto Piedad",
-    "region": "Mexico",
-    "lat": 19.401465,
-    "lon": -99.131666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mx/media/coats/viaducto-piedad.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:666x800:0ef1efb4b7b4d37b",
-    "alternatives": [
-      {
-        "file": "viaducto-piedad.png",
-        "commons": "viaducto-piedad.png"
       }
     ]
   },
@@ -3771,11 +3561,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:535x600:9ec81fcbdbe1fcdb",
+    "contentHash": "jpg:535x600:e906bdcce84d02d8",
     "alternatives": [
       {
         "file": "cabo-san-lucas.jpg",
         "commons": "cabo-san-lucas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ciudad de México",
+    "region": "Mexico",
+    "lat": 19.353773,
+    "lon": -99.13589,
+    "file": "Coat of arms of Mexico City, Mexico.svg",
+    "flagFile": "Flag of Mexico City (variant).svg",
+    "tier": "town",
+    "localPath": "data/mx/media/coats/ciudad-de-mexico.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:499x600:7036f9dc62353b7d",
+    "alternatives": [
+      {
+        "file": "ciudad-de-mexico.jpg",
+        "commons": "ciudad-de-mexico.jpg"
       }
     ]
   },
@@ -3792,11 +3603,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:432x600:4df996058ae00471",
+    "contentHash": "jpg:432x600:18b899888886536d",
     "alternatives": [
       {
         "file": "culiacan.jpg",
         "commons": "culiacan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Córdoba",
+    "region": "Mexico",
+    "lat": 18.894166666,
+    "lon": -96.934722222,
+    "file": "Royal Coat of Arms of Cordoba of Veracruz.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mx/media/coats/cordoba.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:471x600:9cdd92f1114a8261",
+    "alternatives": [
+      {
+        "file": "cordoba.jpg",
+        "commons": "cordoba.jpg"
       }
     ]
   },
@@ -3813,11 +3645,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:512x600:04830dd7eb944674",
+    "contentHash": "jpg:512x600:89b9fd3003046f5f",
     "alternatives": [
       {
         "file": "guadalupe.jpg",
         "commons": "guadalupe.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Francisco de Campeche",
+    "region": "Mexico",
+    "lat": 19.844814166,
+    "lon": -90.539649166,
+    "file": "Coat of arms of Campeche.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mx/media/coats/san-francisco-de-campeche.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:393x600:75be507c18bee280",
+    "alternatives": [
+      {
+        "file": "san-francisco-de-campeche.jpg",
+        "commons": "san-francisco-de-campeche.jpg"
       }
     ]
   },
@@ -3834,7 +3687,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:460x600:fe196387170e8f88",
+    "contentHash": "jpg:460x600:86bb3f5606c41c57",
     "alternatives": [
       {
         "file": "torreon.jpg",
@@ -3855,11 +3708,53 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:550x600:3f214c99ebf3e89a",
+    "contentHash": "jpg:550x600:9bdb3e584a8d368f",
     "alternatives": [
       {
         "file": "vicente-guerrero.jpg",
         "commons": "vicente-guerrero.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Zacatecas",
+    "region": "Mexico",
+    "lat": 22.771666666,
+    "lon": -102.575277777,
+    "file": "Escudo de armas de la Ciudad y Estado de Zacatecas.svg",
+    "flagFile": "Flag of Zacatecas.svg",
+    "tier": "town",
+    "localPath": "data/mx/media/coats/zacatecas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:548x600:5c0f7a5954b28192",
+    "alternatives": [
+      {
+        "file": "zacatecas.jpg",
+        "commons": "zacatecas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Absalón Castellanos Domínguez",
+    "region": "Mexico",
+    "lat": 15.98889,
+    "lon": -93.21389,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mx/media/coats/absalon-castellanos-dominguez.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:384x600:c4306c9149078554",
+    "alternatives": [
+      {
+        "file": "absalon-castellanos-dominguez.jpg",
+        "commons": "absalon-castellanos-dominguez.jpg"
       }
     ]
   },
@@ -3876,11 +3771,74 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:594x600:edc3e6b563bfdbe8",
+    "contentHash": "jpg:594x600:43e68637aa5fe208",
     "alternatives": [
       {
         "file": "adolfo-lopez-mateos.jpg",
         "commons": "adolfo-lopez-mateos.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Adolfo Ruiz Cortines",
+    "region": "Mexico",
+    "lat": 19.9025,
+    "lon": -100.9775,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mx/media/coats/adolfo-ruiz-cortines.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:499x600:7036f9dc62353b7d",
+    "alternatives": [
+      {
+        "file": "adolfo-ruiz-cortines.jpg",
+        "commons": "adolfo-ruiz-cortines.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Colonia Guerrero",
+    "region": "Mexico",
+    "lat": 17.03972,
+    "lon": -98.52333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mx/media/coats/colonia-guerrero.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:499x600:7036f9dc62353b7d",
+    "alternatives": [
+      {
+        "file": "colonia-guerrero.jpg",
+        "commons": "colonia-guerrero.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Colonia Lindavista",
+    "region": "Mexico",
+    "lat": 19.62139,
+    "lon": -104.45444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mx/media/coats/colonia-lindavista.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:499x600:7036f9dc62353b7d",
+    "alternatives": [
+      {
+        "file": "colonia-lindavista.jpg",
+        "commons": "colonia-lindavista.jpg"
       }
     ]
   },
@@ -3897,7 +3855,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x321:b01dd6d69d218942",
+    "contentHash": "jpg:600x321:c4c222f914189ed3",
     "alternatives": [
       {
         "file": "el-trapiche.jpg",
@@ -3918,7 +3876,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:516x600:dfcfc402afb0eb00",
+    "contentHash": "jpg:516x600:edc3d125c7b0ab96",
     "alternatives": [
       {
         "file": "jerecuaro.jpg",
@@ -3939,7 +3897,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x555:3b98110519307cd6",
+    "contentHash": "jpg:600x555:42282186539ee1dc",
     "alternatives": [
       {
         "file": "la-capilla-san-jeronimo.jpg",
@@ -3955,16 +3913,37 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/mx/media/coats/los-castros.png",
+    "localPath": "data/mx/media/coats/los-castros.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:438x800:668b7a5ab94ab189",
+    "contentHash": "jpg:328x600:399be20144d611c7",
     "alternatives": [
       {
-        "file": "los-castros.png",
-        "commons": "los-castros.png"
+        "file": "los-castros.jpg",
+        "commons": "los-castros.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Los Álamos",
+    "region": "Mexico",
+    "lat": 16.17056,
+    "lon": -93.41194,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mx/media/coats/los-alamos.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:383x600:f48dd085f2365b19",
+    "alternatives": [
+      {
+        "file": "los-alamos.jpg",
+        "commons": "los-alamos.jpg"
       }
     ]
   },
@@ -3981,7 +3960,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:561x600:edc78aa194d287d9",
+    "contentHash": "jpg:561x600:76dd3e40c5c4a89e",
     "alternatives": [
       {
         "file": "municipio-de-san-salvador.jpg",
@@ -4002,7 +3981,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x218:48003a2a4f239f87",
+    "contentHash": "jpg:600x218:c2c79580c851e83b",
     "alternatives": [
       {
         "file": "rio-grande.jpg",
@@ -4023,7 +4002,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x555:3b98110519307cd6",
+    "contentHash": "jpg:600x555:42282186539ee1dc",
     "alternatives": [
       {
         "file": "san-jeronimo-los-barbosa.jpg",
@@ -4044,7 +4023,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:594x600:3e1a259d7f392209",
+    "contentHash": "jpg:594x600:b2e629a38d8eaa4d",
     "alternatives": [
       {
         "file": "santa-paula.jpg",
@@ -4065,11 +4044,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x434:071a7a9602e2a1c1",
+    "contentHash": "jpg:600x434:5a8fc01760e2b4f4",
     "alternatives": [
       {
         "file": "tamazula-de-victoria.jpg",
         "commons": "tamazula-de-victoria.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Viaducto Piedad",
+    "region": "Mexico",
+    "lat": 19.401465,
+    "lon": -99.131666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mx/media/coats/viaducto-piedad.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:499x600:7036f9dc62353b7d",
+    "alternatives": [
+      {
+        "file": "viaducto-piedad.jpg",
+        "commons": "viaducto-piedad.jpg"
       }
     ]
   },

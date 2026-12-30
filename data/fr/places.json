@@ -294,6 +294,27 @@
     ]
   },
   {
+    "name": "Lodève",
+    "region": "France",
+    "lat": 43.731666666,
+    "lon": 3.319444444,
+    "file": "Blason ville fr Lodève (Hérault).svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/fr/media/coats/lodève.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cb2a18b6998bfcb8",
+    "alternatives": [
+      {
+        "file": "lodève.svg",
+        "commons": "lodève.svg"
+      }
+    ]
+  },
+  {
     "name": "Nanterre",
     "region": "France",
     "lat": 48.890555555,
@@ -321,8 +342,8 @@
         "commons": "nanterre.alt1.svg"
       },
       {
-        "file": "nanterre.alt2.png",
-        "commons": "nanterre.alt2.png"
+        "file": "nanterre.alt2.jpg",
+        "commons": "nanterre.alt2.jpg"
       }
     ]
   },
@@ -369,6 +390,27 @@
     ]
   },
   {
+    "name": "Pointe-à-Pitre",
+    "region": "France",
+    "lat": 16.241111111,
+    "lon": -61.533055555,
+    "file": "Blason ville fr Pointe-à-Pitre (Guadeloupe).svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/fr/media/coats/pointe-à-pitre.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5ff31780973ada2e",
+    "alternatives": [
+      {
+        "file": "pointe-à-pitre.svg",
+        "commons": "pointe-à-pitre.svg"
+      }
+    ]
+  },
+  {
     "name": "Poitiers",
     "region": "France",
     "lat": 46.581111111,
@@ -407,6 +449,27 @@
       {
         "file": "roubaix.svg",
         "commons": "roubaix.svg"
+      }
+    ]
+  },
+  {
+    "name": "Rueil-Malmaison",
+    "region": "France",
+    "lat": 48.877777777,
+    "lon": 2.188333333,
+    "file": "Blason ville fr Rueil-Malmaison (Hauts-de-Seine).svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/fr/media/coats/rueil-malmaison.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1408e0204a802ae5",
+    "alternatives": [
+      {
+        "file": "rueil-malmaison.svg",
+        "commons": "rueil-malmaison.svg"
       }
     ]
   },
@@ -12486,207 +12549,6 @@
     ]
   },
   {
-    "name": "Papeete",
-    "region": "France",
-    "lat": -17.539722222,
-    "lon": -149.568888888,
-    "file": "",
-    "flagFile": "Flag of Papeete, France (FP).png",
-    "tier": "town",
-    "localPath": "data/fr/media/coats/papeete.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:762x800:a2eed8b508da72c0",
-    "alternatives": [
-      {
-        "file": "papeete.alt1.svg",
-        "commons": "papeete.alt1.svg"
-      },
-      {
-        "file": "papeete.png",
-        "commons": "papeete.png"
-      },
-      {
-        "file": "papeete.alt2.jpg",
-        "commons": "papeete.alt2.jpg"
-      },
-      {
-        "file": "papeete.alt3.jpg",
-        "commons": "papeete.alt3.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Chaix",
-    "region": "France",
-    "lat": 46.433055555,
-    "lon": -0.852777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/chaix.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:727x800:bdf1ba468b3a2005",
-    "alternatives": [
-      {
-        "file": "chaix.png",
-        "commons": "chaix.png"
-      }
-    ]
-  },
-  {
-    "name": "Creutzwald",
-    "region": "France",
-    "lat": 49.2,
-    "lon": 6.68333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/creutzwald.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:641x800:2575f632575bdd2e",
-    "alternatives": [
-      {
-        "file": "creutzwald.png",
-        "commons": "creutzwald.png"
-      }
-    ]
-  },
-  {
-    "name": "La Couarde",
-    "region": "France",
-    "lat": 46.320277777,
-    "lon": -0.160277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/la-couarde.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:727x800:e58e68db17c9a477",
-    "alternatives": [
-      {
-        "file": "la-couarde.png",
-        "commons": "la-couarde.png"
-      }
-    ]
-  },
-  {
-    "name": "La Salle-de-Vihiers",
-    "region": "France",
-    "lat": 47.155833333,
-    "lon": -0.636666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/la-salle-de-vihiers.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:727x800:f7ceffb39e122a86",
-    "alternatives": [
-      {
-        "file": "la-salle-de-vihiers.png",
-        "commons": "la-salle-de-vihiers.png"
-      }
-    ]
-  },
-  {
-    "name": "Lamballe",
-    "region": "France",
-    "lat": 48.4675,
-    "lon": -2.514444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/lamballe.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:727x800:69412c955685ff58",
-    "alternatives": [
-      {
-        "file": "lamballe.png",
-        "commons": "lamballe.png"
-      }
-    ]
-  },
-  {
-    "name": "Le Fresne-sur-Loire",
-    "region": "France",
-    "lat": 47.40091,
-    "lon": -0.92834,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/le-fresne-sur-loire.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:727x800:74b65a2cbcb776d2",
-    "alternatives": [
-      {
-        "file": "le-fresne-sur-loire.png",
-        "commons": "le-fresne-sur-loire.png"
-      }
-    ]
-  },
-  {
-    "name": "Louvigné",
-    "region": "France",
-    "lat": 48.0575,
-    "lon": -0.631388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/louvigne.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x773:b9f37904bc26538d",
-    "alternatives": [
-      {
-        "file": "louvigne.png",
-        "commons": "louvigne.png"
-      }
-    ]
-  },
-  {
-    "name": "Loué",
-    "region": "France",
-    "lat": 47.995833333,
-    "lon": -0.154444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/loue.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x469:1e6c33cf33b3ac5a",
-    "alternatives": [
-      {
-        "file": "loue.png",
-        "commons": "loue.png"
-      }
-    ]
-  },
-  {
     "name": "Luc-la-Primaube",
     "region": "France",
     "lat": 44.31439,
@@ -12708,69 +12570,6 @@
     ]
   },
   {
-    "name": "Porto",
-    "region": "France",
-    "lat": 42.264805,
-    "lon": 8.703318,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/porto.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:654x800:82516cdc0f649416",
-    "alternatives": [
-      {
-        "file": "porto.png",
-        "commons": "porto.png"
-      }
-    ]
-  },
-  {
-    "name": "Rangueil",
-    "region": "France",
-    "lat": 43.566059726,
-    "lon": 1.458427027,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/rangueil.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:727x800:9b711ae5aca7493a",
-    "alternatives": [
-      {
-        "file": "rangueil.png",
-        "commons": "rangueil.png"
-      }
-    ]
-  },
-  {
-    "name": "Saint-James",
-    "region": "France",
-    "lat": 48.522777777,
-    "lon": -1.324722222,
-    "file": "Blason ville fr Saint-James 50.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/fr/media/coats/saint-james.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:727x800:7a11bb0706c7d9af",
-    "alternatives": [
-      {
-        "file": "saint-james.png",
-        "commons": "saint-james.png"
-      }
-    ]
-  },
-  {
     "name": "La Rochelle",
     "region": "France",
     "lat": 46.159444444,
@@ -12783,7 +12582,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:516x600:e923f46ddbb9968d",
+    "contentHash": "jpg:516x600:f6b13c60320d3ffd",
     "alternatives": [
       {
         "file": "la-rochelle.jpg",
@@ -12804,11 +12603,48 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:446x600:c94273cc36edcb70",
+    "contentHash": "jpg:446x600:bcb49e9484efbf27",
     "alternatives": [
+      {
+        "file": "le-lamentin.alt1.svg",
+        "commons": "le-lamentin.alt1.svg"
+      },
       {
         "file": "le-lamentin.jpg",
         "commons": "le-lamentin.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Papeete",
+    "region": "France",
+    "lat": -17.539722222,
+    "lon": -149.568888888,
+    "file": "",
+    "flagFile": "Flag of Papeete, France (FP).png",
+    "tier": "town",
+    "localPath": "data/fr/media/coats/papeete.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:571x600:7144182081361020",
+    "alternatives": [
+      {
+        "file": "papeete.alt1.svg",
+        "commons": "papeete.alt1.svg"
+      },
+      {
+        "file": "papeete.jpg",
+        "commons": "papeete.jpg"
+      },
+      {
+        "file": "papeete.alt2.jpg",
+        "commons": "papeete.alt2.jpg"
+      },
+      {
+        "file": "papeete.alt3.jpg",
+        "commons": "papeete.alt3.jpg"
       }
     ]
   },
@@ -12825,11 +12661,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:614c59759e6931c6",
+    "contentHash": "jpg:600x450:c7bd518d868f7aba",
     "alternatives": [
       {
         "file": "canari.jpg",
         "commons": "canari.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Chaix",
+    "region": "France",
+    "lat": 46.433055555,
+    "lon": -0.852777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/chaix.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:545x600:bda64b9674655835",
+    "alternatives": [
+      {
+        "file": "chaix.jpg",
+        "commons": "chaix.jpg"
       }
     ]
   },
@@ -12846,11 +12703,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:469x600:b9b8c28c49b96adb",
+    "contentHash": "jpg:469x600:8e833785a38b3f96",
     "alternatives": [
       {
         "file": "chaudefonds-sur-layon.jpg",
         "commons": "chaudefonds-sur-layon.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Creutzwald",
+    "region": "France",
+    "lat": 49.2,
+    "lon": 6.68333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/creutzwald.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:480x600:d7aa8dbe1185a514",
+    "alternatives": [
+      {
+        "file": "creutzwald.jpg",
+        "commons": "creutzwald.jpg"
       }
     ]
   },
@@ -12867,7 +12745,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:b18a25210e04dfaf",
+    "contentHash": "jpg:450x600:375cc86317b70ac6",
     "alternatives": [
       {
         "file": "la-chapelle-erbree.jpg",
@@ -12888,11 +12766,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:493x600:b0f92a7d2d0f78da",
+    "contentHash": "jpg:493x600:a6dab10f09c5ac83",
     "alternatives": [
       {
         "file": "la-chapelle-themer.jpg",
         "commons": "la-chapelle-themer.jpg"
+      }
+    ]
+  },
+  {
+    "name": "La Couarde",
+    "region": "France",
+    "lat": 46.320277777,
+    "lon": -0.160277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/la-couarde.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:545x600:94da05114b999e2e",
+    "alternatives": [
+      {
+        "file": "la-couarde.jpg",
+        "commons": "la-couarde.jpg"
+      }
+    ]
+  },
+  {
+    "name": "La Salle-de-Vihiers",
+    "region": "France",
+    "lat": 47.155833333,
+    "lon": -0.636666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/la-salle-de-vihiers.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:545x600:543db1c0ffa4a177",
+    "alternatives": [
+      {
+        "file": "la-salle-de-vihiers.jpg",
+        "commons": "la-salle-de-vihiers.jpg"
       }
     ]
   },
@@ -12909,11 +12829,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:516x600:e923f46ddbb9968d",
+    "contentHash": "jpg:516x600:f6b13c60320d3ffd",
     "alternatives": [
       {
         "file": "lagord.jpg",
         "commons": "lagord.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Lamballe",
+    "region": "France",
+    "lat": 48.4675,
+    "lon": -2.514444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/lamballe.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:545x600:1255d6666912d6e0",
+    "alternatives": [
+      {
+        "file": "lamballe.jpg",
+        "commons": "lamballe.jpg"
       }
     ]
   },
@@ -12930,7 +12871,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x420:17832185effb2a05",
+    "contentHash": "jpg:600x420:01f7efe99a672451",
     "alternatives": [
       {
         "file": "lanrodec.jpg",
@@ -12951,11 +12892,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:cefb5365432e72a6",
+    "contentHash": "jpg:600x450:2552aea939110d48",
     "alternatives": [
       {
         "file": "lanvenegen.jpg",
         "commons": "lanvenegen.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Le Fresne-sur-Loire",
+    "region": "France",
+    "lat": 47.40091,
+    "lon": -0.92834,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/le-fresne-sur-loire.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:545x600:449c45b1ea2f46b5",
+    "alternatives": [
+      {
+        "file": "le-fresne-sur-loire.jpg",
+        "commons": "le-fresne-sur-loire.jpg"
       }
     ]
   },
@@ -12972,11 +12934,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:446x600:c94273cc36edcb70",
+    "contentHash": "jpg:446x600:bcb49e9484efbf27",
     "alternatives": [
       {
         "file": "le-robert.jpg",
         "commons": "le-robert.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Louvigné",
+    "region": "France",
+    "lat": 48.0575,
+    "lon": -0.631388888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/louvigne.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x579:f7859f53c141b7e1",
+    "alternatives": [
+      {
+        "file": "louvigne.jpg",
+        "commons": "louvigne.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Loué",
+    "region": "France",
+    "lat": 47.995833333,
+    "lon": -0.154444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/loue.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x351:36f2fdf0a3089ce6",
+    "alternatives": [
+      {
+        "file": "loue.jpg",
+        "commons": "loue.jpg"
       }
     ]
   },
@@ -12993,11 +12997,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:443x600:9f67908b7852732d",
+    "contentHash": "jpg:443x600:10dfcbdf86e70a2b",
     "alternatives": [
       {
         "file": "mahalon.jpg",
         "commons": "mahalon.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Porto",
+    "region": "France",
+    "lat": 42.264805,
+    "lon": 8.703318,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/porto.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:490x600:68a149d9c4267ac4",
+    "alternatives": [
+      {
+        "file": "porto.jpg",
+        "commons": "porto.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Rangueil",
+    "region": "France",
+    "lat": 43.566059726,
+    "lon": 1.458427027,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/rangueil.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:545x600:7504c60f5ed1d6b2",
+    "alternatives": [
+      {
+        "file": "rangueil.jpg",
+        "commons": "rangueil.jpg"
       }
     ]
   },
@@ -13014,11 +13060,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x399:1bdc03ffb021172c",
+    "contentHash": "jpg:600x399:d96ce219f46bb1ce",
     "alternatives": [
       {
         "file": "saint-agnan.jpg",
         "commons": "saint-agnan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Saint-James",
+    "region": "France",
+    "lat": 48.522777777,
+    "lon": -1.324722222,
+    "file": "Blason ville fr Saint-James 50.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/fr/media/coats/saint-james.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:545x600:f31039772f13f3d8",
+    "alternatives": [
+      {
+        "file": "saint-james.jpg",
+        "commons": "saint-james.jpg"
       }
     ]
   },
@@ -13035,7 +13102,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x400:914c056e2c539923",
+    "contentHash": "jpg:600x400:da8d743f006452e9",
     "alternatives": [
       {
         "file": "parc-archeologique-europeen-de-bliesbruck-reinheim.jpg",
@@ -13088,54 +13155,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Lodève",
-    "region": "France",
-    "lat": 43.731666666,
-    "lon": 3.319444444,
-    "file": "Blason ville fr Lodève (Hérault).svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pointe-à-Pitre",
-    "region": "France",
-    "lat": 16.241111111,
-    "lon": -61.533055555,
-    "file": "Blason ville fr Pointe-à-Pitre (Guadeloupe).svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Rueil-Malmaison",
-    "region": "France",
-    "lat": 48.877777777,
-    "lon": 2.188333333,
-    "file": "Blason ville fr Rueil-Malmaison (Hauts-de-Seine).svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },

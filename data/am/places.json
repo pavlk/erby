@@ -243,27 +243,6 @@
     ]
   },
   {
-    "name": "Mugam",
-    "region": "Armenia",
-    "lat": 40.01666667,
-    "lon": 44.28333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/am/media/coats/mugam.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
-    "alternatives": [
-      {
-        "file": "mugam.png",
-        "commons": "mugam.png"
-      }
-    ]
-  },
-  {
     "name": "Talin",
     "region": "Armenia",
     "lat": 40.3822,
@@ -276,7 +255,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:d299dbd58600039a",
+    "contentHash": "jpg:600x600:7c2e9f5e6d316a6c",
     "alternatives": [
       {
         "file": "talin.jpg",
@@ -297,7 +276,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:101b6209b8d85f9c",
+    "contentHash": "jpg:600x600:f6225b23e1cab46b",
     "alternatives": [
       {
         "file": "գեղատափ.jpg",
@@ -318,7 +297,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:101b6209b8d85f9c",
+    "contentHash": "jpg:600x600:f6225b23e1cab46b",
     "alternatives": [
       {
         "file": "մովսեսգյուղ.jpg",
@@ -339,7 +318,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x372:0c6a1797101eaf93",
+    "contentHash": "jpg:600x372:3e06b32cc1432c25",
     "alternatives": [
       {
         "file": "աբովյան.jpg",
@@ -360,11 +339,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x587:255187eb79c72700",
+    "contentHash": "jpg:600x587:918caa74b3f54659",
     "alternatives": [
       {
         "file": "հրազդան.jpg",
         "commons": "հրազդան.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mugam",
+    "region": "Armenia",
+    "lat": 40.01666667,
+    "lon": 44.28333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/mugam.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:592x600:723dce76da8b6fad",
+    "alternatives": [
+      {
+        "file": "mugam.jpg",
+        "commons": "mugam.jpg"
       }
     ]
   },
@@ -381,7 +381,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:19be76e36bde498d",
+    "contentHash": "jpg:600x337:efade1f918468c5d",
     "alternatives": [
       {
         "file": "ամառանոց.jpg",
@@ -414,7 +414,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:357x600:454f0a32b5af305e",
+    "contentHash": "jpg:357x600:90c7389745d59919",
     "alternatives": [
       {
         "file": "անի.alt3.svg",
@@ -425,8 +425,8 @@
         "commons": "անի.alt2.svg"
       },
       {
-        "file": "անի.alt1.png",
-        "commons": "անի.alt1.png"
+        "file": "անի.alt1.jpg",
+        "commons": "անի.alt1.jpg"
       },
       {
         "file": "անի.jpg",
@@ -447,7 +447,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x561:b76d31f450c669e5",
+    "contentHash": "jpg:600x561:2b63d77943a5604b",
     "alternatives": [
       {
         "file": "կամխուտ.jpg",
@@ -468,7 +468,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x561:b76d31f450c669e5",
+    "contentHash": "jpg:600x561:2b63d77943a5604b",
     "alternatives": [
       {
         "file": "ձորաշեն.jpg",
@@ -489,7 +489,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x561:b76d31f450c669e5",
+    "contentHash": "jpg:600x561:2b63d77943a5604b",
     "alternatives": [
       {
         "file": "շաղիկ.jpg",
@@ -510,7 +510,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x561:b76d31f450c669e5",
+    "contentHash": "jpg:600x561:2b63d77943a5604b",
     "alternatives": [
       {
         "file": "պեմզաշեն.jpg",
@@ -531,7 +531,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:495x600:e374590754ddd010",
+    "contentHash": "jpg:495x600:91d86b52bffa9410",
     "alternatives": [
       {
         "file": "վանք.jpg",

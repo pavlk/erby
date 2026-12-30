@@ -149,8 +149,8 @@
         "commons": "bromley.alt2.svg"
       },
       {
-        "file": "bromley.alt1.png",
-        "commons": "bromley.alt1.png"
+        "file": "bromley.alt1.jpg",
+        "commons": "bromley.alt1.jpg"
       }
     ]
   },
@@ -199,8 +199,8 @@
         "commons": "commoner.svg"
       },
       {
-        "file": "commoner.alt1.png",
-        "commons": "commoner.alt1.png"
+        "file": "commoner.alt1.jpg",
+        "commons": "commoner.alt1.jpg"
       }
     ]
   },
@@ -270,8 +270,8 @@
         "commons": "dunkirk.alt2.svg"
       },
       {
-        "file": "dunkirk.alt1.png",
-        "commons": "dunkirk.alt1.png"
+        "file": "dunkirk.alt1.jpg",
+        "commons": "dunkirk.alt1.jpg"
       }
     ]
   },
@@ -295,8 +295,8 @@
         "commons": "eldorado.svg"
       },
       {
-        "file": "eldorado.alt1.png",
-        "commons": "eldorado.alt1.png"
+        "file": "eldorado.alt1.jpg",
+        "commons": "eldorado.alt1.jpg"
       }
     ]
   },
@@ -408,8 +408,8 @@
         "commons": "order-of-friars-minor.alt1.svg"
       },
       {
-        "file": "order-of-friars-minor.alt2.png",
-        "commons": "order-of-friars-minor.alt2.png"
+        "file": "order-of-friars-minor.alt2.jpg",
+        "commons": "order-of-friars-minor.alt2.jpg"
       }
     ]
   },
@@ -516,12 +516,8 @@
         "commons": "zimbabwe.svg"
       },
       {
-        "file": "zimbabwe.alt2.png",
-        "commons": "zimbabwe.alt2.png"
-      },
-      {
-        "file": "zimbabwe.alt1.png",
-        "commons": "zimbabwe.alt1.png"
+        "file": "zimbabwe.alt2.jpg",
+        "commons": "zimbabwe.alt2.jpg"
       }
     ]
   },
@@ -538,144 +534,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:90bc18bfb12a2c4d",
+    "contentHash": "jpg:600x600:6966a60441e3c505",
     "alternatives": [
       {
         "file": "mutare.jpg",
         "commons": "mutare.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Alaska",
-    "region": "Zimbabwe",
-    "lat": -17.375,
-    "lon": 30.065,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/zw/media/coats/alaska.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x789:2d8f36a393c6b3ba",
-    "alternatives": [
-      {
-        "file": "alaska.alt4.svg",
-        "commons": "alaska.alt4.svg"
-      },
-      {
-        "file": "alaska.alt2.svg",
-        "commons": "alaska.alt2.svg"
-      },
-      {
-        "file": "alaska.alt1.svg",
-        "commons": "alaska.alt1.svg"
-      },
-      {
-        "file": "alaska.png",
-        "commons": "alaska.png"
-      }
-    ]
-  },
-  {
-    "name": "Arcturus",
-    "region": "Zimbabwe",
-    "lat": -17.783333333,
-    "lon": 31.316666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/zw/media/coats/arcturus.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
-    "alternatives": [
-      {
-        "file": "arcturus.png",
-        "commons": "arcturus.png"
-      }
-    ]
-  },
-  {
-    "name": "Battlefields",
-    "region": "Zimbabwe",
-    "lat": -18.6,
-    "lon": 29.83333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/zw/media/coats/battlefields.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
-    "alternatives": [
-      {
-        "file": "battlefields.alt2.svg",
-        "commons": "battlefields.alt2.svg"
-      },
-      {
-        "file": "battlefields.alt1.png",
-        "commons": "battlefields.alt1.png"
-      },
-      {
-        "file": "battlefields.png",
-        "commons": "battlefields.png"
-      }
-    ]
-  },
-  {
-    "name": "Beatrice",
-    "region": "Zimbabwe",
-    "lat": -18.252777777,
-    "lon": 30.847222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/zw/media/coats/beatrice.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:761x800:e00300de81dcdf77",
-    "alternatives": [
-      {
-        "file": "beatrice.alt5.svg",
-        "commons": "beatrice.alt5.svg"
-      },
-      {
-        "file": "beatrice.png",
-        "commons": "beatrice.png"
-      },
-      {
-        "file": "beatrice.alt1.png",
-        "commons": "beatrice.alt1.png"
-      }
-    ]
-  },
-  {
-    "name": "Caesar",
-    "region": "Zimbabwe",
-    "lat": -17.32194444,
-    "lon": 30.11722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/zw/media/coats/caesar.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
-    "alternatives": [
-      {
-        "file": "caesar.png",
-        "commons": "caesar.png"
       }
     ]
   },
@@ -692,32 +555,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:7a07e8855ded9868",
+    "contentHash": "jpg:600x600:496d139d68397063",
     "alternatives": [
       {
         "file": "chirundu.jpg",
         "commons": "chirundu.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Venice",
-    "region": "Zimbabwe",
-    "lat": -18.503333333,
-    "lon": 29.776666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/zw/media/coats/venice.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:545x800:3fe6b43dbc3d24db",
-    "alternatives": [
-      {
-        "file": "venice.png",
-        "commons": "venice.png"
       }
     ]
   },
@@ -734,11 +576,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x348:40c896f998004e06",
+    "contentHash": "jpg:600x348:0f2763a3e89cc19e",
     "alternatives": [
       {
-        "file": "great-zimbabwe.alt1.png",
-        "commons": "great-zimbabwe.alt1.png"
+        "file": "great-zimbabwe.alt1.jpg",
+        "commons": "great-zimbabwe.alt1.jpg"
       },
       {
         "file": "great-zimbabwe.jpg",
@@ -759,7 +601,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:255x600:3337afa3400c8b3d",
+    "contentHash": "jpg:255x600:2e503652e3f330d7",
     "alternatives": [
       {
         "file": "gweru.jpg",
@@ -780,7 +622,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x550:391abdaf4b33faab",
+    "contentHash": "jpg:600x550:5a41d8a110daefdb",
     "alternatives": [
       {
         "file": "kwekwe.jpg",
@@ -801,11 +643,144 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:483x600:940eb0b571effaa7",
+    "contentHash": "jpg:483x600:ec817e83dd651fb8",
     "alternatives": [
       {
         "file": "masvingo.jpg",
         "commons": "masvingo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Alaska",
+    "region": "Zimbabwe",
+    "lat": -17.375,
+    "lon": 30.065,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/zw/media/coats/alaska.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x591:153cf44afe015e77",
+    "alternatives": [
+      {
+        "file": "alaska.alt4.svg",
+        "commons": "alaska.alt4.svg"
+      },
+      {
+        "file": "alaska.alt2.svg",
+        "commons": "alaska.alt2.svg"
+      },
+      {
+        "file": "alaska.alt1.svg",
+        "commons": "alaska.alt1.svg"
+      },
+      {
+        "file": "alaska.jpg",
+        "commons": "alaska.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Arcturus",
+    "region": "Zimbabwe",
+    "lat": -17.783333333,
+    "lon": 31.316666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/zw/media/coats/arcturus.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "alternatives": [
+      {
+        "file": "arcturus.jpg",
+        "commons": "arcturus.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Battlefields",
+    "region": "Zimbabwe",
+    "lat": -18.6,
+    "lon": 29.83333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/zw/media/coats/battlefields.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "alternatives": [
+      {
+        "file": "battlefields.alt2.svg",
+        "commons": "battlefields.alt2.svg"
+      },
+      {
+        "file": "battlefields.alt1.jpg",
+        "commons": "battlefields.alt1.jpg"
+      },
+      {
+        "file": "battlefields.jpg",
+        "commons": "battlefields.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Beatrice",
+    "region": "Zimbabwe",
+    "lat": -18.252777777,
+    "lon": 30.847222222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/zw/media/coats/beatrice.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:570x600:9c8ef8dba09696c6",
+    "alternatives": [
+      {
+        "file": "beatrice.alt5.svg",
+        "commons": "beatrice.alt5.svg"
+      },
+      {
+        "file": "beatrice.jpg",
+        "commons": "beatrice.jpg"
+      },
+      {
+        "file": "beatrice.alt1.jpg",
+        "commons": "beatrice.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Caesar",
+    "region": "Zimbabwe",
+    "lat": -17.32194444,
+    "lon": 30.11722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/zw/media/coats/caesar.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "alternatives": [
+      {
+        "file": "caesar.jpg",
+        "commons": "caesar.jpg"
       }
     ]
   },
@@ -822,7 +797,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x313:5a8fdd3ddb2a0eee",
+    "contentHash": "jpg:600x313:29203aab62902166",
     "alternatives": [
       {
         "file": "centenary.jpg",
@@ -843,7 +818,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:453x600:554caa36f48526d9",
+    "contentHash": "jpg:453x600:c41f5db01d3b00cf",
     "alternatives": [
       {
         "file": "chiredzi.jpg",
@@ -864,11 +839,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:376x600:20407f520aed4d46",
+    "contentHash": "jpg:376x600:7f25f540ceba789d",
     "alternatives": [
       {
         "file": "manama.jpg",
         "commons": "manama.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Venice",
+    "region": "Zimbabwe",
+    "lat": -18.503333333,
+    "lon": 29.776666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/zw/media/coats/venice.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:408x600:84e2cec4015add86",
+    "alternatives": [
+      {
+        "file": "venice.jpg",
+        "commons": "venice.jpg"
       }
     ]
   },
@@ -885,7 +881,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:504x600:713aeb35965142ff",
+    "contentHash": "jpg:504x600:f0b626a0d27fb308",
     "alternatives": [
       {
         "file": "zave.jpg",

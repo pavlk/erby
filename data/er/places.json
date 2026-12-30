@@ -105,39 +105,6 @@
     ]
   },
   {
-    "name": "Ameli",
-    "region": "Eritrea",
-    "lat": 14.793333333,
-    "lon": 36.935277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/er/media/coats/ameli.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x551:ea52aeae37b0003b",
-    "alternatives": [
-      {
-        "file": "ameli.alt3.svg",
-        "commons": "ameli.alt3.svg"
-      },
-      {
-        "file": "ameli.alt1.png",
-        "commons": "ameli.alt1.png"
-      },
-      {
-        "file": "ameli.alt2.png",
-        "commons": "ameli.alt2.png"
-      },
-      {
-        "file": "ameli.png",
-        "commons": "ameli.png"
-      }
-    ]
-  },
-  {
     "name": "Tiyo",
     "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
     "lat": 14.690833333,
@@ -150,7 +117,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:6ffa26edb237a349",
+    "contentHash": "jpg:600x600:72be2f2517ce71a2",
     "alternatives": [
       {
         "file": "tiyo.jpg",
@@ -171,7 +138,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x411:e99e96c655aaf588",
+    "contentHash": "jpg:600x411:8f1bce3542bd29c5",
     "alternatives": [
       {
         "file": "logo-anseba.jpg",
@@ -192,7 +159,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x472:16056637b6e1805d",
+    "contentHash": "jpg:600x472:42e17aa5771cbcad",
     "alternatives": [
       {
         "file": "zula.jpg",
@@ -213,11 +180,44 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:9b32808e7bc3454d",
+    "contentHash": "jpg:600x450:fb59ab8958723bf8",
     "alternatives": [
       {
         "file": "adulis.jpg",
         "commons": "adulis.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ameli",
+    "region": "Eritrea",
+    "lat": 14.793333333,
+    "lon": 36.935277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/er/media/coats/ameli.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x413:dc35a7068cf15721",
+    "alternatives": [
+      {
+        "file": "ameli.alt3.svg",
+        "commons": "ameli.alt3.svg"
+      },
+      {
+        "file": "ameli.alt2.jpg",
+        "commons": "ameli.alt2.jpg"
+      },
+      {
+        "file": "ameli.alt1.jpg",
+        "commons": "ameli.alt1.jpg"
+      },
+      {
+        "file": "ameli.jpg",
+        "commons": "ameli.jpg"
       }
     ]
   },
@@ -234,7 +234,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x433:1a88a928a3c1efab",
+    "contentHash": "jpg:600x433:40e061e6c6a5753f",
     "alternatives": [
       {
         "file": "bure.jpg",

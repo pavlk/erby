@@ -121,35 +121,6 @@
     ]
   },
   {
-    "name": "Andali",
-    "region": "Obock",
-    "lat": 12.48333333,
-    "lon": 42.98333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/andali.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:624x800:85b89905d39cad00",
-    "alternatives": [
-      {
-        "file": "andali.alt1.svg",
-        "commons": "andali.alt1.svg"
-      },
-      {
-        "file": "andali.png",
-        "commons": "andali.png"
-      },
-      {
-        "file": "andali.alt2.png",
-        "commons": "andali.alt2.png"
-      }
-    ]
-  },
-  {
     "name": "Bondara",
     "region": "Dikhil",
     "lat": 11.01666667,
@@ -162,7 +133,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x159:af69b68bf7545738",
+    "contentHash": "jpg:600x159:8e734a2a8a0483c0",
     "alternatives": [
       {
         "file": "bondara.jpg",
@@ -183,11 +154,40 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:493x600:e91b7df0291e7e18",
+    "contentHash": "jpg:493x600:878ae7c8e3f9f209",
     "alternatives": [
       {
         "file": "djibouti.jpg",
         "commons": "djibouti.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Andali",
+    "region": "Obock",
+    "lat": 12.48333333,
+    "lon": 42.98333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/dj/media/coats/andali.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:468x600:56d1f310165f4209",
+    "alternatives": [
+      {
+        "file": "andali.alt1.svg",
+        "commons": "andali.alt1.svg"
+      },
+      {
+        "file": "andali.jpg",
+        "commons": "andali.jpg"
+      },
+      {
+        "file": "andali.alt2.jpg",
+        "commons": "andali.alt2.jpg"
       }
     ]
   },
@@ -204,7 +204,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:5f74cdaacc4ddb15",
+    "contentHash": "jpg:600x450:f9d19d49330a3860",
     "alternatives": [
       {
         "file": "waddi.alt2.jpg",

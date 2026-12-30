@@ -1430,48 +1430,6 @@
     ]
   },
   {
-    "name": "Cartago",
-    "region": "Provincia de Cartago",
-    "lat": 9.864291666,
-    "lon": -83.920711111,
-    "file": "Escudo de Cartago (Costa Rica).svg",
-    "flagFile": "Bandera de Cartago (Costa Rica).svg",
-    "tier": "town",
-    "localPath": "data/cr/media/coats/cartago.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:619x800:ba601e2014d685a9",
-    "alternatives": [
-      {
-        "file": "cartago.png",
-        "commons": "cartago.png"
-      }
-    ]
-  },
-  {
-    "name": "Heredia",
-    "region": "Cantón de Heredia",
-    "lat": 9.998394444,
-    "lon": -84.117122222,
-    "file": "Coat of arms of Heredia.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/cr/media/coats/heredia.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:587x800:b90972c18207ec0b",
-    "alternatives": [
-      {
-        "file": "heredia.png",
-        "commons": "heredia.png"
-      }
-    ]
-  },
-  {
     "name": "Santa Ana",
     "region": "Cantón de Santa Ana",
     "lat": 9.9319879,
@@ -1484,195 +1442,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:a950933d56cce116",
+    "contentHash": "jpg:600x600:8687ad4a030a5dd0",
     "alternatives": [
       {
         "file": "santa-ana.jpg",
         "commons": "santa-ana.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Cantón de Cartago",
-    "region": "Provincia de Cartago",
-    "lat": 9.85251,
-    "lon": -83.923874,
-    "file": "Escudo de Cartago (Costa Rica).svg",
-    "flagFile": "Bandera de Cartago (Costa Rica).svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/canton-de-cartago.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:619x800:ba601e2014d685a9",
-    "alternatives": [
-      {
-        "file": "canton-de-cartago.png",
-        "commons": "canton-de-cartago.png"
-      }
-    ]
-  },
-  {
-    "name": "Cantón de Grecia",
-    "region": "Provincia de Alajuela",
-    "lat": 10.07222222,
-    "lon": -84.31111111,
-    "file": "Escudo del Cantón de Grecia.svg",
-    "flagFile": "Bandera de Grecia (Costa Rica).svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/canton-de-grecia.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:587x800:20a3d015cf5d4c74",
-    "alternatives": [
-      {
-        "file": "canton-de-grecia.png",
-        "commons": "canton-de-grecia.png"
-      }
-    ]
-  },
-  {
-    "name": "Cantón de Limón",
-    "region": "Provincia de Limón",
-    "lat": 9.95406,
-    "lon": -83.06213,
-    "file": "Escudo de Limón.svg",
-    "flagFile": "Bandera de la Provincia de Limón.svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/canton-de-limon.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:603x800:e1120f00ec79073a",
-    "alternatives": [
-      {
-        "file": "canton-de-limon.png",
-        "commons": "canton-de-limon.png"
-      }
-    ]
-  },
-  {
-    "name": "Cantón de Río Cuarto",
-    "region": "Provincia de Alajuela",
-    "lat": 10.342222222,
-    "lon": -84.215277777,
-    "file": "Escudo Cantón Río Cuarto Costa Rica.svg",
-    "flagFile": "Bandera Cantón Río Cuarto Costa Rica.svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/canton-de-rio-cuarto.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:761x800:ed61a67bab335ef1",
-    "alternatives": [
-      {
-        "file": "canton-de-rio-cuarto.png",
-        "commons": "canton-de-rio-cuarto.png"
-      }
-    ]
-  },
-  {
-    "name": "Cantón de Vázquez de Coronado",
-    "region": "Provincia de San José",
-    "lat": 10.0759249,
-    "lon": -83.948042,
-    "file": "Escudo Cantón Vázquez de Coronado Costa Rica.svg",
-    "flagFile": "Bandera de Vázquez de Coronado.svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/canton-de-vazquez-de-coronado.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:533x800:a97abb3d4e6a7c41",
-    "alternatives": [
-      {
-        "file": "canton-de-vazquez-de-coronado.png",
-        "commons": "canton-de-vazquez-de-coronado.png"
-      }
-    ]
-  },
-  {
-    "name": "Mercedes",
-    "region": "Provincia de San José",
-    "lat": 9.262777777,
-    "lon": -83.581944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/mercedes.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x652:2aa1359d4a1328b8",
-    "alternatives": [
-      {
-        "file": "mercedes.alt3.svg",
-        "commons": "mercedes.alt3.svg"
-      },
-      {
-        "file": "mercedes.png",
-        "commons": "mercedes.png"
-      },
-      {
-        "file": "mercedes.alt1.png",
-        "commons": "mercedes.alt1.png"
-      },
-      {
-        "file": "mercedes.alt2.png",
-        "commons": "mercedes.alt2.png"
-      }
-    ]
-  },
-  {
-    "name": "Provincia de Cartago",
-    "region": "Costa Rica",
-    "lat": 9.8,
-    "lon": -83.65,
-    "file": "Escudo de la Provincia de Cartago.svg",
-    "flagFile": "Bandera de la Provincia de Cartago.svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/provincia-de-cartago.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:646x800:ace1b5cdb8db0042",
-    "alternatives": [
-      {
-        "file": "provincia-de-cartago.alt1.svg",
-        "commons": "provincia-de-cartago.alt1.svg"
-      },
-      {
-        "file": "provincia-de-cartago.png",
-        "commons": "provincia-de-cartago.png"
-      }
-    ]
-  },
-  {
-    "name": "Provincia de Limón",
-    "region": "Costa Rica",
-    "lat": 10.03,
-    "lon": -83.22,
-    "file": "Escudo de la Provincia de Limón.svg",
-    "flagFile": "Bandera de la Provincia de Limón.svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/provincia-de-limon.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:602x800:e099449937558263",
-    "alternatives": [
-      {
-        "file": "provincia-de-limon.png",
-        "commons": "provincia-de-limon.png"
       }
     ]
   },
@@ -1689,11 +1463,53 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:331b85a110f652af",
+    "contentHash": "jpg:600x600:e368e21721be366d",
     "alternatives": [
       {
         "file": "tucurrique.jpg",
         "commons": "tucurrique.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cartago",
+    "region": "Provincia de Cartago",
+    "lat": 9.864291666,
+    "lon": -83.920711111,
+    "file": "Escudo de Cartago (Costa Rica).svg",
+    "flagFile": "Bandera de Cartago (Costa Rica).svg",
+    "tier": "town",
+    "localPath": "data/cr/media/coats/cartago.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:464x600:ae522a59030e207d",
+    "alternatives": [
+      {
+        "file": "cartago.jpg",
+        "commons": "cartago.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Heredia",
+    "region": "Cantón de Heredia",
+    "lat": 9.998394444,
+    "lon": -84.117122222,
+    "file": "Coat of arms of Heredia.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cr/media/coats/heredia.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:440x600:8309bb955f5ec9e0",
+    "alternatives": [
+      {
+        "file": "heredia.jpg",
+        "commons": "heredia.jpg"
       }
     ]
   },
@@ -1710,7 +1526,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x414:8ed7a11605a57aeb",
+    "contentHash": "jpg:600x414:7a6066f81abc0511",
     "alternatives": [
       {
         "file": "san-juan.jpg",
@@ -1731,7 +1547,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:497x600:2450bc34fb481f09",
+    "contentHash": "jpg:497x600:ee7f7735dc9dde64",
     "alternatives": [
       {
         "file": "canton-de-abangares.jpg",
@@ -1752,7 +1568,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:337x600:6ecddb4f39f4deb5",
+    "contentHash": "jpg:337x600:f5c29232dd07e9de",
     "alternatives": [
       {
         "file": "canton-de-barva.jpg",
@@ -1773,7 +1589,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:464x600:b273741b882cf695",
+    "contentHash": "jpg:464x600:d542902a6e3ba022",
     "alternatives": [
       {
         "file": "canton-de-belen.jpg",
@@ -1794,11 +1610,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:79fea209e0266fe3",
+    "contentHash": "jpg:461x600:1b71bcef4b009e74",
     "alternatives": [
       {
         "file": "canton-de-buenos-aires.jpg",
         "commons": "canton-de-buenos-aires.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cantón de Cartago",
+    "region": "Provincia de Cartago",
+    "lat": 9.85251,
+    "lon": -83.923874,
+    "file": "Escudo de Cartago (Costa Rica).svg",
+    "flagFile": "Bandera de Cartago (Costa Rica).svg",
+    "tier": "village",
+    "localPath": "data/cr/media/coats/canton-de-cartago.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:464x600:ae522a59030e207d",
+    "alternatives": [
+      {
+        "file": "canton-de-cartago.jpg",
+        "commons": "canton-de-cartago.jpg"
       }
     ]
   },
@@ -1815,7 +1652,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:438x600:a32cb980b25648a4",
+    "contentHash": "jpg:438x600:734e01db2e84f137",
     "alternatives": [
       {
         "file": "canton-de-corredores.jpg",
@@ -1836,7 +1673,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:453x600:80d5faf389a92984",
+    "contentHash": "jpg:453x600:2c0b8309d38a0121",
     "alternatives": [
       {
         "file": "canton-de-curridabat.jpg",
@@ -1857,7 +1694,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:449x600:065e448c3ec493ee",
+    "contentHash": "jpg:449x600:613b56ea27c7a887",
     "alternatives": [
       {
         "file": "canton-de-esparza.jpg",
@@ -1878,7 +1715,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:546x600:39b751d1475107f0",
+    "contentHash": "jpg:546x600:5cd2919eb376d4eb",
     "alternatives": [
       {
         "file": "canton-de-flores.jpg",
@@ -1899,11 +1736,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:507x600:94ea93139e0a6b26",
+    "contentHash": "jpg:507x600:b24bfc254efae488",
     "alternatives": [
       {
         "file": "canton-de-garabito.jpg",
         "commons": "canton-de-garabito.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cantón de Grecia",
+    "region": "Provincia de Alajuela",
+    "lat": 10.07222222,
+    "lon": -84.31111111,
+    "file": "Escudo del Cantón de Grecia.svg",
+    "flagFile": "Bandera de Grecia (Costa Rica).svg",
+    "tier": "village",
+    "localPath": "data/cr/media/coats/canton-de-grecia.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:440x600:cde1a0b0c67157fd",
+    "alternatives": [
+      {
+        "file": "canton-de-grecia.jpg",
+        "commons": "canton-de-grecia.jpg"
       }
     ]
   },
@@ -1920,7 +1778,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:233206871e91df2f",
+    "contentHash": "jpg:450x600:f68f8ed324645c77",
     "alternatives": [
       {
         "file": "canton-de-guatuso.jpg",
@@ -1941,7 +1799,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:475x600:ad5497f4c927f52e",
+    "contentHash": "jpg:475x600:98e3bb7d6c7c1852",
     "alternatives": [
       {
         "file": "canton-de-hojancha.jpg",
@@ -1962,11 +1820,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:541x600:dc592b3af5afe465",
+    "contentHash": "jpg:541x600:42a491624237ce32",
     "alternatives": [
       {
         "file": "canton-de-leon-cortes-castro.jpg",
         "commons": "canton-de-leon-cortes-castro.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cantón de Limón",
+    "region": "Provincia de Limón",
+    "lat": 9.95406,
+    "lon": -83.06213,
+    "file": "Escudo de Limón.svg",
+    "flagFile": "Bandera de la Provincia de Limón.svg",
+    "tier": "village",
+    "localPath": "data/cr/media/coats/canton-de-limon.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:452x600:4c82f96f6dba093c",
+    "alternatives": [
+      {
+        "file": "canton-de-limon.jpg",
+        "commons": "canton-de-limon.jpg"
       }
     ]
   },
@@ -1983,7 +1862,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:537x600:04b4d2a7ac683b09",
+    "contentHash": "jpg:537x600:a22ecc48051c1d76",
     "alternatives": [
       {
         "file": "canton-de-los-chiles.jpg",
@@ -2004,7 +1883,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:449x600:00ffa64f24d49f9b",
+    "contentHash": "jpg:449x600:1f6fa25b7b362a69",
     "alternatives": [
       {
         "file": "canton-de-montes-de-oro.jpg",
@@ -2025,7 +1904,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:530x600:6a1ed94571a03ba8",
+    "contentHash": "jpg:530x600:24af01d13a0a47dc",
     "alternatives": [
       {
         "file": "canton-de-naranjo.jpg",
@@ -2046,7 +1925,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:505x600:2248bb6532259804",
+    "contentHash": "jpg:505x600:b2c5efec97f0895d",
     "alternatives": [
       {
         "file": "canton-de-oreamuno.jpg",
@@ -2067,7 +1946,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:433x600:31bb07a6c8332272",
+    "contentHash": "jpg:433x600:3d330b49c2a04713",
     "alternatives": [
       {
         "file": "canton-de-orotina.jpg",
@@ -2088,7 +1967,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:495x600:fbbfdc2a79e509b6",
+    "contentHash": "jpg:495x600:868adf166188c5f4",
     "alternatives": [
       {
         "file": "canton-de-palmares.alt2.svg",
@@ -2117,15 +1996,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:543x600:ebcacada2e9f3076",
+    "contentHash": "jpg:543x600:c96dc30782c59535",
     "alternatives": [
       {
         "file": "canton-de-perez-zeledon.jpg",
         "commons": "canton-de-perez-zeledon.jpg"
       },
       {
-        "file": "canton-de-perez-zeledon.alt1.png",
-        "commons": "canton-de-perez-zeledon.alt1.png"
+        "file": "canton-de-perez-zeledon.alt1.jpg",
+        "commons": "canton-de-perez-zeledon.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cantón de Río Cuarto",
+    "region": "Provincia de Alajuela",
+    "lat": 10.342222222,
+    "lon": -84.215277777,
+    "file": "Escudo Cantón Río Cuarto Costa Rica.svg",
+    "flagFile": "Bandera Cantón Río Cuarto Costa Rica.svg",
+    "tier": "village",
+    "localPath": "data/cr/media/coats/canton-de-rio-cuarto.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:570x600:6becf1366b1b6977",
+    "alternatives": [
+      {
+        "file": "canton-de-rio-cuarto.jpg",
+        "commons": "canton-de-rio-cuarto.jpg"
       }
     ]
   },
@@ -2142,7 +2042,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:514x600:f7406d077f2c8d89",
+    "contentHash": "jpg:514x600:dbeefa6718e5d701",
     "alternatives": [
       {
         "file": "canton-de-san-isidro.jpg",
@@ -2163,7 +2063,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:484x600:128a7e149086e901",
+    "contentHash": "jpg:484x600:90aa856eab2c83d4",
     "alternatives": [
       {
         "file": "canton-de-san-rafael.jpg",
@@ -2184,7 +2084,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:485x600:21fdbf1e4ef08240",
+    "contentHash": "jpg:485x600:67ddc492795db1ad",
     "alternatives": [
       {
         "file": "canton-de-santa-barbara.jpg",
@@ -2205,7 +2105,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:585x600:d080bd8ca17b1faa",
+    "contentHash": "jpg:585x600:68b49c3a0604ee81",
     "alternatives": [
       {
         "file": "canton-de-santo-domingo.jpg",
@@ -2226,7 +2126,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:575x600:2e28592ba832ce92",
+    "contentHash": "jpg:575x600:7705bf3dafe3b49f",
     "alternatives": [
       {
         "file": "canton-de-sarapiqui.jpg",
@@ -2247,7 +2147,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:469x600:1f526683289e5223",
+    "contentHash": "jpg:469x600:f9e45ea2ecd35aad",
     "alternatives": [
       {
         "file": "canton-de-tilaran.jpg",
@@ -2268,7 +2168,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:503x600:1a529ccd38e18725",
+    "contentHash": "jpg:503x600:d92274323c7e686f",
     "alternatives": [
       {
         "file": "canton-de-turrubares.jpg",
@@ -2289,11 +2189,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:460x600:ee46cf4781a60747",
+    "contentHash": "jpg:460x600:87b58fe4227dfa1b",
     "alternatives": [
       {
         "file": "canton-de-upala.jpg",
         "commons": "canton-de-upala.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cantón de Vázquez de Coronado",
+    "region": "Provincia de San José",
+    "lat": 10.0759249,
+    "lon": -83.948042,
+    "file": "Escudo Cantón Vázquez de Coronado Costa Rica.svg",
+    "flagFile": "Bandera de Vázquez de Coronado.svg",
+    "tier": "village",
+    "localPath": "data/cr/media/coats/canton-de-vazquez-de-coronado.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:399x600:2b2b1294423dca66",
+    "alternatives": [
+      {
+        "file": "canton-de-vazquez-de-coronado.jpg",
+        "commons": "canton-de-vazquez-de-coronado.jpg"
       }
     ]
   },
@@ -2310,7 +2231,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:388x600:04daf735b133585b",
+    "contentHash": "jpg:388x600:c2710770aa6c9aac",
     "alternatives": [
       {
         "file": "canton-de-zarcero.jpg",
@@ -2331,7 +2252,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:429x600:78f71e27438c8c59",
+    "contentHash": "jpg:429x600:9f168e66eeea2119",
     "alternatives": [
       {
         "file": "cervantes.alt1.svg",
@@ -2356,7 +2277,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:561x600:6852f12da2fcd819",
+    "contentHash": "jpg:561x600:fc77d342513873d2",
     "alternatives": [
       {
         "file": "cobano.jpg",
@@ -2377,7 +2298,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:446x600:62f33392880e974b",
+    "contentHash": "jpg:446x600:7e4da353e24f629f",
     "alternatives": [
       {
         "file": "lepanto.alt1.svg",
@@ -2402,11 +2323,44 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:3ad3c9ad35a72881",
+    "contentHash": "jpg:600x450:a2ed34dd966f9f1b",
     "alternatives": [
       {
         "file": "llanos-de-santa-lucia.jpg",
         "commons": "llanos-de-santa-lucia.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mercedes",
+    "region": "Provincia de San José",
+    "lat": 9.262777777,
+    "lon": -83.581944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cr/media/coats/mercedes.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x489:87fe8cd51a7a70b4",
+    "alternatives": [
+      {
+        "file": "mercedes.alt3.svg",
+        "commons": "mercedes.alt3.svg"
+      },
+      {
+        "file": "mercedes.jpg",
+        "commons": "mercedes.jpg"
+      },
+      {
+        "file": "mercedes.alt1.jpg",
+        "commons": "mercedes.alt1.jpg"
+      },
+      {
+        "file": "mercedes.alt2.jpg",
+        "commons": "mercedes.alt2.jpg"
       }
     ]
   },
@@ -2423,7 +2377,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:514x600:0489c3460a673aa8",
+    "contentHash": "jpg:514x600:30a35eadaccc5998",
     "alternatives": [
       {
         "file": "monteverde.jpg",
@@ -2444,7 +2398,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:555x600:4013562f59cc1912",
+    "contentHash": "jpg:555x600:9af733fe8eeb30fc",
     "alternatives": [
       {
         "file": "paquera.jpg",
@@ -2465,11 +2419,57 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:354x600:12d3ad62dfbf5a12",
+    "contentHash": "jpg:354x600:729c0dfd7fb26643",
     "alternatives": [
       {
         "file": "playa-hermosa.jpg",
         "commons": "playa-hermosa.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Provincia de Cartago",
+    "region": "Costa Rica",
+    "lat": 9.8,
+    "lon": -83.65,
+    "file": "Escudo de la Provincia de Cartago.svg",
+    "flagFile": "Bandera de la Provincia de Cartago.svg",
+    "tier": "village",
+    "localPath": "data/cr/media/coats/provincia-de-cartago.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:484x600:b74b2a98e63c89f7",
+    "alternatives": [
+      {
+        "file": "provincia-de-cartago.alt1.svg",
+        "commons": "provincia-de-cartago.alt1.svg"
+      },
+      {
+        "file": "provincia-de-cartago.jpg",
+        "commons": "provincia-de-cartago.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Provincia de Limón",
+    "region": "Costa Rica",
+    "lat": 10.03,
+    "lon": -83.22,
+    "file": "Escudo de la Provincia de Limón.svg",
+    "flagFile": "Bandera de la Provincia de Limón.svg",
+    "tier": "village",
+    "localPath": "data/cr/media/coats/provincia-de-limon.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:451x600:0bd44d67bea85376",
+    "alternatives": [
+      {
+        "file": "provincia-de-limon.jpg",
+        "commons": "provincia-de-limon.jpg"
       }
     ]
   },
@@ -2486,7 +2486,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:598x600:b3b41d174306132f",
+    "contentHash": "jpg:598x600:54f40742f112a232",
     "alternatives": [
       {
         "file": "sala-constitucional-de-la-corte-suprema-de-justicia-de-costa-rica.jpg",

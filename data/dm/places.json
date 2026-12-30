@@ -327,31 +327,6 @@
     ]
   },
   {
-    "name": "Portsmouth",
-    "region": "Saint John Parish",
-    "lat": 15.573611111,
-    "lon": -61.459722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dm/media/coats/portsmouth.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x745:80d2f7af8a6c9746",
-    "alternatives": [
-      {
-        "file": "portsmouth.alt1.svg",
-        "commons": "portsmouth.alt1.svg"
-      },
-      {
-        "file": "portsmouth.png",
-        "commons": "portsmouth.png"
-      }
-    ]
-  },
-  {
     "name": "Salisbury",
     "region": "Saint Joseph Parish",
     "lat": 15.43583333,
@@ -359,16 +334,41 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/dm/media/coats/salisbury.png",
+    "localPath": "data/dm/media/coats/salisbury.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:bd7c52cf5ece2860",
+    "contentHash": "jpg:600x600:bb7a441068ce55e0",
     "alternatives": [
       {
-        "file": "salisbury.png",
-        "commons": "salisbury.png"
+        "file": "salisbury.jpg",
+        "commons": "salisbury.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Portsmouth",
+    "region": "Saint John Parish",
+    "lat": 15.573611111,
+    "lon": -61.459722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/dm/media/coats/portsmouth.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x558:ea22b8557620d17a",
+    "alternatives": [
+      {
+        "file": "portsmouth.alt1.svg",
+        "commons": "portsmouth.alt1.svg"
+      },
+      {
+        "file": "portsmouth.jpg",
+        "commons": "portsmouth.jpg"
       }
     ]
   },

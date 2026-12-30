@@ -325,8 +325,8 @@
         "commons": "el-dorado.svg"
       },
       {
-        "file": "el-dorado.alt1.png",
-        "commons": "el-dorado.alt1.png"
+        "file": "el-dorado.alt1.jpg",
+        "commons": "el-dorado.alt1.jpg"
       }
     ]
   },
@@ -778,16 +778,16 @@
         "commons": "santo-domingo.svg"
       },
       {
-        "file": "santo-domingo.alt1.png",
-        "commons": "santo-domingo.alt1.png"
-      },
-      {
         "file": "santo-domingo.alt4.jpg",
         "commons": "santo-domingo.alt4.jpg"
       },
       {
-        "file": "santo-domingo.alt2.png",
-        "commons": "santo-domingo.alt2.png"
+        "file": "santo-domingo.alt1.jpg",
+        "commons": "santo-domingo.alt1.jpg"
+      },
+      {
+        "file": "santo-domingo.alt2.jpg",
+        "commons": "santo-domingo.alt2.jpg"
       }
     ]
   },
@@ -848,8 +848,8 @@
         "commons": "trujillo.svg"
       },
       {
-        "file": "trujillo.alt1.png",
-        "commons": "trujillo.alt1.png"
+        "file": "trujillo.alt1.jpg",
+        "commons": "trujillo.alt1.jpg"
       }
     ]
   },
@@ -998,8 +998,8 @@
         "commons": "anzoategui.svg"
       },
       {
-        "file": "anzoategui.alt1.png",
-        "commons": "anzoategui.alt1.png"
+        "file": "anzoategui.alt1.jpg",
+        "commons": "anzoategui.alt1.jpg"
       },
       {
         "file": "anzoategui.alt3.jpg",
@@ -1257,8 +1257,8 @@
         "commons": "ceuta.alt2.svg"
       },
       {
-        "file": "ceuta.alt3.png",
-        "commons": "ceuta.alt3.png"
+        "file": "ceuta.alt3.jpg",
+        "commons": "ceuta.alt3.jpg"
       }
     ]
   },
@@ -1403,8 +1403,8 @@
         "commons": "el-paso.svg"
       },
       {
-        "file": "el-paso.alt2.png",
-        "commons": "el-paso.alt2.png"
+        "file": "el-paso.alt2.jpg",
+        "commons": "el-paso.alt2.jpg"
       }
     ]
   },
@@ -1545,12 +1545,8 @@
         "commons": "gibraltar.alt1.svg"
       },
       {
-        "file": "gibraltar.alt6.png",
-        "commons": "gibraltar.alt6.png"
-      },
-      {
-        "file": "gibraltar.alt4.png",
-        "commons": "gibraltar.alt4.png"
+        "file": "gibraltar.alt6.jpg",
+        "commons": "gibraltar.alt6.jpg"
       }
     ]
   },
@@ -2713,7 +2709,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:e559ba385efcb636",
+    "contentHash": "jpg:600x600:0d2b7d60388d33aa",
     "alternatives": [
       {
         "file": "chivacoa.jpg",
@@ -2734,32 +2730,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:d5f59c6eba9cc1d6",
+    "contentHash": "jpg:600x600:7cd1e8eb175f2747",
     "alternatives": [
       {
         "file": "ciudad-bolivar.jpg",
         "commons": "ciudad-bolivar.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Cojedes",
-    "region": "Región Central (Venezuela)",
-    "lat": 9.35,
-    "lon": -68.316666666,
-    "file": "Escudo del estado Cojedes.svg",
-    "flagFile": "Flag of Cojedes State.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/cojedes.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:669x800:5b3b16eff35929ac",
-    "alternatives": [
-      {
-        "file": "cojedes.png",
-        "commons": "cojedes.png"
       }
     ]
   },
@@ -2776,7 +2751,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:5e07658bd76c1a69",
+    "contentHash": "jpg:600x600:a539be3a27723faa",
     "alternatives": [
       {
         "file": "coro.jpg",
@@ -2797,61 +2772,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:3f9c7b87ad0761ff",
+    "contentHash": "jpg:600x600:0c0c1fc57446bd33",
     "alternatives": [
       {
         "file": "la-paragua.jpg",
         "commons": "la-paragua.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Michelena",
-    "region": "Táchira",
-    "lat": 7.966666666,
-    "lon": -72.233333333,
-    "file": "ESC-S-Michelena.svg",
-    "flagFile": "BAND-S-Michelena.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/michelena.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:800x619:2e2a15b8ec55761a",
-    "alternatives": [
-      {
-        "file": "michelena.png",
-        "commons": "michelena.png"
-      }
-    ]
-  },
-  {
-    "name": "Mérida",
-    "region": "Municipio Libertador",
-    "lat": 8.57018,
-    "lon": -71.180189,
-    "file": "ESC-L-Libertador.svg",
-    "flagFile": "Flag of the city of Mérida, Venezuela.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/merida.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:699x800:bfc48180a5aa2b9d",
-    "alternatives": [
-      {
-        "file": "merida.alt2.svg",
-        "commons": "merida.alt2.svg"
-      },
-      {
-        "file": "merida.alt1.svg",
-        "commons": "merida.alt1.svg"
-      },
-      {
-        "file": "merida.png",
-        "commons": "merida.png"
       }
     ]
   },
@@ -2868,44 +2793,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:7074b0c89edb2935",
+    "contentHash": "jpg:600x600:60cf05eabcacf65a",
     "alternatives": [
       {
         "file": "q391221.jpg",
         "commons": "q391221.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Rubio",
-    "region": "Táchira",
-    "lat": 7.7,
-    "lon": -72.35,
-    "file": "ESC-S-Junin.svg",
-    "flagFile": "BAND-S-Junin.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/rubio.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x734:90bb5fbc49610036",
-    "alternatives": [
-      {
-        "file": "rubio.alt1.svg",
-        "commons": "rubio.alt1.svg"
-      },
-      {
-        "file": "rubio.alt2.svg",
-        "commons": "rubio.alt2.svg"
-      },
-      {
-        "file": "rubio.alt3.svg",
-        "commons": "rubio.alt3.svg"
-      },
-      {
-        "file": "rubio.png",
-        "commons": "rubio.png"
       }
     ]
   },
@@ -2922,223 +2814,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:1d24588860faba04",
+    "contentHash": "jpg:600x600:4fb9994b57e93aef",
     "alternatives": [
       {
         "file": "rio-chico.jpg",
         "commons": "rio-chico.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Antonio del Táchira",
-    "region": "Municipio Bolívar",
-    "lat": 7.81454,
-    "lon": -72.4431,
-    "file": "ESC-S-Bolivar.svg",
-    "flagFile": "BAND-S-Bolivar.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/san-antonio-del-tachira.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:652x800:80d527116f4af82f",
-    "alternatives": [
-      {
-        "file": "san-antonio-del-tachira.png",
-        "commons": "san-antonio-del-tachira.png"
-      }
-    ]
-  },
-  {
-    "name": "San Cristóbal",
-    "region": "Municipio San Cristóbal",
-    "lat": 7.768172222,
-    "lon": -72.232241666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/san-cristobal.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:563x800:78cb15c56c421418",
-    "alternatives": [
-      {
-        "file": "san-cristobal.png",
-        "commons": "san-cristobal.png"
-      }
-    ]
-  },
-  {
-    "name": "San Francisco",
-    "region": "Parroquia San Francisco",
-    "lat": 7.0899452,
-    "lon": -63.6275761,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/san-francisco.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:784x800:fd51f320d212082b",
-    "alternatives": [
-      {
-        "file": "san-francisco.alt4.svg",
-        "commons": "san-francisco.alt4.svg"
-      },
-      {
-        "file": "san-francisco.alt2.svg",
-        "commons": "san-francisco.alt2.svg"
-      },
-      {
-        "file": "san-francisco.alt1.svg",
-        "commons": "san-francisco.alt1.svg"
-      },
-      {
-        "file": "san-francisco.png",
-        "commons": "san-francisco.png"
-      }
-    ]
-  },
-  {
-    "name": "San Lorenzo",
-    "region": "Parroquia Libertador",
-    "lat": 11.0435,
-    "lon": -68.4866,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/san-lorenzo.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:499x800:2544b0774378b7cf",
-    "alternatives": [
-      {
-        "file": "san-lorenzo.alt2.svg",
-        "commons": "san-lorenzo.alt2.svg"
-      },
-      {
-        "file": "san-lorenzo.alt1.svg",
-        "commons": "san-lorenzo.alt1.svg"
-      },
-      {
-        "file": "san-lorenzo.png",
-        "commons": "san-lorenzo.png"
-      }
-    ]
-  },
-  {
-    "name": "Abejales",
-    "region": "San Cristóbal",
-    "lat": 7.622356,
-    "lon": -71.510696,
-    "file": "ESC-S-Libertador.svg",
-    "flagFile": "BAND-S-Libertador.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/abejales.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:628x800:edf39ad5df98feb4",
-    "alternatives": [
-      {
-        "file": "abejales.alt1.svg",
-        "commons": "abejales.alt1.svg"
-      },
-      {
-        "file": "abejales.png",
-        "commons": "abejales.png"
-      }
-    ]
-  },
-  {
-    "name": "Amazonas",
-    "region": "Venezuela",
-    "lat": 3.5,
-    "lon": -66,
-    "file": "Escudo del Estado Amazonas.svg",
-    "flagFile": "Flag of Amazonas Indigenous State.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/amazonas.png",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:713x800:98ed1a9f36fbb0cd",
-    "alternatives": [
-      {
-        "file": "amazonas.alt1.svg",
-        "commons": "amazonas.alt1.svg"
-      },
-      {
-        "file": "amazonas.png",
-        "commons": "amazonas.png"
-      }
-    ]
-  },
-  {
-    "name": "Aragua",
-    "region": "Venezuela",
-    "lat": 9.95,
-    "lon": -67.05,
-    "file": "Escudo de Aragua.svg",
-    "flagFile": "Flag of Aragua State.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/aragua.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:618x800:b2a0c0572e805dc5",
-    "alternatives": [
-      {
-        "file": "aragua.alt1.svg",
-        "commons": "aragua.alt1.svg"
-      },
-      {
-        "file": "aragua.png",
-        "commons": "aragua.png"
-      }
-    ]
-  },
-  {
-    "name": "Calderas",
-    "region": "Parroquia Calderas",
-    "lat": 8.9152,
-    "lon": -70.4464,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/calderas.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
-    "alternatives": [
-      {
-        "file": "calderas.alt2.svg",
-        "commons": "calderas.alt2.svg"
-      },
-      {
-        "file": "calderas.alt3.svg",
-        "commons": "calderas.alt3.svg"
-      },
-      {
-        "file": "calderas.alt1.png",
-        "commons": "calderas.alt1.png"
-      },
-      {
-        "file": "calderas.png",
-        "commons": "calderas.png"
       }
     ]
   },
@@ -3155,40 +2835,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:d7aeb6adc3a7f040",
+    "contentHash": "jpg:600x600:91b1d32600d6d6ff",
     "alternatives": [
       {
         "file": "carabobo.jpg",
         "commons": "carabobo.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Estado Barinas",
-    "region": "Venezuela",
-    "lat": 8.133333333,
-    "lon": -69.416666666,
-    "file": "Escudo del Estado Barinas.svg",
-    "flagFile": "Flag of Barinas State.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/estado-barinas.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:671x800:5b3b16eff35929ac",
-    "alternatives": [
-      {
-        "file": "estado-barinas.alt1.svg",
-        "commons": "estado-barinas.alt1.svg"
-      },
-      {
-        "file": "estado-barinas.png",
-        "commons": "estado-barinas.png"
-      },
-      {
-        "file": "estado-barinas.alt2.jpg",
-        "commons": "estado-barinas.alt2.jpg"
       }
     ]
   },
@@ -3205,12 +2856,8 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:7074b0c89edb2935",
+    "contentHash": "jpg:600x600:60cf05eabcacf65a",
     "alternatives": [
-      {
-        "file": "gran-barcelona.alt2.png",
-        "commons": "gran-barcelona.alt2.png"
-      },
       {
         "file": "gran-barcelona.alt3.jpg",
         "commons": "gran-barcelona.alt3.jpg"
@@ -3220,29 +2867,12 @@
         "commons": "gran-barcelona.jpg"
       },
       {
+        "file": "gran-barcelona.alt2.jpg",
+        "commons": "gran-barcelona.alt2.jpg"
+      },
+      {
         "file": "gran-barcelona.alt5.jpg",
         "commons": "gran-barcelona.alt5.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Guadarrama",
-    "region": "Estado Barinas",
-    "lat": 8.533547222,
-    "lon": -68.0474,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/guadarrama.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:499x800:f3a702a0fbad6054",
-    "alternatives": [
-      {
-        "file": "guadarrama.png",
-        "commons": "guadarrama.png"
       }
     ]
   },
@@ -3259,7 +2889,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:c9ac216e116c2b83",
+    "contentHash": "jpg:600x600:2cb2762dcd6c146e",
     "alternatives": [
       {
         "file": "macuro.jpg",
@@ -3284,7 +2914,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:42731c9534b20c99",
+    "contentHash": "jpg:600x600:da193fcb867fdf8b",
     "alternatives": [
       {
         "file": "municipio-antonio-romulo-acosta.jpg",
@@ -3305,61 +2935,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:233d8b27178af57d",
+    "contentHash": "jpg:600x600:ed0a3be9ba2f9d08",
     "alternatives": [
       {
         "file": "municipio-autonomo-rio-negro.jpg",
         "commons": "municipio-autonomo-rio-negro.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Municipio Bolívar",
-    "region": "Táchira",
-    "lat": 7.773888888,
-    "lon": -72.424722222,
-    "file": "ESC-S-Bolivar.svg",
-    "flagFile": "BAND-S-Bolivar.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/municipio-bolivar.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:652x800:80d527116f4af82f",
-    "alternatives": [
-      {
-        "file": "municipio-bolivar.png",
-        "commons": "municipio-bolivar.png"
-      }
-    ]
-  },
-  {
-    "name": "Municipio Córdoba",
-    "region": "Táchira",
-    "lat": 7.541666666,
-    "lon": -72.2325,
-    "file": "ESC-S-Cordoba.svg",
-    "flagFile": "BAND-S-Cordoba.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/municipio-cordoba.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:648x800:9d2710c4ad086ab9",
-    "alternatives": [
-      {
-        "file": "municipio-cordoba.alt2.svg",
-        "commons": "municipio-cordoba.alt2.svg"
-      },
-      {
-        "file": "municipio-cordoba.alt1.svg",
-        "commons": "municipio-cordoba.alt1.svg"
-      },
-      {
-        "file": "municipio-cordoba.png",
-        "commons": "municipio-cordoba.png"
       }
     ]
   },
@@ -3376,7 +2956,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:d0747a1baa58ab7a",
+    "contentHash": "jpg:600x600:539fb6362bb63e27",
     "alternatives": [
       {
         "file": "municipio-dabajuro.alt1.svg",
@@ -3401,65 +2981,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:47ef3bb5ec91bc6e",
+    "contentHash": "jpg:600x600:d400ad1c94b43524",
     "alternatives": [
       {
         "file": "municipio-democracia.jpg",
         "commons": "municipio-democracia.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Municipio Díaz",
-    "region": "Nueva Esparta",
-    "lat": 10.961944444,
-    "lon": -63.970277777,
-    "file": "Escudo del Municipio Diaz, Nueva Esparta, Venezuela.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/municipio-diaz.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:757x800:c4c301068594c53a",
-    "alternatives": [
-      {
-        "file": "municipio-diaz.png",
-        "commons": "municipio-diaz.png"
-      }
-    ]
-  },
-  {
-    "name": "Municipio Guásimos",
-    "region": "Táchira",
-    "lat": 7.846666666,
-    "lon": -72.232222222,
-    "file": "ESC-S-Guasimos.svg",
-    "flagFile": "BAND-S-Guasimos.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/municipio-guasimos.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:516x800:a69d5cd62802812a",
-    "alternatives": [
-      {
-        "file": "municipio-guasimos.alt1.svg",
-        "commons": "municipio-guasimos.alt1.svg"
-      },
-      {
-        "file": "municipio-guasimos.png",
-        "commons": "municipio-guasimos.png"
-      },
-      {
-        "file": "municipio-guasimos.alt2.jpg",
-        "commons": "municipio-guasimos.alt2.jpg"
-      },
-      {
-        "file": "municipio-guasimos.alt3.jpg",
-        "commons": "municipio-guasimos.alt3.jpg"
       }
     ]
   },
@@ -3476,7 +3002,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:72bf262fa7cbd330",
+    "contentHash": "jpg:600x600:622686747a11b24f",
     "alternatives": [
       {
         "file": "municipio-heres.alt2.svg",
@@ -3509,61 +3035,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:6a6e7dd2806316d6",
+    "contentHash": "jpg:600x600:45be309aadc08938",
     "alternatives": [
       {
         "file": "municipio-javier-pulgar.jpg",
         "commons": "municipio-javier-pulgar.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Municipio Junín",
-    "region": "Táchira",
-    "lat": 7.606111111,
-    "lon": -72.3725,
-    "file": "ESC-S-Junin.svg",
-    "flagFile": "BAND-S-Junin.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/municipio-junin.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x734:90bb5fbc49610036",
-    "alternatives": [
-      {
-        "file": "municipio-junin.alt2.svg",
-        "commons": "municipio-junin.alt2.svg"
-      },
-      {
-        "file": "municipio-junin.png",
-        "commons": "municipio-junin.png"
-      },
-      {
-        "file": "municipio-junin.alt1.jpg",
-        "commons": "municipio-junin.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Municipio Jáuregui",
-    "region": "Táchira",
-    "lat": 8.192222222,
-    "lon": -71.946388888,
-    "file": "ESC-S-Jauregui.svg",
-    "flagFile": "BAND-S-Jauregui.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/municipio-jauregui.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:673x800:66096dee1955e307",
-    "alternatives": [
-      {
-        "file": "municipio-jauregui.png",
-        "commons": "municipio-jauregui.png"
       }
     ]
   },
@@ -3580,32 +3056,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:6f313318ec9f50e6",
+    "contentHash": "jpg:600x600:b5e20ac9153dcc33",
     "alternatives": [
       {
         "file": "municipio-lander.jpg",
         "commons": "municipio-lander.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Municipio Libertador",
-    "region": "Táchira",
-    "lat": 7.645555555,
-    "lon": -71.643888888,
-    "file": "ESC-S-Libertador.svg",
-    "flagFile": "BAND-S-Libertador.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/municipio-libertador.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:628x800:edf39ad5df98feb4",
-    "alternatives": [
-      {
-        "file": "municipio-libertador.png",
-        "commons": "municipio-libertador.png"
       }
     ]
   },
@@ -3622,7 +3077,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:b631fa6aca4ca909",
+    "contentHash": "jpg:600x600:94cb66bbeef71eb5",
     "alternatives": [
       {
         "file": "municipio-lima-blanco.alt1.jpg",
@@ -3631,31 +3086,6 @@
       {
         "file": "municipio-lima-blanco.jpg",
         "commons": "municipio-lima-blanco.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Municipio Maldonado",
-    "region": "Táchira",
-    "lat": 8.492777777,
-    "lon": -71.8725,
-    "file": "ESC-S-Samuel Dario Maldonado.svg",
-    "flagFile": "BAND-S-Samuel Dario Maldonado.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/municipio-maldonado.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:714x800:a802e274e26764d1",
-    "alternatives": [
-      {
-        "file": "municipio-maldonado.alt1.svg",
-        "commons": "municipio-maldonado.alt1.svg"
-      },
-      {
-        "file": "municipio-maldonado.png",
-        "commons": "municipio-maldonado.png"
       }
     ]
   },
@@ -3672,44 +3102,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:b3afe80a00b7f1a1",
+    "contentHash": "jpg:600x600:d4af50e899993664",
     "alternatives": [
       {
         "file": "municipio-maturin.jpg",
         "commons": "municipio-maturin.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Municipio Michelena",
-    "region": "Táchira",
-    "lat": 7.970555555,
-    "lon": -72.190555555,
-    "file": "ESC-S-Michelena.svg",
-    "flagFile": "BAND-S-Michelena.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/municipio-michelena.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:800x619:2e2a15b8ec55761a",
-    "alternatives": [
-      {
-        "file": "municipio-michelena.alt2.svg",
-        "commons": "municipio-michelena.alt2.svg"
-      },
-      {
-        "file": "municipio-michelena.alt1.svg",
-        "commons": "municipio-michelena.alt1.svg"
-      },
-      {
-        "file": "municipio-michelena.png",
-        "commons": "municipio-michelena.png"
-      },
-      {
-        "file": "municipio-michelena.alt3.jpg",
-        "commons": "municipio-michelena.alt3.jpg"
       }
     ]
   },
@@ -3726,40 +3123,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:70b0f2dbceb957f6",
+    "contentHash": "jpg:600x600:783e28f0b35f3898",
     "alternatives": [
       {
         "file": "municipio-pampanito.jpg",
         "commons": "municipio-pampanito.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Municipio Panamericano",
-    "region": "Táchira",
-    "lat": 8.451666666,
-    "lon": -72.063333333,
-    "file": "ESC-S-Panamericano.svg",
-    "flagFile": "BAND-S-Panamericano.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/municipio-panamericano.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x772:0bd8bcc32f05c33f",
-    "alternatives": [
-      {
-        "file": "municipio-panamericano.alt2.svg",
-        "commons": "municipio-panamericano.alt2.svg"
-      },
-      {
-        "file": "municipio-panamericano.alt1.svg",
-        "commons": "municipio-panamericano.alt1.svg"
-      },
-      {
-        "file": "municipio-panamericano.png",
-        "commons": "municipio-panamericano.png"
       }
     ]
   },
@@ -3776,7 +3144,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:1d24588860faba04",
+    "contentHash": "jpg:600x600:4fb9994b57e93aef",
     "alternatives": [
       {
         "file": "municipio-paez.jpg",
@@ -3797,7 +3165,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:6e6c5647e683edab",
+    "contentHash": "jpg:600x600:19a5f8241269f055",
     "alternatives": [
       {
         "file": "municipio-rojas.alt1.svg",
@@ -3822,7 +3190,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:960aa07f5f34ec0b",
+    "contentHash": "jpg:600x600:f407675ef13a2042",
     "alternatives": [
       {
         "file": "municipio-san-francisco.alt3.svg",
@@ -3833,250 +3201,12 @@
         "commons": "municipio-san-francisco.alt2.svg"
       },
       {
-        "file": "municipio-san-francisco.alt1.png",
-        "commons": "municipio-san-francisco.alt1.png"
-      },
-      {
         "file": "municipio-san-francisco.jpg",
         "commons": "municipio-san-francisco.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Nueva Esparta",
-    "region": "Venezuela",
-    "lat": 11,
-    "lon": -64,
-    "file": "Coat of arms of Nueva Esparta State.svg",
-    "flagFile": "Flag of Nueva Esparta.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/nueva-esparta.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:664x800:d240a3f58df661cd",
-    "alternatives": [
-      {
-        "file": "nueva-esparta.png",
-        "commons": "nueva-esparta.png"
-      }
-    ]
-  },
-  {
-    "name": "Pacheco",
-    "region": "Municipio Acevedo",
-    "lat": 10.22385,
-    "lon": -66.25974,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/pacheco.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:727x800:978b02e76ed78577",
-    "alternatives": [
-      {
-        "file": "pacheco.alt1.svg",
-        "commons": "pacheco.alt1.svg"
       },
       {
-        "file": "pacheco.png",
-        "commons": "pacheco.png"
-      }
-    ]
-  },
-  {
-    "name": "Palmira",
-    "region": "Municipio Guásimos",
-    "lat": 7.840555555,
-    "lon": -72.233611111,
-    "file": "ESC-S-Guasimos.svg",
-    "flagFile": "BAND-S-Guasimos.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/palmira.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:516x800:a69d5cd62802812a",
-    "alternatives": [
-      {
-        "file": "palmira.alt2.svg",
-        "commons": "palmira.alt2.svg"
-      },
-      {
-        "file": "palmira.alt1.svg",
-        "commons": "palmira.alt1.svg"
-      },
-      {
-        "file": "palmira.png",
-        "commons": "palmira.png"
-      }
-    ]
-  },
-  {
-    "name": "Primera República de Venezuela",
-    "region": "Venezuela",
-    "lat": 10.083333333,
-    "lon": -67.533333333,
-    "file": "Coat of arms of Venezuela (1810).svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/primera-republica-de-venezuela.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:721x800:fc976e759605638b",
-    "alternatives": [
-      {
-        "file": "primera-republica-de-venezuela.png",
-        "commons": "primera-republica-de-venezuela.png"
-      },
-      {
-        "file": "primera-republica-de-venezuela.alt1.png",
-        "commons": "primera-republica-de-venezuela.alt1.png"
-      }
-    ]
-  },
-  {
-    "name": "San Fernando de Atabapo",
-    "region": "Municipio Autónomo Atabapo",
-    "lat": 4.05,
-    "lon": -67.7,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/san-fernando-de-atabapo.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:713x800:98ed1a9f36fbb0cd",
-    "alternatives": [
-      {
-        "file": "san-fernando-de-atabapo.png",
-        "commons": "san-fernando-de-atabapo.png"
-      }
-    ]
-  },
-  {
-    "name": "San Juan de Colón",
-    "region": "Municipio Ayacucho",
-    "lat": 8.037777777,
-    "lon": -72.251944444,
-    "file": "ESC-S-Ayacucho.svg",
-    "flagFile": "BAND-S-Ayacucho.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/san-juan-de-colon.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:576x800:16e58fbb3ab7285e",
-    "alternatives": [
-      {
-        "file": "san-juan-de-colon.png",
-        "commons": "san-juan-de-colon.png"
-      }
-    ]
-  },
-  {
-    "name": "San Juan de Manapiare",
-    "region": "Amazonas",
-    "lat": 5.322222222,
-    "lon": -66.052777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/san-juan-de-manapiare.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:713x800:98ed1a9f36fbb0cd",
-    "alternatives": [
-      {
-        "file": "san-juan-de-manapiare.png",
-        "commons": "san-juan-de-manapiare.png"
-      }
-    ]
-  },
-  {
-    "name": "San Simón",
-    "region": "Municipio Simón Rodríguez",
-    "lat": 8.34968,
-    "lon": -71.8544,
-    "file": "ESC-S-Simon Rodriguez.svg",
-    "flagFile": "BAND-S-Simon Rodriguez.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/san-simon.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:743x800:cca10c6a477fc489",
-    "alternatives": [
-      {
-        "file": "san-simon.png",
-        "commons": "san-simon.png"
-      }
-    ]
-  },
-  {
-    "name": "Santa Ana del Táchira",
-    "region": "Táchira",
-    "lat": 7.645277777,
-    "lon": -72.275833333,
-    "file": "ESC-S-Cordoba.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/santa-ana-del-tachira.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:648x800:9d2710c4ad086ab9",
-    "alternatives": [
-      {
-        "file": "santa-ana-del-tachira.png",
-        "commons": "santa-ana-del-tachira.png"
-      }
-    ]
-  },
-  {
-    "name": "Sucre",
-    "region": "Venezuela",
-    "lat": 10.55,
-    "lon": -63.2,
-    "file": "Escudo del Estado Sucre.svg",
-    "flagFile": "Flag of Sucre State.svg",
-    "tier": "village",
-    "localPath": "data/ve/media/coats/sucre.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:686x800:475cb1d54b6db054",
-    "alternatives": [
-      {
-        "file": "sucre.alt6.svg",
-        "commons": "sucre.alt6.svg"
-      },
-      {
-        "file": "sucre.alt5.svg",
-        "commons": "sucre.alt5.svg"
-      },
-      {
-        "file": "sucre.png",
-        "commons": "sucre.png"
-      },
-      {
-        "file": "sucre.alt1.jpg",
-        "commons": "sucre.alt1.jpg"
+        "file": "municipio-san-francisco.alt1.jpg",
+        "commons": "municipio-san-francisco.alt1.jpg"
       }
     ]
   },
@@ -4093,7 +3223,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:e66fc6076eef9eee",
+    "contentHash": "jpg:600x600:103e66ea3dad9575",
     "alternatives": [
       {
         "file": "zea.alt1.svg",
@@ -4122,7 +3252,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x493:ad6f54f6f22648ca",
+    "contentHash": "jpg:600x493:0d31bca6463ee59d",
     "alternatives": [
       {
         "file": "aguasay.alt1.svg",
@@ -4147,7 +3277,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:554x600:3f1b8b4757331d90",
+    "contentHash": "jpg:554x600:64057211342937c5",
     "alternatives": [
       {
         "file": "aragua-de-maturin.jpg",
@@ -4168,7 +3298,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:520x600:e98b16156a1e8d89",
+    "contentHash": "jpg:520x600:fee405e376621368",
     "alternatives": [
       {
         "file": "araira.jpg",
@@ -4189,7 +3319,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:421x600:e62144bc140272ab",
+    "contentHash": "jpg:421x600:b0aa25227c0603fe",
     "alternatives": [
       {
         "file": "calabozo.jpg",
@@ -4210,7 +3340,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:443x600:bf47847f06ad1703",
+    "contentHash": "jpg:443x600:013bb11f0524a04a",
     "alternatives": [
       {
         "file": "cantaura.jpg",
@@ -4231,7 +3361,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:488x600:5d357dedbbdce44e",
+    "contentHash": "jpg:488x600:4acacacf6e00b1fb",
     "alternatives": [
       {
         "file": "carora.jpg",
@@ -4252,7 +3382,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:432x600:bc09605fba9e309f",
+    "contentHash": "jpg:432x600:9455ef5a7611bf87",
     "alternatives": [
       {
         "file": "charallave.jpg",
@@ -4273,11 +3403,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:556x600:856a012c3eb29b8a",
+    "contentHash": "jpg:556x600:61574584869201b7",
     "alternatives": [
       {
         "file": "ciudad-piar.jpg",
         "commons": "ciudad-piar.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cojedes",
+    "region": "Región Central (Venezuela)",
+    "lat": 9.35,
+    "lon": -68.316666666,
+    "file": "Escudo del estado Cojedes.svg",
+    "flagFile": "Flag of Cojedes State.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/cojedes.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:501x600:0db4bf06039fd559",
+    "alternatives": [
+      {
+        "file": "cojedes.jpg",
+        "commons": "cojedes.jpg"
       }
     ]
   },
@@ -4294,7 +3445,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:675a9d11437a81ea",
+    "contentHash": "jpg:450x600:2b1e34d335190851",
     "alternatives": [
       {
         "file": "cua.jpg",
@@ -4315,7 +3466,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:526x600:8fbfe9898a6b216a",
+    "contentHash": "jpg:526x600:59ce718ddb5fb1d2",
     "alternatives": [
       {
         "file": "el-chaparro.jpg",
@@ -4336,7 +3487,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:526x600:4a7e46406ae8daeb",
+    "contentHash": "jpg:526x600:1cda600aec70a1e2",
     "alternatives": [
       {
         "file": "el-consejo.jpg",
@@ -4357,7 +3508,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x515:a4c980757a356806",
+    "contentHash": "jpg:600x515:468d5d9ee8521db0",
     "alternatives": [
       {
         "file": "el-hatillo.jpg",
@@ -4378,7 +3529,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x500:d5efb1ed3487ca40",
+    "contentHash": "jpg:600x500:da96d73af31a1117",
     "alternatives": [
       {
         "file": "el-limon.jpg",
@@ -4399,7 +3550,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x552:51a847bc5f81bb85",
+    "contentHash": "jpg:600x552:ad8755ea26f9d657",
     "alternatives": [
       {
         "file": "encontrados.jpg",
@@ -4420,7 +3571,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:478x600:ec7a6b39cbca1eb4",
+    "contentHash": "jpg:478x600:b417f02b511e0d9a",
     "alternatives": [
       {
         "file": "guama.jpg",
@@ -4441,7 +3592,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:554x600:3f1b8b4757331d90",
+    "contentHash": "jpg:554x600:64057211342937c5",
     "alternatives": [
       {
         "file": "guanaguana.jpg",
@@ -4462,7 +3613,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:534x600:1277d49f5d74d5bf",
+    "contentHash": "jpg:534x600:1f9425a2ca529e13",
     "alternatives": [
       {
         "file": "guanape.alt1.jpg",
@@ -4487,7 +3638,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x537:8e9767a28e4ed796",
+    "contentHash": "jpg:600x537:56c56378950428c7",
     "alternatives": [
       {
         "file": "guarenas.jpg",
@@ -4508,7 +3659,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:de024419e579b03b",
+    "contentHash": "jpg:519x600:000945e4eaa57016",
     "alternatives": [
       {
         "file": "guasipati.jpg",
@@ -4529,7 +3680,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:520x600:e98b16156a1e8d89",
+    "contentHash": "jpg:520x600:fee405e376621368",
     "alternatives": [
       {
         "file": "guatire.jpg",
@@ -4550,7 +3701,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:476x600:ea5b906afabeaad4",
+    "contentHash": "jpg:476x600:0defa50bc200d55c",
     "alternatives": [
       {
         "file": "independencia.alt1.svg",
@@ -4583,7 +3734,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x594:5aab060cb1a5df27",
+    "contentHash": "jpg:600x594:de659399938cf7b6",
     "alternatives": [
       {
         "file": "juan-griego.jpg",
@@ -4604,7 +3755,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:486x600:5d582508ba57508d",
+    "contentHash": "jpg:486x600:47f2a5e05b45b611",
     "alternatives": [
       {
         "file": "la-encrucijada.jpg",
@@ -4625,7 +3776,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x518:02ed83b1dd4e453a",
+    "contentHash": "jpg:600x518:d5378ca9bc4f2341",
     "alternatives": [
       {
         "file": "la-guaira.jpg",
@@ -4646,7 +3797,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x468:e7a532179541596e",
+    "contentHash": "jpg:600x468:8240a45a314882d1",
     "alternatives": [
       {
         "file": "la-toscana.jpg",
@@ -4667,7 +3818,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:537x600:221685662d36ebae",
+    "contentHash": "jpg:537x600:066dad993dde0688",
     "alternatives": [
       {
         "file": "la-victoria.alt1.svg",
@@ -4692,7 +3843,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:451x600:9ae49bca8e1438fc",
+    "contentHash": "jpg:451x600:196e661ed1da0b2a",
     "alternatives": [
       {
         "file": "lagunillas.jpg",
@@ -4713,11 +3864,61 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:466x600:a3bad8200efa096c",
+    "contentHash": "jpg:466x600:20c68301ef5ec8ec",
     "alternatives": [
       {
         "file": "machiques.jpg",
         "commons": "machiques.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Michelena",
+    "region": "Táchira",
+    "lat": 7.966666666,
+    "lon": -72.233333333,
+    "file": "ESC-S-Michelena.svg",
+    "flagFile": "BAND-S-Michelena.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/michelena.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x464:8a0b11eb1eaa24a7",
+    "alternatives": [
+      {
+        "file": "michelena.jpg",
+        "commons": "michelena.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mérida",
+    "region": "Municipio Libertador",
+    "lat": 8.57018,
+    "lon": -71.180189,
+    "file": "ESC-L-Libertador.svg",
+    "flagFile": "Flag of the city of Mérida, Venezuela.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/merida.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:524x600:183576f9264aedc6",
+    "alternatives": [
+      {
+        "file": "merida.alt2.svg",
+        "commons": "merida.alt2.svg"
+      },
+      {
+        "file": "merida.alt1.svg",
+        "commons": "merida.alt1.svg"
+      },
+      {
+        "file": "merida.jpg",
+        "commons": "merida.jpg"
       }
     ]
   },
@@ -4734,7 +3935,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:473x600:3b114e1dc01dd858",
+    "contentHash": "jpg:473x600:62d36489ee9b2c6b",
     "alternatives": [
       {
         "file": "onoto.alt2.svg",
@@ -4763,7 +3964,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:579x600:22db578730e83699",
+    "contentHash": "jpg:579x600:9ad045c6971c2694",
     "alternatives": [
       {
         "file": "ospino.jpg",
@@ -4784,7 +3985,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:476x600:36143415b7707ce7",
+    "contentHash": "jpg:476x600:9b199f870c377957",
     "alternatives": [
       {
         "file": "palo-negro.jpg",
@@ -4805,7 +4006,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:501x600:60277f159e297981",
+    "contentHash": "jpg:501x600:76f62f42e69094bd",
     "alternatives": [
       {
         "file": "pariaguan.jpg",
@@ -4826,11 +4027,44 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x472:0d93b5e57702fce7",
+    "contentHash": "jpg:600x472:28f720cd29ed42a7",
     "alternatives": [
       {
         "file": "pedernales.jpg",
         "commons": "pedernales.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Rubio",
+    "region": "Táchira",
+    "lat": 7.7,
+    "lon": -72.35,
+    "file": "ESC-S-Junin.svg",
+    "flagFile": "BAND-S-Junin.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/rubio.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x550:3d6c41cf02d4337a",
+    "alternatives": [
+      {
+        "file": "rubio.alt1.svg",
+        "commons": "rubio.alt1.svg"
+      },
+      {
+        "file": "rubio.alt2.svg",
+        "commons": "rubio.alt2.svg"
+      },
+      {
+        "file": "rubio.alt3.svg",
+        "commons": "rubio.alt3.svg"
+      },
+      {
+        "file": "rubio.jpg",
+        "commons": "rubio.jpg"
       }
     ]
   },
@@ -4847,7 +4081,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:90a997e12880af95",
+    "contentHash": "jpg:450x600:62196224cee68b18",
     "alternatives": [
       {
         "file": "san-antonio-de-capayacuar.jpg",
@@ -4868,11 +4102,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:456x600:87b25d6119c9aee4",
+    "contentHash": "jpg:456x600:48a7f49be47d1442",
     "alternatives": [
       {
         "file": "san-antonio-de-los-altos.jpg",
         "commons": "san-antonio-de-los-altos.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Antonio del Táchira",
+    "region": "Municipio Bolívar",
+    "lat": 7.81454,
+    "lon": -72.4431,
+    "file": "ESC-S-Bolivar.svg",
+    "flagFile": "BAND-S-Bolivar.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/san-antonio-del-tachira.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:489x600:285b47ea1e14e09e",
+    "alternatives": [
+      {
+        "file": "san-antonio-del-tachira.jpg",
+        "commons": "san-antonio-del-tachira.jpg"
       }
     ]
   },
@@ -4889,11 +4144,65 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:510x600:ad9c958c608d4163",
+    "contentHash": "jpg:510x600:f4aad28a37f7d0af",
     "alternatives": [
       {
         "file": "san-carlos.jpg",
         "commons": "san-carlos.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Cristóbal",
+    "region": "Municipio San Cristóbal",
+    "lat": 7.768172222,
+    "lon": -72.232241666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/san-cristobal.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:422x600:696d4fefe5d43229",
+    "alternatives": [
+      {
+        "file": "san-cristobal.jpg",
+        "commons": "san-cristobal.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Francisco",
+    "region": "Parroquia San Francisco",
+    "lat": 7.0899452,
+    "lon": -63.6275761,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/san-francisco.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:588x600:6252f708eeab4187",
+    "alternatives": [
+      {
+        "file": "san-francisco.alt4.svg",
+        "commons": "san-francisco.alt4.svg"
+      },
+      {
+        "file": "san-francisco.alt2.svg",
+        "commons": "san-francisco.alt2.svg"
+      },
+      {
+        "file": "san-francisco.alt1.svg",
+        "commons": "san-francisco.alt1.svg"
+      },
+      {
+        "file": "san-francisco.jpg",
+        "commons": "san-francisco.jpg"
       }
     ]
   },
@@ -4910,7 +4219,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:531x600:b495efe5a93ddf51",
+    "contentHash": "jpg:531x600:0f3ad59cffc9061e",
     "alternatives": [
       {
         "file": "san-jose-de-barlovento.jpg",
@@ -4931,11 +4240,40 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x528:e6f5485d13b98928",
+    "contentHash": "jpg:600x528:d092fe59c78f1c74",
     "alternatives": [
       {
         "file": "san-jose-de-guaribe.jpg",
         "commons": "san-jose-de-guaribe.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Lorenzo",
+    "region": "Parroquia Libertador",
+    "lat": 11.0435,
+    "lon": -68.4866,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/san-lorenzo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:374x600:a204e113b927ec4f",
+    "alternatives": [
+      {
+        "file": "san-lorenzo.alt2.svg",
+        "commons": "san-lorenzo.alt2.svg"
+      },
+      {
+        "file": "san-lorenzo.alt1.svg",
+        "commons": "san-lorenzo.alt1.svg"
+      },
+      {
+        "file": "san-lorenzo.jpg",
+        "commons": "san-lorenzo.jpg"
       }
     ]
   },
@@ -4952,7 +4290,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x575:2ad61756d24eefdd",
+    "contentHash": "jpg:600x575:e0235413e239b61e",
     "alternatives": [
       {
         "file": "san-mateo.jpg",
@@ -4973,16 +4311,8 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:406x600:0a6a0bbdb71d9c9e",
+    "contentHash": "jpg:406x600:c05eaf6f9f55ea7f",
     "alternatives": [
-      {
-        "file": "san-sebastian-de-los-reyes.alt2.png",
-        "commons": "san-sebastian-de-los-reyes.alt2.png"
-      },
-      {
-        "file": "san-sebastian-de-los-reyes.alt1.png",
-        "commons": "san-sebastian-de-los-reyes.alt1.png"
-      },
       {
         "file": "san-sebastian-de-los-reyes.alt3.jpg",
         "commons": "san-sebastian-de-los-reyes.alt3.jpg"
@@ -4990,6 +4320,14 @@
       {
         "file": "san-sebastian-de-los-reyes.jpg",
         "commons": "san-sebastian-de-los-reyes.jpg"
+      },
+      {
+        "file": "san-sebastian-de-los-reyes.alt2.jpg",
+        "commons": "san-sebastian-de-los-reyes.alt2.jpg"
+      },
+      {
+        "file": "san-sebastian-de-los-reyes.alt1.jpg",
+        "commons": "san-sebastian-de-los-reyes.alt1.jpg"
       }
     ]
   },
@@ -5006,7 +4344,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x501:388d83291e172172",
+    "contentHash": "jpg:600x501:501ea4d8eaa6f8e9",
     "alternatives": [
       {
         "file": "sanare.jpg",
@@ -5027,7 +4365,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:522x600:36197e004c3e457c",
+    "contentHash": "jpg:522x600:52e21e044c4e926b",
     "alternatives": [
       {
         "file": "santa-barbara-del-zulia.jpg",
@@ -5048,7 +4386,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:050437ef2c0660fb",
+    "contentHash": "jpg:519x600:54c04e7ad776cb45",
     "alternatives": [
       {
         "file": "santa-rita.jpg",
@@ -5073,7 +4411,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:518x600:640a51e341171864",
+    "contentHash": "jpg:518x600:7604e07f058e0624",
     "alternatives": [
       {
         "file": "santa-teresa-del-tuy.jpg",
@@ -5094,7 +4432,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x558:512ec72149826bb4",
+    "contentHash": "jpg:600x558:68984610af5917b3",
     "alternatives": [
       {
         "file": "tumeremo.jpg",
@@ -5115,7 +4453,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:486x600:5d582508ba57508d",
+    "contentHash": "jpg:486x600:47f2a5e05b45b611",
     "alternatives": [
       {
         "file": "turmero.alt1.svg",
@@ -5140,7 +4478,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:522x600:c46fbd2b72dc9c53",
+    "contentHash": "jpg:522x600:b7815f172426f1b8",
     "alternatives": [
       {
         "file": "valera.jpg",
@@ -5165,7 +4503,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x398:6445538c581f59be",
+    "contentHash": "jpg:600x398:377912328f0b3ec7",
     "alternatives": [
       {
         "file": "valle-de-la-pascua.alt1.svg",
@@ -5190,7 +4528,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:521x600:c255e5710083532a",
+    "contentHash": "jpg:521x600:f87caa10078c68ef",
     "alternatives": [
       {
         "file": "yaritagua.jpg",
@@ -5211,7 +4549,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:456x600:fc79c8e0ab7fa292",
+    "contentHash": "jpg:456x600:0bdc220704ed4bfb",
     "alternatives": [
       {
         "file": "zaraza.alt1.svg",
@@ -5220,6 +4558,31 @@
       {
         "file": "zaraza.jpg",
         "commons": "zaraza.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Abejales",
+    "region": "San Cristóbal",
+    "lat": 7.622356,
+    "lon": -71.510696,
+    "file": "ESC-S-Libertador.svg",
+    "flagFile": "BAND-S-Libertador.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/abejales.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:471x600:6d5a318ef1241b45",
+    "alternatives": [
+      {
+        "file": "abejales.alt1.svg",
+        "commons": "abejales.alt1.svg"
+      },
+      {
+        "file": "abejales.jpg",
+        "commons": "abejales.jpg"
       }
     ]
   },
@@ -5236,7 +4599,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x499:b6fa4b0bb809cec1",
+    "contentHash": "jpg:600x499:0dfd9262f1446332",
     "alternatives": [
       {
         "file": "agua-blanca.jpg",
@@ -5257,11 +4620,61 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x594:972c681fe339c069",
+    "contentHash": "jpg:600x594:393087823ee1a6a0",
     "alternatives": [
       {
         "file": "altagracia-de-orituco.jpg",
         "commons": "altagracia-de-orituco.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Amazonas",
+    "region": "Venezuela",
+    "lat": 3.5,
+    "lon": -66,
+    "file": "Escudo del Estado Amazonas.svg",
+    "flagFile": "Flag of Amazonas Indigenous State.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/amazonas.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:534x600:5ddb894de176da11",
+    "alternatives": [
+      {
+        "file": "amazonas.alt1.svg",
+        "commons": "amazonas.alt1.svg"
+      },
+      {
+        "file": "amazonas.jpg",
+        "commons": "amazonas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Aragua",
+    "region": "Venezuela",
+    "lat": 9.95,
+    "lon": -67.05,
+    "file": "Escudo de Aragua.svg",
+    "flagFile": "Flag of Aragua State.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/aragua.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:463x600:3f44076fafd22735",
+    "alternatives": [
+      {
+        "file": "aragua.alt1.svg",
+        "commons": "aragua.alt1.svg"
+      },
+      {
+        "file": "aragua.jpg",
+        "commons": "aragua.jpg"
       }
     ]
   },
@@ -5278,7 +4691,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:495x600:f3d85dba90d7a650",
+    "contentHash": "jpg:495x600:f74869a073d12627",
     "alternatives": [
       {
         "file": "aragua-de-barcelona.jpg",
@@ -5299,7 +4712,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:452x600:a9650fe175793628",
+    "contentHash": "jpg:452x600:e7a2076e2dc178ea",
     "alternatives": [
       {
         "file": "aroa.alt2.svg",
@@ -5328,7 +4741,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:572x600:6b27e7281a9f2e96",
+    "contentHash": "jpg:572x600:43f7d116aab816f2",
     "alternatives": [
       {
         "file": "bailadores.alt2.svg",
@@ -5357,7 +4770,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:474x600:38918882608b57c0",
+    "contentHash": "jpg:474x600:2a787991b3831bbd",
     "alternatives": [
       {
         "file": "barinitas.alt1.jpg",
@@ -5382,7 +4795,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:594x600:5305cc627c5f71e7",
+    "contentHash": "jpg:594x600:dfd22262d675e210",
     "alternatives": [
       {
         "file": "barrancas.jpg",
@@ -5403,7 +4816,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:050437ef2c0660fb",
+    "contentHash": "jpg:519x600:54c04e7ad776cb45",
     "alternatives": [
       {
         "file": "barrancas-santa-rita.jpg",
@@ -5424,7 +4837,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:572x600:acf14b9e238da193",
+    "contentHash": "jpg:572x600:539c7b640dd6cc02",
     "alternatives": [
       {
         "file": "bejuma.jpg",
@@ -5445,7 +4858,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:589x600:30d5843894a3054c",
+    "contentHash": "jpg:589x600:ab77dde3251f3309",
     "alternatives": [
       {
         "file": "betijoque.jpg",
@@ -5466,7 +4879,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:8ea86f3d0a5ce519",
+    "contentHash": "jpg:450x600:c8b7c6913f600b4b",
     "alternatives": [
       {
         "file": "biscucuy.jpg",
@@ -5487,7 +4900,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x546:342701a5601250f4",
+    "contentHash": "jpg:600x546:a98892bc2abbd212",
     "alternatives": [
       {
         "file": "boraure.jpg",
@@ -5508,11 +4921,44 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:443x600:bf47847f06ad1703",
+    "contentHash": "jpg:443x600:013bb11f0524a04a",
     "alternatives": [
       {
         "file": "cachama-anzoategui-venezuela.jpg",
         "commons": "cachama-anzoategui-venezuela.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Calderas",
+    "region": "Parroquia Calderas",
+    "lat": 8.9152,
+    "lon": -70.4464,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/calderas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "alternatives": [
+      {
+        "file": "calderas.alt2.svg",
+        "commons": "calderas.alt2.svg"
+      },
+      {
+        "file": "calderas.alt3.svg",
+        "commons": "calderas.alt3.svg"
+      },
+      {
+        "file": "calderas.alt1.jpg",
+        "commons": "calderas.alt1.jpg"
+      },
+      {
+        "file": "calderas.jpg",
+        "commons": "calderas.jpg"
       }
     ]
   },
@@ -5529,7 +4975,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:549x600:5703f4aa6ef0234b",
+    "contentHash": "jpg:549x600:03252cc1b0ec6749",
     "alternatives": [
       {
         "file": "camatagua.alt1.svg",
@@ -5554,7 +5000,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:503x600:8864b200a15b9e76",
+    "contentHash": "jpg:503x600:a253e3eb4ef3055e",
     "alternatives": [
       {
         "file": "capatarida.jpg",
@@ -5575,7 +5021,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:470x600:8673b6fed94db3e8",
+    "contentHash": "jpg:470x600:129b907330a353b4",
     "alternatives": [
       {
         "file": "carache.jpg",
@@ -5596,7 +5042,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:536x600:fb6cfccf5df983d2",
+    "contentHash": "jpg:536x600:f37fcc111cf028cc",
     "alternatives": [
       {
         "file": "carrizal.alt1.svg",
@@ -5621,7 +5067,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:568x600:7c370444c84de8c0",
+    "contentHash": "jpg:568x600:1afa7197dbd61ba0",
     "alternatives": [
       {
         "file": "cementerio-el-cuadrado.jpg",
@@ -5642,7 +5088,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x547:64439d7d6352eaec",
+    "contentHash": "jpg:600x547:9f61a6eac98a213a",
     "alternatives": [
       {
         "file": "charaima.jpg",
@@ -5663,7 +5109,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:408x600:f671ce639f8d47a9",
+    "contentHash": "jpg:408x600:352ebd2fd9f156a3",
     "alternatives": [
       {
         "file": "ciudad-bolivia.jpg",
@@ -5684,7 +5130,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:524x600:1b7ab5c297c4eac6",
+    "contentHash": "jpg:524x600:3786e1400d6351fa",
     "alternatives": [
       {
         "file": "ciudad-orinoco.jpg",
@@ -5705,7 +5151,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:568x600:b98db8b02715df90",
+    "contentHash": "jpg:568x600:a946522e1f2fcb71",
     "alternatives": [
       {
         "file": "ciudad-de-nutrias.jpg",
@@ -5726,7 +5172,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x556:554ccd4185763411",
+    "contentHash": "jpg:600x556:237255ff4ec7e591",
     "alternatives": [
       {
         "file": "cocorote.alt1.jpg",
@@ -5751,7 +5197,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:534x600:315b0cb9cac4cd9c",
+    "contentHash": "jpg:534x600:fae4795862bef712",
     "alternatives": [
       {
         "file": "delicias.alt1.svg",
@@ -5776,7 +5222,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:440x600:09ae4e99a207fdd2",
+    "contentHash": "jpg:440x600:d905a55e8681ea1b",
     "alternatives": [
       {
         "file": "distrito-del-alto-apure.alt2.svg",
@@ -5805,7 +5251,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:581x600:c68d9125facd714b",
+    "contentHash": "jpg:581x600:3299d91c45d6e821",
     "alternatives": [
       {
         "file": "duaca.jpg",
@@ -5826,7 +5272,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:501x600:8e389355c3e193b1",
+    "contentHash": "jpg:501x600:006c74f4212e8b26",
     "alternatives": [
       {
         "file": "el-dividive.jpg",
@@ -5847,7 +5293,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x461:c6b101e7573e1c5e",
+    "contentHash": "jpg:600x461:9d34fc90f093f5ff",
     "alternatives": [
       {
         "file": "el-playon.alt2.jpg",
@@ -5876,11 +5322,40 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpeg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:511x600:1b6aaaf9aacfd774",
+    "contentHash": "jpg:511x600:8953c708dc94e693",
     "alternatives": [
       {
         "file": "escuque.jpg",
         "commons": "escuque.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Estado Barinas",
+    "region": "Venezuela",
+    "lat": 8.133333333,
+    "lon": -69.416666666,
+    "file": "Escudo del Estado Barinas.svg",
+    "flagFile": "Flag of Barinas State.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/estado-barinas.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:503x600:b02270f1c9438aff",
+    "alternatives": [
+      {
+        "file": "estado-barinas.alt1.svg",
+        "commons": "estado-barinas.alt1.svg"
+      },
+      {
+        "file": "estado-barinas.jpg",
+        "commons": "estado-barinas.jpg"
+      },
+      {
+        "file": "estado-barinas.alt2.jpg",
+        "commons": "estado-barinas.alt2.jpg"
       }
     ]
   },
@@ -5897,7 +5372,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:587x600:4fb49a7228ebd426",
+    "contentHash": "jpg:587x600:a81323682346db9d",
     "alternatives": [
       {
         "file": "estado-la-guaira.jpg",
@@ -5918,7 +5393,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:537x600:61610b155fd3b36f",
+    "contentHash": "jpg:537x600:7cb3303b80cbddb5",
     "alternatives": [
       {
         "file": "falcon.jpg",
@@ -5939,7 +5414,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x508:86f923a3cc40dfab",
+    "contentHash": "jpg:600x508:677629ff1eaf4d3d",
     "alternatives": [
       {
         "file": "farriar.jpg",
@@ -5955,20 +5430,20 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ve/media/coats/francisco-de-miranda.png",
+    "localPath": "data/ve/media/coats/francisco-de-miranda.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x434:d09f19404adbfc9e",
+    "contentHash": "jpg:600x325:14a76be3ce142537",
     "alternatives": [
       {
         "file": "francisco-de-miranda.alt1.svg",
         "commons": "francisco-de-miranda.alt1.svg"
       },
       {
-        "file": "francisco-de-miranda.png",
-        "commons": "francisco-de-miranda.png"
+        "file": "francisco-de-miranda.jpg",
+        "commons": "francisco-de-miranda.jpg"
       }
     ]
   },
@@ -5980,20 +5455,41 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ve/media/coats/guadalupe.png",
+    "localPath": "data/ve/media/coats/guadalupe.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:436x800:61cea1590c70aec6",
+    "contentHash": "jpg:327x600:5617d21adea3fad7",
     "alternatives": [
       {
         "file": "guadalupe.alt1.svg",
         "commons": "guadalupe.alt1.svg"
       },
       {
-        "file": "guadalupe.png",
-        "commons": "guadalupe.png"
+        "file": "guadalupe.jpg",
+        "commons": "guadalupe.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Guadarrama",
+    "region": "Estado Barinas",
+    "lat": 8.533547222,
+    "lon": -68.0474,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/guadarrama.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:374x600:658ac240e4007bda",
+    "alternatives": [
+      {
+        "file": "guadarrama.jpg",
+        "commons": "guadarrama.jpg"
       }
     ]
   },
@@ -6010,7 +5506,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:428x600:29044c9baa848e0b",
+    "contentHash": "jpg:428x600:a6d0edabb371ba44",
     "alternatives": [
       {
         "file": "guanta.jpg",
@@ -6031,7 +5527,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x592:13ca97add20a533a",
+    "contentHash": "jpg:600x592:fcee489f6c1cece7",
     "alternatives": [
       {
         "file": "guaraque.alt2.svg",
@@ -6064,7 +5560,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:504x600:da1c0561e153a0b4",
+    "contentHash": "jpg:504x600:cb9cc8b1dfd1dc5a",
     "alternatives": [
       {
         "file": "la-azulita.alt1.svg",
@@ -6089,7 +5585,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x594:03ce6f41a5a6cbec",
+    "contentHash": "jpg:600x594:bc3855c88b932477",
     "alternatives": [
       {
         "file": "la-ceiba.alt2.svg",
@@ -6118,7 +5614,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:480x600:05b3026b7aa48cc8",
+    "contentHash": "jpg:480x600:00ca5205406a98a6",
     "alternatives": [
       {
         "file": "la-paz.alt3.svg",
@@ -6129,12 +5625,12 @@
         "commons": "la-paz.alt2.svg"
       },
       {
-        "file": "la-paz.alt1.png",
-        "commons": "la-paz.alt1.png"
-      },
-      {
         "file": "la-paz.jpg",
         "commons": "la-paz.jpg"
+      },
+      {
+        "file": "la-paz.alt1.jpg",
+        "commons": "la-paz.alt1.jpg"
       }
     ]
   },
@@ -6151,7 +5647,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:572x600:6b27e7281a9f2e96",
+    "contentHash": "jpg:572x600:43f7d116aab816f2",
     "alternatives": [
       {
         "file": "la-playa.jpg",
@@ -6172,7 +5668,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:405x600:415bbd849ff1c82e",
+    "contentHash": "jpg:405x600:413009d338d916b0",
     "alternatives": [
       {
         "file": "la-quebrada.alt1.svg",
@@ -6197,7 +5693,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:594x600:ca045016e065e5d6",
+    "contentHash": "jpg:594x600:384346b320f480ca",
     "alternatives": [
       {
         "file": "lara.alt1.svg",
@@ -6222,7 +5718,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:c7b85180aca07946",
+    "contentHash": "jpg:450x600:2c5ba4de8a7d669b",
     "alternatives": [
       {
         "file": "las-tejerias.jpg",
@@ -6243,7 +5739,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x596:cd6b46cf20333ba6",
+    "contentHash": "jpg:600x596:05457d4eb7ff9b0c",
     "alternatives": [
       {
         "file": "los-rastrojos.jpg",
@@ -6264,7 +5760,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:518x600:df4baf3a6473c49b",
+    "contentHash": "jpg:518x600:9690085d2bbc567e",
     "alternatives": [
       {
         "file": "mariara.jpg",
@@ -6284,12 +5780,12 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ve/media/coats/marin.png",
+    "localPath": "data/ve/media/coats/marin.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:436x800:a2414da470473e83",
+    "contentHash": "jpg:327x600:8a6dfd86743419ad",
     "alternatives": [
       {
         "file": "marin.alt1.svg",
@@ -6300,8 +5796,8 @@
         "commons": "marin.alt2.svg"
       },
       {
-        "file": "marin.png",
-        "commons": "marin.png"
+        "file": "marin.jpg",
+        "commons": "marin.jpg"
       }
     ]
   },
@@ -6318,7 +5814,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:522x600:c46fbd2b72dc9c53",
+    "contentHash": "jpg:522x600:b7815f172426f1b8",
     "alternatives": [
       {
         "file": "mendoza-del-valle-del-momboy.jpg",
@@ -6339,7 +5835,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x246:75c810cb3317055d",
+    "contentHash": "jpg:600x246:c290eb7457d75b69",
     "alternatives": [
       {
         "file": "miraca.jpg",
@@ -6360,7 +5856,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:555x600:434679564adb86ae",
+    "contentHash": "jpg:555x600:03809ff3cfc95371",
     "alternatives": [
       {
         "file": "miranda.alt2.svg",
@@ -6371,8 +5867,8 @@
         "commons": "miranda.alt3.svg"
       },
       {
-        "file": "miranda.alt1.png",
-        "commons": "miranda.alt1.png"
+        "file": "miranda.alt1.jpg",
+        "commons": "miranda.alt1.jpg"
       },
       {
         "file": "miranda.jpg",
@@ -6393,7 +5889,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:565x600:b6d78f813b732b2c",
+    "contentHash": "jpg:565x600:5b70d110e18b928e",
     "alternatives": [
       {
         "file": "montalban.alt1.svg",
@@ -6422,7 +5918,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:591x600:0ad7fb59949c6788",
+    "contentHash": "jpg:591x600:55cf876e8f4038dd",
     "alternatives": [
       {
         "file": "monte-carmelo.alt1.svg",
@@ -6447,7 +5943,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:050437ef2c0660fb",
+    "contentHash": "jpg:519x600:54c04e7ad776cb45",
     "alternatives": [
       {
         "file": "monte-pio.jpg",
@@ -6468,7 +5964,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:493x600:8484597f1310c38b",
+    "contentHash": "jpg:493x600:6861aaa2a7d7b1db",
     "alternatives": [
       {
         "file": "motatan.jpg",
@@ -6489,7 +5985,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:0c5e8a2d2e17376c",
+    "contentHash": "jpg:450x600:40bc9f81f1ed1a7c",
     "alternatives": [
       {
         "file": "municipio-acevedo.jpg",
@@ -6510,7 +6006,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x562:b5944fbaeb1c7895",
+    "contentHash": "jpg:600x562:951ac7461cf70678",
     "alternatives": [
       {
         "file": "municipio-achaguas.jpg",
@@ -6531,7 +6027,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:564x600:bef521e6204b26f5",
+    "contentHash": "jpg:564x600:33b1b15fc6e8cacc",
     "alternatives": [
       {
         "file": "municipio-acosta.jpg",
@@ -6552,7 +6048,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x499:b6fa4b0bb809cec1",
+    "contentHash": "jpg:600x499:0dfd9262f1446332",
     "alternatives": [
       {
         "file": "municipio-agua-blanca.jpg",
@@ -6573,7 +6069,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x493:ad6f54f6f22648ca",
+    "contentHash": "jpg:600x493:0d31bca6463ee59d",
     "alternatives": [
       {
         "file": "municipio-aguasay.alt1.svg",
@@ -6598,7 +6094,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x558:deaa638badd17ef3",
+    "contentHash": "jpg:600x558:04798490fa38f66b",
     "alternatives": [
       {
         "file": "municipio-almirante-padilla.jpg",
@@ -6619,7 +6115,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:546x600:b99969e219f202c9",
+    "contentHash": "jpg:546x600:8d6c055df164ea83",
     "alternatives": [
       {
         "file": "municipio-andres-eloy-blanco.jpg",
@@ -6640,7 +6136,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:556x600:856a012c3eb29b8a",
+    "contentHash": "jpg:556x600:61574584869201b7",
     "alternatives": [
       {
         "file": "municipio-angostura.alt1.svg",
@@ -6669,7 +6165,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:441x600:87f611cee409b1b0",
+    "contentHash": "jpg:441x600:e5c7d824effbfc75",
     "alternatives": [
       {
         "file": "municipio-antonio-pinto-salinas.alt2.svg",
@@ -6698,7 +6194,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x583:93259389649e4a9a",
+    "contentHash": "jpg:600x583:cf42bd4ee2137fa4",
     "alternatives": [
       {
         "file": "municipio-anzoategui.jpg",
@@ -6719,7 +6215,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:534x600:b734c29131f050a0",
+    "contentHash": "jpg:534x600:66e48ad20e9e6e45",
     "alternatives": [
       {
         "file": "municipio-araure.jpg",
@@ -6740,7 +6236,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:480x600:8217eb75c5557905",
+    "contentHash": "jpg:480x600:970724fcc1a28718",
     "alternatives": [
       {
         "file": "municipio-aricagua.jpg",
@@ -6761,7 +6257,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x590:aadd1ac235737d75",
+    "contentHash": "jpg:600x590:60ea78a5580f6ad0",
     "alternatives": [
       {
         "file": "municipio-arismendi.jpg",
@@ -6782,7 +6278,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:515x600:883fb0fa80b975e0",
+    "contentHash": "jpg:515x600:13a4d280d25f62e8",
     "alternatives": [
       {
         "file": "municipio-aristides-bastidas.jpg",
@@ -6803,7 +6299,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x486:9c41d24d66fcbbd0",
+    "contentHash": "jpg:600x486:f2c0421e8d652f7b",
     "alternatives": [
       {
         "file": "municipio-autonomo-atures.jpg",
@@ -6824,7 +6320,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x596:13f2f93070598943",
+    "contentHash": "jpg:600x596:4d1c4461975d1228",
     "alternatives": [
       {
         "file": "municipio-autonomo-autana.jpg",
@@ -6845,7 +6341,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:506x600:c2a1edae91af3fc5",
+    "contentHash": "jpg:506x600:e7a2ce6e74c1931c",
     "alternatives": [
       {
         "file": "municipio-ayacucho.alt1.svg",
@@ -6878,7 +6374,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:477x600:4a47f18e9e8a4252",
+    "contentHash": "jpg:477x600:5c83c034830ebe79",
     "alternatives": [
       {
         "file": "municipio-baralt.jpg",
@@ -6899,7 +6395,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:430x600:4a7e33a42c35896b",
+    "contentHash": "jpg:430x600:54ebc23637ab21b3",
     "alternatives": [
       {
         "file": "municipio-baruta.jpg",
@@ -6920,7 +6416,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:572x600:acf14b9e238da193",
+    "contentHash": "jpg:572x600:539c7b640dd6cc02",
     "alternatives": [
       {
         "file": "municipio-bejuma.jpg",
@@ -6941,7 +6437,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:480x600:8c2a27436b89f0ac",
+    "contentHash": "jpg:480x600:aea54ba1b869c565",
     "alternatives": [
       {
         "file": "municipio-benitez.jpg",
@@ -6962,7 +6458,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x435:57a19090946abe1b",
+    "contentHash": "jpg:600x435:46860f262a386ea5",
     "alternatives": [
       {
         "file": "municipio-biruaca.alt1.jpg",
@@ -6987,11 +6483,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:542x600:7581742a580c467d",
+    "contentHash": "jpg:542x600:5f2dfcc9fbcbe8f6",
     "alternatives": [
       {
         "file": "municipio-bocono.jpg",
         "commons": "municipio-bocono.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Municipio Bolívar",
+    "region": "Táchira",
+    "lat": 7.773888888,
+    "lon": -72.424722222,
+    "file": "ESC-S-Bolivar.svg",
+    "flagFile": "BAND-S-Bolivar.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/municipio-bolivar.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:489x600:285b47ea1e14e09e",
+    "alternatives": [
+      {
+        "file": "municipio-bolivar.jpg",
+        "commons": "municipio-bolivar.jpg"
       }
     ]
   },
@@ -7008,7 +6525,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x581:33009517bc8bfa0f",
+    "contentHash": "jpg:600x581:ae0aee7de349325b",
     "alternatives": [
       {
         "file": "municipio-brion.jpg",
@@ -7029,7 +6546,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:444x600:d72bee311d992537",
+    "contentHash": "jpg:444x600:8425363c58886c09",
     "alternatives": [
       {
         "file": "municipio-bruzual.jpg",
@@ -7050,7 +6567,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:503x600:8864b200a15b9e76",
+    "contentHash": "jpg:503x600:a253e3eb4ef3055e",
     "alternatives": [
       {
         "file": "municipio-buchivacoa.alt2.svg",
@@ -7083,7 +6600,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x477:aecc76a15c464516",
+    "contentHash": "jpg:600x477:8027c08d9b20b6f8",
     "alternatives": [
       {
         "file": "municipio-cacique-manaure.alt1.jpg",
@@ -7108,7 +6625,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:555x600:1deb29a1f3535df7",
+    "contentHash": "jpg:555x600:f1ee5a81f75a873e",
     "alternatives": [
       {
         "file": "municipio-cajigal.jpg",
@@ -7129,7 +6646,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:549x600:5703f4aa6ef0234b",
+    "contentHash": "jpg:549x600:03252cc1b0ec6749",
     "alternatives": [
       {
         "file": "municipio-camatagua.alt2.svg",
@@ -7158,7 +6675,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:591x600:54981dd8621a8d47",
+    "contentHash": "jpg:591x600:fa3aa17d55737652",
     "alternatives": [
       {
         "file": "municipio-candelaria.jpg",
@@ -7179,7 +6696,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:461x600:fce060adc006d118",
+    "contentHash": "jpg:461x600:c0e8b87fd82fbc60",
     "alternatives": [
       {
         "file": "municipio-caracciolo-parra-olmedo.alt2.svg",
@@ -7212,7 +6729,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:522x600:595c8d6478ab2d40",
+    "contentHash": "jpg:522x600:49e92b0ade58f0f0",
     "alternatives": [
       {
         "file": "municipio-carache.alt2.svg",
@@ -7245,7 +6762,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:528x600:811c1df4d44d5e95",
+    "contentHash": "jpg:528x600:827ba37541127957",
     "alternatives": [
       {
         "file": "municipio-cardenal-quintero.alt2.svg",
@@ -7278,7 +6795,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:513x600:1da212166277f68e",
+    "contentHash": "jpg:513x600:e6dde6a825d7babd",
     "alternatives": [
       {
         "file": "municipio-carlos-arvelo.jpg",
@@ -7299,7 +6816,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:536x600:fb6cfccf5df983d2",
+    "contentHash": "jpg:536x600:f37fcc111cf028cc",
     "alternatives": [
       {
         "file": "municipio-carrizal.jpg",
@@ -7320,7 +6837,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:423x600:6a08ee72867fc128",
+    "contentHash": "jpg:423x600:0b1cb58854f9eb8b",
     "alternatives": [
       {
         "file": "municipio-carvajal.jpg",
@@ -7341,7 +6858,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:492x600:d0c36afcc9a135d8",
+    "contentHash": "jpg:492x600:4fa7e97adb627fb6",
     "alternatives": [
       {
         "file": "municipio-catatumbo.jpg",
@@ -7366,7 +6883,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:468x600:4bb1bdb73df096ca",
+    "contentHash": "jpg:468x600:f8bd20afd155d228",
     "alternatives": [
       {
         "file": "municipio-chacao.jpg",
@@ -7391,7 +6908,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:564x600:35b934aa591b8a91",
+    "contentHash": "jpg:564x600:ff1602b064b66420",
     "alternatives": [
       {
         "file": "municipio-chaguaramas.alt1.jpg",
@@ -7416,7 +6933,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x556:554ccd4185763411",
+    "contentHash": "jpg:600x556:237255ff4ec7e591",
     "alternatives": [
       {
         "file": "municipio-cocorote.alt1.jpg",
@@ -7441,7 +6958,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:437x600:932ead96c66e0c34",
+    "contentHash": "jpg:437x600:990d3ba27c3311fc",
     "alternatives": [
       {
         "file": "municipio-colon.alt1.svg",
@@ -7466,7 +6983,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:581x600:c68d9125facd714b",
+    "contentHash": "jpg:581x600:3299d91c45d6e821",
     "alternatives": [
       {
         "file": "municipio-crespo.jpg",
@@ -7487,7 +7004,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:432x600:bc09605fba9e309f",
+    "contentHash": "jpg:432x600:9455ef5a7611bf87",
     "alternatives": [
       {
         "file": "municipio-cristobal-rojas.jpg",
@@ -7508,7 +7025,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x542:794d27f729b7be35",
+    "contentHash": "jpg:600x542:79913abc33c9e426",
     "alternatives": [
       {
         "file": "municipio-cruz-paredes.alt2.jpg",
@@ -7525,6 +7042,35 @@
     ]
   },
   {
+    "name": "Municipio Córdoba",
+    "region": "Táchira",
+    "lat": 7.541666666,
+    "lon": -72.2325,
+    "file": "ESC-S-Cordoba.svg",
+    "flagFile": "BAND-S-Cordoba.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/municipio-cordoba.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:486x600:811a0a8d4ad82463",
+    "alternatives": [
+      {
+        "file": "municipio-cordoba.alt2.svg",
+        "commons": "municipio-cordoba.alt2.svg"
+      },
+      {
+        "file": "municipio-cordoba.alt1.svg",
+        "commons": "municipio-cordoba.alt1.svg"
+      },
+      {
+        "file": "municipio-cordoba.jpg",
+        "commons": "municipio-cordoba.jpg"
+      }
+    ]
+  },
+  {
     "name": "Municipio Diego Ibarra",
     "region": "Carabobo",
     "lat": 10.293055555,
@@ -7537,7 +7083,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:518x600:df4baf3a6473c49b",
+    "contentHash": "jpg:518x600:9690085d2bbc567e",
     "alternatives": [
       {
         "file": "municipio-diego-ibarra.alt1.svg",
@@ -7546,6 +7092,27 @@
       {
         "file": "municipio-diego-ibarra.jpg",
         "commons": "municipio-diego-ibarra.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Municipio Díaz",
+    "region": "Nueva Esparta",
+    "lat": 10.961944444,
+    "lon": -63.970277777,
+    "file": "Escudo del Municipio Diaz, Nueva Esparta, Venezuela.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/municipio-diaz.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:567x600:8aaededf7fa8c579",
+    "alternatives": [
+      {
+        "file": "municipio-diaz.jpg",
+        "commons": "municipio-diaz.jpg"
       }
     ]
   },
@@ -7562,7 +7129,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:503x600:fb0de0c47234668e",
+    "contentHash": "jpg:503x600:1129fae7942ecc20",
     "alternatives": [
       {
         "file": "municipio-el-callao.alt1.svg",
@@ -7595,7 +7162,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x515:a4c980757a356806",
+    "contentHash": "jpg:600x515:468d5d9ee8521db0",
     "alternatives": [
       {
         "file": "municipio-el-hatillo.alt2.jpg",
@@ -7604,6 +7171,10 @@
       {
         "file": "municipio-el-hatillo.alt1.jpg",
         "commons": "municipio-el-hatillo.alt1.jpg"
+      },
+      {
+        "file": "municipio-el-hatillo.jpg",
+        "commons": "municipio-el-hatillo.jpg"
       },
       {
         "file": "municipio-el-hatillo.alt3.jpg",
@@ -7624,7 +7195,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:427x600:cefe0804c5e91915",
+    "contentHash": "jpg:427x600:26969920e9476a9e",
     "alternatives": [
       {
         "file": "municipio-el-socorro.jpg",
@@ -7645,7 +7216,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpeg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:511x600:1b6aaaf9aacfd774",
+    "contentHash": "jpg:511x600:8953c708dc94e693",
     "alternatives": [
       {
         "file": "municipio-escuque.jpg",
@@ -7666,7 +7237,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:486x600:25dcb769b5bdcd4a",
+    "contentHash": "jpg:486x600:13cfb56444820d0e",
     "alternatives": [
       {
         "file": "municipio-esteller.alt1.svg",
@@ -7695,7 +7266,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x521:18a7c44a0ab88bc9",
+    "contentHash": "jpg:600x521:61857d00203920ef",
     "alternatives": [
       {
         "file": "municipio-ezequiel-zamora.jpg",
@@ -7716,7 +7287,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:521x600:56efed5c043fdea3",
+    "contentHash": "jpg:521x600:126203458ea5a258",
     "alternatives": [
       {
         "file": "municipio-falcon.jpg",
@@ -7737,7 +7308,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:67bc0800a912daec",
+    "contentHash": "jpg:494x600:d456a153f8fa37ef",
     "alternatives": [
       {
         "file": "municipio-federacion.alt1.svg",
@@ -7762,7 +7333,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:491x600:cb634a998009095b",
+    "contentHash": "jpg:491x600:341f3a95ab7df841",
     "alternatives": [
       {
         "file": "municipio-fernandez-feo.alt1.svg",
@@ -7787,7 +7358,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:443x600:bf47847f06ad1703",
+    "contentHash": "jpg:443x600:013bb11f0524a04a",
     "alternatives": [
       {
         "file": "municipio-freites.jpg",
@@ -7808,7 +7379,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x586:e4080c3abdf6297a",
+    "contentHash": "jpg:600x586:3a8006837aef4e19",
     "alternatives": [
       {
         "file": "municipio-gran-sabana.alt2.svg",
@@ -7841,7 +7412,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:499x600:f952837c1c0d4c1c",
+    "contentHash": "jpg:499x600:1c3e91542f362e15",
     "alternatives": [
       {
         "file": "municipio-guacara.jpg",
@@ -7862,7 +7433,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:562x600:dcd6939f2321e943",
+    "contentHash": "jpg:562x600:c40af15d16f678f9",
     "alternatives": [
       {
         "file": "municipio-guaicaipuro.jpg",
@@ -7883,7 +7454,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x580:72ce594a41e620a8",
+    "contentHash": "jpg:600x580:f7c92db379795c73",
     "alternatives": [
       {
         "file": "municipio-guanarito.jpg",
@@ -7908,7 +7479,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:428x600:29044c9baa848e0b",
+    "contentHash": "jpg:428x600:a6d0edabb371ba44",
     "alternatives": [
       {
         "file": "municipio-guanta.jpg",
@@ -7929,11 +7500,44 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x528:e6f5485d13b98928",
+    "contentHash": "jpg:600x528:d092fe59c78f1c74",
     "alternatives": [
       {
         "file": "municipio-guaribe.jpg",
         "commons": "municipio-guaribe.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Municipio Guásimos",
+    "region": "Táchira",
+    "lat": 7.846666666,
+    "lon": -72.232222222,
+    "file": "ESC-S-Guasimos.svg",
+    "flagFile": "BAND-S-Guasimos.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/municipio-guasimos.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:387x600:d4df1c367a12759e",
+    "alternatives": [
+      {
+        "file": "municipio-guasimos.alt1.svg",
+        "commons": "municipio-guasimos.alt1.svg"
+      },
+      {
+        "file": "municipio-guasimos.alt2.jpg",
+        "commons": "municipio-guasimos.alt2.jpg"
+      },
+      {
+        "file": "municipio-guasimos.jpg",
+        "commons": "municipio-guasimos.jpg"
+      },
+      {
+        "file": "municipio-guasimos.alt3.jpg",
+        "commons": "municipio-guasimos.alt3.jpg"
       }
     ]
   },
@@ -7950,7 +7554,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x544:939fcf46ff4e301d",
+    "contentHash": "jpg:600x544:e955d7d7627d3314",
     "alternatives": [
       {
         "file": "municipio-gomez.jpg",
@@ -7971,7 +7575,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:518x600:640a51e341171864",
+    "contentHash": "jpg:518x600:7604e07f058e0624",
     "alternatives": [
       {
         "file": "municipio-independencia.jpg",
@@ -7992,7 +7596,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x499:1658817fbd517bb6",
+    "contentHash": "jpg:600x499:1e7b8a381674e6d3",
     "alternatives": [
       {
         "file": "municipio-iragorry.jpg",
@@ -8013,7 +7617,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x566:d197e033c7b8fdad",
+    "contentHash": "jpg:600x566:6b0fa19e04803af7",
     "alternatives": [
       {
         "file": "municipio-iribarren.alt1.jpg",
@@ -8038,7 +7642,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:495x600:af979ea9019be819",
+    "contentHash": "jpg:495x600:f6882d1e29e23b9d",
     "alternatives": [
       {
         "file": "municipio-jimenez.jpg",
@@ -8059,7 +7663,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x590:ecdf983b2f8aa8b4",
+    "contentHash": "jpg:600x590:6a8c64c88ff1a192",
     "alternatives": [
       {
         "file": "municipio-juan-vicente-campo-elias.jpg",
@@ -8080,11 +7684,61 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:507x600:a061aadefcf8dbcd",
+    "contentHash": "jpg:507x600:70ed02706ce13092",
     "alternatives": [
       {
         "file": "municipio-julian-mellado.jpg",
         "commons": "municipio-julian-mellado.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Municipio Junín",
+    "region": "Táchira",
+    "lat": 7.606111111,
+    "lon": -72.3725,
+    "file": "ESC-S-Junin.svg",
+    "flagFile": "BAND-S-Junin.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/municipio-junin.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x550:3d6c41cf02d4337a",
+    "alternatives": [
+      {
+        "file": "municipio-junin.alt2.svg",
+        "commons": "municipio-junin.alt2.svg"
+      },
+      {
+        "file": "municipio-junin.alt1.jpg",
+        "commons": "municipio-junin.alt1.jpg"
+      },
+      {
+        "file": "municipio-junin.jpg",
+        "commons": "municipio-junin.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Municipio Jáuregui",
+    "region": "Táchira",
+    "lat": 8.192222222,
+    "lon": -71.946388888,
+    "file": "ESC-S-Jauregui.svg",
+    "flagFile": "BAND-S-Jauregui.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/municipio-jauregui.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:504x600:f87f2c7c85ddc78b",
+    "alternatives": [
+      {
+        "file": "municipio-jauregui.jpg",
+        "commons": "municipio-jauregui.jpg"
       }
     ]
   },
@@ -8101,7 +7755,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:483x600:62425ff2f8a0afd7",
+    "contentHash": "jpg:483x600:3fbc1d10c8494e08",
     "alternatives": [
       {
         "file": "municipio-la-ceiba.jpg",
@@ -8122,7 +7776,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x517:3d138a3895d0b9f9",
+    "contentHash": "jpg:600x517:7beee32901a7cece",
     "alternatives": [
       {
         "file": "municipio-la-guajira.jpg",
@@ -8143,7 +7797,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x546:342701a5601250f4",
+    "contentHash": "jpg:600x546:a98892bc2abbd212",
     "alternatives": [
       {
         "file": "municipio-la-trinidad.alt1.svg",
@@ -8168,7 +7822,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:357x600:59a8e1aa42de6acd",
+    "contentHash": "jpg:357x600:62c39a3628f291cc",
     "alternatives": [
       {
         "file": "municipio-lagunillas.alt1.jpg",
@@ -8193,7 +7847,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:433x600:158f4a192907d873",
+    "contentHash": "jpg:433x600:7f714d7c02f90dac",
     "alternatives": [
       {
         "file": "municipio-lamas.alt1.jpg",
@@ -8218,7 +7872,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x555:80124370c176591d",
+    "contentHash": "jpg:600x555:2f921e86c9280714",
     "alternatives": [
       {
         "file": "municipio-las-mercedes.jpg",
@@ -8239,7 +7893,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:522x600:07086417e7b8909f",
+    "contentHash": "jpg:522x600:0b2acefc9da32143",
     "alternatives": [
       {
         "file": "municipio-libertad.alt1.svg",
@@ -8248,6 +7902,27 @@
       {
         "file": "municipio-libertad.jpg",
         "commons": "municipio-libertad.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Municipio Libertador",
+    "region": "Táchira",
+    "lat": 7.645555555,
+    "lon": -71.643888888,
+    "file": "ESC-S-Libertador.svg",
+    "flagFile": "BAND-S-Libertador.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/municipio-libertador.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:471x600:6d5a318ef1241b45",
+    "alternatives": [
+      {
+        "file": "municipio-libertador.jpg",
+        "commons": "municipio-libertador.jpg"
       }
     ]
   },
@@ -8264,7 +7939,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x549:8a5c171acaed821b",
+    "contentHash": "jpg:600x549:554eac0020be491c",
     "alternatives": [
       {
         "file": "municipio-libertador-de-caracas.jpg",
@@ -8285,7 +7960,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x545:3413405766005564",
+    "contentHash": "jpg:600x545:516c321048a95805",
     "alternatives": [
       {
         "file": "municipio-linares.jpg",
@@ -8306,7 +7981,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:593x600:b306ad9cf81ec109",
+    "contentHash": "jpg:593x600:ba7c7953a37fbf45",
     "alternatives": [
       {
         "file": "municipio-lobatera.alt1.svg",
@@ -8331,7 +8006,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:565x600:c2b83be78a1acb5b",
+    "contentHash": "jpg:565x600:9d8f161e00fcc62e",
     "alternatives": [
       {
         "file": "municipio-los-guayos.jpg",
@@ -8352,7 +8027,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:456x600:87b25d6119c9aee4",
+    "contentHash": "jpg:456x600:48a7f49be47d1442",
     "alternatives": [
       {
         "file": "municipio-los-salias.jpg",
@@ -8373,7 +8048,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:480x600:05b3026b7aa48cc8",
+    "contentHash": "jpg:480x600:00ca5205406a98a6",
     "alternatives": [
       {
         "file": "municipio-lossada.jpg",
@@ -8394,7 +8069,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:8269c34b31ef8d72",
+    "contentHash": "jpg:450x600:e307dfa619d2609d",
     "alternatives": [
       {
         "file": "municipio-macanao.jpg",
@@ -8415,11 +8090,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:466x600:a3bad8200efa096c",
+    "contentHash": "jpg:466x600:20c68301ef5ec8ec",
     "alternatives": [
       {
         "file": "municipio-machiques.jpg",
         "commons": "municipio-machiques.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Municipio Maldonado",
+    "region": "Táchira",
+    "lat": 8.492777777,
+    "lon": -71.8725,
+    "file": "ESC-S-Samuel Dario Maldonado.svg",
+    "flagFile": "BAND-S-Samuel Dario Maldonado.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/municipio-maldonado.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:535x600:e0c938ff0c6de6c5",
+    "alternatives": [
+      {
+        "file": "municipio-maldonado.alt1.svg",
+        "commons": "municipio-maldonado.alt1.svg"
+      },
+      {
+        "file": "municipio-maldonado.jpg",
+        "commons": "municipio-maldonado.jpg"
       }
     ]
   },
@@ -8436,7 +8136,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:433x600:200458d278f4d485",
+    "contentHash": "jpg:433x600:12cbd6c6ee47cfa8",
     "alternatives": [
       {
         "file": "municipio-maneiro.jpg",
@@ -8457,7 +8157,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x537:d16286cae9573446",
+    "contentHash": "jpg:600x537:d851b5e5ac233015",
     "alternatives": [
       {
         "file": "municipio-manuel-monge.jpg",
@@ -8478,7 +8178,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:580x600:64414b26f82b656d",
+    "contentHash": "jpg:580x600:760bc08ed53b43af",
     "alternatives": [
       {
         "file": "municipio-mara.jpg",
@@ -8499,7 +8199,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x594:5aab060cb1a5df27",
+    "contentHash": "jpg:600x594:de659399938cf7b6",
     "alternatives": [
       {
         "file": "municipio-marcano.jpg",
@@ -8520,7 +8220,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:495x600:e42d3324765b991d",
+    "contentHash": "jpg:495x600:b4e96dbbf956077a",
     "alternatives": [
       {
         "file": "municipio-mauroa.jpg",
@@ -8541,7 +8241,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:526x600:8fbfe9898a6b216a",
+    "contentHash": "jpg:526x600:59ce718ddb5fb1d2",
     "alternatives": [
       {
         "file": "municipio-mcgregor.jpg",
@@ -8562,7 +8262,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:546x600:ac767c56d7fd19f2",
+    "contentHash": "jpg:546x600:4b085989a708bd27",
     "alternatives": [
       {
         "file": "municipio-mejia.alt1.jpg",
@@ -8571,6 +8271,39 @@
       {
         "file": "municipio-mejia.jpg",
         "commons": "municipio-mejia.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Municipio Michelena",
+    "region": "Táchira",
+    "lat": 7.970555555,
+    "lon": -72.190555555,
+    "file": "ESC-S-Michelena.svg",
+    "flagFile": "BAND-S-Michelena.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/municipio-michelena.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x464:8a0b11eb1eaa24a7",
+    "alternatives": [
+      {
+        "file": "municipio-michelena.alt2.svg",
+        "commons": "municipio-michelena.alt2.svg"
+      },
+      {
+        "file": "municipio-michelena.alt1.svg",
+        "commons": "municipio-michelena.alt1.svg"
+      },
+      {
+        "file": "municipio-michelena.alt3.jpg",
+        "commons": "municipio-michelena.alt3.jpg"
+      },
+      {
+        "file": "municipio-michelena.jpg",
+        "commons": "municipio-michelena.jpg"
       }
     ]
   },
@@ -8587,7 +8320,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:501x600:60277f159e297981",
+    "contentHash": "jpg:501x600:76f62f42e69094bd",
     "alternatives": [
       {
         "file": "municipio-miranda.jpg",
@@ -8608,7 +8341,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x594:972c681fe339c069",
+    "contentHash": "jpg:600x594:393087823ee1a6a0",
     "alternatives": [
       {
         "file": "municipio-monagas.jpg",
@@ -8629,7 +8362,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:565x600:b6d78f813b732b2c",
+    "contentHash": "jpg:565x600:5b70d110e18b928e",
     "alternatives": [
       {
         "file": "municipio-montalban.jpg",
@@ -8650,7 +8383,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x582:80dcdfe6da4e6625",
+    "contentHash": "jpg:600x582:3ce4dd139c0e6ca1",
     "alternatives": [
       {
         "file": "municipio-monte-carmelo.jpg",
@@ -8671,7 +8404,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:54a34e728344fadd",
+    "contentHash": "jpg:519x600:318950d9adf68d4e",
     "alternatives": [
       {
         "file": "municipio-mora.jpg",
@@ -8692,7 +8425,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:531x600:bf2204ad4b9f7815",
+    "contentHash": "jpg:531x600:f9456c26c0a667d3",
     "alternatives": [
       {
         "file": "municipio-moran.jpg",
@@ -8713,7 +8446,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:493x600:8484597f1310c38b",
+    "contentHash": "jpg:493x600:6861aaa2a7d7b1db",
     "alternatives": [
       {
         "file": "municipio-motatan.jpg",
@@ -8734,7 +8467,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:564x600:5e888752ca051433",
+    "contentHash": "jpg:564x600:9ae684bc60470ef7",
     "alternatives": [
       {
         "file": "municipio-naguanagua.alt1.svg",
@@ -8759,7 +8492,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:498x600:4eb42b69800c706f",
+    "contentHash": "jpg:498x600:a56b4ad33560911a",
     "alternatives": [
       {
         "file": "municipio-nirgua.jpg",
@@ -8780,7 +8513,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:455x600:4275b3f670a3285d",
+    "contentHash": "jpg:455x600:20b3ef3baa5c9e9d",
     "alternatives": [
       {
         "file": "municipio-obispo-ramos-de-lora.alt2.svg",
@@ -8809,7 +8542,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:542x600:32e5bf1b318674d2",
+    "contentHash": "jpg:542x600:eb6f39a49a893172",
     "alternatives": [
       {
         "file": "municipio-obispos.jpg",
@@ -8834,7 +8567,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:507x600:5c0f335393fc80d8",
+    "contentHash": "jpg:507x600:f6a2c96440ddeae9",
     "alternatives": [
       {
         "file": "municipio-ortiz.jpg",
@@ -8855,7 +8588,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:579x600:22db578730e83699",
+    "contentHash": "jpg:579x600:9ad045c6971c2694",
     "alternatives": [
       {
         "file": "municipio-ospino.jpg",
@@ -8876,7 +8609,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:515x600:bdeb4abe39fe9c85",
+    "contentHash": "jpg:515x600:74b153ccc8131369",
     "alternatives": [
       {
         "file": "municipio-padre-pedro-chien.jpg",
@@ -8897,11 +8630,40 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x517:13869ad7380b8155",
+    "contentHash": "jpg:600x517:33ab63ea2bd3e0db",
     "alternatives": [
       {
         "file": "municipio-pampan.jpg",
         "commons": "municipio-pampan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Municipio Panamericano",
+    "region": "Táchira",
+    "lat": 8.451666666,
+    "lon": -72.063333333,
+    "file": "ESC-S-Panamericano.svg",
+    "flagFile": "BAND-S-Panamericano.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/municipio-panamericano.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x579:74035cc2ef20e832",
+    "alternatives": [
+      {
+        "file": "municipio-panamericano.alt2.svg",
+        "commons": "municipio-panamericano.alt2.svg"
+      },
+      {
+        "file": "municipio-panamericano.alt1.svg",
+        "commons": "municipio-panamericano.alt1.svg"
+      },
+      {
+        "file": "municipio-panamericano.jpg",
+        "commons": "municipio-panamericano.jpg"
       }
     ]
   },
@@ -8918,7 +8680,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:531x600:3ff8ad8abc70f05f",
+    "contentHash": "jpg:531x600:095272a44ecab5e2",
     "alternatives": [
       {
         "file": "municipio-paz-castillo.jpg",
@@ -8939,7 +8701,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x472:0d93b5e57702fce7",
+    "contentHash": "jpg:600x472:28f720cd29ed42a7",
     "alternatives": [
       {
         "file": "municipio-pedernales.jpg",
@@ -8960,7 +8722,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:408x600:f671ce639f8d47a9",
+    "contentHash": "jpg:408x600:352ebd2fd9f156a3",
     "alternatives": [
       {
         "file": "municipio-pedraza.jpg",
@@ -8981,7 +8743,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x432:78b01956a1fc9b2a",
+    "contentHash": "jpg:600x432:4e1aaee07b74e838",
     "alternatives": [
       {
         "file": "municipio-pedro-camejo.jpg",
@@ -9002,7 +8764,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:513x600:4a7332aea4c34922",
+    "contentHash": "jpg:513x600:eee7cbd8a5b31401",
     "alternatives": [
       {
         "file": "municipio-piar.jpg",
@@ -9023,7 +8785,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x537:8e9767a28e4ed796",
+    "contentHash": "jpg:600x537:56c56378950428c7",
     "alternatives": [
       {
         "file": "municipio-plaza.jpg",
@@ -9044,7 +8806,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:498x600:13ffc38767891770",
+    "contentHash": "jpg:498x600:5baa74792c6d736e",
     "alternatives": [
       {
         "file": "municipio-puerto-cabello.jpg",
@@ -9065,7 +8827,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:513x600:3d3adb3de09acdc3",
+    "contentHash": "jpg:513x600:d353f28be6edd0ad",
     "alternatives": [
       {
         "file": "municipio-piritu.jpg",
@@ -9086,7 +8848,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x590:4b4945c0dbc8cb65",
+    "contentHash": "jpg:600x590:5550d739efd50868",
     "alternatives": [
       {
         "file": "municipio-rafael-rangel.alt1.jpg",
@@ -9111,7 +8873,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x536:8c6b8fc87bfaeb0c",
+    "contentHash": "jpg:600x536:3e5cce3daf59ec81",
     "alternatives": [
       {
         "file": "municipio-rangel.alt2.svg",
@@ -9144,7 +8906,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:526x600:4a7e46406ae8daeb",
+    "contentHash": "jpg:526x600:1cda600aec70a1e2",
     "alternatives": [
       {
         "file": "municipio-revenga.jpg",
@@ -9165,7 +8927,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:537x600:221685662d36ebae",
+    "contentHash": "jpg:537x600:066dad993dde0688",
     "alternatives": [
       {
         "file": "municipio-ribas.jpg",
@@ -9186,7 +8948,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:518x600:df250a0623a22159",
+    "contentHash": "jpg:518x600:d638317978593578",
     "alternatives": [
       {
         "file": "municipio-ribero.jpg",
@@ -9207,7 +8969,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x588:204ebd5212097cde",
+    "contentHash": "jpg:600x588:265b61d6682218b2",
     "alternatives": [
       {
         "file": "municipio-ricaurte.jpg",
@@ -9228,7 +8990,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:462x600:0350b56ebeb0cfd5",
+    "contentHash": "jpg:462x600:70992a08f0448f2b",
     "alternatives": [
       {
         "file": "municipio-rosario-de-perija.alt1.svg",
@@ -9253,7 +9015,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:de024419e579b03b",
+    "contentHash": "jpg:519x600:000945e4eaa57016",
     "alternatives": [
       {
         "file": "municipio-roscio.alt2.svg",
@@ -9282,7 +9044,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x585:524f30709c5b36a5",
+    "contentHash": "jpg:600x585:437b2f686199e4c8",
     "alternatives": [
       {
         "file": "municipio-romulo-gallegos.jpg",
@@ -9303,7 +9065,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:510x600:ad9c958c608d4163",
+    "contentHash": "jpg:510x600:f4aad28a37f7d0af",
     "alternatives": [
       {
         "file": "municipio-san-carlos.jpg",
@@ -9324,7 +9086,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:402x600:302346dacba5f0ad",
+    "contentHash": "jpg:402x600:0adffcbce54a77b0",
     "alternatives": [
       {
         "file": "municipio-san-casimiro.jpg",
@@ -9345,7 +9107,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:567x600:f6fc0b2c1d227bf0",
+    "contentHash": "jpg:567x600:9f7f6d041353a994",
     "alternatives": [
       {
         "file": "municipio-san-diego.jpg",
@@ -9366,7 +9128,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x594:092658168dd7cd39",
+    "contentHash": "jpg:600x594:4a46babec276373a",
     "alternatives": [
       {
         "file": "municipio-san-fernando.alt2.svg",
@@ -9395,7 +9157,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:448x600:9ef5573ae3717cf7",
+    "contentHash": "jpg:448x600:e1681c9d7ebb1328",
     "alternatives": [
       {
         "file": "municipio-san-genaro-de-boconoito.jpg",
@@ -9416,7 +9178,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x569:03d7ab102c644df4",
+    "contentHash": "jpg:600x569:f4250bcba3f129e6",
     "alternatives": [
       {
         "file": "municipio-san-joaquin.jpg",
@@ -9437,7 +9199,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x561:5b94ea7d06f1c877",
+    "contentHash": "jpg:600x561:86743d7319f322fe",
     "alternatives": [
       {
         "file": "municipio-san-judas-tadeo.jpg",
@@ -9458,7 +9220,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x588:cfb79cf6931bdf02",
+    "contentHash": "jpg:600x588:6319637c622af78f",
     "alternatives": [
       {
         "file": "municipio-san-rafael-de-carvajal.alt2.jpg",
@@ -9487,7 +9249,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:406x600:0a6a0bbdb71d9c9e",
+    "contentHash": "jpg:406x600:c05eaf6f9f55ea7f",
     "alternatives": [
       {
         "file": "municipio-san-sebastian.jpg",
@@ -9508,7 +9270,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:504x600:4aaa415d8595a1b6",
+    "contentHash": "jpg:504x600:d8db04483e47342f",
     "alternatives": [
       {
         "file": "municipio-santa-ana.jpg",
@@ -9529,7 +9291,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x522:dd430f2c5f220f91",
+    "contentHash": "jpg:600x522:5094fb44e5d43c88",
     "alternatives": [
       {
         "file": "municipio-santa-barbara.jpg",
@@ -9550,7 +9312,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x586:a4dfa1646c7b4c39",
+    "contentHash": "jpg:600x586:28f58d1833a34dba",
     "alternatives": [
       {
         "file": "municipio-santa-rita.jpg",
@@ -9571,7 +9333,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:597x600:30b8dd72cddd3bc3",
+    "contentHash": "jpg:597x600:21cd52d447a838e7",
     "alternatives": [
       {
         "file": "municipio-santos-marquina.alt2.svg",
@@ -9600,7 +9362,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:c7b85180aca07946",
+    "contentHash": "jpg:450x600:2c5ba4de8a7d669b",
     "alternatives": [
       {
         "file": "municipio-santos-michelena.jpg",
@@ -9621,7 +9383,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x549:96baaa49bc189057",
+    "contentHash": "jpg:600x549:c14998993aa8fe76",
     "alternatives": [
       {
         "file": "municipio-seboruco.alt2.svg",
@@ -9650,7 +9412,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:477x600:14e9c3d7fe9ff938",
+    "contentHash": "jpg:477x600:d2c18c7eec5b86fb",
     "alternatives": [
       {
         "file": "municipio-semprun.jpg",
@@ -9671,7 +9433,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x558:512ec72149826bb4",
+    "contentHash": "jpg:600x558:68984610af5917b3",
     "alternatives": [
       {
         "file": "municipio-sifontes.alt2.svg",
@@ -9704,7 +9466,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:468x600:128cc35393b25528",
+    "contentHash": "jpg:468x600:9291d82ac31f8e15",
     "alternatives": [
       {
         "file": "municipio-silva.jpg",
@@ -9725,7 +9487,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:8e896b27c1ba4e71",
+    "contentHash": "jpg:450x600:22c69a86f4ee6cff",
     "alternatives": [
       {
         "file": "municipio-simon-bolivar.jpg",
@@ -9746,7 +9508,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:d387cbe94f4b6621",
+    "contentHash": "jpg:525x600:9667eb44544abee2",
     "alternatives": [
       {
         "file": "municipio-simon-planas.alt2.svg",
@@ -9779,7 +9541,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:568x600:b98db8b02715df90",
+    "contentHash": "jpg:568x600:a946522e1f2fcb71",
     "alternatives": [
       {
         "file": "municipio-sosa.jpg",
@@ -9800,7 +9562,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x469:41828f4461a7636b",
+    "contentHash": "jpg:600x469:d445191846757d7e",
     "alternatives": [
       {
         "file": "municipio-sucre.jpg",
@@ -9821,7 +9583,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x470:83670902be331a46",
+    "contentHash": "jpg:600x470:c0292a8d288146aa",
     "alternatives": [
       {
         "file": "municipio-tinaco.jpg",
@@ -9842,7 +9604,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x488:06aa8902aa168dac",
+    "contentHash": "jpg:600x488:a5f6440460a1baef",
     "alternatives": [
       {
         "file": "municipio-tinaquillo.jpg",
@@ -9863,7 +9625,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:462x600:f13e9a4b8d5c7448",
+    "contentHash": "jpg:462x600:13e7781f87191a80",
     "alternatives": [
       {
         "file": "municipio-torbes.alt1.svg",
@@ -9892,7 +9654,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:541x600:42952f7033d8438f",
+    "contentHash": "jpg:541x600:72edf718ee9f96ef",
     "alternatives": [
       {
         "file": "municipio-torrealba.jpg",
@@ -9913,7 +9675,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:488x600:5d357dedbbdce44e",
+    "contentHash": "jpg:488x600:4acacacf6e00b1fb",
     "alternatives": [
       {
         "file": "municipio-torres.jpg",
@@ -9934,7 +9696,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:546x600:8f128d71b260a529",
+    "contentHash": "jpg:546x600:2a60df78fb72da95",
     "alternatives": [
       {
         "file": "municipio-trujillo.jpg",
@@ -9955,7 +9717,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:576x600:99df62be8a768d0e",
+    "contentHash": "jpg:576x600:5f74ba7de5ec49ea",
     "alternatives": [
       {
         "file": "municipio-tubores.jpg",
@@ -9976,7 +9738,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:507x600:e8d822a0cb51eeb9",
+    "contentHash": "jpg:507x600:d437ead5e35d6869",
     "alternatives": [
       {
         "file": "municipio-tucupita.jpg",
@@ -9997,7 +9759,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:576x600:71352d557457bd15",
+    "contentHash": "jpg:576x600:5abb27e204be2c6b",
     "alternatives": [
       {
         "file": "municipio-tulio-febres-cordero.alt2.svg",
@@ -10026,7 +9788,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:458x600:0da3023b2bc6b605",
+    "contentHash": "jpg:458x600:85d973e2146ebc54",
     "alternatives": [
       {
         "file": "municipio-turen.jpg",
@@ -10047,7 +9809,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:486x600:e7f971c5416cc229",
+    "contentHash": "jpg:486x600:66951ad03b0140eb",
     "alternatives": [
       {
         "file": "municipio-union.jpg",
@@ -10068,7 +9830,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:542x600:dac10ba50e74e737",
+    "contentHash": "jpg:542x600:74d5da55556c63c0",
     "alternatives": [
       {
         "file": "municipio-urachiche.jpg",
@@ -10089,7 +9851,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x549:2f7e255ce18af547",
+    "contentHash": "jpg:600x549:2a32ead8d23e7fd8",
     "alternatives": [
       {
         "file": "municipio-uracoa.jpg",
@@ -10110,7 +9872,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:446x600:e33eef0b7a238cb3",
+    "contentHash": "jpg:446x600:bcebbe58c88e586f",
     "alternatives": [
       {
         "file": "municipio-urdaneta.jpg",
@@ -10131,7 +9893,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:489x600:44d9f588472f7c5a",
+    "contentHash": "jpg:489x600:12361cc54c4b23b9",
     "alternatives": [
       {
         "file": "municipio-uribante.alt1.svg",
@@ -10160,7 +9922,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:541x600:5997a73999001307",
+    "contentHash": "jpg:541x600:f722b951afb6e344",
     "alternatives": [
       {
         "file": "municipio-valdez.jpg",
@@ -10181,7 +9943,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:522x600:c46fbd2b72dc9c53",
+    "contentHash": "jpg:522x600:b7815f172426f1b8",
     "alternatives": [
       {
         "file": "municipio-valera.jpg",
@@ -10202,7 +9964,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:588x600:040d3bc5a14c5335",
+    "contentHash": "jpg:588x600:1d22dbc8ed1e701e",
     "alternatives": [
       {
         "file": "municipio-valmore-rodriguez.jpg",
@@ -10223,7 +9985,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x518:02ed83b1dd4e453a",
+    "contentHash": "jpg:600x518:d5378ca9bc4f2341",
     "alternatives": [
       {
         "file": "municipio-vargas.jpg",
@@ -10244,7 +10006,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x508:86f923a3cc40dfab",
+    "contentHash": "jpg:600x508:677629ff1eaf4d3d",
     "alternatives": [
       {
         "file": "municipio-veroes.jpg",
@@ -10265,7 +10027,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:528x600:0908bf9507251480",
+    "contentHash": "jpg:528x600:d53a2b50dc59ae1b",
     "alternatives": [
       {
         "file": "municipio-villalba.alt1.jpg",
@@ -10294,7 +10056,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:520x600:e98b16156a1e8d89",
+    "contentHash": "jpg:520x600:fee405e376621368",
     "alternatives": [
       {
         "file": "municipio-zamora.jpg",
@@ -10315,7 +10077,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:456x600:fc79c8e0ab7fa292",
+    "contentHash": "jpg:456x600:0bdc220704ed4bfb",
     "alternatives": [
       {
         "file": "municipio-zaraza.jpg",
@@ -10336,7 +10098,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:498x600:4eb42b69800c706f",
+    "contentHash": "jpg:498x600:a56b4ad33560911a",
     "alternatives": [
       {
         "file": "nirgua.jpg",
@@ -10357,7 +10119,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:537x600:e55dd40be9e15e0d",
+    "contentHash": "jpg:537x600:291d2e8763a5b1d3",
     "alternatives": [
       {
         "file": "nueva-bolivia.alt1.jpg",
@@ -10382,11 +10144,57 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:508x600:d286108851995015",
+    "contentHash": "jpg:508x600:1d7bcffd0c5b02e5",
     "alternatives": [
       {
         "file": "nueva-cadiz.jpg",
         "commons": "nueva-cadiz.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Nueva Esparta",
+    "region": "Venezuela",
+    "lat": 11,
+    "lon": -64,
+    "file": "Coat of arms of Nueva Esparta State.svg",
+    "flagFile": "Flag of Nueva Esparta.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/nueva-esparta.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:498x600:7cae893aa271c09d",
+    "alternatives": [
+      {
+        "file": "nueva-esparta.jpg",
+        "commons": "nueva-esparta.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Pacheco",
+    "region": "Municipio Acevedo",
+    "lat": 10.22385,
+    "lon": -66.25974,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/pacheco.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:545x600:75ff4c4c183dae39",
+    "alternatives": [
+      {
+        "file": "pacheco.alt1.svg",
+        "commons": "pacheco.alt1.svg"
+      },
+      {
+        "file": "pacheco.jpg",
+        "commons": "pacheco.jpg"
       }
     ]
   },
@@ -10403,7 +10211,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:393x600:6905cd0277d98c76",
+    "contentHash": "jpg:393x600:f71e91ca78eadc9f",
     "alternatives": [
       {
         "file": "padron.jpg",
@@ -10424,11 +10232,40 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:050437ef2c0660fb",
+    "contentHash": "jpg:519x600:54c04e7ad776cb45",
     "alternatives": [
       {
         "file": "palmarejo.jpg",
         "commons": "palmarejo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Palmira",
+    "region": "Municipio Guásimos",
+    "lat": 7.840555555,
+    "lon": -72.233611111,
+    "file": "ESC-S-Guasimos.svg",
+    "flagFile": "BAND-S-Guasimos.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/palmira.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:387x600:d4df1c367a12759e",
+    "alternatives": [
+      {
+        "file": "palmira.alt2.svg",
+        "commons": "palmira.alt2.svg"
+      },
+      {
+        "file": "palmira.alt1.svg",
+        "commons": "palmira.alt1.svg"
+      },
+      {
+        "file": "palmira.jpg",
+        "commons": "palmira.jpg"
       }
     ]
   },
@@ -10445,7 +10282,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x517:13869ad7380b8155",
+    "contentHash": "jpg:600x517:33ab63ea2bd3e0db",
     "alternatives": [
       {
         "file": "pampan.jpg",
@@ -10466,7 +10303,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:441x600:902cab82ffe0e145",
+    "contentHash": "jpg:441x600:c8b02b0790a97194",
     "alternatives": [
       {
         "file": "paracotos.jpg",
@@ -10487,7 +10324,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x398:6445538c581f59be",
+    "contentHash": "jpg:600x398:377912328f0b3ec7",
     "alternatives": [
       {
         "file": "parmana.jpg",
@@ -10508,7 +10345,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:2417ebecf9e01bc1",
+    "contentHash": "jpg:519x600:caad4df3b4f855a2",
     "alternatives": [
       {
         "file": "parroquia-jose-gregorio-bastidas.jpg",
@@ -10529,7 +10366,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:537x600:2c3b918dbd10f527",
+    "contentHash": "jpg:537x600:ed315299cb3e4e80",
     "alternatives": [
       {
         "file": "parroquia-san-jose.jpg",
@@ -10550,7 +10387,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:537x600:221685662d36ebae",
+    "contentHash": "jpg:537x600:066dad993dde0688",
     "alternatives": [
       {
         "file": "parroquia-zuata.jpg",
@@ -10571,7 +10408,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:489x600:44d9f588472f7c5a",
+    "contentHash": "jpg:489x600:12361cc54c4b23b9",
     "alternatives": [
       {
         "file": "pregonero.alt1.svg",
@@ -10580,6 +10417,31 @@
       {
         "file": "pregonero.jpg",
         "commons": "pregonero.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Primera República de Venezuela",
+    "region": "Venezuela",
+    "lat": 10.083333333,
+    "lon": -67.533333333,
+    "file": "Coat of arms of Venezuela (1810).svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/primera-republica-de-venezuela.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:540x600:cbf16d55a6a91b7c",
+    "alternatives": [
+      {
+        "file": "primera-republica-de-venezuela.jpg",
+        "commons": "primera-republica-de-venezuela.jpg"
+      },
+      {
+        "file": "primera-republica-de-venezuela.alt1.jpg",
+        "commons": "primera-republica-de-venezuela.alt1.jpg"
       }
     ]
   },
@@ -10596,7 +10458,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:538x600:b3d8e2c5021f6008",
+    "contentHash": "jpg:538x600:ae6a1e7ae2dfedc4",
     "alternatives": [
       {
         "file": "pueblo-llano.jpg",
@@ -10617,7 +10479,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:050437ef2c0660fb",
+    "contentHash": "jpg:519x600:54c04e7ad776cb45",
     "alternatives": [
       {
         "file": "puerto-escondido.jpg",
@@ -10638,7 +10500,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:519x600:050437ef2c0660fb",
+    "contentHash": "jpg:519x600:54c04e7ad776cb45",
     "alternatives": [
       {
         "file": "punta-iguana.jpg",
@@ -10659,7 +10521,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:495x600:af979ea9019be819",
+    "contentHash": "jpg:495x600:f6882d1e29e23b9d",
     "alternatives": [
       {
         "file": "quibor.jpg",
@@ -10680,7 +10542,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:572x600:6b27e7281a9f2e96",
+    "contentHash": "jpg:572x600:43f7d116aab816f2",
     "alternatives": [
       {
         "file": "rivas-davila.alt3.svg",
@@ -10713,7 +10575,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:541x600:5997a73999001307",
+    "contentHash": "jpg:541x600:f722b951afb6e344",
     "alternatives": [
       {
         "file": "rio-grande-de-la-costa.jpg",
@@ -10734,7 +10596,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x512:10584c1811db3a12",
+    "contentHash": "jpg:600x512:466b299aaf8f122a",
     "alternatives": [
       {
         "file": "sabana-de-parra.jpg",
@@ -10750,16 +10612,37 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ve/media/coats/san-agustin.png",
+    "localPath": "data/ve/media/coats/san-agustin.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:436x800:4b60b145bc21e910",
+    "contentHash": "jpg:327x600:b52bdced0be97e16",
     "alternatives": [
       {
-        "file": "san-agustin.png",
-        "commons": "san-agustin.png"
+        "file": "san-agustin.jpg",
+        "commons": "san-agustin.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Fernando de Atabapo",
+    "region": "Municipio Autónomo Atabapo",
+    "lat": 4.05,
+    "lon": -67.7,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/san-fernando-de-atabapo.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:534x600:5ddb894de176da11",
+    "alternatives": [
+      {
+        "file": "san-fernando-de-atabapo.jpg",
+        "commons": "san-fernando-de-atabapo.jpg"
       }
     ]
   },
@@ -10776,7 +10659,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:456x600:4eb6c33b05031a31",
+    "contentHash": "jpg:456x600:2d046e743c56e0e3",
     "alternatives": [
       {
         "file": "san-francisco-mocoties.jpg",
@@ -10797,7 +10680,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x570:0307aa5c4deaba70",
+    "contentHash": "jpg:600x570:71f10fcfff380cbe",
     "alternatives": [
       {
         "file": "san-francisco-de-yare.jpg",
@@ -10818,7 +10701,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:463x600:ba533c5fea5e2979",
+    "contentHash": "jpg:463x600:624dc90a725fbbc4",
     "alternatives": [
       {
         "file": "san-joaquin-de-la-vega.jpg",
@@ -10839,7 +10722,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x569:03d7ab102c644df4",
+    "contentHash": "jpg:600x569:f4250bcba3f129e6",
     "alternatives": [
       {
         "file": "san-joaquin.alt1.svg",
@@ -10864,7 +10747,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x588:1b57a5849bd02045",
+    "contentHash": "jpg:600x588:9e65d79982a392a7",
     "alternatives": [
       {
         "file": "san-jose-de-bolivar.jpg",
@@ -10885,11 +10768,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x414:8ed7a11605a57aeb",
+    "contentHash": "jpg:600x414:7a6066f81abc0511",
     "alternatives": [
       {
         "file": "san-juan.jpg",
         "commons": "san-juan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Juan de Colón",
+    "region": "Municipio Ayacucho",
+    "lat": 8.037777777,
+    "lon": -72.251944444,
+    "file": "ESC-S-Ayacucho.svg",
+    "flagFile": "BAND-S-Ayacucho.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/san-juan-de-colon.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:432x600:528b93a9c94fbdc1",
+    "alternatives": [
+      {
+        "file": "san-juan-de-colon.jpg",
+        "commons": "san-juan-de-colon.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Juan de Manapiare",
+    "region": "Amazonas",
+    "lat": 5.322222222,
+    "lon": -66.052777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/san-juan-de-manapiare.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:534x600:5ddb894de176da11",
+    "alternatives": [
+      {
+        "file": "san-juan-de-manapiare.jpg",
+        "commons": "san-juan-de-manapiare.jpg"
       }
     ]
   },
@@ -10906,7 +10831,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:561x600:4e3ebc723c0b03b8",
+    "contentHash": "jpg:561x600:79dc65500bfc3c8f",
     "alternatives": [
       {
         "file": "san-juan-de-los-cayos.jpg",
@@ -10927,7 +10852,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:515x600:883fb0fa80b975e0",
+    "contentHash": "jpg:515x600:13a4d280d25f62e8",
     "alternatives": [
       {
         "file": "san-pablo.alt1.svg",
@@ -10936,6 +10861,48 @@
       {
         "file": "san-pablo.jpg",
         "commons": "san-pablo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Simón",
+    "region": "Municipio Simón Rodríguez",
+    "lat": 8.34968,
+    "lon": -71.8544,
+    "file": "ESC-S-Simon Rodriguez.svg",
+    "flagFile": "BAND-S-Simon Rodriguez.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/san-simon.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:557x600:a42ad8ac0b72704c",
+    "alternatives": [
+      {
+        "file": "san-simon.jpg",
+        "commons": "san-simon.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Santa Ana del Táchira",
+    "region": "Táchira",
+    "lat": 7.645277777,
+    "lon": -72.275833333,
+    "file": "ESC-S-Cordoba.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/santa-ana-del-tachira.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:486x600:811a0a8d4ad82463",
+    "alternatives": [
+      {
+        "file": "santa-ana-del-tachira.jpg",
+        "commons": "santa-ana-del-tachira.jpg"
       }
     ]
   },
@@ -10952,7 +10919,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:558x600:a98d7eeb9ad4cb71",
+    "contentHash": "jpg:558x600:dfaf0352a15360a1",
     "alternatives": [
       {
         "file": "santa-apolonia.jpg",
@@ -10973,7 +10940,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:433x600:158f4a192907d873",
+    "contentHash": "jpg:433x600:7f714d7c02f90dac",
     "alternatives": [
       {
         "file": "santa-cruz-de-aragua.jpg",
@@ -10994,11 +10961,44 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:486x600:cc67b6cce2fd6997",
+    "contentHash": "jpg:486x600:c3d4bc500b8ae567",
     "alternatives": [
       {
         "file": "siquisique.jpg",
         "commons": "siquisique.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sucre",
+    "region": "Venezuela",
+    "lat": 10.55,
+    "lon": -63.2,
+    "file": "Escudo del Estado Sucre.svg",
+    "flagFile": "Flag of Sucre State.svg",
+    "tier": "village",
+    "localPath": "data/ve/media/coats/sucre.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:514x600:e8bd37a93880cc31",
+    "alternatives": [
+      {
+        "file": "sucre.alt6.svg",
+        "commons": "sucre.alt6.svg"
+      },
+      {
+        "file": "sucre.alt5.svg",
+        "commons": "sucre.alt5.svg"
+      },
+      {
+        "file": "sucre.alt1.jpg",
+        "commons": "sucre.alt1.jpg"
+      },
+      {
+        "file": "sucre.jpg",
+        "commons": "sucre.jpg"
       }
     ]
   },
@@ -11015,7 +11015,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:597x600:30b8dd72cddd3bc3",
+    "contentHash": "jpg:597x600:21cd52d447a838e7",
     "alternatives": [
       {
         "file": "tabay.alt1.svg",
@@ -11044,7 +11044,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:456x600:fc79c8e0ab7fa292",
+    "contentHash": "jpg:456x600:0bdc220704ed4bfb",
     "alternatives": [
       {
         "file": "tacalito.jpg",
@@ -11065,7 +11065,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x590:df72b635c0f986a6",
+    "contentHash": "jpg:600x590:77ab715da4334fe2",
     "alternatives": [
       {
         "file": "timotes.jpg",
@@ -11086,7 +11086,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x470:83670902be331a46",
+    "contentHash": "jpg:600x470:c0292a8d288146aa",
     "alternatives": [
       {
         "file": "tinaco.jpg",
@@ -11107,7 +11107,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:481x600:86fde7bf77ce7369",
+    "contentHash": "jpg:481x600:9d671cb377eaafa2",
     "alternatives": [
       {
         "file": "torondoy.jpg",
@@ -11128,7 +11128,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:542x600:dac10ba50e74e737",
+    "contentHash": "jpg:542x600:74d5da55556c63c0",
     "alternatives": [
       {
         "file": "urachiche.jpg",
@@ -11149,7 +11149,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:423x600:6a08ee72867fc128",
+    "contentHash": "jpg:423x600:0b1cb58854f9eb8b",
     "alternatives": [
       {
         "file": "valle-de-guanape.jpg",
@@ -11170,7 +11170,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:1fe063804c9c2645",
+    "contentHash": "jpg:450x600:484af3287e57c604",
     "alternatives": [
       {
         "file": "villa-de-cura.jpg",
@@ -11191,7 +11191,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:555x600:1deb29a1f3535df7",
+    "contentHash": "jpg:555x600:f1ee5a81f75a873e",
     "alternatives": [
       {
         "file": "yaguaraparo.jpg",
@@ -11212,7 +11212,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:515x600:c218ac4e0307046a",
+    "contentHash": "jpg:515x600:1267ab66049eae4d",
     "alternatives": [
       {
         "file": "yaracuy.alt1.svg",
@@ -11241,7 +11241,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x537:d16286cae9573446",
+    "contentHash": "jpg:600x537:d851b5e5ac233015",
     "alternatives": [
       {
         "file": "yumare.jpg",
@@ -11262,7 +11262,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:574x600:8f83a0da17e8ec1d",
+    "contentHash": "jpg:574x600:8406f3021fe598c3",
     "alternatives": [
       {
         "file": "zulia.alt1.svg",
@@ -11295,7 +11295,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x81:cb94b5ddf37259f0",
+    "contentHash": "jpg:600x81:d6d6113d6e8c3830",
     "alternatives": [
       {
         "file": "los-cerritos.alt1.svg",
@@ -13402,10 +13402,6 @@
       {
         "file": "san-diego.alt3.svg",
         "commons": "san-diego.alt3.svg"
-      },
-      {
-        "file": "san-diego.alt1.svg",
-        "commons": "san-diego.alt1.svg"
       }
     ]
   },
@@ -13689,12 +13685,12 @@
         "commons": "santa-lucia.alt3.svg"
       },
       {
-        "file": "santa-lucia.alt4.png",
-        "commons": "santa-lucia.alt4.png"
+        "file": "santa-lucia.alt4.jpg",
+        "commons": "santa-lucia.alt4.jpg"
       },
       {
-        "file": "santa-lucia.alt1.png",
-        "commons": "santa-lucia.alt1.png"
+        "file": "santa-lucia.alt1.jpg",
+        "commons": "santa-lucia.alt1.jpg"
       }
     ]
   },
@@ -13934,8 +13930,8 @@
         "commons": "valencia.alt4.svg"
       },
       {
-        "file": "valencia.alt1.png",
-        "commons": "valencia.alt1.png"
+        "file": "valencia.alt1.jpg",
+        "commons": "valencia.alt1.jpg"
       }
     ]
   },
@@ -18996,16 +18992,16 @@
     "contentHash": "",
     "alternatives": [
       {
-        "file": "tachira.alt3.png",
-        "commons": "tachira.alt3.png"
-      },
-      {
         "file": "tachira.alt6.jpg",
         "commons": "tachira.alt6.jpg"
       },
       {
         "file": "tachira.alt5.jpg",
         "commons": "tachira.alt5.jpg"
+      },
+      {
+        "file": "tachira.alt3.jpg",
+        "commons": "tachira.alt3.jpg"
       },
       {
         "file": "tachira.alt2.jpg",

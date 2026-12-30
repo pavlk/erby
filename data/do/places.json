@@ -1848,48 +1848,6 @@
     ]
   },
   {
-    "name": "San Francisco de Macorís",
-    "region": "Dominican Republic",
-    "lat": 19.3,
-    "lon": -70.25,
-    "file": "Escudo del Municipio San Francisco de Macorís.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/do/media/coats/san-francisco-de-macoris.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:665x800:29d884823c52aee3",
-    "alternatives": [
-      {
-        "file": "san-francisco-de-macoris.png",
-        "commons": "san-francisco-de-macoris.png"
-      }
-    ]
-  },
-  {
-    "name": "Palma Real",
-    "region": "Dominican Republic",
-    "lat": 18.5,
-    "lon": -69.983333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/do/media/coats/palma-real.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:711x800:7f7759b7f4c67fde",
-    "alternatives": [
-      {
-        "file": "palma-real.png",
-        "commons": "palma-real.png"
-      }
-    ]
-  },
-  {
     "name": "Dajabón",
     "region": "Dominican Republic",
     "lat": 19.566666666,
@@ -1902,11 +1860,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:553x600:b89531f77087ce06",
+    "contentHash": "jpg:553x600:6cc32243abaeeab5",
     "alternatives": [
       {
         "file": "dajabon.jpg",
         "commons": "dajabon.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Francisco de Macorís",
+    "region": "Dominican Republic",
+    "lat": 19.3,
+    "lon": -70.25,
+    "file": "Escudo del Municipio San Francisco de Macorís.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/do/media/coats/san-francisco-de-macoris.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:498x600:7967b46886245cf7",
+    "alternatives": [
+      {
+        "file": "san-francisco-de-macoris.jpg",
+        "commons": "san-francisco-de-macoris.jpg"
       }
     ]
   },
@@ -1923,11 +1902,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x549:8950af0f52124e61",
+    "contentHash": "jpg:600x549:040d9e78ced074a0",
     "alternatives": [
       {
         "file": "loma-de-cabrera.jpg",
         "commons": "loma-de-cabrera.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Palma Real",
+    "region": "Dominican Republic",
+    "lat": 18.5,
+    "lon": -69.983333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/do/media/coats/palma-real.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:533x600:d2a5cbfa114d1cf7",
+    "alternatives": [
+      {
+        "file": "palma-real.jpg",
+        "commons": "palma-real.jpg"
       }
     ]
   },
@@ -1944,7 +1944,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x500:321e22524638448a",
+    "contentHash": "jpg:600x500:43ca1ea17df78f3a",
     "alternatives": [
       {
         "file": "sabana-yegua.jpg",

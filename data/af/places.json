@@ -1519,131 +1519,6 @@
     ]
   },
   {
-    "name": "Farah",
-    "region": "Afghanistan",
-    "lat": 32.343611111,
-    "lon": 62.119444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/af/media/coats/farah.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:539x800:7aba77d04880fdd0",
-    "alternatives": [
-      {
-        "file": "farah.png",
-        "commons": "farah.png"
-      }
-    ]
-  },
-  {
-    "name": "Ismael",
-    "region": "Afghanistan",
-    "lat": 35.93256667,
-    "lon": 66.51311944,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/af/media/coats/ismael.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:647x800:c2ff3eca19a11ceb",
-    "alternatives": [
-      {
-        "file": "ismael.png",
-        "commons": "ismael.png"
-      }
-    ]
-  },
-  {
-    "name": "Nav",
-    "region": "Afghanistan",
-    "lat": 35.740277777,
-    "lon": 70.763888888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/af/media/coats/nav.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:488x800:6c483298790631f3",
-    "alternatives": [
-      {
-        "file": "nav.alt3.svg",
-        "commons": "nav.alt3.svg"
-      },
-      {
-        "file": "nav.alt2.svg",
-        "commons": "nav.alt2.svg"
-      },
-      {
-        "file": "nav.alt1.png",
-        "commons": "nav.alt1.png"
-      },
-      {
-        "file": "nav.png",
-        "commons": "nav.png"
-      }
-    ]
-  },
-  {
-    "name": "Pana",
-    "region": "Afghanistan",
-    "lat": 33.1022,
-    "lon": 68.3111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/af/media/coats/pana.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:541x800:392be8835bdf85dd",
-    "alternatives": [
-      {
-        "file": "pana.alt1.svg",
-        "commons": "pana.alt1.svg"
-      },
-      {
-        "file": "pana.png",
-        "commons": "pana.png"
-      }
-    ]
-  },
-  {
-    "name": "Panam",
-    "region": "Afghanistan",
-    "lat": 35.84,
-    "lon": 70.847222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/af/media/coats/panam.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:541x800:392be8835bdf85dd",
-    "alternatives": [
-      {
-        "file": "panam.alt1.svg",
-        "commons": "panam.alt1.svg"
-      },
-      {
-        "file": "panam.png",
-        "commons": "panam.png"
-      }
-    ]
-  },
-  {
     "name": "Vark",
     "region": "Afghanistan",
     "lat": 36.676111111,
@@ -1656,7 +1531,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:d5d706bf63bb571a",
+    "contentHash": "jpg:600x600:1d64d6bc3360eb2b",
     "alternatives": [
       {
         "file": "vark.alt1.svg",
@@ -1681,7 +1556,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:466x600:998dad21142fd892",
+    "contentHash": "jpg:466x600:94b5da7aee27b453",
     "alternatives": [
       {
         "file": "bactra.alt1.jpg",
@@ -1702,11 +1577,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:466x600:998dad21142fd892",
+    "contentHash": "jpg:466x600:94b5da7aee27b453",
     "alternatives": [
       {
         "file": "bactres.alt1.jpg",
         "commons": "bactres.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Farah",
+    "region": "Afghanistan",
+    "lat": 32.343611111,
+    "lon": 62.119444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/af/media/coats/farah.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:404x600:50c1e12caf90a89b",
+    "alternatives": [
+      {
+        "file": "farah.jpg",
+        "commons": "farah.jpg"
       }
     ]
   },
@@ -1723,7 +1619,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x585:018fb3a94bdfa22e",
+    "contentHash": "jpg:600x585:0790422e47284838",
     "alternatives": [
       {
         "file": "kandahar.alt1.jpg",
@@ -1744,7 +1640,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:400x600:f216dd32121af5bf",
+    "contentHash": "jpg:400x600:02bcb567fe19c642",
     "alternatives": [
       {
         "file": "kholm.alt1.jpg",
@@ -1773,7 +1669,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:5a03f08571d48a89",
+    "contentHash": "jpg:600x450:e44fddd8dcffc412",
     "alternatives": [
       {
         "file": "ajar.jpg",
@@ -1794,7 +1690,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:447x600:ee6cf5ba207704a6",
+    "contentHash": "jpg:447x600:e7ef62b67962fb20",
     "alternatives": [
       {
         "file": "bast.alt1.svg",
@@ -1819,7 +1715,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:588x600:a82e50b34b94fa5d",
+    "contentHash": "jpg:588x600:971a086214d1f495",
     "alternatives": [
       {
         "file": "dara.jpg",
@@ -1840,7 +1736,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:4efc60728a5753b0",
+    "contentHash": "jpg:600x337:c2d23baf368f27e7",
     "alternatives": [
       {
         "file": "gonbad.jpg",
@@ -1861,7 +1757,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:520x600:ac6212c4f04d581d",
+    "contentHash": "jpg:520x600:b4c3c02ad1653aba",
     "alternatives": [
       {
         "file": "gulbahar.jpg",
@@ -1882,7 +1778,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x461:94dd915b6d95f129",
+    "contentHash": "jpg:600x461:426604b965fa5cae",
     "alternatives": [
       {
         "file": "hazaristan.alt1.svg",
@@ -1895,6 +1791,27 @@
     ]
   },
   {
+    "name": "Ismael",
+    "region": "Afghanistan",
+    "lat": 35.93256667,
+    "lon": 66.51311944,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/af/media/coats/ismael.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:485x600:b61c365651333c60",
+    "alternatives": [
+      {
+        "file": "ismael.jpg",
+        "commons": "ismael.jpg"
+      }
+    ]
+  },
+  {
     "name": "Mazar",
     "region": "Afghanistan",
     "lat": 36.989444444,
@@ -1902,20 +1819,103 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/af/media/coats/mazar.png",
+    "localPath": "data/af/media/coats/mazar.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:436x800:7296674e253c7d75",
+    "contentHash": "jpg:327x600:4243b66904e11e45",
     "alternatives": [
       {
         "file": "mazar.alt1.svg",
         "commons": "mazar.alt1.svg"
       },
       {
-        "file": "mazar.png",
-        "commons": "mazar.png"
+        "file": "mazar.jpg",
+        "commons": "mazar.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Nav",
+    "region": "Afghanistan",
+    "lat": 35.740277777,
+    "lon": 70.763888888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/af/media/coats/nav.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:366x600:499fd9bd34522bd9",
+    "alternatives": [
+      {
+        "file": "nav.alt3.svg",
+        "commons": "nav.alt3.svg"
+      },
+      {
+        "file": "nav.alt2.svg",
+        "commons": "nav.alt2.svg"
+      },
+      {
+        "file": "nav.alt1.jpg",
+        "commons": "nav.alt1.jpg"
+      },
+      {
+        "file": "nav.jpg",
+        "commons": "nav.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Pana",
+    "region": "Afghanistan",
+    "lat": 33.1022,
+    "lon": 68.3111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/af/media/coats/pana.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:405x600:ef6ab963001f7ad5",
+    "alternatives": [
+      {
+        "file": "pana.alt1.svg",
+        "commons": "pana.alt1.svg"
+      },
+      {
+        "file": "pana.jpg",
+        "commons": "pana.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Panam",
+    "region": "Afghanistan",
+    "lat": 35.84,
+    "lon": 70.847222222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/af/media/coats/panam.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:405x600:ef6ab963001f7ad5",
+    "alternatives": [
+      {
+        "file": "panam.alt1.svg",
+        "commons": "panam.alt1.svg"
+      },
+      {
+        "file": "panam.jpg",
+        "commons": "panam.jpg"
       }
     ]
   },
@@ -1932,7 +1932,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x397:159f2a3098754637",
+    "contentHash": "jpg:600x397:1e04eb8b8de2aebd",
     "alternatives": [
       {
         "file": "puni.jpg",
@@ -1953,7 +1953,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x428:d6e88f4302c6cd91",
+    "contentHash": "jpg:600x428:33d5902ed492c411",
     "alternatives": [
       {
         "file": "ramak.jpg",
@@ -1974,7 +1974,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:4c92ac0c99f4680c",
+    "contentHash": "jpg:600x450:7f35af8fa6244ba8",
     "alternatives": [
       {
         "file": "sangar.jpg",
@@ -13874,16 +13874,12 @@
         "commons": "rom.alt3.svg"
       },
       {
-        "file": "rom.alt1.png",
-        "commons": "rom.alt1.png"
+        "file": "rom.alt1.jpg",
+        "commons": "rom.alt1.jpg"
       },
       {
-        "file": "rom.alt5.png",
-        "commons": "rom.alt5.png"
-      },
-      {
-        "file": "rom.alt6.png",
-        "commons": "rom.alt6.png"
+        "file": "rom.alt5.jpg",
+        "commons": "rom.alt5.jpg"
       }
     ]
   },

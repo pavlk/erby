@@ -2352,48 +2352,6 @@
     ]
   },
   {
-    "name": "Kota Kediri",
-    "region": "Indonesia",
-    "lat": -7.833333333,
-    "lon": 112.016666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/id/media/coats/kota-kediri.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:765x800:3606464dd9844583",
-    "alternatives": [
-      {
-        "file": "kota-kediri.png",
-        "commons": "kota-kediri.png"
-      }
-    ]
-  },
-  {
-    "name": "Pringsewu",
-    "region": "Indonesia",
-    "lat": -5.351122216,
-    "lon": 104.972891624,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/id/media/coats/pringsewu.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:542x800:65bd7ec80aac2497",
-    "alternatives": [
-      {
-        "file": "pringsewu.png",
-        "commons": "pringsewu.png"
-      }
-    ]
-  },
-  {
     "name": "Tanjung",
     "region": "Indonesia",
     "lat": -8.371534443,
@@ -2406,7 +2364,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:b2b0465924406c7c",
+    "contentHash": "jpg:600x600:f4faa2e9ab6b3a64",
     "alternatives": [
       {
         "file": "tanjung.jpg",
@@ -2427,7 +2385,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:273x600:8f9ee76768ab62b5",
+    "contentHash": "jpg:273x600:0fa26d9f47c0988f",
     "alternatives": [
       {
         "file": "balige.jpg",
@@ -2448,7 +2406,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:458x600:ed5dfe2cc02ff628",
+    "contentHash": "jpg:458x600:fffd31cab08e1ba0",
     "alternatives": [
       {
         "file": "banda-aceh.jpg",
@@ -2469,7 +2427,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:458x600:290245b5777c7bda",
+    "contentHash": "jpg:458x600:8d65aa3bbdd5efa5",
     "alternatives": [
       {
         "file": "binjai.jpg",
@@ -2490,7 +2448,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:502x600:6e31a06becffde8d",
+    "contentHash": "jpg:502x600:7914e12f8ae4a7bb",
     "alternatives": [
       {
         "file": "bontang.jpg",
@@ -2511,7 +2469,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:24bdd51f8fe6a8c7",
+    "contentHash": "jpg:559x600:c80d1c779f263811",
     "alternatives": [
       {
         "file": "boyolali.jpg",
@@ -2532,7 +2490,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:24bdd51f8fe6a8c7",
+    "contentHash": "jpg:559x600:c80d1c779f263811",
     "alternatives": [
       {
         "file": "cilacap.jpg",
@@ -2553,7 +2511,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:520e3a8ac5b10555",
+    "contentHash": "jpg:600x450:a5096bf9068e40af",
     "alternatives": [
       {
         "file": "kandangan.jpg",
@@ -2574,11 +2532,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:24bdd51f8fe6a8c7",
+    "contentHash": "jpg:559x600:c80d1c779f263811",
     "alternatives": [
       {
         "file": "kendal.jpg",
         "commons": "kendal.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kota Kediri",
+    "region": "Indonesia",
+    "lat": -7.833333333,
+    "lon": 112.016666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/id/media/coats/kota-kediri.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:573x600:61b1b72ef258767e",
+    "alternatives": [
+      {
+        "file": "kota-kediri.jpg",
+        "commons": "kota-kediri.jpg"
       }
     ]
   },
@@ -2595,7 +2574,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:24bdd51f8fe6a8c7",
+    "contentHash": "jpg:559x600:c80d1c779f263811",
     "alternatives": [
       {
         "file": "kota-semarang.jpg",
@@ -2616,7 +2595,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:474x600:85bedc3cf5a6897b",
+    "contentHash": "jpg:474x600:ca7c548f2fdadc3d",
     "alternatives": [
       {
         "file": "lubuk-basung.jpg",
@@ -2637,7 +2616,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:480x600:f97f2184ac587101",
+    "contentHash": "jpg:480x600:aef1383251d606b8",
     "alternatives": [
       {
         "file": "lubuk-pakam.jpg",
@@ -2658,7 +2637,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:497x600:53bec25e92f9168c",
+    "contentHash": "jpg:497x600:6cb7bb67d03bcbb2",
     "alternatives": [
       {
         "file": "masamba.jpg",
@@ -2679,7 +2658,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:435x600:fff2812b2abb8235",
+    "contentHash": "jpg:435x600:79b48fe9e0709301",
     "alternatives": [
       {
         "file": "muara-bungo.jpg",
@@ -2700,7 +2679,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:545x600:821d4fa4b444e9ab",
+    "contentHash": "jpg:545x600:0739a39c06693d76",
     "alternatives": [
       {
         "file": "mulia.jpg",
@@ -2721,7 +2700,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:543x600:e70b8927236b60ee",
+    "contentHash": "jpg:543x600:e053d13724542712",
     "alternatives": [
       {
         "file": "pangkajene.jpg",
@@ -2742,7 +2721,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:413x600:4aca6464a056c6fe",
+    "contentHash": "jpg:413x600:19a13120814dd5ab",
     "alternatives": [
       {
         "file": "pangkalan-kerinci.jpg",
@@ -2763,7 +2742,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:498x600:df01e9f8f8c0e89a",
+    "contentHash": "jpg:498x600:e00de804fb6f4b4b",
     "alternatives": [
       {
         "file": "pasuruan.jpg",
@@ -2784,7 +2763,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:24bdd51f8fe6a8c7",
+    "contentHash": "jpg:559x600:c80d1c779f263811",
     "alternatives": [
       {
         "file": "pekalongan.jpg",
@@ -2805,7 +2784,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:480x600:f97f2184ac587101",
+    "contentHash": "jpg:480x600:aef1383251d606b8",
     "alternatives": [
       {
         "file": "pematang-siantar.jpg",
@@ -2826,11 +2805,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:446x600:90965e921a582394",
+    "contentHash": "jpg:446x600:997eca267abcec76",
     "alternatives": [
       {
         "file": "prabumulih.jpg",
         "commons": "prabumulih.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Pringsewu",
+    "region": "Indonesia",
+    "lat": -5.351122216,
+    "lon": 104.972891624,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/id/media/coats/pringsewu.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:406x600:8652f08769a9bbe6",
+    "alternatives": [
+      {
+        "file": "pringsewu.jpg",
+        "commons": "pringsewu.jpg"
       }
     ]
   },
@@ -2847,7 +2847,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:24bdd51f8fe6a8c7",
+    "contentHash": "jpg:559x600:c80d1c779f263811",
     "alternatives": [
       {
         "file": "rembang.jpg",
@@ -2868,7 +2868,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:581x600:c340d2a4842bc5ac",
+    "contentHash": "jpg:581x600:8473bd5d333c43ac",
     "alternatives": [
       {
         "file": "sarolangun.jpg",
@@ -2889,7 +2889,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:558x600:ca50e2d6eb717d43",
+    "contentHash": "jpg:558x600:8e84d9a036a30ca5",
     "alternatives": [
       {
         "file": "serang.jpg",
@@ -2910,7 +2910,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:473x600:7139563d348a930b",
+    "contentHash": "jpg:473x600:86624d6b6c9e6886",
     "alternatives": [
       {
         "file": "sorong.jpg",
@@ -2931,7 +2931,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:24bdd51f8fe6a8c7",
+    "contentHash": "jpg:559x600:c80d1c779f263811",
     "alternatives": [
       {
         "file": "sragen.jpg",
@@ -2952,7 +2952,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:480x600:f97f2184ac587101",
+    "contentHash": "jpg:480x600:aef1383251d606b8",
     "alternatives": [
       {
         "file": "tebing-tinggi.jpg",
@@ -2973,7 +2973,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:414x600:d23a4d289178d04b",
+    "contentHash": "jpg:414x600:f28aeb797d68cd60",
     "alternatives": [
       {
         "file": "tembilahan.jpg",
@@ -2994,7 +2994,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:532x600:25655ceb6ccd45a8",
+    "contentHash": "jpg:532x600:1c6d5e03fd74d372",
     "alternatives": [
       {
         "file": "tual.jpg",
@@ -3015,7 +3015,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:525x600:afc14445182a3487",
+    "contentHash": "jpg:525x600:8f0733036eb775f0",
     "alternatives": [
       {
         "file": "watang-sawitto.jpg",
@@ -3036,7 +3036,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:559x600:24bdd51f8fe6a8c7",
+    "contentHash": "jpg:559x600:c80d1c779f263811",
     "alternatives": [
       {
         "file": "wonosobo.jpg",
@@ -3057,7 +3057,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:531x600:b28873c6c68dbefe",
+    "contentHash": "jpg:531x600:95f370c4a19f81a8",
     "alternatives": [
       {
         "file": "blok-m.jpg",
@@ -3078,7 +3078,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:545x600:821d4fa4b444e9ab",
+    "contentHash": "jpg:545x600:0739a39c06693d76",
     "alternatives": [
       {
         "file": "genteng.jpg",
@@ -3099,7 +3099,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:531x600:b28873c6c68dbefe",
+    "contentHash": "jpg:531x600:95f370c4a19f81a8",
     "alternatives": [
       {
         "file": "kemang.jpg",

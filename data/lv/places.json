@@ -213,8 +213,8 @@
         "commons": "allazu-pagasts.alt3.svg"
       },
       {
-        "file": "allazu-pagasts.alt1.png",
-        "commons": "allazu-pagasts.alt1.png"
+        "file": "allazu-pagasts.alt1.jpg",
+        "commons": "allazu-pagasts.alt1.jpg"
       }
     ]
   },
@@ -455,60 +455,6 @@
     ]
   },
   {
-    "name": "Sigulda",
-    "region": "Siguldas novads",
-    "lat": 57.153888888,
-    "lon": 24.854444444,
-    "file": "Coat of Arms of Sigulda.svg",
-    "flagFile": "Flag of Sigulda.svg",
-    "tier": "town",
-    "localPath": "data/lv/media/coats/sigulda.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:675x800:1870da8ded11f924",
-    "alternatives": [
-      {
-        "file": "sigulda.png",
-        "commons": "sigulda.png"
-      }
-    ]
-  },
-  {
-    "name": "Abavas pagasts",
-    "region": "Talsu novads",
-    "lat": 57.06312318,
-    "lon": 22.51509676,
-    "file": "Abavas pagasta ģerbonis.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lv/media/coats/abavas-pagasts.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:662x800:0d82a54030da16b9",
-    "alternatives": [
-      {
-        "file": "abavas-pagasts.alt1.svg",
-        "commons": "abavas-pagasts.alt1.svg"
-      },
-      {
-        "file": "abavas-pagasts.alt2.svg",
-        "commons": "abavas-pagasts.alt2.svg"
-      },
-      {
-        "file": "abavas-pagasts.png",
-        "commons": "abavas-pagasts.png"
-      },
-      {
-        "file": "abavas-pagasts.alt3.jpg",
-        "commons": "abavas-pagasts.alt3.jpg"
-      }
-    ]
-  },
-  {
     "name": "Dienvidkurzemes novads",
     "region": "Latvija",
     "lat": 56.55,
@@ -521,7 +467,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:a80f5b46c66bd994",
+    "contentHash": "jpg:600x600:86c5562820b7fdc7",
     "alternatives": [
       {
         "file": "dienvidkurzemes-novads.jpg",
@@ -542,7 +488,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:6d184f2381a93cc2",
+    "contentHash": "jpg:600x600:7f28a1bec5c7ecf7",
     "alternatives": [
       {
         "file": "stradu-pagasts.jpg",
@@ -551,6 +497,60 @@
       {
         "file": "stradu-pagasts.alt1.jpg",
         "commons": "stradu-pagasts.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sigulda",
+    "region": "Siguldas novads",
+    "lat": 57.153888888,
+    "lon": 24.854444444,
+    "file": "Coat of Arms of Sigulda.svg",
+    "flagFile": "Flag of Sigulda.svg",
+    "tier": "town",
+    "localPath": "data/lv/media/coats/sigulda.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:506x600:f3516860272edae2",
+    "alternatives": [
+      {
+        "file": "sigulda.jpg",
+        "commons": "sigulda.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Abavas pagasts",
+    "region": "Talsu novads",
+    "lat": 57.06312318,
+    "lon": 22.51509676,
+    "file": "Abavas pagasta ģerbonis.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lv/media/coats/abavas-pagasts.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:496x600:95a195d9ded34444",
+    "alternatives": [
+      {
+        "file": "abavas-pagasts.alt1.svg",
+        "commons": "abavas-pagasts.alt1.svg"
+      },
+      {
+        "file": "abavas-pagasts.alt2.svg",
+        "commons": "abavas-pagasts.alt2.svg"
+      },
+      {
+        "file": "abavas-pagasts.jpg",
+        "commons": "abavas-pagasts.jpg"
+      },
+      {
+        "file": "abavas-pagasts.alt3.jpg",
+        "commons": "abavas-pagasts.alt3.jpg"
       }
     ]
   },
@@ -567,7 +567,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:501x600:f16f2250898d7442",
+    "contentHash": "jpg:501x600:34490fa5aaac222d",
     "alternatives": [
       {
         "file": "abragciems.alt1.svg",
@@ -592,7 +592,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:509x600:31644b009edcbd1a",
+    "contentHash": "jpg:509x600:199f7394afe3cad6",
     "alternatives": [
       {
         "file": "aizkraukles-rajons.alt1.svg",
@@ -617,7 +617,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:508x600:d273aa28a38ea6c1",
+    "contentHash": "jpg:508x600:51025eb4ec39b545",
     "alternatives": [
       {
         "file": "amatas-novads.alt2.svg",
@@ -646,7 +646,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:504x600:0c06c164a387f742",
+    "contentHash": "jpg:504x600:285db7f858620097",
     "alternatives": [
       {
         "file": "apes-novads.alt1.svg",
@@ -675,7 +675,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x338:5263c0dbdb42b603",
+    "contentHash": "jpg:600x338:f69b2df761316370",
     "alternatives": [
       {
         "file": "jelgavas-novads.jpg",
@@ -696,7 +696,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:498x600:aefde0e2df10ee5f",
+    "contentHash": "jpg:498x600:c6f5e6dc40eedb05",
     "alternatives": [
       {
         "file": "maltas-pagasts.jpg",

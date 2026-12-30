@@ -5418,90 +5418,6 @@
     ]
   },
   {
-    "name": "Estaimpuis",
-    "region": "Belgium",
-    "lat": 50.7063,
-    "lon": 3.2639,
-    "file": "Estaimpuis wapen.svg",
-    "flagFile": "Flag of Estaimpuis.svg",
-    "tier": "town",
-    "localPath": "data/be/media/coats/estaimpuis.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x720:515c115a77f24dae",
-    "alternatives": [
-      {
-        "file": "estaimpuis.png",
-        "commons": "estaimpuis.png"
-      }
-    ]
-  },
-  {
-    "name": "Oostende",
-    "region": "Belgium",
-    "lat": 51.225833333,
-    "lon": 2.919444444,
-    "file": "Wapen van Oostende.svg",
-    "flagFile": "Afbeelding OostendeVlag.svg",
-    "tier": "town",
-    "localPath": "data/be/media/coats/oostende.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x786:6003ec48ef6cc129",
-    "alternatives": [
-      {
-        "file": "oostende.png",
-        "commons": "oostende.png"
-      }
-    ]
-  },
-  {
-    "name": "Albertstrand",
-    "region": "Belgium",
-    "lat": 51.346408,
-    "lon": 3.2752347,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/be/media/coats/albertstrand.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x539:bbaabe0434a337ea",
-    "alternatives": [
-      {
-        "file": "albertstrand.png",
-        "commons": "albertstrand.png"
-      }
-    ]
-  },
-  {
-    "name": "Sur-le-Mont",
-    "region": "Belgium",
-    "lat": 50.5732654,
-    "lon": 5.5660804,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/be/media/coats/sur-le-mont.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:705x800:44835f11d3ea1628",
-    "alternatives": [
-      {
-        "file": "sur-le-mont.png",
-        "commons": "sur-le-mont.png"
-      }
-    ]
-  },
-  {
     "name": "Deinze",
     "region": "Belgium",
     "lat": 50.983333333,
@@ -5514,11 +5430,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x372:557897b86765a065",
+    "contentHash": "jpg:600x372:85986773e9ba7af4",
     "alternatives": [
       {
         "file": "deinze.jpg",
         "commons": "deinze.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Estaimpuis",
+    "region": "Belgium",
+    "lat": 50.7063,
+    "lon": 3.2639,
+    "file": "Estaimpuis wapen.svg",
+    "flagFile": "Flag of Estaimpuis.svg",
+    "tier": "town",
+    "localPath": "data/be/media/coats/estaimpuis.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x540:1a74b6b52ea70226",
+    "alternatives": [
+      {
+        "file": "estaimpuis.jpg",
+        "commons": "estaimpuis.jpg"
       }
     ]
   },
@@ -5530,16 +5467,37 @@
     "file": "Wapen van Leuven.svg",
     "flagFile": "Flag of Leuven.svg",
     "tier": "town",
-    "localPath": "data/be/media/coats/leuven.png",
+    "localPath": "data/be/media/coats/leuven.jpg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:372x800:00b11b996a2066d1",
+    "contentHash": "jpg:279x600:e84b9a749a30150a",
     "alternatives": [
       {
-        "file": "leuven.png",
-        "commons": "leuven.png"
+        "file": "leuven.jpg",
+        "commons": "leuven.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Oostende",
+    "region": "Belgium",
+    "lat": 51.225833333,
+    "lon": 2.919444444,
+    "file": "Wapen van Oostende.svg",
+    "flagFile": "Afbeelding OostendeVlag.svg",
+    "tier": "town",
+    "localPath": "data/be/media/coats/oostende.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x589:b8a702ee13734ae1",
+    "alternatives": [
+      {
+        "file": "oostende.jpg",
+        "commons": "oostende.jpg"
       }
     ]
   },
@@ -5556,11 +5514,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:c51dbd1332af540f",
+    "contentHash": "jpg:600x337:20d5bd5c84ab573a",
     "alternatives": [
       {
         "file": "wervik.jpg",
         "commons": "wervik.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Albertstrand",
+    "region": "Belgium",
+    "lat": 51.346408,
+    "lon": 3.2752347,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/be/media/coats/albertstrand.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x404:b78598bcabc99f19",
+    "alternatives": [
+      {
+        "file": "albertstrand.jpg",
+        "commons": "albertstrand.jpg"
       }
     ]
   },
@@ -5577,7 +5556,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:505x600:f3357027f5eaae01",
+    "contentHash": "jpg:505x600:70d649f8ee593b9f",
     "alternatives": [
       {
         "file": "boxbergheide.jpg",
@@ -5598,7 +5577,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:520x600:adb1ebd6905b1e82",
+    "contentHash": "jpg:520x600:fbf9bcdb0da7dec9",
     "alternatives": [
       {
         "file": "heure-le-romain.jpg",
@@ -5619,11 +5598,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x400:e8f668d932031ac1",
+    "contentHash": "jpg:600x400:f2aec0dab3495ab9",
     "alternatives": [
       {
         "file": "lischert.jpg",
         "commons": "lischert.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sur-le-Mont",
+    "region": "Belgium",
+    "lat": 50.5732654,
+    "lon": 5.5660804,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/be/media/coats/sur-le-mont.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:528x600:6093e5f77d2fc738",
+    "alternatives": [
+      {
+        "file": "sur-le-mont.jpg",
+        "commons": "sur-le-mont.jpg"
       }
     ]
   },
@@ -5640,7 +5640,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:402x600:553199132341fa63",
+    "contentHash": "jpg:402x600:7c33438144167966",
     "alternatives": [
       {
         "file": "tasse.jpg",
@@ -5661,7 +5661,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:563x600:ddd2e65a58dbdd21",
+    "contentHash": "jpg:563x600:4a7244bfc17bda0f",
     "alternatives": [
       {
         "file": "viversel.jpg",
@@ -5682,7 +5682,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x371:0beeeacbaea0ca5d",
+    "contentHash": "jpg:600x371:1312d2603c209ea0",
     "alternatives": [
       {
         "file": "zandvliet.jpg",

@@ -219,8 +219,8 @@
         "commons": "romagna.svg"
       },
       {
-        "file": "romagna.alt6.png",
-        "commons": "romagna.alt6.png"
+        "file": "romagna.alt6.jpg",
+        "commons": "romagna.alt6.jpg"
       }
     ]
   },
@@ -254,31 +254,6 @@
     ]
   },
   {
-    "name": "Acquaviva",
-    "region": "San Marino",
-    "lat": 43.95,
-    "lon": 12.416666666,
-    "file": "Acquaviva (RSM)-Stemma.svg",
-    "flagFile": "Acquaviva (RSM)-Bandiera.svg",
-    "tier": "village",
-    "localPath": "data/sm/media/coats/acquaviva.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:574x800:385c84297f46d4eb",
-    "alternatives": [
-      {
-        "file": "acquaviva.alt1.svg",
-        "commons": "acquaviva.alt1.svg"
-      },
-      {
-        "file": "acquaviva.png",
-        "commons": "acquaviva.png"
-      }
-    ]
-  },
-  {
     "name": "San Marino",
     "region": "San Marino",
     "lat": 43.933333333,
@@ -291,11 +266,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:443x600:25f407936d0b59c6",
+    "contentHash": "jpg:443x600:fafc4ffa835e0640",
     "alternatives": [
       {
         "file": "san-marino.jpg",
         "commons": "san-marino.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Acquaviva",
+    "region": "San Marino",
+    "lat": 43.95,
+    "lon": 12.416666666,
+    "file": "Acquaviva (RSM)-Stemma.svg",
+    "flagFile": "Acquaviva (RSM)-Bandiera.svg",
+    "tier": "village",
+    "localPath": "data/sm/media/coats/acquaviva.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:430x600:502c7111354f54ec",
+    "alternatives": [
+      {
+        "file": "acquaviva.alt1.svg",
+        "commons": "acquaviva.alt1.svg"
+      },
+      {
+        "file": "acquaviva.jpg",
+        "commons": "acquaviva.jpg"
       }
     ]
   },

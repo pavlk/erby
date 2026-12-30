@@ -285,10 +285,6 @@
       {
         "file": "saint-vincent-and-the-grenadines.alt3.svg",
         "commons": "saint-vincent-and-the-grenadines.alt3.svg"
-      },
-      {
-        "file": "saint-vincent-and-the-grenadines.alt2.svg",
-        "commons": "saint-vincent-and-the-grenadines.alt2.svg"
       }
     ]
   },
@@ -318,64 +314,6 @@
     ]
   },
   {
-    "name": "Francois",
-    "region": "Saint Andrew Parish",
-    "lat": 13.2,
-    "lon": -61.216666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/francois.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x789:1d6b0c47f207d1e5",
-    "alternatives": [
-      {
-        "file": "francois.png",
-        "commons": "francois.png"
-      }
-    ]
-  },
-  {
-    "name": "Vermont",
-    "region": "Saint Andrew Parish",
-    "lat": 13.2,
-    "lon": -61.2167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/vermont.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:663x800:a448a553879aba07",
-    "alternatives": [
-      {
-        "file": "vermont.alt6.svg",
-        "commons": "vermont.alt6.svg"
-      },
-      {
-        "file": "vermont.alt1.svg",
-        "commons": "vermont.alt1.svg"
-      },
-      {
-        "file": "vermont.alt4.svg",
-        "commons": "vermont.alt4.svg"
-      },
-      {
-        "file": "vermont.alt2.png",
-        "commons": "vermont.alt2.png"
-      },
-      {
-        "file": "vermont.png",
-        "commons": "vermont.png"
-      }
-    ]
-  },
-  {
     "name": "Villa",
     "region": "Saint Vincent and the Grenadines",
     "lat": 13.139438333,
@@ -383,12 +321,12 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/vc/media/coats/villa.png",
+    "localPath": "data/vc/media/coats/villa.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:407x800:9f5e700b4e3fdc08",
+    "contentHash": "jpg:305x600:4c84da81854d5461",
     "alternatives": [
       {
         "file": "villa.alt2.svg",
@@ -399,12 +337,33 @@
         "commons": "villa.alt1.svg"
       },
       {
-        "file": "villa.png",
-        "commons": "villa.png"
-      },
-      {
         "file": "villa.alt3.jpg",
         "commons": "villa.alt3.jpg"
+      },
+      {
+        "file": "villa.jpg",
+        "commons": "villa.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Francois",
+    "region": "Saint Andrew Parish",
+    "lat": 13.2,
+    "lon": -61.216666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/vc/media/coats/francois.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x591:8c1ab70abd4bc7b0",
+    "alternatives": [
+      {
+        "file": "francois.jpg",
+        "commons": "francois.jpg"
       }
     ]
   },
@@ -421,7 +380,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x598:dcbe86d42e7f237c",
+    "contentHash": "jpg:600x598:07ba12c0c94f8a0c",
     "alternatives": [
       {
         "file": "pembroke.alt1.svg",
@@ -430,6 +389,43 @@
       {
         "file": "pembroke.jpg",
         "commons": "pembroke.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Vermont",
+    "region": "Saint Andrew Parish",
+    "lat": 13.2,
+    "lon": -61.2167,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/vc/media/coats/vermont.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:497x600:6a333240ec6338ce",
+    "alternatives": [
+      {
+        "file": "vermont.alt6.svg",
+        "commons": "vermont.alt6.svg"
+      },
+      {
+        "file": "vermont.alt1.svg",
+        "commons": "vermont.alt1.svg"
+      },
+      {
+        "file": "vermont.alt4.svg",
+        "commons": "vermont.alt4.svg"
+      },
+      {
+        "file": "vermont.alt2.jpg",
+        "commons": "vermont.alt2.jpg"
+      },
+      {
+        "file": "vermont.jpg",
+        "commons": "vermont.jpg"
       }
     ]
   },

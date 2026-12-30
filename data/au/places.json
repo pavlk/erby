@@ -942,7 +942,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0e28ff5a7037c501",
+    "contentHash": "jpg:600x600:dcf43217dce1f916",
     "alternatives": [
       {
         "file": "brisbane.jpg",
@@ -963,6 +963,27 @@
     ]
   },
   {
+    "name": "Bathurst",
+    "region": "Australia",
+    "lat": -33.42,
+    "lon": 149.577777777,
+    "file": "Bathurst, NSW-coat of arms.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/au/media/coats/bathurst.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:538x600:30b19f6b1aa663b9",
+    "alternatives": [
+      {
+        "file": "bathurst.alt1.jpg",
+        "commons": "bathurst.alt1.jpg"
+      }
+    ]
+  },
+  {
     "name": "Darwin",
     "region": "Australia",
     "lat": -12.438055555,
@@ -970,16 +991,16 @@
     "file": "Coat of arms of Darwin.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/au/media/coats/darwin.png",
+    "localPath": "data/au/media/coats/darwin.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:777x800:9005102786420a90",
+    "contentHash": "jpg:582x600:d8a4946a6b29909a",
     "alternatives": [
       {
-        "file": "darwin.png",
-        "commons": "darwin.png"
+        "file": "darwin.jpg",
+        "commons": "darwin.jpg"
       }
     ]
   },
@@ -991,12 +1012,12 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/au/media/coats/gladstone.png",
+    "localPath": "data/au/media/coats/gladstone.jpg",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:490x800:d25b542685a94e34",
+    "contentHash": "jpg:367x600:bffaeda69459072b",
     "alternatives": [
       {
         "file": "gladstone.alt1.svg",
@@ -1011,175 +1032,8 @@
         "commons": "gladstone.alt3.svg"
       },
       {
-        "file": "gladstone.png",
-        "commons": "gladstone.png"
-      }
-    ]
-  },
-  {
-    "name": "Ipswich",
-    "region": "Australia",
-    "lat": -27.616666666,
-    "lon": 152.766666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/ipswich.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x780:fc86b9454568890b",
-    "alternatives": [
-      {
-        "file": "ipswich.png",
-        "commons": "ipswich.png"
-      }
-    ]
-  },
-  {
-    "name": "Melbourne",
-    "region": "Australia",
-    "lat": -37.814166666,
-    "lon": 144.963055555,
-    "file": "Coat of Arms of Melbourne.svg",
-    "flagFile": "Flag of Melbourne.svg",
-    "tier": "town",
-    "localPath": "data/au/media/coats/melbourne.png",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:760x800:3b43f1403c456b0b",
-    "alternatives": [
-      {
-        "file": "melbourne.png",
-        "commons": "melbourne.png"
-      }
-    ]
-  },
-  {
-    "name": "Nathan",
-    "region": "Australia",
-    "lat": -27.55,
-    "lon": 153.05,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/au/media/coats/nathan.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:670x800:8fb403873a0a6832",
-    "alternatives": [
-      {
-        "file": "nathan.alt1.svg",
-        "commons": "nathan.alt1.svg"
-      },
-      {
-        "file": "nathan.alt2.png",
-        "commons": "nathan.alt2.png"
-      },
-      {
-        "file": "nathan.alt3.png",
-        "commons": "nathan.alt3.png"
-      },
-      {
-        "file": "nathan.png",
-        "commons": "nathan.png"
-      }
-    ]
-  },
-  {
-    "name": "Phillip Island",
-    "region": "Australia",
-    "lat": -38.483333333,
-    "lon": 145.233333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/au/media/coats/phillip-island.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x722:f2c68e105102cc74",
-    "alternatives": [
-      {
-        "file": "phillip-island.png",
-        "commons": "phillip-island.png"
-      }
-    ]
-  },
-  {
-    "name": "Pimlico",
-    "region": "Australia",
-    "lat": -19.2833,
-    "lon": 146.783,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/au/media/coats/pimlico.png",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x575:99ff45c5d0aa2698",
-    "alternatives": [
-      {
-        "file": "pimlico.alt1.svg",
-        "commons": "pimlico.alt1.svg"
-      },
-      {
-        "file": "pimlico.alt2.svg",
-        "commons": "pimlico.alt2.svg"
-      },
-      {
-        "file": "pimlico.png",
-        "commons": "pimlico.png"
-      }
-    ]
-  },
-  {
-    "name": "Warwick",
-    "region": "Australia",
-    "lat": -31.839,
-    "lon": 115.809,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/au/media/coats/warwick.png",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:554x800:cf39f759a1e4e8e2",
-    "alternatives": [
-      {
-        "file": "warwick.png",
-        "commons": "warwick.png"
-      }
-    ]
-  },
-  {
-    "name": "Bathurst",
-    "region": "Australia",
-    "lat": -33.42,
-    "lon": 149.577777777,
-    "file": "Bathurst, NSW-coat of arms.jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/au/media/coats/bathurst.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:538x600:166f91ebc1736455",
-    "alternatives": [
-      {
-        "file": "bathurst.alt1.jpg",
-        "commons": "bathurst.alt1.jpg"
+        "file": "gladstone.jpg",
+        "commons": "gladstone.jpg"
       }
     ]
   },
@@ -1196,7 +1050,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x215:74c22b09a5b72b18",
+    "contentHash": "jpg:600x215:ca0900e5842451db",
     "alternatives": [
       {
         "file": "gosford.jpg",
@@ -1217,11 +1071,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x570:3cf6b78b2b43ce99",
+    "contentHash": "jpg:600x570:a9e2997045872dab",
     "alternatives": [
       {
         "file": "horsham.jpg",
         "commons": "horsham.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ipswich",
+    "region": "Australia",
+    "lat": -27.616666666,
+    "lon": 152.766666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/au/media/coats/ipswich.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x585:b715b00bb792f946",
+    "alternatives": [
+      {
+        "file": "ipswich.jpg",
+        "commons": "ipswich.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Melbourne",
+    "region": "Australia",
+    "lat": -37.814166666,
+    "lon": 144.963055555,
+    "file": "Coat of Arms of Melbourne.svg",
+    "flagFile": "Flag of Melbourne.svg",
+    "tier": "town",
+    "localPath": "data/au/media/coats/melbourne.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:570x600:0d81a6c15443f22e",
+    "alternatives": [
+      {
+        "file": "melbourne.jpg",
+        "commons": "melbourne.jpg"
       }
     ]
   },
@@ -1238,7 +1134,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:6b6a297acca60da5",
+    "contentHash": "jpg:600x450:2fb71ae4edea2d06",
     "alternatives": [
       {
         "file": "perth.jpg",
@@ -1259,7 +1155,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:598x600:7c617c66cf8e817d",
+    "contentHash": "jpg:598x600:38e042db25724a8a",
     "alternatives": [
       {
         "file": "queanbeyan.alt1.svg",
@@ -1284,7 +1180,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:597x600:77b648df56775d86",
+    "contentHash": "jpg:597x600:0f22359bdcd9f055",
     "alternatives": [
       {
         "file": "southport.alt1.jpg",
@@ -1305,7 +1201,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x504:59f2801efeb9ebc6",
+    "contentHash": "jpg:600x504:432526a48aedfee6",
     "alternatives": [
       {
         "file": "wagga-wagga.jpg",
@@ -1326,7 +1222,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x400:df14d6b956e66ac5",
+    "contentHash": "jpg:600x400:63baf4538c41a546",
     "alternatives": [
       {
         "file": "booroobin.jpg",
@@ -1347,7 +1243,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x373:f8fc4762f7992920",
+    "contentHash": "jpg:600x373:4721f3740973b12a",
     "alternatives": [
       {
         "file": "coalstoun-lakes.jpg",
@@ -1368,11 +1264,115 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x400:9a43e5bf5806dd7a",
+    "contentHash": "jpg:600x400:810b954b22ab1fa3",
     "alternatives": [
       {
         "file": "macknade.jpg",
         "commons": "macknade.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Nathan",
+    "region": "Australia",
+    "lat": -27.55,
+    "lon": 153.05,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/nathan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:502x600:2b5f20b63a20f065",
+    "alternatives": [
+      {
+        "file": "nathan.alt1.svg",
+        "commons": "nathan.alt1.svg"
+      },
+      {
+        "file": "nathan.alt2.jpg",
+        "commons": "nathan.alt2.jpg"
+      },
+      {
+        "file": "nathan.alt3.jpg",
+        "commons": "nathan.alt3.jpg"
+      },
+      {
+        "file": "nathan.jpg",
+        "commons": "nathan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Phillip Island",
+    "region": "Australia",
+    "lat": -38.483333333,
+    "lon": 145.233333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/phillip-island.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x541:e8e8726fdad7e9e0",
+    "alternatives": [
+      {
+        "file": "phillip-island.jpg",
+        "commons": "phillip-island.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Pimlico",
+    "region": "Australia",
+    "lat": -19.2833,
+    "lon": 146.783,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/pimlico.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x431:b561a11053bb4811",
+    "alternatives": [
+      {
+        "file": "pimlico.alt1.svg",
+        "commons": "pimlico.alt1.svg"
+      },
+      {
+        "file": "pimlico.alt2.svg",
+        "commons": "pimlico.alt2.svg"
+      },
+      {
+        "file": "pimlico.jpg",
+        "commons": "pimlico.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Warwick",
+    "region": "Australia",
+    "lat": -31.839,
+    "lon": 115.809,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/au/media/coats/warwick.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:415x600:2b43823e08bd4946",
+    "alternatives": [
+      {
+        "file": "warwick.jpg",
+        "commons": "warwick.jpg"
       }
     ]
   },
