@@ -63,31 +63,6 @@
     ]
   },
   {
-    "name": "Avellaneda",
-    "region": "Partido de Avellaneda",
-    "lat": -34.6625,
-    "lon": -58.367777777,
-    "file": "Escudo de Avellaneda, Santa Fe.svg",
-    "flagFile": "Bandera del Municipio de Avellaneda (Santa Fe).svg",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/avellaneda.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dbc010c55233888d",
-    "alternatives": [
-      {
-        "file": "avellaneda.svg",
-        "commons": "avellaneda.svg"
-      },
-      {
-        "file": "avellaneda.alt1.svg",
-        "commons": "avellaneda.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Bella Vista",
     "region": "Departamento Bella Vista",
     "lat": -28.5073653,
@@ -147,31 +122,6 @@
       {
         "file": "brandsen.alt1.svg",
         "commons": "brandsen.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Campana",
-    "region": "Provincia de Buenos Aires",
-    "lat": -34.133333333,
-    "lon": -58.866666666,
-    "file": "Escudo del Partido de Campana.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/campana.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:01b2bba6ebcccc8d",
-    "alternatives": [
-      {
-        "file": "campana.svg",
-        "commons": "campana.svg"
-      },
-      {
-        "file": "campana.alt3.svg",
-        "commons": "campana.alt3.svg"
       }
     ]
   },
@@ -392,27 +342,6 @@
     ]
   },
   {
-    "name": "Guernica",
-    "region": "Presidente Perón",
-    "lat": -34.916666666,
-    "lon": -58.383333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/guernica.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9de2e07e59f0fda3",
-    "alternatives": [
-      {
-        "file": "guernica.svg",
-        "commons": "guernica.svg"
-      }
-    ]
-  },
-  {
     "name": "Libertad",
     "region": "Partido de Merlo",
     "lat": -34.692,
@@ -442,27 +371,6 @@
     ]
   },
   {
-    "name": "Libertador General San Martín",
-    "region": "Departamento Ledesma",
-    "lat": -23.8,
-    "lon": -64.783333333,
-    "file": "",
-    "flagFile": "Bandera muni.jpg",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/libertador-general-san-martin.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:680d3ff63b4653dc",
-    "alternatives": [
-      {
-        "file": "libertador-general-san-martin.svg",
-        "commons": "libertador-general-san-martin.svg"
-      }
-    ]
-  },
-  {
     "name": "Monte Caseros",
     "region": "Departamento Monte Caseros",
     "lat": -30.25,
@@ -480,48 +388,6 @@
       {
         "file": "monte-caseros.svg",
         "commons": "monte-caseros.svg"
-      }
-    ]
-  },
-  {
-    "name": "Montecarlo",
-    "region": "Departamento Montecarlo",
-    "lat": -26.5662,
-    "lon": -54.757,
-    "file": "Escudo de la Municipalidad de Montecarlo.jpg",
-    "flagFile": "Bandera de Montecarlo (Montecarlo, Misiones, Argentina).jpg",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/montecarlo.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c0f49dc92c7fc5c5",
-    "alternatives": [
-      {
-        "file": "montecarlo.svg",
-        "commons": "montecarlo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Paraná",
-    "region": "Departamento Paraná",
-    "lat": -31.733055555,
-    "lon": -60.529722222,
-    "file": "Escudo de Paraná, Entre Ríos.svg",
-    "flagFile": "Bandera de Paraná, Entre Ríos.svg",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/parana.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0842e213ca3c53c3",
-    "alternatives": [
-      {
-        "file": "parana.svg",
-        "commons": "parana.svg"
       }
     ]
   },
@@ -656,60 +522,6 @@
       {
         "file": "salto.svg",
         "commons": "salto.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Antonio de Areco",
-    "region": "Partido de San Antonio de Areco",
-    "lat": -34.25,
-    "lon": -59.46666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/san-antonio-de-areco.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:bf9dc6631689d15c",
-    "alternatives": [
-      {
-        "file": "san-antonio-de-areco.svg",
-        "commons": "san-antonio-de-areco.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Francisco",
-    "region": "Departamento San Justo",
-    "lat": -31.435555555,
-    "lon": -62.071388888,
-    "file": "Escudo municipal de San Francisco (Córdoba, Argentina).png",
-    "flagFile": "Bandera de San Francisco (Córdoba).png",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/san-francisco.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:87fb00eb1998a93c",
-    "alternatives": [
-      {
-        "file": "san-francisco.alt4.svg",
-        "commons": "san-francisco.alt4.svg"
-      },
-      {
-        "file": "san-francisco.svg",
-        "commons": "san-francisco.svg"
-      },
-      {
-        "file": "san-francisco.alt2.svg",
-        "commons": "san-francisco.alt2.svg"
-      },
-      {
-        "file": "san-francisco.alt1.svg",
-        "commons": "san-francisco.alt1.svg"
       }
     ]
   },
@@ -907,27 +719,6 @@
       {
         "file": "acceso-norte.alt1.svg",
         "commons": "acceso-norte.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Andacollo",
-    "region": "Departamento Minas",
-    "lat": -37.166666666,
-    "lon": -70.666666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/andacollo.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:58d1cb17f6bb7d00",
-    "alternatives": [
-      {
-        "file": "andacollo.alt1.svg",
-        "commons": "andacollo.alt1.svg"
       }
     ]
   },
@@ -1270,60 +1061,6 @@
     ]
   },
   {
-    "name": "Batavia",
-    "region": "Departamento Gobernador Dupuy",
-    "lat": -34.78333333,
-    "lon": -65.68333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/batavia.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:eab08dc3f4024cfd",
-    "alternatives": [
-      {
-        "file": "batavia.alt3.svg",
-        "commons": "batavia.alt3.svg"
-      },
-      {
-        "file": "batavia.alt1.svg",
-        "commons": "batavia.alt1.svg"
-      },
-      {
-        "file": "batavia.svg",
-        "commons": "batavia.svg"
-      }
-    ]
-  },
-  {
-    "name": "Beltrán",
-    "region": "Ciudad de Santiago del Estero",
-    "lat": -27.83333333,
-    "lon": -64.06666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/beltran.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dad4b77cda378069",
-    "alternatives": [
-      {
-        "file": "beltran.alt1.svg",
-        "commons": "beltran.alt1.svg"
-      },
-      {
-        "file": "beltran.svg",
-        "commons": "beltran.svg"
-      }
-    ]
-  },
-  {
     "name": "Belén",
     "region": "Departamento Belén",
     "lat": -27.65,
@@ -1401,20 +1138,20 @@
         "commons": "berna.alt3.svg"
       },
       {
-        "file": "berna.alt2.svg",
-        "commons": "berna.alt2.svg"
-      },
-      {
-        "file": "berna.alt4.svg",
-        "commons": "berna.alt4.svg"
-      },
-      {
-        "file": "berna.alt1.svg",
-        "commons": "berna.alt1.svg"
-      },
-      {
         "file": "berna.svg",
         "commons": "berna.svg"
+      },
+      {
+        "file": "berna.alt1.png",
+        "commons": "berna.alt1.png"
+      },
+      {
+        "file": "berna.alt2.png",
+        "commons": "berna.alt2.png"
+      },
+      {
+        "file": "berna.alt4.png",
+        "commons": "berna.alt4.png"
       }
     ]
   },
@@ -1645,27 +1382,6 @@
     ]
   },
   {
-    "name": "Capitán Bermúdez",
-    "region": "Departamento San Lorenzo",
-    "lat": -32.816666666,
-    "lon": -60.716666666,
-    "file": "Escudo de Capitán Bermúdez, Santa Fe.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/capitan-bermudez.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2898d9a2c71ebb5a",
-    "alternatives": [
-      {
-        "file": "capitan-bermudez.alt1.svg",
-        "commons": "capitan-bermudez.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Capivara",
     "region": "Departamento San Cristóbal",
     "lat": -30.46,
@@ -1683,27 +1399,6 @@
       {
         "file": "capivara.alt1.svg",
         "commons": "capivara.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Carlos Casares",
-    "region": "Provincia de Buenos Aires",
-    "lat": -35.616666666,
-    "lon": -61.366666666,
-    "file": "Escudo del Partido de Carlos Casares.svg",
-    "flagFile": "Bandera del Partido de Carlos Casares.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/carlos-casares.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:da3f21989e02f388",
-    "alternatives": [
-      {
-        "file": "carlos-casares.alt1.svg",
-        "commons": "carlos-casares.alt1.svg"
       }
     ]
   },
@@ -2055,39 +1750,6 @@
     ]
   },
   {
-    "name": "Colmena",
-    "region": "Departamento Vera",
-    "lat": -28.7619,
-    "lon": -60.0889,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/colmena.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ff139a7b779e2e60",
-    "alternatives": [
-      {
-        "file": "colmena.alt2.svg",
-        "commons": "colmena.alt2.svg"
-      },
-      {
-        "file": "colmena.alt1.svg",
-        "commons": "colmena.alt1.svg"
-      },
-      {
-        "file": "colmena.alt3.svg",
-        "commons": "colmena.alt3.svg"
-      },
-      {
-        "file": "colmena.svg",
-        "commons": "colmena.svg"
-      }
-    ]
-  },
-  {
     "name": "Colonia del Valle",
     "region": "Departamento Capayán",
     "lat": -28.65,
@@ -2302,60 +1964,6 @@
     ]
   },
   {
-    "name": "Concepción",
-    "region": "Departamento Concepción",
-    "lat": -28.3930294,
-    "lon": -57.8868493,
-    "file": "",
-    "flagFile": "Bandera de Concepción (Tucumán).jpg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/concepcion.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9b4335709d05f06d",
-    "alternatives": [
-      {
-        "file": "concepcion.alt1.svg",
-        "commons": "concepcion.alt1.svg"
-      },
-      {
-        "file": "concepcion.svg",
-        "commons": "concepcion.svg"
-      },
-      {
-        "file": "concepcion.alt2.svg",
-        "commons": "concepcion.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Confederación Argentina",
-    "region": "Argentina",
-    "lat": -31.732222222,
-    "lon": -60.528611111,
-    "file": "Coat of Arms of the Argentine Confederation (Variant).svg",
-    "flagFile": "Flag of the Argentine Confederation.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/confederacion-argentina.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:48eab7779020fe34",
-    "alternatives": [
-      {
-        "file": "confederacion-argentina.svg",
-        "commons": "confederacion-argentina.svg"
-      },
-      {
-        "file": "confederacion-argentina.alt1.svg",
-        "commons": "confederacion-argentina.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Conhelo",
     "region": "Provincia de La Pampa",
     "lat": -36.01666667,
@@ -2528,39 +2136,6 @@
     ]
   },
   {
-    "name": "Curuzú Cuatiá",
-    "region": "Departamento Curuzú Cuatiá",
-    "lat": -29.783333333,
-    "lon": -58.083333333,
-    "file": "Escudo de Curuzú Cuatiá.svg",
-    "flagFile": "Bandera del Municipio de Curuzú Cuatiá.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/curuzu-cuatia.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:edd73de5943b5174",
-    "alternatives": [
-      {
-        "file": "curuzu-cuatia.alt1.svg",
-        "commons": "curuzu-cuatia.alt1.svg"
-      },
-      {
-        "file": "curuzu-cuatia.alt3.svg",
-        "commons": "curuzu-cuatia.alt3.svg"
-      },
-      {
-        "file": "curuzu-cuatia.alt4.jpg",
-        "commons": "curuzu-cuatia.alt4.jpg"
-      },
-      {
-        "file": "curuzu-cuatia.alt2.jpg",
-        "commons": "curuzu-cuatia.alt2.jpg"
-      }
-    ]
-  },
-  {
     "name": "Córdoba",
     "region": "Departamento Capital",
     "lat": -31.416666666,
@@ -2576,10 +2151,6 @@
     "contentHash": "svg:SVG:be36b656eb0f181e",
     "alternatives": [
       {
-        "file": "cordoba.alt1.svg",
-        "commons": "cordoba.alt1.svg"
-      },
-      {
         "file": "cordoba.alt4.svg",
         "commons": "cordoba.alt4.svg"
       },
@@ -2588,8 +2159,12 @@
         "commons": "cordoba.svg"
       },
       {
-        "file": "cordoba.alt2.svg",
-        "commons": "cordoba.alt2.svg"
+        "file": "cordoba.alt1.png",
+        "commons": "cordoba.alt1.png"
+      },
+      {
+        "file": "cordoba.alt2.png",
+        "commons": "cordoba.alt2.png"
       }
     ]
   },
@@ -2753,31 +2328,6 @@
       {
         "file": "dragones.alt1.svg",
         "commons": "dragones.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "El Alto",
-    "region": "Provincia de Catamarca",
-    "lat": -28.3,
-    "lon": -65.36666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/el-alto.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d7c8ec58fd9e41aa",
-    "alternatives": [
-      {
-        "file": "el-alto.alt1.svg",
-        "commons": "el-alto.alt1.svg"
-      },
-      {
-        "file": "el-alto.alt1.jpg",
-        "commons": "el-alto.alt1.jpg"
       }
     ]
   },
@@ -3276,35 +2826,6 @@
     ]
   },
   {
-    "name": "Fraga",
-    "region": "Departamento Coronel Pringles",
-    "lat": -33.5,
-    "lon": -65.8,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/fraga.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:334f887aef85d21a",
-    "alternatives": [
-      {
-        "file": "fraga.alt2.svg",
-        "commons": "fraga.alt2.svg"
-      },
-      {
-        "file": "fraga.svg",
-        "commons": "fraga.svg"
-      },
-      {
-        "file": "fraga.alt1.svg",
-        "commons": "fraga.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Freyre",
     "region": "Departamento San Justo",
     "lat": -31.165022,
@@ -3439,39 +2960,6 @@
       {
         "file": "gaiman.alt1.svg",
         "commons": "gaiman.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Garibaldi",
-    "region": "Departamento Castellanos",
-    "lat": -31.65,
-    "lon": -61.8167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/garibaldi.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6b089adec98860a7",
-    "alternatives": [
-      {
-        "file": "garibaldi.alt3.svg",
-        "commons": "garibaldi.alt3.svg"
-      },
-      {
-        "file": "garibaldi.svg",
-        "commons": "garibaldi.svg"
-      },
-      {
-        "file": "garibaldi.alt4.svg",
-        "commons": "garibaldi.alt4.svg"
-      },
-      {
-        "file": "garibaldi.alt2.svg",
-        "commons": "garibaldi.alt2.svg"
       }
     ]
   },
@@ -4178,60 +3666,6 @@
     ]
   },
   {
-    "name": "La Laguna",
-    "region": "Departamento General San Martín",
-    "lat": -32.799866666,
-    "lon": -63.251408333,
-    "file": "",
-    "flagFile": "Bandera de La Laguna.png",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/la-laguna.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b5600136521dbce0",
-    "alternatives": [
-      {
-        "file": "la-laguna.alt1.svg",
-        "commons": "la-laguna.alt1.svg"
-      },
-      {
-        "file": "la-laguna.alt2.svg",
-        "commons": "la-laguna.alt2.svg"
-      },
-      {
-        "file": "la-laguna.alt3.svg",
-        "commons": "la-laguna.alt3.svg"
-      },
-      {
-        "file": "la-laguna.svg",
-        "commons": "la-laguna.svg"
-      }
-    ]
-  },
-  {
-    "name": "La Maroma",
-    "region": "Departamento Gobernador Dupuy",
-    "lat": -35.2,
-    "lon": -66.35,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/la-maroma.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9c0c45cc8a508bbf",
-    "alternatives": [
-      {
-        "file": "la-maroma.svg",
-        "commons": "la-maroma.svg"
-      }
-    ]
-  },
-  {
     "name": "La Matanza",
     "region": "Provincia de Buenos Aires",
     "lat": -34.716666666,
@@ -4391,39 +3825,6 @@
       {
         "file": "las-bayas.alt1.svg",
         "commons": "las-bayas.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Las Palmas",
-    "region": "Departamento Bermejo",
-    "lat": -27.06666667,
-    "lon": -58.7,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/las-palmas.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3d04616b03531af3",
-    "alternatives": [
-      {
-        "file": "las-palmas.alt3.svg",
-        "commons": "las-palmas.alt3.svg"
-      },
-      {
-        "file": "las-palmas.svg",
-        "commons": "las-palmas.svg"
-      },
-      {
-        "file": "las-palmas.alt4.svg",
-        "commons": "las-palmas.alt4.svg"
-      },
-      {
-        "file": "las-palmas.alt5.svg",
-        "commons": "las-palmas.alt5.svg"
       }
     ]
   },
@@ -4738,35 +4139,6 @@
     ]
   },
   {
-    "name": "Margarita",
-    "region": "Departamento Vera",
-    "lat": -29.692,
-    "lon": -60.252,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/margarita.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8c0ece803267af8a",
-    "alternatives": [
-      {
-        "file": "margarita.alt2.svg",
-        "commons": "margarita.alt2.svg"
-      },
-      {
-        "file": "margarita.svg",
-        "commons": "margarita.svg"
-      },
-      {
-        "file": "margarita.alt1.svg",
-        "commons": "margarita.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Mariano Moreno",
     "region": "Departamento Zapala",
     "lat": -38.763612,
@@ -4792,39 +4164,6 @@
     ]
   },
   {
-    "name": "María Teresa",
-    "region": "Departamento General López",
-    "lat": -34.0167,
-    "lon": -61.9,
-    "file": "",
-    "flagFile": "Bandera de María Teresa.png",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/maria-teresa.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:11c18af355f064e5",
-    "alternatives": [
-      {
-        "file": "maria-teresa.alt2.svg",
-        "commons": "maria-teresa.alt2.svg"
-      },
-      {
-        "file": "maria-teresa.svg",
-        "commons": "maria-teresa.svg"
-      },
-      {
-        "file": "maria-teresa.alt1.svg",
-        "commons": "maria-teresa.alt1.svg"
-      },
-      {
-        "file": "maria-teresa.alt4.svg",
-        "commons": "maria-teresa.alt4.svg"
-      }
-    ]
-  },
-  {
     "name": "Melchor Romero",
     "region": "Partido de La Plata",
     "lat": -34.9492,
@@ -4842,31 +4181,6 @@
       {
         "file": "melchor-romero.alt1.svg",
         "commons": "melchor-romero.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mendoza",
-    "region": "Departamento Capital",
-    "lat": -32.889722222,
-    "lon": -68.844444444,
-    "file": "Escudo de la Ciudad de Mendoza.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/mendoza.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:78365177842e2af3",
-    "alternatives": [
-      {
-        "file": "mendoza.svg",
-        "commons": "mendoza.svg"
-      },
-      {
-        "file": "mendoza.alt1.svg",
-        "commons": "mendoza.alt1.svg"
       }
     ]
   },
@@ -4938,56 +4252,6 @@
       {
         "file": "nazareno.alt1.svg",
         "commons": "nazareno.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nelson",
-    "region": "Departamento de La Capital",
-    "lat": -31.2667,
-    "lon": -60.75,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/nelson.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2fc887fc5bfe3ec3",
-    "alternatives": [
-      {
-        "file": "nelson.svg",
-        "commons": "nelson.svg"
-      },
-      {
-        "file": "nelson.alt1.svg",
-        "commons": "nelson.alt1.svg"
-      },
-      {
-        "file": "nelson.alt2.svg",
-        "commons": "nelson.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nueva Francia",
-    "region": "Departamento Silípica",
-    "lat": -28.18333333,
-    "lon": -64.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/nueva-francia.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:29608587b4077313",
-    "alternatives": [
-      {
-        "file": "nueva-francia.alt1.svg",
-        "commons": "nueva-francia.alt1.svg"
       }
     ]
   },
@@ -5072,27 +4336,6 @@
       {
         "file": "osvaldo-magnasco.svg",
         "commons": "osvaldo-magnasco.svg"
-      }
-    ]
-  },
-  {
-    "name": "Parera",
-    "region": "Departamento Rancul",
-    "lat": -35.1465812,
-    "lon": -64.5020072,
-    "file": "Escudo de Parera.svg",
-    "flagFile": "Bandera de Parera, La Pampa.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/parera.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:df137aaf2eed4460",
-    "alternatives": [
-      {
-        "file": "parera.alt1.svg",
-        "commons": "parera.alt1.svg"
       }
     ]
   },
@@ -5290,48 +4533,6 @@
     ]
   },
   {
-    "name": "Partido de Olavarría",
-    "region": "Provincia de Buenos Aires",
-    "lat": -35.7,
-    "lon": -63,
-    "file": "Escudo del Partido de Olavarría.svg",
-    "flagFile": "Bandera de Olavarría (de todo el Partido-Municipio de Olavarría) - Free license.jpg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-olavarria.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3391dbd70b6c66d0",
-    "alternatives": [
-      {
-        "file": "partido-de-olavarria.alt1.svg",
-        "commons": "partido-de-olavarria.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de Patagones",
-    "region": "Provincia de Buenos Aires",
-    "lat": -40.816666666,
-    "lon": -63,
-    "file": "Escudo del Partido de Patagones.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-patagones.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:89255b2407c8d3ad",
-    "alternatives": [
-      {
-        "file": "partido-de-patagones.alt1.svg",
-        "commons": "partido-de-patagones.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Partido de Rauch",
     "region": "Provincia de Buenos Aires",
     "lat": -36.766666666,
@@ -5349,27 +4550,6 @@
       {
         "file": "partido-de-rauch.alt1.svg",
         "commons": "partido-de-rauch.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de San Antonio de Areco",
-    "region": "Provincia de Buenos Aires",
-    "lat": -34.25,
-    "lon": -59.466666666,
-    "file": "Escudo del Partido de San Antonio de Areco.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-san-antonio-de-areco.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:bf9dc6631689d15c",
-    "alternatives": [
-      {
-        "file": "partido-de-san-antonio-de-areco.alt1.svg",
-        "commons": "partido-de-san-antonio-de-areco.alt1.svg"
       }
     ]
   },
@@ -5510,12 +4690,12 @@
         "commons": "pilar.alt2.svg"
       },
       {
-        "file": "pilar.alt1.svg",
-        "commons": "pilar.alt1.svg"
-      },
-      {
         "file": "pilar.alt3.svg",
         "commons": "pilar.alt3.svg"
+      },
+      {
+        "file": "pilar.alt1.png",
+        "commons": "pilar.alt1.png"
       }
     ]
   },
@@ -5778,31 +4958,6 @@
       {
         "file": "provincia-de-jujuy.alt1.svg",
         "commons": "provincia-de-jujuy.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Provincia de La Pampa",
-    "region": "Argentina",
-    "lat": -36.616666666,
-    "lon": -64.283333333,
-    "file": "Escudo de la Provincia de La Pampa.svg",
-    "flagFile": "Bandera de la Provincia de La Pampa.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/provincia-de-la-pampa.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e68537e32c90df98",
-    "alternatives": [
-      {
-        "file": "provincia-de-la-pampa.alt1.svg",
-        "commons": "provincia-de-la-pampa.alt1.svg"
-      },
-      {
-        "file": "provincia-de-la-pampa.svg",
-        "commons": "provincia-de-la-pampa.svg"
       }
     ]
   },
@@ -6327,35 +5482,6 @@
     ]
   },
   {
-    "name": "Rincón",
-    "region": "Departamento Pomán",
-    "lat": -28.22138889,
-    "lon": -66.14361111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/rincon.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b274760e9490a82f",
-    "alternatives": [
-      {
-        "file": "rincon.alt1.svg",
-        "commons": "rincon.alt1.svg"
-      },
-      {
-        "file": "rincon.alt2.svg",
-        "commons": "rincon.alt2.svg"
-      },
-      {
-        "file": "rincon.svg",
-        "commons": "rincon.svg"
-      }
-    ]
-  },
-  {
     "name": "Rincón de Los Sauces",
     "region": "Departamento Pehuenches",
     "lat": -37.390277777,
@@ -6419,39 +5545,6 @@
     ]
   },
   {
-    "name": "Rojas",
-    "region": "Provincia de Buenos Aires",
-    "lat": -34.2,
-    "lon": -60.733333333,
-    "file": "Escudo del Partido de Rojas.svg",
-    "flagFile": "Bandera del Partido de Rojas.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/rojas.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d7704ad62369b411",
-    "alternatives": [
-      {
-        "file": "rojas.alt1.svg",
-        "commons": "rojas.alt1.svg"
-      },
-      {
-        "file": "rojas.alt2.svg",
-        "commons": "rojas.alt2.svg"
-      },
-      {
-        "file": "rojas.alt3.svg",
-        "commons": "rojas.alt3.svg"
-      },
-      {
-        "file": "rojas.svg",
-        "commons": "rojas.svg"
-      }
-    ]
-  },
-  {
     "name": "Rosario",
     "region": "Departamento Rosario",
     "lat": -32.9575,
@@ -6481,35 +5574,6 @@
       {
         "file": "rosario.alt2.svg",
         "commons": "rosario.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Rueda",
-    "region": "Departamento Constitución",
-    "lat": -33.3333,
-    "lon": -60.45,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/rueda.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5c95a458f3940e0",
-    "alternatives": [
-      {
-        "file": "rueda.alt1.svg",
-        "commons": "rueda.alt1.svg"
-      },
-      {
-        "file": "rueda.alt2.svg",
-        "commons": "rueda.alt2.svg"
-      },
-      {
-        "file": "rueda.svg",
-        "commons": "rueda.svg"
       }
     ]
   },
@@ -6669,122 +5733,6 @@
       {
         "file": "san-antonio-de-los-cobres.alt1.svg",
         "commons": "san-antonio-de-los-cobres.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Fernando",
-    "region": "Departamento Belén",
-    "lat": -27.33333333,
-    "lon": -66.91666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/san-fernando.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:902f0a0ec612a3fc",
-    "alternatives": [
-      {
-        "file": "san-fernando.alt1.svg",
-        "commons": "san-fernando.alt1.svg"
-      },
-      {
-        "file": "san-fernando.svg",
-        "commons": "san-fernando.svg"
-      },
-      {
-        "file": "san-fernando.alt2.svg",
-        "commons": "san-fernando.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Juan",
-    "region": "Departamento Capital",
-    "lat": -31.5375,
-    "lon": -68.536388888,
-    "file": "Escudo de la Ciudad de San Juan (Argentina).svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/san-juan.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6c6a73d25257a736",
-    "alternatives": [
-      {
-        "file": "san-juan.alt1.svg",
-        "commons": "san-juan.alt1.svg"
-      },
-      {
-        "file": "san-juan.alt1.jpg",
-        "commons": "san-juan.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Lorenzo",
-    "region": "Departamento San Lorenzo",
-    "lat": -32.75,
-    "lon": -60.733333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/san-lorenzo.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1379d8fd4adefd61",
-    "alternatives": [
-      {
-        "file": "san-lorenzo.svg",
-        "commons": "san-lorenzo.svg"
-      },
-      {
-        "file": "san-lorenzo.alt2.svg",
-        "commons": "san-lorenzo.alt2.svg"
-      },
-      {
-        "file": "san-lorenzo.alt1.svg",
-        "commons": "san-lorenzo.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Martín",
-    "region": "Provincia de San Luis",
-    "lat": -32.41060632,
-    "lon": -65.675642896,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/san-martin.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2140b9c368fb285",
-    "alternatives": [
-      {
-        "file": "san-martin.alt2.svg",
-        "commons": "san-martin.alt2.svg"
-      },
-      {
-        "file": "san-martin.alt1.svg",
-        "commons": "san-martin.alt1.svg"
-      },
-      {
-        "file": "san-martin.alt5.svg",
-        "commons": "san-martin.alt5.svg"
-      },
-      {
-        "file": "san-martin.svg",
-        "commons": "san-martin.svg"
       }
     ]
   },
@@ -6967,16 +5915,16 @@
     "contentHash": "svg:SVG:b5bbb24cbacb5e89",
     "alternatives": [
       {
-        "file": "santa-fe.alt1.svg",
-        "commons": "santa-fe.alt1.svg"
-      },
-      {
         "file": "santa-fe.alt2.svg",
         "commons": "santa-fe.alt2.svg"
       },
       {
         "file": "santa-fe.svg",
         "commons": "santa-fe.svg"
+      },
+      {
+        "file": "santa-fe.alt1.png",
+        "commons": "santa-fe.alt1.png"
       }
     ]
   },
@@ -6996,16 +5944,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "santa-lucia.alt5.svg",
-        "commons": "santa-lucia.alt5.svg"
-      },
-      {
         "file": "santa-lucia.alt3.svg",
         "commons": "santa-lucia.alt3.svg"
-      },
-      {
-        "file": "santa-lucia.alt2.svg",
-        "commons": "santa-lucia.alt2.svg"
       },
       {
         "file": "santa-lucia.alt4.svg",
@@ -7014,6 +5954,14 @@
       {
         "file": "santa-lucia.svg",
         "commons": "santa-lucia.svg"
+      },
+      {
+        "file": "santa-lucia.alt5.png",
+        "commons": "santa-lucia.alt5.png"
+      },
+      {
+        "file": "santa-lucia.alt2.png",
+        "commons": "santa-lucia.alt2.png"
       }
     ]
   },
@@ -7097,39 +6045,6 @@
       {
         "file": "selva.alt2.svg",
         "commons": "selva.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Soledad",
-    "region": "Departamento San Cristóbal",
-    "lat": -30.6167,
-    "lon": -60.9167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/soledad.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:34aa3600f9eb3c9d",
-    "alternatives": [
-      {
-        "file": "soledad.svg",
-        "commons": "soledad.svg"
-      },
-      {
-        "file": "soledad.alt1.svg",
-        "commons": "soledad.alt1.svg"
-      },
-      {
-        "file": "soledad.alt2.svg",
-        "commons": "soledad.alt2.svg"
-      },
-      {
-        "file": "soledad.alt3.svg",
-        "commons": "soledad.alt3.svg"
       }
     ]
   },
@@ -7259,39 +6174,6 @@
       {
         "file": "toba.svg",
         "commons": "toba.svg"
-      }
-    ]
-  },
-  {
-    "name": "Toledo",
-    "region": "Provincia de Córdoba",
-    "lat": -31.555833333,
-    "lon": -64.009444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/toledo.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5f5b486ef3e4f500",
-    "alternatives": [
-      {
-        "file": "toledo.alt1.svg",
-        "commons": "toledo.alt1.svg"
-      },
-      {
-        "file": "toledo.alt2.svg",
-        "commons": "toledo.alt2.svg"
-      },
-      {
-        "file": "toledo.alt3.svg",
-        "commons": "toledo.alt3.svg"
-      },
-      {
-        "file": "toledo.alt1.jpg",
-        "commons": "toledo.alt1.jpg"
       }
     ]
   },
@@ -7447,39 +6329,6 @@
     ]
   },
   {
-    "name": "Vera",
-    "region": "Departamento Vera",
-    "lat": -29.466666666,
-    "lon": -60.216666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/vera.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2bc94b23ccc4e89f",
-    "alternatives": [
-      {
-        "file": "vera.alt1.svg",
-        "commons": "vera.alt1.svg"
-      },
-      {
-        "file": "vera.alt2.svg",
-        "commons": "vera.alt2.svg"
-      },
-      {
-        "file": "vera.alt3.svg",
-        "commons": "vera.alt3.svg"
-      },
-      {
-        "file": "vera.alt1.jpg",
-        "commons": "vera.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Villa Ayacucho",
     "region": "Ciudad de General San Martín",
     "lat": -34.5911,
@@ -7518,27 +6367,6 @@
       {
         "file": "villa-bernardo-monteagudo.svg",
         "commons": "villa-bernardo-monteagudo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Villa Clara",
-    "region": "Departamento Villaguay",
-    "lat": -31.833333333,
-    "lon": -58.816666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/villa-clara.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d289478aa7a846fd",
-    "alternatives": [
-      {
-        "file": "villa-clara.alt1.svg",
-        "commons": "villa-clara.alt1.svg"
       }
     ]
   },
@@ -7921,27 +6749,6 @@
     ]
   },
   {
-    "name": "Villa del Prado",
-    "region": "Departamento Santa María",
-    "lat": -31.618055555,
-    "lon": -64.3875,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/villa-del-prado.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0314056b050a9951",
-    "alternatives": [
-      {
-        "file": "villa-del-prado.alt1.svg",
-        "commons": "villa-del-prado.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Villada",
     "region": "Departamento Caseros",
     "lat": -33.35,
@@ -8166,16 +6973,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "santa-lucia.alt5.svg",
-        "commons": "santa-lucia.alt5.svg"
-      },
-      {
         "file": "santa-lucia.alt3.svg",
         "commons": "santa-lucia.alt3.svg"
-      },
-      {
-        "file": "santa-lucia.alt2.svg",
-        "commons": "santa-lucia.alt2.svg"
       },
       {
         "file": "santa-lucia.alt4.svg",
@@ -8184,6 +6983,14 @@
       {
         "file": "santa-lucia.svg",
         "commons": "santa-lucia.svg"
+      },
+      {
+        "file": "santa-lucia.alt5.png",
+        "commons": "santa-lucia.alt5.png"
+      },
+      {
+        "file": "santa-lucia.alt2.png",
+        "commons": "santa-lucia.alt2.png"
       }
     ]
   },
@@ -8230,6 +7037,31 @@
     ]
   },
   {
+    "name": "Avellaneda",
+    "region": "Partido de Avellaneda",
+    "lat": -34.6625,
+    "lon": -58.367777777,
+    "file": "Escudo de Avellaneda, Santa Fe.svg",
+    "flagFile": "Bandera del Municipio de Avellaneda (Santa Fe).svg",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/avellaneda.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:593x800:ba2b5ff68c5031eb",
+    "alternatives": [
+      {
+        "file": "avellaneda.alt1.svg",
+        "commons": "avellaneda.alt1.svg"
+      },
+      {
+        "file": "avellaneda.png",
+        "commons": "avellaneda.png"
+      }
+    ]
+  },
+  {
     "name": "Añatuya",
     "region": "Departamento General Taboada",
     "lat": -28.466666666,
@@ -8268,6 +7100,31 @@
       {
         "file": "bernal.jpg",
         "commons": "bernal.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Campana",
+    "region": "Provincia de Buenos Aires",
+    "lat": -34.133333333,
+    "lon": -58.866666666,
+    "file": "Escudo del Partido de Campana.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/campana.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:629x800:1f90d2d97a4fb112",
+    "alternatives": [
+      {
+        "file": "campana.alt3.svg",
+        "commons": "campana.alt3.svg"
+      },
+      {
+        "file": "campana.png",
+        "commons": "campana.png"
       }
     ]
   },
@@ -8326,6 +7183,27 @@
     ]
   },
   {
+    "name": "Guernica",
+    "region": "Presidente Perón",
+    "lat": -34.916666666,
+    "lon": -58.383333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/guernica.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:780x800:3cecec01b4732988",
+    "alternatives": [
+      {
+        "file": "guernica.png",
+        "commons": "guernica.png"
+      }
+    ]
+  },
+  {
     "name": "Jardín América",
     "region": "Provincia de Misiones",
     "lat": -27.0428427,
@@ -8343,6 +7221,123 @@
       {
         "file": "jardin-america.alt1.jpg",
         "commons": "jardin-america.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Libertador General San Martín",
+    "region": "Departamento Ledesma",
+    "lat": -23.8,
+    "lon": -64.783333333,
+    "file": "",
+    "flagFile": "Bandera muni.jpg",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/libertador-general-san-martin.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:720x800:9de3ed4415d821c4",
+    "alternatives": [
+      {
+        "file": "libertador-general-san-martin.png",
+        "commons": "libertador-general-san-martin.png"
+      }
+    ]
+  },
+  {
+    "name": "Montecarlo",
+    "region": "Departamento Montecarlo",
+    "lat": -26.5662,
+    "lon": -54.757,
+    "file": "Escudo de la Municipalidad de Montecarlo.jpg",
+    "flagFile": "Bandera de Montecarlo (Montecarlo, Misiones, Argentina).jpg",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/montecarlo.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x768:077b1ed934f92da8",
+    "alternatives": [
+      {
+        "file": "montecarlo.png",
+        "commons": "montecarlo.png"
+      }
+    ]
+  },
+  {
+    "name": "Paraná",
+    "region": "Departamento Paraná",
+    "lat": -31.733055555,
+    "lon": -60.529722222,
+    "file": "Escudo de Paraná, Entre Ríos.svg",
+    "flagFile": "Bandera de Paraná, Entre Ríos.svg",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/parana.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:643x800:a9cf03634f7c3cff",
+    "alternatives": [
+      {
+        "file": "parana.png",
+        "commons": "parana.png"
+      }
+    ]
+  },
+  {
+    "name": "San Antonio de Areco",
+    "region": "Partido de San Antonio de Areco",
+    "lat": -34.25,
+    "lon": -59.46666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/san-antonio-de-areco.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:555x800:a541c0a540adc2e8",
+    "alternatives": [
+      {
+        "file": "san-antonio-de-areco.png",
+        "commons": "san-antonio-de-areco.png"
+      }
+    ]
+  },
+  {
+    "name": "San Francisco",
+    "region": "Departamento San Justo",
+    "lat": -31.435555555,
+    "lon": -62.071388888,
+    "file": "Escudo municipal de San Francisco (Córdoba, Argentina).png",
+    "flagFile": "Bandera de San Francisco (Córdoba).png",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/san-francisco.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:784x800:fd51f320d212082b",
+    "alternatives": [
+      {
+        "file": "san-francisco.alt4.svg",
+        "commons": "san-francisco.alt4.svg"
+      },
+      {
+        "file": "san-francisco.alt2.svg",
+        "commons": "san-francisco.alt2.svg"
+      },
+      {
+        "file": "san-francisco.alt1.svg",
+        "commons": "san-francisco.alt1.svg"
+      },
+      {
+        "file": "san-francisco.png",
+        "commons": "san-francisco.png"
       }
     ]
   },
@@ -8366,16 +7361,16 @@
         "commons": "san-pedro.alt1.svg"
       },
       {
-        "file": "san-pedro.alt3.svg",
-        "commons": "san-pedro.alt3.svg"
-      },
-      {
         "file": "san-pedro.alt4.svg",
         "commons": "san-pedro.alt4.svg"
       },
       {
         "file": "san-pedro.alt2.svg",
         "commons": "san-pedro.alt2.svg"
+      },
+      {
+        "file": "san-pedro.alt3.png",
+        "commons": "san-pedro.alt3.png"
       },
       {
         "file": "san-pedro.jpg",
@@ -8426,6 +7421,123 @@
     ]
   },
   {
+    "name": "Andacollo",
+    "region": "Departamento Minas",
+    "lat": -37.166666666,
+    "lon": -70.666666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/andacollo.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:511x800:7b24578ae4534cd3",
+    "alternatives": [
+      {
+        "file": "andacollo.alt1.png",
+        "commons": "andacollo.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Batavia",
+    "region": "Departamento Gobernador Dupuy",
+    "lat": -34.78333333,
+    "lon": -65.68333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/batavia.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x517:e407696b2e19c0c3",
+    "alternatives": [
+      {
+        "file": "batavia.alt3.svg",
+        "commons": "batavia.alt3.svg"
+      },
+      {
+        "file": "batavia.alt1.png",
+        "commons": "batavia.alt1.png"
+      },
+      {
+        "file": "batavia.png",
+        "commons": "batavia.png"
+      }
+    ]
+  },
+  {
+    "name": "Beltrán",
+    "region": "Ciudad de Santiago del Estero",
+    "lat": -27.83333333,
+    "lon": -64.06666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/beltran.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:716x800:62cc8e6750d72fb0",
+    "alternatives": [
+      {
+        "file": "beltran.png",
+        "commons": "beltran.png"
+      },
+      {
+        "file": "beltran.alt1.png",
+        "commons": "beltran.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Capitán Bermúdez",
+    "region": "Departamento San Lorenzo",
+    "lat": -32.816666666,
+    "lon": -60.716666666,
+    "file": "Escudo de Capitán Bermúdez, Santa Fe.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/capitan-bermudez.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:642x800:2433ba578b3780f4",
+    "alternatives": [
+      {
+        "file": "capitan-bermudez.alt1.png",
+        "commons": "capitan-bermudez.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Carlos Casares",
+    "region": "Provincia de Buenos Aires",
+    "lat": -35.616666666,
+    "lon": -61.366666666,
+    "file": "Escudo del Partido de Carlos Casares.svg",
+    "flagFile": "Bandera del Partido de Carlos Casares.svg",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/carlos-casares.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:521x800:c0942d224882984f",
+    "alternatives": [
+      {
+        "file": "carlos-casares.alt1.png",
+        "commons": "carlos-casares.alt1.png"
+      }
+    ]
+  },
+  {
     "name": "City Bell",
     "region": "Partido de La Plata",
     "lat": -34.866666666,
@@ -8468,6 +7580,39 @@
     ]
   },
   {
+    "name": "Colmena",
+    "region": "Departamento Vera",
+    "lat": -28.7619,
+    "lon": -60.0889,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/colmena.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:729x800:685215e9a369e2fc",
+    "alternatives": [
+      {
+        "file": "colmena.alt2.svg",
+        "commons": "colmena.alt2.svg"
+      },
+      {
+        "file": "colmena.alt1.svg",
+        "commons": "colmena.alt1.svg"
+      },
+      {
+        "file": "colmena.alt3.svg",
+        "commons": "colmena.alt3.svg"
+      },
+      {
+        "file": "colmena.png",
+        "commons": "colmena.png"
+      }
+    ]
+  },
+  {
     "name": "Colonia Polana",
     "region": "Provincia de Misiones",
     "lat": -26.9816972,
@@ -8489,6 +7634,31 @@
     ]
   },
   {
+    "name": "Confederación Argentina",
+    "region": "Argentina",
+    "lat": -31.732222222,
+    "lon": -60.528611111,
+    "file": "Coat of Arms of the Argentine Confederation (Variant).svg",
+    "flagFile": "Flag of the Argentine Confederation.svg",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/confederacion-argentina.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x753:a31419bdfc37f394",
+    "alternatives": [
+      {
+        "file": "confederacion-argentina.alt1.png",
+        "commons": "confederacion-argentina.alt1.png"
+      },
+      {
+        "file": "confederacion-argentina.png",
+        "commons": "confederacion-argentina.png"
+      }
+    ]
+  },
+  {
     "name": "Coronel Pringles",
     "region": "Partido de Coronel Pringles",
     "lat": -37.9851128,
@@ -8506,6 +7676,64 @@
       {
         "file": "coronel-pringles.jpg",
         "commons": "coronel-pringles.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Curuzú Cuatiá",
+    "region": "Departamento Curuzú Cuatiá",
+    "lat": -29.783333333,
+    "lon": -58.083333333,
+    "file": "Escudo de Curuzú Cuatiá.svg",
+    "flagFile": "Bandera del Municipio de Curuzú Cuatiá.svg",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/curuzu-cuatia.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:605x800:6356abba01b649c6",
+    "alternatives": [
+      {
+        "file": "curuzu-cuatia.alt1.svg",
+        "commons": "curuzu-cuatia.alt1.svg"
+      },
+      {
+        "file": "curuzu-cuatia.alt3.png",
+        "commons": "curuzu-cuatia.alt3.png"
+      },
+      {
+        "file": "curuzu-cuatia.alt4.jpg",
+        "commons": "curuzu-cuatia.alt4.jpg"
+      },
+      {
+        "file": "curuzu-cuatia.alt2.jpg",
+        "commons": "curuzu-cuatia.alt2.jpg"
+      }
+    ]
+  },
+  {
+    "name": "El Alto",
+    "region": "Provincia de Catamarca",
+    "lat": -28.3,
+    "lon": -65.36666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/el-alto.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:575x800:42eb82d0ef2d5fbf",
+    "alternatives": [
+      {
+        "file": "el-alto.alt1.png",
+        "commons": "el-alto.alt1.png"
+      },
+      {
+        "file": "el-alto.alt1.jpg",
+        "commons": "el-alto.alt1.jpg"
       }
     ]
   },
@@ -8602,6 +7830,93 @@
     ]
   },
   {
+    "name": "La Laguna",
+    "region": "Departamento General San Martín",
+    "lat": -32.799866666,
+    "lon": -63.251408333,
+    "file": "",
+    "flagFile": "Bandera de La Laguna.png",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/la-laguna.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:563x800:9b365304555f9a12",
+    "alternatives": [
+      {
+        "file": "la-laguna.alt1.svg",
+        "commons": "la-laguna.alt1.svg"
+      },
+      {
+        "file": "la-laguna.alt2.svg",
+        "commons": "la-laguna.alt2.svg"
+      },
+      {
+        "file": "la-laguna.alt3.svg",
+        "commons": "la-laguna.alt3.svg"
+      },
+      {
+        "file": "la-laguna.png",
+        "commons": "la-laguna.png"
+      }
+    ]
+  },
+  {
+    "name": "La Maroma",
+    "region": "Departamento Gobernador Dupuy",
+    "lat": -35.2,
+    "lon": -66.35,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/la-maroma.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:605x800:7a11315f42ba190d",
+    "alternatives": [
+      {
+        "file": "la-maroma.png",
+        "commons": "la-maroma.png"
+      }
+    ]
+  },
+  {
+    "name": "Las Palmas",
+    "region": "Departamento Bermejo",
+    "lat": -27.06666667,
+    "lon": -58.7,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/las-palmas.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:741x800:db1176e223cd75eb",
+    "alternatives": [
+      {
+        "file": "las-palmas.alt4.svg",
+        "commons": "las-palmas.alt4.svg"
+      },
+      {
+        "file": "las-palmas.alt5.svg",
+        "commons": "las-palmas.alt5.svg"
+      },
+      {
+        "file": "las-palmas.png",
+        "commons": "las-palmas.png"
+      },
+      {
+        "file": "las-palmas.alt3.png",
+        "commons": "las-palmas.alt3.png"
+      }
+    ]
+  },
+  {
     "name": "Los Blancos",
     "region": "Provincia de Salta",
     "lat": -23.6,
@@ -8639,6 +7954,206 @@
     ]
   },
   {
+    "name": "Margarita",
+    "region": "Departamento Vera",
+    "lat": -29.692,
+    "lon": -60.252,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/margarita.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:546x800:c21ed88efa4b1087",
+    "alternatives": [
+      {
+        "file": "margarita.alt2.svg",
+        "commons": "margarita.alt2.svg"
+      },
+      {
+        "file": "margarita.alt1.png",
+        "commons": "margarita.alt1.png"
+      },
+      {
+        "file": "margarita.png",
+        "commons": "margarita.png"
+      }
+    ]
+  },
+  {
+    "name": "María Teresa",
+    "region": "Departamento General López",
+    "lat": -34.0167,
+    "lon": -61.9,
+    "file": "",
+    "flagFile": "Bandera de María Teresa.png",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/maria-teresa.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:649x800:1ed0ff58e97145f2",
+    "alternatives": [
+      {
+        "file": "maria-teresa.alt4.svg",
+        "commons": "maria-teresa.alt4.svg"
+      },
+      {
+        "file": "maria-teresa.alt2.png",
+        "commons": "maria-teresa.alt2.png"
+      },
+      {
+        "file": "maria-teresa.png",
+        "commons": "maria-teresa.png"
+      },
+      {
+        "file": "maria-teresa.alt1.png",
+        "commons": "maria-teresa.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Mendoza",
+    "region": "Departamento Capital",
+    "lat": -32.889722222,
+    "lon": -68.844444444,
+    "file": "Escudo de la Ciudad de Mendoza.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/mendoza.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x789:fb7ea0fc52d872ac",
+    "alternatives": [
+      {
+        "file": "mendoza.alt1.svg",
+        "commons": "mendoza.alt1.svg"
+      },
+      {
+        "file": "mendoza.png",
+        "commons": "mendoza.png"
+      }
+    ]
+  },
+  {
+    "name": "Nelson",
+    "region": "Departamento de La Capital",
+    "lat": -31.2667,
+    "lon": -60.75,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/nelson.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:538x800:4542ca8837a17d7a",
+    "alternatives": [
+      {
+        "file": "nelson.alt1.svg",
+        "commons": "nelson.alt1.svg"
+      },
+      {
+        "file": "nelson.alt2.svg",
+        "commons": "nelson.alt2.svg"
+      },
+      {
+        "file": "nelson.png",
+        "commons": "nelson.png"
+      }
+    ]
+  },
+  {
+    "name": "Nueva Francia",
+    "region": "Departamento Silípica",
+    "lat": -28.18333333,
+    "lon": -64.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/nueva-francia.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:617x800:00f755cdcc4648a7",
+    "alternatives": [
+      {
+        "file": "nueva-francia.alt1.png",
+        "commons": "nueva-francia.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Parera",
+    "region": "Departamento Rancul",
+    "lat": -35.1465812,
+    "lon": -64.5020072,
+    "file": "Escudo de Parera.svg",
+    "flagFile": "Bandera de Parera, La Pampa.svg",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/parera.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:716x800:221875b232bfdbf2",
+    "alternatives": [
+      {
+        "file": "parera.alt1.png",
+        "commons": "parera.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Partido de Olavarría",
+    "region": "Provincia de Buenos Aires",
+    "lat": -35.7,
+    "lon": -63,
+    "file": "Escudo del Partido de Olavarría.svg",
+    "flagFile": "Bandera de Olavarría (de todo el Partido-Municipio de Olavarría) - Free license.jpg",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/partido-de-olavarria.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:703x800:4bdc2f0604136b02",
+    "alternatives": [
+      {
+        "file": "partido-de-olavarria.alt1.png",
+        "commons": "partido-de-olavarria.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Partido de Patagones",
+    "region": "Provincia de Buenos Aires",
+    "lat": -40.816666666,
+    "lon": -63,
+    "file": "Escudo del Partido de Patagones.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/partido-de-patagones.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:553x800:796376027677ce78",
+    "alternatives": [
+      {
+        "file": "partido-de-patagones.alt1.png",
+        "commons": "partido-de-patagones.alt1.png"
+      }
+    ]
+  },
+  {
     "name": "Partido de Quilmes",
     "region": "Provincia de Buenos Aires",
     "lat": -34.716666666,
@@ -8660,6 +8175,27 @@
       {
         "file": "partido-de-quilmes.alt1.jpg",
         "commons": "partido-de-quilmes.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Partido de San Antonio de Areco",
+    "region": "Provincia de Buenos Aires",
+    "lat": -34.25,
+    "lon": -59.466666666,
+    "file": "Escudo del Partido de San Antonio de Areco.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/partido-de-san-antonio-de-areco.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:555x800:a541c0a540adc2e8",
+    "alternatives": [
+      {
+        "file": "partido-de-san-antonio-de-areco.alt1.png",
+        "commons": "partido-de-san-antonio-de-areco.alt1.png"
       }
     ]
   },
@@ -8689,6 +8225,31 @@
       {
         "file": "profundidad.alt1.jpg",
         "commons": "profundidad.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Provincia de La Pampa",
+    "region": "Argentina",
+    "lat": -36.616666666,
+    "lon": -64.283333333,
+    "file": "Escudo de la Provincia de La Pampa.svg",
+    "flagFile": "Bandera de la Provincia de La Pampa.svg",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/provincia-de-la-pampa.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:775x800:a9619231ad7f5d24",
+    "alternatives": [
+      {
+        "file": "provincia-de-la-pampa.alt1.svg",
+        "commons": "provincia-de-la-pampa.alt1.svg"
+      },
+      {
+        "file": "provincia-de-la-pampa.png",
+        "commons": "provincia-de-la-pampa.png"
       }
     ]
   },
@@ -8735,6 +8296,39 @@
     ]
   },
   {
+    "name": "Rojas",
+    "region": "Provincia de Buenos Aires",
+    "lat": -34.2,
+    "lon": -60.733333333,
+    "file": "Escudo del Partido de Rojas.svg",
+    "flagFile": "Bandera del Partido de Rojas.svg",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/rojas.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:571x800:83d5fef18f38947b",
+    "alternatives": [
+      {
+        "file": "rojas.alt1.svg",
+        "commons": "rojas.alt1.svg"
+      },
+      {
+        "file": "rojas.alt2.svg",
+        "commons": "rojas.alt2.svg"
+      },
+      {
+        "file": "rojas.alt3.svg",
+        "commons": "rojas.alt3.svg"
+      },
+      {
+        "file": "rojas.png",
+        "commons": "rojas.png"
+      }
+    ]
+  },
+  {
     "name": "Rosario del Tala",
     "region": "Departamento Tala",
     "lat": -32.3008178,
@@ -8760,6 +8354,122 @@
     ]
   },
   {
+    "name": "San Fernando",
+    "region": "Departamento Belén",
+    "lat": -27.33333333,
+    "lon": -66.91666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/san-fernando.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:691x800:f56f0f17e6d28a53",
+    "alternatives": [
+      {
+        "file": "san-fernando.alt2.svg",
+        "commons": "san-fernando.alt2.svg"
+      },
+      {
+        "file": "san-fernando.png",
+        "commons": "san-fernando.png"
+      },
+      {
+        "file": "san-fernando.alt1.png",
+        "commons": "san-fernando.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "San Juan",
+    "region": "Departamento Capital",
+    "lat": -31.5375,
+    "lon": -68.536388888,
+    "file": "Escudo de la Ciudad de San Juan (Argentina).svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/san-juan.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:584x800:0b21c2e7b58ec897",
+    "alternatives": [
+      {
+        "file": "san-juan.alt1.png",
+        "commons": "san-juan.alt1.png"
+      },
+      {
+        "file": "san-juan.alt1.jpg",
+        "commons": "san-juan.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Lorenzo",
+    "region": "Departamento San Lorenzo",
+    "lat": -32.75,
+    "lon": -60.733333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/san-lorenzo.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:499x800:2544b0774378b7cf",
+    "alternatives": [
+      {
+        "file": "san-lorenzo.alt2.svg",
+        "commons": "san-lorenzo.alt2.svg"
+      },
+      {
+        "file": "san-lorenzo.alt1.svg",
+        "commons": "san-lorenzo.alt1.svg"
+      },
+      {
+        "file": "san-lorenzo.png",
+        "commons": "san-lorenzo.png"
+      }
+    ]
+  },
+  {
+    "name": "San Martín",
+    "region": "Provincia de San Luis",
+    "lat": -32.41060632,
+    "lon": -65.675642896,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/san-martin.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:539x800:4b5144c02a274c39",
+    "alternatives": [
+      {
+        "file": "san-martin.alt1.svg",
+        "commons": "san-martin.alt1.svg"
+      },
+      {
+        "file": "san-martin.alt5.svg",
+        "commons": "san-martin.alt5.svg"
+      },
+      {
+        "file": "san-martin.png",
+        "commons": "san-martin.png"
+      },
+      {
+        "file": "san-martin.alt2.png",
+        "commons": "san-martin.alt2.png"
+      }
+    ]
+  },
+  {
     "name": "Santiago de Liniers",
     "region": "Provincia de Misiones",
     "lat": -26.376667,
@@ -8779,8 +8489,8 @@
         "commons": "santiago-de-liniers.alt3.svg"
       },
       {
-        "file": "santiago-de-liniers.alt1.svg",
-        "commons": "santiago-de-liniers.alt1.svg"
+        "file": "santiago-de-liniers.alt1.png",
+        "commons": "santiago-de-liniers.alt1.png"
       },
       {
         "file": "santiago-de-liniers.jpg",
@@ -8789,6 +8499,39 @@
       {
         "file": "santiago-de-liniers.alt2.jpg",
         "commons": "santiago-de-liniers.alt2.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Soledad",
+    "region": "Departamento San Cristóbal",
+    "lat": -30.6167,
+    "lon": -60.9167,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/soledad.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:579x800:d50a7986b77e4dd7",
+    "alternatives": [
+      {
+        "file": "soledad.alt1.svg",
+        "commons": "soledad.alt1.svg"
+      },
+      {
+        "file": "soledad.alt2.svg",
+        "commons": "soledad.alt2.svg"
+      },
+      {
+        "file": "soledad.alt3.svg",
+        "commons": "soledad.alt3.svg"
+      },
+      {
+        "file": "soledad.png",
+        "commons": "soledad.png"
       }
     ]
   },
@@ -8814,6 +8557,72 @@
     ]
   },
   {
+    "name": "Toledo",
+    "region": "Provincia de Córdoba",
+    "lat": -31.555833333,
+    "lon": -64.009444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/toledo.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x597:dbcf11980bde4c1b",
+    "alternatives": [
+      {
+        "file": "toledo.alt2.svg",
+        "commons": "toledo.alt2.svg"
+      },
+      {
+        "file": "toledo.alt3.svg",
+        "commons": "toledo.alt3.svg"
+      },
+      {
+        "file": "toledo.alt1.png",
+        "commons": "toledo.alt1.png"
+      },
+      {
+        "file": "toledo.alt1.jpg",
+        "commons": "toledo.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Vera",
+    "region": "Departamento Vera",
+    "lat": -29.466666666,
+    "lon": -60.216666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/vera.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:542x800:c99194b51cd14b2c",
+    "alternatives": [
+      {
+        "file": "vera.alt2.svg",
+        "commons": "vera.alt2.svg"
+      },
+      {
+        "file": "vera.alt3.svg",
+        "commons": "vera.alt3.svg"
+      },
+      {
+        "file": "vera.alt1.png",
+        "commons": "vera.alt1.png"
+      },
+      {
+        "file": "vera.alt1.jpg",
+        "commons": "vera.alt1.jpg"
+      }
+    ]
+  },
+  {
     "name": "Victoria",
     "region": "Departamento Victoria",
     "lat": -32.616666666,
@@ -8829,24 +8638,66 @@
     "contentHash": "jpg:600x600:9aaf1a6f99be4763",
     "alternatives": [
       {
-        "file": "victoria.alt2.svg",
-        "commons": "victoria.alt2.svg"
-      },
-      {
         "file": "victoria.alt6.svg",
         "commons": "victoria.alt6.svg"
       },
       {
-        "file": "victoria.alt3.svg",
-        "commons": "victoria.alt3.svg"
+        "file": "victoria.alt2.png",
+        "commons": "victoria.alt2.png"
       },
       {
-        "file": "victoria.alt1.svg",
-        "commons": "victoria.alt1.svg"
+        "file": "victoria.alt3.png",
+        "commons": "victoria.alt3.png"
+      },
+      {
+        "file": "victoria.alt1.png",
+        "commons": "victoria.alt1.png"
       },
       {
         "file": "victoria.jpg",
         "commons": "victoria.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Villa Clara",
+    "region": "Departamento Villaguay",
+    "lat": -31.833333333,
+    "lon": -58.816666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/villa-clara.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x753:3471f0d44f82604a",
+    "alternatives": [
+      {
+        "file": "villa-clara.alt1.png",
+        "commons": "villa-clara.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Villa del Prado",
+    "region": "Departamento Santa María",
+    "lat": -31.618055555,
+    "lon": -64.3875,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/villa-del-prado.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:451x800:1b814e9f90406bd1",
+    "alternatives": [
+      {
+        "file": "villa-del-prado.alt1.png",
+        "commons": "villa-del-prado.alt1.png"
       }
     ]
   },
@@ -9138,12 +8989,12 @@
     "contentHash": "jpg:478x600:556d0a3f608dbbc8",
     "alternatives": [
       {
-        "file": "esperanza.alt1.svg",
-        "commons": "esperanza.alt1.svg"
-      },
-      {
         "file": "esperanza.alt4.svg",
         "commons": "esperanza.alt4.svg"
+      },
+      {
+        "file": "esperanza.alt1.png",
+        "commons": "esperanza.alt1.png"
       },
       {
         "file": "esperanza.alt1.jpg",
@@ -9272,16 +9123,16 @@
     "contentHash": "jpg:429x600:3e0fc677734f389d",
     "alternatives": [
       {
-        "file": "mercedes.alt1.svg",
-        "commons": "mercedes.alt1.svg"
-      },
-      {
         "file": "mercedes.alt3.svg",
         "commons": "mercedes.alt3.svg"
       },
       {
-        "file": "mercedes.alt2.svg",
-        "commons": "mercedes.alt2.svg"
+        "file": "mercedes.alt1.png",
+        "commons": "mercedes.alt1.png"
+      },
+      {
+        "file": "mercedes.alt2.png",
+        "commons": "mercedes.alt2.png"
       },
       {
         "file": "mercedes.alt1.jpg",
@@ -9916,12 +9767,12 @@
     "contentHash": "jpg:480x600:ca35ab2da30c1c61",
     "alternatives": [
       {
-        "file": "arnedo.alt1.svg",
-        "commons": "arnedo.alt1.svg"
+        "file": "arnedo.alt1.png",
+        "commons": "arnedo.alt1.png"
       },
       {
-        "file": "arnedo.alt2.svg",
-        "commons": "arnedo.alt2.svg"
+        "file": "arnedo.alt2.png",
+        "commons": "arnedo.alt2.png"
       },
       {
         "file": "arnedo.alt2.jpg",
@@ -10241,12 +10092,12 @@
     "contentHash": "jpg:600x420:e47c4aa1c1ab6b0f",
     "alternatives": [
       {
-        "file": "blanco-encalada.alt1.svg",
-        "commons": "blanco-encalada.alt1.svg"
-      },
-      {
         "file": "blanco-encalada.alt2.svg",
         "commons": "blanco-encalada.alt2.svg"
+      },
+      {
+        "file": "blanco-encalada.alt1.png",
+        "commons": "blanco-encalada.alt1.png"
       },
       {
         "file": "blanco-encalada.alt1.jpg",
@@ -10968,6 +10819,35 @@
     ]
   },
   {
+    "name": "Concepción",
+    "region": "Departamento Concepción",
+    "lat": -28.3930294,
+    "lon": -57.8868493,
+    "file": "",
+    "flagFile": "Bandera de Concepción (Tucumán).jpg",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/concepcion.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:445x800:9c0fa57d89af7eb7",
+    "alternatives": [
+      {
+        "file": "concepcion.alt1.svg",
+        "commons": "concepcion.alt1.svg"
+      },
+      {
+        "file": "concepcion.alt2.svg",
+        "commons": "concepcion.alt2.svg"
+      },
+      {
+        "file": "concepcion.png",
+        "commons": "concepcion.png"
+      }
+    ]
+  },
+  {
     "name": "Concepción de la Sierra",
     "region": "Provincia de Misiones",
     "lat": -27.98333333,
@@ -11403,6 +11283,35 @@
     ]
   },
   {
+    "name": "Fraga",
+    "region": "Departamento Coronel Pringles",
+    "lat": -33.5,
+    "lon": -65.8,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/fraga.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:437x800:2e42797de920cd50",
+    "alternatives": [
+      {
+        "file": "fraga.alt2.svg",
+        "commons": "fraga.alt2.svg"
+      },
+      {
+        "file": "fraga.alt1.svg",
+        "commons": "fraga.alt1.svg"
+      },
+      {
+        "file": "fraga.png",
+        "commons": "fraga.png"
+      }
+    ]
+  },
+  {
     "name": "Garabato",
     "region": "Departamento Vera",
     "lat": -28.9333,
@@ -11420,6 +11329,39 @@
       {
         "file": "garabato.alt1.jpg",
         "commons": "garabato.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Garibaldi",
+    "region": "Departamento Castellanos",
+    "lat": -31.65,
+    "lon": -61.8167,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/garibaldi.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:411x800:ada7625dab3c220a",
+    "alternatives": [
+      {
+        "file": "garibaldi.alt4.svg",
+        "commons": "garibaldi.alt4.svg"
+      },
+      {
+        "file": "garibaldi.alt2.svg",
+        "commons": "garibaldi.alt2.svg"
+      },
+      {
+        "file": "garibaldi.alt3.png",
+        "commons": "garibaldi.alt3.png"
+      },
+      {
+        "file": "garibaldi.png",
+        "commons": "garibaldi.png"
       }
     ]
   },
@@ -11510,12 +11452,12 @@
         "commons": "general-san-martin.alt1.svg"
       },
       {
-        "file": "general-san-martin.alt2.svg",
-        "commons": "general-san-martin.alt2.svg"
-      },
-      {
         "file": "general-san-martin.alt3.svg",
         "commons": "general-san-martin.alt3.svg"
+      },
+      {
+        "file": "general-san-martin.alt2.png",
+        "commons": "general-san-martin.alt2.png"
       },
       {
         "file": "general-san-martin.alt1.jpg",
@@ -11778,16 +11720,16 @@
     "contentHash": "jpg:534x600:cd16264683ff5f98",
     "alternatives": [
       {
-        "file": "la-paz.alt1.svg",
-        "commons": "la-paz.alt1.svg"
-      },
-      {
         "file": "la-paz.alt3.svg",
         "commons": "la-paz.alt3.svg"
       },
       {
         "file": "la-paz.alt2.svg",
         "commons": "la-paz.alt2.svg"
+      },
+      {
+        "file": "la-paz.alt1.png",
+        "commons": "la-paz.alt1.png"
       },
       {
         "file": "la-paz.alt2.jpg",
@@ -13282,8 +13224,8 @@
         "commons": "pinto.alt2.svg"
       },
       {
-        "file": "pinto.alt1.svg",
-        "commons": "pinto.alt1.svg"
+        "file": "pinto.alt1.png",
+        "commons": "pinto.alt1.png"
       },
       {
         "file": "pinto.alt1.jpg",
@@ -13526,6 +13468,64 @@
     ]
   },
   {
+    "name": "Rincón",
+    "region": "Departamento Pomán",
+    "lat": -28.22138889,
+    "lon": -66.14361111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/rincon.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:436x800:51e54c591f64afd6",
+    "alternatives": [
+      {
+        "file": "rincon.alt1.svg",
+        "commons": "rincon.alt1.svg"
+      },
+      {
+        "file": "rincon.alt2.svg",
+        "commons": "rincon.alt2.svg"
+      },
+      {
+        "file": "rincon.png",
+        "commons": "rincon.png"
+      }
+    ]
+  },
+  {
+    "name": "Rueda",
+    "region": "Departamento Constitución",
+    "lat": -33.3333,
+    "lon": -60.45,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/rueda.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:436x800:21a4fd766aea015c",
+    "alternatives": [
+      {
+        "file": "rueda.alt1.svg",
+        "commons": "rueda.alt1.svg"
+      },
+      {
+        "file": "rueda.alt2.svg",
+        "commons": "rueda.alt2.svg"
+      },
+      {
+        "file": "rueda.png",
+        "commons": "rueda.png"
+      }
+    ]
+  },
+  {
     "name": "Río Ceballos",
     "region": "Departamento Colón",
     "lat": -31.166666666,
@@ -13692,10 +13692,6 @@
     "contentHash": "jpg:596x600:f951fdc902996efc",
     "alternatives": [
       {
-        "file": "san-agustin.alt1.svg",
-        "commons": "san-agustin.alt1.svg"
-      },
-      {
         "file": "san-agustin.alt3.svg",
         "commons": "san-agustin.alt3.svg"
       },
@@ -13706,6 +13702,10 @@
       {
         "file": "san-agustin.alt2.jpg",
         "commons": "san-agustin.alt2.jpg"
+      },
+      {
+        "file": "san-agustin.alt1.png",
+        "commons": "san-agustin.alt1.png"
       }
     ]
   },
@@ -13750,8 +13750,8 @@
     "contentHash": "jpg:420x600:86439e6705924d64",
     "alternatives": [
       {
-        "file": "san-cristobal.alt1.svg",
-        "commons": "san-cristobal.alt1.svg"
+        "file": "san-cristobal.alt1.png",
+        "commons": "san-cristobal.alt1.png"
       },
       {
         "file": "san-cristobal.alt2.jpg",
@@ -13838,16 +13838,16 @@
     "contentHash": "jpg:509x600:58183a9f86b380ff",
     "alternatives": [
       {
-        "file": "san-vicente.alt1.svg",
-        "commons": "san-vicente.alt1.svg"
-      },
-      {
         "file": "san-vicente.alt3.svg",
         "commons": "san-vicente.alt3.svg"
       },
       {
         "file": "san-vicente.alt2.svg",
         "commons": "san-vicente.alt2.svg"
+      },
+      {
+        "file": "san-vicente.alt1.png",
+        "commons": "san-vicente.alt1.png"
       },
       {
         "file": "san-vicente.alt3.jpg",

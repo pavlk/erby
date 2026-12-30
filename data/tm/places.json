@@ -231,27 +231,6 @@
     ]
   },
   {
-    "name": "Leningrad",
-    "region": "Turkmenistan",
-    "lat": 42.40965441,
-    "lon": 58.799343945,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/tm/media/coats/leningrad.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:30ea5d9afb69a4e0",
-    "alternatives": [
-      {
-        "file": "leningrad.svg",
-        "commons": "leningrad.svg"
-      }
-    ]
-  },
-  {
     "name": "Marks",
     "region": "Turkmenistan",
     "lat": 38.869657072,
@@ -311,6 +290,27 @@
       {
         "file": "voroshilov.svg",
         "commons": "voroshilov.svg"
+      }
+    ]
+  },
+  {
+    "name": "Leningrad",
+    "region": "Turkmenistan",
+    "lat": 42.40965441,
+    "lon": 58.799343945,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/tm/media/coats/leningrad.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:747x800:e5687cdb266db93e",
+    "alternatives": [
+      {
+        "file": "leningrad.png",
+        "commons": "leningrad.png"
       }
     ]
   },

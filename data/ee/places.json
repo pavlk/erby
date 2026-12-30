@@ -33,7 +33,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ab3c8be08b615760",
+    "contentHash": "svg:SVG:6a919231cac6648a",
     "alternatives": [
       {
         "file": "ahja-vald.alt1.svg",
@@ -196,31 +196,6 @@
       {
         "file": "eesti.svg",
         "commons": "eesti.svg"
-      }
-    ]
-  },
-  {
-    "name": "Elva vald",
-    "region": "Tartu maakond",
-    "lat": 58.23333333,
-    "lon": 26.38333333,
-    "file": "Elva valla vapp.svg",
-    "flagFile": "Elva valla lipp.svg",
-    "tier": "village",
-    "localPath": "data/ee/media/coats/elva-vald.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ab629d0fa46b9062",
-    "alternatives": [
-      {
-        "file": "elva-vald.alt3.svg",
-        "commons": "elva-vald.alt3.svg"
-      },
-      {
-        "file": "elva-vald.alt1.svg",
-        "commons": "elva-vald.alt1.svg"
       }
     ]
   },
@@ -588,6 +563,31 @@
       {
         "file": "jarvakandi-vald.alt1.svg",
         "commons": "jarvakandi-vald.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Elva vald",
+    "region": "Tartu maakond",
+    "lat": 58.23333333,
+    "lon": 26.38333333,
+    "file": "Elva valla vapp.svg",
+    "flagFile": "Elva valla lipp.svg",
+    "tier": "village",
+    "localPath": "data/ee/media/coats/elva-vald.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:705x800:52347a134dcbe3bf",
+    "alternatives": [
+      {
+        "file": "elva-vald.alt3.svg",
+        "commons": "elva-vald.alt3.svg"
+      },
+      {
+        "file": "elva-vald.alt1.png",
+        "commons": "elva-vald.alt1.png"
       }
     ]
   },

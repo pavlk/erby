@@ -882,27 +882,6 @@
     ]
   },
   {
-    "name": "Slaný",
-    "region": "Česko",
-    "lat": 50.23054117,
-    "lon": 14.087014267,
-    "file": "CZE Slaný COA.svg",
-    "flagFile": "Flag of Slaný.svg",
-    "tier": "town",
-    "localPath": "data/cz/media/coats/slany.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ad4b4cc1ecb09360",
-    "alternatives": [
-      {
-        "file": "slany.svg",
-        "commons": "slany.svg"
-      }
-    ]
-  },
-  {
     "name": "Slavkov u Brna",
     "region": "Česko",
     "lat": 49.153275386,
@@ -4691,27 +4670,6 @@
     ]
   },
   {
-    "name": "Příbram na Moravě",
-    "region": "Česko",
-    "lat": 49.195517417,
-    "lon": 16.299087333,
-    "file": "Příbram na Moravě CoA.jpg",
-    "flagFile": "Flag of Příbram na Moravě.jpg",
-    "tier": "village",
-    "localPath": "data/cz/media/coats/přibram-na-moravě.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2d76b91641f2cf24",
-    "alternatives": [
-      {
-        "file": "přibram-na-moravě.svg",
-        "commons": "přibram-na-moravě.svg"
-      }
-    ]
-  },
-  {
     "name": "Přídolí",
     "region": "Česko",
     "lat": 48.781889595,
@@ -5790,7 +5748,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0fa32745e9e634f4",
+    "contentHash": "svg:SVG:67d8e73f2e788ee4",
     "alternatives": [
       {
         "file": "vrcen.svg",
@@ -6341,6 +6299,27 @@
       {
         "file": "kralovice.jpg",
         "commons": "kralovice.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Slaný",
+    "region": "Česko",
+    "lat": 50.23054117,
+    "lon": 14.087014267,
+    "file": "CZE Slaný COA.svg",
+    "flagFile": "Flag of Slaný.svg",
+    "tier": "town",
+    "localPath": "data/cz/media/coats/slany.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:599x800:a34ebb1725590594",
+    "alternatives": [
+      {
+        "file": "slany.png",
+        "commons": "slany.png"
       }
     ]
   },
@@ -9012,6 +8991,27 @@
       {
         "file": "pysel.jpg",
         "commons": "pysel.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Příbram na Moravě",
+    "region": "Česko",
+    "lat": 49.195517417,
+    "lon": 16.299087333,
+    "file": "Příbram na Moravě CoA.jpg",
+    "flagFile": "Flag of Příbram na Moravě.jpg",
+    "tier": "village",
+    "localPath": "data/cz/media/coats/přibram-na-moravě.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:669x800:16b0ff4cc106c2f7",
+    "alternatives": [
+      {
+        "file": "přibram-na-moravě.png",
+        "commons": "přibram-na-moravě.png"
       }
     ]
   },

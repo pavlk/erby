@@ -1,26 +1,5 @@
 [
   {
-    "name": "Cole Bay",
-    "region": "Sint Maarten",
-    "lat": 18.0327,
-    "lon": -63.08154,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sx/media/coats/cole-bay.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "cole-bay.svg",
-        "commons": "cole-bay.svg"
-      }
-    ]
-  },
-  {
     "name": "Cul de Sac",
     "region": "Sint Maarten",
     "lat": 18.04852,
@@ -80,6 +59,27 @@
       {
         "file": "lower-prince-s-quarter.svg",
         "commons": "lower-prince-s-quarter.svg"
+      }
+    ]
+  },
+  {
+    "name": "Cole Bay",
+    "region": "Sint Maarten",
+    "lat": 18.0327,
+    "lon": -63.08154,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sx/media/coats/cole-bay.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "cole-bay.png",
+        "commons": "cole-bay.png"
       }
     ]
   },

@@ -21,31 +21,6 @@
     ]
   },
   {
-    "name": "Sint Nicolaas",
-    "region": "Aruba",
-    "lat": 12.433333333,
-    "lon": -69.916666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/aw/media/coats/sint-nicolaas.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "sint-nicolaas.svg",
-        "commons": "sint-nicolaas.svg"
-      },
-      {
-        "file": "sint-nicolaas.alt1.svg",
-        "commons": "sint-nicolaas.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Arasji",
     "region": "Aruba",
     "lat": 12.616666666,
@@ -149,10 +124,6 @@
     "contentHash": "svg:SVG:f3a928aeca34fbe6",
     "alternatives": [
       {
-        "file": "barcelona.alt4.svg",
-        "commons": "barcelona.alt4.svg"
-      },
-      {
         "file": "barcelona.alt2.svg",
         "commons": "barcelona.alt2.svg"
       },
@@ -163,6 +134,10 @@
       {
         "file": "barcelona.svg",
         "commons": "barcelona.svg"
+      },
+      {
+        "file": "barcelona.alt4.png",
+        "commons": "barcelona.alt4.png"
       }
     ]
   },
@@ -211,8 +186,8 @@
         "commons": "brasil.svg"
       },
       {
-        "file": "brasil.alt1.svg",
-        "commons": "brasil.alt1.svg"
+        "file": "brasil.alt1.png",
+        "commons": "brasil.alt1.png"
       }
     ]
   },
@@ -297,6 +272,31 @@
       {
         "file": "santa-cruz.svg",
         "commons": "santa-cruz.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sint Nicolaas",
+    "region": "Aruba",
+    "lat": 12.433333333,
+    "lon": -69.916666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/aw/media/coats/sint-nicolaas.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "sint-nicolaas.alt1.svg",
+        "commons": "sint-nicolaas.alt1.svg"
+      },
+      {
+        "file": "sint-nicolaas.png",
+        "commons": "sint-nicolaas.png"
       }
     ]
   },

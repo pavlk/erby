@@ -69,33 +69,12 @@
         "commons": "sah.svg"
       },
       {
-        "file": "sah.alt1.svg",
-        "commons": "sah.alt1.svg"
-      },
-      {
         "file": "sah.alt2.svg",
         "commons": "sah.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Subaybah",
-    "region": "محافظة أبين",
-    "lat": 13.3333,
-    "lon": 45.3,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ye/media/coats/subaybah.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
+      },
       {
-        "file": "subaybah.svg",
-        "commons": "subaybah.svg"
+        "file": "sah.alt1.png",
+        "commons": "sah.alt1.png"
       }
     ]
   },
@@ -119,16 +98,16 @@
         "commons": "sudan.svg"
       },
       {
-        "file": "sudan.alt5.svg",
-        "commons": "sudan.alt5.svg"
-      },
-      {
         "file": "sudan.alt2.svg",
         "commons": "sudan.alt2.svg"
       },
       {
         "file": "sudan.alt3.svg",
         "commons": "sudan.alt3.svg"
+      },
+      {
+        "file": "sudan.alt5.png",
+        "commons": "sudan.alt5.png"
       }
     ]
   },
@@ -158,6 +137,27 @@
       {
         "file": "kawkab.alt1.jpg",
         "commons": "kawkab.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Subaybah",
+    "region": "محافظة أبين",
+    "lat": 13.3333,
+    "lon": 45.3,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ye/media/coats/subaybah.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "subaybah.png",
+        "commons": "subaybah.png"
       }
     ]
   },

@@ -29,31 +29,6 @@
     ]
   },
   {
-    "name": "Dar es Salaam",
-    "region": "Tanzania",
-    "lat": -6.816111111,
-    "lon": 39.280277777,
-    "file": "Emblem of Dar es Salaam.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tz/media/coats/dar-es-salaam.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f79824914691f6a0",
-    "alternatives": [
-      {
-        "file": "dar-es-salaam.svg",
-        "commons": "dar-es-salaam.svg"
-      },
-      {
-        "file": "dar-es-salaam.alt1.jpg",
-        "commons": "dar-es-salaam.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Iringa",
     "region": "Tanzania",
     "lat": -7.77,
@@ -545,6 +520,31 @@
       {
         "file": "unyanyembe.svg",
         "commons": "unyanyembe.svg"
+      }
+    ]
+  },
+  {
+    "name": "Dar es Salaam",
+    "region": "Tanzania",
+    "lat": -6.816111111,
+    "lon": 39.280277777,
+    "file": "Emblem of Dar es Salaam.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tz/media/coats/dar-es-salaam.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:730x800:b697376731e78745",
+    "alternatives": [
+      {
+        "file": "dar-es-salaam.png",
+        "commons": "dar-es-salaam.png"
+      },
+      {
+        "file": "dar-es-salaam.alt1.jpg",
+        "commons": "dar-es-salaam.alt1.jpg"
       }
     ]
   },

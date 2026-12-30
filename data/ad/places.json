@@ -15,10 +15,6 @@
     "contentHash": "svg:SVG:6236a03fec5cc0bc",
     "alternatives": [
       {
-        "file": "encamp.alt4.svg",
-        "commons": "encamp.alt4.svg"
-      },
-      {
         "file": "encamp.svg",
         "commons": "encamp.svg"
       },
@@ -29,6 +25,10 @@
       {
         "file": "encamp.alt2.svg",
         "commons": "encamp.alt2.svg"
+      },
+      {
+        "file": "encamp.alt4.png",
+        "commons": "encamp.alt4.png"
       }
     ]
   },
@@ -48,10 +48,6 @@
     "contentHash": "svg:SVG:68fa5adf59ef89af",
     "alternatives": [
       {
-        "file": "ordino.alt4.svg",
-        "commons": "ordino.alt4.svg"
-      },
-      {
         "file": "ordino.svg",
         "commons": "ordino.svg"
       },
@@ -62,6 +58,10 @@
       {
         "file": "ordino.alt1.svg",
         "commons": "ordino.alt1.svg"
+      },
+      {
+        "file": "ordino.alt4.png",
+        "commons": "ordino.alt4.png"
       }
     ]
   },
@@ -83,39 +83,6 @@
       {
         "file": "el-pas-de-la-casa.alt1.svg",
         "commons": "el-pas-de-la-casa.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Andorra",
-    "region": "Andorra",
-    "lat": 42.5425,
-    "lon": 1.6,
-    "file": "Coat of Arms of Andorra.svg",
-    "flagFile": "Flag of Andorra.svg",
-    "tier": "village",
-    "localPath": "data/ad/media/coats/andorra.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a993bdcbf9d8f660",
-    "alternatives": [
-      {
-        "file": "andorra.alt2.svg",
-        "commons": "andorra.alt2.svg"
-      },
-      {
-        "file": "andorra.alt1.svg",
-        "commons": "andorra.alt1.svg"
-      },
-      {
-        "file": "andorra.alt3.svg",
-        "commons": "andorra.alt3.svg"
-      },
-      {
-        "file": "andorra.svg",
-        "commons": "andorra.svg"
       }
     ]
   },
@@ -179,31 +146,6 @@
       {
         "file": "entremesaigües.svg",
         "commons": "entremesaigües.svg"
-      }
-    ]
-  },
-  {
-    "name": "La Margineda",
-    "region": "Andorra",
-    "lat": 42.4859,
-    "lon": 1.49045,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ad/media/coats/la-margineda.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "la-margineda.svg",
-        "commons": "la-margineda.svg"
-      },
-      {
-        "file": "la-margineda.alt1.svg",
-        "commons": "la-margineda.alt1.svg"
       }
     ]
   },
@@ -362,27 +304,6 @@
     ]
   },
   {
-    "name": "la Massana",
-    "region": "Andorra",
-    "lat": 42.544166666,
-    "lon": 1.516388888,
-    "file": "Coat of Arms of La Massana.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ad/media/coats/la-massana.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:540806beb33c5eec",
-    "alternatives": [
-      {
-        "file": "la-massana.svg",
-        "commons": "la-massana.svg"
-      }
-    ]
-  },
-  {
     "name": "les Escaldes i Engordany",
     "region": "Andorra",
     "lat": 42.508889,
@@ -408,6 +329,85 @@
     ]
   },
   {
+    "name": "Andorra",
+    "region": "Andorra",
+    "lat": 42.5425,
+    "lon": 1.6,
+    "file": "Coat of Arms of Andorra.svg",
+    "flagFile": "Flag of Andorra.svg",
+    "tier": "village",
+    "localPath": "data/ad/media/coats/andorra.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:736x800:69c101fd7dad49e1",
+    "alternatives": [
+      {
+        "file": "andorra.alt1.svg",
+        "commons": "andorra.alt1.svg"
+      },
+      {
+        "file": "andorra.alt3.svg",
+        "commons": "andorra.alt3.svg"
+      },
+      {
+        "file": "andorra.alt2.png",
+        "commons": "andorra.alt2.png"
+      },
+      {
+        "file": "andorra.png",
+        "commons": "andorra.png"
+      }
+    ]
+  },
+  {
+    "name": "La Margineda",
+    "region": "Andorra",
+    "lat": 42.4859,
+    "lon": 1.49045,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ad/media/coats/la-margineda.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "la-margineda.alt1.png",
+        "commons": "la-margineda.alt1.png"
+      },
+      {
+        "file": "la-margineda.png",
+        "commons": "la-margineda.png"
+      }
+    ]
+  },
+  {
+    "name": "la Massana",
+    "region": "Andorra",
+    "lat": 42.544166666,
+    "lon": 1.516388888,
+    "file": "Coat of Arms of La Massana.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ad/media/coats/la-massana.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:745x800:28a1898bd665c430",
+    "alternatives": [
+      {
+        "file": "la-massana.png",
+        "commons": "la-massana.png"
+      }
+    ]
+  },
+  {
     "name": "Andorra la Vella",
     "region": "Andorra la Vella",
     "lat": 42.507222222,
@@ -427,16 +427,16 @@
         "commons": "andorra-la-vella.alt6.svg"
       },
       {
-        "file": "andorra-la-vella.alt3.svg",
-        "commons": "andorra-la-vella.alt3.svg"
-      },
-      {
         "file": "andorra-la-vella.alt4.svg",
         "commons": "andorra-la-vella.alt4.svg"
       },
       {
-        "file": "andorra-la-vella.alt5.svg",
-        "commons": "andorra-la-vella.alt5.svg"
+        "file": "andorra-la-vella.alt3.png",
+        "commons": "andorra-la-vella.alt3.png"
+      },
+      {
+        "file": "andorra-la-vella.alt5.png",
+        "commons": "andorra-la-vella.alt5.png"
       }
     ]
   },

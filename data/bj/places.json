@@ -168,27 +168,6 @@
     ]
   },
   {
-    "name": "Madina",
-    "region": "Benin",
-    "lat": 11.126931264,
-    "lon": 2.94565696,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bj/media/coats/madina.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2fbcb35aebbf95ce",
-    "alternatives": [
-      {
-        "file": "madina.svg",
-        "commons": "madina.svg"
-      }
-    ]
-  },
-  {
     "name": "Sépounga",
     "region": "Benin",
     "lat": 10.666667,
@@ -248,6 +227,27 @@
       {
         "file": "yadikparou.svg",
         "commons": "yadikparou.svg"
+      }
+    ]
+  },
+  {
+    "name": "Madina",
+    "region": "Benin",
+    "lat": 11.126931264,
+    "lon": 2.94565696,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/bj/media/coats/madina.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x380:8901984f464c57d2",
+    "alternatives": [
+      {
+        "file": "madina.png",
+        "commons": "madina.png"
       }
     ]
   },

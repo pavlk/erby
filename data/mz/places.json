@@ -1,67 +1,5 @@
 [
   {
-    "name": "Ancuabe",
-    "region": "Mozambique",
-    "lat": -12.98333333,
-    "lon": 39.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/ancuabe.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9b241f0bce2d14cc",
-    "alternatives": [
-      {
-        "file": "ancuabe.alt2.svg",
-        "commons": "ancuabe.alt2.svg"
-      },
-      {
-        "file": "ancuabe.svg",
-        "commons": "ancuabe.svg"
-      },
-      {
-        "file": "ancuabe.alt1.svg",
-        "commons": "ancuabe.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Angoche",
-    "region": "Mozambique",
-    "lat": -16.230829,
-    "lon": 39.910549,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/angoche.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9ecf710e25a3f832",
-    "alternatives": [
-      {
-        "file": "angoche.svg",
-        "commons": "angoche.svg"
-      },
-      {
-        "file": "angoche.alt2.jpg",
-        "commons": "angoche.alt2.jpg"
-      },
-      {
-        "file": "angoche.alt3.jpg",
-        "commons": "angoche.alt3.jpg"
-      },
-      {
-        "file": "angoche.alt1.jpg",
-        "commons": "angoche.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Caia",
     "region": "Mozambique",
     "lat": -17.83333333,
@@ -79,35 +17,6 @@
       {
         "file": "caia.svg",
         "commons": "caia.svg"
-      }
-    ]
-  },
-  {
-    "name": "Chicualacuala",
-    "region": "Mozambique",
-    "lat": -22.08333,
-    "lon": 31.68333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/chicualacuala.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9b241f0bce2d14cc",
-    "alternatives": [
-      {
-        "file": "chicualacuala.alt2.svg",
-        "commons": "chicualacuala.alt2.svg"
-      },
-      {
-        "file": "chicualacuala.svg",
-        "commons": "chicualacuala.svg"
-      },
-      {
-        "file": "chicualacuala.alt1.svg",
-        "commons": "chicualacuala.alt1.svg"
       }
     ]
   },
@@ -444,6 +353,97 @@
       {
         "file": "valente.svg",
         "commons": "valente.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ancuabe",
+    "region": "Mozambique",
+    "lat": -12.98333333,
+    "lon": 39.85,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mz/media/coats/ancuabe.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:0161d9e7335f82b8",
+    "alternatives": [
+      {
+        "file": "ancuabe.alt2.svg",
+        "commons": "ancuabe.alt2.svg"
+      },
+      {
+        "file": "ancuabe.alt1.svg",
+        "commons": "ancuabe.alt1.svg"
+      },
+      {
+        "file": "ancuabe.png",
+        "commons": "ancuabe.png"
+      }
+    ]
+  },
+  {
+    "name": "Angoche",
+    "region": "Mozambique",
+    "lat": -16.230829,
+    "lon": 39.910549,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mz/media/coats/angoche.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:532x800:d409daaa6ae716e4",
+    "alternatives": [
+      {
+        "file": "angoche.png",
+        "commons": "angoche.png"
+      },
+      {
+        "file": "angoche.alt2.jpg",
+        "commons": "angoche.alt2.jpg"
+      },
+      {
+        "file": "angoche.alt3.jpg",
+        "commons": "angoche.alt3.jpg"
+      },
+      {
+        "file": "angoche.alt1.jpg",
+        "commons": "angoche.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Chicualacuala",
+    "region": "Mozambique",
+    "lat": -22.08333,
+    "lon": 31.68333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mz/media/coats/chicualacuala.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:0161d9e7335f82b8",
+    "alternatives": [
+      {
+        "file": "chicualacuala.alt2.svg",
+        "commons": "chicualacuala.alt2.svg"
+      },
+      {
+        "file": "chicualacuala.alt1.svg",
+        "commons": "chicualacuala.alt1.svg"
+      },
+      {
+        "file": "chicualacuala.png",
+        "commons": "chicualacuala.png"
       }
     ]
   },

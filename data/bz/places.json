@@ -63,27 +63,6 @@
     ]
   },
   {
-    "name": "Boston",
-    "region": "Belize",
-    "lat": 17.67222222,
-    "lon": -88.36333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bz/media/coats/boston.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:44fa5830e51eca07",
-    "alternatives": [
-      {
-        "file": "boston.svg",
-        "commons": "boston.svg"
-      }
-    ]
-  },
-  {
     "name": "Dump",
     "region": "Belize",
     "lat": 16.228,
@@ -269,6 +248,27 @@
       {
         "file": "springfield.svg",
         "commons": "springfield.svg"
+      }
+    ]
+  },
+  {
+    "name": "Boston",
+    "region": "Belize",
+    "lat": 17.67222222,
+    "lon": -88.36333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/bz/media/coats/boston.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:ddcb1edca8bd9c63",
+    "alternatives": [
+      {
+        "file": "boston.png",
+        "commons": "boston.png"
       }
     ]
   },

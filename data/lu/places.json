@@ -273,27 +273,6 @@
     ]
   },
   {
-    "name": "Colmer Bréck",
-    "region": "Luxembourg",
-    "lat": 49.817219444,
-    "lon": 6.097777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lu/media/coats/colmer-breck.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c5616ccb61bfa23e",
-    "alternatives": [
-      {
-        "file": "colmer-breck.svg",
-        "commons": "colmer-breck.svg"
-      }
-    ]
-  },
-  {
     "name": "Consthum",
     "region": "Luxembourg",
     "lat": 49.97472,
@@ -920,6 +899,27 @@
       {
         "file": "wirtgensmillen.svg",
         "commons": "wirtgensmillen.svg"
+      }
+    ]
+  },
+  {
+    "name": "Colmer Bréck",
+    "region": "Luxembourg",
+    "lat": 49.817219444,
+    "lon": 6.097777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lu/media/coats/colmer-breck.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:727x800:8a52d873a9ffe2c3",
+    "alternatives": [
+      {
+        "file": "colmer-breck.png",
+        "commons": "colmer-breck.png"
       }
     ]
   },

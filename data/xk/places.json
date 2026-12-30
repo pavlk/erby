@@ -1,26 +1,5 @@
 [
   {
-    "name": "Ferizaj",
-    "region": "Kosovo",
-    "lat": 42.37,
-    "lon": 21.155,
-    "file": "Stema e Komunës Ferizaj.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/xk/media/coats/ferizaj.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:76ee84ca3d67aec1",
-    "alternatives": [
-      {
-        "file": "ferizaj.svg",
-        "commons": "ferizaj.svg"
-      }
-    ]
-  },
-  {
     "name": "Gjilani",
     "region": "Kosovo",
     "lat": 42.466666666,
@@ -105,27 +84,6 @@
     ]
   },
   {
-    "name": "Prizreni",
-    "region": "Kosovo",
-    "lat": 42.23,
-    "lon": 20.74,
-    "file": "Stema e Komunës Prizren.svg",
-    "flagFile": "Flag of Prizren.png",
-    "tier": "town",
-    "localPath": "data/xk/media/coats/prizreni.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8b4dcf5f98ebb769",
-    "alternatives": [
-      {
-        "file": "prizreni.svg",
-        "commons": "prizreni.svg"
-      }
-    ]
-  },
-  {
     "name": "Rahoveci",
     "region": "Kosovo",
     "lat": 42.39944,
@@ -206,6 +164,48 @@
       {
         "file": "malisheva.svg",
         "commons": "malisheva.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ferizaj",
+    "region": "Kosovo",
+    "lat": 42.37,
+    "lon": 21.155,
+    "file": "Stema e Komunës Ferizaj.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/xk/media/coats/ferizaj.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:574x800:bb7c316f229a98ab",
+    "alternatives": [
+      {
+        "file": "ferizaj.png",
+        "commons": "ferizaj.png"
+      }
+    ]
+  },
+  {
+    "name": "Prizreni",
+    "region": "Kosovo",
+    "lat": 42.23,
+    "lon": 20.74,
+    "file": "Stema e Komunës Prizren.svg",
+    "flagFile": "Flag of Prizren.png",
+    "tier": "town",
+    "localPath": "data/xk/media/coats/prizreni.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x800:011c85755809855f",
+    "alternatives": [
+      {
+        "file": "prizreni.png",
+        "commons": "prizreni.png"
       }
     ]
   },

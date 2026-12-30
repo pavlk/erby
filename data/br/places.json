@@ -83,31 +83,6 @@
     ]
   },
   {
-    "name": "Mariluz",
-    "region": "Paraná",
-    "lat": -24.001944444,
-    "lon": -53.145833333,
-    "file": "Brasão de Mariluz - PR.svg",
-    "flagFile": "Bandeira de Mariluz - PR.svg",
-    "tier": "town",
-    "localPath": "data/br/media/coats/mariluz.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1e211160dc17013c",
-    "alternatives": [
-      {
-        "file": "mariluz.alt1.svg",
-        "commons": "mariluz.alt1.svg"
-      },
-      {
-        "file": "mariluz.alt1.jpg",
-        "commons": "mariluz.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Maristela",
     "region": "Laranjal Paulista",
     "lat": -23.0390673,
@@ -171,39 +146,6 @@
       {
         "file": "porto-calvo.alt1.svg",
         "commons": "porto-calvo.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Recife",
-    "region": "Pernambuco",
-    "lat": -8.053888888,
-    "lon": -34.880833333,
-    "file": "Coat of arms of Recife.svg",
-    "flagFile": "Bandeira de Recife.svg",
-    "tier": "town",
-    "localPath": "data/br/media/coats/recife.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b91d312554252734",
-    "alternatives": [
-      {
-        "file": "recife.alt5.svg",
-        "commons": "recife.alt5.svg"
-      },
-      {
-        "file": "recife.alt1.svg",
-        "commons": "recife.alt1.svg"
-      },
-      {
-        "file": "recife.alt2.svg",
-        "commons": "recife.alt2.svg"
-      },
-      {
-        "file": "recife.svg",
-        "commons": "recife.svg"
       }
     ]
   },
@@ -1787,27 +1729,6 @@
     ]
   },
   {
-    "name": "Orleans",
-    "region": "Santa Catarina",
-    "lat": -28.358888888,
-    "lon": -49.290833333,
-    "file": "BrasaoOrlenas.jpg",
-    "flagFile": "Bandeira orleans.png",
-    "tier": "village",
-    "localPath": "data/br/media/coats/orleans.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:812a7fdbaec5a0bb",
-    "alternatives": [
-      {
-        "file": "orleans.svg",
-        "commons": "orleans.svg"
-      }
-    ]
-  },
-  {
     "name": "Ortigueira",
     "region": "Paraná",
     "lat": -24.207777777,
@@ -2056,27 +1977,6 @@
       {
         "file": "porto-lucena.svg",
         "commons": "porto-lucena.svg"
-      }
-    ]
-  },
-  {
-    "name": "Porto Rico",
-    "region": "Paraná",
-    "lat": -22.771944444,
-    "lon": -53.266944444,
-    "file": "Brasão de armas de Porto Rico, Paraná, Brasil.png",
-    "flagFile": "Band Porto rico.jpg",
-    "tier": "village",
-    "localPath": "data/br/media/coats/porto-rico.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2232b6259067789e",
-    "alternatives": [
-      {
-        "file": "porto-rico.svg",
-        "commons": "porto-rico.svg"
       }
     ]
   },
@@ -2497,6 +2397,106 @@
       {
         "file": "viana.svg",
         "commons": "viana.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mariluz",
+    "region": "Paraná",
+    "lat": -24.001944444,
+    "lon": -53.145833333,
+    "file": "Brasão de Mariluz - PR.svg",
+    "flagFile": "Bandeira de Mariluz - PR.svg",
+    "tier": "town",
+    "localPath": "data/br/media/coats/mariluz.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x737:5d67149b1e22d15c",
+    "alternatives": [
+      {
+        "file": "mariluz.alt1.png",
+        "commons": "mariluz.alt1.png"
+      },
+      {
+        "file": "mariluz.alt1.jpg",
+        "commons": "mariluz.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Recife",
+    "region": "Pernambuco",
+    "lat": -8.053888888,
+    "lon": -34.880833333,
+    "file": "Coat of arms of Recife.svg",
+    "flagFile": "Bandeira de Recife.svg",
+    "tier": "town",
+    "localPath": "data/br/media/coats/recife.png",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:800x585:486e7383c18bac4e",
+    "alternatives": [
+      {
+        "file": "recife.alt5.svg",
+        "commons": "recife.alt5.svg"
+      },
+      {
+        "file": "recife.alt1.svg",
+        "commons": "recife.alt1.svg"
+      },
+      {
+        "file": "recife.alt2.svg",
+        "commons": "recife.alt2.svg"
+      },
+      {
+        "file": "recife.png",
+        "commons": "recife.png"
+      }
+    ]
+  },
+  {
+    "name": "Orleans",
+    "region": "Santa Catarina",
+    "lat": -28.358888888,
+    "lon": -49.290833333,
+    "file": "BrasaoOrlenas.jpg",
+    "flagFile": "Bandeira orleans.png",
+    "tier": "village",
+    "localPath": "data/br/media/coats/orleans.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x744:65287505dd6a6864",
+    "alternatives": [
+      {
+        "file": "orleans.png",
+        "commons": "orleans.png"
+      }
+    ]
+  },
+  {
+    "name": "Porto Rico",
+    "region": "Paraná",
+    "lat": -22.771944444,
+    "lon": -53.266944444,
+    "file": "Brasão de armas de Porto Rico, Paraná, Brasil.png",
+    "flagFile": "Band Porto rico.jpg",
+    "tier": "village",
+    "localPath": "data/br/media/coats/porto-rico.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:641x800:ab2a0c87a022b5d7",
+    "alternatives": [
+      {
+        "file": "porto-rico.png",
+        "commons": "porto-rico.png"
       }
     ]
   },

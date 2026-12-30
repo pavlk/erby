@@ -36,45 +36,16 @@
     "contentHash": "svg:SVG:8d94959d58c6d94a",
     "alternatives": [
       {
-        "file": "new-hebrides.alt1.svg",
-        "commons": "new-hebrides.alt1.svg"
-      },
-      {
         "file": "new-hebrides.svg",
         "commons": "new-hebrides.svg"
       },
       {
-        "file": "new-hebrides.alt2.svg",
-        "commons": "new-hebrides.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pango",
-    "region": "Efate",
-    "lat": -17.783333333,
-    "lon": 168.283333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vu/media/coats/pango.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "pango.svg",
-        "commons": "pango.svg"
+        "file": "new-hebrides.alt2.png",
+        "commons": "new-hebrides.alt2.png"
       },
       {
-        "file": "pango.alt2.svg",
-        "commons": "pango.alt2.svg"
-      },
-      {
-        "file": "pango.alt1.svg",
-        "commons": "pango.alt1.svg"
+        "file": "new-hebrides.alt1.png",
+        "commons": "new-hebrides.alt1.png"
       }
     ]
   },
@@ -115,10 +86,6 @@
     "contentHash": "svg:SVG:279238a56d7cc3cd",
     "alternatives": [
       {
-        "file": "vanuatu.alt1.svg",
-        "commons": "vanuatu.alt1.svg"
-      },
-      {
         "file": "vanuatu.svg",
         "commons": "vanuatu.svg"
       },
@@ -129,6 +96,39 @@
       {
         "file": "vanuatu.alt3.svg",
         "commons": "vanuatu.alt3.svg"
+      },
+      {
+        "file": "vanuatu.alt1.png",
+        "commons": "vanuatu.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Pango",
+    "region": "Efate",
+    "lat": -17.783333333,
+    "lon": 168.283333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/vu/media/coats/pango.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "pango.alt2.svg",
+        "commons": "pango.alt2.svg"
+      },
+      {
+        "file": "pango.alt1.svg",
+        "commons": "pango.alt1.svg"
+      },
+      {
+        "file": "pango.png",
+        "commons": "pango.png"
       }
     ]
   },

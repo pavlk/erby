@@ -792,27 +792,6 @@
     ]
   },
   {
-    "name": "Vilnius",
-    "region": "Lithuania",
-    "lat": 54.687222222,
-    "lon": 25.28,
-    "file": "Grand Coat of arms of Vilnius.svg",
-    "flagFile": "Flag of Vilnius.svg",
-    "tier": "town",
-    "localPath": "data/lt/media/coats/vilnius.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ae9e58324db7103e",
-    "alternatives": [
-      {
-        "file": "vilnius.svg",
-        "commons": "vilnius.svg"
-      }
-    ]
-  },
-  {
     "name": "Zarasai",
     "region": "Lithuania",
     "lat": 55.730555555,
@@ -4530,27 +4509,6 @@
     ]
   },
   {
-    "name": "Naujininkai",
-    "region": "Lithuania",
-    "lat": 55.102,
-    "lon": 22.218,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lt/media/coats/naujininkai.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ae9e58324db7103e",
-    "alternatives": [
-      {
-        "file": "naujininkai.svg",
-        "commons": "naujininkai.svg"
-      }
-    ]
-  },
-  {
     "name": "Nemakščiai",
     "region": "Lithuania",
     "lat": 55.430555555,
@@ -7361,6 +7319,48 @@
       {
         "file": "zvejybos-uostas.svg",
         "commons": "zvejybos-uostas.svg"
+      }
+    ]
+  },
+  {
+    "name": "Vilnius",
+    "region": "Lithuania",
+    "lat": 54.687222222,
+    "lon": 25.28,
+    "file": "Grand Coat of arms of Vilnius.svg",
+    "flagFile": "Flag of Vilnius.svg",
+    "tier": "town",
+    "localPath": "data/lt/media/coats/vilnius.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:747x800:9104ee61f3f399df",
+    "alternatives": [
+      {
+        "file": "vilnius.png",
+        "commons": "vilnius.png"
+      }
+    ]
+  },
+  {
+    "name": "Naujininkai",
+    "region": "Lithuania",
+    "lat": 55.102,
+    "lon": 22.218,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lt/media/coats/naujininkai.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:747x800:9104ee61f3f399df",
+    "alternatives": [
+      {
+        "file": "naujininkai.png",
+        "commons": "naujininkai.png"
       }
     ]
   },

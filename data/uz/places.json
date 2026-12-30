@@ -125,27 +125,6 @@
     ]
   },
   {
-    "name": "Rishtan",
-    "region": "Ferǵana wálayatı",
-    "lat": 40.356666666,
-    "lon": 71.284722222,
-    "file": "Emblem of Uzbekistan.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/rishtan.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:26b841df3b118b5c",
-    "alternatives": [
-      {
-        "file": "rishtan.svg",
-        "commons": "rishtan.svg"
-      }
-    ]
-  },
-  {
     "name": "Tashkent",
     "region": "Ózbekstan",
     "lat": 41.311111111,
@@ -226,27 +205,6 @@
       {
         "file": "almazar-town.svg",
         "commons": "almazar-town.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bayaut",
-    "region": "Bayawıt rayonı",
-    "lat": 40.280277777,
-    "lon": 69.025,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/uz/media/coats/bayaut.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "bayaut.svg",
-        "commons": "bayaut.svg"
       }
     ]
   },
@@ -830,39 +788,6 @@
     ]
   },
   {
-    "name": "Tash",
-    "region": "Ferǵana wálayatı",
-    "lat": 40.496944444,
-    "lon": 70.936111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/uz/media/coats/tash.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:95aa1ad020e0ef8d",
-    "alternatives": [
-      {
-        "file": "tash.alt1.svg",
-        "commons": "tash.alt1.svg"
-      },
-      {
-        "file": "tash.svg",
-        "commons": "tash.svg"
-      },
-      {
-        "file": "tash.alt3.svg",
-        "commons": "tash.alt3.svg"
-      },
-      {
-        "file": "tash.alt2.svg",
-        "commons": "tash.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "Tavush",
     "region": "Ferǵana wálayatı",
     "lat": 40.476666666,
@@ -997,27 +922,6 @@
     ]
   },
   {
-    "name": "Ózbekstan",
-    "region": "Uzbekistan",
-    "lat": 41,
-    "lon": 66,
-    "file": "Emblem of Uzbekistan.svg",
-    "flagFile": "Flag of Uzbekistan.svg",
-    "tier": "village",
-    "localPath": "data/uz/media/coats/ozbekstan.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:26b841df3b118b5c",
-    "alternatives": [
-      {
-        "file": "ozbekstan.svg",
-        "commons": "ozbekstan.svg"
-      }
-    ]
-  },
-  {
     "name": "Jizzaq",
     "region": "Jizzaq wálayatı",
     "lat": 40.116666666,
@@ -1035,6 +939,48 @@
       {
         "file": "jizzaq.jpg",
         "commons": "jizzaq.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Rishtan",
+    "region": "Ferǵana wálayatı",
+    "lat": 40.356666666,
+    "lon": 71.284722222,
+    "file": "Emblem of Uzbekistan.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/uz/media/coats/rishtan.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:786x800:8ad4e117b81d4a62",
+    "alternatives": [
+      {
+        "file": "rishtan.png",
+        "commons": "rishtan.png"
+      }
+    ]
+  },
+  {
+    "name": "Bayaut",
+    "region": "Bayawıt rayonı",
+    "lat": 40.280277777,
+    "lon": 69.025,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/uz/media/coats/bayaut.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "bayaut.png",
+        "commons": "bayaut.png"
       }
     ]
   },
@@ -1077,6 +1023,60 @@
       {
         "file": "karshi.jpg",
         "commons": "karshi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tash",
+    "region": "Ferǵana wálayatı",
+    "lat": 40.496944444,
+    "lon": 70.936111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/uz/media/coats/tash.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:781x800:bf282663189371b5",
+    "alternatives": [
+      {
+        "file": "tash.alt1.svg",
+        "commons": "tash.alt1.svg"
+      },
+      {
+        "file": "tash.alt3.svg",
+        "commons": "tash.alt3.svg"
+      },
+      {
+        "file": "tash.alt2.svg",
+        "commons": "tash.alt2.svg"
+      },
+      {
+        "file": "tash.png",
+        "commons": "tash.png"
+      }
+    ]
+  },
+  {
+    "name": "Ózbekstan",
+    "region": "Uzbekistan",
+    "lat": 41,
+    "lon": 66,
+    "file": "Emblem of Uzbekistan.svg",
+    "flagFile": "Flag of Uzbekistan.svg",
+    "tier": "village",
+    "localPath": "data/uz/media/coats/ozbekstan.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:786x800:8ad4e117b81d4a62",
+    "alternatives": [
+      {
+        "file": "ozbekstan.png",
+        "commons": "ozbekstan.png"
       }
     ]
   },

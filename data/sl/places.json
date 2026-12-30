@@ -273,27 +273,6 @@
     ]
   },
   {
-    "name": "Leicester",
-    "region": "Sierra Leone",
-    "lat": 8.45,
-    "lon": -13.216666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sl/media/coats/leicester.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:025b6fdcab86d54f",
-    "alternatives": [
-      {
-        "file": "leicester.svg",
-        "commons": "leicester.svg"
-      }
-    ]
-  },
-  {
     "name": "Loma",
     "region": "Sierra Leone",
     "lat": 9.759444444,
@@ -416,6 +395,27 @@
       {
         "file": "waterloo.svg",
         "commons": "waterloo.svg"
+      }
+    ]
+  },
+  {
+    "name": "Leicester",
+    "region": "Sierra Leone",
+    "lat": 8.45,
+    "lon": -13.216666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sl/media/coats/leicester.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:738x800:b259c13a5303760e",
+    "alternatives": [
+      {
+        "file": "leicester.png",
+        "commons": "leicester.png"
       }
     ]
   },

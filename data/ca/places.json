@@ -1,63 +1,5 @@
 [
   {
-    "name": "Aberdeen",
-    "region": "Saskatchewan",
-    "lat": 52.3261,
-    "lon": -106.292,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ca/media/coats/aberdeen.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4805705fb5fa0e96",
-    "alternatives": [
-      {
-        "file": "aberdeen.svg",
-        "commons": "aberdeen.svg"
-      },
-      {
-        "file": "aberdeen.alt2.svg",
-        "commons": "aberdeen.alt2.svg"
-      },
-      {
-        "file": "aberdeen.alt1.svg",
-        "commons": "aberdeen.alt1.svg"
-      },
-      {
-        "file": "aberdeen.alt3.svg",
-        "commons": "aberdeen.alt3.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ajax",
-    "region": "Regional Municipality of Durham",
-    "lat": 43.858333333,
-    "lon": -79.036388888,
-    "file": "Ajax Ontario Arms.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ca/media/coats/ajax.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:414ae8d5081c0065",
-    "alternatives": [
-      {
-        "file": "ajax.svg",
-        "commons": "ajax.svg"
-      },
-      {
-        "file": "ajax.alt1.svg",
-        "commons": "ajax.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Allan",
     "region": "Saskatchewan",
     "lat": 51.54,
@@ -341,8 +283,8 @@
         "commons": "cambridge.alt4.svg"
       },
       {
-        "file": "cambridge.alt3.svg",
-        "commons": "cambridge.alt3.svg"
+        "file": "cambridge.alt3.png",
+        "commons": "cambridge.alt3.png"
       }
     ]
   },
@@ -695,35 +637,6 @@
     ]
   },
   {
-    "name": "Kindersley",
-    "region": "Saskatchewan",
-    "lat": 51.467777777,
-    "lon": -109.156666666,
-    "file": "Kindersley logo.jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ca/media/coats/kindersley.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:40027f0edb9a0024",
-    "alternatives": [
-      {
-        "file": "kindersley.alt2.svg",
-        "commons": "kindersley.alt2.svg"
-      },
-      {
-        "file": "kindersley.alt1.svg",
-        "commons": "kindersley.alt1.svg"
-      },
-      {
-        "file": "kindersley.alt1.jpg",
-        "commons": "kindersley.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Kingston",
     "region": "Frontenac County",
     "lat": 44.230555555,
@@ -757,7 +670,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f1e9a24338ec3153",
+    "contentHash": "svg:SVG:a49420e37946d2a4",
     "alternatives": [
       {
         "file": "kitchener.svg",
@@ -892,27 +805,6 @@
     ]
   },
   {
-    "name": "Mississippi Mills",
-    "region": "Lanark County",
-    "lat": 45.2167,
-    "lon": -76.2,
-    "file": "Armorial achievement of the Corporation of the Town of Mississippi Mills.svg",
-    "flagFile": "Flag of Mississippi Mills, Ontario.svg",
-    "tier": "town",
-    "localPath": "data/ca/media/coats/mississippi-mills.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:697674c09d4ff484",
-    "alternatives": [
-      {
-        "file": "mississippi-mills.alt1.svg",
-        "commons": "mississippi-mills.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Moncton",
     "region": "Westmorland County",
     "lat": 46.093333,
@@ -1014,27 +906,6 @@
       {
         "file": "owen-sound.svg",
         "commons": "owen-sound.svg"
-      }
-    ]
-  },
-  {
-    "name": "Parry Sound",
-    "region": "Parry Sound District",
-    "lat": 45.333333333,
-    "lon": -80.033333333,
-    "file": "Parry Sound Arms.svg",
-    "flagFile": "Parry Sound Flag.svg",
-    "tier": "town",
-    "localPath": "data/ca/media/coats/parry-sound.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:690ce49c76f3e5a0",
-    "alternatives": [
-      {
-        "file": "parry-sound.alt1.svg",
-        "commons": "parry-sound.alt1.svg"
       }
     ]
   },
@@ -1362,27 +1233,6 @@
     ]
   },
   {
-    "name": "Toronto",
-    "region": "Ontario",
-    "lat": 43.670277777,
-    "lon": -79.386666666,
-    "file": "Coat of arms of Toronto.svg",
-    "flagFile": "Flag of Toronto, Canada.svg",
-    "tier": "town",
-    "localPath": "data/ca/media/coats/toronto.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dc93f418e5e76fa6",
-    "alternatives": [
-      {
-        "file": "toronto.svg",
-        "commons": "toronto.svg"
-      }
-    ]
-  },
-  {
     "name": "Trenton",
     "region": "Quinte West",
     "lat": 44.1,
@@ -1698,27 +1548,6 @@
     ]
   },
   {
-    "name": "Alexandria",
-    "region": "North Glengarry",
-    "lat": 45.309444444,
-    "lon": -74.633055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ca/media/coats/alexandria.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0a67f5dc82ec394c",
-    "alternatives": [
-      {
-        "file": "alexandria.svg",
-        "commons": "alexandria.svg"
-      }
-    ]
-  },
-  {
     "name": "Alkali Lake",
     "region": "British Columbia",
     "lat": 51.7833,
@@ -1841,27 +1670,6 @@
       {
         "file": "aneroid.svg",
         "commons": "aneroid.svg"
-      }
-    ]
-  },
-  {
-    "name": "Anfield",
-    "region": "New Brunswick",
-    "lat": 46.9284,
-    "lon": -67.5162,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ca/media/coats/anfield.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:731002ca05e4a912",
-    "alternatives": [
-      {
-        "file": "anfield.svg",
-        "commons": "anfield.svg"
       }
     ]
   },
@@ -2114,27 +1922,6 @@
       {
         "file": "baildon.svg",
         "commons": "baildon.svg"
-      }
-    ]
-  },
-  {
-    "name": "Balfour",
-    "region": "Regional District of Central Kootenay",
-    "lat": 49.6333,
-    "lon": -116.967,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ca/media/coats/balfour.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d851ee9243d10767",
-    "alternatives": [
-      {
-        "file": "balfour.svg",
-        "commons": "balfour.svg"
       }
     ]
   },
@@ -2580,27 +2367,6 @@
     ]
   },
   {
-    "name": "Bordeaux",
-    "region": "Ahuntsic-Cartierville",
-    "lat": 45.533,
-    "lon": -73.717,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ca/media/coats/bordeaux.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5c2a7b55feb54817",
-    "alternatives": [
-      {
-        "file": "bordeaux.svg",
-        "commons": "bordeaux.svg"
-      }
-    ]
-  },
-  {
     "name": "Boston Bar",
     "region": "British Columbia",
     "lat": 49.863888888,
@@ -2660,27 +2426,6 @@
       {
         "file": "bowser.svg",
         "commons": "bowser.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bradford",
-    "region": "Bradford West Gwillimbury",
-    "lat": 44.1167,
-    "lon": -79.5667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ca/media/coats/bradford.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cfac882f183b75bd",
-    "alternatives": [
-      {
-        "file": "bradford.svg",
-        "commons": "bradford.svg"
       }
     ]
   },
@@ -4890,27 +4635,6 @@
     ]
   },
   {
-    "name": "Sorrento",
-    "region": "Columbia-Shuswap Regional District",
-    "lat": 50.8772,
-    "lon": -119.471,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ca/media/coats/sorrento.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7be51bd0a16789f5",
-    "alternatives": [
-      {
-        "file": "sorrento.svg",
-        "commons": "sorrento.svg"
-      }
-    ]
-  },
-  {
     "name": "St. Louis",
     "region": "Prince County",
     "lat": 46.886,
@@ -5184,6 +4908,102 @@
     ]
   },
   {
+    "name": "Ajax",
+    "region": "Regional Municipality of Durham",
+    "lat": 43.858333333,
+    "lon": -79.036388888,
+    "file": "Ajax Ontario Arms.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ca/media/coats/ajax.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:734x800:7dcca1303cd98c9c",
+    "alternatives": [
+      {
+        "file": "ajax.alt1.svg",
+        "commons": "ajax.alt1.svg"
+      },
+      {
+        "file": "ajax.png",
+        "commons": "ajax.png"
+      }
+    ]
+  },
+  {
+    "name": "Kindersley",
+    "region": "Saskatchewan",
+    "lat": 51.467777777,
+    "lon": -109.156666666,
+    "file": "Kindersley logo.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ca/media/coats/kindersley.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:509x800:4e55bae263381584",
+    "alternatives": [
+      {
+        "file": "kindersley.alt2.svg",
+        "commons": "kindersley.alt2.svg"
+      },
+      {
+        "file": "kindersley.alt1.png",
+        "commons": "kindersley.alt1.png"
+      },
+      {
+        "file": "kindersley.alt1.jpg",
+        "commons": "kindersley.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mississippi Mills",
+    "region": "Lanark County",
+    "lat": 45.2167,
+    "lon": -76.2,
+    "file": "Armorial achievement of the Corporation of the Town of Mississippi Mills.svg",
+    "flagFile": "Flag of Mississippi Mills, Ontario.svg",
+    "tier": "town",
+    "localPath": "data/ca/media/coats/mississippi-mills.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:722x800:db45769a246ee682",
+    "alternatives": [
+      {
+        "file": "mississippi-mills.alt1.png",
+        "commons": "mississippi-mills.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Parry Sound",
+    "region": "Parry Sound District",
+    "lat": 45.333333333,
+    "lon": -80.033333333,
+    "file": "Parry Sound Arms.svg",
+    "flagFile": "Parry Sound Flag.svg",
+    "tier": "town",
+    "localPath": "data/ca/media/coats/parry-sound.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x798:e897f6816823d486",
+    "alternatives": [
+      {
+        "file": "parry-sound.alt1.png",
+        "commons": "parry-sound.alt1.png"
+      }
+    ]
+  },
+  {
     "name": "Souris",
     "region": "Manitoba",
     "lat": 49.6208,
@@ -5209,6 +5029,90 @@
     ]
   },
   {
+    "name": "Toronto",
+    "region": "Ontario",
+    "lat": 43.670277777,
+    "lon": -79.386666666,
+    "file": "Coat of arms of Toronto.svg",
+    "flagFile": "Flag of Toronto, Canada.svg",
+    "tier": "town",
+    "localPath": "data/ca/media/coats/toronto.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:800x681:775b8107c1097c35",
+    "alternatives": [
+      {
+        "file": "toronto.png",
+        "commons": "toronto.png"
+      }
+    ]
+  },
+  {
+    "name": "Alexandria",
+    "region": "North Glengarry",
+    "lat": 45.309444444,
+    "lon": -74.633055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ca/media/coats/alexandria.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:660x800:fc7b7f69e3070ce7",
+    "alternatives": [
+      {
+        "file": "alexandria.png",
+        "commons": "alexandria.png"
+      }
+    ]
+  },
+  {
+    "name": "Anfield",
+    "region": "New Brunswick",
+    "lat": 46.9284,
+    "lon": -67.5162,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ca/media/coats/anfield.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x766:c762469250be5004",
+    "alternatives": [
+      {
+        "file": "anfield.png",
+        "commons": "anfield.png"
+      }
+    ]
+  },
+  {
+    "name": "Balfour",
+    "region": "Regional District of Central Kootenay",
+    "lat": 49.6333,
+    "lon": -116.967,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ca/media/coats/balfour.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x657:98b905cfd79e8989",
+    "alternatives": [
+      {
+        "file": "balfour.png",
+        "commons": "balfour.png"
+      }
+    ]
+  },
+  {
     "name": "Bishopville",
     "region": "Nova Scotia",
     "lat": 45.0305,
@@ -5226,6 +5130,48 @@
       {
         "file": "bishopville.jpg",
         "commons": "bishopville.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bordeaux",
+    "region": "Ahuntsic-Cartierville",
+    "lat": 45.533,
+    "lon": -73.717,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ca/media/coats/bordeaux.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x604:bb0d2125aa2ac8c9",
+    "alternatives": [
+      {
+        "file": "bordeaux.png",
+        "commons": "bordeaux.png"
+      }
+    ]
+  },
+  {
+    "name": "Bradford",
+    "region": "Bradford West Gwillimbury",
+    "lat": 44.1167,
+    "lon": -79.5667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ca/media/coats/bradford.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x775:3c53efb145221d48",
+    "alternatives": [
+      {
+        "file": "bradford.png",
+        "commons": "bradford.png"
       }
     ]
   },
@@ -5268,6 +5214,27 @@
       {
         "file": "framboise.jpg",
         "commons": "framboise.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sorrento",
+    "region": "Columbia-Shuswap Regional District",
+    "lat": 50.8772,
+    "lon": -119.471,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ca/media/coats/sorrento.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:668x800:a5a5c1c06137ba21",
+    "alternatives": [
+      {
+        "file": "sorrento.png",
+        "commons": "sorrento.png"
       }
     ]
   },
@@ -5383,12 +5350,12 @@
     "contentHash": "jpg:384x600:f7c9a07df8019ff7",
     "alternatives": [
       {
-        "file": "nanaimo.alt3.svg",
-        "commons": "nanaimo.alt3.svg"
-      },
-      {
         "file": "nanaimo.alt2.svg",
         "commons": "nanaimo.alt2.svg"
+      },
+      {
+        "file": "nanaimo.alt3.png",
+        "commons": "nanaimo.alt3.png"
       },
       {
         "file": "nanaimo.alt1.jpg",
@@ -5582,6 +5549,39 @@
       {
         "file": "hebron.jpg",
         "commons": "hebron.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Aberdeen",
+    "region": "Saskatchewan",
+    "lat": 52.3261,
+    "lon": -106.292,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ca/media/coats/aberdeen.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x41:f34a5d94e77502f8",
+    "alternatives": [
+      {
+        "file": "aberdeen.alt2.svg",
+        "commons": "aberdeen.alt2.svg"
+      },
+      {
+        "file": "aberdeen.alt1.svg",
+        "commons": "aberdeen.alt1.svg"
+      },
+      {
+        "file": "aberdeen.alt3.svg",
+        "commons": "aberdeen.alt3.svg"
+      },
+      {
+        "file": "aberdeen.png",
+        "commons": "aberdeen.png"
       }
     ]
   },

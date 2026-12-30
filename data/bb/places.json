@@ -42,39 +42,6 @@
     ]
   },
   {
-    "name": "Barbados",
-    "region": "Barbados",
-    "lat": 13.17,
-    "lon": -59.5525,
-    "file": "Coat of arms of Barbados (2).svg",
-    "flagFile": "Flag of Barbados.svg",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/barbados.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f01214d866f9a143",
-    "alternatives": [
-      {
-        "file": "barbados.alt5.svg",
-        "commons": "barbados.alt5.svg"
-      },
-      {
-        "file": "barbados.alt1.svg",
-        "commons": "barbados.alt1.svg"
-      },
-      {
-        "file": "barbados.alt3.svg",
-        "commons": "barbados.alt3.svg"
-      },
-      {
-        "file": "barbados.svg",
-        "commons": "barbados.svg"
-      }
-    ]
-  },
-  {
     "name": "Bel Air",
     "region": "Barbados",
     "lat": 13.116666666,
@@ -113,27 +80,6 @@
       {
         "file": "bushy-park.svg",
         "commons": "bushy-park.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cambridge",
-    "region": "Barbados",
-    "lat": 13.2289,
-    "lon": -59.5446,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/cambridge.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a727c06dd7748cf5",
-    "alternatives": [
-      {
-        "file": "cambridge.svg",
-        "commons": "cambridge.svg"
       }
     ]
   },
@@ -279,16 +225,70 @@
     "contentHash": "jpg:600x600:0a881749b53d8f72",
     "alternatives": [
       {
-        "file": "brighton.alt1.svg",
-        "commons": "brighton.alt1.svg"
-      },
-      {
         "file": "brighton.alt2.svg",
         "commons": "brighton.alt2.svg"
       },
       {
+        "file": "brighton.alt1.png",
+        "commons": "brighton.alt1.png"
+      },
+      {
         "file": "brighton.jpg",
         "commons": "brighton.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Barbados",
+    "region": "Barbados",
+    "lat": 13.17,
+    "lon": -59.5525,
+    "file": "Coat of arms of Barbados (2).svg",
+    "flagFile": "Flag of Barbados.svg",
+    "tier": "village",
+    "localPath": "data/bb/media/coats/barbados.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:744x800:10e242c519b8b37d",
+    "alternatives": [
+      {
+        "file": "barbados.alt5.svg",
+        "commons": "barbados.alt5.svg"
+      },
+      {
+        "file": "barbados.alt3.svg",
+        "commons": "barbados.alt3.svg"
+      },
+      {
+        "file": "barbados.alt1.png",
+        "commons": "barbados.alt1.png"
+      },
+      {
+        "file": "barbados.png",
+        "commons": "barbados.png"
+      }
+    ]
+  },
+  {
+    "name": "Cambridge",
+    "region": "Barbados",
+    "lat": 13.2289,
+    "lon": -59.5446,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/bb/media/coats/cambridge.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:8821fae9bab91197",
+    "alternatives": [
+      {
+        "file": "cambridge.png",
+        "commons": "cambridge.png"
       }
     ]
   },

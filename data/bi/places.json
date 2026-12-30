@@ -188,27 +188,6 @@
     ]
   },
   {
-    "name": "Dunga",
-    "region": "Makamba",
-    "lat": -4.17694,
-    "lon": 29.93079,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/bi/media/coats/dunga.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f88670b537e562e5",
-    "alternatives": [
-      {
-        "file": "dunga.svg",
-        "commons": "dunga.svg"
-      }
-    ]
-  },
-  {
     "name": "Gatumba",
     "region": "Iporovensi ya Bujumbura Rural",
     "lat": -3.33333333,
@@ -531,6 +510,27 @@
       {
         "file": "uburundi.svg",
         "commons": "uburundi.svg"
+      }
+    ]
+  },
+  {
+    "name": "Dunga",
+    "region": "Makamba",
+    "lat": -4.17694,
+    "lon": 29.93079,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/bi/media/coats/dunga.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x694:e2527ba5431d8962",
+    "alternatives": [
+      {
+        "file": "dunga.png",
+        "commons": "dunga.png"
       }
     ]
   },

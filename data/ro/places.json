@@ -54,35 +54,6 @@
     ]
   },
   {
-    "name": "Abrud",
-    "region": "Alba",
-    "lat": 46.273888888,
-    "lon": 23.05,
-    "file": "ROU AB Abrud CoA.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ro/media/coats/abrud.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:95d7c78242d52700",
-    "alternatives": [
-      {
-        "file": "abrud.alt1.svg",
-        "commons": "abrud.alt1.svg"
-      },
-      {
-        "file": "abrud.alt2.jpg",
-        "commons": "abrud.alt2.jpg"
-      },
-      {
-        "file": "abrud.alt1.jpg",
-        "commons": "abrud.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Arad",
     "region": "România",
     "lat": 46.36,
@@ -457,6 +428,56 @@
       {
         "file": "uricani.svg",
         "commons": "uricani.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gheorgheni",
+    "region": "Harghita",
+    "lat": 46.72,
+    "lon": 25.59,
+    "file": "Coa Romania Town Gyergyószentmiklós 2.svg",
+    "flagFile": "ROU HR Gheorgheni Flag.png",
+    "tier": "town",
+    "localPath": "data/ro/media/coats/gheorgheni.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:527x800:e5d6a4e6d5a2ea98",
+    "alternatives": [
+      {
+        "file": "gheorgheni.png",
+        "commons": "gheorgheni.png"
+      }
+    ]
+  },
+  {
+    "name": "Abrud",
+    "region": "Alba",
+    "lat": 46.273888888,
+    "lon": 23.05,
+    "file": "ROU AB Abrud CoA.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ro/media/coats/abrud.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:505x800:8f52fc8848a152c5",
+    "alternatives": [
+      {
+        "file": "abrud.alt1.png",
+        "commons": "abrud.alt1.png"
+      },
+      {
+        "file": "abrud.alt2.jpg",
+        "commons": "abrud.alt2.jpg"
+      },
+      {
+        "file": "abrud.alt1.jpg",
+        "commons": "abrud.alt1.jpg"
       }
     ]
   },
@@ -2250,22 +2271,6 @@
         "commons": "zlatna.jpg"
       }
     ]
-  },
-  {
-    "name": "Gheorgheni",
-    "region": "Harghita",
-    "lat": 46.72,
-    "lon": 25.59,
-    "file": "Coa Romania Town Gyergyószentmiklós 2.svg",
-    "flagFile": "ROU HR Gheorgheni Flag.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
   },
   {
     "name": "14 Mai",

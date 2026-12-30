@@ -128,27 +128,6 @@
     ]
   },
   {
-    "name": "Gradiška",
-    "region": "Bosnia and Herzegovina",
-    "lat": 45.133333333,
-    "lon": 17.25,
-    "file": "Грб Градишке.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ba/media/coats/gradiska.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aee58f61ba5bd538",
-    "alternatives": [
-      {
-        "file": "gradiska.svg",
-        "commons": "gradiska.svg"
-      }
-    ]
-  },
-  {
     "name": "Kostajnica",
     "region": "Bosnia and Herzegovina",
     "lat": 45.216666666,
@@ -1574,27 +1553,6 @@
     ]
   },
   {
-    "name": "Pečuj",
-    "region": "Bosnia and Herzegovina",
-    "lat": 44.1494,
-    "lon": 17.6492,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ba/media/coats/pecuj.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ad7a36bce7de33a1",
-    "alternatives": [
-      {
-        "file": "pecuj.svg",
-        "commons": "pecuj.svg"
-      }
-    ]
-  },
-  {
     "name": "Pješivac-Kula",
     "region": "Bosnia and Herzegovina",
     "lat": 43.1093,
@@ -1927,6 +1885,48 @@
       {
         "file": "custo-brdo.svg",
         "commons": "custo-brdo.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gradiška",
+    "region": "Bosnia and Herzegovina",
+    "lat": 45.133333333,
+    "lon": 17.25,
+    "file": "Грб Градишке.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ba/media/coats/gradiska.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:748x800:c7b3c0aef3da8ba2",
+    "alternatives": [
+      {
+        "file": "gradiska.png",
+        "commons": "gradiska.png"
+      }
+    ]
+  },
+  {
+    "name": "Pečuj",
+    "region": "Bosnia and Herzegovina",
+    "lat": 44.1494,
+    "lon": 17.6492,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ba/media/coats/pecuj.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:8cb552f00c67178a",
+    "alternatives": [
+      {
+        "file": "pecuj.png",
+        "commons": "pecuj.png"
       }
     ]
   },

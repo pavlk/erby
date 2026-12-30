@@ -147,27 +147,6 @@
     ]
   },
   {
-    "name": "Ovan",
-    "region": "Mvoung",
-    "lat": 0.30973,
-    "lon": 12.18552,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ga/media/coats/ovan.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "ovan.svg",
-        "commons": "ovan.svg"
-      }
-    ]
-  },
-  {
     "name": "Pana",
     "region": "Gabon",
     "lat": -1.743827,
@@ -864,6 +843,27 @@
       {
         "file": "mitzic.jpg",
         "commons": "mitzic.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ovan",
+    "region": "Mvoung",
+    "lat": 0.30973,
+    "lon": 12.18552,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ga/media/coats/ovan.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "ovan.png",
+        "commons": "ovan.png"
       }
     ]
   },

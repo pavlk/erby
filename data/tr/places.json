@@ -273,27 +273,6 @@
     ]
   },
   {
-    "name": "Deliler",
-    "region": "Turkey",
-    "lat": 41.283333333,
-    "lon": 31.545277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/tr/media/coats/deliler.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:054fd17bf5f5a7bc",
-    "alternatives": [
-      {
-        "file": "deliler.svg",
-        "commons": "deliler.svg"
-      }
-    ]
-  },
-  {
     "name": "Sahil",
     "region": "Turkey",
     "lat": 40.64466,
@@ -332,6 +311,27 @@
       {
         "file": "amasya.jpg",
         "commons": "amasya.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Deliler",
+    "region": "Turkey",
+    "lat": 41.283333333,
+    "lon": 31.545277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/tr/media/coats/deliler.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:669x800:60e267e021e73fe9",
+    "alternatives": [
+      {
+        "file": "deliler.png",
+        "commons": "deliler.png"
       }
     ]
   },

@@ -1,26 +1,5 @@
 [
   {
-    "name": "Boston",
-    "region": "Suriname",
-    "lat": 5.714166666,
-    "lon": -55.359722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sr/media/coats/boston.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:44fa5830e51eca07",
-    "alternatives": [
-      {
-        "file": "boston.svg",
-        "commons": "boston.svg"
-      }
-    ]
-  },
-  {
     "name": "Cabana",
     "region": "Suriname",
     "lat": 4.8575,
@@ -122,6 +101,27 @@
       {
         "file": "section.svg",
         "commons": "section.svg"
+      }
+    ]
+  },
+  {
+    "name": "Boston",
+    "region": "Suriname",
+    "lat": 5.714166666,
+    "lon": -55.359722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sr/media/coats/boston.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:ddcb1edca8bd9c63",
+    "alternatives": [
+      {
+        "file": "boston.png",
+        "commons": "boston.png"
       }
     ]
   },

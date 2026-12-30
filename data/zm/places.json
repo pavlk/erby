@@ -1,38 +1,5 @@
 [
   {
-    "name": "Kasama",
-    "region": "Northern Province",
-    "lat": -10.211666666,
-    "lon": 31.178333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/zm/media/coats/kasama.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0b8102d87ff0bb3c",
-    "alternatives": [
-      {
-        "file": "kasama.svg",
-        "commons": "kasama.svg"
-      },
-      {
-        "file": "kasama.alt1.svg",
-        "commons": "kasama.alt1.svg"
-      },
-      {
-        "file": "kasama.alt2.svg",
-        "commons": "kasama.alt2.svg"
-      },
-      {
-        "file": "kasama.alt5.svg",
-        "commons": "kasama.alt5.svg"
-      }
-    ]
-  },
-  {
     "name": "Monze",
     "region": "Monze District",
     "lat": -16.25,
@@ -69,10 +36,6 @@
     "contentHash": "svg:SVG:72272e4f45cae7ea",
     "alternatives": [
       {
-        "file": "kuma.alt3.svg",
-        "commons": "kuma.alt3.svg"
-      },
-      {
         "file": "kuma.alt1.svg",
         "commons": "kuma.alt1.svg"
       },
@@ -83,6 +46,10 @@
       {
         "file": "kuma.alt4.svg",
         "commons": "kuma.alt4.svg"
+      },
+      {
+        "file": "kuma.alt3.svg",
+        "commons": "kuma.alt3.svg"
       }
     ]
   },
@@ -106,37 +73,12 @@
         "commons": "order-of-friars-minor.alt1.svg"
       },
       {
-        "file": "order-of-friars-minor.alt2.svg",
-        "commons": "order-of-friars-minor.alt2.svg"
-      },
-      {
         "file": "order-of-friars-minor.svg",
         "commons": "order-of-friars-minor.svg"
-      }
-    ]
-  },
-  {
-    "name": "Samuel",
-    "region": "Eastern Province",
-    "lat": -12.050964,
-    "lon": 33.0260351,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/zm/media/coats/samuel.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:461ef8f4637ea39e",
-    "alternatives": [
-      {
-        "file": "samuel.svg",
-        "commons": "samuel.svg"
       },
       {
-        "file": "samuel.alt1.svg",
-        "commons": "samuel.alt1.svg"
+        "file": "order-of-friars-minor.alt2.png",
+        "commons": "order-of-friars-minor.alt2.png"
       }
     ]
   },
@@ -183,43 +125,6 @@
     ]
   },
   {
-    "name": "Zambia",
-    "region": "Zambia",
-    "lat": -14,
-    "lon": 28,
-    "file": "Coat of arms of Zambia.svg",
-    "flagFile": "Flag of Zambia.svg",
-    "tier": "village",
-    "localPath": "data/zm/media/coats/zambia.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:611c85ebc001f76a",
-    "alternatives": [
-      {
-        "file": "zambia.alt1.svg",
-        "commons": "zambia.alt1.svg"
-      },
-      {
-        "file": "zambia.alt6.svg",
-        "commons": "zambia.alt6.svg"
-      },
-      {
-        "file": "zambia.svg",
-        "commons": "zambia.svg"
-      },
-      {
-        "file": "zambia.alt4.svg",
-        "commons": "zambia.alt4.svg"
-      },
-      {
-        "file": "zambia.alt2.svg",
-        "commons": "zambia.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "Chongwe",
     "region": "Chongwe District",
     "lat": -15.33333333,
@@ -237,6 +142,39 @@
       {
         "file": "chongwe.jpg",
         "commons": "chongwe.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kasama",
+    "region": "Northern Province",
+    "lat": -10.211666666,
+    "lon": 31.178333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/zm/media/coats/kasama.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x754:2e55fd94555724e1",
+    "alternatives": [
+      {
+        "file": "kasama.alt1.svg",
+        "commons": "kasama.alt1.svg"
+      },
+      {
+        "file": "kasama.alt2.svg",
+        "commons": "kasama.alt2.svg"
+      },
+      {
+        "file": "kasama.alt5.svg",
+        "commons": "kasama.alt5.svg"
+      },
+      {
+        "file": "kasama.png",
+        "commons": "kasama.png"
       }
     ]
   },
@@ -342,6 +280,68 @@
       {
         "file": "petauke.jpg",
         "commons": "petauke.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Samuel",
+    "region": "Eastern Province",
+    "lat": -12.050964,
+    "lon": 33.0260351,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/zm/media/coats/samuel.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:626x800:572ab2c1f68cee36",
+    "alternatives": [
+      {
+        "file": "samuel.alt1.svg",
+        "commons": "samuel.alt1.svg"
+      },
+      {
+        "file": "samuel.png",
+        "commons": "samuel.png"
+      }
+    ]
+  },
+  {
+    "name": "Zambia",
+    "region": "Zambia",
+    "lat": -14,
+    "lon": 28,
+    "file": "Coat of arms of Zambia.svg",
+    "flagFile": "Flag of Zambia.svg",
+    "tier": "village",
+    "localPath": "data/zm/media/coats/zambia.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:691x800:db82daca6c16d8a3",
+    "alternatives": [
+      {
+        "file": "zambia.alt6.svg",
+        "commons": "zambia.alt6.svg"
+      },
+      {
+        "file": "zambia.alt4.svg",
+        "commons": "zambia.alt4.svg"
+      },
+      {
+        "file": "zambia.alt2.png",
+        "commons": "zambia.alt2.png"
+      },
+      {
+        "file": "zambia.alt1.png",
+        "commons": "zambia.alt1.png"
+      },
+      {
+        "file": "zambia.png",
+        "commons": "zambia.png"
       }
     ]
   },

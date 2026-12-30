@@ -46,27 +46,6 @@
     ]
   },
   {
-    "name": "Ciudad de Panamá",
-    "region": "Panama",
-    "lat": 8.971111111,
-    "lon": -79.534722222,
-    "file": "Coat of Arms of Panama City.svg",
-    "flagFile": "Bandera de Ciudad de Panamá.svg",
-    "tier": "town",
-    "localPath": "data/pa/media/coats/ciudad-de-panama.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:03dcf25e5eedb3a7",
-    "alternatives": [
-      {
-        "file": "ciudad-de-panama.svg",
-        "commons": "ciudad-de-panama.svg"
-      }
-    ]
-  },
-  {
     "name": "David",
     "region": "Panama",
     "lat": 8.438180555,
@@ -1117,27 +1096,6 @@
     ]
   },
   {
-    "name": "La Laguna",
-    "region": "Panama",
-    "lat": 8.59917,
-    "lon": -80.0503,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pa/media/coats/la-laguna.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a362e604a1a33fdd",
-    "alternatives": [
-      {
-        "file": "la-laguna.svg",
-        "commons": "la-laguna.svg"
-      }
-    ]
-  },
-  {
     "name": "La Mata",
     "region": "Panama",
     "lat": 8.08,
@@ -1848,6 +1806,48 @@
       {
         "file": "villa-carmen.svg",
         "commons": "villa-carmen.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ciudad de Panamá",
+    "region": "Panama",
+    "lat": 8.971111111,
+    "lon": -79.534722222,
+    "file": "Coat of Arms of Panama City.svg",
+    "flagFile": "Bandera de Ciudad de Panamá.svg",
+    "tier": "town",
+    "localPath": "data/pa/media/coats/ciudad-de-panama.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:541x800:392be8835bdf85dd",
+    "alternatives": [
+      {
+        "file": "ciudad-de-panama.png",
+        "commons": "ciudad-de-panama.png"
+      }
+    ]
+  },
+  {
+    "name": "La Laguna",
+    "region": "Panama",
+    "lat": 8.59917,
+    "lon": -80.0503,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pa/media/coats/la-laguna.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:563x800:78cb15c56c421418",
+    "alternatives": [
+      {
+        "file": "la-laguna.png",
+        "commons": "la-laguna.png"
       }
     ]
   },

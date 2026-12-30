@@ -25,35 +25,6 @@
     ]
   },
   {
-    "name": "Có",
-    "region": "Bula",
-    "lat": 12.0806,
-    "lon": -15.8118,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/co.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:323e6be0d2ae154b",
-    "alternatives": [
-      {
-        "file": "co.svg",
-        "commons": "co.svg"
-      },
-      {
-        "file": "co.alt1.svg",
-        "commons": "co.alt1.svg"
-      },
-      {
-        "file": "co.alt2.svg",
-        "commons": "co.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "Geba",
     "region": "Gã-Mamudo",
     "lat": 12.15992,
@@ -187,6 +158,35 @@
       {
         "file": "catio.jpg",
         "commons": "catio.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Có",
+    "region": "Bula",
+    "lat": 12.0806,
+    "lon": -15.8118,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/gw/media/coats/co.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:633x800:4ac41b4fab816526",
+    "alternatives": [
+      {
+        "file": "co.png",
+        "commons": "co.png"
+      },
+      {
+        "file": "co.alt2.png",
+        "commons": "co.alt2.png"
+      },
+      {
+        "file": "co.alt1.png",
+        "commons": "co.alt1.png"
       }
     ]
   },

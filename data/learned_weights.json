@@ -242,7 +242,6 @@
       "basarabeasca": -4,
       "bauchi": -6,
       "baumgarten": -4,
-      "bayamo": -4,
       "bedlno": -4,
       "bei": -25,
       "bel": -4,
@@ -253,7 +252,6 @@
       "belo": -10,
       "beltran": -4,
       "benadovo": -4,
-      "benevento": -8,
       "bengtsfors": -4,
       "benguela": -4,
       "berga": -4,
@@ -272,7 +270,6 @@
       "bidovce": -4,
       "bie": -22,
       "bielsk": -16,
-      "bielsko": -8,
       "bierawa": -4,
       "bieru": -8,
       "bierutow": -8,
@@ -1202,7 +1199,6 @@
       "katschberg": -4,
       "katzelsdorf": -8,
       "kaunas": -4,
-      "kavaja": -4,
       "keblice": -4,
       "keln": -4,
       "kematen": -4,
@@ -1898,7 +1894,6 @@
       "pelh": -4,
       "pellegrini": -4,
       "pembroke": -8,
-      "peqini": -6,
       "perez": -4,
       "perija": -4,
       "perstorps": -4,
@@ -2059,7 +2054,6 @@
       "rawska": -6,
       "rax": -4,
       "rbisch": -4,
-      "recife": -8,
       "reda": -4,
       "redlham": -4,
       "regau": -4,
@@ -2767,6 +2761,7 @@
     "ad": {
       "prefixes": {},
       "exts": {
+        "png": -24,
         "svg": -40
       },
       "shapes": {
@@ -2817,7 +2812,8 @@
     "al": {
       "prefixes": {},
       "exts": {
-        "jpg": -36,
+        "jpg": -30,
+        "png": -18,
         "svg": -40
       },
       "shapes": {
@@ -2829,14 +2825,12 @@
       },
       "tokens": {
         "alt1": -25,
-        "alt2": -16,
+        "alt2": -12,
         "alt3": -8,
         "alt5": -4,
-        "kavaja": -8,
         "lezh": -16,
         "librazhdi": -16,
         "memaliaj": -12,
-        "peqini": -12,
         "peshkopia": -12,
         "rmeti": -8,
         "roskovec": -8,
@@ -3056,6 +3050,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
+        "png": -18,
         "svg": -40
       },
       "shapes": {
@@ -3626,7 +3621,8 @@
     "bb": {
       "prefixes": {},
       "exts": {
-        "svg": -24
+        "png": -12,
+        "svg": -12
       },
       "shapes": {
         "shield": -24
@@ -3673,7 +3669,8 @@
       "prefixes": {},
       "exts": {
         "jpg": -12,
-        "svg": -36
+        "png": -18,
+        "svg": -18
       },
       "shapes": {
         "shield": -40
@@ -3731,26 +3728,27 @@
       "prefixes": {},
       "exts": {
         "jpg": -30,
+        "png": -6,
         "svg": -40
       },
       "shapes": {
-        "shield": -40
+        "shield": -40,
+        "square": -12
       },
       "sources": {
         "wikidata-P94": -40
       },
       "tokens": {
-        "alt1": -25,
-        "alt2": -8,
+        "alt1": -24,
+        "alt2": -4,
         "alt3": -8,
         "alt4": -8,
-        "alt5": -8,
+        "alt5": -4,
         "belo": -20,
         "caruaru": -20,
         "horizonte": -20,
         "mariluz": -8,
-        "monteiro": -8,
-        "recife": -16
+        "monteiro": -8
       }
     },
     "bs": {
@@ -3805,12 +3803,13 @@
       "prefixes": {},
       "exts": {
         "jpg": -30,
+        "png": -24,
         "svg": -40
       },
       "shapes": {
         "shield": -40,
         "square": -12,
-        "tall": -18
+        "tall": -36
       },
       "sources": {
         "wikidata-P94": -40
@@ -3849,7 +3848,8 @@
       "prefixes": {},
       "exts": {
         "jpg": -6,
-        "svg": -36
+        "png": -12,
+        "svg": -24
       },
       "shapes": {
         "shield": -40
@@ -3954,10 +3954,12 @@
       "prefixes": {},
       "exts": {
         "jpg": -18,
-        "svg": -40
+        "png": -18,
+        "svg": -30
       },
       "shapes": {
-        "shield": -40
+        "shield": -40,
+        "tall": -24
       },
       "sources": {
         "wikidata-P94": -40
@@ -3997,6 +3999,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
+        "png": -12,
         "svg": -40
       },
       "shapes": {
@@ -4027,19 +4030,10 @@
     },
     "cu": {
       "prefixes": {},
-      "exts": {
-        "svg": -12
-      },
-      "shapes": {
-        "shield": -12
-      },
-      "sources": {
-        "wikidata-P94": -12
-      },
-      "tokens": {
-        "alt1": -4,
-        "bayamo": -8
-      }
+      "exts": {},
+      "shapes": {},
+      "sources": {},
+      "tokens": {}
     },
     "cv": {
       "prefixes": {},
@@ -4650,6 +4644,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -12,
+        "png": -6,
         "svg": -40
       },
       "shapes": {
@@ -4675,6 +4670,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
+        "png": -6,
         "svg": -40
       },
       "shapes": {
@@ -4733,6 +4729,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -12,
+        "png": -40,
         "svg": -40
       },
       "shapes": {
@@ -4771,7 +4768,8 @@
     "fj": {
       "prefixes": {},
       "exts": {
-        "svg": -30
+        "png": -12,
+        "svg": -18
       },
       "shapes": {
         "shield": -30
@@ -4816,7 +4814,8 @@
     "fr": {
       "prefixes": {},
       "exts": {
-        "svg": -24
+        "png": -6,
+        "svg": -18
       },
       "shapes": {
         "shield": -24
@@ -4859,11 +4858,12 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
+        "png": -36,
         "svg": -40
       },
       "shapes": {
         "shield": -40,
-        "square": -30
+        "square": -40
       },
       "sources": {
         "wikidata-P94": -40
@@ -5056,7 +5056,8 @@
     "ht": {
       "prefixes": {},
       "exts": {
-        "svg": -12
+        "png": -6,
+        "svg": -6
       },
       "shapes": {
         "shield": -12
@@ -5129,6 +5130,7 @@
     "it": {
       "prefixes": {},
       "exts": {
+        "png": -36,
         "svg": -40
       },
       "shapes": {
@@ -5140,14 +5142,13 @@
       "tokens": {
         "alt1": -25,
         "alt2": -25,
-        "alt3": -16,
+        "alt3": -12,
         "alviano": -8,
         "ampezzo": -12,
         "ancona": -16,
         "andria": -16,
         "avigliano": -12,
         "bagnolo": -8,
-        "benevento": -16,
         "bergamo": -16,
         "bressanone": -8,
         "brindisi": -12,
@@ -5211,7 +5212,8 @@
     "km": {
       "prefixes": {},
       "exts": {
-        "svg": -24
+        "png": -12,
+        "svg": -12
       },
       "shapes": {
         "shield": -24
@@ -5229,7 +5231,8 @@
     "kn": {
       "prefixes": {},
       "exts": {
-        "svg": -24
+        "png": -6,
+        "svg": -18
       },
       "shapes": {
         "shield": -24
@@ -5396,6 +5399,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
+        "png": -12,
         "svg": -40
       },
       "shapes": {
@@ -5450,7 +5454,8 @@
     "mc": {
       "prefixes": {},
       "exts": {
-        "svg": -12
+        "png": -6,
+        "svg": -6
       },
       "shapes": {
         "shield": -12
@@ -5601,6 +5606,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
+        "png": -24,
         "svg": -40
       },
       "shapes": {
@@ -5709,12 +5715,13 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
-        "svg": -40
+        "png": -40,
+        "svg": -30
       },
       "shapes": {
-        "shield": -40,
+        "shield": -36,
         "square": -40,
-        "wide": -12
+        "wide": -40
       },
       "sources": {
         "wikidata-P94": -40
@@ -5753,6 +5760,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -24,
+        "png": -6,
         "svg": -40
       },
       "shapes": {
@@ -5827,10 +5835,12 @@
       "prefixes": {},
       "exts": {
         "jpg": -12,
+        "png": -40,
         "svg": -40
       },
       "shapes": {
-        "shield": -40
+        "shield": -30,
+        "square": -40
       },
       "sources": {
         "wikidata-P94": -40
@@ -5899,7 +5909,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
-        "png": -9,
+        "png": -40,
         "svg": -40
       },
       "shapes": {
@@ -5956,7 +5966,6 @@
         "bice": -25,
         "bie": -25,
         "bielsk": -25,
-        "bielsko": -16,
         "bierawa": -8,
         "bieru": -16,
         "bierutow": -16,
@@ -6546,10 +6555,12 @@
       "prefixes": {},
       "exts": {
         "jpg": -18,
+        "png": -36,
         "svg": -40
       },
       "shapes": {
-        "shield": -40
+        "shield": -40,
+        "wide": -18
       },
       "sources": {
         "wikidata-P94": -40
@@ -6591,10 +6602,11 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
+        "png": -6,
         "svg": -40
       },
       "shapes": {
-        "shield": -40,
+        "shield": -24,
         "tall": -40
       },
       "sources": {
@@ -6630,6 +6642,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
+        "png": -40,
         "svg": -40
       },
       "shapes": {
@@ -6669,7 +6682,8 @@
     "sb": {
       "prefixes": {},
       "exts": {
-        "svg": -24
+        "png": -12,
+        "svg": -12
       },
       "shapes": {
         "shield": -24
@@ -6689,7 +6703,8 @@
       "prefixes": {},
       "exts": {
         "jpg": -6,
-        "svg": -36
+        "png": -12,
+        "svg": -24
       },
       "shapes": {
         "shield": -40
@@ -6718,10 +6733,12 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
+        "png": -40,
         "svg": -40
       },
       "shapes": {
         "shield": -40,
+        "square": -24,
         "tall": -18
       },
       "sources": {
@@ -7067,7 +7084,8 @@
     "sg": {
       "prefixes": {},
       "exts": {
-        "svg": -40
+        "png": -18,
+        "svg": -30
       },
       "shapes": {
         "shield": -40
@@ -7339,10 +7357,12 @@
     "sm": {
       "prefixes": {},
       "exts": {
+        "png": -12,
         "svg": -40
       },
       "shapes": {
-        "shield": -40
+        "shield": -40,
+        "tall": -12
       },
       "sources": {
         "wikidata-P94": -40
@@ -7406,11 +7426,12 @@
       "prefixes": {},
       "exts": {
         "jpg": -24,
+        "png": -18,
         "svg": -40
       },
       "shapes": {
         "shield": -40,
-        "square": -12
+        "square": -40
       },
       "sources": {
         "wikidata-P94": -40
@@ -7560,7 +7581,7 @@
       "prefixes": {},
       "exts": {
         "jpg": -6,
-        "svg": -6
+        "png": -6
       },
       "shapes": {
         "shield": -12
@@ -7635,7 +7656,8 @@
       "prefixes": {},
       "exts": {
         "jpg": -6,
-        "svg": -40
+        "png": -12,
+        "svg": -30
       },
       "shapes": {
         "shield": -40
@@ -7681,12 +7703,13 @@
       "prefixes": {},
       "exts": {
         "jpg": -40,
+        "png": -40,
         "svg": -40
       },
       "shapes": {
         "shield": -40,
         "square": -40,
-        "tall": -36,
+        "tall": -40,
         "wide": -40
       },
       "sources": {
@@ -7862,7 +7885,8 @@
     "vu": {
       "prefixes": {},
       "exts": {
-        "svg": -40
+        "png": -18,
+        "svg": -24
       },
       "shapes": {
         "shield": -40
@@ -7925,7 +7949,8 @@
       "prefixes": {},
       "exts": {
         "jpg": -6,
-        "svg": -40
+        "png": -24,
+        "svg": -30
       },
       "shapes": {
         "shield": -40
@@ -7948,7 +7973,8 @@
     "zw": {
       "prefixes": {},
       "exts": {
-        "svg": -40
+        "png": -18,
+        "svg": -30
       },
       "shapes": {
         "shield": -40

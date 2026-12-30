@@ -714,27 +714,6 @@
     ]
   },
   {
-    "name": "Kota Kediri",
-    "region": "Indonesia",
-    "lat": -7.833333333,
-    "lon": 112.016666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/id/media/coats/kota-kediri.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3af2b51a4c0fdfb5",
-    "alternatives": [
-      {
-        "file": "kota-kediri.svg",
-        "commons": "kota-kediri.svg"
-      }
-    ]
-  },
-  {
     "name": "Kota Kudus",
     "region": "Indonesia",
     "lat": -6.8025,
@@ -1487,27 +1466,6 @@
       {
         "file": "ponorogo.svg",
         "commons": "ponorogo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pringsewu",
-    "region": "Indonesia",
-    "lat": -5.351122216,
-    "lon": 104.972891624,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/id/media/coats/pringsewu.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b7aff68043d8b674",
-    "alternatives": [
-      {
-        "file": "pringsewu.svg",
-        "commons": "pringsewu.svg"
       }
     ]
   },
@@ -2390,6 +2348,48 @@
       {
         "file": "sewon.svg",
         "commons": "sewon.svg"
+      }
+    ]
+  },
+  {
+    "name": "Kota Kediri",
+    "region": "Indonesia",
+    "lat": -7.833333333,
+    "lon": 112.016666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/id/media/coats/kota-kediri.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:765x800:3606464dd9844583",
+    "alternatives": [
+      {
+        "file": "kota-kediri.png",
+        "commons": "kota-kediri.png"
+      }
+    ]
+  },
+  {
+    "name": "Pringsewu",
+    "region": "Indonesia",
+    "lat": -5.351122216,
+    "lon": 104.972891624,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/id/media/coats/pringsewu.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:542x800:65bd7ec80aac2497",
+    "alternatives": [
+      {
+        "file": "pringsewu.png",
+        "commons": "pringsewu.png"
       }
     ]
   },

@@ -67,27 +67,6 @@
     ]
   },
   {
-    "name": "Cuscatancingo",
-    "region": "San Salvador Centro",
-    "lat": 13.727247222,
-    "lon": -89.180802777,
-    "file": "Alcaldía de Cuscatancingo.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/cuscatancingo.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:01c471a8ac837fa4",
-    "alternatives": [
-      {
-        "file": "cuscatancingo.svg",
-        "commons": "cuscatancingo.svg"
-      }
-    ]
-  },
-  {
     "name": "Departamento de San Salvador",
     "region": "El Salvador",
     "lat": 13.697597222,
@@ -124,10 +103,6 @@
     "contentHash": "svg:SVG:a535db20786f6439",
     "alternatives": [
       {
-        "file": "el-salvador.alt2.svg",
-        "commons": "el-salvador.alt2.svg"
-      },
-      {
         "file": "el-salvador.alt1.svg",
         "commons": "el-salvador.alt1.svg"
       },
@@ -138,27 +113,10 @@
       {
         "file": "el-salvador.svg",
         "commons": "el-salvador.svg"
-      }
-    ]
-  },
-  {
-    "name": "El Zonte",
-    "region": "Chiltiupán",
-    "lat": 13.497755555,
-    "lon": -89.440738888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/el-zonte.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
+      },
       {
-        "file": "el-zonte.svg",
-        "commons": "el-zonte.svg"
+        "file": "el-salvador.alt2.png",
+        "commons": "el-salvador.alt2.png"
       }
     ]
   },
@@ -180,126 +138,6 @@
       {
         "file": "metapan.svg",
         "commons": "metapan.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Antonio del Monte",
-    "region": "Sonsonate Centro",
-    "lat": 13.7194,
-    "lon": -89.738825,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-antonio-del-monte.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:01a682cad456cdb4",
-    "alternatives": [
-      {
-        "file": "san-antonio-del-monte.svg",
-        "commons": "san-antonio-del-monte.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Lorenzo",
-    "region": "Ahuachapán Norte",
-    "lat": 14.026052777,
-    "lon": -89.784027777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-lorenzo.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1379d8fd4adefd61",
-    "alternatives": [
-      {
-        "file": "san-lorenzo.svg",
-        "commons": "san-lorenzo.svg"
-      },
-      {
-        "file": "san-lorenzo.alt2.svg",
-        "commons": "san-lorenzo.alt2.svg"
-      },
-      {
-        "file": "san-lorenzo.alt1.svg",
-        "commons": "san-lorenzo.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Martín",
-    "region": "Departamento de Cuscatlán",
-    "lat": 13.783333333,
-    "lon": -88.916666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-martin.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6827663a375e5a1d",
-    "alternatives": [
-      {
-        "file": "san-martin.alt3.svg",
-        "commons": "san-martin.alt3.svg"
-      },
-      {
-        "file": "san-martin.svg",
-        "commons": "san-martin.svg"
-      },
-      {
-        "file": "san-martin.alt2.svg",
-        "commons": "san-martin.alt2.svg"
-      },
-      {
-        "file": "san-martin.alt5.svg",
-        "commons": "san-martin.alt5.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Salvador",
-    "region": "Departamento de San Salvador",
-    "lat": 13.698889,
-    "lon": -89.191389,
-    "file": "Escudo de San Salvador (2021).svg",
-    "flagFile": "Bandera de San Salvador (2021).svg",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-salvador.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:21c2cd0df4ce5bc7",
-    "alternatives": [
-      {
-        "file": "san-salvador.svg",
-        "commons": "san-salvador.svg"
-      },
-      {
-        "file": "san-salvador.alt6.svg",
-        "commons": "san-salvador.alt6.svg"
-      },
-      {
-        "file": "san-salvador.alt3.svg",
-        "commons": "san-salvador.alt3.svg"
-      },
-      {
-        "file": "san-salvador.alt2.svg",
-        "commons": "san-salvador.alt2.svg"
-      },
-      {
-        "file": "san-salvador.alt5.svg",
-        "commons": "san-salvador.alt5.svg"
       }
     ]
   },
@@ -354,56 +192,6 @@
     ]
   },
   {
-    "name": "Segundo Montes",
-    "region": "Meanguera",
-    "lat": 13.856544444,
-    "lon": -88.144530555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/segundo-montes.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:da70564946558a24",
-    "alternatives": [
-      {
-        "file": "segundo-montes.alt2.svg",
-        "commons": "segundo-montes.alt2.svg"
-      },
-      {
-        "file": "segundo-montes.alt1.svg",
-        "commons": "segundo-montes.alt1.svg"
-      },
-      {
-        "file": "segundo-montes.svg",
-        "commons": "segundo-montes.svg"
-      }
-    ]
-  },
-  {
-    "name": "Sonzacate",
-    "region": "Sonsonate Centro",
-    "lat": 13.737,
-    "lon": -89.715111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/sonzacate.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:01a682cad456cdb4",
-    "alternatives": [
-      {
-        "file": "sonzacate.svg",
-        "commons": "sonzacate.svg"
-      }
-    ]
-  },
-  {
     "name": "Chirilagua",
     "region": "San Miguel Centro",
     "lat": 13.219569444,
@@ -419,12 +207,54 @@
     "contentHash": "jpg:600x600:85cea9f178088eda",
     "alternatives": [
       {
-        "file": "chirilagua.alt1.svg",
-        "commons": "chirilagua.alt1.svg"
+        "file": "chirilagua.alt1.png",
+        "commons": "chirilagua.alt1.png"
       },
       {
         "file": "chirilagua.jpg",
         "commons": "chirilagua.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cuscatancingo",
+    "region": "San Salvador Centro",
+    "lat": 13.727247222,
+    "lon": -89.180802777,
+    "file": "Alcaldía de Cuscatancingo.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/cuscatancingo.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:754x800:16f875288e58240f",
+    "alternatives": [
+      {
+        "file": "cuscatancingo.png",
+        "commons": "cuscatancingo.png"
+      }
+    ]
+  },
+  {
+    "name": "El Zonte",
+    "region": "Chiltiupán",
+    "lat": 13.497755555,
+    "lon": -89.440738888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/el-zonte.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "el-zonte.png",
+        "commons": "el-zonte.png"
       }
     ]
   },
@@ -450,6 +280,126 @@
     ]
   },
   {
+    "name": "San Antonio del Monte",
+    "region": "Sonsonate Centro",
+    "lat": 13.7194,
+    "lon": -89.738825,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/san-antonio-del-monte.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x530:3ed9652e458c9f37",
+    "alternatives": [
+      {
+        "file": "san-antonio-del-monte.png",
+        "commons": "san-antonio-del-monte.png"
+      }
+    ]
+  },
+  {
+    "name": "San Lorenzo",
+    "region": "Ahuachapán Norte",
+    "lat": 14.026052777,
+    "lon": -89.784027777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/san-lorenzo.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:499x800:2544b0774378b7cf",
+    "alternatives": [
+      {
+        "file": "san-lorenzo.alt2.svg",
+        "commons": "san-lorenzo.alt2.svg"
+      },
+      {
+        "file": "san-lorenzo.alt1.svg",
+        "commons": "san-lorenzo.alt1.svg"
+      },
+      {
+        "file": "san-lorenzo.png",
+        "commons": "san-lorenzo.png"
+      }
+    ]
+  },
+  {
+    "name": "San Martín",
+    "region": "Departamento de Cuscatlán",
+    "lat": 13.783333333,
+    "lon": -88.916666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/san-martin.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:616x800:4de23ff7820e0baf",
+    "alternatives": [
+      {
+        "file": "san-martin.alt2.svg",
+        "commons": "san-martin.alt2.svg"
+      },
+      {
+        "file": "san-martin.alt5.svg",
+        "commons": "san-martin.alt5.svg"
+      },
+      {
+        "file": "san-martin.png",
+        "commons": "san-martin.png"
+      },
+      {
+        "file": "san-martin.alt3.png",
+        "commons": "san-martin.alt3.png"
+      }
+    ]
+  },
+  {
+    "name": "San Salvador",
+    "region": "Departamento de San Salvador",
+    "lat": 13.698889,
+    "lon": -89.191389,
+    "file": "Escudo de San Salvador (2021).svg",
+    "flagFile": "Bandera de San Salvador (2021).svg",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/san-salvador.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x800:1d05e4671c942f78",
+    "alternatives": [
+      {
+        "file": "san-salvador.alt6.svg",
+        "commons": "san-salvador.alt6.svg"
+      },
+      {
+        "file": "san-salvador.alt3.svg",
+        "commons": "san-salvador.alt3.svg"
+      },
+      {
+        "file": "san-salvador.alt2.svg",
+        "commons": "san-salvador.alt2.svg"
+      },
+      {
+        "file": "san-salvador.alt5.svg",
+        "commons": "san-salvador.alt5.svg"
+      },
+      {
+        "file": "san-salvador.png",
+        "commons": "san-salvador.png"
+      }
+    ]
+  },
+  {
     "name": "Santa Ana",
     "region": "Santa Ana Centro",
     "lat": 13.994744444,
@@ -467,6 +417,56 @@
       {
         "file": "santa-ana.jpg",
         "commons": "santa-ana.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Segundo Montes",
+    "region": "Meanguera",
+    "lat": 13.856544444,
+    "lon": -88.144530555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/segundo-montes.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:95cc108c1c07d259",
+    "alternatives": [
+      {
+        "file": "segundo-montes.alt1.svg",
+        "commons": "segundo-montes.alt1.svg"
+      },
+      {
+        "file": "segundo-montes.png",
+        "commons": "segundo-montes.png"
+      },
+      {
+        "file": "segundo-montes.alt2.png",
+        "commons": "segundo-montes.alt2.png"
+      }
+    ]
+  },
+  {
+    "name": "Sonzacate",
+    "region": "Sonsonate Centro",
+    "lat": 13.737,
+    "lon": -89.715111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/sonzacate.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x530:3ed9652e458c9f37",
+    "alternatives": [
+      {
+        "file": "sonzacate.png",
+        "commons": "sonzacate.png"
       }
     ]
   },

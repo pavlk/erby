@@ -12,19 +12,19 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aee3f4a62853ab04",
+    "contentHash": "svg:SVG:7bb9fc5408faaada",
     "alternatives": [
-      {
-        "file": "albufeira.alt2.svg",
-        "commons": "albufeira.alt2.svg"
-      },
-      {
-        "file": "albufeira.alt1.svg",
-        "commons": "albufeira.alt1.svg"
-      },
       {
         "file": "albufeira.svg",
         "commons": "albufeira.svg"
+      },
+      {
+        "file": "albufeira.alt2.png",
+        "commons": "albufeira.alt2.png"
+      },
+      {
+        "file": "albufeira.alt1.png",
+        "commons": "albufeira.alt1.png"
       },
       {
         "file": "albufeira.jpg",
@@ -74,15 +74,15 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aee3f4a62853ab04",
+    "contentHash": "svg:SVG:7bb9fc5408faaada",
     "alternatives": [
-      {
-        "file": "castro-marim.alt1.svg",
-        "commons": "castro-marim.alt1.svg"
-      },
       {
         "file": "castro-marim.alt2.svg",
         "commons": "castro-marim.alt2.svg"
+      },
+      {
+        "file": "castro-marim.alt1.png",
+        "commons": "castro-marim.alt1.png"
       },
       {
         "file": "castro-marim.jpg",
@@ -110,16 +110,16 @@
         "commons": "coimbra.alt2.svg"
       },
       {
-        "file": "coimbra.alt1.svg",
-        "commons": "coimbra.alt1.svg"
-      },
-      {
         "file": "coimbra.svg",
         "commons": "coimbra.svg"
       },
       {
         "file": "coimbra.alt3.svg",
         "commons": "coimbra.alt3.svg"
+      },
+      {
+        "file": "coimbra.alt1.png",
+        "commons": "coimbra.alt1.png"
       }
     ]
   },
@@ -136,12 +136,8 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d1a7e04b913cd68f",
+    "contentHash": "svg:SVG:e3298cdd2683889b",
     "alternatives": [
-      {
-        "file": "faro.alt1.svg",
-        "commons": "faro.alt1.svg"
-      },
       {
         "file": "faro.alt2.svg",
         "commons": "faro.alt2.svg"
@@ -149,6 +145,10 @@
       {
         "file": "faro.svg",
         "commons": "faro.svg"
+      },
+      {
+        "file": "faro.alt1.png",
+        "commons": "faro.alt1.png"
       }
     ]
   },
@@ -165,7 +165,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aee3f4a62853ab04",
+    "contentHash": "svg:SVG:7bb9fc5408faaada",
     "alternatives": [
       {
         "file": "lacobriga.svg",
@@ -189,14 +189,6 @@
     "contentHash": "svg:SVG:bbb6579df71adefe",
     "alternatives": [
       {
-        "file": "leiria.alt3.svg",
-        "commons": "leiria.alt3.svg"
-      },
-      {
-        "file": "leiria.alt4.svg",
-        "commons": "leiria.alt4.svg"
-      },
-      {
         "file": "leiria.alt2.svg",
         "commons": "leiria.alt2.svg"
       },
@@ -207,6 +199,14 @@
       {
         "file": "leiria.svg",
         "commons": "leiria.svg"
+      },
+      {
+        "file": "leiria.alt4.png",
+        "commons": "leiria.alt4.png"
+      },
+      {
+        "file": "leiria.alt3.png",
+        "commons": "leiria.alt3.png"
       }
     ]
   },
@@ -226,12 +226,12 @@
     "contentHash": "svg:SVG:ddb2124cbc0d8444",
     "alternatives": [
       {
-        "file": "lisboa.alt2.svg",
-        "commons": "lisboa.alt2.svg"
-      },
-      {
         "file": "lisboa.svg",
         "commons": "lisboa.svg"
+      },
+      {
+        "file": "lisboa.alt2.png",
+        "commons": "lisboa.alt2.png"
       },
       {
         "file": "lisboa.alt1.jpg",
@@ -252,19 +252,19 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aee3f4a62853ab04",
+    "contentHash": "svg:SVG:7bb9fc5408faaada",
     "alternatives": [
-      {
-        "file": "loule.alt1.svg",
-        "commons": "loule.alt1.svg"
-      },
       {
         "file": "loule.alt3.svg",
         "commons": "loule.alt3.svg"
       },
       {
-        "file": "loule.alt2.svg",
-        "commons": "loule.alt2.svg"
+        "file": "loule.alt2.png",
+        "commons": "loule.alt2.png"
+      },
+      {
+        "file": "loule.alt1.png",
+        "commons": "loule.alt1.png"
       },
       {
         "file": "loule.jpg",
@@ -294,35 +294,6 @@
       {
         "file": "miranda-do-douro.alt1.svg",
         "commons": "miranda-do-douro.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Porto",
-    "region": "Portugal",
-    "lat": 41.15556,
-    "lon": -8.62672,
-    "file": "Porto COA.svg",
-    "flagFile": "Flag of Porto.svg",
-    "tier": "town",
-    "localPath": "data/pt/media/coats/porto.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c1eba48fcc2bf105",
-    "alternatives": [
-      {
-        "file": "porto.alt1.svg",
-        "commons": "porto.alt1.svg"
-      },
-      {
-        "file": "porto.alt2.svg",
-        "commons": "porto.alt2.svg"
-      },
-      {
-        "file": "porto.svg",
-        "commons": "porto.svg"
       }
     ]
   },
@@ -360,7 +331,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aee3f4a62853ab04",
+    "contentHash": "svg:SVG:7bb9fc5408faaada",
     "alternatives": [
       {
         "file": "tavira.svg",
@@ -474,27 +445,6 @@
     ]
   },
   {
-    "name": "Amonde",
-    "region": "Portugal",
-    "lat": 41.787848811,
-    "lon": -8.76058589,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/amonde.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e62fef4c248c2c18",
-    "alternatives": [
-      {
-        "file": "amonde.svg",
-        "commons": "amonde.svg"
-      }
-    ]
-  },
-  {
     "name": "Atenor",
     "region": "Portugal",
     "lat": 41.422944041,
@@ -579,48 +529,6 @@
     ]
   },
   {
-    "name": "Crespos",
-    "region": "Portugal",
-    "lat": 41.605543356,
-    "lon": -8.36171991,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/crespos.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:26a12adfce5de2ea",
-    "alternatives": [
-      {
-        "file": "crespos.svg",
-        "commons": "crespos.svg"
-      }
-    ]
-  },
-  {
-    "name": "Deocriste",
-    "region": "Portugal",
-    "lat": 41.689636013,
-    "lon": -8.703591081,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/deocriste.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e62fef4c248c2c18",
-    "alternatives": [
-      {
-        "file": "deocriste.svg",
-        "commons": "deocriste.svg"
-      }
-    ]
-  },
-  {
     "name": "Guadalupe",
     "region": "Portugal",
     "lat": 38.569502828,
@@ -680,69 +588,6 @@
       {
         "file": "marecos.svg",
         "commons": "marecos.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mazarefes",
-    "region": "Portugal",
-    "lat": 41.680687758,
-    "lon": -8.764156965,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/mazarefes.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e62fef4c248c2c18",
-    "alternatives": [
-      {
-        "file": "mazarefes.svg",
-        "commons": "mazarefes.svg"
-      }
-    ]
-  },
-  {
-    "name": "Montaria",
-    "region": "Portugal",
-    "lat": 41.790441163,
-    "lon": -8.729409612,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/montaria.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e62fef4c248c2c18",
-    "alternatives": [
-      {
-        "file": "montaria.svg",
-        "commons": "montaria.svg"
-      }
-    ]
-  },
-  {
-    "name": "Moreira de Geraz do Lima",
-    "region": "Portugal",
-    "lat": 41.714125189,
-    "lon": -8.682952516,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/moreira-de-geraz-do-lima.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e62fef4c248c2c18",
-    "alternatives": [
-      {
-        "file": "moreira-de-geraz-do-lima.svg",
-        "commons": "moreira-de-geraz-do-lima.svg"
       }
     ]
   },
@@ -810,27 +655,6 @@
     ]
   },
   {
-    "name": "Q4263313",
-    "region": "Portugal",
-    "lat": 38.7,
-    "lon": -9.166666666,
-    "file": "Coat of Arms of Lisbon.svg",
-    "flagFile": "Pt-lsb1.png",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/q4263313.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cb7f2f84a6b7a0be",
-    "alternatives": [
-      {
-        "file": "q4263313.svg",
-        "commons": "q4263313.svg"
-      }
-    ]
-  },
-  {
     "name": "Rio de Moinhos",
     "region": "Portugal",
     "lat": 37.89858268,
@@ -848,27 +672,6 @@
       {
         "file": "rio-de-moinhos.svg",
         "commons": "rio-de-moinhos.svg"
-      }
-    ]
-  },
-  {
-    "name": "Santa Marta de Portuzelo",
-    "region": "Portugal",
-    "lat": 41.711278497,
-    "lon": -8.775332188,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/santa-marta-de-portuzelo.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e62fef4c248c2c18",
-    "alternatives": [
-      {
-        "file": "santa-marta-de-portuzelo.svg",
-        "commons": "santa-marta-de-portuzelo.svg"
       }
     ]
   },
@@ -894,48 +697,6 @@
     ]
   },
   {
-    "name": "Sobralinho",
-    "region": "Portugal",
-    "lat": 38.916944444,
-    "lon": -9.026666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/sobralinho.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cb7f2f84a6b7a0be",
-    "alternatives": [
-      {
-        "file": "sobralinho.svg",
-        "commons": "sobralinho.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vila Mou",
-    "region": "Portugal",
-    "lat": 41.73085342,
-    "lon": -8.700242034,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/vila-mou.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e62fef4c248c2c18",
-    "alternatives": [
-      {
-        "file": "vila-mou.svg",
-        "commons": "vila-mou.svg"
-      }
-    ]
-  },
-  {
     "name": "Vilar de Andorinho",
     "region": "Portugal",
     "lat": 41.1075,
@@ -953,27 +714,6 @@
       {
         "file": "vilar-de-andorinho.svg",
         "commons": "vilar-de-andorinho.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vilar de Murteda",
-    "region": "Portugal",
-    "lat": 41.769576283,
-    "lon": -8.722372964,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pt/media/coats/vilar-de-murteda.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e62fef4c248c2c18",
-    "alternatives": [
-      {
-        "file": "vilar-de-murteda.svg",
-        "commons": "vilar-de-murteda.svg"
       }
     ]
   },
@@ -1016,6 +756,266 @@
       {
         "file": "aguas-vivas.svg",
         "commons": "aguas-vivas.svg"
+      }
+    ]
+  },
+  {
+    "name": "Porto",
+    "region": "Portugal",
+    "lat": 41.15556,
+    "lon": -8.62672,
+    "file": "Porto COA.svg",
+    "flagFile": "Flag of Porto.svg",
+    "tier": "town",
+    "localPath": "data/pt/media/coats/porto.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:800x640:499134c0b4199e04",
+    "alternatives": [
+      {
+        "file": "porto.alt2.svg",
+        "commons": "porto.alt2.svg"
+      },
+      {
+        "file": "porto.alt1.png",
+        "commons": "porto.alt1.png"
+      },
+      {
+        "file": "porto.png",
+        "commons": "porto.png"
+      }
+    ]
+  },
+  {
+    "name": "Amonde",
+    "region": "Portugal",
+    "lat": 41.787848811,
+    "lon": -8.76058589,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/amonde.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:749x800:cf4cb7388acc556a",
+    "alternatives": [
+      {
+        "file": "amonde.png",
+        "commons": "amonde.png"
+      }
+    ]
+  },
+  {
+    "name": "Crespos",
+    "region": "Portugal",
+    "lat": 41.605543356,
+    "lon": -8.36171991,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/crespos.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:637x800:589a346a7d959d3e",
+    "alternatives": [
+      {
+        "file": "crespos.png",
+        "commons": "crespos.png"
+      }
+    ]
+  },
+  {
+    "name": "Deocriste",
+    "region": "Portugal",
+    "lat": 41.689636013,
+    "lon": -8.703591081,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/deocriste.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:749x800:cf4cb7388acc556a",
+    "alternatives": [
+      {
+        "file": "deocriste.png",
+        "commons": "deocriste.png"
+      }
+    ]
+  },
+  {
+    "name": "Mazarefes",
+    "region": "Portugal",
+    "lat": 41.680687758,
+    "lon": -8.764156965,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/mazarefes.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:749x800:cf4cb7388acc556a",
+    "alternatives": [
+      {
+        "file": "mazarefes.png",
+        "commons": "mazarefes.png"
+      }
+    ]
+  },
+  {
+    "name": "Montaria",
+    "region": "Portugal",
+    "lat": 41.790441163,
+    "lon": -8.729409612,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/montaria.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:749x800:cf4cb7388acc556a",
+    "alternatives": [
+      {
+        "file": "montaria.png",
+        "commons": "montaria.png"
+      }
+    ]
+  },
+  {
+    "name": "Moreira de Geraz do Lima",
+    "region": "Portugal",
+    "lat": 41.714125189,
+    "lon": -8.682952516,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/moreira-de-geraz-do-lima.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:749x800:cf4cb7388acc556a",
+    "alternatives": [
+      {
+        "file": "moreira-de-geraz-do-lima.png",
+        "commons": "moreira-de-geraz-do-lima.png"
+      }
+    ]
+  },
+  {
+    "name": "Q4263313",
+    "region": "Portugal",
+    "lat": 38.7,
+    "lon": -9.166666666,
+    "file": "Coat of Arms of Lisbon.svg",
+    "flagFile": "Pt-lsb1.png",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/q4263313.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:713x800:c5c97503e20e31da",
+    "alternatives": [
+      {
+        "file": "q4263313.png",
+        "commons": "q4263313.png"
+      }
+    ]
+  },
+  {
+    "name": "Santa Marta de Portuzelo",
+    "region": "Portugal",
+    "lat": 41.711278497,
+    "lon": -8.775332188,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/santa-marta-de-portuzelo.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:749x800:cf4cb7388acc556a",
+    "alternatives": [
+      {
+        "file": "santa-marta-de-portuzelo.png",
+        "commons": "santa-marta-de-portuzelo.png"
+      }
+    ]
+  },
+  {
+    "name": "Sobralinho",
+    "region": "Portugal",
+    "lat": 38.916944444,
+    "lon": -9.026666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/sobralinho.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:713x800:c5c97503e20e31da",
+    "alternatives": [
+      {
+        "file": "sobralinho.png",
+        "commons": "sobralinho.png"
+      }
+    ]
+  },
+  {
+    "name": "Vila Mou",
+    "region": "Portugal",
+    "lat": 41.73085342,
+    "lon": -8.700242034,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/vila-mou.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:749x800:cf4cb7388acc556a",
+    "alternatives": [
+      {
+        "file": "vila-mou.png",
+        "commons": "vila-mou.png"
+      }
+    ]
+  },
+  {
+    "name": "Vilar de Murteda",
+    "region": "Portugal",
+    "lat": 41.769576283,
+    "lon": -8.722372964,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/pt/media/coats/vilar-de-murteda.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:749x800:cf4cb7388acc556a",
+    "alternatives": [
+      {
+        "file": "vilar-de-murteda.png",
+        "commons": "vilar-de-murteda.png"
       }
     ]
   },

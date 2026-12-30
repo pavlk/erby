@@ -42,27 +42,6 @@
     ]
   },
   {
-    "name": "Tainan",
-    "region": "Taiwan",
-    "lat": 22.99,
-    "lon": 120.185,
-    "file": "Tainan City Government Logo.svg",
-    "flagFile": "Flag of Tainan City.svg",
-    "tier": "town",
-    "localPath": "data/tw/media/coats/tainan.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0a1fb4eca007d8f7",
-    "alternatives": [
-      {
-        "file": "tainan.svg",
-        "commons": "tainan.svg"
-      }
-    ]
-  },
-  {
     "name": "Taipei",
     "region": "Taiwan",
     "lat": 25.0375,
@@ -122,6 +101,27 @@
       {
         "file": "yuanlin-city.svg",
         "commons": "yuanlin-city.svg"
+      }
+    ]
+  },
+  {
+    "name": "Tainan",
+    "region": "Taiwan",
+    "lat": 22.99,
+    "lon": 120.185,
+    "file": "Tainan City Government Logo.svg",
+    "flagFile": "Flag of Tainan City.svg",
+    "tier": "town",
+    "localPath": "data/tw/media/coats/tainan.png",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:800x468:08527fa87468e754",
+    "alternatives": [
+      {
+        "file": "tainan.png",
+        "commons": "tainan.png"
       }
     ]
   },

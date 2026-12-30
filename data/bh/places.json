@@ -183,39 +183,6 @@
     ]
   },
   {
-    "name": "البحرين",
-    "region": "Bahrain",
-    "lat": 26.0675,
-    "lon": 50.551111,
-    "file": "Coat of Arms of The Kingdom of Bahrain.svg",
-    "flagFile": "Flag of Bahrain.svg",
-    "tier": "village",
-    "localPath": "data/bh/media/coats/البحرين.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0be36437f7013a4e",
-    "alternatives": [
-      {
-        "file": "البحرين.svg",
-        "commons": "البحرين.svg"
-      },
-      {
-        "file": "البحرين.alt5.svg",
-        "commons": "البحرين.alt5.svg"
-      },
-      {
-        "file": "البحرين.alt2.svg",
-        "commons": "البحرين.alt2.svg"
-      },
-      {
-        "file": "البحرين.alt6.svg",
-        "commons": "البحرين.alt6.svg"
-      }
-    ]
-  },
-  {
     "name": "الجسرة",
     "region": "المحافظة الشمالية",
     "lat": 26.16666667,
@@ -1441,6 +1408,39 @@
       {
         "file": "مقابة.svg",
         "commons": "مقابة.svg"
+      }
+    ]
+  },
+  {
+    "name": "البحرين",
+    "region": "Bahrain",
+    "lat": 26.0675,
+    "lon": 50.551111,
+    "file": "Coat of Arms of The Kingdom of Bahrain.svg",
+    "flagFile": "Flag of Bahrain.svg",
+    "tier": "village",
+    "localPath": "data/bh/media/coats/البحرين.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:751x800:ca4629d34b3ad88e",
+    "alternatives": [
+      {
+        "file": "البحرين.alt2.svg",
+        "commons": "البحرين.alt2.svg"
+      },
+      {
+        "file": "البحرين.alt6.png",
+        "commons": "البحرين.alt6.png"
+      },
+      {
+        "file": "البحرين.alt5.png",
+        "commons": "البحرين.alt5.png"
+      },
+      {
+        "file": "البحرين.png",
+        "commons": "البحرين.png"
       }
     ]
   },

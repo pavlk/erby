@@ -84,39 +84,6 @@
     ]
   },
   {
-    "name": "Solomon Islands",
-    "region": "Solomon Islands",
-    "lat": -9.466666666,
-    "lon": 159.816666666,
-    "file": "Coat of arms of the Solomon Islands.svg",
-    "flagFile": "Flag of the Solomon Islands.svg",
-    "tier": "village",
-    "localPath": "data/sb/media/coats/solomon-islands.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4f1f82f9dc113a3f",
-    "alternatives": [
-      {
-        "file": "solomon-islands.alt1.svg",
-        "commons": "solomon-islands.alt1.svg"
-      },
-      {
-        "file": "solomon-islands.alt5.svg",
-        "commons": "solomon-islands.alt5.svg"
-      },
-      {
-        "file": "solomon-islands.svg",
-        "commons": "solomon-islands.svg"
-      },
-      {
-        "file": "solomon-islands.alt3.svg",
-        "commons": "solomon-islands.alt3.svg"
-      }
-    ]
-  },
-  {
     "name": "Tulagi",
     "region": "Central Province",
     "lat": -9.10306,
@@ -132,16 +99,49 @@
     "contentHash": "svg:SVG:247c603c5c3c66ec",
     "alternatives": [
       {
-        "file": "tulagi.alt1.svg",
-        "commons": "tulagi.alt1.svg"
-      },
-      {
         "file": "tulagi.svg",
         "commons": "tulagi.svg"
       },
       {
-        "file": "tulagi.alt2.svg",
-        "commons": "tulagi.alt2.svg"
+        "file": "tulagi.alt2.png",
+        "commons": "tulagi.alt2.png"
+      },
+      {
+        "file": "tulagi.alt1.png",
+        "commons": "tulagi.alt1.png"
+      }
+    ]
+  },
+  {
+    "name": "Solomon Islands",
+    "region": "Solomon Islands",
+    "lat": -9.466666666,
+    "lon": 159.816666666,
+    "file": "Coat of arms of the Solomon Islands.svg",
+    "flagFile": "Flag of the Solomon Islands.svg",
+    "tier": "village",
+    "localPath": "data/sb/media/coats/solomon-islands.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:665x800:577b0891359b844f",
+    "alternatives": [
+      {
+        "file": "solomon-islands.alt5.svg",
+        "commons": "solomon-islands.alt5.svg"
+      },
+      {
+        "file": "solomon-islands.alt3.svg",
+        "commons": "solomon-islands.alt3.svg"
+      },
+      {
+        "file": "solomon-islands.alt1.png",
+        "commons": "solomon-islands.alt1.png"
+      },
+      {
+        "file": "solomon-islands.png",
+        "commons": "solomon-islands.png"
       }
     ]
   },

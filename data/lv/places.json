@@ -1,59 +1,5 @@
 [
   {
-    "name": "Sigulda",
-    "region": "Siguldas novads",
-    "lat": 57.153888888,
-    "lon": 24.854444444,
-    "file": "Coat of Arms of Sigulda.svg",
-    "flagFile": "Flag of Sigulda.svg",
-    "tier": "town",
-    "localPath": "data/lv/media/coats/sigulda.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba16fa5536114cec",
-    "alternatives": [
-      {
-        "file": "sigulda.svg",
-        "commons": "sigulda.svg"
-      }
-    ]
-  },
-  {
-    "name": "Abavas pagasts",
-    "region": "Talsu novads",
-    "lat": 57.06312318,
-    "lon": 22.51509676,
-    "file": "Abavas pagasta ģerbonis.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lv/media/coats/abavas-pagasts.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9ac43d7e1a214209",
-    "alternatives": [
-      {
-        "file": "abavas-pagasts.alt1.svg",
-        "commons": "abavas-pagasts.alt1.svg"
-      },
-      {
-        "file": "abavas-pagasts.svg",
-        "commons": "abavas-pagasts.svg"
-      },
-      {
-        "file": "abavas-pagasts.alt2.svg",
-        "commons": "abavas-pagasts.alt2.svg"
-      },
-      {
-        "file": "abavas-pagasts.alt3.jpg",
-        "commons": "abavas-pagasts.alt3.jpg"
-      }
-    ]
-  },
-  {
     "name": "Aglonas novads",
     "region": "Latvija",
     "lat": 56.126132,
@@ -106,12 +52,12 @@
         "commons": "ainazi.alt1.svg"
       },
       {
-        "file": "ainazi.svg",
-        "commons": "ainazi.svg"
-      },
-      {
         "file": "ainazi.alt3.svg",
         "commons": "ainazi.alt3.svg"
+      },
+      {
+        "file": "ainazi.svg",
+        "commons": "ainazi.svg"
       }
     ]
   },
@@ -255,10 +201,6 @@
     "contentHash": "svg:SVG:7c46cb3d22f20e5b",
     "alternatives": [
       {
-        "file": "allazu-pagasts.alt1.svg",
-        "commons": "allazu-pagasts.alt1.svg"
-      },
-      {
         "file": "allazu-pagasts.alt2.svg",
         "commons": "allazu-pagasts.alt2.svg"
       },
@@ -269,6 +211,10 @@
       {
         "file": "allazu-pagasts.alt3.svg",
         "commons": "allazu-pagasts.alt3.svg"
+      },
+      {
+        "file": "allazu-pagasts.alt1.png",
+        "commons": "allazu-pagasts.alt1.png"
       }
     ]
   },
@@ -505,6 +451,60 @@
       {
         "file": "aronas-pagasts.alt1.svg",
         "commons": "aronas-pagasts.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sigulda",
+    "region": "Siguldas novads",
+    "lat": 57.153888888,
+    "lon": 24.854444444,
+    "file": "Coat of Arms of Sigulda.svg",
+    "flagFile": "Flag of Sigulda.svg",
+    "tier": "town",
+    "localPath": "data/lv/media/coats/sigulda.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:675x800:1870da8ded11f924",
+    "alternatives": [
+      {
+        "file": "sigulda.png",
+        "commons": "sigulda.png"
+      }
+    ]
+  },
+  {
+    "name": "Abavas pagasts",
+    "region": "Talsu novads",
+    "lat": 57.06312318,
+    "lon": 22.51509676,
+    "file": "Abavas pagasta ģerbonis.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lv/media/coats/abavas-pagasts.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:662x800:0d82a54030da16b9",
+    "alternatives": [
+      {
+        "file": "abavas-pagasts.alt1.svg",
+        "commons": "abavas-pagasts.alt1.svg"
+      },
+      {
+        "file": "abavas-pagasts.alt2.svg",
+        "commons": "abavas-pagasts.alt2.svg"
+      },
+      {
+        "file": "abavas-pagasts.png",
+        "commons": "abavas-pagasts.png"
+      },
+      {
+        "file": "abavas-pagasts.alt3.jpg",
+        "commons": "abavas-pagasts.alt3.jpg"
       }
     ]
   },

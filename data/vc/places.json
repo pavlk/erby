@@ -1,38 +1,5 @@
 [
   {
-    "name": "Villa",
-    "region": "Saint Vincent and the Grenadines",
-    "lat": 13.139438333,
-    "lon": -61.201111666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/vc/media/coats/villa.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1ffaf5a13e0cd204",
-    "alternatives": [
-      {
-        "file": "villa.alt2.svg",
-        "commons": "villa.alt2.svg"
-      },
-      {
-        "file": "villa.svg",
-        "commons": "villa.svg"
-      },
-      {
-        "file": "villa.alt1.svg",
-        "commons": "villa.alt1.svg"
-      },
-      {
-        "file": "villa.alt3.jpg",
-        "commons": "villa.alt3.jpg"
-      }
-    ]
-  },
-  {
     "name": "Adelphi",
     "region": "Charlotte Parish",
     "lat": 13.183333333,
@@ -176,27 +143,6 @@
       {
         "file": "fancy.svg",
         "commons": "fancy.svg"
-      }
-    ]
-  },
-  {
-    "name": "Francois",
-    "region": "Saint Andrew Parish",
-    "lat": 13.2,
-    "lon": -61.216666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/vc/media/coats/francois.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:fcff25fa49af00f8",
-    "alternatives": [
-      {
-        "file": "francois.svg",
-        "commons": "francois.svg"
       }
     ]
   },
@@ -372,6 +318,27 @@
     ]
   },
   {
+    "name": "Francois",
+    "region": "Saint Andrew Parish",
+    "lat": 13.2,
+    "lon": -61.216666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/vc/media/coats/francois.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x789:1d6b0c47f207d1e5",
+    "alternatives": [
+      {
+        "file": "francois.png",
+        "commons": "francois.png"
+      }
+    ]
+  },
+  {
     "name": "Vermont",
     "region": "Saint Andrew Parish",
     "lat": 13.2,
@@ -379,24 +346,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/vc/media/coats/vermont.svg",
+    "localPath": "data/vc/media/coats/vermont.png",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
+    "rule": "src:wiki|pref:none|ext:png",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:400f41cbd28b986f",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:663x800:a448a553879aba07",
     "alternatives": [
-      {
-        "file": "vermont.alt2.svg",
-        "commons": "vermont.alt2.svg"
-      },
       {
         "file": "vermont.alt6.svg",
         "commons": "vermont.alt6.svg"
-      },
-      {
-        "file": "vermont.svg",
-        "commons": "vermont.svg"
       },
       {
         "file": "vermont.alt1.svg",
@@ -405,6 +364,47 @@
       {
         "file": "vermont.alt4.svg",
         "commons": "vermont.alt4.svg"
+      },
+      {
+        "file": "vermont.alt2.png",
+        "commons": "vermont.alt2.png"
+      },
+      {
+        "file": "vermont.png",
+        "commons": "vermont.png"
+      }
+    ]
+  },
+  {
+    "name": "Villa",
+    "region": "Saint Vincent and the Grenadines",
+    "lat": 13.139438333,
+    "lon": -61.201111666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/vc/media/coats/villa.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:407x800:9f5e700b4e3fdc08",
+    "alternatives": [
+      {
+        "file": "villa.alt2.svg",
+        "commons": "villa.alt2.svg"
+      },
+      {
+        "file": "villa.alt1.svg",
+        "commons": "villa.alt1.svg"
+      },
+      {
+        "file": "villa.png",
+        "commons": "villa.png"
+      },
+      {
+        "file": "villa.alt3.jpg",
+        "commons": "villa.alt3.jpg"
       }
     ]
   },

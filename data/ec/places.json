@@ -84,27 +84,6 @@
     ]
   },
   {
-    "name": "Archidona",
-    "region": "Ecuador",
-    "lat": -0.9095,
-    "lon": -77.80772,
-    "file": "",
-    "flagFile": "Bandera de Archidona (Ecuador).svg",
-    "tier": "town",
-    "localPath": "data/ec/media/coats/archidona.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9c0c45cc8a508bbf",
-    "alternatives": [
-      {
-        "file": "archidona.svg",
-        "commons": "archidona.svg"
-      }
-    ]
-  },
-  {
     "name": "Arenillas",
     "region": "Ecuador",
     "lat": -3.55,
@@ -1344,27 +1323,6 @@
     ]
   },
   {
-    "name": "Quito",
-    "region": "Ecuador",
-    "lat": -0.22,
-    "lon": -78.5125,
-    "file": "Coat of Arms of Quito.svg",
-    "flagFile": "Flag of Quito.svg",
-    "tier": "town",
-    "localPath": "data/ec/media/coats/quito.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0945e401a4e7c74e",
-    "alternatives": [
-      {
-        "file": "quito.svg",
-        "commons": "quito.svg"
-      }
-    ]
-  },
-  {
     "name": "Salinas",
     "region": "Ecuador",
     "lat": -2.208333333,
@@ -2264,6 +2222,48 @@
       {
         "file": "zumbahua.svg",
         "commons": "zumbahua.svg"
+      }
+    ]
+  },
+  {
+    "name": "Archidona",
+    "region": "Ecuador",
+    "lat": -0.9095,
+    "lon": -77.80772,
+    "file": "",
+    "flagFile": "Bandera de Archidona (Ecuador).svg",
+    "tier": "town",
+    "localPath": "data/ec/media/coats/archidona.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:605x800:7a11315f42ba190d",
+    "alternatives": [
+      {
+        "file": "archidona.png",
+        "commons": "archidona.png"
+      }
+    ]
+  },
+  {
+    "name": "Quito",
+    "region": "Ecuador",
+    "lat": -0.22,
+    "lon": -78.5125,
+    "file": "Coat of Arms of Quito.svg",
+    "flagFile": "Flag of Quito.svg",
+    "tier": "town",
+    "localPath": "data/ec/media/coats/quito.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:543x800:8f13ad665faf510a",
+    "alternatives": [
+      {
+        "file": "quito.png",
+        "commons": "quito.png"
       }
     ]
   },

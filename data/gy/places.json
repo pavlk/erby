@@ -42,27 +42,6 @@
     ]
   },
   {
-    "name": "New Amsterdam",
-    "region": "Guyana",
-    "lat": 6.25,
-    "lon": -57.516666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/gy/media/coats/new-amsterdam.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:40e57d476a5d4809",
-    "alternatives": [
-      {
-        "file": "new-amsterdam.svg",
-        "commons": "new-amsterdam.svg"
-      }
-    ]
-  },
-  {
     "name": "Adventure",
     "region": "Guyana",
     "lat": 7.25,
@@ -101,27 +80,6 @@
       {
         "file": "annai.svg",
         "commons": "annai.svg"
-      }
-    ]
-  },
-  {
-    "name": "Burma",
-    "region": "Guyana",
-    "lat": 6.463888888,
-    "lon": -57.759722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gy/media/coats/burma.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:35a7f9ad2ce1d91c",
-    "alternatives": [
-      {
-        "file": "burma.svg",
-        "commons": "burma.svg"
       }
     ]
   },
@@ -462,27 +420,6 @@
     ]
   },
   {
-    "name": "Windsor Forest",
-    "region": "Guyana",
-    "lat": 6.848888888,
-    "lon": -58.235277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gy/media/coats/windsor-forest.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e10e3fcb10a27e1a",
-    "alternatives": [
-      {
-        "file": "windsor-forest.svg",
-        "commons": "windsor-forest.svg"
-      }
-    ]
-  },
-  {
     "name": "Zeelandia",
     "region": "Guyana",
     "lat": 7.016666666,
@@ -500,6 +437,69 @@
       {
         "file": "zeelandia.svg",
         "commons": "zeelandia.svg"
+      }
+    ]
+  },
+  {
+    "name": "New Amsterdam",
+    "region": "Guyana",
+    "lat": 6.25,
+    "lon": -57.516666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/gy/media/coats/new-amsterdam.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x798:ad863c22305de999",
+    "alternatives": [
+      {
+        "file": "new-amsterdam.png",
+        "commons": "new-amsterdam.png"
+      }
+    ]
+  },
+  {
+    "name": "Burma",
+    "region": "Guyana",
+    "lat": 6.463888888,
+    "lon": -57.759722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/gy/media/coats/burma.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x667:b901eb0842730c47",
+    "alternatives": [
+      {
+        "file": "burma.png",
+        "commons": "burma.png"
+      }
+    ]
+  },
+  {
+    "name": "Windsor Forest",
+    "region": "Guyana",
+    "lat": 6.848888888,
+    "lon": -58.235277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/gy/media/coats/windsor-forest.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:3b5e551609d10f34",
+    "alternatives": [
+      {
+        "file": "windsor-forest.png",
+        "commons": "windsor-forest.png"
       }
     ]
   },

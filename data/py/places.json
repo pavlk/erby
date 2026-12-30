@@ -315,27 +315,6 @@
     ]
   },
   {
-    "name": "Florida",
-    "region": "Paraguay",
-    "lat": -25.28663316,
-    "lon": -55.68350046,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/py/media/coats/florida.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1fb5c720fa176581",
-    "alternatives": [
-      {
-        "file": "florida.svg",
-        "commons": "florida.svg"
-      }
-    ]
-  },
-  {
     "name": "Fuerte Borbón",
     "region": "Paraguay",
     "lat": -21.0333,
@@ -353,48 +332,6 @@
       {
         "file": "fuerte-borbon.svg",
         "commons": "fuerte-borbon.svg"
-      }
-    ]
-  },
-  {
-    "name": "La Paz",
-    "region": "Paraguay",
-    "lat": -27.01667,
-    "lon": -55.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/py/media/coats/la-paz.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d7c8ec58fd9e41aa",
-    "alternatives": [
-      {
-        "file": "la-paz.svg",
-        "commons": "la-paz.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lima",
-    "region": "Paraguay",
-    "lat": -23.9,
-    "lon": -56.33333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/py/media/coats/lima.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1d083c7f53cc10e2",
-    "alternatives": [
-      {
-        "file": "lima.svg",
-        "commons": "lima.svg"
       }
     ]
   },
@@ -542,6 +479,69 @@
       {
         "file": "yalve-sanga.svg",
         "commons": "yalve-sanga.svg"
+      }
+    ]
+  },
+  {
+    "name": "Florida",
+    "region": "Paraguay",
+    "lat": -25.28663316,
+    "lon": -55.68350046,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/py/media/coats/florida.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:257cdb75c679247c",
+    "alternatives": [
+      {
+        "file": "florida.png",
+        "commons": "florida.png"
+      }
+    ]
+  },
+  {
+    "name": "La Paz",
+    "region": "Paraguay",
+    "lat": -27.01667,
+    "lon": -55.85,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/py/media/coats/la-paz.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:575x800:42eb82d0ef2d5fbf",
+    "alternatives": [
+      {
+        "file": "la-paz.png",
+        "commons": "la-paz.png"
+      }
+    ]
+  },
+  {
+    "name": "Lima",
+    "region": "Paraguay",
+    "lat": -23.9,
+    "lon": -56.33333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/py/media/coats/lima.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:ff439a428913d7ce",
+    "alternatives": [
+      {
+        "file": "lima.png",
+        "commons": "lima.png"
       }
     ]
   },

@@ -29,31 +29,6 @@
     ]
   },
   {
-    "name": "Nazareth",
-    "region": "Lesotho",
-    "lat": -29.4,
-    "lon": 27.8,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ls/media/coats/nazareth.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:427f99d65acdc1bf",
-    "alternatives": [
-      {
-        "file": "nazareth.svg",
-        "commons": "nazareth.svg"
-      },
-      {
-        "file": "nazareth.alt1.svg",
-        "commons": "nazareth.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Peka",
     "region": "Setereke sa Leribe",
     "lat": -28.96666667,
@@ -61,20 +36,45 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ls/media/coats/peka.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2d2578cd3e34d975",
+    "localPath": "data/ls/media/coats/peka.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x527:e2b622a4bf66b10b",
     "alternatives": [
       {
-        "file": "peka.svg",
-        "commons": "peka.svg"
+        "file": "peka.alt1.png",
+        "commons": "peka.alt1.png"
       },
       {
-        "file": "peka.alt1.svg",
-        "commons": "peka.alt1.svg"
+        "file": "peka.png",
+        "commons": "peka.png"
+      }
+    ]
+  },
+  {
+    "name": "Nazareth",
+    "region": "Lesotho",
+    "lat": -29.4,
+    "lon": 27.8,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ls/media/coats/nazareth.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x400:a76ff76fc0258791",
+    "alternatives": [
+      {
+        "file": "nazareth.alt1.svg",
+        "commons": "nazareth.alt1.svg"
+      },
+      {
+        "file": "nazareth.png",
+        "commons": "nazareth.png"
       }
     ]
   },
@@ -818,16 +818,16 @@
         "commons": "roma.alt4.svg"
       },
       {
-        "file": "roma.alt1.svg",
-        "commons": "roma.alt1.svg"
+        "file": "roma.alt1.png",
+        "commons": "roma.alt1.png"
       },
       {
-        "file": "roma.alt6.svg",
-        "commons": "roma.alt6.svg"
+        "file": "roma.alt5.png",
+        "commons": "roma.alt5.png"
       },
       {
-        "file": "roma.alt5.svg",
-        "commons": "roma.alt5.svg"
+        "file": "roma.alt6.png",
+        "commons": "roma.alt6.png"
       }
     ]
   },

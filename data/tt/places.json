@@ -104,35 +104,6 @@
     ]
   },
   {
-    "name": "San Fernando",
-    "region": "Trinidad and Tobago",
-    "lat": 10.283333333,
-    "lon": -61.466666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tt/media/coats/san-fernando.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:902f0a0ec612a3fc",
-    "alternatives": [
-      {
-        "file": "san-fernando.alt1.svg",
-        "commons": "san-fernando.alt1.svg"
-      },
-      {
-        "file": "san-fernando.svg",
-        "commons": "san-fernando.svg"
-      },
-      {
-        "file": "san-fernando.alt2.svg",
-        "commons": "san-fernando.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "Spring Village",
     "region": "Tunapuna–Piarco",
     "lat": 10.6338,
@@ -158,56 +129,31 @@
     ]
   },
   {
-    "name": "Trinidad and Tobago",
+    "name": "San Fernando",
     "region": "Trinidad and Tobago",
-    "lat": 10.666666666,
-    "lon": -61.516666666,
-    "file": "Coat of arms of Trinidad and Tobago (2025).svg",
-    "flagFile": "Flag of Trinidad and Tobago.svg",
-    "tier": "village",
-    "localPath": "data/tt/media/coats/trinidad-and-tobago.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e9d5ffaba07a3fbf",
-    "alternatives": [
-      {
-        "file": "trinidad-and-tobago.svg",
-        "commons": "trinidad-and-tobago.svg"
-      }
-    ]
-  },
-  {
-    "name": "Valencia",
-    "region": "Sangre Grande Regional Corporation",
-    "lat": 10.65,
-    "lon": -61.2,
+    "lat": 10.283333333,
+    "lon": -61.466666666,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/tt/media/coats/valencia.svg",
+    "tier": "town",
+    "localPath": "data/tt/media/coats/san-fernando.png",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
+    "rule": "src:wiki|pref:none|ext:png",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f635bb2dddbba248",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:691x800:f56f0f17e6d28a53",
     "alternatives": [
       {
-        "file": "valencia.alt7.svg",
-        "commons": "valencia.alt7.svg"
+        "file": "san-fernando.alt2.svg",
+        "commons": "san-fernando.alt2.svg"
       },
       {
-        "file": "valencia.alt1.svg",
-        "commons": "valencia.alt1.svg"
+        "file": "san-fernando.png",
+        "commons": "san-fernando.png"
       },
       {
-        "file": "valencia.alt3.svg",
-        "commons": "valencia.alt3.svg"
-      },
-      {
-        "file": "valencia.svg",
-        "commons": "valencia.svg"
+        "file": "san-fernando.alt1.png",
+        "commons": "san-fernando.alt1.png"
       }
     ]
   },
@@ -250,6 +196,60 @@
       {
         "file": "princes-town.jpg",
         "commons": "princes-town.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "region": "Trinidad and Tobago",
+    "lat": 10.666666666,
+    "lon": -61.516666666,
+    "file": "Coat of arms of Trinidad and Tobago (2025).svg",
+    "flagFile": "Flag of Trinidad and Tobago.svg",
+    "tier": "village",
+    "localPath": "data/tt/media/coats/trinidad-and-tobago.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x780:89682a7a2506c4b1",
+    "alternatives": [
+      {
+        "file": "trinidad-and-tobago.png",
+        "commons": "trinidad-and-tobago.png"
+      }
+    ]
+  },
+  {
+    "name": "Valencia",
+    "region": "Sangre Grande Regional Corporation",
+    "lat": 10.65,
+    "lon": -61.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/tt/media/coats/valencia.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:749x800:b98a5ff796ad8d7d",
+    "alternatives": [
+      {
+        "file": "valencia.alt7.svg",
+        "commons": "valencia.alt7.svg"
+      },
+      {
+        "file": "valencia.alt1.svg",
+        "commons": "valencia.alt1.svg"
+      },
+      {
+        "file": "valencia.alt3.svg",
+        "commons": "valencia.alt3.svg"
+      },
+      {
+        "file": "valencia.png",
+        "commons": "valencia.png"
       }
     ]
   },

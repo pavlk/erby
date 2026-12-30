@@ -21,39 +21,6 @@
     ]
   },
   {
-    "name": "Ameli",
-    "region": "Eritrea",
-    "lat": 14.793333333,
-    "lon": 36.935277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/er/media/coats/ameli.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a0e63464d0c9ead3",
-    "alternatives": [
-      {
-        "file": "ameli.alt2.svg",
-        "commons": "ameli.alt2.svg"
-      },
-      {
-        "file": "ameli.alt1.svg",
-        "commons": "ameli.alt1.svg"
-      },
-      {
-        "file": "ameli.svg",
-        "commons": "ameli.svg"
-      },
-      {
-        "file": "ameli.alt3.svg",
-        "commons": "ameli.alt3.svg"
-      }
-    ]
-  },
-  {
     "name": "Aula",
     "region": "Eritrea",
     "lat": 15.2,
@@ -134,6 +101,39 @@
       {
         "file": "matara.svg",
         "commons": "matara.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ameli",
+    "region": "Eritrea",
+    "lat": 14.793333333,
+    "lon": 36.935277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/er/media/coats/ameli.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x551:ea52aeae37b0003b",
+    "alternatives": [
+      {
+        "file": "ameli.alt3.svg",
+        "commons": "ameli.alt3.svg"
+      },
+      {
+        "file": "ameli.alt1.png",
+        "commons": "ameli.alt1.png"
+      },
+      {
+        "file": "ameli.alt2.png",
+        "commons": "ameli.alt2.png"
+      },
+      {
+        "file": "ameli.png",
+        "commons": "ameli.png"
       }
     ]
   },

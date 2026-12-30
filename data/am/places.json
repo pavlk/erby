@@ -12,7 +12,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c2c0198832b52509",
+    "contentHash": "svg:SVG:703fea18ae8fa42d",
     "alternatives": [
       {
         "file": "գյումրի.svg",
@@ -80,27 +80,6 @@
       {
         "file": "kyurakyan.svg",
         "commons": "kyurakyan.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mugam",
-    "region": "Armenia",
-    "lat": 40.01666667,
-    "lon": 44.28333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/am/media/coats/mugam.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "mugam.svg",
-        "commons": "mugam.svg"
       }
     ]
   },
@@ -264,6 +243,27 @@
     ]
   },
   {
+    "name": "Mugam",
+    "region": "Armenia",
+    "lat": 40.01666667,
+    "lon": 44.28333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/am/media/coats/mugam.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "mugam.png",
+        "commons": "mugam.png"
+      }
+    ]
+  },
+  {
     "name": "Talin",
     "region": "Armenia",
     "lat": 40.3822,
@@ -417,16 +417,16 @@
     "contentHash": "jpg:357x600:454f0a32b5af305e",
     "alternatives": [
       {
-        "file": "անի.alt1.svg",
-        "commons": "անի.alt1.svg"
-      },
-      {
         "file": "անի.alt3.svg",
         "commons": "անի.alt3.svg"
       },
       {
         "file": "անի.alt2.svg",
         "commons": "անի.alt2.svg"
+      },
+      {
+        "file": "անի.alt1.png",
+        "commons": "անի.alt1.png"
       },
       {
         "file": "անի.jpg",

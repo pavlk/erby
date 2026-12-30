@@ -112,39 +112,6 @@
     ]
   },
   {
-    "name": "البليدة",
-    "region": "Algeria",
-    "lat": 36.472222222,
-    "lon": 2.833333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dz/media/coats/البليدة.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3057ef0c7d0c5a7d",
-    "alternatives": [
-      {
-        "file": "البليدة.svg",
-        "commons": "البليدة.svg"
-      },
-      {
-        "file": "البليدة.alt3.svg",
-        "commons": "البليدة.alt3.svg"
-      },
-      {
-        "file": "البليدة.alt1.svg",
-        "commons": "البليدة.alt1.svg"
-      },
-      {
-        "file": "البليدة.alt2.svg",
-        "commons": "البليدة.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "البنيان",
     "region": "Algeria",
     "lat": 35.0993359,
@@ -289,10 +256,6 @@
     "contentHash": "svg:SVG:ede6f4f192807a99",
     "alternatives": [
       {
-        "file": "المدية.alt1.svg",
-        "commons": "المدية.alt1.svg"
-      },
-      {
         "file": "المدية.alt3.svg",
         "commons": "المدية.alt3.svg"
       },
@@ -303,6 +266,10 @@
       {
         "file": "المدية.svg",
         "commons": "المدية.svg"
+      },
+      {
+        "file": "المدية.alt1.png",
+        "commons": "المدية.alt1.png"
       }
     ]
   },
@@ -419,35 +386,6 @@
     ]
   },
   {
-    "name": "بسكرة",
-    "region": "Algeria",
-    "lat": 34.85,
-    "lon": 5.733333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dz/media/coats/بسكرة.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "بسكرة.svg",
-        "commons": "بسكرة.svg"
-      },
-      {
-        "file": "بسكرة.alt2.svg",
-        "commons": "بسكرة.alt2.svg"
-      },
-      {
-        "file": "بسكرة.alt1.svg",
-        "commons": "بسكرة.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "بومرداس",
     "region": "Algeria",
     "lat": 36.759444444,
@@ -560,39 +498,6 @@
       {
         "file": "تقرت.alt1.svg",
         "commons": "تقرت.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "تلمسان",
-    "region": "Algeria",
-    "lat": 34.882777777,
-    "lon": -1.316666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dz/media/coats/تلمسان.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "تلمسان.svg",
-        "commons": "تلمسان.svg"
-      },
-      {
-        "file": "تلمسان.alt3.svg",
-        "commons": "تلمسان.alt3.svg"
-      },
-      {
-        "file": "تلمسان.alt1.svg",
-        "commons": "تلمسان.alt1.svg"
-      },
-      {
-        "file": "تلمسان.alt2.svg",
-        "commons": "تلمسان.alt2.svg"
       }
     ]
   },
@@ -2469,39 +2374,6 @@
     ]
   },
   {
-    "name": "مازر",
-    "region": "Algeria",
-    "lat": 30.324879,
-    "lon": -2.266617,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dz/media/coats/مازر.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:95f868d113894055",
-    "alternatives": [
-      {
-        "file": "مازر.alt3.svg",
-        "commons": "مازر.alt3.svg"
-      },
-      {
-        "file": "مازر.svg",
-        "commons": "مازر.svg"
-      },
-      {
-        "file": "مازر.alt2.svg",
-        "commons": "مازر.alt2.svg"
-      },
-      {
-        "file": "مازر.alt1.jpg",
-        "commons": "مازر.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "مخيم الداخلة للاجئين",
     "region": "Algeria",
     "lat": 26.74638889,
@@ -2644,6 +2516,134 @@
       {
         "file": "يسر.svg",
         "commons": "يسر.svg"
+      }
+    ]
+  },
+  {
+    "name": "البليدة",
+    "region": "Algeria",
+    "lat": 36.472222222,
+    "lon": 2.833333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/dz/media/coats/البليدة.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:600x800:0ded6eb1582acd1b",
+    "alternatives": [
+      {
+        "file": "البليدة.alt3.svg",
+        "commons": "البليدة.alt3.svg"
+      },
+      {
+        "file": "البليدة.alt1.svg",
+        "commons": "البليدة.alt1.svg"
+      },
+      {
+        "file": "البليدة.alt2.svg",
+        "commons": "البليدة.alt2.svg"
+      },
+      {
+        "file": "البليدة.png",
+        "commons": "البليدة.png"
+      }
+    ]
+  },
+  {
+    "name": "بسكرة",
+    "region": "Algeria",
+    "lat": 34.85,
+    "lon": 5.733333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/dz/media/coats/بسكرة.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "بسكرة.alt2.svg",
+        "commons": "بسكرة.alt2.svg"
+      },
+      {
+        "file": "بسكرة.alt1.svg",
+        "commons": "بسكرة.alt1.svg"
+      },
+      {
+        "file": "بسكرة.png",
+        "commons": "بسكرة.png"
+      }
+    ]
+  },
+  {
+    "name": "تلمسان",
+    "region": "Algeria",
+    "lat": 34.882777777,
+    "lon": -1.316666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/dz/media/coats/تلمسان.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "تلمسان.alt3.svg",
+        "commons": "تلمسان.alt3.svg"
+      },
+      {
+        "file": "تلمسان.alt2.svg",
+        "commons": "تلمسان.alt2.svg"
+      },
+      {
+        "file": "تلمسان.alt1.png",
+        "commons": "تلمسان.alt1.png"
+      },
+      {
+        "file": "تلمسان.png",
+        "commons": "تلمسان.png"
+      }
+    ]
+  },
+  {
+    "name": "مازر",
+    "region": "Algeria",
+    "lat": 30.324879,
+    "lon": -2.266617,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/dz/media/coats/مازر.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:624x800:224f93aa5f022532",
+    "alternatives": [
+      {
+        "file": "مازر.alt3.svg",
+        "commons": "مازر.alt3.svg"
+      },
+      {
+        "file": "مازر.alt2.svg",
+        "commons": "مازر.alt2.svg"
+      },
+      {
+        "file": "مازر.png",
+        "commons": "مازر.png"
+      },
+      {
+        "file": "مازر.alt1.jpg",
+        "commons": "مازر.alt1.jpg"
       }
     ]
   },
@@ -3065,16 +3065,16 @@
         "commons": "وهران.alt2.svg"
       },
       {
-        "file": "وهران.alt4.svg",
-        "commons": "وهران.alt4.svg"
-      },
-      {
         "file": "وهران.alt1.svg",
         "commons": "وهران.alt1.svg"
       },
       {
         "file": "وهران.alt3.svg",
         "commons": "وهران.alt3.svg"
+      },
+      {
+        "file": "وهران.alt4.png",
+        "commons": "وهران.alt4.png"
       }
     ]
   },

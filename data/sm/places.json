@@ -1,30 +1,5 @@
 [
   {
-    "name": "Acquaviva",
-    "region": "San Marino",
-    "lat": 43.95,
-    "lon": 12.416666666,
-    "file": "Acquaviva (RSM)-Stemma.svg",
-    "flagFile": "Acquaviva (RSM)-Bandiera.svg",
-    "tier": "village",
-    "localPath": "data/sm/media/coats/acquaviva.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2f3624287782431",
-    "alternatives": [
-      {
-        "file": "acquaviva.alt1.svg",
-        "commons": "acquaviva.alt1.svg"
-      },
-      {
-        "file": "acquaviva.svg",
-        "commons": "acquaviva.svg"
-      }
-    ]
-  },
-  {
     "name": "Borgo Maggiore",
     "region": "San Marino",
     "lat": 43.947222,
@@ -62,7 +37,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:de249bf688cacb5d",
+    "contentHash": "svg:SVG:53194274c4379acc",
     "alternatives": [
       {
         "file": "capanne.svg",
@@ -154,15 +129,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:de249bf688cacb5d",
+    "contentHash": "svg:SVG:53194274c4379acc",
     "alternatives": [
-      {
-        "file": "fiorentino.alt1.svg",
-        "commons": "fiorentino.alt1.svg"
-      },
       {
         "file": "fiorentino.svg",
         "commons": "fiorentino.svg"
+      },
+      {
+        "file": "fiorentino.alt1.svg",
+        "commons": "fiorentino.alt1.svg"
       }
     ]
   },
@@ -240,12 +215,12 @@
         "commons": "romagna.alt3.svg"
       },
       {
-        "file": "romagna.alt6.svg",
-        "commons": "romagna.alt6.svg"
-      },
-      {
         "file": "romagna.svg",
         "commons": "romagna.svg"
+      },
+      {
+        "file": "romagna.alt6.png",
+        "commons": "romagna.alt6.png"
       }
     ]
   },
@@ -262,19 +237,44 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:243d15c2283f5b0e",
+    "contentHash": "svg:SVG:4254bf044067191a",
     "alternatives": [
       {
         "file": "serravalle.svg",
         "commons": "serravalle.svg"
       },
       {
-        "file": "serravalle.alt1.svg",
-        "commons": "serravalle.alt1.svg"
-      },
-      {
         "file": "serravalle.alt2.svg",
         "commons": "serravalle.alt2.svg"
+      },
+      {
+        "file": "serravalle.alt1.svg",
+        "commons": "serravalle.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Acquaviva",
+    "region": "San Marino",
+    "lat": 43.95,
+    "lon": 12.416666666,
+    "file": "Acquaviva (RSM)-Stemma.svg",
+    "flagFile": "Acquaviva (RSM)-Bandiera.svg",
+    "tier": "village",
+    "localPath": "data/sm/media/coats/acquaviva.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:574x800:385c84297f46d4eb",
+    "alternatives": [
+      {
+        "file": "acquaviva.alt1.svg",
+        "commons": "acquaviva.alt1.svg"
+      },
+      {
+        "file": "acquaviva.png",
+        "commons": "acquaviva.png"
       }
     ]
   },

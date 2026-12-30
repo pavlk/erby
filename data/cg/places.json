@@ -276,31 +276,6 @@
     ]
   },
   {
-    "name": "Ngo",
-    "region": "Republic of the Congo",
-    "lat": -2.485278,
-    "lon": 15.747222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cg/media/coats/ngo.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "ngo.svg",
-        "commons": "ngo.svg"
-      },
-      {
-        "file": "ngo.alt1.svg",
-        "commons": "ngo.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Ollombo",
     "region": "Plateaux",
     "lat": -1.2668861,
@@ -374,10 +349,6 @@
     "contentHash": "svg:SVG:b688e65e3ab4286b",
     "alternatives": [
       {
-        "file": "republique-du-congo.alt2.svg",
-        "commons": "republique-du-congo.alt2.svg"
-      },
-      {
         "file": "republique-du-congo.alt7.svg",
         "commons": "republique-du-congo.alt7.svg"
       },
@@ -390,8 +361,37 @@
         "commons": "republique-du-congo.svg"
       },
       {
-        "file": "republique-du-congo.alt3.svg",
-        "commons": "republique-du-congo.alt3.svg"
+        "file": "republique-du-congo.alt3.png",
+        "commons": "republique-du-congo.alt3.png"
+      },
+      {
+        "file": "republique-du-congo.alt2.png",
+        "commons": "republique-du-congo.alt2.png"
+      }
+    ]
+  },
+  {
+    "name": "Ngo",
+    "region": "Republic of the Congo",
+    "lat": -2.485278,
+    "lon": 15.747222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cg/media/coats/ngo.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "ngo.alt1.svg",
+        "commons": "ngo.alt1.svg"
+      },
+      {
+        "file": "ngo.png",
+        "commons": "ngo.png"
       }
     ]
   },
@@ -415,8 +415,8 @@
         "commons": "komono.alt1.svg"
       },
       {
-        "file": "komono.alt2.svg",
-        "commons": "komono.alt2.svg"
+        "file": "komono.alt2.png",
+        "commons": "komono.alt2.png"
       },
       {
         "file": "komono.jpg",

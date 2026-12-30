@@ -42,27 +42,6 @@
     ]
   },
   {
-    "name": "Baligubadle",
-    "region": "Somalia",
-    "lat": 9,
-    "lon": 44.000277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/so/media/coats/baligubadle.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b35a8cfb350e0d5f",
-    "alternatives": [
-      {
-        "file": "baligubadle.svg",
-        "commons": "baligubadle.svg"
-      }
-    ]
-  },
-  {
     "name": "Buuro Magacleh",
     "region": "Somalia",
     "lat": 7.3167,
@@ -206,6 +185,27 @@
       {
         "file": "garoowe.jpg",
         "commons": "garoowe.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Baligubadle",
+    "region": "Somalia",
+    "lat": 9,
+    "lon": 44.000277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/so/media/coats/baligubadle.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:50ffddc7f7e421de",
+    "alternatives": [
+      {
+        "file": "baligubadle.png",
+        "commons": "baligubadle.png"
       }
     ]
   },

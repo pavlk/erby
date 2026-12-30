@@ -7666,15 +7666,335 @@ var $author$project$Media$loadSelectedMedia = F5(
 				_List_fromArray(
 					[erbCmd, flagCmd, wikiCmd])));
 	});
+var $elm$core$Tuple$mapSecond = F2(
+	function (func, _v0) {
+		var x = _v0.a;
+		var y = _v0.b;
+		return _Utils_Tuple2(
+			x,
+			func(y));
+	});
+var $elm$core$Set$insert = F2(
+	function (key, _v0) {
+		var dict = _v0;
+		return A3($elm$core$Dict$insert, key, 0, dict);
+	});
+var $elm$core$Set$fromList = function (list) {
+	return A3($elm$core$List$foldl, $elm$core$Set$insert, $elm$core$Set$empty, list);
+};
+var $author$project$Types$isSamePlace = F2(
+	function (a, b) {
+		return _Utils_eq(a.Z, b.Z) && _Utils_eq(a.bP, b.bP);
+	});
+var $elm$core$Maybe$map = F2(
+	function (f, maybe) {
+		if (!maybe.$) {
+			var value = maybe.a;
+			return $elm$core$Maybe$Just(
+				f(value));
+		} else {
+			return $elm$core$Maybe$Nothing;
+		}
+	});
+var $elm$core$Set$member = F2(
+	function (key, _v0) {
+		var dict = _v0;
+		return A2($elm$core$Dict$member, key, dict);
+	});
+var $elm$core$Basics$modBy = _Basics_modBy;
+var $elm$core$Basics$negate = function (n) {
+	return -n;
+};
+var $elm$core$Tuple$second = function (_v0) {
+	var y = _v0.b;
+	return y;
+};
+var $elm$core$Dict$singleton = F2(
+	function (key, value) {
+		return A5($elm$core$Dict$RBNode_elm_builtin, 1, key, value, $elm$core$Dict$RBEmpty_elm_builtin, $elm$core$Dict$RBEmpty_elm_builtin);
+	});
+var $elm$core$Set$singleton = function (key) {
+	return A2($elm$core$Dict$singleton, key, 0);
+};
+var $elm$core$List$takeReverse = F3(
+	function (n, list, kept) {
+		takeReverse:
+		while (true) {
+			if (n <= 0) {
+				return kept;
+			} else {
+				if (!list.b) {
+					return kept;
+				} else {
+					var x = list.a;
+					var xs = list.b;
+					var $temp$n = n - 1,
+						$temp$list = xs,
+						$temp$kept = A2($elm$core$List$cons, x, kept);
+					n = $temp$n;
+					list = $temp$list;
+					kept = $temp$kept;
+					continue takeReverse;
+				}
+			}
+		}
+	});
+var $elm$core$List$takeTailRec = F2(
+	function (n, list) {
+		return $elm$core$List$reverse(
+			A3($elm$core$List$takeReverse, n, list, _List_Nil));
+	});
+var $elm$core$List$takeFast = F3(
+	function (ctr, n, list) {
+		if (n <= 0) {
+			return _List_Nil;
+		} else {
+			var _v0 = _Utils_Tuple2(n, list);
+			_v0$1:
+			while (true) {
+				_v0$5:
+				while (true) {
+					if (!_v0.b.b) {
+						return list;
+					} else {
+						if (_v0.b.b.b) {
+							switch (_v0.a) {
+								case 1:
+									break _v0$1;
+								case 2:
+									var _v2 = _v0.b;
+									var x = _v2.a;
+									var _v3 = _v2.b;
+									var y = _v3.a;
+									return _List_fromArray(
+										[x, y]);
+								case 3:
+									if (_v0.b.b.b.b) {
+										var _v4 = _v0.b;
+										var x = _v4.a;
+										var _v5 = _v4.b;
+										var y = _v5.a;
+										var _v6 = _v5.b;
+										var z = _v6.a;
+										return _List_fromArray(
+											[x, y, z]);
+									} else {
+										break _v0$5;
+									}
+								default:
+									if (_v0.b.b.b.b && _v0.b.b.b.b.b) {
+										var _v7 = _v0.b;
+										var x = _v7.a;
+										var _v8 = _v7.b;
+										var y = _v8.a;
+										var _v9 = _v8.b;
+										var z = _v9.a;
+										var _v10 = _v9.b;
+										var w = _v10.a;
+										var tl = _v10.b;
+										return (ctr > 1000) ? A2(
+											$elm$core$List$cons,
+											x,
+											A2(
+												$elm$core$List$cons,
+												y,
+												A2(
+													$elm$core$List$cons,
+													z,
+													A2(
+														$elm$core$List$cons,
+														w,
+														A2($elm$core$List$takeTailRec, n - 4, tl))))) : A2(
+											$elm$core$List$cons,
+											x,
+											A2(
+												$elm$core$List$cons,
+												y,
+												A2(
+													$elm$core$List$cons,
+													z,
+													A2(
+														$elm$core$List$cons,
+														w,
+														A3($elm$core$List$takeFast, ctr + 1, n - 4, tl)))));
+									} else {
+										break _v0$5;
+									}
+							}
+						} else {
+							if (_v0.a === 1) {
+								break _v0$1;
+							} else {
+								break _v0$5;
+							}
+						}
+					}
+				}
+				return list;
+			}
+			var _v1 = _v0.b;
+			var x = _v1.a;
+			return _List_fromArray(
+				[x]);
+		}
+	});
+var $elm$core$List$take = F2(
+	function (n, list) {
+		return A3($elm$core$List$takeFast, 0, n, list);
+	});
+var $author$project$Media$preloadTargets = F2(
+	function (selected, filtered) {
+		var total = $elm$core$List$length(filtered);
+		var top12 = A2($elm$core$List$take, 12, filtered);
+		var selIdx = A2(
+			$elm$core$Maybe$withDefault,
+			0,
+			A2(
+				$elm$core$Maybe$map,
+				$elm$core$Tuple$first,
+				$elm$core$List$head(
+					A2(
+						$elm$core$List$filter,
+						function (_v2) {
+							var pl = _v2.b;
+							return A2($author$project$Types$isSamePlace, pl, selected);
+						},
+						A2(
+							$elm$core$List$indexedMap,
+							F2(
+								function (i, pl) {
+									return _Utils_Tuple2(i, pl);
+								}),
+							filtered)))));
+		var neighborIndices = (total <= 1) ? $elm$core$Set$empty : $elm$core$Set$fromList(
+			A2(
+				$elm$core$List$map,
+				function (d) {
+					return A2($elm$core$Basics$modBy, total, selIdx + d);
+				},
+				A2(
+					$elm$core$List$filter,
+					function (d) {
+						return !(!d);
+					},
+					A2($elm$core$List$range, -6, 6))));
+		var neighbors = A2(
+			$elm$core$List$map,
+			$elm$core$Tuple$second,
+			A2(
+				$elm$core$List$filter,
+				function (_v1) {
+					var i = _v1.a;
+					return A2($elm$core$Set$member, i, neighborIndices);
+				},
+				A2(
+					$elm$core$List$indexedMap,
+					F2(
+						function (i, pl) {
+							return _Utils_Tuple2(i, pl);
+						}),
+					filtered)));
+		var dedup = F3(
+			function (acc, seen, list) {
+				dedup:
+				while (true) {
+					if (!list.b) {
+						return $elm$core$List$reverse(acc);
+					} else {
+						var x = list.a;
+						var xs = list.b;
+						if (A2($elm$core$Set$member, x.Z, seen)) {
+							var $temp$acc = acc,
+								$temp$seen = seen,
+								$temp$list = xs;
+							acc = $temp$acc;
+							seen = $temp$seen;
+							list = $temp$list;
+							continue dedup;
+						} else {
+							var $temp$acc = A2($elm$core$List$cons, x, acc),
+								$temp$seen = A2($elm$core$Set$insert, x.Z, seen),
+								$temp$list = xs;
+							acc = $temp$acc;
+							seen = $temp$seen;
+							list = $temp$list;
+							continue dedup;
+						}
+					}
+				}
+			});
+		return A3(
+			dedup,
+			_List_Nil,
+			$elm$core$Set$singleton(selected.Z),
+			_Utils_ap(top12, neighbors));
+	});
+var $author$project$Media$preloadAround = F5(
+	function (gotErb, gotFlag, selected, filtered, model) {
+		var targets = A2($author$project$Media$preloadTargets, selected, filtered);
+		var step = F2(
+			function (p, _v2) {
+				var m = _v2.a;
+				var cmds = _v2.b;
+				var _v0 = A2($elm$core$Dict$member, p.Z, m.m) ? _Utils_Tuple2(m.m, $elm$core$Platform$Cmd$none) : _Utils_Tuple2(
+					A3($elm$core$Dict$insert, p.Z, $author$project$Types$Loading, m.m),
+					A2(
+						$author$project$Api$fetchFlag,
+						gotFlag(p.Z),
+						p));
+				var nextFlag = _v0.a;
+				var c2 = _v0.b;
+				var _v1 = A2($elm$core$Dict$member, p.Z, m.g) ? _Utils_Tuple2(m.g, $elm$core$Platform$Cmd$none) : _Utils_Tuple2(
+					A3($elm$core$Dict$insert, p.Z, $author$project$Types$Loading, m.g),
+					A2(
+						$author$project$Api$fetchCoatOfArms,
+						gotErb(p.Z),
+						p));
+				var nextErb = _v1.a;
+				var c1 = _v1.b;
+				return _Utils_Tuple2(
+					_Utils_update(
+						m,
+						{g: nextErb, m: nextFlag}),
+					A2(
+						$elm$core$List$cons,
+						c1,
+						A2($elm$core$List$cons, c2, cmds)));
+			});
+		return A2(
+			$elm$core$Tuple$mapSecond,
+			$elm$core$Platform$Cmd$batch,
+			A3(
+				$elm$core$List$foldl,
+				step,
+				_Utils_Tuple2(model, _List_Nil),
+				targets));
+	});
 var $author$project$Main$selectPlace = F2(
 	function (p, model) {
-		return A5(
+		var _v0 = A5(
 			$author$project$Media$loadSelectedMedia,
 			$author$project$Main$GotErb(p.Z),
 			$author$project$Main$GotFlag(p.Z),
 			A2($author$project$Main$GotWiki, p.Z, true),
 			p,
 			model);
+		var m1 = _v0.a;
+		var c1 = _v0.b;
+		var _v1 = A5(
+			$author$project$Media$preloadAround,
+			$author$project$Main$GotErb,
+			$author$project$Main$GotFlag,
+			p,
+			$author$project$Filter$filteredPlaces(m1),
+			m1);
+		var m2 = _v1.a;
+		var c2 = _v1.b;
+		return _Utils_Tuple2(
+			m2,
+			$elm$core$Platform$Cmd$batch(
+				_List_fromArray(
+					[c1, c2])));
 	});
 var $elm$core$Result$withDefault = F2(
 	function (def, result) {
@@ -7745,9 +8065,6 @@ var $author$project$Main$init = function (rawFlags) {
 		$elm$core$Platform$Cmd$batch(
 			_List_fromArray(
 				[cmd0, mapCmd])));
-};
-var $elm$core$Basics$negate = function (n) {
-	return -n;
 };
 var $elm$core$Tuple$pair = F2(
 	function (a, b) {
@@ -8112,16 +8429,6 @@ var $author$project$Types$effectiveAlternatives = function (p) {
 		return p.aE;
 	}
 };
-var $elm$core$Maybe$map = F2(
-	function (f, maybe) {
-		if (!maybe.$) {
-			var value = maybe.a;
-			return $elm$core$Maybe$Just(
-				f(value));
-		} else {
-			return $elm$core$Maybe$Nothing;
-		}
-	});
 var $author$project$Media$fallbackErbStatus = F2(
 	function (name, places) {
 		return A2(
@@ -8236,11 +8543,6 @@ var $author$project$Media$handleInfoboxOk = F5(
 					[erbCmd, flagCmd])));
 	});
 var $elm$browser$Browser$Navigation$load = _Browser_load;
-var $elm$core$Set$member = F2(
-	function (key, _v0) {
-		var dict = _v0;
-		return A2($elm$core$Dict$member, key, dict);
-	});
 var $author$project$Filter$nextMaxTier = function (t) {
 	return ((t >= 2) && (t < 6)) ? (t + 1) : 2;
 };
@@ -8367,10 +8669,6 @@ var $author$project$Main$saveOverride = _Platform_outgoingPort(
 				]));
 	});
 var $author$project$Main$saveOverrides = _Platform_outgoingPort('saveOverrides', $elm$core$Basics$identity);
-var $author$project$Types$isSamePlace = F2(
-	function (a, b) {
-		return _Utils_eq(a.Z, b.Z) && _Utils_eq(a.bP, b.bP);
-	});
 var $author$project$Filter$indexOfPlace = F2(
 	function (target, list) {
 		return A2(
@@ -8414,7 +8712,6 @@ var $author$project$Filter$selectAfterQuality = F4(
 					newList)));
 	});
 var $elm$core$List$sortBy = _List_sortBy;
-var $elm$core$Basics$modBy = _Basics_modBy;
 var $author$project$Filter$stepPlace = F3(
 	function (delta, current, list) {
 		var _v0 = $elm$core$List$length(list);
@@ -8502,11 +8799,6 @@ var $author$project$Api$fetchInfoboxMedia = F3(
 				ay: 'https://' + (lang + ('.wikipedia.org/w/api.php?action=parse&prop=images&section=0&redirects=1&format=json&origin=*&page=' + $elm$url$Url$percentEncode(
 					A3($elm$core$String$replace, ' ', '_', pageTitle))))
 			});
-	});
-var $elm$core$Set$insert = F2(
-	function (key, _v0) {
-		var dict = _v0;
-		return A3($elm$core$Dict$insert, key, 0, dict);
 	});
 var $author$project$Media$triggerInfoboxLookup = F3(
 	function (gotInfobox, name, model) {
@@ -9619,7 +9911,8 @@ var $author$project$Chessboard$viewTile = F4(
 					$elm$html$Html$img,
 					_List_fromArray(
 						[
-							$elm$html$Html$Attributes$src(cfg.bs + ('/' + altCoat.aM)),
+							$elm$html$Html$Attributes$src(
+							(A2($elm$core$String$startsWith, 'data/', altCoat.aM) || (A2($elm$core$String$startsWith, 'media/', altCoat.aM) || A2($elm$core$String$startsWith, 'http', altCoat.aM))) ? altCoat.aM : (cfg.bs + ('/' + altCoat.aM))),
 							$elm$html$Html$Attributes$alt(altCoat.ad),
 							A2($elm$html$Html$Attributes$style, 'max-width', '100%'),
 							A2($elm$html$Html$Attributes$style, 'max-height', '100%'),
@@ -10463,6 +10756,48 @@ var $author$project$View$viewMap = F3(
 							]) : _List_Nil))
 				]));
 	});
+var $author$project$Media$viewPreloadPool = F2(
+	function (filtered, selected) {
+		var targets = A2($author$project$Media$preloadTargets, selected, filtered);
+		var urls = A2(
+			$elm$core$List$concatMap,
+			function (p) {
+				var flagUrl = (A2($elm$core$String$startsWith, 'data/', p.G) || A2($elm$core$String$startsWith, 'media/', p.G)) ? _List_fromArray(
+					[p.G]) : _List_Nil;
+				var coatUrl = function () {
+					var _v0 = p.bQ;
+					if (!_v0.$) {
+						var lp = _v0.a;
+						return _List_fromArray(
+							[lp]);
+					} else {
+						return _List_Nil;
+					}
+				}();
+				return _Utils_ap(coatUrl, flagUrl);
+			},
+			targets);
+		return A2(
+			$elm$html$Html$div,
+			_List_fromArray(
+				[
+					A2($elm$html$Html$Attributes$style, 'display', 'none'),
+					A2($elm$html$Html$Attributes$attribute, 'aria-hidden', 'true')
+				]),
+			A2(
+				$elm$core$List$map,
+				function (u) {
+					return A2(
+						$elm$html$Html$img,
+						_List_fromArray(
+							[
+								$elm$html$Html$Attributes$src(u),
+								A2($elm$html$Html$Attributes$attribute, 'referrerpolicy', 'no-referrer')
+							]),
+						_List_Nil);
+				},
+				urls));
+	});
 var $author$project$View$viewRuleToast = function (state) {
 	var _v0 = state.D;
 	if (!_v0.$) {
@@ -10532,10 +10867,6 @@ var $author$project$View$viewRuleToast = function (state) {
 		return $elm$html$Html$text('');
 	}
 };
-var $elm$core$Tuple$second = function (_v0) {
-	var y = _v0.b;
-	return y;
-};
 var $elm$html$Html$Attributes$classList = function (classes) {
 	return $elm$html$Html$Attributes$class(
 		A2(
@@ -10584,132 +10915,6 @@ var $elm$html$Html$Events$preventDefaultOn = F2(
 			$elm$virtual_dom$VirtualDom$MayPreventDefault(decoder));
 	});
 var $elm$html$Html$small = _VirtualDom_node('small');
-var $elm$core$List$takeReverse = F3(
-	function (n, list, kept) {
-		takeReverse:
-		while (true) {
-			if (n <= 0) {
-				return kept;
-			} else {
-				if (!list.b) {
-					return kept;
-				} else {
-					var x = list.a;
-					var xs = list.b;
-					var $temp$n = n - 1,
-						$temp$list = xs,
-						$temp$kept = A2($elm$core$List$cons, x, kept);
-					n = $temp$n;
-					list = $temp$list;
-					kept = $temp$kept;
-					continue takeReverse;
-				}
-			}
-		}
-	});
-var $elm$core$List$takeTailRec = F2(
-	function (n, list) {
-		return $elm$core$List$reverse(
-			A3($elm$core$List$takeReverse, n, list, _List_Nil));
-	});
-var $elm$core$List$takeFast = F3(
-	function (ctr, n, list) {
-		if (n <= 0) {
-			return _List_Nil;
-		} else {
-			var _v0 = _Utils_Tuple2(n, list);
-			_v0$1:
-			while (true) {
-				_v0$5:
-				while (true) {
-					if (!_v0.b.b) {
-						return list;
-					} else {
-						if (_v0.b.b.b) {
-							switch (_v0.a) {
-								case 1:
-									break _v0$1;
-								case 2:
-									var _v2 = _v0.b;
-									var x = _v2.a;
-									var _v3 = _v2.b;
-									var y = _v3.a;
-									return _List_fromArray(
-										[x, y]);
-								case 3:
-									if (_v0.b.b.b.b) {
-										var _v4 = _v0.b;
-										var x = _v4.a;
-										var _v5 = _v4.b;
-										var y = _v5.a;
-										var _v6 = _v5.b;
-										var z = _v6.a;
-										return _List_fromArray(
-											[x, y, z]);
-									} else {
-										break _v0$5;
-									}
-								default:
-									if (_v0.b.b.b.b && _v0.b.b.b.b.b) {
-										var _v7 = _v0.b;
-										var x = _v7.a;
-										var _v8 = _v7.b;
-										var y = _v8.a;
-										var _v9 = _v8.b;
-										var z = _v9.a;
-										var _v10 = _v9.b;
-										var w = _v10.a;
-										var tl = _v10.b;
-										return (ctr > 1000) ? A2(
-											$elm$core$List$cons,
-											x,
-											A2(
-												$elm$core$List$cons,
-												y,
-												A2(
-													$elm$core$List$cons,
-													z,
-													A2(
-														$elm$core$List$cons,
-														w,
-														A2($elm$core$List$takeTailRec, n - 4, tl))))) : A2(
-											$elm$core$List$cons,
-											x,
-											A2(
-												$elm$core$List$cons,
-												y,
-												A2(
-													$elm$core$List$cons,
-													z,
-													A2(
-														$elm$core$List$cons,
-														w,
-														A3($elm$core$List$takeFast, ctr + 1, n - 4, tl)))));
-									} else {
-										break _v0$5;
-									}
-							}
-						} else {
-							if (_v0.a === 1) {
-								break _v0$1;
-							} else {
-								break _v0$5;
-							}
-						}
-					}
-				}
-				return list;
-			}
-			var _v1 = _v0.b;
-			var x = _v1.a;
-			return _List_fromArray(
-				[x]);
-		}
-	});
-var $elm$core$List$take = F2(
-	function (n, list) {
-		return A3($elm$core$List$takeFast, 0, n, list);
-	});
 var $elm$html$Html$ul = _VirtualDom_node('ul');
 var $elm$html$Html$Attributes$value = $elm$html$Html$Attributes$stringProperty('value');
 var $elm$html$Html$Attributes$id = $elm$html$Html$Attributes$stringProperty('id');
@@ -11020,7 +11225,7 @@ var $author$project$View$view = function (state) {
 							[
 								state.y ? $author$project$Chessboard$viewChessboard(
 								{
-									bp: A2(
+									bp: $author$project$WorldMap$isWorldOrContinent(state.b.r) ? A2($elm$core$Maybe$withDefault, state.a.aM, state.a.bQ) : A2(
 										$elm$core$Maybe$withDefault,
 										state.a.aM,
 										A2(
@@ -11031,7 +11236,15 @@ var $author$project$View$view = function (state) {
 														A2($elm$core$String$split, '/', lp)));
 											},
 											state.a.bQ)),
-									aE: $author$project$Types$effectiveAlternatives(state.a),
+									aE: $author$project$WorldMap$isWorldOrContinent(state.b.r) ? _List_fromArray(
+										[
+											{
+											ad: state.a.Z,
+											aM: A2($elm$core$Maybe$withDefault, state.a.aM, state.a.bQ),
+											bf: _List_fromArray(
+												['local'])
+										}
+										]) : $author$project$Types$effectiveAlternatives(state.a),
 									bs: 'data/' + (state.b.r + '/media/coats'),
 									aG: A2($elm$core$Maybe$withDefault, 'missing', state.a.Y),
 									aH: A2($elm$core$Maybe$withDefault, '', state.a.bd),
@@ -11044,7 +11257,8 @@ var $author$project$View$view = function (state) {
 									ca: state.ca
 								}) : $author$project$View$viewCoat(state)
 							]))
-					]))
+					])),
+				A2($author$project$Media$viewPreloadPool, state.bG, state.a)
 			]));
 };
 var $author$project$Main$main = $elm$browser$Browser$element(

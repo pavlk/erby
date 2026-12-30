@@ -15,16 +15,16 @@
     "contentHash": "svg:SVG:a6e5a1abc847674f",
     "alternatives": [
       {
-        "file": "bidadari.alt2.svg",
-        "commons": "bidadari.alt2.svg"
-      },
-      {
         "file": "bidadari.svg",
         "commons": "bidadari.svg"
       },
       {
         "file": "bidadari.alt1.svg",
         "commons": "bidadari.alt1.svg"
+      },
+      {
+        "file": "bidadari.alt2.png",
+        "commons": "bidadari.alt2.png"
       }
     ]
   },
@@ -134,27 +134,6 @@
     ]
   },
   {
-    "name": "Raffles Place",
-    "region": "நகர நடுவம்",
-    "lat": 1.28389,
-    "lon": 103.851,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/sg/media/coats/raffles-place.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20551ef2a7a204e3",
-    "alternatives": [
-      {
-        "file": "raffles-place.svg",
-        "commons": "raffles-place.svg"
-      }
-    ]
-  },
-  {
     "name": "Bugis",
     "region": "நகர நடுவம்",
     "lat": 1.301388888,
@@ -191,12 +170,12 @@
     "contentHash": "svg:SVG:dd4d6c84cdc935f4",
     "alternatives": [
       {
-        "file": "kaki-bukit.alt1.svg",
-        "commons": "kaki-bukit.alt1.svg"
-      },
-      {
         "file": "kaki-bukit.svg",
         "commons": "kaki-bukit.svg"
+      },
+      {
+        "file": "kaki-bukit.alt1.png",
+        "commons": "kaki-bukit.alt1.png"
       }
     ]
   },
@@ -220,12 +199,12 @@
         "commons": "order-of-friars-minor.svg"
       },
       {
-        "file": "order-of-friars-minor.alt2.svg",
-        "commons": "order-of-friars-minor.alt2.svg"
-      },
-      {
         "file": "order-of-friars-minor.alt1.svg",
         "commons": "order-of-friars-minor.alt1.svg"
+      },
+      {
+        "file": "order-of-friars-minor.alt2.png",
+        "commons": "order-of-friars-minor.alt2.png"
       }
     ]
   },
@@ -249,10 +228,6 @@
         "commons": "singapore.alt4.svg"
       },
       {
-        "file": "singapore.alt5.svg",
-        "commons": "singapore.alt5.svg"
-      },
-      {
         "file": "singapore.svg",
         "commons": "singapore.svg"
       },
@@ -261,8 +236,33 @@
         "commons": "singapore.alt2.svg"
       },
       {
-        "file": "singapore.alt6.svg",
-        "commons": "singapore.alt6.svg"
+        "file": "singapore.alt6.png",
+        "commons": "singapore.alt6.png"
+      },
+      {
+        "file": "singapore.alt5.png",
+        "commons": "singapore.alt5.png"
+      }
+    ]
+  },
+  {
+    "name": "Raffles Place",
+    "region": "நகர நடுவம்",
+    "lat": 1.28389,
+    "lon": 103.851,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/sg/media/coats/raffles-place.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:790x800:ef7c8c4bdf902268",
+    "alternatives": [
+      {
+        "file": "raffles-place.png",
+        "commons": "raffles-place.png"
       }
     ]
   },

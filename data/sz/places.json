@@ -28,16 +28,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/sz/media/coats/macnab.svg",
+    "localPath": "data/sz/media/coats/macnab.png",
     "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d4c5d1e6a16043f8",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x729:b83937ee112a66ef",
     "alternatives": [
       {
-        "file": "macnab.svg",
-        "commons": "macnab.svg"
+        "file": "macnab.png",
+        "commons": "macnab.png"
       },
       {
         "file": "macnab.jpg",
@@ -1513,10 +1513,6 @@
     "contentHash": "",
     "alternatives": [
       {
-        "file": "umbuso-weswatini.alt2.svg",
-        "commons": "umbuso-weswatini.alt2.svg"
-      },
-      {
         "file": "umbuso-weswatini.alt4.svg",
         "commons": "umbuso-weswatini.alt4.svg"
       },
@@ -1525,8 +1521,12 @@
         "commons": "umbuso-weswatini.alt3.svg"
       },
       {
-        "file": "umbuso-weswatini.alt1.svg",
-        "commons": "umbuso-weswatini.alt1.svg"
+        "file": "umbuso-weswatini.alt1.png",
+        "commons": "umbuso-weswatini.alt1.png"
+      },
+      {
+        "file": "umbuso-weswatini.alt2.png",
+        "commons": "umbuso-weswatini.alt2.png"
       }
     ]
   },

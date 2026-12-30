@@ -105,27 +105,6 @@
     ]
   },
   {
-    "name": "Omaruru",
-    "region": "Namibia",
-    "lat": -21.418333333,
-    "lon": 15.953888888,
-    "file": "Omaruru COA.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/na/media/coats/omaruru.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:98cfb959dc64d56a",
-    "alternatives": [
-      {
-        "file": "omaruru.svg",
-        "commons": "omaruru.svg"
-      }
-    ]
-  },
-  {
     "name": "Oranjemund",
     "region": "Namibia",
     "lat": -28.55,
@@ -264,7 +243,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:96adcf32897a7a04",
+    "contentHash": "svg:SVG:c5ac761c0aeb4170",
     "alternatives": [
       {
         "file": "brakwater.svg",
@@ -327,7 +306,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:96adcf32897a7a04",
+    "contentHash": "svg:SVG:c5ac761c0aeb4170",
     "alternatives": [
       {
         "file": "kombat.svg",
@@ -458,6 +437,27 @@
       {
         "file": "karasburg.jpg",
         "commons": "karasburg.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Omaruru",
+    "region": "Namibia",
+    "lat": -21.418333333,
+    "lon": 15.953888888,
+    "file": "Omaruru COA.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/na/media/coats/omaruru.png",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:441x800:ec63f3b020f33321",
+    "alternatives": [
+      {
+        "file": "omaruru.png",
+        "commons": "omaruru.png"
       }
     ]
   },

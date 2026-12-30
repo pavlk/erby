@@ -459,16 +459,16 @@
         "commons": "malta.svg"
       },
       {
-        "file": "malta.alt4.svg",
-        "commons": "malta.alt4.svg"
-      },
-      {
         "file": "malta.alt1.svg",
         "commons": "malta.alt1.svg"
       },
       {
-        "file": "malta.alt3.svg",
-        "commons": "malta.alt3.svg"
+        "file": "malta.alt3.png",
+        "commons": "malta.alt3.png"
+      },
+      {
+        "file": "malta.alt4.png",
+        "commons": "malta.alt4.png"
       }
     ]
   },
@@ -509,12 +509,12 @@
     "contentHash": "svg:SVG:9c539c4e96b9aa2e",
     "alternatives": [
       {
-        "file": "mdina.alt1.svg",
-        "commons": "mdina.alt1.svg"
-      },
-      {
         "file": "mdina.svg",
         "commons": "mdina.svg"
+      },
+      {
+        "file": "mdina.alt1.png",
+        "commons": "mdina.alt1.png"
       }
     ]
   },
@@ -559,33 +559,12 @@
         "commons": "order-of-friars-minor.svg"
       },
       {
-        "file": "order-of-friars-minor.alt1.svg",
-        "commons": "order-of-friars-minor.alt1.svg"
-      },
-      {
         "file": "order-of-friars-minor.alt2.svg",
         "commons": "order-of-friars-minor.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ordni Militari Sovran ta' Malta",
-    "region": "Malta",
-    "lat": 41.90541,
-    "lon": 12.48061,
-    "file": "Coat of arms of the Sovereign Military Order of Malta (variant).svg",
-    "flagFile": "Flag of the Order of St. John (various).svg",
-    "tier": "village",
-    "localPath": "data/mt/media/coats/ordni-militari-sovran-ta-malta.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7863d2da1cc39a32",
-    "alternatives": [
+      },
       {
-        "file": "ordni-militari-sovran-ta-malta.svg",
-        "commons": "ordni-militari-sovran-ta-malta.svg"
+        "file": "order-of-friars-minor.alt1.png",
+        "commons": "order-of-friars-minor.alt1.png"
       }
     ]
   },
@@ -682,6 +661,27 @@
       {
         "file": "tramuntana.svg",
         "commons": "tramuntana.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ordni Militari Sovran ta' Malta",
+    "region": "Malta",
+    "lat": 41.90541,
+    "lon": 12.48061,
+    "file": "Coat of arms of the Sovereign Military Order of Malta (variant).svg",
+    "flagFile": "Flag of the Order of St. John (various).svg",
+    "tier": "village",
+    "localPath": "data/mt/media/coats/ordni-militari-sovran-ta-malta.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:627x800:74a651156934e634",
+    "alternatives": [
+      {
+        "file": "ordni-militari-sovran-ta-malta.png",
+        "commons": "ordni-militari-sovran-ta-malta.png"
       }
     ]
   },

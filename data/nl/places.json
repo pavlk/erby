@@ -33,60 +33,6 @@
     ]
   },
   {
-    "name": "Koninkrijk der Nederlanden",
-    "region": "Kingdom of the Netherlands",
-    "lat": 52.366666666,
-    "lon": 4.883333333,
-    "file": "Royal coat of arms of the Netherlands.svg",
-    "flagFile": "Flag of the Netherlands.svg",
-    "tier": "village",
-    "localPath": "data/nl/media/coats/koninkrijk-der-nederlanden.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8e2bd863fc12d0ce",
-    "alternatives": [
-      {
-        "file": "koninkrijk-der-nederlanden.svg",
-        "commons": "koninkrijk-der-nederlanden.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nederland",
-    "region": "Koninkrijk der Nederlanden",
-    "lat": 52.316666666,
-    "lon": 5.55,
-    "file": "Royal coat of arms of the Netherlands.svg",
-    "flagFile": "Flag of the Netherlands.svg",
-    "tier": "village",
-    "localPath": "data/nl/media/coats/nederland.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8e2bd863fc12d0ce",
-    "alternatives": [
-      {
-        "file": "nederland.alt8.svg",
-        "commons": "nederland.alt8.svg"
-      },
-      {
-        "file": "nederland.alt3.svg",
-        "commons": "nederland.alt3.svg"
-      },
-      {
-        "file": "nederland.alt4.svg",
-        "commons": "nederland.alt4.svg"
-      },
-      {
-        "file": "nederland.svg",
-        "commons": "nederland.svg"
-      }
-    ]
-  },
-  {
     "name": "Nederlands-Malakka",
     "region": "Nederlandse koloniën",
     "lat": 2.188888888,
@@ -232,6 +178,60 @@
       {
         "file": "suriname.alt6.svg",
         "commons": "suriname.alt6.svg"
+      }
+    ]
+  },
+  {
+    "name": "Koninkrijk der Nederlanden",
+    "region": "Kingdom of the Netherlands",
+    "lat": 52.366666666,
+    "lon": 4.883333333,
+    "file": "Royal coat of arms of the Netherlands.svg",
+    "flagFile": "Flag of the Netherlands.svg",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/koninkrijk-der-nederlanden.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:729x800:30e31ee025293031",
+    "alternatives": [
+      {
+        "file": "koninkrijk-der-nederlanden.png",
+        "commons": "koninkrijk-der-nederlanden.png"
+      }
+    ]
+  },
+  {
+    "name": "Nederland",
+    "region": "Koninkrijk der Nederlanden",
+    "lat": 52.316666666,
+    "lon": 5.55,
+    "file": "Royal coat of arms of the Netherlands.svg",
+    "flagFile": "Flag of the Netherlands.svg",
+    "tier": "village",
+    "localPath": "data/nl/media/coats/nederland.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:729x800:30e31ee025293031",
+    "alternatives": [
+      {
+        "file": "nederland.alt8.svg",
+        "commons": "nederland.alt8.svg"
+      },
+      {
+        "file": "nederland.alt3.svg",
+        "commons": "nederland.alt3.svg"
+      },
+      {
+        "file": "nederland.alt4.svg",
+        "commons": "nederland.alt4.svg"
+      },
+      {
+        "file": "nederland.png",
+        "commons": "nederland.png"
       }
     ]
   },

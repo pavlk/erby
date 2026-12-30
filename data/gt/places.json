@@ -1511,27 +1511,6 @@
     ]
   },
   {
-    "name": "San Bernardino",
-    "region": "Guatemala",
-    "lat": 14.533333333,
-    "lon": -91.45,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gt/media/coats/san-bernardino.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1ff381a252178040",
-    "alternatives": [
-      {
-        "file": "san-bernardino.svg",
-        "commons": "san-bernardino.svg"
-      }
-    ]
-  },
-  {
     "name": "San Carlos Sija",
     "region": "Guatemala",
     "lat": 14.983333333,
@@ -2242,6 +2221,27 @@
       {
         "file": "puerto-barrios.jpg",
         "commons": "puerto-barrios.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Bernardino",
+    "region": "Guatemala",
+    "lat": 14.533333333,
+    "lon": -91.45,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/gt/media/coats/san-bernardino.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:c071ed4d94682f54",
+    "alternatives": [
+      {
+        "file": "san-bernardino.png",
+        "commons": "san-bernardino.png"
       }
     ]
   },

@@ -1344,27 +1344,6 @@
     ]
   },
   {
-    "name": "Lepaterique",
-    "region": "Honduras",
-    "lat": 14.064147222,
-    "lon": -87.469894444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/hn/media/coats/lepaterique.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4128fd76590aa363",
-    "alternatives": [
-      {
-        "file": "lepaterique.svg",
-        "commons": "lepaterique.svg"
-      }
-    ]
-  },
-  {
     "name": "Liure",
     "region": "Honduras",
     "lat": 13.532827777,
@@ -2348,6 +2327,27 @@
       {
         "file": "west-bay.svg",
         "commons": "west-bay.svg"
+      }
+    ]
+  },
+  {
+    "name": "Lepaterique",
+    "region": "Honduras",
+    "lat": 14.064147222,
+    "lon": -87.469894444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/hn/media/coats/lepaterique.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:587x800:a6b90b00e0811ef3",
+    "alternatives": [
+      {
+        "file": "lepaterique.png",
+        "commons": "lepaterique.png"
       }
     ]
   },

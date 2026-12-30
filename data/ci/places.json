@@ -377,39 +377,6 @@
     ]
   },
   {
-    "name": "Bingerville",
-    "region": "Ivory Coast",
-    "lat": 5.35,
-    "lon": -3.9,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ci/media/coats/bingerville.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f56cba3b723d8603",
-    "alternatives": [
-      {
-        "file": "bingerville.alt1.svg",
-        "commons": "bingerville.alt1.svg"
-      },
-      {
-        "file": "bingerville.alt2.svg",
-        "commons": "bingerville.alt2.svg"
-      },
-      {
-        "file": "bingerville.alt3.svg",
-        "commons": "bingerville.alt3.svg"
-      },
-      {
-        "file": "bingerville.svg",
-        "commons": "bingerville.svg"
-      }
-    ]
-  },
-  {
     "name": "Bloléquin",
     "region": "Ivory Coast",
     "lat": 6.566666666,
@@ -547,43 +514,6 @@
       {
         "file": "bouafle.jpg",
         "commons": "bouafle.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Bregbo",
-    "region": "Ivory Coast",
-    "lat": 5.3,
-    "lon": -3.8333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ci/media/coats/bregbo.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f56cba3b723d8603",
-    "alternatives": [
-      {
-        "file": "bregbo.alt4.svg",
-        "commons": "bregbo.alt4.svg"
-      },
-      {
-        "file": "bregbo.alt1.svg",
-        "commons": "bregbo.alt1.svg"
-      },
-      {
-        "file": "bregbo.alt3.svg",
-        "commons": "bregbo.alt3.svg"
-      },
-      {
-        "file": "bregbo.alt2.svg",
-        "commons": "bregbo.alt2.svg"
-      },
-      {
-        "file": "bregbo.svg",
-        "commons": "bregbo.svg"
       }
     ]
   },
@@ -2507,6 +2437,76 @@
       {
         "file": "zonneu.svg",
         "commons": "zonneu.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bingerville",
+    "region": "Ivory Coast",
+    "lat": 5.35,
+    "lon": -3.9,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ci/media/coats/bingerville.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:792x800:9841034a6574d256",
+    "alternatives": [
+      {
+        "file": "bingerville.alt1.svg",
+        "commons": "bingerville.alt1.svg"
+      },
+      {
+        "file": "bingerville.alt2.svg",
+        "commons": "bingerville.alt2.svg"
+      },
+      {
+        "file": "bingerville.alt3.svg",
+        "commons": "bingerville.alt3.svg"
+      },
+      {
+        "file": "bingerville.png",
+        "commons": "bingerville.png"
+      }
+    ]
+  },
+  {
+    "name": "Bregbo",
+    "region": "Ivory Coast",
+    "lat": 5.3,
+    "lon": -3.8333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ci/media/coats/bregbo.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:792x800:9841034a6574d256",
+    "alternatives": [
+      {
+        "file": "bregbo.alt4.svg",
+        "commons": "bregbo.alt4.svg"
+      },
+      {
+        "file": "bregbo.alt1.svg",
+        "commons": "bregbo.alt1.svg"
+      },
+      {
+        "file": "bregbo.alt3.svg",
+        "commons": "bregbo.alt3.svg"
+      },
+      {
+        "file": "bregbo.alt2.svg",
+        "commons": "bregbo.alt2.svg"
+      },
+      {
+        "file": "bregbo.png",
+        "commons": "bregbo.png"
       }
     ]
   },

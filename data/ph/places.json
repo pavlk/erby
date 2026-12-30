@@ -357,27 +357,6 @@
     ]
   },
   {
-    "name": "Davao City",
-    "region": "Philippines",
-    "lat": 7.066233333,
-    "lon": 125.609441666,
-    "file": "Davao City Ph official seal.png",
-    "flagFile": "Flag of Davao City.png",
-    "tier": "town",
-    "localPath": "data/ph/media/coats/davao-city.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:83bb0066e5151cba",
-    "alternatives": [
-      {
-        "file": "davao-city.svg",
-        "commons": "davao-city.svg"
-      }
-    ]
-  },
-  {
     "name": "Dipolog",
     "region": "Philippines",
     "lat": 8.587222222,
@@ -600,7 +579,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c78e6bb7f9ed99d8",
+    "contentHash": "svg:SVG:9f8161982f06ad00",
     "alternatives": [
       {
         "file": "lapu-lapu.svg",
@@ -1041,7 +1020,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8ddb85e6a78967f2",
+    "contentHash": "svg:SVG:62003118b28abada",
     "alternatives": [
       {
         "file": "q873377.svg",
@@ -1062,7 +1041,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:63335408b1958c00",
+    "contentHash": "svg:SVG:f111a3eb64574605",
     "alternatives": [
       {
         "file": "quezon-city.svg",
@@ -1722,27 +1701,6 @@
     ]
   },
   {
-    "name": "Montilla",
-    "region": "Philippines",
-    "lat": 10.202777777,
-    "lon": 122.926111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ph/media/coats/montilla.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2a30a2d61d4b4fe8",
-    "alternatives": [
-      {
-        "file": "montilla.svg",
-        "commons": "montilla.svg"
-      }
-    ]
-  },
-  {
     "name": "Nama",
     "region": "Philippines",
     "lat": 16.141111111,
@@ -2037,6 +1995,27 @@
     ]
   },
   {
+    "name": "Davao City",
+    "region": "Philippines",
+    "lat": 7.066233333,
+    "lon": 125.609441666,
+    "file": "Davao City Ph official seal.png",
+    "flagFile": "Flag of Davao City.png",
+    "tier": "town",
+    "localPath": "data/ph/media/coats/davao-city.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:800x800:540e08371037ac42",
+    "alternatives": [
+      {
+        "file": "davao-city.png",
+        "commons": "davao-city.png"
+      }
+    ]
+  },
+  {
     "name": "Mandaluyong",
     "region": "Philippines",
     "lat": 14.583333333,
@@ -2159,6 +2138,27 @@
       {
         "file": "doyong.jpg",
         "commons": "doyong.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Montilla",
+    "region": "Philippines",
+    "lat": 10.202777777,
+    "lon": 122.926111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ph/media/coats/montilla.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:499x800:188caa6a93b75a89",
+    "alternatives": [
+      {
+        "file": "montilla.png",
+        "commons": "montilla.png"
       }
     ]
   },

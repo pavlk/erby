@@ -147,27 +147,6 @@
     ]
   },
   {
-    "name": "San Francisco de Macorís",
-    "region": "Dominican Republic",
-    "lat": 19.3,
-    "lon": -70.25,
-    "file": "Escudo del Municipio San Francisco de Macorís.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/do/media/coats/san-francisco-de-macoris.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f3b4089685573a35",
-    "alternatives": [
-      {
-        "file": "san-francisco-de-macoris.svg",
-        "commons": "san-francisco-de-macoris.svg"
-      }
-    ]
-  },
-  {
     "name": "San Pedro de Macorís",
     "region": "Dominican Republic",
     "lat": 18.457222,
@@ -1323,27 +1302,6 @@
     ]
   },
   {
-    "name": "Palma Real",
-    "region": "Dominican Republic",
-    "lat": 18.5,
-    "lon": -69.983333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/do/media/coats/palma-real.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8b94e32a935a5655",
-    "alternatives": [
-      {
-        "file": "palma-real.svg",
-        "commons": "palma-real.svg"
-      }
-    ]
-  },
-  {
     "name": "Palmar de Ocoa",
     "region": "Dominican Republic",
     "lat": 18.3,
@@ -1886,6 +1844,48 @@
       {
         "file": "yasica-arriba.svg",
         "commons": "yasica-arriba.svg"
+      }
+    ]
+  },
+  {
+    "name": "San Francisco de Macorís",
+    "region": "Dominican Republic",
+    "lat": 19.3,
+    "lon": -70.25,
+    "file": "Escudo del Municipio San Francisco de Macorís.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/do/media/coats/san-francisco-de-macoris.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:665x800:29d884823c52aee3",
+    "alternatives": [
+      {
+        "file": "san-francisco-de-macoris.png",
+        "commons": "san-francisco-de-macoris.png"
+      }
+    ]
+  },
+  {
+    "name": "Palma Real",
+    "region": "Dominican Republic",
+    "lat": 18.5,
+    "lon": -69.983333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/do/media/coats/palma-real.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:711x800:7f7759b7f4c67fde",
+    "alternatives": [
+      {
+        "file": "palma-real.png",
+        "commons": "palma-real.png"
       }
     ]
   },

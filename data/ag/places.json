@@ -63,31 +63,6 @@
     ]
   },
   {
-    "name": "Carlisle",
-    "region": "Barbuda",
-    "lat": 17.1167,
-    "lon": -61.7833,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/carlisle.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8d7ffd97780e24a7",
-    "alternatives": [
-      {
-        "file": "carlisle.alt1.svg",
-        "commons": "carlisle.alt1.svg"
-      },
-      {
-        "file": "carlisle.svg",
-        "commons": "carlisle.svg"
-      }
-    ]
-  },
-  {
     "name": "Diocese of the North East Caribbean and Aruba",
     "region": "Antigua and Barbuda",
     "lat": 17.124117,
@@ -100,7 +75,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:88e36af64970324f",
+    "contentHash": "svg:SVG:4af8ffa5e764f608",
     "alternatives": [
       {
         "file": "diocese-of-the-north-east-caribbean-and-aruba.alt1.svg",
@@ -210,6 +185,31 @@
       {
         "file": "seatons.svg",
         "commons": "seatons.svg"
+      }
+    ]
+  },
+  {
+    "name": "Carlisle",
+    "region": "Barbuda",
+    "lat": 17.1167,
+    "lon": -61.7833,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ag/media/coats/carlisle.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x622:f44d23022913a2dd",
+    "alternatives": [
+      {
+        "file": "carlisle.alt1.svg",
+        "commons": "carlisle.alt1.svg"
+      },
+      {
+        "file": "carlisle.png",
+        "commons": "carlisle.png"
       }
     ]
   },

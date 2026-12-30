@@ -1,26 +1,5 @@
 [
   {
-    "name": "Port-Louis",
-    "region": "Mauritius",
-    "lat": -20.161944444,
-    "lon": 57.498888888,
-    "file": "Coat of arms of Port Louis, Mauritius.svg",
-    "flagFile": "Flag of Port Louis, Mauritius.svg",
-    "tier": "town",
-    "localPath": "data/mu/media/coats/port-louis.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:fff23c893de2c250",
-    "alternatives": [
-      {
-        "file": "port-louis.svg",
-        "commons": "port-louis.svg"
-      }
-    ]
-  },
-  {
     "name": "Souillac",
     "region": "Mauritius",
     "lat": -20.519444444,
@@ -147,27 +126,6 @@
     ]
   },
   {
-    "name": "Montagne Blanche",
-    "region": "Mauritius",
-    "lat": -20.28538,
-    "lon": 57.65865,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mu/media/coats/montagne-blanche.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2286c96ee82d94e9",
-    "alternatives": [
-      {
-        "file": "montagne-blanche.svg",
-        "commons": "montagne-blanche.svg"
-      }
-    ]
-  },
-  {
     "name": "Providence",
     "region": "Mauritius",
     "lat": -20.24,
@@ -269,6 +227,48 @@
       {
         "file": "the-vale.svg",
         "commons": "the-vale.svg"
+      }
+    ]
+  },
+  {
+    "name": "Port-Louis",
+    "region": "Mauritius",
+    "lat": -20.161944444,
+    "lon": 57.498888888,
+    "file": "Coat of arms of Port Louis, Mauritius.svg",
+    "flagFile": "Flag of Port Louis, Mauritius.svg",
+    "tier": "town",
+    "localPath": "data/mu/media/coats/port-louis.png",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:800x577:2a11eb53e4b39a4e",
+    "alternatives": [
+      {
+        "file": "port-louis.png",
+        "commons": "port-louis.png"
+      }
+    ]
+  },
+  {
+    "name": "Montagne Blanche",
+    "region": "Mauritius",
+    "lat": -20.28538,
+    "lon": 57.65865,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mu/media/coats/montagne-blanche.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:800x533:908160965eb66671",
+    "alternatives": [
+      {
+        "file": "montagne-blanche.png",
+        "commons": "montagne-blanche.png"
       }
     ]
   },

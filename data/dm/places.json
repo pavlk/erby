@@ -1,30 +1,5 @@
 [
   {
-    "name": "Portsmouth",
-    "region": "Saint John Parish",
-    "lat": 15.573611111,
-    "lon": -61.459722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dm/media/coats/portsmouth.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e41b1f0db0a257b",
-    "alternatives": [
-      {
-        "file": "portsmouth.alt1.svg",
-        "commons": "portsmouth.alt1.svg"
-      },
-      {
-        "file": "portsmouth.svg",
-        "commons": "portsmouth.svg"
-      }
-    ]
-  },
-  {
     "name": "Roseau",
     "region": "Saint George Parish",
     "lat": 15.3,
@@ -310,27 +285,6 @@
     ]
   },
   {
-    "name": "Salisbury",
-    "region": "Saint Joseph Parish",
-    "lat": 15.43583333,
-    "lon": -61.43694444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dm/media/coats/salisbury.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7f31e5bb4da9dec",
-    "alternatives": [
-      {
-        "file": "salisbury.svg",
-        "commons": "salisbury.svg"
-      }
-    ]
-  },
-  {
     "name": "Stowe",
     "region": "Dominica",
     "lat": 15.25,
@@ -369,6 +323,52 @@
       {
         "file": "tarou.svg",
         "commons": "tarou.svg"
+      }
+    ]
+  },
+  {
+    "name": "Portsmouth",
+    "region": "Saint John Parish",
+    "lat": 15.573611111,
+    "lon": -61.459722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/dm/media/coats/portsmouth.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x745:80d2f7af8a6c9746",
+    "alternatives": [
+      {
+        "file": "portsmouth.alt1.svg",
+        "commons": "portsmouth.alt1.svg"
+      },
+      {
+        "file": "portsmouth.png",
+        "commons": "portsmouth.png"
+      }
+    ]
+  },
+  {
+    "name": "Salisbury",
+    "region": "Saint Joseph Parish",
+    "lat": 15.43583333,
+    "lon": -61.43694444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/dm/media/coats/salisbury.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:bd7c52cf5ece2860",
+    "alternatives": [
+      {
+        "file": "salisbury.png",
+        "commons": "salisbury.png"
       }
     ]
   },

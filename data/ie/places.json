@@ -1,26 +1,5 @@
 [
   {
-    "name": "Blackrock",
-    "region": "Republic of Ireland",
-    "lat": 53.3015,
-    "lon": -6.1778,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ie/media/coats/blackrock.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:feb6e7392df9eb11",
-    "alternatives": [
-      {
-        "file": "blackrock.svg",
-        "commons": "blackrock.svg"
-      }
-    ]
-  },
-  {
     "name": "Donegal",
     "region": "Republic of Ireland",
     "lat": 54.65,
@@ -59,27 +38,6 @@
       {
         "file": "galway.svg",
         "commons": "galway.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kilkenny",
-    "region": "Republic of Ireland",
-    "lat": 52.650555555,
-    "lon": -7.251388888,
-    "file": "COA IRL Kilkenny City.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ie/media/coats/kilkenny.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7a55294575de455f",
-    "alternatives": [
-      {
-        "file": "kilkenny.svg",
-        "commons": "kilkenny.svg"
       }
     ]
   },
@@ -147,27 +105,6 @@
     ]
   },
   {
-    "name": "Harold's Cross",
-    "region": "Republic of Ireland",
-    "lat": 53.326388888,
-    "lon": -6.294722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/harold-s-cross.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:feb6e7392df9eb11",
-    "alternatives": [
-      {
-        "file": "harold-s-cross.svg",
-        "commons": "harold-s-cross.svg"
-      }
-    ]
-  },
-  {
     "name": "Monknewton",
     "region": "Republic of Ireland",
     "lat": 53.721388888,
@@ -210,6 +147,69 @@
     ]
   },
   {
+    "name": "Blackrock",
+    "region": "Republic of Ireland",
+    "lat": 53.3015,
+    "lon": -6.1778,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ie/media/coats/blackrock.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:e3f0f027718db37c",
+    "alternatives": [
+      {
+        "file": "blackrock.png",
+        "commons": "blackrock.png"
+      }
+    ]
+  },
+  {
+    "name": "Kilkenny",
+    "region": "Republic of Ireland",
+    "lat": 52.650555555,
+    "lon": -7.251388888,
+    "file": "COA IRL Kilkenny City.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ie/media/coats/kilkenny.png",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:665x800:70dd556651f8098b",
+    "alternatives": [
+      {
+        "file": "kilkenny.png",
+        "commons": "kilkenny.png"
+      }
+    ]
+  },
+  {
+    "name": "Harold's Cross",
+    "region": "Republic of Ireland",
+    "lat": 53.326388888,
+    "lon": -6.294722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/harold-s-cross.png",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:e3f0f027718db37c",
+    "alternatives": [
+      {
+        "file": "harold-s-cross.png",
+        "commons": "harold-s-cross.png"
+      }
+    ]
+  },
+  {
     "name": "Rockbrook",
     "region": "Republic of Ireland",
     "lat": 53.25,
@@ -217,16 +217,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ie/media/coats/rockbrook.svg",
+    "localPath": "data/ie/media/coats/rockbrook.png",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:800x800:e3f0f027718db37c",
     "alternatives": [
       {
-        "file": "rockbrook.svg",
-        "commons": "rockbrook.svg"
+        "file": "rockbrook.png",
+        "commons": "rockbrook.png"
       }
     ]
   },

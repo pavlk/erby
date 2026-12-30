@@ -54,35 +54,6 @@
     ]
   },
   {
-    "name": "Andali",
-    "region": "Obock",
-    "lat": 12.48333333,
-    "lon": 42.98333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/andali.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d603234e674c3b1c",
-    "alternatives": [
-      {
-        "file": "andali.alt1.svg",
-        "commons": "andali.alt1.svg"
-      },
-      {
-        "file": "andali.svg",
-        "commons": "andali.svg"
-      },
-      {
-        "file": "andali.alt2.svg",
-        "commons": "andali.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "Dorra",
     "region": "Tadjourah",
     "lat": 12.15,
@@ -146,6 +117,35 @@
       {
         "file": "arta.svg",
         "commons": "arta.svg"
+      }
+    ]
+  },
+  {
+    "name": "Andali",
+    "region": "Obock",
+    "lat": 12.48333333,
+    "lon": 42.98333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/dj/media/coats/andali.png",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:624x800:85b89905d39cad00",
+    "alternatives": [
+      {
+        "file": "andali.alt1.svg",
+        "commons": "andali.alt1.svg"
+      },
+      {
+        "file": "andali.png",
+        "commons": "andali.png"
+      },
+      {
+        "file": "andali.alt2.png",
+        "commons": "andali.alt2.png"
       }
     ]
   },
