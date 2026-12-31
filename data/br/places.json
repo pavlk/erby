@@ -117,27 +117,6 @@
     ]
   },
   {
-    "name": "Maristela",
-    "region": "Laranjal Paulista",
-    "lat": -23.0390673,
-    "lon": -47.8895083,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/br/media/coats/maristela.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "maristela.alt1.svg",
-        "commons": "maristela.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Osório",
     "region": "Osório",
     "lat": -29.88667,
@@ -184,27 +163,6 @@
     ]
   },
   {
-    "name": "Ribeira",
-    "region": "Ribeira",
-    "lat": -24.65694,
-    "lon": -49.00889,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/br/media/coats/ribeira.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "ribeira.alt1.svg",
-        "commons": "ribeira.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Rosário",
     "region": "Correntina",
     "lat": -13.9531686,
@@ -226,27 +184,6 @@
       {
         "file": "rosario.alt1.svg",
         "commons": "rosario.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Southern Cross",
-    "region": "Cruzeiro do Sul",
-    "lat": -7.630833333,
-    "lon": -72.67,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/br/media/coats/southern-cross.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
-    "alternatives": [
-      {
-        "file": "southern-cross.alt1.svg",
-        "commons": "southern-cross.alt1.svg"
       }
     ]
   },
@@ -326,7 +263,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:474x520:dfa4c6274db67c2f",
+    "contentHash": "jpg:474x520:f1905223f9ea233b",
     "alternatives": [
       {
         "file": "caruaru.alt3.svg",
@@ -355,7 +292,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:495x520:21968a6f7d1a26c7",
+    "contentHash": "jpg:495x520:cbe72e96e6f34de2",
     "alternatives": [
       {
         "file": "chapada-dos-guimarães.jpg",
@@ -397,7 +334,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:365x520:a0bde04a9bfa3adf",
+    "contentHash": "jpg:365x520:70c86e9b8c5da6a7",
     "alternatives": [
       {
         "file": "ibiraçu.jpg",
@@ -418,7 +355,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:489x520:fb2e2e7da4899472",
+    "contentHash": "jpg:489x520:c7a60c719ec5d19f",
     "alternatives": [
       {
         "file": "manga.alt1.svg",
@@ -468,7 +405,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:688935bf0565e698",
+    "contentHash": "jpg:391x520:bda47052de578c64",
     "alternatives": [
       {
         "file": "monteiro.alt1.svg",
@@ -493,7 +430,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x379:451a0b0752678b0b",
+    "contentHash": "jpg:520x379:509cec66050daae1",
     "alternatives": [
       {
         "file": "recife.alt5.svg",
@@ -734,6 +671,27 @@
     "alternatives": []
   },
   {
+    "name": "Maristela",
+    "region": "Laranjal Paulista",
+    "lat": -23.0390673,
+    "lon": -47.8895083,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/br/media/coats/maristela.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "maristela.alt1.svg",
+        "commons": "maristela.alt1.svg"
+      }
+    ]
+  },
+  {
     "name": "Penalva",
     "region": "Penalva",
     "lat": -3.29417,
@@ -748,6 +706,48 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Ribeira",
+    "region": "Ribeira",
+    "lat": -24.65694,
+    "lon": -49.00889,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/br/media/coats/ribeira.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "ribeira.alt1.svg",
+        "commons": "ribeira.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Southern Cross",
+    "region": "Cruzeiro do Sul",
+    "lat": -7.630833333,
+    "lon": -72.67,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/br/media/coats/southern-cross.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5044291639a30a2b",
+    "alternatives": [
+      {
+        "file": "southern-cross.alt1.svg",
+        "commons": "southern-cross.alt1.svg"
+      }
+    ]
   },
   {
     "name": "São Berto",
