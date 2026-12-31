@@ -1568,19 +1568,19 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f4acc2029ad964bb",
+    "contentHash": "svg:SVG:94cc3330f447b1ce",
     "alternatives": [
       {
         "file": "tabou.alt1.svg",
         "commons": "tabou.alt1.svg"
       },
       {
-        "file": "tabou.alt2.svg",
-        "commons": "tabou.alt2.svg"
-      },
-      {
         "file": "tabou.svg",
         "commons": "tabou.svg"
+      },
+      {
+        "file": "tabou.alt2.svg",
+        "commons": "tabou.alt2.svg"
       }
     ]
   },
@@ -2213,8 +2213,12 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:edc8d1fda8b326f5",
+    "contentHash": "svg:SVG:27c9650066147a37",
     "alternatives": [
+      {
+        "file": "le-plateau.svg",
+        "commons": "le-plateau.svg"
+      },
       {
         "file": "le-plateau.alt2.svg",
         "commons": "le-plateau.alt2.svg"
@@ -2222,10 +2226,6 @@
       {
         "file": "le-plateau.alt1.svg",
         "commons": "le-plateau.alt1.svg"
-      },
-      {
-        "file": "le-plateau.svg",
-        "commons": "le-plateau.svg"
       }
     ]
   },

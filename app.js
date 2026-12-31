@@ -5914,7 +5914,7 @@ var $author$project$Types$defaultConfig = {
 	Y: {al: 49.8, an: 16.6, at: 2.2, au: 6.4, aa: 532.83154, ab: 1032.3127},
 	af: 'europe',
 	bz: 'Banská Bystrica',
-	r: 'sk',
+	p: 'sk',
 	aT: {aU: 'Načítavam erb...', aW: 'Vlajka nie je k dispozícii', bc: 'Hľadať ...', ax: 'Mesto', aA: 'Obec'},
 	bS: 'data/sk/map.svg',
 	O: 'Slovensko',
@@ -5942,7 +5942,7 @@ var $author$project$Types$Place = function (name) {
 																	return function (alternatives) {
 																		return function (iso2) {
 																			return function (goodCoats) {
-																				return {aE: alternatives, Z: coatQuality, bw: contentHash, bF: fallbackDataUri, aM: file, G: flagFile, bH: goodCoats, bJ: idNositel, bO: isTown, r: iso2, bP: lat, bQ: localPath, bR: lon, O: name, a5: region, cj: rule, bd: shape, cn: shapeRule, S: tier, cx: wikiUrl};
+																				return {aE: alternatives, Z: coatQuality, bw: contentHash, bF: fallbackDataUri, aM: file, G: flagFile, bH: goodCoats, bJ: idNositel, bO: isTown, p: iso2, bP: lat, bQ: localPath, bR: lon, O: name, a5: region, cj: rule, bd: shape, cn: shapeRule, S: tier, cx: wikiUrl};
 																			};
 																		};
 																	};
@@ -6560,7 +6560,7 @@ var $author$project$Types$CountryConfig = function (iso2) {
 							return function (bounds) {
 								return function (labels) {
 									return function (pins) {
-										return {Y: bounds, af: continent, bz: defaultCity, r: iso2, aT: labels, bS: mapSvg, O: name, ap: pins, az: viewBox, ac: wikiLang};
+										return {Y: bounds, af: continent, bz: defaultCity, p: iso2, aT: labels, bS: mapSvg, O: name, ap: pins, az: viewBox, ac: wikiLang};
 									};
 								};
 							};
@@ -7626,7 +7626,7 @@ var $elm$core$Dict$member = F2(
 	});
 var $author$project$Media$loadSelectedMedia = F5(
 	function (gotErb, gotFlag, gotWiki, p, model) {
-		var wikiCmd = A2($elm$core$Dict$member, p.O, model.q) ? $elm$core$Platform$Cmd$none : A3($author$project$Api$fetchWikiSummary, 'en', gotWiki, p);
+		var wikiCmd = A2($elm$core$Dict$member, p.O, model.n) ? $elm$core$Platform$Cmd$none : A3($author$project$Api$fetchWikiSummary, 'en', gotWiki, p);
 		var _v0 = function () {
 			var _v1 = A2($elm$core$Dict$get, p.O, model.m);
 			_v1$2:
@@ -7974,6 +7974,8 @@ var $author$project$Media$preloadAround = F5(
 				_Utils_Tuple2(model, _List_Nil),
 				targets));
 	});
+var $elm$json$Json$Encode$string = _Json_wrap;
+var $author$project$Main$setPageTitle = _Platform_outgoingPort('setPageTitle', $elm$json$Json$Encode$string);
 var $author$project$Main$selectPlace = F2(
 	function (p, model) {
 		var _v0 = A5(
@@ -7994,11 +7996,16 @@ var $author$project$Main$selectPlace = F2(
 			m1);
 		var m2 = _v1.a;
 		var c2 = _v1.b;
+		var titleStr = $author$project$WorldMap$isWorldOrContinent(model.b.p) ? (p.O + ' — Erby') : (p.O + (' (' + (model.b.O + ') — Erby')));
 		return _Utils_Tuple2(
 			m2,
 			$elm$core$Platform$Cmd$batch(
 				_List_fromArray(
-					[c1, c2])));
+					[
+						c1,
+						c2,
+						$author$project$Main$setPageTitle(titleStr)
+					])));
 	});
 var $elm$core$Result$withDefault = F2(
 	function (def, result) {
@@ -8028,7 +8035,7 @@ var $author$project$Main$init = function (rawFlags) {
 					return _Utils_eq(p.O, decoded.b.bz);
 				},
 				places)));
-	var mapCmd = $author$project$WorldMap$isWorldOrContinent(decoded.b.r) ? $elm$http$Http$get(
+	var mapCmd = $author$project$WorldMap$isWorldOrContinent(decoded.b.p) ? $elm$http$Http$get(
 		{
 			aj: $elm$http$Http$expectString($author$project$Main$GotMapSvg),
 			ay: decoded.b.bS
@@ -8059,7 +8066,7 @@ var $author$project$Main$init = function (rawFlags) {
 			y: false,
 			_: $elm$core$Set$empty,
 			V: $elm$core$Maybe$Nothing,
-			q: $elm$core$Dict$empty,
+			n: $elm$core$Dict$empty,
 			X: _List_Nil
 		});
 	var m0 = _v0.a;
@@ -8382,7 +8389,6 @@ var $author$project$Main$GotResolvedInfoboxFlag = F2(
 var $author$project$Types$Loaded = function (a) {
 	return {$: 1, a: a};
 };
-var $elm$json$Json$Encode$string = _Json_wrap;
 var $author$project$Main$copyOverridesTsv = _Platform_outgoingPort('copyOverridesTsv', $elm$json$Json$Encode$string);
 var $elm$json$Json$Encode$dict = F3(
 	function (toKey, toValue, dictionary) {
@@ -8824,7 +8830,7 @@ var $author$project$Media$triggerInfoboxLookup = F3(
 					A2(
 						$elm$core$Maybe$andThen,
 						$elm$core$Basics$identity,
-						A2($elm$core$Dict$get, name, model.q))));
+						A2($elm$core$Dict$get, name, model.n))));
 			return _Utils_Tuple2(
 				_Utils_update(
 					model,
@@ -8918,7 +8924,7 @@ var $author$project$Main$update = F2(
 									$elm$core$List$filter,
 									function (p) {
 										return _Utils_eq(
-											A2($elm$core$Maybe$map, $elm$core$String$toLower, p.r),
+											A2($elm$core$Maybe$map, $elm$core$String$toLower, p.p),
 											$elm$core$Maybe$Just(
 												$elm$core$String$toLower(iso)));
 									},
@@ -8981,7 +8987,7 @@ var $author$project$Main$update = F2(
 						$elm$core$Platform$Cmd$none);
 				case 13:
 					var fileName = msg.a;
-					var url = 'data/' + (model.b.r + ('/media/coats/' + fileName));
+					var url = 'data/' + (model.b.p + ('/media/coats/' + fileName));
 					var slug = A3(
 						$elm$core$String$replace,
 						' ',
@@ -8998,7 +9004,7 @@ var $author$project$Main$update = F2(
 						$elm$core$Dict$insert,
 						oldSel.O,
 						'good',
-						A2($elm$core$Dict$remove, '@dup:' + (model.b.r + (':' + fileName)), model.h));
+						A2($elm$core$Dict$remove, '@dup:' + (model.b.p + (':' + fileName)), model.h));
 					var newPlaces = A2(
 						$author$project$Filter$applyOverrides,
 						newOvs,
@@ -9056,11 +9062,11 @@ var $author$project$Main$update = F2(
 										A2($elm$core$String$split, '/', lp)));
 							},
 							oldSel.bQ));
-					var newOvs0 = A3($elm$core$Dict$insert, '@dup:' + (model.b.r + (':' + activeFile)), '1', model.h);
+					var newOvs0 = A3($elm$core$Dict$insert, '@dup:' + (model.b.p + (':' + activeFile)), '1', model.h);
 					var remaining = A2(
 						$elm$core$List$filter,
 						function (a) {
-							return (!_Utils_eq(a.aM, activeFile)) && (!A2($elm$core$Dict$member, '@dup:' + (model.b.r + (':' + a.aM)), newOvs0));
+							return (!_Utils_eq(a.aM, activeFile)) && (!A2($elm$core$Dict$member, '@dup:' + (model.b.p + (':' + a.aM)), newOvs0));
 						},
 						$author$project$Types$effectiveAlternatives(oldSel));
 					var bestAlt = A2(
@@ -9089,7 +9095,7 @@ var $author$project$Main$update = F2(
 									remaining))));
 					if (!bestAlt.$) {
 						var alt = bestAlt.a;
-						var url = 'data/' + (model.b.r + ('/media/coats/' + alt.aM));
+						var url = 'data/' + (model.b.p + ('/media/coats/' + alt.aM));
 						var newSel = _Utils_update(
 							oldSel,
 							{
@@ -9515,76 +9521,65 @@ var $author$project$Main$update = F2(
 							$elm$core$Platform$Cmd$none);
 					}
 				default:
-					if (!msg.c.$) {
-						var name = msg.a;
-						var info = msg.c.a;
-						return (($elm$core$String$trim(info.bN) === '') && (model.b.ac !== 'en')) ? _Utils_Tuple2(
-							model,
-							A3(
-								$author$project$Api$fetchWikiByTitle,
-								'en',
-								A2($author$project$Main$GotWiki, name, false),
-								name)) : _Utils_Tuple2(
-							_Utils_update(
-								model,
-								{
-									q: A3(
-										$elm$core$Dict$insert,
-										name,
-										$elm$core$Maybe$Just(info),
-										model.q)
-								}),
-							$elm$core$Platform$Cmd$none);
-					} else {
-						if (msg.b) {
+					if (msg.b) {
+						if (!msg.c.$) {
 							var name = msg.a;
-							var altTitle = A2(
-								$elm$core$Maybe$withDefault,
-								'',
-								A2(
-									$elm$core$Maybe$map,
-									function ($) {
-										return $.a5;
-									},
-									$elm$core$List$head(
-										A2(
-											$elm$core$List$filter,
-											function (p) {
-												return _Utils_eq(p.O, name);
-											},
-											model.a$))));
-							return ((altTitle !== '') && (!_Utils_eq(altTitle, name))) ? _Utils_Tuple2(
+							var info = msg.c.a;
+							return (($elm$core$String$trim(info.bN) === '') && (model.b.ac !== 'en')) ? _Utils_Tuple2(
 								model,
 								A3(
 									$author$project$Api$fetchWikiByTitle,
 									model.b.ac,
 									A2($author$project$Main$GotWiki, name, false),
-									altTitle)) : ((model.b.ac !== 'en') ? _Utils_Tuple2(
-								model,
-								A3(
-									$author$project$Api$fetchWikiByTitle,
-									'en',
-									A2($author$project$Main$GotWiki, name, false),
 									name)) : _Utils_Tuple2(
 								_Utils_update(
 									model,
 									{
-										q: A3($elm$core$Dict$insert, name, $elm$core$Maybe$Nothing, model.q)
+										n: A3(
+											$elm$core$Dict$insert,
+											name,
+											$elm$core$Maybe$Just(info),
+											model.n)
 									}),
-								$elm$core$Platform$Cmd$none));
+								$elm$core$Platform$Cmd$none);
 						} else {
 							var name = msg.a;
 							return (model.b.ac !== 'en') ? _Utils_Tuple2(
 								model,
 								A3(
 									$author$project$Api$fetchWikiByTitle,
-									'en',
+									model.b.ac,
 									A2($author$project$Main$GotWiki, name, false),
 									name)) : _Utils_Tuple2(
 								_Utils_update(
 									model,
 									{
-										q: A3($elm$core$Dict$insert, name, $elm$core$Maybe$Nothing, model.q)
+										n: A3($elm$core$Dict$insert, name, $elm$core$Maybe$Nothing, model.n)
+									}),
+								$elm$core$Platform$Cmd$none);
+						}
+					} else {
+						if (!msg.c.$) {
+							var name = msg.a;
+							var info = msg.c.a;
+							return _Utils_Tuple2(
+								_Utils_update(
+									model,
+									{
+										n: A3(
+											$elm$core$Dict$insert,
+											name,
+											$elm$core$Maybe$Just(info),
+											model.n)
+									}),
+								$elm$core$Platform$Cmd$none);
+						} else {
+							var name = msg.a;
+							return _Utils_Tuple2(
+								_Utils_update(
+									model,
+									{
+										n: A3($elm$core$Dict$insert, name, $elm$core$Maybe$Nothing, model.n)
 									}),
 								$elm$core$Platform$Cmd$none);
 						}
@@ -9672,10 +9667,10 @@ var $elm$html$Html$Attributes$style = $elm$virtual_dom$VirtualDom$style;
 var $elm$virtual_dom$VirtualDom$text = _VirtualDom_text;
 var $elm$html$Html$text = $elm$virtual_dom$VirtualDom$text;
 var $author$project$View$viewBreadcrumb = function (cfg) {
-	var isWorld = cfg.r === 'world';
+	var isWorld = cfg.p === 'world';
 	var isContinent = A2(
 		$elm$core$List$member,
-		cfg.r,
+		cfg.p,
 		_List_fromArray(
 			['europe', 'asia', 'africa', 'north-america', 'south-america', 'oceania']));
 	var contSlug = (cfg.af === '') ? 'europe' : $elm$core$String$toLower(cfg.af);
@@ -10306,7 +10301,7 @@ var $author$project$View$viewErbFlagPanel = function (state) {
 			A2(
 				$elm$core$Maybe$andThen,
 				$elm$core$Basics$identity,
-				A2($elm$core$Dict$get, state.a.O, state.q))));
+				A2($elm$core$Dict$get, state.a.O, state.n))));
 	return A2(
 		$elm$html$Html$div,
 		_List_fromArray(
@@ -10510,7 +10505,7 @@ var $author$project$WorldMap$renderWorldPolys = function (cfg) {
 							$elm$core$String$toLower(iso),
 							p);
 					},
-					p.r);
+					p.p);
 			},
 			cfg.a$));
 	var maxGood = A2(
@@ -10743,7 +10738,7 @@ var $author$project$View$viewMap = F3(
 													]))))
 									]))
 							]),
-						($author$project$WorldMap$isWorldOrContinent(state.b.r) && (!$elm$core$List$isEmpty(state.X))) ? _List_fromArray(
+						($author$project$WorldMap$isWorldOrContinent(state.b.p) && (!$elm$core$List$isEmpty(state.X))) ? _List_fromArray(
 							[
 								$author$project$WorldMap$renderWorldPolys(
 								{
@@ -10754,7 +10749,7 @@ var $author$project$View$viewMap = F3(
 									b6: state.b6,
 									a$: state.bG,
 									cg: state.X,
-									cl: A2($elm$core$Maybe$map, $elm$core$String$toLower, state.a.r),
+									cl: A2($elm$core$Maybe$map, $elm$core$String$toLower, state.a.p),
 									az: state.b.az
 								})
 							]) : _List_Nil))
@@ -11023,7 +11018,7 @@ var $author$project$View$viewSearch = function (state) {
 												true)))
 									]),
 								function () {
-									var _v0 = i.r;
+									var _v0 = i.p;
 									if (!_v0.$) {
 										var iso = _v0.a;
 										return _List_fromArray(
@@ -11062,7 +11057,7 @@ var $elm$html$Html$Attributes$rel = _VirtualDom_attribute('rel');
 var $elm$html$Html$Attributes$target = $elm$html$Html$Attributes$stringProperty('target');
 var $author$project$View$viewTitleNav = function (state) {
 	var wikiUrl = function () {
-		var _v1 = A2($elm$core$Dict$get, state.a.O, state.q);
+		var _v1 = A2($elm$core$Dict$get, state.a.O, state.n);
 		if (!_v1.$) {
 			if (!_v1.a.$) {
 				var info = _v1.a.a;
@@ -11072,7 +11067,7 @@ var $author$project$View$viewTitleNav = function (state) {
 				return state.a.cx;
 			}
 		} else {
-			return $author$project$WorldMap$isWorldOrContinent(state.b.r) ? $elm$core$Maybe$Just(
+			return $author$project$WorldMap$isWorldOrContinent(state.b.p) ? $elm$core$Maybe$Just(
 				'https://wikipedia.org' + A3($elm$core$String$replace, ' ', '_', state.a.O)) : $elm$core$Maybe$Nothing;
 		}
 	}();
@@ -11218,7 +11213,7 @@ var $author$project$View$view = function (state) {
 							[
 								state.y ? $author$project$Chessboard$viewChessboard(
 								{
-									bp: $author$project$WorldMap$isWorldOrContinent(state.b.r) ? A2($elm$core$Maybe$withDefault, state.a.aM, state.a.bQ) : A2(
+									bp: $author$project$WorldMap$isWorldOrContinent(state.b.p) ? A2($elm$core$Maybe$withDefault, state.a.aM, state.a.bQ) : A2(
 										$elm$core$Maybe$withDefault,
 										state.a.aM,
 										A2(
@@ -11229,7 +11224,7 @@ var $author$project$View$view = function (state) {
 														A2($elm$core$String$split, '/', lp)));
 											},
 											state.a.bQ)),
-									aE: $author$project$WorldMap$isWorldOrContinent(state.b.r) ? _List_fromArray(
+									aE: $author$project$WorldMap$isWorldOrContinent(state.b.p) ? _List_fromArray(
 										[
 											{
 											ad: state.a.O,
@@ -11238,7 +11233,7 @@ var $author$project$View$view = function (state) {
 												['local'])
 										}
 										]) : $author$project$Types$effectiveAlternatives(state.a),
-									bs: 'data/' + (state.b.r + '/media/coats'),
+									bs: 'data/' + (state.b.p + '/media/coats'),
 									aG: A2($elm$core$Maybe$withDefault, 'missing', state.a.Z),
 									aH: A2($elm$core$Maybe$withDefault, '', state.a.bd),
 									bB: state.bB,
@@ -11286,10 +11281,10 @@ var $author$project$Main$main = $elm$browser$Browser$element(
 					bB: A2(
 						$elm$core$List$filterMap,
 						function (k) {
-							return A2($elm$core$String$startsWith, '@dup:' + (m.b.r + ':'), k) ? $elm$core$Maybe$Just(
+							return A2($elm$core$String$startsWith, '@dup:' + (m.b.p + ':'), k) ? $elm$core$Maybe$Just(
 								A2(
 									$elm$core$String$dropLeft,
-									$elm$core$String$length('@dup:' + (m.b.r + ':')),
+									$elm$core$String$length('@dup:' + (m.b.p + ':')),
 									k)) : $elm$core$Maybe$Nothing;
 						},
 						$elm$core$Dict$keys(m.h)),
@@ -11317,7 +11312,7 @@ var $author$project$Main$main = $elm$browser$Browser$element(
 					ck: m.ck,
 					a: m.a,
 					y: m.y,
-					q: m.q,
+					n: m.n,
 					X: m.X
 				});
 		}
