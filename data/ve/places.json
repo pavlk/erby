@@ -63,27 +63,6 @@
     ]
   },
   {
-    "name": "Cabimas",
-    "region": "Municipio Cabimas",
-    "lat": 10.4,
-    "lon": -71.433333333,
-    "file": "ESC-V-Cabimas.svg",
-    "flagFile": "Bandera de Cabimas.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/cabimas.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:19a27cb3c7809720",
-    "alternatives": [
-      {
-        "file": "cabimas.svg",
-        "commons": "cabimas.svg"
-      }
-    ]
-  },
-  {
     "name": "Caigua",
     "region": "Municipio Simón Bolívar",
     "lat": 9.954166666,
@@ -101,69 +80,6 @@
       {
         "file": "caigua.svg",
         "commons": "caigua.svg"
-      }
-    ]
-  },
-  {
-    "name": "Capacho Viejo",
-    "region": "Táchira",
-    "lat": 7.828055555,
-    "lon": -72.320277777,
-    "file": "ESC-S-Libertad.png",
-    "flagFile": "BAND-S-Libertad.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/capacho-viejo.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:19a27cb3c7809720",
-    "alternatives": [
-      {
-        "file": "capacho-viejo.svg",
-        "commons": "capacho-viejo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Caracas",
-    "region": "Municipio Libertador de Caracas",
-    "lat": 10.506111111,
-    "lon": -66.914444444,
-    "file": "Coat of arms of Caracas (2022).png",
-    "flagFile": "Flag of Caracas (2022).svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/caracas.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:19a27cb3c7809720",
-    "alternatives": [
-      {
-        "file": "caracas.svg",
-        "commons": "caracas.svg"
-      }
-    ]
-  },
-  {
-    "name": "Caripito",
-    "region": "Monagas",
-    "lat": 10.1123858,
-    "lon": -63.103437,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/caripito.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:19a27cb3c7809720",
-    "alternatives": [
-      {
-        "file": "caripito.svg",
-        "commons": "caripito.svg"
       }
     ]
   },
@@ -231,27 +147,6 @@
       {
         "file": "cumana.svg",
         "commons": "cumana.svg"
-      }
-    ]
-  },
-  {
-    "name": "Dabajuro",
-    "region": "Parroquia Dabajuro",
-    "lat": 11.01805556,
-    "lon": -70.67722222,
-    "file": "Escudo Dabajuro.PNG",
-    "flagFile": "Bandera de dabajuro.PNG",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/dabajuro.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:19a27cb3c7809720",
-    "alternatives": [
-      {
-        "file": "dabajuro.svg",
-        "commons": "dabajuro.svg"
       }
     ]
   },
@@ -361,27 +256,6 @@
       {
         "file": "el-valle-del-espiritu-santo.svg",
         "commons": "el-valle-del-espiritu-santo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Guanare",
-    "region": "Venezuela",
-    "lat": 9.043611111,
-    "lon": -69.748888888,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/guanare.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:19a27cb3c7809720",
-    "alternatives": [
-      {
-        "file": "guanare.svg",
-        "commons": "guanare.svg"
       }
     ]
   },
@@ -11276,6 +11150,22 @@
     "alternatives": []
   },
   {
+    "name": "Cabimas",
+    "region": "Municipio Cabimas",
+    "lat": 10.4,
+    "lon": -71.433333333,
+    "file": "ESC-V-Cabimas.svg",
+    "flagFile": "Bandera de Cabimas.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Cabudare",
     "region": "Parroquia Cabudare",
     "lat": 10.033055555,
@@ -11388,6 +11278,22 @@
     "alternatives": []
   },
   {
+    "name": "Capacho Viejo",
+    "region": "Táchira",
+    "lat": 7.828055555,
+    "lon": -72.320277777,
+    "file": "ESC-S-Libertad.png",
+    "flagFile": "BAND-S-Libertad.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Capadare",
     "region": "Parroquia Capadare",
     "lat": 11.1578,
@@ -11404,6 +11310,22 @@
     "alternatives": []
   },
   {
+    "name": "Caracas",
+    "region": "Municipio Libertador de Caracas",
+    "lat": 10.506111111,
+    "lon": -66.914444444,
+    "file": "Coat of arms of Caracas (2022).png",
+    "flagFile": "Flag of Caracas (2022).svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Caripe",
     "region": "Monagas",
     "lat": 10.1720236,
@@ -11413,6 +11335,22 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Caripito",
+    "region": "Monagas",
+    "lat": 10.1123858,
+    "lon": -63.103437,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
@@ -11608,6 +11546,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Dabajuro",
+    "region": "Parroquia Dabajuro",
+    "lat": 11.01805556,
+    "lon": -70.67722222,
+    "file": "Escudo Dabajuro.PNG",
+    "flagFile": "Bandera de dabajuro.PNG",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -11934,6 +11888,22 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Guanare",
+    "region": "Venezuela",
+    "lat": 9.043611111,
+    "lon": -69.748888888,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
