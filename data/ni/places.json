@@ -1171,7 +1171,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0ac8439a27786e20",
+    "contentHash": "svg:SVG:12a60c3847705945",
     "alternatives": [
       {
         "file": "colombia.svg",
@@ -1255,7 +1255,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a5e5d29ce59308a6",
+    "contentHash": "svg:SVG:76d2dbc9924c9f1e",
     "alternatives": [
       {
         "file": "cristo-jesus.svg",
@@ -2305,7 +2305,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a5e5d29ce59308a6",
+    "contentHash": "svg:SVG:76d2dbc9924c9f1e",
     "alternatives": [
       {
         "file": "juan-xxiii.svg",
@@ -4006,7 +4006,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:32e529b50dc65c97",
+    "contentHash": "svg:SVG:0e74d99c02761a0c",
     "alternatives": [
       {
         "file": "samarkan.svg",
@@ -4939,48 +4939,6 @@
     ]
   },
   {
-    "name": "Waslala",
-    "region": "Nicaragua",
-    "lat": 13.336305555,
-    "lon": -85.3713,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ni/media/coats/waslala.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:06415bbbcf1d4603",
-    "alternatives": [
-      {
-        "file": "waslala.jpg",
-        "commons": "waslala.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Florida",
-    "region": "Nicaragua",
-    "lat": 14.6611943,
-    "lon": -84.6809435,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/florida.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:7d753dab58959171",
-    "alternatives": [
-      {
-        "file": "florida.jpg",
-        "commons": "florida.jpg"
-      }
-    ]
-  },
-  {
     "name": "Estelí",
     "region": "Nicaragua",
     "lat": 13.092930555,
@@ -5002,6 +4960,27 @@
     ]
   },
   {
+    "name": "Waslala",
+    "region": "Nicaragua",
+    "lat": 13.336305555,
+    "lon": -85.3713,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ni/media/coats/waslala.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:36eb29d79fc7091a",
+    "alternatives": [
+      {
+        "file": "waslala.jpg",
+        "commons": "waslala.jpg"
+      }
+    ]
+  },
+  {
     "name": "Canadá",
     "region": "Nicaragua",
     "lat": 12.13627,
@@ -5014,7 +4993,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:435x600:14fb6da5ceb65e89",
+    "contentHash": "jpg:377x520:f5ca60ff3a2a5ef6",
     "alternatives": [
       {
         "file": "canada.jpg",
@@ -5035,7 +5014,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:342x600:a73bec2ddc481d90",
+    "contentHash": "jpg:296x520:66d2774ae8556dde",
     "alternatives": [
       {
         "file": "dinamarca.jpg",
@@ -5056,7 +5035,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:431x600:4441ec001b478426",
+    "contentHash": "jpg:373x520:97a2318da7649949",
     "alternatives": [
       {
         "file": "el-alto.jpg",
@@ -5077,7 +5056,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:552x600:8eac48e4d8e7bb57",
+    "contentHash": "jpg:478x520:99bf2a4c28abde36",
     "alternatives": [
       {
         "file": "el-charco.jpg",
@@ -5098,11 +5077,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:342x600:d35f42f047005442",
+    "contentHash": "jpg:296x520:cf8f94d5e84cf5ab",
     "alternatives": [
       {
         "file": "el-hornillo.jpg",
         "commons": "el-hornillo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Florida",
+    "region": "Nicaragua",
+    "lat": 14.6611943,
+    "lon": -84.6809435,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ni/media/coats/florida.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:22f9c1a4e82070af",
+    "alternatives": [
+      {
+        "file": "florida.jpg",
+        "commons": "florida.jpg"
       }
     ]
   },
@@ -5119,7 +5119,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:576x600:066c9ca1d79e6750",
+    "contentHash": "jpg:499x520:ca2e72eeedb64682",
     "alternatives": [
       {
         "file": "fatima.jpg",
@@ -5140,7 +5140,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x597:c672bc8e1b806199",
+    "contentHash": "jpg:520x517:cdf3507045b17182",
     "alternatives": [
       {
         "file": "la-bodega.jpg",
@@ -5161,7 +5161,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x594:c6d5cb1e04951159",
+    "contentHash": "jpg:520x514:b327cacc868ef789",
     "alternatives": [
       {
         "file": "la-ceiba.jpg",
@@ -5182,7 +5182,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:466x600:ba7b44c4258db88c",
+    "contentHash": "jpg:404x520:a0fb6ff2274f26d6",
     "alternatives": [
       {
         "file": "las-segovias.jpg",
@@ -5203,7 +5203,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:418x600:2179e0e1510b4482",
+    "contentHash": "jpg:362x520:d38c4f54b7bd4484",
     "alternatives": [
       {
         "file": "liburia.jpg",
@@ -5224,7 +5224,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:533x600:d2a5cbfa114d1cf7",
+    "contentHash": "jpg:462x520:5246cdaf6e2c3e56",
     "alternatives": [
       {
         "file": "palma-real.jpg",
@@ -5245,7 +5245,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:550x600:fcf550accd88d2e7",
+    "contentHash": "jpg:476x520:d3b31136611e837e",
     "alternatives": [
       {
         "file": "venezuela.jpg",

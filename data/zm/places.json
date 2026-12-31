@@ -42,14 +42,6 @@
       {
         "file": "kuma.svg",
         "commons": "kuma.svg"
-      },
-      {
-        "file": "kuma.alt4.svg",
-        "commons": "kuma.alt4.svg"
-      },
-      {
-        "file": "kuma.alt3.svg",
-        "commons": "kuma.alt3.svg"
       }
     ]
   },
@@ -75,10 +67,6 @@
       {
         "file": "order-of-friars-minor.svg",
         "commons": "order-of-friars-minor.svg"
-      },
-      {
-        "file": "order-of-friars-minor.alt2.jpg",
-        "commons": "order-of-friars-minor.alt2.jpg"
       }
     ]
   },
@@ -121,132 +109,6 @@
       {
         "file": "venture.svg",
         "commons": "venture.svg"
-      }
-    ]
-  },
-  {
-    "name": "Chongwe",
-    "region": "Chongwe District",
-    "lat": -15.33333333,
-    "lon": 28.68333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/zm/media/coats/chongwe.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:9a2ab54343d31309",
-    "alternatives": [
-      {
-        "file": "chongwe.jpg",
-        "commons": "chongwe.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Mazabuka",
-    "region": "Southern Province",
-    "lat": -15.866666666,
-    "lon": 27.766666666,
-    "file": "Mazabuka Coat of arms.jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/zm/media/coats/mazabuka.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:40ba37fca1eba512",
-    "alternatives": [
-      {
-        "file": "mazabuka.jpg",
-        "commons": "mazabuka.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Nakambala",
-    "region": "Zambia",
-    "lat": -15.81666667,
-    "lon": 27.76666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/zm/media/coats/nakambala.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:36b0b12d30153407",
-    "alternatives": [
-      {
-        "file": "nakambala.jpg",
-        "commons": "nakambala.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Solwezi",
-    "region": "Northwestern Province",
-    "lat": -12.183333333,
-    "lon": 26.4,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/zm/media/coats/solwezi.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:bd8ce4cf8a02bfc1",
-    "alternatives": [
-      {
-        "file": "solwezi.jpg",
-        "commons": "solwezi.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Chirundu",
-    "region": "Siavonga District",
-    "lat": -16.033333333,
-    "lon": 28.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/zm/media/coats/chirundu.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:496d139d68397063",
-    "alternatives": [
-      {
-        "file": "chirundu.jpg",
-        "commons": "chirundu.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Petauke",
-    "region": "Petauke District",
-    "lat": -14.246666666,
-    "lon": 31.321111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/zm/media/coats/petauke.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:bf62f2eaec2bf425",
-    "alternatives": [
-      {
-        "file": "petauke.jpg",
-        "commons": "petauke.jpg"
       }
     ]
   },
@@ -326,7 +188,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:382x600:590749dcdb0e2234",
+    "contentHash": "jpg:331x520:785b9a1cfc47d89a",
     "alternatives": [
       {
         "file": "chingola.jpg",
@@ -347,11 +209,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:597x600:5fcdba7f47db8acc",
+    "contentHash": "jpg:517x520:db27cd3dcd8fee75",
     "alternatives": [
       {
         "file": "chipata.jpg",
         "commons": "chipata.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Chongwe",
+    "region": "Chongwe District",
+    "lat": -15.33333333,
+    "lon": 28.68333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/zm/media/coats/chongwe.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:a6ad622d9d11203e",
+    "alternatives": [
+      {
+        "file": "chongwe.jpg",
+        "commons": "chongwe.jpg"
       }
     ]
   },
@@ -368,7 +251,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:597x600:34750bb2a999b6ca",
+    "contentHash": "jpg:517x520:524d3a6751e00f7c",
     "alternatives": [
       {
         "file": "kalomo.jpg",
@@ -398,14 +281,6 @@
       {
         "file": "kasama.alt2.svg",
         "commons": "kasama.alt2.svg"
-      },
-      {
-        "file": "kasama.alt5.svg",
-        "commons": "kasama.alt5.svg"
-      },
-      {
-        "file": "kasama.jpg",
-        "commons": "kasama.jpg"
       }
     ]
   },
@@ -422,7 +297,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:498x600:2f1c8680ae99c95d",
+    "contentHash": "jpg:431x520:0ddb0a57a7845998",
     "alternatives": [
       {
         "file": "livingstone.alt1.svg",
@@ -489,7 +364,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:597x600:f029bc6a68a13d52",
+    "contentHash": "jpg:517x520:48cb9cc615b82a9c",
     "alternatives": [
       {
         "file": "mansa.alt1.svg",
@@ -498,6 +373,27 @@
       {
         "file": "mansa.jpg",
         "commons": "mansa.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mazabuka",
+    "region": "Southern Province",
+    "lat": -15.866666666,
+    "lon": 27.766666666,
+    "file": "Mazabuka Coat of arms.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/zm/media/coats/mazabuka.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:00785ae09a2596ed",
+    "alternatives": [
+      {
+        "file": "mazabuka.jpg",
+        "commons": "mazabuka.jpg"
       }
     ]
   },
@@ -514,7 +410,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x597:da4d8a244d8fc34c",
+    "contentHash": "jpg:520x517:5408fed6f64b4e03",
     "alternatives": [
       {
         "file": "mongu.jpg",
@@ -544,6 +440,69 @@
     ]
   },
   {
+    "name": "Nakambala",
+    "region": "Zambia",
+    "lat": -15.81666667,
+    "lon": 27.76666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/zm/media/coats/nakambala.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:1fad041f642cc524",
+    "alternatives": [
+      {
+        "file": "nakambala.jpg",
+        "commons": "nakambala.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Solwezi",
+    "region": "Northwestern Province",
+    "lat": -12.183333333,
+    "lon": 26.4,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/zm/media/coats/solwezi.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:73cdf78a78f4c480",
+    "alternatives": [
+      {
+        "file": "solwezi.jpg",
+        "commons": "solwezi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Chirundu",
+    "region": "Siavonga District",
+    "lat": -16.033333333,
+    "lon": 28.85,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/zm/media/coats/chirundu.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:aca9bf3df4186379",
+    "alternatives": [
+      {
+        "file": "chirundu.jpg",
+        "commons": "chirundu.jpg"
+      }
+    ]
+  },
+  {
     "name": "Choma",
     "region": "Southern Province",
     "lat": -16.816666666,
@@ -556,7 +515,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:586x600:66fde1b0c95e31c0",
+    "contentHash": "jpg:508x520:1a33aa355eb62ccc",
     "alternatives": [
       {
         "file": "choma.jpg",
@@ -598,7 +557,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x424:32b9e8c97c7ff8e8",
+    "contentHash": "jpg:520x367:ef8e8bcbb7593782",
     "alternatives": [
       {
         "file": "kapiri-mposhi.jpg",
@@ -628,6 +587,27 @@
     ]
   },
   {
+    "name": "Petauke",
+    "region": "Petauke District",
+    "lat": -14.246666666,
+    "lon": 31.321111111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/zm/media/coats/petauke.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:45f203a88f92d4ec",
+    "alternatives": [
+      {
+        "file": "petauke.jpg",
+        "commons": "petauke.jpg"
+      }
+    ]
+  },
+  {
     "name": "Samuel",
     "region": "Eastern Province",
     "lat": -12.050964,
@@ -640,7 +620,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:469x600:770335471868b233",
+    "contentHash": "jpg:406x520:4b2070d1d95e6eb9",
     "alternatives": [
       {
         "file": "samuel.alt1.svg",
@@ -665,7 +645,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:518x600:22382a2c3f617061",
+    "contentHash": "jpg:449x520:f2c2342e03d4d392",
     "alternatives": [
       {
         "file": "zambia.alt6.svg",
@@ -674,14 +654,6 @@
       {
         "file": "zambia.alt4.svg",
         "commons": "zambia.alt4.svg"
-      },
-      {
-        "file": "zambia.alt2.jpg",
-        "commons": "zambia.alt2.jpg"
-      },
-      {
-        "file": "zambia.alt1.jpg",
-        "commons": "zambia.alt1.jpg"
       },
       {
         "file": "zambia.jpg",

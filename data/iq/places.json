@@ -12,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:ea6372205d4a81ae",
     "alternatives": [
       {
         "file": "al-diwaniyah.svg",
@@ -168,27 +168,6 @@
     ]
   },
   {
-    "name": "Kerbela",
-    "region": "Iraq",
-    "lat": 32.616666666,
-    "lon": 44.033333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/iq/media/coats/kerbela.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:210165f9254c3d5e",
-    "alternatives": [
-      {
-        "file": "kerbela.jpg",
-        "commons": "kerbela.jpg"
-      }
-    ]
-  },
-  {
     "name": "Dihok",
     "region": "Iraq",
     "lat": 36.85,
@@ -201,7 +180,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:aa943b81348db1f6",
+    "contentHash": "jpg:520x390:560c7c67be1411fa",
     "alternatives": [
       {
         "file": "dihok.jpg",
@@ -222,11 +201,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:aa943b81348db1f6",
+    "contentHash": "jpg:520x390:560c7c67be1411fa",
     "alternatives": [
       {
         "file": "helebce.jpg",
         "commons": "helebce.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kerbela",
+    "region": "Iraq",
+    "lat": 32.616666666,
+    "lon": 44.033333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/iq/media/coats/kerbela.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:b281647f84a87fdd",
+    "alternatives": [
+      {
+        "file": "kerbela.jpg",
+        "commons": "kerbela.jpg"
       }
     ]
   },
@@ -243,7 +243,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x598:e4ce008b2bd511fe",
+    "contentHash": "jpg:520x518:d96622167bd3e2ef",
     "alternatives": [
       {
         "file": "ur-tourist-city.jpg",
@@ -264,7 +264,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:aa943b81348db1f6",
+    "contentHash": "jpg:520x390:560c7c67be1411fa",
     "alternatives": [
       {
         "file": "zaxo.jpg",

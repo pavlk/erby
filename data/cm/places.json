@@ -117,7 +117,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:ea6372205d4a81ae",
     "alternatives": [
       {
         "file": "mboro.svg",
@@ -1146,7 +1146,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:54a8ada9278b80fc",
+    "contentHash": "svg:SVG:97cea1b8ec849e60",
     "alternatives": [
       {
         "file": "melen.svg",
@@ -1428,27 +1428,6 @@
     ]
   },
   {
-    "name": "Mevio",
-    "region": "Cameroon",
-    "lat": 4.05,
-    "lon": 9.16,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cm/media/coats/mevio.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:c995f6e8e1cc16a9",
-    "alternatives": [
-      {
-        "file": "mevio.jpg",
-        "commons": "mevio.jpg"
-      }
-    ]
-  },
-  {
     "name": "Tiko",
     "region": "Cameroon",
     "lat": 4.07861,
@@ -1461,7 +1440,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x597:7bb80a329df8bb0c",
+    "contentHash": "jpg:520x517:dce99d0ffce97e41",
     "alternatives": [
       {
         "file": "tiko.jpg",
@@ -1482,7 +1461,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x591:d9ec27017b200900",
+    "contentHash": "jpg:520x512:679c19d983b219e1",
     "alternatives": [
       {
         "file": "yaounde.jpg",
@@ -1503,11 +1482,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:488x600:9e157a94f957e711",
+    "contentHash": "jpg:423x520:a6cb3ef95685a1c0",
     "alternatives": [
       {
         "file": "mendim.jpg",
         "commons": "mendim.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mevio",
+    "region": "Cameroon",
+    "lat": 4.05,
+    "lon": 9.16,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cm/media/coats/mevio.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:23173a0bb265a5ea",
+    "alternatives": [
+      {
+        "file": "mevio.jpg",
+        "commons": "mevio.jpg"
       }
     ]
   },
@@ -1524,7 +1524,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:454x600:b34baef9829c4ab3",
+    "contentHash": "jpg:393x520:b355d64920f99df6",
     "alternatives": [
       {
         "file": "roum.jpg",
@@ -1545,7 +1545,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x118:896afec96e3ceac6",
+    "contentHash": "jpg:520x102:95562d0508473af1",
     "alternatives": [
       {
         "file": "nimia.jpg",

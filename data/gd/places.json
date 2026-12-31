@@ -201,7 +201,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:ea6372205d4a81ae",
     "alternatives": [
       {
         "file": "dunfermline.svg",
@@ -264,7 +264,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:ea6372205d4a81ae",
     "alternatives": [
       {
         "file": "hermon.svg",
@@ -609,27 +609,6 @@
     ]
   },
   {
-    "name": "Windsor Forest",
-    "region": "Grenada",
-    "lat": 12.05614,
-    "lon": -61.69339,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gd/media/coats/windsor-forest.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:510c6f31c9d2adaa",
-    "alternatives": [
-      {
-        "file": "windsor-forest.jpg",
-        "commons": "windsor-forest.jpg"
-      }
-    ]
-  },
-  {
     "name": "Arthur Seat",
     "region": "Grenada",
     "lat": 12.17745,
@@ -642,7 +621,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:547x600:a6024e75c627b837",
+    "contentHash": "jpg:474x520:1271350e2fb315cf",
     "alternatives": [
       {
         "file": "arthur-seat.jpg",
@@ -663,11 +642,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:42497e156d2b3ae2",
+    "contentHash": "jpg:390x520:02f66d0337382d84",
     "alternatives": [
       {
         "file": "pearls.jpg",
         "commons": "pearls.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Windsor Forest",
+    "region": "Grenada",
+    "lat": 12.05614,
+    "lon": -61.69339,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/gd/media/coats/windsor-forest.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:2a0ba2ba79231db8",
+    "alternatives": [
+      {
+        "file": "windsor-forest.jpg",
+        "commons": "windsor-forest.jpg"
       }
     ]
   },

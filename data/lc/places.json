@@ -147,27 +147,6 @@
     ]
   },
   {
-    "name": "Sunny Acres",
-    "region": "Saint Lucia",
-    "lat": 14.0281,
-    "lon": -60.97361,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/lc/media/coats/sunny-acres.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:7b17a1c6dcac0727",
-    "alternatives": [
-      {
-        "file": "sunny-acres.jpg",
-        "commons": "sunny-acres.jpg"
-      }
-    ]
-  },
-  {
     "name": "Saltibus",
     "region": "Saint Lucia",
     "lat": 13.8053,
@@ -180,11 +159,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:572x600:28043b065656563a",
+    "contentHash": "jpg:495x520:de0978ea769daeb8",
     "alternatives": [
       {
         "file": "saltibus.jpg",
         "commons": "saltibus.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sunny Acres",
+    "region": "Saint Lucia",
+    "lat": 14.0281,
+    "lon": -60.97361,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/lc/media/coats/sunny-acres.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:e4cbc9e257ece344",
+    "alternatives": [
+      {
+        "file": "sunny-acres.jpg",
+        "commons": "sunny-acres.jpg"
       }
     ]
   },

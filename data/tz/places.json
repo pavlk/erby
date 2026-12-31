@@ -21,10 +21,6 @@
       {
         "file": "arusha.jpg",
         "commons": "arusha.jpg"
-      },
-      {
-        "file": "arusha.alt1.jpg",
-        "commons": "arusha.alt1.jpg"
       }
     ]
   },
@@ -50,10 +46,6 @@
       {
         "file": "iringa.jpg",
         "commons": "iringa.jpg"
-      },
-      {
-        "file": "iringa.alt1.jpg",
-        "commons": "iringa.alt1.jpg"
       }
     ]
   },
@@ -524,69 +516,6 @@
     ]
   },
   {
-    "name": "Kibaha",
-    "region": "Tanzania",
-    "lat": -6.781796,
-    "lon": 38.996849,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tz/media/coats/kibaha.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:25851629cfd805d7",
-    "alternatives": [
-      {
-        "file": "kibaha.jpg",
-        "commons": "kibaha.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Konde",
-    "region": "Tanzania",
-    "lat": -4.95,
-    "lon": 39.75,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/tz/media/coats/konde.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:dcf43217dce1f916",
-    "alternatives": [
-      {
-        "file": "konde.jpg",
-        "commons": "konde.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Lugalo",
-    "region": "Tanzania",
-    "lat": -7.73717222,
-    "lon": 35.87786944,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/tz/media/coats/lugalo.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:dcf43217dce1f916",
-    "alternatives": [
-      {
-        "file": "lugalo.jpg",
-        "commons": "lugalo.jpg"
-      }
-    ]
-  },
-  {
     "name": "Babati",
     "region": "Tanzania",
     "lat": -4.211666666,
@@ -624,7 +553,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:547x600:85c0c6c2cf9e2819",
+    "contentHash": "jpg:474x520:f138191b25c162da",
     "alternatives": [
       {
         "file": "dar-es-salaam.alt1.jpg",
@@ -647,13 +576,76 @@
     "localPath": "data/tz/media/coats/kasanga.jpg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:432x600:f120c7f4c97a709e",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:374x520:ce2215d6adfb856d",
     "alternatives": [
       {
         "file": "kasanga.jpg",
         "commons": "kasanga.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kibaha",
+    "region": "Tanzania",
+    "lat": -6.781796,
+    "lon": 38.996849,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tz/media/coats/kibaha.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:c64c7b8bc75f473b",
+    "alternatives": [
+      {
+        "file": "kibaha.jpg",
+        "commons": "kibaha.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Konde",
+    "region": "Tanzania",
+    "lat": -4.95,
+    "lon": 39.75,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/tz/media/coats/konde.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:fea032e26fad1e89",
+    "alternatives": [
+      {
+        "file": "konde.jpg",
+        "commons": "konde.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Lugalo",
+    "region": "Tanzania",
+    "lat": -7.73717222,
+    "lon": 35.87786944,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/tz/media/coats/lugalo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:fea032e26fad1e89",
+    "alternatives": [
+      {
+        "file": "lugalo.jpg",
+        "commons": "lugalo.jpg"
       }
     ]
   },

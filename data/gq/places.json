@@ -37,19 +37,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3c4f2c3a58209995",
+    "contentHash": "svg:SVG:ac721fc187489457",
     "alternatives": [
-      {
-        "file": "ciudad-de-la-paz.svg",
-        "commons": "ciudad-de-la-paz.svg"
-      },
       {
         "file": "ciudad-de-la-paz.alt1.svg",
         "commons": "ciudad-de-la-paz.alt1.svg"
       },
       {
-        "file": "ciudad-de-la-paz.alt2.jpg",
-        "commons": "ciudad-de-la-paz.alt2.jpg"
+        "file": "ciudad-de-la-paz.svg",
+        "commons": "ciudad-de-la-paz.svg"
       }
     ]
   },
@@ -297,6 +293,27 @@
     ]
   },
   {
+    "name": "Bata",
+    "region": "Equatorial Guinea",
+    "lat": 1.865,
+    "lon": 9.77,
+    "file": "Escudo de Bata (Litoral).png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/gq/media/coats/bata.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:355x520:1ebc78bf26c572e3",
+    "alternatives": [
+      {
+        "file": "bata.jpg",
+        "commons": "bata.jpg"
+      }
+    ]
+  },
+  {
     "name": "Ebebiyín",
     "region": "Equatorial Guinea",
     "lat": 2.15,
@@ -309,7 +326,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:25f035f8841e6c5b",
+    "contentHash": "jpg:520x520:06f82ebe6f3c8260",
     "alternatives": [
       {
         "file": "ebebiyin.jpg",
@@ -330,32 +347,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:25f035f8841e6c5b",
+    "contentHash": "jpg:520x520:06f82ebe6f3c8260",
     "alternatives": [
       {
         "file": "evinayong.jpg",
         "commons": "evinayong.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Bata",
-    "region": "Equatorial Guinea",
-    "lat": 1.865,
-    "lon": 9.77,
-    "file": "Escudo de Bata (Litoral).png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/gq/media/coats/bata.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:410x600:bf17efbe76b00e1b",
-    "alternatives": [
-      {
-        "file": "bata.jpg",
-        "commons": "bata.jpg"
       }
     ]
   },
@@ -372,7 +368,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:400x600:520a7a3a47b4b5fe",
+    "contentHash": "jpg:346x520:d965a54cf7c6d9b5",
     "alternatives": [
       {
         "file": "malabo.jpg",

@@ -105,6 +105,27 @@
     ]
   },
   {
+    "name": "Bitagron",
+    "region": "Suriname",
+    "lat": 5.163266,
+    "lon": -56.073783,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sr/media/coats/bitagron.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x468:2ed0742290aff9e3",
+    "alternatives": [
+      {
+        "file": "bitagron.jpg",
+        "commons": "bitagron.jpg"
+      }
+    ]
+  },
+  {
     "name": "Boston",
     "region": "Suriname",
     "lat": 5.714166666,
@@ -117,7 +138,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:576b7d412d1adcc1",
+    "contentHash": "jpg:520x520:3120e2ff55ea42f8",
     "alternatives": [
       {
         "file": "boston.jpg",
@@ -138,32 +159,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:edcd2c5fdd069602",
+    "contentHash": "jpg:520x520:10384a792616f434",
     "alternatives": [
       {
         "file": "magenta.jpg",
         "commons": "magenta.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Bitagron",
-    "region": "Suriname",
-    "lat": 5.163266,
-    "lon": -56.073783,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sr/media/coats/bitagron.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x468:2ed0742290aff9e3",
-    "alternatives": [
-      {
-        "file": "bitagron.jpg",
-        "commons": "bitagron.jpg"
       }
     ]
   },

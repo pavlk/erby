@@ -69,10 +69,6 @@
         "commons": "guine-bissau.alt1.svg"
       },
       {
-        "file": "guine-bissau.alt2.svg",
-        "commons": "guine-bissau.alt2.svg"
-      },
-      {
         "file": "guine-bissau.svg",
         "commons": "guine-bissau.svg"
       }
@@ -102,10 +98,6 @@
         "commons": "ordem-dos-frades-menores.alt2.svg"
       },
       {
-        "file": "ordem-dos-frades-menores.alt3.svg",
-        "commons": "ordem-dos-frades-menores.alt3.svg"
-      },
-      {
         "file": "ordem-dos-frades-menores.svg",
         "commons": "ordem-dos-frades-menores.svg"
       }
@@ -124,7 +116,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:96926fd9fde88b58",
+    "contentHash": "jpg:520x520:99755f850ad75a76",
     "alternatives": [
       {
         "file": "bissau.alt1.svg",
@@ -141,27 +133,6 @@
     ]
   },
   {
-    "name": "Catió",
-    "region": "Catió",
-    "lat": 11.283333333,
-    "lon": -15.25,
-    "file": "Catió.PNG",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/gw/media/coats/catio.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0a4867d4d08c0fe3",
-    "alternatives": [
-      {
-        "file": "catio.jpg",
-        "commons": "catio.jpg"
-      }
-    ]
-  },
-  {
     "name": "Canchungo",
     "region": "Região de Cacheu",
     "lat": 12.067222222,
@@ -174,11 +145,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x594:b2a58baf7694df67",
+    "contentHash": "jpg:520x514:177f1cd559264f82",
     "alternatives": [
       {
         "file": "canchungo.jpg",
         "commons": "canchungo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Catió",
+    "region": "Catió",
+    "lat": 11.283333333,
+    "lon": -15.25,
+    "file": "Catió.PNG",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/gw/media/coats/catio.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:960ca999573d965e",
+    "alternatives": [
+      {
+        "file": "catio.jpg",
+        "commons": "catio.jpg"
       }
     ]
   },
@@ -195,7 +187,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x591:7ff7a22e8762e633",
+    "contentHash": "jpg:520x512:4d98a1a23427f940",
     "alternatives": [
       {
         "file": "farim.jpg",
@@ -225,31 +217,6 @@
     ]
   },
   {
-    "name": "Blom",
-    "region": "Biombo",
-    "lat": 11.95,
-    "lon": -15.65,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/blom.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x189:d60f37c928a136ac",
-    "alternatives": [
-      {
-        "file": "blom.alt1.jpg",
-        "commons": "blom.alt1.jpg"
-      },
-      {
-        "file": "blom.jpg",
-        "commons": "blom.jpg"
-      }
-    ]
-  },
-  {
     "name": "Có",
     "region": "Bula",
     "lat": 12.0806,
@@ -262,7 +229,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:474x600:b6d33d77e350f762",
+    "contentHash": "jpg:411x520:5831db0866d07216",
     "alternatives": [
       {
         "file": "co.jpg",
@@ -271,10 +238,31 @@
       {
         "file": "co.alt1.jpg",
         "commons": "co.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Blom",
+    "region": "Biombo",
+    "lat": 11.95,
+    "lon": -15.65,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/gw/media/coats/blom.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:520x164:10bbbe5a83b20667",
+    "alternatives": [
+      {
+        "file": "blom.alt1.jpg",
+        "commons": "blom.alt1.jpg"
       },
       {
-        "file": "co.alt2.jpg",
-        "commons": "co.alt2.jpg"
+        "file": "blom.jpg",
+        "commons": "blom.jpg"
       }
     ]
   },
@@ -291,7 +279,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x99:e68368103651915b",
+    "contentHash": "jpg:520x86:a06c5791e452d5a9",
     "alternatives": [
       {
         "file": "susana.jpg",

@@ -264,7 +264,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:ea6372205d4a81ae",
     "alternatives": [
       {
         "file": "paramakatoi.svg",
@@ -441,27 +441,6 @@
     ]
   },
   {
-    "name": "Windsor Forest",
-    "region": "Guyana",
-    "lat": 6.848888888,
-    "lon": -58.235277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gy/media/coats/windsor-forest.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:510c6f31c9d2adaa",
-    "alternatives": [
-      {
-        "file": "windsor-forest.jpg",
-        "commons": "windsor-forest.jpg"
-      }
-    ]
-  },
-  {
     "name": "Georgetown",
     "region": "Guyana",
     "lat": 6.805833333,
@@ -495,7 +474,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x598:b45c3115c02b8ea5",
+    "contentHash": "jpg:520x518:6faabf4ccba3dd77",
     "alternatives": [
       {
         "file": "new-amsterdam.jpg",
@@ -521,6 +500,27 @@
       {
         "file": "burma.jpg",
         "commons": "burma.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Windsor Forest",
+    "region": "Guyana",
+    "lat": 6.848888888,
+    "lon": -58.235277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/gy/media/coats/windsor-forest.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:2a0ba2ba79231db8",
+    "alternatives": [
+      {
+        "file": "windsor-forest.jpg",
+        "commons": "windsor-forest.jpg"
       }
     ]
   },

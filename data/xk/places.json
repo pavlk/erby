@@ -168,27 +168,6 @@
     ]
   },
   {
-    "name": "Prizreni",
-    "region": "Kosovo",
-    "lat": 42.23,
-    "lon": 20.74,
-    "file": "Stema e Komunës Prizren.svg",
-    "flagFile": "Flag of Prizren.png",
-    "tier": "town",
-    "localPath": "data/xk/media/coats/prizreni.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:5a5edc0bfbff1d30",
-    "alternatives": [
-      {
-        "file": "prizreni.jpg",
-        "commons": "prizreni.jpg"
-      }
-    ]
-  },
-  {
     "name": "Ferizaj",
     "region": "Kosovo",
     "lat": 42.37,
@@ -201,7 +180,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:430x600:f7eaf15661f9b91f",
+    "contentHash": "jpg:372x520:347db8f70bf53c99",
     "alternatives": [
       {
         "file": "ferizaj.jpg",
@@ -222,11 +201,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:477x600:36b9660df36ed2ff",
+    "contentHash": "jpg:413x520:589e301a95e97669",
     "alternatives": [
       {
         "file": "gjakova.jpg",
         "commons": "gjakova.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Prizreni",
+    "region": "Kosovo",
+    "lat": 42.23,
+    "lon": 20.74,
+    "file": "Stema e Komunës Prizren.svg",
+    "flagFile": "Flag of Prizren.png",
+    "tier": "town",
+    "localPath": "data/xk/media/coats/prizreni.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:cbf387c728ea3d76",
+    "alternatives": [
+      {
+        "file": "prizreni.jpg",
+        "commons": "prizreni.jpg"
       }
     ]
   },

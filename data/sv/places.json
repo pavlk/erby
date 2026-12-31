@@ -113,10 +113,6 @@
       {
         "file": "el-salvador.svg",
         "commons": "el-salvador.svg"
-      },
-      {
-        "file": "el-salvador.alt2.jpg",
-        "commons": "el-salvador.alt2.jpg"
       }
     ]
   },
@@ -184,114 +180,6 @@
       {
         "file": "santo-domingo-de-guzman.alt2.svg",
         "commons": "santo-domingo-de-guzman.alt2.svg"
-      },
-      {
-        "file": "santo-domingo-de-guzman.alt1.jpg",
-        "commons": "santo-domingo-de-guzman.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Chirilagua",
-    "region": "San Miguel Centro",
-    "lat": 13.219569444,
-    "lon": -88.138127777,
-    "file": "Chirilagua Logo.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/chirilagua.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:9b6473f19503ebf3",
-    "alternatives": [
-      {
-        "file": "chirilagua.jpg",
-        "commons": "chirilagua.jpg"
-      },
-      {
-        "file": "chirilagua.alt1.jpg",
-        "commons": "chirilagua.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Nuevo Cuscatlán",
-    "region": "La Libertad Este",
-    "lat": 13.647091666,
-    "lon": -89.265261111,
-    "file": "Logo Nuevo Cuscatlán.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/nuevo-cuscatlan.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:ec4b0e6a5b91b4b7",
-    "alternatives": [
-      {
-        "file": "nuevo-cuscatlan.jpg",
-        "commons": "nuevo-cuscatlan.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Salvador",
-    "region": "Departamento de San Salvador",
-    "lat": 13.698889,
-    "lon": -89.191389,
-    "file": "Escudo de San Salvador (2021).svg",
-    "flagFile": "Bandera de San Salvador (2021).svg",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-salvador.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:3833180536f2e0c0",
-    "alternatives": [
-      {
-        "file": "san-salvador.alt6.svg",
-        "commons": "san-salvador.alt6.svg"
-      },
-      {
-        "file": "san-salvador.alt3.svg",
-        "commons": "san-salvador.alt3.svg"
-      },
-      {
-        "file": "san-salvador.alt2.svg",
-        "commons": "san-salvador.alt2.svg"
-      },
-      {
-        "file": "san-salvador.alt5.svg",
-        "commons": "san-salvador.alt5.svg"
-      },
-      {
-        "file": "san-salvador.jpg",
-        "commons": "san-salvador.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Santa Ana",
-    "region": "Santa Ana Centro",
-    "lat": 13.994744444,
-    "lon": -89.556608333,
-    "file": "Escudo de Santa Ana, El Salvador.svg",
-    "flagFile": "Bandera de Santa Ana, El Salvador.svg",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/santa-ana.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:8687ad4a030a5dd0",
-    "alternatives": [
-      {
-        "file": "santa-ana.jpg",
-        "commons": "santa-ana.jpg"
       }
     ]
   },
@@ -308,7 +196,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:538x600:522e18184dc542c2",
+    "contentHash": "jpg:466x520:14e9bb0a9e3e1f9c",
     "alternatives": [
       {
         "file": "san-vicente.jpg",
@@ -329,7 +217,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:443x600:82a06fcdd831e537",
+    "contentHash": "jpg:384x520:2edf7b8ce0e4cfbd",
     "alternatives": [
       {
         "file": "ahuachapan.jpg",
@@ -350,11 +238,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:483x600:e810fe9ab3400439",
+    "contentHash": "jpg:418x520:5ed732c6b07d3ab2",
     "alternatives": [
       {
         "file": "armenia.jpg",
         "commons": "armenia.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Chirilagua",
+    "region": "San Miguel Centro",
+    "lat": 13.219569444,
+    "lon": -88.138127777,
+    "file": "Chirilagua Logo.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/chirilagua.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:30ade8c1a67e9f4b",
+    "alternatives": [
+      {
+        "file": "chirilagua.jpg",
+        "commons": "chirilagua.jpg"
+      },
+      {
+        "file": "chirilagua.alt1.jpg",
+        "commons": "chirilagua.alt1.jpg"
       }
     ]
   },
@@ -371,7 +284,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x402:9e35574d996bbc3d",
+    "contentHash": "jpg:520x348:cacd2bf2222e1366",
     "alternatives": [
       {
         "file": "coatepeque.alt3.jpg",
@@ -384,10 +297,6 @@
       {
         "file": "coatepeque.jpg",
         "commons": "coatepeque.jpg"
-      },
-      {
-        "file": "coatepeque.alt2.jpg",
-        "commons": "coatepeque.alt2.jpg"
       }
     ]
   },
@@ -404,7 +313,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:565x600:af78d7da82e184f3",
+    "contentHash": "jpg:489x520:448174781580372c",
     "alternatives": [
       {
         "file": "cuscatancingo.jpg",
@@ -425,7 +334,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:443x600:82a06fcdd831e537",
+    "contentHash": "jpg:384x520:2edf7b8ce0e4cfbd",
     "alternatives": [
       {
         "file": "departamento-de-ahuachapan.jpg",
@@ -446,7 +355,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:538x600:23f1ed92746c7692",
+    "contentHash": "jpg:466x520:8d1a6db00e479830",
     "alternatives": [
       {
         "file": "departamento-de-san-vicente.jpg",
@@ -488,7 +397,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:440x600:a9e9ea85bb808ed2",
+    "contentHash": "jpg:381x520:a1b4619eb9606de6",
     "alternatives": [
       {
         "file": "el-transito.jpg",
@@ -509,7 +418,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "contentHash": "jpg:513x520:4f38e47b94e988cb",
     "alternatives": [
       {
         "file": "el-zonte.jpg",
@@ -530,7 +439,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:567x600:3ad7cbb366f59011",
+    "contentHash": "jpg:491x520:917204988c23ee1e",
     "alternatives": [
       {
         "file": "escuela-militar-capitan-general-gerardo-barrios.jpg",
@@ -551,11 +460,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:506x600:fe1f8248b83432cb",
+    "contentHash": "jpg:438x520:35cd031486ca60d6",
     "alternatives": [
       {
         "file": "guaymango.jpg",
         "commons": "guaymango.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Nuevo Cuscatlán",
+    "region": "La Libertad Este",
+    "lat": 13.647091666,
+    "lon": -89.265261111,
+    "file": "Logo Nuevo Cuscatlán.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/nuevo-cuscatlan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:de5abd86b8b97916",
+    "alternatives": [
+      {
+        "file": "nuevo-cuscatlan.jpg",
+        "commons": "nuevo-cuscatlan.jpg"
       }
     ]
   },
@@ -572,7 +502,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:556x600:46af1ab1c4dc9e37",
+    "contentHash": "jpg:482x520:1abd54bb61a00342",
     "alternatives": [
       {
         "file": "sacacoyo.jpg",
@@ -614,7 +544,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x397:dffc2f9534dddc38",
+    "contentHash": "jpg:520x344:7bba8247116cb2c8",
     "alternatives": [
       {
         "file": "san-antonio-del-monte.jpg",
@@ -635,7 +565,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:374x600:a204e113b927ec4f",
+    "contentHash": "jpg:324x520:019bd88da09e1212",
     "alternatives": [
       {
         "file": "san-lorenzo.alt2.svg",
@@ -664,7 +594,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:462x600:d0d1594f5b507d4f",
+    "contentHash": "jpg:400x520:7df7c55316371279",
     "alternatives": [
       {
         "file": "san-martin.alt2.svg",
@@ -677,10 +607,6 @@
       {
         "file": "san-martin.jpg",
         "commons": "san-martin.jpg"
-      },
-      {
-        "file": "san-martin.alt3.jpg",
-        "commons": "san-martin.alt3.jpg"
       }
     ]
   },
@@ -697,11 +623,61 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:394x600:c75809a2895db1be",
+    "contentHash": "jpg:341x520:9439a0434fc15db0",
     "alternatives": [
       {
         "file": "san-miguel.jpg",
         "commons": "san-miguel.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Salvador",
+    "region": "Departamento de San Salvador",
+    "lat": 13.698889,
+    "lon": -89.191389,
+    "file": "Escudo de San Salvador (2021).svg",
+    "flagFile": "Bandera de San Salvador (2021).svg",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/san-salvador.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:66a83683f63bde89",
+    "alternatives": [
+      {
+        "file": "san-salvador.alt6.svg",
+        "commons": "san-salvador.alt6.svg"
+      },
+      {
+        "file": "san-salvador.alt3.svg",
+        "commons": "san-salvador.alt3.svg"
+      },
+      {
+        "file": "san-salvador.jpg",
+        "commons": "san-salvador.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Santa Ana",
+    "region": "Santa Ana Centro",
+    "lat": 13.994744444,
+    "lon": -89.556608333,
+    "file": "Escudo de Santa Ana, El Salvador.svg",
+    "flagFile": "Bandera de Santa Ana, El Salvador.svg",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/santa-ana.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:7723515723a20d5f",
+    "alternatives": [
+      {
+        "file": "santa-ana.jpg",
+        "commons": "santa-ana.jpg"
       }
     ]
   },
@@ -718,7 +694,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:598x600:40c92705564a377f",
+    "contentHash": "jpg:518x520:c931014460e3ea87",
     "alternatives": [
       {
         "file": "santa-tecla.jpg",
@@ -739,7 +715,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:592x600:b3a5fc35deacc391",
+    "contentHash": "jpg:513x520:7c9e62379709a09e",
     "alternatives": [
       {
         "file": "segundo-montes.alt1.svg",
@@ -748,10 +724,6 @@
       {
         "file": "segundo-montes.jpg",
         "commons": "segundo-montes.jpg"
-      },
-      {
-        "file": "segundo-montes.alt2.jpg",
-        "commons": "segundo-montes.alt2.jpg"
       }
     ]
   },
@@ -768,7 +740,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x397:dffc2f9534dddc38",
+    "contentHash": "jpg:520x344:7bba8247116cb2c8",
     "alternatives": [
       {
         "file": "sonzacate.jpg",
@@ -789,7 +761,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:531x600:6449378926711a0b",
+    "contentHash": "jpg:460x520:1b1ac58772e40fbd",
     "alternatives": [
       {
         "file": "universidad-dr-jose-matias-delgado.alt1.jpg",
@@ -798,10 +770,6 @@
       {
         "file": "universidad-dr-jose-matias-delgado.jpg",
         "commons": "universidad-dr-jose-matias-delgado.jpg"
-      },
-      {
-        "file": "universidad-dr-jose-matias-delgado.alt2.jpg",
-        "commons": "universidad-dr-jose-matias-delgado.alt2.jpg"
       }
     ]
   },

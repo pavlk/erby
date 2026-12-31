@@ -130,10 +130,6 @@
       {
         "file": "santa-maria.svg",
         "commons": "santa-maria.svg"
-      },
-      {
-        "file": "santa-maria.alt1.svg",
-        "commons": "santa-maria.alt1.svg"
       }
     ]
   },
@@ -222,14 +218,6 @@
       {
         "file": "cabo-verde.svg",
         "commons": "cabo-verde.svg"
-      },
-      {
-        "file": "cabo-verde.alt1.svg",
-        "commons": "cabo-verde.alt1.svg"
-      },
-      {
-        "file": "cabo-verde.alt4.svg",
-        "commons": "cabo-verde.alt4.svg"
       }
     ]
   },
@@ -292,7 +280,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:39246f3c1bbfb0bd",
+    "contentHash": "svg:SVG:157436d537ed71f6",
     "alternatives": [
       {
         "file": "fragata.svg",
@@ -389,56 +377,6 @@
       {
         "file": "sal.alt3.svg",
         "commons": "sal.alt3.svg"
-      },
-      {
-        "file": "sal.alt2.svg",
-        "commons": "sal.alt2.svg"
-      },
-      {
-        "file": "sal.alt1.svg",
-        "commons": "sal.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ribeira Brava",
-    "region": "concelho de Ribeira Brava",
-    "lat": 16.615980555,
-    "lon": -24.298347222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/cv/media/coats/ribeira-brava.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:783b3bdc7bd35f6e",
-    "alternatives": [
-      {
-        "file": "ribeira-brava.jpg",
-        "commons": "ribeira-brava.jpg"
-      }
-    ]
-  },
-  {
-    "name": "concelho de Ribeira Brava",
-    "region": "Ilhas de Barlavento",
-    "lat": 16.615852777,
-    "lon": -24.298288888,
-    "file": "Coat of Arms of Ribeira Brava.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cv/media/coats/concelho-de-ribeira-brava.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:783b3bdc7bd35f6e",
-    "alternatives": [
-      {
-        "file": "concelho-de-ribeira-brava.jpg",
-        "commons": "concelho-de-ribeira-brava.jpg"
       }
     ]
   },
@@ -455,7 +393,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:9acdea642c31c83e",
+    "contentHash": "jpg:520x292:7db94c6e50b582cc",
     "alternatives": [
       {
         "file": "cidade-velha.jpg",
@@ -476,7 +414,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:452x600:c5cf1544e72435af",
+    "contentHash": "jpg:391x520:11140184bf5d3f75",
     "alternatives": [
       {
         "file": "picos.alt1.svg",
@@ -510,6 +448,27 @@
     ]
   },
   {
+    "name": "Ribeira Brava",
+    "region": "concelho de Ribeira Brava",
+    "lat": 16.615980555,
+    "lon": -24.298347222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cv/media/coats/ribeira-brava.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:47e93c7f9e8ad5ce",
+    "alternatives": [
+      {
+        "file": "ribeira-brava.jpg",
+        "commons": "ribeira-brava.jpg"
+      }
+    ]
+  },
+  {
     "name": "Tarrafal",
     "region": "Tarrafal",
     "lat": 15.266666666,
@@ -522,7 +481,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x300:7c7881cafc7c6b88",
+    "contentHash": "jpg:520x260:d1c96dbc828f8b36",
     "alternatives": [
       {
         "file": "tarrafal.alt1.jpg",
@@ -551,7 +510,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x598:77cbc6f164488c5f",
+    "contentHash": "jpg:520x518:1600ad73ed1a1915",
     "alternatives": [
       {
         "file": "belem.alt3.svg",
@@ -560,10 +519,6 @@
       {
         "file": "belem.alt1.svg",
         "commons": "belem.alt1.svg"
-      },
-      {
-        "file": "belem.alt2.svg",
-        "commons": "belem.alt2.svg"
       },
       {
         "file": "belem.jpg",
@@ -593,6 +548,27 @@
       {
         "file": "mosteiros.jpg",
         "commons": "mosteiros.jpg"
+      }
+    ]
+  },
+  {
+    "name": "concelho de Ribeira Brava",
+    "region": "Ilhas de Barlavento",
+    "lat": 16.615852777,
+    "lon": -24.298288888,
+    "file": "Coat of Arms of Ribeira Brava.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/cv/media/coats/concelho-de-ribeira-brava.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:47e93c7f9e8ad5ce",
+    "alternatives": [
+      {
+        "file": "concelho-de-ribeira-brava.jpg",
+        "commons": "concelho-de-ribeira-brava.jpg"
       }
     ]
   },

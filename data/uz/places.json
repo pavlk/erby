@@ -21,10 +21,6 @@
       {
         "file": "asaka.alt1.svg",
         "commons": "asaka.alt1.svg"
-      },
-      {
-        "file": "asaka.alt2.svg",
-        "commons": "asaka.alt2.svg"
       }
     ]
   },
@@ -113,10 +109,6 @@
       {
         "file": "pop.alt1.svg",
         "commons": "pop.alt1.svg"
-      },
-      {
-        "file": "pop.alt5.svg",
-        "commons": "pop.alt5.svg"
       },
       {
         "file": "pop.svg",
@@ -473,7 +465,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:32e529b50dc65c97",
+    "contentHash": "svg:SVG:0e74d99c02761a0c",
     "alternatives": [
       {
         "file": "hishrau.svg",
@@ -729,7 +721,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:32e529b50dc65c97",
+    "contentHash": "svg:SVG:0e74d99c02761a0c",
     "alternatives": [
       {
         "file": "samarqand.svg",
@@ -830,10 +822,6 @@
       {
         "file": "tokmak.alt2.jpg",
         "commons": "tokmak.alt2.jpg"
-      },
-      {
-        "file": "tokmak.alt1.jpg",
-        "commons": "tokmak.alt1.jpg"
       }
     ]
   },
@@ -934,53 +922,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:1ebd828a146b52b8",
+    "contentHash": "jpg:520x520:ed2044dd9427868c",
     "alternatives": [
       {
         "file": "jizzaq.jpg",
         "commons": "jizzaq.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Chinar",
-    "region": "Tashkent wálayatı",
-    "lat": 41.066111111,
-    "lon": 70.2075,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/uz/media/coats/chinar.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:f280706281037d0e",
-    "alternatives": [
-      {
-        "file": "chinar.jpg",
-        "commons": "chinar.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Karshi",
-    "region": "Uzbekistan",
-    "lat": 41.311111111,
-    "lon": 69.537777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/uz/media/coats/karshi.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:be7f128684b06f33",
-    "alternatives": [
-      {
-        "file": "karshi.jpg",
-        "commons": "karshi.jpg"
       }
     ]
   },
@@ -997,7 +943,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:589x600:e260d89e36d76255",
+    "contentHash": "jpg:510x520:e260d89e36d76255",
     "alternatives": [
       {
         "file": "rishtan.jpg",
@@ -1018,7 +964,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:387x600:6db184c457c8bd02",
+    "contentHash": "jpg:335x520:b83721fb5ec367b8",
     "alternatives": [
       {
         "file": "alat.jpg",
@@ -1039,11 +985,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "contentHash": "jpg:513x520:4f38e47b94e988cb",
     "alternatives": [
       {
         "file": "bayaut.jpg",
         "commons": "bayaut.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Chinar",
+    "region": "Tashkent wálayatı",
+    "lat": 41.066111111,
+    "lon": 70.2075,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/uz/media/coats/chinar.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:37f271fa09ccde2c",
+    "alternatives": [
+      {
+        "file": "chinar.jpg",
+        "commons": "chinar.jpg"
       }
     ]
   },
@@ -1060,7 +1027,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:531x600:1ddd36e189e34140",
+    "contentHash": "jpg:460x520:8e7920a3db7124fc",
     "alternatives": [
       {
         "file": "gagarin.alt4.svg",
@@ -1071,12 +1038,29 @@
         "commons": "gagarin.alt5.svg"
       },
       {
-        "file": "gagarin.alt2.jpg",
-        "commons": "gagarin.alt2.jpg"
-      },
-      {
         "file": "gagarin.jpg",
         "commons": "gagarin.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Karshi",
+    "region": "Uzbekistan",
+    "lat": 41.311111111,
+    "lon": 69.537777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/uz/media/coats/karshi.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:4a76bd57c56ee768",
+    "alternatives": [
+      {
+        "file": "karshi.jpg",
+        "commons": "karshi.jpg"
       }
     ]
   },
@@ -1093,7 +1077,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:598x600:607f81c4f9f4b5c1",
+    "contentHash": "jpg:518x520:2f9092b04c019787",
     "alternatives": [
       {
         "file": "keles.jpg",
@@ -1135,7 +1119,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:467x600:34aa273422c664eb",
+    "contentHash": "jpg:404x520:8704a621f258e8a6",
     "alternatives": [
       {
         "file": "nurabat.jpg",
@@ -1156,7 +1140,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:585x600:039a6c112d1a864a",
+    "contentHash": "jpg:507x520:526e1b99977a0c18",
     "alternatives": [
       {
         "file": "tash.alt1.svg",
@@ -1167,33 +1151,8 @@
         "commons": "tash.alt3.svg"
       },
       {
-        "file": "tash.alt2.svg",
-        "commons": "tash.alt2.svg"
-      },
-      {
         "file": "tash.jpg",
         "commons": "tash.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Vori",
-    "region": "Mirishkar rayonı",
-    "lat": 38.7084,
-    "lon": 65.1884,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/uz/media/coats/vori.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x170:29aaebb9cbe7609e",
-    "alternatives": [
-      {
-        "file": "vori.jpg",
-        "commons": "vori.jpg"
       }
     ]
   },
@@ -1210,11 +1169,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:589x600:e260d89e36d76255",
+    "contentHash": "jpg:510x520:e260d89e36d76255",
     "alternatives": [
       {
         "file": "ozbekstan.jpg",
         "commons": "ozbekstan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Vori",
+    "region": "Mirishkar rayonı",
+    "lat": 38.7084,
+    "lon": 65.1884,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/uz/media/coats/vori.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:520x147:98fe11d79fd03a54",
+    "alternatives": [
+      {
+        "file": "vori.jpg",
+        "commons": "vori.jpg"
       }
     ]
   },
@@ -3912,14 +3892,6 @@
       {
         "file": "karmana.alt3.jpg",
         "commons": "karmana.alt3.jpg"
-      },
-      {
-        "file": "karmana.alt4.jpg",
-        "commons": "karmana.alt4.jpg"
-      },
-      {
-        "file": "karmana.alt1.jpg",
-        "commons": "karmana.alt1.jpg"
       }
     ]
   },

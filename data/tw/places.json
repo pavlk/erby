@@ -105,27 +105,6 @@
     ]
   },
   {
-    "name": "Toufen City",
-    "region": "Taiwan",
-    "lat": 24.683333333,
-    "lon": 120.916666666,
-    "file": "Seal of Toufen City Office 20180514.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tw/media/coats/toufen-city.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:87e2fe91a5b23455",
-    "alternatives": [
-      {
-        "file": "toufen-city.jpg",
-        "commons": "toufen-city.jpg"
-      }
-    ]
-  },
-  {
     "name": "Nan'ao Township",
     "region": "Taiwan",
     "lat": 24.466666666,
@@ -159,11 +138,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x351:cac840a7cf684603",
+    "contentHash": "jpg:520x304:3e624d9f247f68c1",
     "alternatives": [
       {
         "file": "tainan.jpg",
         "commons": "tainan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Toufen City",
+    "region": "Taiwan",
+    "lat": 24.683333333,
+    "lon": 120.916666666,
+    "file": "Seal of Toufen City Office 20180514.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tw/media/coats/toufen-city.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:18492892b64ddb2f",
+    "alternatives": [
+      {
+        "file": "toufen-city.jpg",
+        "commons": "toufen-city.jpg"
       }
     ]
   },

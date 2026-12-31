@@ -369,7 +369,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:5ef53c9686809356",
+    "contentHash": "jpg:520x520:d8c1c3bcc05a8ac5",
     "alternatives": [
       {
         "file": "ancuabe.alt2.svg",
@@ -386,56 +386,6 @@
     ]
   },
   {
-    "name": "Chicualacuala",
-    "region": "Mozambique",
-    "lat": -22.08333,
-    "lon": 31.68333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/chicualacuala.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:5ef53c9686809356",
-    "alternatives": [
-      {
-        "file": "chicualacuala.alt2.svg",
-        "commons": "chicualacuala.alt2.svg"
-      },
-      {
-        "file": "chicualacuala.alt1.svg",
-        "commons": "chicualacuala.alt1.svg"
-      },
-      {
-        "file": "chicualacuala.jpg",
-        "commons": "chicualacuala.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Tete",
-    "region": "Mozambique",
-    "lat": -16.157916666,
-    "lon": 33.589805555,
-    "file": "Brasão Tete.jpg",
-    "flagFile": "Tete Bandeira.jpg",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/tete.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:8b1f8e4894b3467c",
-    "alternatives": [
-      {
-        "file": "tete.jpg",
-        "commons": "tete.jpg"
-      }
-    ]
-  },
-  {
     "name": "Angoche",
     "region": "Mozambique",
     "lat": -16.230829,
@@ -448,7 +398,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:399x600:f003ea06a01a21ea",
+    "contentHash": "jpg:346x520:42dc9908f3605158",
     "alternatives": [
       {
         "file": "angoche.alt2.jpg",
@@ -457,10 +407,6 @@
       {
         "file": "angoche.alt3.jpg",
         "commons": "angoche.alt3.jpg"
-      },
-      {
-        "file": "angoche.alt1.jpg",
-        "commons": "angoche.alt1.jpg"
       },
       {
         "file": "angoche.jpg",
@@ -481,7 +427,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:572x600:ae4beb0317fcc5f7",
+    "contentHash": "jpg:495x520:05452a95bfed911e",
     "alternatives": [
       {
         "file": "catandica.jpg",
@@ -490,10 +436,6 @@
       {
         "file": "catandica.alt1.jpg",
         "commons": "catandica.alt1.jpg"
-      },
-      {
-        "file": "catandica.alt2.jpg",
-        "commons": "catandica.alt2.jpg"
       }
     ]
   },
@@ -510,11 +452,40 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x400:f4dabc412c14cfe1",
+    "contentHash": "jpg:520x346:18c9662c81b2216a",
     "alternatives": [
       {
         "file": "chibuto.jpg",
         "commons": "chibuto.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Chicualacuala",
+    "region": "Mozambique",
+    "lat": -22.08333,
+    "lon": 31.68333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mz/media/coats/chicualacuala.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:d8c1c3bcc05a8ac5",
+    "alternatives": [
+      {
+        "file": "chicualacuala.alt2.svg",
+        "commons": "chicualacuala.alt2.svg"
+      },
+      {
+        "file": "chicualacuala.alt1.svg",
+        "commons": "chicualacuala.alt1.svg"
+      },
+      {
+        "file": "chicualacuala.jpg",
+        "commons": "chicualacuala.jpg"
       }
     ]
   },
@@ -531,7 +502,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x360:72bc8ee93c3b2e19",
+    "contentHash": "jpg:520x312:94ee000498f38085",
     "alternatives": [
       {
         "file": "chimoio.alt1.jpg",
@@ -565,10 +536,6 @@
       {
         "file": "chinde.alt1.svg",
         "commons": "chinde.alt1.svg"
-      },
-      {
-        "file": "chinde.jpg",
-        "commons": "chinde.jpg"
       }
     ]
   },
@@ -606,11 +573,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x273:4f6e19c2f36e02c2",
+    "contentHash": "jpg:520x236:c048c2d4c55b6ba0",
     "alternatives": [
       {
         "file": "gurue.jpg",
         "commons": "gurue.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tete",
+    "region": "Mozambique",
+    "lat": -16.157916666,
+    "lon": 33.589805555,
+    "file": "Brasão Tete.jpg",
+    "flagFile": "Tete Bandeira.jpg",
+    "tier": "town",
+    "localPath": "data/mz/media/coats/tete.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:eddc348f13f0556b",
+    "alternatives": [
+      {
+        "file": "tete.jpg",
+        "commons": "tete.jpg"
       }
     ]
   },

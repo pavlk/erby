@@ -2473,7 +2473,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:41bf721fa5c1d792",
+    "contentHash": "svg:SVG:f2c9cafd8ef521ab",
     "alternatives": [
       {
         "file": "pagoh.svg",
@@ -3091,90 +3091,6 @@
     ]
   },
   {
-    "name": "Batu Gajah",
-    "region": "Malaysia",
-    "lat": 4.48,
-    "lon": 101.04,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/my/media/coats/batu-gajah.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:25ea3de4ae1a6408",
-    "alternatives": [
-      {
-        "file": "batu-gajah.jpg",
-        "commons": "batu-gajah.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Kanowit",
-    "region": "Malaysia",
-    "lat": 2.1,
-    "lon": 112.15,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/my/media/coats/kanowit.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:8de1810ad83550f6",
-    "alternatives": [
-      {
-        "file": "kanowit.jpg",
-        "commons": "kanowit.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Kluang",
-    "region": "Malaysia",
-    "lat": 2.03046,
-    "lon": 103.31689,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/my/media/coats/kluang.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:3c0998ea5ec5d2b7",
-    "alternatives": [
-      {
-        "file": "kluang.jpg",
-        "commons": "kluang.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Rompin",
-    "region": "Malaysia",
-    "lat": 2.7,
-    "lon": 102.5,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/my/media/coats/rompin.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:5d00233486154c63",
-    "alternatives": [
-      {
-        "file": "rompin.jpg",
-        "commons": "rompin.jpg"
-      }
-    ]
-  },
-  {
     "name": "Bukit Baru",
     "region": "Malaysia",
     "lat": 2.2,
@@ -3233,7 +3149,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:593x600:c2ef734805fb9316",
+    "contentHash": "jpg:514x520:e8b5a064672988a8",
     "alternatives": [
       {
         "file": "pasir-gudang.jpg",
@@ -3254,7 +3170,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:425x600:a8798d00d92cfcf9",
+    "contentHash": "jpg:368x520:075a1e807c769895",
     "alternatives": [
       {
         "file": "sandakan.jpg",
@@ -3275,7 +3191,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:575x600:dec9c1f865414778",
+    "contentHash": "jpg:498x520:6555786087459f9f",
     "alternatives": [
       {
         "file": "alma.jpg",
@@ -3296,11 +3212,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:575x600:dec9c1f865414778",
+    "contentHash": "jpg:498x520:6555786087459f9f",
     "alternatives": [
       {
         "file": "bagan-dalam.jpg",
         "commons": "bagan-dalam.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Batu Gajah",
+    "region": "Malaysia",
+    "lat": 4.48,
+    "lon": 101.04,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/my/media/coats/batu-gajah.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:b079d588d5c15fae",
+    "alternatives": [
+      {
+        "file": "batu-gajah.jpg",
+        "commons": "batu-gajah.jpg"
       }
     ]
   },
@@ -3359,7 +3296,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x385:b885b8bec0f0bef9",
+    "contentHash": "jpg:520x333:06fbc233f6c335ef",
     "alternatives": [
       {
         "file": "chukai.jpg",
@@ -3380,7 +3317,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x237:a9a5c6bb1f5bf1b5",
+    "contentHash": "jpg:520x205:813e69ab6123b8d4",
     "alternatives": [
       {
         "file": "d-island-puchong.jpg",
@@ -3401,11 +3338,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:570x600:33e27d35d4588181",
+    "contentHash": "jpg:494x520:5c447b620e3e8ddd",
     "alternatives": [
       {
         "file": "dabong.jpg",
         "commons": "dabong.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kanowit",
+    "region": "Malaysia",
+    "lat": 2.1,
+    "lon": 112.15,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/my/media/coats/kanowit.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:d4199b59a5bf22cf",
+    "alternatives": [
+      {
+        "file": "kanowit.jpg",
+        "commons": "kanowit.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kluang",
+    "region": "Malaysia",
+    "lat": 2.03046,
+    "lon": 103.31689,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/my/media/coats/kluang.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:06da0a8bde9b2296",
+    "alternatives": [
+      {
+        "file": "kluang.jpg",
+        "commons": "kluang.jpg"
       }
     ]
   },
@@ -3422,7 +3401,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:474x600:85e885f5d3db86c0",
+    "contentHash": "jpg:411x520:100e1eb5e8a3a5d0",
     "alternatives": [
       {
         "file": "kuala-nerang.jpg",
@@ -3443,7 +3422,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:571x600:379cffac47b54e1f",
+    "contentHash": "jpg:495x520:dca617260bf80005",
     "alternatives": [
       {
         "file": "kunak.jpg",
@@ -3464,7 +3443,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x337:4af070056c4981f6",
+    "contentHash": "jpg:520x292:c5a9868b7df7ed31",
     "alternatives": [
       {
         "file": "merbok.jpg",
@@ -3485,7 +3464,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x406:5357db695a85ce32",
+    "contentHash": "jpg:520x352:93f70b4d9ee7b863",
     "alternatives": [
       {
         "file": "mukah.jpg",
@@ -3506,7 +3485,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:575x600:dec9c1f865414778",
+    "contentHash": "jpg:498x520:6555786087459f9f",
     "alternatives": [
       {
         "file": "penanti.jpg",
@@ -3527,7 +3506,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:575x600:dec9c1f865414778",
+    "contentHash": "jpg:498x520:6555786087459f9f",
     "alternatives": [
       {
         "file": "permatang-pasir.jpg",
@@ -3578,6 +3557,27 @@
     ]
   },
   {
+    "name": "Rompin",
+    "region": "Malaysia",
+    "lat": 2.7,
+    "lon": 102.5,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/my/media/coats/rompin.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:54f141e1cbc74f39",
+    "alternatives": [
+      {
+        "file": "rompin.jpg",
+        "commons": "rompin.jpg"
+      }
+    ]
+  },
+  {
     "name": "Saratok",
     "region": "Malaysia",
     "lat": 1.74,
@@ -3611,7 +3611,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x399:090cc96510aa6978",
+    "contentHash": "jpg:520x346:0039bf7ab1ea4ac2",
     "alternatives": [
       {
         "file": "semporna.jpg",
@@ -3632,7 +3632,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:575x600:dec9c1f865414778",
+    "contentHash": "jpg:498x520:6555786087459f9f",
     "alternatives": [
       {
         "file": "taman-selayang-jaya.jpg",
@@ -3674,7 +3674,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:498x600:51d062ff6f4dc6ea",
+    "contentHash": "jpg:431x520:72b3b26c78644e0e",
     "alternatives": [
       {
         "file": "temerloh.jpg",

@@ -21,14 +21,6 @@
       {
         "file": "anchovy.alt3.svg",
         "commons": "anchovy.alt3.svg"
-      },
-      {
-        "file": "anchovy.alt4.svg",
-        "commons": "anchovy.alt4.svg"
-      },
-      {
-        "file": "anchovy.alt2.jpg",
-        "commons": "anchovy.alt2.jpg"
       }
     ]
   },
@@ -121,14 +113,6 @@
       {
         "file": "ocho-rios.alt3.jpg",
         "commons": "ocho-rios.alt3.jpg"
-      },
-      {
-        "file": "ocho-rios.alt2.jpg",
-        "commons": "ocho-rios.alt2.jpg"
-      },
-      {
-        "file": "ocho-rios.jpg",
-        "commons": "ocho-rios.jpg"
       }
     ]
   },
@@ -175,10 +159,6 @@
       {
         "file": "alexandria.svg",
         "commons": "alexandria.svg"
-      },
-      {
-        "file": "alexandria.alt2.svg",
-        "commons": "alexandria.alt2.svg"
       }
     ]
   },
@@ -309,14 +289,6 @@
       {
         "file": "islington.alt2.svg",
         "commons": "islington.alt2.svg"
-      },
-      {
-        "file": "islington.alt1.svg",
-        "commons": "islington.alt1.svg"
-      },
-      {
-        "file": "islington.alt5.jpg",
-        "commons": "islington.alt5.jpg"
       }
     ]
   },
@@ -405,14 +377,6 @@
       {
         "file": "stonehenge.svg",
         "commons": "stonehenge.svg"
-      },
-      {
-        "file": "stonehenge.alt4.jpg",
-        "commons": "stonehenge.alt4.jpg"
-      },
-      {
-        "file": "stonehenge.alt5.jpg",
-        "commons": "stonehenge.alt5.jpg"
       }
     ]
   },
@@ -429,95 +393,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:81c92b1f86a58a75",
+    "contentHash": "jpg:520x520:4b76b1b135ad2b7a",
     "alternatives": [
       {
         "file": "annotto-bay.jpg",
         "commons": "annotto-bay.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Ewarton",
-    "region": "Jamaica",
-    "lat": 18.17638889,
-    "lon": -77.08527778,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/jm/media/coats/ewarton.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:81c92b1f86a58a75",
-    "alternatives": [
-      {
-        "file": "ewarton.jpg",
-        "commons": "ewarton.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Linstead",
-    "region": "Jamaica",
-    "lat": 18.15,
-    "lon": -77.016666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/jm/media/coats/linstead.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:81c92b1f86a58a75",
-    "alternatives": [
-      {
-        "file": "linstead.jpg",
-        "commons": "linstead.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Lionel Town",
-    "region": "Jamaica",
-    "lat": 17.81007,
-    "lon": -77.24061,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/jm/media/coats/lionel-town.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:81c92b1f86a58a75",
-    "alternatives": [
-      {
-        "file": "lionel-town.jpg",
-        "commons": "lionel-town.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Oracabessa",
-    "region": "Jamaica",
-    "lat": 18.404722222,
-    "lon": -76.9475,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/jm/media/coats/oracabessa.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:81c92b1f86a58a75",
-    "alternatives": [
-      {
-        "file": "oracabessa.jpg",
-        "commons": "oracabessa.jpg"
       }
     ]
   },
@@ -534,7 +414,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x314:d1b76a5e629c28a8",
+    "contentHash": "jpg:520x272:2e926141667243ab",
     "alternatives": [
       {
         "file": "blak-riva.jpg",
@@ -568,6 +448,90 @@
     ]
   },
   {
+    "name": "Ewarton",
+    "region": "Jamaica",
+    "lat": 18.17638889,
+    "lon": -77.08527778,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/jm/media/coats/ewarton.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:4b76b1b135ad2b7a",
+    "alternatives": [
+      {
+        "file": "ewarton.jpg",
+        "commons": "ewarton.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Linstead",
+    "region": "Jamaica",
+    "lat": 18.15,
+    "lon": -77.016666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/jm/media/coats/linstead.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:4b76b1b135ad2b7a",
+    "alternatives": [
+      {
+        "file": "linstead.jpg",
+        "commons": "linstead.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Lionel Town",
+    "region": "Jamaica",
+    "lat": 17.81007,
+    "lon": -77.24061,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/jm/media/coats/lionel-town.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:4b76b1b135ad2b7a",
+    "alternatives": [
+      {
+        "file": "lionel-town.jpg",
+        "commons": "lionel-town.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Oracabessa",
+    "region": "Jamaica",
+    "lat": 18.404722222,
+    "lon": -76.9475,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/jm/media/coats/oracabessa.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:4b76b1b135ad2b7a",
+    "alternatives": [
+      {
+        "file": "oracabessa.jpg",
+        "commons": "oracabessa.jpg"
+      }
+    ]
+  },
+  {
     "name": "Porus",
     "region": "Jamaica",
     "lat": 18.03535,
@@ -580,7 +544,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:594x600:8b85e30edf13954c",
+    "contentHash": "jpg:514x520:7e393a2e815ce47e",
     "alternatives": [
       {
         "file": "porus.jpg",

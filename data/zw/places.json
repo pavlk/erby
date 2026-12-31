@@ -138,7 +138,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1ca0f1a5818143c2",
+    "contentHash": "svg:SVG:dc7cbf82c2cf4ce2",
     "alternatives": [
       {
         "file": "bromley.svg",
@@ -147,10 +147,6 @@
       {
         "file": "bromley.alt2.svg",
         "commons": "bromley.alt2.svg"
-      },
-      {
-        "file": "bromley.alt1.jpg",
-        "commons": "bromley.alt1.jpg"
       }
     ]
   },
@@ -197,10 +193,6 @@
       {
         "file": "commoner.svg",
         "commons": "commoner.svg"
-      },
-      {
-        "file": "commoner.alt1.jpg",
-        "commons": "commoner.alt1.jpg"
       }
     ]
   },
@@ -268,10 +260,6 @@
       {
         "file": "dunkirk.alt2.svg",
         "commons": "dunkirk.alt2.svg"
-      },
-      {
-        "file": "dunkirk.alt1.jpg",
-        "commons": "dunkirk.alt1.jpg"
       }
     ]
   },
@@ -406,10 +394,6 @@
       {
         "file": "order-of-friars-minor.alt1.svg",
         "commons": "order-of-friars-minor.alt1.svg"
-      },
-      {
-        "file": "order-of-friars-minor.alt2.jpg",
-        "commons": "order-of-friars-minor.alt2.jpg"
       }
     ]
   },
@@ -460,10 +444,6 @@
       {
         "file": "sango.svg",
         "commons": "sango.svg"
-      },
-      {
-        "file": "sango.alt1.jpg",
-        "commons": "sango.alt1.jpg"
       }
     ]
   },
@@ -514,52 +494,6 @@
       {
         "file": "zimbabwe.svg",
         "commons": "zimbabwe.svg"
-      },
-      {
-        "file": "zimbabwe.alt2.jpg",
-        "commons": "zimbabwe.alt2.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Mutare",
-    "region": "Zimbabwe",
-    "lat": -18.972777777,
-    "lon": 32.669444444,
-    "file": "",
-    "flagFile": "Mutare Flag.gif",
-    "tier": "town",
-    "localPath": "data/zw/media/coats/mutare.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:6966a60441e3c505",
-    "alternatives": [
-      {
-        "file": "mutare.jpg",
-        "commons": "mutare.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Chirundu",
-    "region": "Zimbabwe",
-    "lat": -16.04566944,
-    "lon": 28.86370278,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/zw/media/coats/chirundu.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:496d139d68397063",
-    "alternatives": [
-      {
-        "file": "chirundu.jpg",
-        "commons": "chirundu.jpg"
       }
     ]
   },
@@ -576,7 +510,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x348:0f2763a3e89cc19e",
+    "contentHash": "jpg:520x301:a8b9673cb246a58d",
     "alternatives": [
       {
         "file": "great-zimbabwe.alt1.jpg",
@@ -601,7 +535,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:255x600:2e503652e3f330d7",
+    "contentHash": "jpg:221x520:c4eccd91f91aec1d",
     "alternatives": [
       {
         "file": "gweru.jpg",
@@ -643,11 +577,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:483x600:ec817e83dd651fb8",
+    "contentHash": "jpg:418x520:6817f69c128493c7",
     "alternatives": [
       {
         "file": "masvingo.jpg",
         "commons": "masvingo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mutare",
+    "region": "Zimbabwe",
+    "lat": -18.972777777,
+    "lon": 32.669444444,
+    "file": "",
+    "flagFile": "Mutare Flag.gif",
+    "tier": "town",
+    "localPath": "data/zw/media/coats/mutare.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:0cd23c0ba8fa98a5",
+    "alternatives": [
+      {
+        "file": "mutare.jpg",
+        "commons": "mutare.jpg"
       }
     ]
   },
@@ -664,7 +619,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x591:153cf44afe015e77",
+    "contentHash": "jpg:520x512:f12ad439ea17498e",
     "alternatives": [
       {
         "file": "alaska.alt4.svg",
@@ -673,10 +628,6 @@
       {
         "file": "alaska.alt2.svg",
         "commons": "alaska.alt2.svg"
-      },
-      {
-        "file": "alaska.alt1.svg",
-        "commons": "alaska.alt1.svg"
       },
       {
         "file": "alaska.jpg",
@@ -697,7 +648,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "contentHash": "jpg:513x520:4f38e47b94e988cb",
     "alternatives": [
       {
         "file": "arcturus.jpg",
@@ -718,7 +669,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "contentHash": "jpg:513x520:4f38e47b94e988cb",
     "alternatives": [
       {
         "file": "battlefields.alt2.svg",
@@ -747,7 +698,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:570x600:9c8ef8dba09696c6",
+    "contentHash": "jpg:494x520:80a0d00f94ed085f",
     "alternatives": [
       {
         "file": "beatrice.alt5.svg",
@@ -756,10 +707,6 @@
       {
         "file": "beatrice.jpg",
         "commons": "beatrice.jpg"
-      },
-      {
-        "file": "beatrice.alt1.jpg",
-        "commons": "beatrice.alt1.jpg"
       }
     ]
   },
@@ -776,7 +723,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:592x600:de59e3e31afb04d6",
+    "contentHash": "jpg:513x520:4f38e47b94e988cb",
     "alternatives": [
       {
         "file": "caesar.jpg",
@@ -797,7 +744,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x313:29203aab62902166",
+    "contentHash": "jpg:520x271:60bdfd3c326d53e4",
     "alternatives": [
       {
         "file": "centenary.jpg",
@@ -818,11 +765,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:453x600:c41f5db01d3b00cf",
+    "contentHash": "jpg:392x520:ed24cab7ad7ca518",
     "alternatives": [
       {
         "file": "chiredzi.jpg",
         "commons": "chiredzi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Chirundu",
+    "region": "Zimbabwe",
+    "lat": -16.04566944,
+    "lon": 28.86370278,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/zw/media/coats/chirundu.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:aca9bf3df4186379",
+    "alternatives": [
+      {
+        "file": "chirundu.jpg",
+        "commons": "chirundu.jpg"
       }
     ]
   },
@@ -839,7 +807,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:376x600:7f25f540ceba789d",
+    "contentHash": "jpg:326x520:0316744199e5a34f",
     "alternatives": [
       {
         "file": "manama.jpg",
@@ -860,7 +828,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:408x600:84e2cec4015add86",
+    "contentHash": "jpg:353x520:9320035cb333fdfe",
     "alternatives": [
       {
         "file": "venice.jpg",
@@ -881,7 +849,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:504x600:f0b626a0d27fb308",
+    "contentHash": "jpg:437x520:7c264aaa57e1423a",
     "alternatives": [
       {
         "file": "zave.jpg",

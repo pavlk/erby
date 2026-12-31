@@ -1,9 +1,30 @@
 [
   {
+    "name": "El Pas de la Casa",
+    "region": "Encamp",
+    "lat": 42.543736111,
+    "lon": 1.733736111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ad/media/coats/el-pas-de-la-casa.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
+    "alternatives": [
+      {
+        "file": "el-pas-de-la-casa.alt1.svg",
+        "commons": "el-pas-de-la-casa.alt1.svg"
+      }
+    ]
+  },
+  {
     "name": "Encamp",
     "region": "Encamp",
-    "lat": 42.51666667,
-    "lon": 1.56666667,
+    "lat": 42.53474,
+    "lon": 1.58014,
     "file": "Escut d'Encamp.svg",
     "flagFile": "",
     "tier": "town",
@@ -21,14 +42,6 @@
       {
         "file": "encamp.alt3.svg",
         "commons": "encamp.alt3.svg"
-      },
-      {
-        "file": "encamp.alt2.svg",
-        "commons": "encamp.alt2.svg"
-      },
-      {
-        "file": "encamp.alt4.jpg",
-        "commons": "encamp.alt4.jpg"
       }
     ]
   },
@@ -37,14 +50,14 @@
     "region": "Ordino",
     "lat": 42.55623,
     "lon": 1.53319,
-    "file": "Escut d'Ordino.svg",
-    "flagFile": "Hypothetical flag of Ordino.svg",
+    "file": "",
+    "flagFile": "",
     "tier": "town",
     "localPath": "data/ad/media/coats/ordino.svg",
     "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
     "contentHash": "svg:SVG:68fa5adf59ef89af",
     "alternatives": [
       {
@@ -54,56 +67,31 @@
       {
         "file": "ordino.alt3.svg",
         "commons": "ordino.alt3.svg"
-      },
-      {
-        "file": "ordino.alt1.svg",
-        "commons": "ordino.alt1.svg"
-      },
-      {
-        "file": "ordino.alt4.jpg",
-        "commons": "ordino.alt4.jpg"
       }
     ]
   },
   {
-    "name": "el Pas de la Casa",
-    "region": "Encamp",
-    "lat": 42.543736111,
-    "lon": 1.733736111,
-    "file": "",
+    "name": "Andorra la Vella",
+    "region": "Andorra la Vella",
+    "lat": 42.507222222,
+    "lon": 1.522222222,
+    "file": "Emblem of Andorra la Vella.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ad/media/coats/el-pas-de-la-casa.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": [
       {
-        "file": "el-pas-de-la-casa.alt1.svg",
-        "commons": "el-pas-de-la-casa.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Canòlic",
-    "region": "Sant Julià de Lòria",
-    "lat": 42.47444444,
-    "lon": 1.45194444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ad/media/coats/canòlic.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
-    "alternatives": [
+        "file": "andorra-la-vella.alt6.svg",
+        "commons": "andorra-la-vella.alt6.svg"
+      },
       {
-        "file": "canòlic.svg",
-        "commons": "canòlic.svg"
+        "file": "andorra-la-vella.alt4.svg",
+        "commons": "andorra-la-vella.alt4.svg"
       }
     ]
   },
@@ -125,27 +113,6 @@
       {
         "file": "els-cortals-d-encamp.alt1.svg",
         "commons": "els-cortals-d-encamp.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Entremesaigües",
-    "region": "les Escaldes i Engordany",
-    "lat": 42.49771667,
-    "lon": 1.55791389,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ad/media/coats/entremesaigües.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
-    "alternatives": [
-      {
-        "file": "entremesaigües.svg",
-        "commons": "entremesaigües.svg"
       }
     ]
   },
@@ -221,31 +188,6 @@
       {
         "file": "sant-pere.alt1.svg",
         "commons": "sant-pere.alt1.svg"
-      },
-      {
-        "file": "sant-pere.svg",
-        "commons": "sant-pere.svg"
-      }
-    ]
-  },
-  {
-    "name": "Soldeu",
-    "region": "Canillo",
-    "lat": 42.576944444,
-    "lon": 1.667222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ad/media/coats/soldeu.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
-    "alternatives": [
-      {
-        "file": "soldeu.alt1.svg",
-        "commons": "soldeu.alt1.svg"
       }
     ]
   },
@@ -271,35 +213,6 @@
       {
         "file": "bisbat-d-urgell.alt1.svg",
         "commons": "bisbat-d-urgell.alt1.svg"
-      },
-      {
-        "file": "bisbat-d-urgell.svg",
-        "commons": "bisbat-d-urgell.svg"
-      },
-      {
-        "file": "bisbat-d-urgell.alt2.svg",
-        "commons": "bisbat-d-urgell.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "l'Aldosa de la Massana",
-    "region": "la Massana",
-    "lat": 42.54391,
-    "lon": 1.52289,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ad/media/coats/l-aldosa-de-la-massana.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
-    "alternatives": [
-      {
-        "file": "l-aldosa-de-la-massana.alt1.svg",
-        "commons": "l-aldosa-de-la-massana.alt1.svg"
       }
     ]
   },
@@ -350,14 +263,6 @@
       {
         "file": "andorra.alt3.svg",
         "commons": "andorra.alt3.svg"
-      },
-      {
-        "file": "andorra.alt2.jpg",
-        "commons": "andorra.alt2.jpg"
-      },
-      {
-        "file": "andorra.jpg",
-        "commons": "andorra.jpg"
       }
     ]
   },
@@ -406,183 +311,5 @@
         "commons": "la-massana.jpg"
       }
     ]
-  },
-  {
-    "name": "Andorra la Vella",
-    "region": "Andorra la Vella",
-    "lat": 42.507222222,
-    "lon": 1.522222222,
-    "file": "Emblem of Andorra la Vella.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": [
-      {
-        "file": "andorra-la-vella.alt6.svg",
-        "commons": "andorra-la-vella.alt6.svg"
-      },
-      {
-        "file": "andorra-la-vella.alt4.svg",
-        "commons": "andorra-la-vella.alt4.svg"
-      },
-      {
-        "file": "andorra-la-vella.alt3.jpg",
-        "commons": "andorra-la-vella.alt3.jpg"
-      },
-      {
-        "file": "andorra-la-vella.alt5.jpg",
-        "commons": "andorra-la-vella.alt5.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Aixàs",
-    "region": "Sant Julià de Lòria",
-    "lat": 42.48638889,
-    "lon": 1.46722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bordes d'Envalira",
-    "region": "Canillo",
-    "lat": 42.56666667,
-    "lon": 1.61666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Canillo",
-    "region": "Canillo",
-    "lat": 42.5664,
-    "lon": 1.59705,
-    "file": "Escut de Canillo.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": [
-      {
-        "file": "canillo.alt4.svg",
-        "commons": "canillo.alt4.svg"
-      },
-      {
-        "file": "canillo.alt1.svg",
-        "commons": "canillo.alt1.svg"
-      },
-      {
-        "file": "canillo.alt2.svg",
-        "commons": "canillo.alt2.svg"
-      },
-      {
-        "file": "canillo.alt3.svg",
-        "commons": "canillo.alt3.svg"
-      }
-    ]
-  },
-  {
-    "name": "El Pui",
-    "region": "Andorra",
-    "lat": 42.533333333,
-    "lon": 1.516666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "L'Armiana",
-    "region": "Canillo",
-    "lat": 42.53333333,
-    "lon": 1.56666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Les Bordes d'Envalira",
-    "region": "Canillo",
-    "lat": 42.55957958,
-    "lon": 1.685766728,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Puiol del Piu",
-    "region": "la Massana",
-    "lat": 42.5652,
-    "lon": 1.49159,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ràmio",
-    "region": "les Escaldes i Engordany",
-    "lat": 42.497397222,
-    "lon": 1.572605555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
   }
 ]

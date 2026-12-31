@@ -105,27 +105,6 @@
     ]
   },
   {
-    "name": "Tiyo",
-    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
-    "lat": 14.690833333,
-    "lon": 40.965555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/er/media/coats/tiyo.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:72be2f2517ce71a2",
-    "alternatives": [
-      {
-        "file": "tiyo.jpg",
-        "commons": "tiyo.jpg"
-      }
-    ]
-  },
-  {
     "name": "Logo Anseba",
     "region": "Eritrea",
     "lat": 15.3979,
@@ -138,7 +117,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x411:8f1bce3542bd29c5",
+    "contentHash": "jpg:520x356:d082e860a7298217",
     "alternatives": [
       {
         "file": "logo-anseba.jpg",
@@ -201,7 +180,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x413:dc35a7068cf15721",
+    "contentHash": "jpg:520x358:9172e0b41a849e55",
     "alternatives": [
       {
         "file": "ameli.alt3.svg",
@@ -210,10 +189,6 @@
       {
         "file": "ameli.alt2.jpg",
         "commons": "ameli.alt2.jpg"
-      },
-      {
-        "file": "ameli.alt1.jpg",
-        "commons": "ameli.alt1.jpg"
       },
       {
         "file": "ameli.jpg",
@@ -234,11 +209,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x433:40e061e6c6a5753f",
+    "contentHash": "jpg:520x375:0d72a485f4b8fc8d",
     "alternatives": [
       {
         "file": "bure.jpg",
         "commons": "bure.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tiyo",
+    "region": "ዞባ ደቡባዊ ቀይሕ ባሕሪ",
+    "lat": 14.690833333,
+    "lon": 40.965555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/er/media/coats/tiyo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:09d69ad8902d574c",
+    "alternatives": [
+      {
+        "file": "tiyo.jpg",
+        "commons": "tiyo.jpg"
       }
     ]
   },

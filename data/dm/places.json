@@ -12,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:ea6372205d4a81ae",
     "alternatives": [
       {
         "file": "roseau.svg",
@@ -126,14 +126,6 @@
       {
         "file": "dominica.alt1.svg",
         "commons": "dominica.alt1.svg"
-      },
-      {
-        "file": "dominica.alt3.svg",
-        "commons": "dominica.alt3.svg"
-      },
-      {
-        "file": "dominica.alt2.svg",
-        "commons": "dominica.alt2.svg"
       }
     ]
   },
@@ -150,7 +142,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:ea6372205d4a81ae",
     "alternatives": [
       {
         "file": "hampstead.svg",
@@ -327,27 +319,6 @@
     ]
   },
   {
-    "name": "Salisbury",
-    "region": "Saint Joseph Parish",
-    "lat": 15.43583333,
-    "lon": -61.43694444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dm/media/coats/salisbury.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:bb7a441068ce55e0",
-    "alternatives": [
-      {
-        "file": "salisbury.jpg",
-        "commons": "salisbury.jpg"
-      }
-    ]
-  },
-  {
     "name": "Portsmouth",
     "region": "Saint John Parish",
     "lat": 15.573611111,
@@ -369,6 +340,27 @@
       {
         "file": "portsmouth.jpg",
         "commons": "portsmouth.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Salisbury",
+    "region": "Saint Joseph Parish",
+    "lat": 15.43583333,
+    "lon": -61.43694444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/dm/media/coats/salisbury.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:3ecab97c128e755e",
+    "alternatives": [
+      {
+        "file": "salisbury.jpg",
+        "commons": "salisbury.jpg"
       }
     ]
   },

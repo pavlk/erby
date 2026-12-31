@@ -21,10 +21,6 @@
       {
         "file": "debe.alt2.jpg",
         "commons": "debe.alt2.jpg"
-      },
-      {
-        "file": "debe.alt1.jpg",
-        "commons": "debe.alt1.jpg"
       }
     ]
   },
@@ -92,14 +88,6 @@
       {
         "file": "saint-joseph.alt1.svg",
         "commons": "saint-joseph.alt1.svg"
-      },
-      {
-        "file": "saint-joseph.alt2.svg",
-        "commons": "saint-joseph.alt2.svg"
-      },
-      {
-        "file": "saint-joseph.alt4.svg",
-        "commons": "saint-joseph.alt4.svg"
       }
     ]
   },
@@ -129,6 +117,31 @@
     ]
   },
   {
+    "name": "San Fernando",
+    "region": "Trinidad and Tobago",
+    "lat": 10.283333333,
+    "lon": -61.466666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tt/media/coats/san-fernando.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:449x520:9ba9ea2b5fb6c0e4",
+    "alternatives": [
+      {
+        "file": "san-fernando.alt2.svg",
+        "commons": "san-fernando.alt2.svg"
+      },
+      {
+        "file": "san-fernando.jpg",
+        "commons": "san-fernando.jpg"
+      }
+    ]
+  },
+  {
     "name": "Siparia",
     "region": "Siparia Regional Corporation",
     "lat": 10.133333333,
@@ -141,7 +154,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:7b4f1191971031e9",
+    "contentHash": "jpg:520x520:35596ef87f948045",
     "alternatives": [
       {
         "file": "siparia.jpg",
@@ -162,40 +175,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:4c70d0e47e5b3839",
+    "contentHash": "jpg:520x520:dbab4e28f93bf25a",
     "alternatives": [
       {
         "file": "princes-town.jpg",
         "commons": "princes-town.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Fernando",
-    "region": "Trinidad and Tobago",
-    "lat": 10.283333333,
-    "lon": -61.466666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tt/media/coats/san-fernando.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:518x600:27332393dbe47a7c",
-    "alternatives": [
-      {
-        "file": "san-fernando.alt2.svg",
-        "commons": "san-fernando.alt2.svg"
-      },
-      {
-        "file": "san-fernando.jpg",
-        "commons": "san-fernando.jpg"
-      },
-      {
-        "file": "san-fernando.alt1.jpg",
-        "commons": "san-fernando.alt1.jpg"
       }
     ]
   },
@@ -233,7 +217,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:561x600:c24f207a6291aacd",
+    "contentHash": "jpg:486x520:36b3ec3c50d9f66a",
     "alternatives": [
       {
         "file": "valencia.alt7.svg",
@@ -242,10 +226,6 @@
       {
         "file": "valencia.alt1.svg",
         "commons": "valencia.alt1.svg"
-      },
-      {
-        "file": "valencia.alt3.svg",
-        "commons": "valencia.alt3.svg"
       },
       {
         "file": "valencia.jpg",
@@ -451,14 +431,6 @@
       {
         "file": "port-of-spain.alt3.svg",
         "commons": "port-of-spain.alt3.svg"
-      },
-      {
-        "file": "port-of-spain.alt2.svg",
-        "commons": "port-of-spain.alt2.svg"
-      },
-      {
-        "file": "port-of-spain.alt1.svg",
-        "commons": "port-of-spain.alt1.svg"
       }
     ]
   },

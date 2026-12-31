@@ -1020,7 +1020,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62003118b28abada",
+    "contentHash": "svg:SVG:80d5b5bd398bc376",
     "alternatives": [
       {
         "file": "q873377.svg",
@@ -1041,7 +1041,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f111a3eb64574605",
+    "contentHash": "svg:SVG:3a0cce0e44ec4d92",
     "alternatives": [
       {
         "file": "quezon-city.svg",
@@ -2007,7 +2007,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:136eeea443be87e3",
+    "contentHash": "jpg:520x520:3b480abd79f5a40e",
     "alternatives": [
       {
         "file": "davao-city.jpg",
@@ -2028,11 +2028,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:a5d28f41cc51d837",
+    "contentHash": "jpg:520x520:a79f288f0b3c1ebf",
     "alternatives": [
       {
         "file": "mandaluyong.jpg",
         "commons": "mandaluyong.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Q59799",
+    "region": "Philippines",
+    "lat": 14.083333333,
+    "lon": 121.183333333,
+    "file": "Sto Tomas Batangas city seal.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ph/media/coats/q59799.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:518x520:adb3b36582649452",
+    "alternatives": [
+      {
+        "file": "q59799.jpg",
+        "commons": "q59799.jpg"
       }
     ]
   },
@@ -2049,7 +2070,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:6522e390e1fe1b37",
+    "contentHash": "jpg:520x520:0c950c7ab29a964f",
     "alternatives": [
       {
         "file": "q75933.jpg",
@@ -2070,11 +2091,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:a2fa933ab6e4f77d",
+    "contentHash": "jpg:520x520:21400111d463958d",
     "alternatives": [
       {
         "file": "roxas-city.jpg",
         "commons": "roxas-city.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Juan",
+    "region": "Philippines",
+    "lat": 14.604,
+    "lon": 121.03,
+    "file": "Seal of San Juan, Metro Manila.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ph/media/coats/san-juan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x516:c59883d3e888375a",
+    "alternatives": [
+      {
+        "file": "san-juan.jpg",
+        "commons": "san-juan.jpg"
       }
     ]
   },
@@ -2091,7 +2133,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:e044e85214ab0ab4",
+    "contentHash": "jpg:520x520:05d3ca0dbfcacb3e",
     "alternatives": [
       {
         "file": "tacloban.jpg",
@@ -2112,116 +2154,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:37f4f903763a674d",
+    "contentHash": "jpg:520x520:4c0c02bf3a2adf9a",
     "alternatives": [
       {
         "file": "coronon.jpg",
         "commons": "coronon.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Doyong",
-    "region": "Philippines",
-    "lat": 15.972222222,
-    "lon": 120.353888888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ph/media/coats/doyong.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:e2f7ee59723cf244",
-    "alternatives": [
-      {
-        "file": "doyong.jpg",
-        "commons": "doyong.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Pangpang",
-    "region": "Philippines",
-    "lat": 15.938888888,
-    "lon": 120.309444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ph/media/coats/pangpang.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:6a05c64d241a896e",
-    "alternatives": [
-      {
-        "file": "pangpang.jpg",
-        "commons": "pangpang.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Pansol",
-    "region": "Philippines",
-    "lat": 13.886666666,
-    "lon": 121.243333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ph/media/coats/pansol.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:e2c1d6ce036778f4",
-    "alternatives": [
-      {
-        "file": "pansol.jpg",
-        "commons": "pansol.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Q59799",
-    "region": "Philippines",
-    "lat": 14.083333333,
-    "lon": 121.183333333,
-    "file": "Sto Tomas Batangas city seal.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ph/media/coats/q59799.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:598x600:48c6c1a075cda7db",
-    "alternatives": [
-      {
-        "file": "q59799.jpg",
-        "commons": "q59799.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Juan",
-    "region": "Philippines",
-    "lat": 14.604,
-    "lon": 121.03,
-    "file": "Seal of San Juan, Metro Manila.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ph/media/coats/san-juan.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x596:a55279b2aed3b98a",
-    "alternatives": [
-      {
-        "file": "san-juan.jpg",
-        "commons": "san-juan.jpg"
       }
     ]
   },
@@ -2238,11 +2175,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:437x600:f1a63baf30c6c631",
+    "contentHash": "jpg:378x520:f86253fc90923a10",
     "alternatives": [
       {
         "file": "dos-hermanas.jpg",
         "commons": "dos-hermanas.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Doyong",
+    "region": "Philippines",
+    "lat": 15.972222222,
+    "lon": 120.353888888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ph/media/coats/doyong.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:9b6bc9c4a2efbb57",
+    "alternatives": [
+      {
+        "file": "doyong.jpg",
+        "commons": "doyong.jpg"
       }
     ]
   },
@@ -2280,11 +2238,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:374x600:d8c6dd30dfbd9d05",
+    "contentHash": "jpg:324x520:8c9021ee41046fd9",
     "alternatives": [
       {
         "file": "montilla.jpg",
         "commons": "montilla.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Pangpang",
+    "region": "Philippines",
+    "lat": 15.938888888,
+    "lon": 120.309444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ph/media/coats/pangpang.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:5cc7fc2ebae7574f",
+    "alternatives": [
+      {
+        "file": "pangpang.jpg",
+        "commons": "pangpang.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Pansol",
+    "region": "Philippines",
+    "lat": 13.886666666,
+    "lon": 121.243333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ph/media/coats/pansol.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:64c646fc04922136",
+    "alternatives": [
+      {
+        "file": "pansol.jpg",
+        "commons": "pansol.jpg"
       }
     ]
   },

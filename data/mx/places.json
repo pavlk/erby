@@ -96,7 +96,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7f52b8b2751081a3",
+    "contentHash": "svg:SVG:b43bcea1117c3e0d",
     "alternatives": [
       {
         "file": "guanajuato.svg",
@@ -1671,7 +1671,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:394e60f3cb32bbab",
+    "contentHash": "svg:SVG:1275202c762e8916",
     "alternatives": [
       {
         "file": "la-plata.svg",
@@ -2595,7 +2595,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4159b0ef2bdf5744",
+    "contentHash": "svg:SVG:3bb6813e244bf7ce",
     "alternatives": [
       {
         "file": "riva-palacio.svg",
@@ -3486,69 +3486,6 @@
     ]
   },
   {
-    "name": "Real de Asientos",
-    "region": "Mexico",
-    "lat": 22.239722222,
-    "lon": -102.088888888,
-    "file": "Escudo Municipal Asientos Aguascalientes.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mx/media/coats/real-de-asientos.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:980f7589ddf96261",
-    "alternatives": [
-      {
-        "file": "real-de-asientos.jpg",
-        "commons": "real-de-asientos.jpg"
-      }
-    ]
-  },
-  {
-    "name": "El Vampiro",
-    "region": "Mexico",
-    "lat": 20.61722,
-    "lon": -97.39472,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mx/media/coats/el-vampiro.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:d6cdff9ffdecedb5",
-    "alternatives": [
-      {
-        "file": "el-vampiro.jpg",
-        "commons": "el-vampiro.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Saltillo",
-    "region": "Mexico",
-    "lat": 18.56833,
-    "lon": -96.53306,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mx/media/coats/saltillo.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:1ba4b60942f98d9a",
-    "alternatives": [
-      {
-        "file": "saltillo.jpg",
-        "commons": "saltillo.jpg"
-      }
-    ]
-  },
-  {
     "name": "Cabo San Lucas",
     "region": "Mexico",
     "lat": 22.894722222,
@@ -3561,7 +3498,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:535x600:e906bdcce84d02d8",
+    "contentHash": "jpg:463x520:df20664d4cb131ee",
     "alternatives": [
       {
         "file": "cabo-san-lucas.jpg",
@@ -3582,7 +3519,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:499x600:7036f9dc62353b7d",
+    "contentHash": "jpg:432x520:4ededd5db724534d",
     "alternatives": [
       {
         "file": "ciudad-de-mexico.jpg",
@@ -3601,9 +3538,9 @@
     "localPath": "data/mx/media/coats/culiacan.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:432x600:18b899888886536d",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:374x520:8c4aceb939884536",
     "alternatives": [
       {
         "file": "culiacan.jpg",
@@ -3624,7 +3561,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:471x600:9cdd92f1114a8261",
+    "contentHash": "jpg:408x520:5c43f67652c8b852",
     "alternatives": [
       {
         "file": "cordoba.jpg",
@@ -3645,11 +3582,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:512x600:89b9fd3003046f5f",
+    "contentHash": "jpg:443x520:d9f41edcf0b044a0",
     "alternatives": [
       {
         "file": "guadalupe.jpg",
         "commons": "guadalupe.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Real de Asientos",
+    "region": "Mexico",
+    "lat": 22.239722222,
+    "lon": -102.088888888,
+    "file": "Escudo Municipal Asientos Aguascalientes.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mx/media/coats/real-de-asientos.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:e18b8a821f7ae151",
+    "alternatives": [
+      {
+        "file": "real-de-asientos.jpg",
+        "commons": "real-de-asientos.jpg"
       }
     ]
   },
@@ -3666,7 +3624,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:393x600:75be507c18bee280",
+    "contentHash": "jpg:340x520:d27a59e920ed5a03",
     "alternatives": [
       {
         "file": "san-francisco-de-campeche.jpg",
@@ -3687,7 +3645,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:460x600:86bb3f5606c41c57",
+    "contentHash": "jpg:398x520:f9c7b3f62d699f3a",
     "alternatives": [
       {
         "file": "torreon.jpg",
@@ -3708,7 +3666,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:550x600:9bdb3e584a8d368f",
+    "contentHash": "jpg:476x520:7e5a8143a9ca52ec",
     "alternatives": [
       {
         "file": "vicente-guerrero.jpg",
@@ -3729,7 +3687,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:548x600:5c0f7a5954b28192",
+    "contentHash": "jpg:475x520:47dee56a9eb80d67",
     "alternatives": [
       {
         "file": "zacatecas.jpg",
@@ -3750,7 +3708,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:384x600:c4306c9149078554",
+    "contentHash": "jpg:332x520:15c0ed349e3b4bcf",
     "alternatives": [
       {
         "file": "absalon-castellanos-dominguez.jpg",
@@ -3771,7 +3729,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:594x600:43e68637aa5fe208",
+    "contentHash": "jpg:514x520:2de10763e717d25f",
     "alternatives": [
       {
         "file": "adolfo-lopez-mateos.jpg",
@@ -3792,7 +3750,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:499x600:7036f9dc62353b7d",
+    "contentHash": "jpg:432x520:4ededd5db724534d",
     "alternatives": [
       {
         "file": "adolfo-ruiz-cortines.jpg",
@@ -3813,7 +3771,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:499x600:7036f9dc62353b7d",
+    "contentHash": "jpg:432x520:4ededd5db724534d",
     "alternatives": [
       {
         "file": "colonia-guerrero.jpg",
@@ -3834,7 +3792,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:499x600:7036f9dc62353b7d",
+    "contentHash": "jpg:432x520:4ededd5db724534d",
     "alternatives": [
       {
         "file": "colonia-lindavista.jpg",
@@ -3855,11 +3813,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x321:c4c222f914189ed3",
+    "contentHash": "jpg:520x278:d6d18e63dd74a91c",
     "alternatives": [
       {
         "file": "el-trapiche.jpg",
         "commons": "el-trapiche.jpg"
+      }
+    ]
+  },
+  {
+    "name": "El Vampiro",
+    "region": "Mexico",
+    "lat": 20.61722,
+    "lon": -97.39472,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mx/media/coats/el-vampiro.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:50ef4bb5ca80f0a8",
+    "alternatives": [
+      {
+        "file": "el-vampiro.jpg",
+        "commons": "el-vampiro.jpg"
       }
     ]
   },
@@ -3876,7 +3855,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:516x600:edc3d125c7b0ab96",
+    "contentHash": "jpg:447x520:93ae26997bcb04c3",
     "alternatives": [
       {
         "file": "jerecuaro.jpg",
@@ -3918,7 +3897,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:328x600:399be20144d611c7",
+    "contentHash": "jpg:284x520:9ae8713f7e532f64",
     "alternatives": [
       {
         "file": "los-castros.jpg",
@@ -3939,7 +3918,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:383x600:f48dd085f2365b19",
+    "contentHash": "jpg:332x520:e00be2af238c133d",
     "alternatives": [
       {
         "file": "los-alamos.jpg",
@@ -3960,7 +3939,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:561x600:76dd3e40c5c4a89e",
+    "contentHash": "jpg:486x520:a64a7f15edf76c9b",
     "alternatives": [
       {
         "file": "municipio-de-san-salvador.jpg",
@@ -3981,11 +3960,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x218:c2c79580c851e83b",
+    "contentHash": "jpg:520x189:b555cc9b68aa287d",
     "alternatives": [
       {
         "file": "rio-grande.jpg",
         "commons": "rio-grande.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Saltillo",
+    "region": "Mexico",
+    "lat": 18.56833,
+    "lon": -96.53306,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/mx/media/coats/saltillo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:4eb71f76cd898c98",
+    "alternatives": [
+      {
+        "file": "saltillo.jpg",
+        "commons": "saltillo.jpg"
       }
     ]
   },
@@ -4023,7 +4023,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:594x600:b2e629a38d8eaa4d",
+    "contentHash": "jpg:514x520:0c3c5ab60fc21b0d",
     "alternatives": [
       {
         "file": "santa-paula.jpg",
@@ -4044,7 +4044,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x434:5a8fc01760e2b4f4",
+    "contentHash": "jpg:520x376:9d0b8f4484b23fcb",
     "alternatives": [
       {
         "file": "tamazula-de-victoria.jpg",
@@ -4065,7 +4065,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:499x600:7036f9dc62353b7d",
+    "contentHash": "jpg:432x520:4ededd5db724534d",
     "alternatives": [
       {
         "file": "viaducto-piedad.jpg",

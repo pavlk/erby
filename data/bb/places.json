@@ -222,7 +222,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:9deb9111cb34312c",
+    "contentHash": "jpg:520x520:f6523d066053dba2",
     "alternatives": [
       {
         "file": "brighton.alt2.svg",
@@ -231,10 +231,35 @@
       {
         "file": "brighton.jpg",
         "commons": "brighton.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Barbados",
+    "region": "Barbados",
+    "lat": 13.17,
+    "lon": -59.5525,
+    "file": "Coat of arms of Barbados (2).svg",
+    "flagFile": "Flag of Barbados.svg",
+    "tier": "village",
+    "localPath": "data/bb/media/coats/barbados.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:483x520:d5df6222c92447e1",
+    "alternatives": [
+      {
+        "file": "barbados.alt5.svg",
+        "commons": "barbados.alt5.svg"
       },
       {
-        "file": "brighton.alt1.jpg",
-        "commons": "brighton.alt1.jpg"
+        "file": "barbados.alt3.svg",
+        "commons": "barbados.alt3.svg"
+      },
+      {
+        "file": "barbados.jpg",
+        "commons": "barbados.jpg"
       }
     ]
   },
@@ -251,7 +276,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:ac133861504d2757",
+    "contentHash": "jpg:520x520:f5ce6446f82e7880",
     "alternatives": [
       {
         "file": "cambridge.jpg",
@@ -272,44 +297,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:dcf43217dce1f916",
+    "contentHash": "jpg:520x520:fea032e26fad1e89",
     "alternatives": [
       {
         "file": "clapham.jpg",
         "commons": "clapham.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Barbados",
-    "region": "Barbados",
-    "lat": 13.17,
-    "lon": -59.5525,
-    "file": "Coat of arms of Barbados (2).svg",
-    "flagFile": "Flag of Barbados.svg",
-    "tier": "village",
-    "localPath": "data/bb/media/coats/barbados.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:558x600:5049c9fde6e2425e",
-    "alternatives": [
-      {
-        "file": "barbados.alt5.svg",
-        "commons": "barbados.alt5.svg"
-      },
-      {
-        "file": "barbados.alt3.svg",
-        "commons": "barbados.alt3.svg"
-      },
-      {
-        "file": "barbados.alt1.jpg",
-        "commons": "barbados.alt1.jpg"
-      },
-      {
-        "file": "barbados.jpg",
-        "commons": "barbados.jpg"
       }
     ]
   },
@@ -326,7 +318,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:464x600:7fa01498de6d1846",
+    "contentHash": "jpg:402x520:9cafb96d9ba5f815",
     "alternatives": [
       {
         "file": "worthing.jpg",

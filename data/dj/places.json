@@ -46,10 +46,6 @@
       {
         "file": "anaba.svg",
         "commons": "anaba.svg"
-      },
-      {
-        "file": "anaba.alt1.jpg",
-        "commons": "anaba.alt1.jpg"
       }
     ]
   },
@@ -121,27 +117,6 @@
     ]
   },
   {
-    "name": "Bondara",
-    "region": "Dikhil",
-    "lat": 11.01666667,
-    "lon": 42.33333333,
-    "file": "Bondara-logo.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dj/media/coats/bondara.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x159:8e734a2a8a0483c0",
-    "alternatives": [
-      {
-        "file": "bondara.jpg",
-        "commons": "bondara.jpg"
-      }
-    ]
-  },
-  {
     "name": "Djibouti",
     "region": "région de Djibouti",
     "lat": 11.595,
@@ -154,7 +129,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:493x600:878ae7c8e3f9f209",
+    "contentHash": "jpg:427x520:d4dfb242c14efcc1",
     "alternatives": [
       {
         "file": "djibouti.jpg",
@@ -175,7 +150,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:468x600:56d1f310165f4209",
+    "contentHash": "jpg:405x520:3360b9eb383d12c1",
     "alternatives": [
       {
         "file": "andali.alt1.svg",
@@ -184,10 +159,6 @@
       {
         "file": "andali.jpg",
         "commons": "andali.jpg"
-      },
-      {
-        "file": "andali.alt2.jpg",
-        "commons": "andali.alt2.jpg"
       }
     ]
   },
@@ -213,18 +184,27 @@
       {
         "file": "waddi.alt3.jpg",
         "commons": "waddi.alt3.jpg"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Bondara",
+    "region": "Dikhil",
+    "lat": 11.01666667,
+    "lon": 42.33333333,
+    "file": "Bondara-logo.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/dj/media/coats/bondara.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:520x138:2c86b00098e762f9",
+    "alternatives": [
       {
-        "file": "waddi.alt4.jpg",
-        "commons": "waddi.alt4.jpg"
-      },
-      {
-        "file": "waddi.alt1.jpg",
-        "commons": "waddi.alt1.jpg"
-      },
-      {
-        "file": "waddi.jpg",
-        "commons": "waddi.jpg"
+        "file": "bondara.jpg",
+        "commons": "bondara.jpg"
       }
     ]
   },
