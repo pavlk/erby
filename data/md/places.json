@@ -1,5 +1,110 @@
 [
   {
+    "name": "Bender",
+    "region": "Moldavian Soviet Socialist Republic",
+    "lat": 46.833333333,
+    "lon": 29.483333333,
+    "file": "Coat of arms of Bendery.svg",
+    "flagFile": "Flag of Bendery District.svg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/bender.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f76ddaa81e1efbac",
+    "alternatives": [
+      {
+        "file": "bender.svg",
+        "commons": "bender.svg"
+      }
+    ]
+  },
+  {
+    "name": "Biruința",
+    "region": "Sîngerei District",
+    "lat": 47.816111111,
+    "lon": 28.068611111,
+    "file": "Stema orasului Biruinta.jpg",
+    "flagFile": "Drapelul orașului Biruința.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/biruința.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "biruința.svg",
+        "commons": "biruința.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bucovăț",
+    "region": "Strășeni District",
+    "lat": 47.188611111,
+    "lon": 28.456944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/md/media/coats/bucovăț.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "bucovăț.svg",
+        "commons": "bucovăț.svg"
+      }
+    ]
+  },
+  {
+    "name": "Chișinău",
+    "region": "Chișinău Municipality",
+    "lat": 47.022777777,
+    "lon": 28.835277777,
+    "file": "Coat of Arms of Chișinău.svg",
+    "flagFile": "Drapel Municipiul Chisinau.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/chișinău.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1f6406e64d94a928",
+    "alternatives": [
+      {
+        "file": "chișinău.svg",
+        "commons": "chișinău.svg"
+      }
+    ]
+  },
+  {
+    "name": "Cimișlia",
+    "region": "Cimișlia District",
+    "lat": 46.52,
+    "lon": 28.784166666,
+    "file": "Stema Cimislia, Moldova.jpg",
+    "flagFile": "Flag of Cimișlia.svg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/cimișlia.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "cimișlia.svg",
+        "commons": "cimișlia.svg"
+      }
+    ]
+  },
+  {
     "name": "Cricova",
     "region": "Municipiul Chișinău",
     "lat": 47.138888888,
@@ -26,7 +131,7 @@
   },
   {
     "name": "Cupcini",
-    "region": "Raionul Edineț",
+    "region": "Edineț District",
     "lat": 48.110833333,
     "lon": 27.385277777,
     "file": "Coat of Arms of Cupcini.svg",
@@ -50,8 +155,71 @@
     ]
   },
   {
+    "name": "Dondușeni",
+    "region": "Dondușeni District",
+    "lat": 48.224444444,
+    "lon": 27.585277777,
+    "file": "Stema Donduseni.jpg",
+    "flagFile": "Drapel Donduseni.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/dondușeni.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "dondușeni.svg",
+        "commons": "dondușeni.svg"
+      }
+    ]
+  },
+  {
+    "name": "Edineț",
+    "region": "Edineț District",
+    "lat": 48.168055555,
+    "lon": 27.305,
+    "file": "CoA of Edineț.gif",
+    "flagFile": "Flag of Edineț.svg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/edineț.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "edineț.svg",
+        "commons": "edineț.svg"
+      }
+    ]
+  },
+  {
+    "name": "Florești",
+    "region": "Florești District",
+    "lat": 47.893333333,
+    "lon": 28.301388888,
+    "file": "Coat of Arms of Florești.svg",
+    "flagFile": "Flag of Florești.svg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/florești.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "florești.svg",
+        "commons": "florești.svg"
+      }
+    ]
+  },
+  {
     "name": "Iargara",
-    "region": "Raionul Leova",
+    "region": "Leova District",
     "lat": 46.4275,
     "lon": 28.436666666,
     "file": "Stema orașului Iargara, Moldova.jpg",
@@ -71,8 +239,134 @@
     ]
   },
   {
+    "name": "Mărculești",
+    "region": "Florești District",
+    "lat": 47.868611111,
+    "lon": 28.2475,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/md/media/coats/mărculești.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "mărculești.svg",
+        "commons": "mărculești.svg"
+      }
+    ]
+  },
+  {
+    "name": "Rîșcani",
+    "region": "Rîșcani District",
+    "lat": 47.956088,
+    "lon": 27.553643,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/md/media/coats/rîșcani.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "rîșcani.svg",
+        "commons": "rîșcani.svg"
+      }
+    ]
+  },
+  {
+    "name": "Strășeni",
+    "region": "Strășeni District",
+    "lat": 47.141388888,
+    "lon": 28.610277777,
+    "file": "Stema Strășeni, Moldova.jpg",
+    "flagFile": "Drapel Strășeni, Moldova.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/strășeni.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "strășeni.svg",
+        "commons": "strășeni.svg"
+      }
+    ]
+  },
+  {
+    "name": "Stăuceni",
+    "region": "Chișinău Municipality",
+    "lat": 47.0875,
+    "lon": 28.870277777,
+    "file": "Stema Stauceni.jpg",
+    "flagFile": "Drapel Stauceni.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/stăuceni.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1f6406e64d94a928",
+    "alternatives": [
+      {
+        "file": "stăuceni.svg",
+        "commons": "stăuceni.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sîngera",
+    "region": "Chișinău Municipality",
+    "lat": 46.913055555,
+    "lon": 28.9775,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/md/media/coats/sîngera.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1f6406e64d94a928",
+    "alternatives": [
+      {
+        "file": "sîngera.svg",
+        "commons": "sîngera.svg"
+      }
+    ]
+  },
+  {
+    "name": "Sîngerei",
+    "region": "Sîngerei District",
+    "lat": 47.640555555,
+    "lon": 28.141944444,
+    "file": "Stema Singerei.png",
+    "flagFile": "Drapel Singerei.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/sîngerei.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "sîngerei.svg",
+        "commons": "sîngerei.svg"
+      }
+    ]
+  },
+  {
     "name": "Taraclia",
-    "region": "Raionul Taraclia",
+    "region": "Taraclia District",
     "lat": 45.9,
     "lon": 28.668888888,
     "file": "Stema orașului Taraclia, Moldova.jpg",
@@ -96,67 +390,1109 @@
     ]
   },
   {
-    "name": "Lunga",
-    "region": "Raionul Florești",
+    "name": "Tvardița",
+    "region": "Taraclia District",
+    "lat": 46.154722222,
+    "lon": 28.965555555,
+    "file": "Stema orașului Tvardița, Moldova.png",
+    "flagFile": "Drapelul orașului Tvardița, Moldova.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/tvardița.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "tvardița.svg",
+        "commons": "tvardița.svg"
+      }
+    ]
+  },
+  {
+    "name": "Vadul lui Vodă",
+    "region": "Chișinău Municipality",
+    "lat": 47.091666666,
+    "lon": 29.075555555,
+    "file": "Stema Vadul lui Voda.jpg",
+    "flagFile": "Drapel Vadul lui Voda.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/vadul-lui-vodă.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1f6406e64d94a928",
+    "alternatives": [
+      {
+        "file": "vadul-lui-vodă.svg",
+        "commons": "vadul-lui-vodă.svg"
+      }
+    ]
+  },
+  {
+    "name": "Șoldănești",
+    "region": "Șoldănești District",
+    "lat": 47.815277777,
+    "lon": 28.796666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/md/media/coats/șoldănești.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3b7574dc93aa7083",
+    "alternatives": [
+      {
+        "file": "șoldănești.svg",
+        "commons": "șoldănești.svg"
+      }
+    ]
+  },
+  {
+    "name": "Briceni",
+    "region": "Briceni District",
+    "lat": 48.362777777,
+    "lon": 27.085,
+    "file": "Stema Briceni.jpg",
+    "flagFile": "Flag of Briceni.svg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/briceni.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:340x520:cadd14e9cab0e2ac",
+    "alternatives": [
+      {
+        "file": "briceni.jpg",
+        "commons": "briceni.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bălți",
+    "region": "Bălți Municipality",
+    "lat": 47.761666666,
+    "lon": 27.928888888,
+    "file": "Coat of Arms of Balti.png",
+    "flagFile": "Flag of Bălți.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/bălți.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:500x600:1375c6ac039d79a0",
+    "alternatives": [
+      {
+        "file": "bălți.alt1.svg",
+        "commons": "bălți.alt1.svg"
+      },
+      {
+        "file": "bălți.alt1.jpg",
+        "commons": "bălți.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cahul",
+    "region": "Cahul District",
+    "lat": 45.9075,
+    "lon": 28.194444444,
+    "file": "CoA of Cahul.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/md/media/coats/cahul.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:437x520:ef8763cec33c69d0",
+    "alternatives": [
+      {
+        "file": "cahul.jpg",
+        "commons": "cahul.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Camenca",
+    "region": "Administrative-Territorial Units of the Left Bank of the Dniester",
+    "lat": 48.03333333,
+    "lon": 28.7,
+    "file": "Camenca PMR Wappen.jpg",
+    "flagFile": "Camenca PMR Flagge.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/camenca.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:8c77993a198d5b80",
+    "alternatives": [
+      {
+        "file": "camenca.alt1.svg",
+        "commons": "camenca.alt1.svg"
+      },
+      {
+        "file": "camenca.jpg",
+        "commons": "camenca.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cantemir",
+    "region": "Cantemir District",
+    "lat": 46.278055555,
+    "lon": 28.200833333,
+    "file": "Cantemir CoatOfArms.png",
+    "flagFile": "Cantemir Bandera.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/cantemir.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:322x520:d21d04f1f1226680",
+    "alternatives": [
+      {
+        "file": "cantemir.jpg",
+        "commons": "cantemir.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ceadîr-Lunga",
+    "region": "Gagauzia",
+    "lat": 46.055,
+    "lon": 28.830277777,
+    "file": "Gerb Çadır.png",
+    "flagFile": "Flag of Ceadîr-Lunga.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/ceadîr-lunga.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:402x600:63b0792d0c7e5007",
+    "alternatives": [
+      {
+        "file": "ceadîr-lunga.alt1.svg",
+        "commons": "ceadîr-lunga.alt1.svg"
+      },
+      {
+        "file": "ceadîr-lunga.alt1.jpg",
+        "commons": "ceadîr-lunga.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Codru",
+    "region": "Chișinău Municipality",
+    "lat": 46.975277777,
+    "lon": 28.819444444,
+    "file": "Stema Codru.jpg",
+    "flagFile": "Drapel Codru.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/codru.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:319x520:e058626b8f33396e",
+    "alternatives": [
+      {
+        "file": "codru.alt1.svg",
+        "commons": "codru.alt1.svg"
+      },
+      {
+        "file": "codru.jpg",
+        "commons": "codru.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Comrat",
+    "region": "Gagauzia",
+    "lat": 46.300277777,
+    "lon": 28.657222222,
+    "file": "Coat of arms of Comrat.png",
+    "flagFile": "Komrat flag.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/comrat.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:384x520:567ac481f4209688",
+    "alternatives": [
+      {
+        "file": "comrat.jpg",
+        "commons": "comrat.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Cornești",
+    "region": "Ungheni District",
+    "lat": 47.36924,
+    "lon": 27.99534,
+    "file": "Stema Cornesti, Moldova.jpg",
+    "flagFile": "Drapel Cornesti, Moldova.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/cornești.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:381x600:9c767bc21cc8f49b",
+    "alternatives": [
+      {
+        "file": "cornești.alt1.jpg",
+        "commons": "cornești.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Costești",
+    "region": "Rîșcani District",
     "lat": 47.858333333,
-    "lon": 28.219722222,
-    "file": "Stema Lunga, Moldova.jpg",
-    "flagFile": "Drapel Lunga, Moldova.png",
-    "tier": "village",
-    "localPath": "data/md/media/coats/lunga.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "lon": 27.258611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/md/media/coats/costești.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:508x600:201f7f0408347450",
     "alternatives": [
       {
-        "file": "lunga.svg",
-        "commons": "lunga.svg"
+        "file": "costești.alt1.jpg",
+        "commons": "costești.alt1.jpg"
       }
     ]
   },
   {
-    "name": "Manta",
-    "region": "Raionul Cahul",
-    "lat": 45.8,
-    "lon": 28.166666666,
-    "file": "Stema Manta, Moldova.jpg",
-    "flagFile": "Drapel Manta, Moldova.jpg",
-    "tier": "village",
-    "localPath": "data/md/media/coats/manta.svg",
-    "coatQuality": "noisy",
+    "name": "Criuleni",
+    "region": "Criuleni District",
+    "lat": 47.216666666,
+    "lon": 29.161388888,
+    "file": "Coat of arms of Criuleni.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/md/media/coats/criuleni.jpg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:379x600:3a61ee4fb263a989",
     "alternatives": [
       {
-        "file": "manta.svg",
-        "commons": "manta.svg"
+        "file": "criuleni.alt1.svg",
+        "commons": "criuleni.alt1.svg"
+      },
+      {
+        "file": "criuleni.alt1.jpg",
+        "commons": "criuleni.alt1.jpg"
       }
     ]
   },
   {
-    "name": "Palanca",
-    "region": "Raionul Ștefan Vodă",
-    "lat": 46.408611111,
-    "lon": 30.096111111,
-    "file": "Stema Palanca.jpg",
-    "flagFile": "Drapel Palanca.jpg",
-    "tier": "village",
-    "localPath": "data/md/media/coats/palanca.svg",
-    "coatQuality": "noisy",
+    "name": "Căinari",
+    "region": "Căușeni District",
+    "lat": 46.678888888,
+    "lon": 29.046111111,
+    "file": "Stema Cainari.jpg",
+    "flagFile": "Drapel Cainari.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/căinari.jpg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:373x600:5cee61bd9816f406",
     "alternatives": [
       {
-        "file": "palanca.svg",
-        "commons": "palanca.svg"
+        "file": "căinari.alt1.svg",
+        "commons": "căinari.alt1.svg"
+      },
+      {
+        "file": "căinari.jpg",
+        "commons": "căinari.jpg"
       }
     ]
+  },
+  {
+    "name": "Călărași",
+    "region": "Călărași District",
+    "lat": 47.254444444,
+    "lon": 28.308055555,
+    "file": "CoA of Călărași (Moldova).jpg",
+    "flagFile": "Flag of Călărași (Moldova).jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/călărași.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:454x600:0d8e028b9f1ca340",
+    "alternatives": [
+      {
+        "file": "călărași.alt1.svg",
+        "commons": "călărași.alt1.svg"
+      },
+      {
+        "file": "călărași.alt1.jpg",
+        "commons": "călărași.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Căușeni",
+    "region": "Căușeni District",
+    "lat": 46.644166666,
+    "lon": 29.413888888,
+    "file": "CoA of Căușeni.gif",
+    "flagFile": "Flag of Căușeni.gif",
+    "tier": "town",
+    "localPath": "data/md/media/coats/căușeni.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x474:e3d8f44627dd3bc5",
+    "alternatives": [
+      {
+        "file": "căușeni.alt1.svg",
+        "commons": "căușeni.alt1.svg"
+      },
+      {
+        "file": "căușeni.alt1.jpg",
+        "commons": "căușeni.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dnestrovsc",
+    "region": "Administrative-Territorial Units of the Left Bank of the Dniester",
+    "lat": 46.62222222,
+    "lon": 29.91333333,
+    "file": "Dnestrovsk gerb.gif",
+    "flagFile": "Dnestrovsk flag.GIF",
+    "tier": "town",
+    "localPath": "data/md/media/coats/dnestrovsc.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:372x520:022c6d61026bf7f0",
+    "alternatives": [
+      {
+        "file": "dnestrovsc.jpg",
+        "commons": "dnestrovsc.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Drochia",
+    "region": "Drochia District",
+    "lat": 48.030766,
+    "lon": 27.812643,
+    "file": "Stema Drochiei.jpg",
+    "flagFile": "Flag of Drochia.svg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/drochia.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:520x346:d18f2c9bbb5d896a",
+    "alternatives": [
+      {
+        "file": "drochia.alt1.svg",
+        "commons": "drochia.alt1.svg"
+      },
+      {
+        "file": "drochia.jpg",
+        "commons": "drochia.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dubăsari",
+    "region": "Dubăsari District",
+    "lat": 47.266666666,
+    "lon": 29.166666666,
+    "file": "Coat of arms of Dubossary.png",
+    "flagFile": "Flag of Dubossary.svg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/dubăsari.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:478x600:a7ec15936d8ff173",
+    "alternatives": [
+      {
+        "file": "dubăsari.alt1.svg",
+        "commons": "dubăsari.alt1.svg"
+      },
+      {
+        "file": "dubăsari.alt1.jpg",
+        "commons": "dubăsari.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Durlești",
+    "region": "Chișinău Municipality",
+    "lat": 47.017777777,
+    "lon": 28.7625,
+    "file": "Stema Durlesti.jpg",
+    "flagFile": "Drapel Durlesti.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/durlești.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:389x600:b5392488d9d62fe8",
+    "alternatives": [
+      {
+        "file": "durlești.alt2.svg",
+        "commons": "durlești.alt2.svg"
+      },
+      {
+        "file": "durlești.jpg",
+        "commons": "durlești.jpg"
+      },
+      {
+        "file": "durlești.alt1.jpg",
+        "commons": "durlești.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Fălești",
+    "region": "Beletsky Uyezd",
+    "lat": 47.573611111,
+    "lon": 27.709166666,
+    "file": "Stema Fălești.png",
+    "flagFile": "Falesti Drapel.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/fălești.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:381x600:23f3bf6f9bc32ebe",
+    "alternatives": [
+      {
+        "file": "fălești.alt2.jpg",
+        "commons": "fălești.alt2.jpg"
+      },
+      {
+        "file": "fălești.jpg",
+        "commons": "fălești.jpg"
+      },
+      {
+        "file": "fălești.alt1.jpg",
+        "commons": "fălești.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ghindești",
+    "region": "Sorokskij County",
+    "lat": 47.857777777,
+    "lon": 28.382777777,
+    "file": "Stema Ghindesti.jpg",
+    "flagFile": "Drapel Ghindesti.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/ghindești.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:372x600:7adc2860eaca735f",
+    "alternatives": [
+      {
+        "file": "ghindești.alt1.svg",
+        "commons": "ghindești.alt1.svg"
+      },
+      {
+        "file": "ghindești.jpg",
+        "commons": "ghindești.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Glodeni",
+    "region": "Glodeni District",
+    "lat": 47.770833333,
+    "lon": 27.514444444,
+    "file": "CoA of Glodeni city (Moldova).jpg",
+    "flagFile": "Flag of Glodeni city (Moldova).jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/glodeni.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:356x520:c417b7f2218fc214",
+    "alternatives": [
+      {
+        "file": "glodeni.jpg",
+        "commons": "glodeni.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Grigoriopol",
+    "region": "Moldova",
+    "lat": 47.15361111,
+    "lon": 29.29638889,
+    "file": "Coat of arms Grigoriopol.gif",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/md/media/coats/grigoriopol.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:450x520:c6c5dc5fbcc9dee7",
+    "alternatives": [
+      {
+        "file": "grigoriopol.jpg",
+        "commons": "grigoriopol.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Hîncești",
+    "region": "Hîncești District",
+    "lat": 46.825833333,
+    "lon": 28.593611111,
+    "file": "Stema Hancesti.png",
+    "flagFile": "Drapel Hancesti.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/hîncești.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x462:41c22e32ca087e5a",
+    "alternatives": [
+      {
+        "file": "hîncești.alt1.svg",
+        "commons": "hîncești.alt1.svg"
+      },
+      {
+        "file": "hîncești.alt1.jpg",
+        "commons": "hîncești.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ialoveni",
+    "region": "Ialoveni District",
+    "lat": 46.943055555,
+    "lon": 28.777777777,
+    "file": "Stema Ialoveni.jpg",
+    "flagFile": "Drapel Ialoveni.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/ialoveni.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:379x600:0f296e0e9ade6995",
+    "alternatives": [
+      {
+        "file": "ialoveni.alt1.svg",
+        "commons": "ialoveni.alt1.svg"
+      },
+      {
+        "file": "ialoveni.jpg",
+        "commons": "ialoveni.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Leova",
+    "region": "Leova District",
+    "lat": 46.478611111,
+    "lon": 28.255277777,
+    "file": "CoA of Leova.gif",
+    "flagFile": "Flag of Leova.gif",
+    "tier": "town",
+    "localPath": "data/md/media/coats/leova.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:332x520:45f9623a649c5e20",
+    "alternatives": [
+      {
+        "file": "leova.alt1.svg",
+        "commons": "leova.alt1.svg"
+      },
+      {
+        "file": "leova.jpg",
+        "commons": "leova.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Lipcani",
+    "region": "Briceni District",
+    "lat": 48.265277777,
+    "lon": 26.803888888,
+    "file": "Stema orașului Lipcani, Moldova.jpg",
+    "flagFile": "Drapelul orașului Lipcani, Moldova.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/lipcani.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:520x362:ca45899313f494e8",
+    "alternatives": [
+      {
+        "file": "lipcani.alt1.svg",
+        "commons": "lipcani.alt1.svg"
+      },
+      {
+        "file": "lipcani.jpg",
+        "commons": "lipcani.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Nisporeni",
+    "region": "Nisporeni District",
+    "lat": 47.081388888,
+    "lon": 28.178333333,
+    "file": "Stema Nisporeni.png",
+    "flagFile": "Drapel Nisporeni.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/nisporeni.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:329x520:2a250e61516ed61c",
+    "alternatives": [
+      {
+        "file": "nisporeni.alt3.svg",
+        "commons": "nisporeni.alt3.svg"
+      },
+      {
+        "file": "nisporeni.alt2.jpg",
+        "commons": "nisporeni.alt2.jpg"
+      },
+      {
+        "file": "nisporeni.jpg",
+        "commons": "nisporeni.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ocnița",
+    "region": "Ocnița District",
+    "lat": 48.416666666,
+    "lon": 27.483333333,
+    "file": "Stema orașului Ocnița, Moldova.png",
+    "flagFile": "Flag of Ocnița.gif",
+    "tier": "town",
+    "localPath": "data/md/media/coats/ocnița.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:386x600:aa45cb359f931744",
+    "alternatives": [
+      {
+        "file": "ocnița.alt2.svg",
+        "commons": "ocnița.alt2.svg"
+      },
+      {
+        "file": "ocnița.jpg",
+        "commons": "ocnița.jpg"
+      },
+      {
+        "file": "ocnița.alt1.jpg",
+        "commons": "ocnița.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Orhei",
+    "region": "Raionul Orhei",
+    "lat": 47.383055555,
+    "lon": 28.823055555,
+    "file": "Orhei CoA.png",
+    "flagFile": "Flag of Orhei.svg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/orhei.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x470:b080171b30f73033",
+    "alternatives": [
+      {
+        "file": "orhei.jpg",
+        "commons": "orhei.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Otaci",
+    "region": "Ocnița District",
+    "lat": 48.43,
+    "lon": 27.793888888,
+    "file": "CoA of Otaci.gif",
+    "flagFile": "Flag of Otaci.gif",
+    "tier": "town",
+    "localPath": "data/md/media/coats/otaci.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:317x520:e93bcfd678cd3fb3",
+    "alternatives": [
+      {
+        "file": "otaci.alt1.svg",
+        "commons": "otaci.alt1.svg"
+      },
+      {
+        "file": "otaci.jpg",
+        "commons": "otaci.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Rezina",
+    "region": "Rezina District",
+    "lat": 47.749166666,
+    "lon": 28.962222222,
+    "file": "CoA of Rezina.gif",
+    "flagFile": "Flag of Rezina.svg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/rezina.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:332x520:bd2604433048f771",
+    "alternatives": [
+      {
+        "file": "rezina.alt2.svg",
+        "commons": "rezina.alt2.svg"
+      },
+      {
+        "file": "rezina.alt1.jpg",
+        "commons": "rezina.alt1.jpg"
+      },
+      {
+        "file": "rezina.jpg",
+        "commons": "rezina.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Rîbnița",
+    "region": "Râbnița County",
+    "lat": 47.76638889,
+    "lon": 29.00055556,
+    "file": "Coat of Arms of Rîbnița.jpg",
+    "flagFile": "Flag of Rybnitsa.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/rîbnița.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:418x600:ded6488e7b89b584",
+    "alternatives": [
+      {
+        "file": "rîbnița.alt1.svg",
+        "commons": "rîbnița.alt1.svg"
+      },
+      {
+        "file": "rîbnița.alt1.jpg",
+        "commons": "rîbnița.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Slobozia",
+    "region": "Slobozia District",
+    "lat": 46.72527778,
+    "lon": 29.70777778,
+    "file": "Slobozia Coat-of-Arms.png",
+    "flagFile": "Flag Slobozia.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/slobozia.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:419x520:d5dc62a982f698a6",
+    "alternatives": [
+      {
+        "file": "slobozia.jpg",
+        "commons": "slobozia.jpg"
+      },
+      {
+        "file": "slobozia.alt2.jpg",
+        "commons": "slobozia.alt2.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Soroca",
+    "region": "Soroca District",
+    "lat": 48.155833333,
+    "lon": 28.2975,
+    "file": "Interbelic Soroca CoA.png",
+    "flagFile": "Flag of Soroca city.png",
+    "tier": "town",
+    "localPath": "data/md/media/coats/soroca.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:351x520:c8820424995361c0",
+    "alternatives": [
+      {
+        "file": "soroca.alt1.svg",
+        "commons": "soroca.alt1.svg"
+      },
+      {
+        "file": "soroca.jpg",
+        "commons": "soroca.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Telenești",
+    "region": "Telenești District",
+    "lat": 47.499722222,
+    "lon": 28.365555555,
+    "file": "Stema or. Telenesti, Moldova.jpg",
+    "flagFile": "Drapelul or. Telenesti, Moldova.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/telenești.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:377x600:c505bb6201d8acc5",
+    "alternatives": [
+      {
+        "file": "telenești.alt1.svg",
+        "commons": "telenești.alt1.svg"
+      },
+      {
+        "file": "telenești.jpg",
+        "commons": "telenești.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Vatra",
+    "region": "Chișinău Municipality",
+    "lat": 47.073888888,
+    "lon": 28.735,
+    "file": "Stema Vatra.jpg",
+    "flagFile": "Drapel Vatra.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/vatra.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:326x520:33550c6772e39c88",
+    "alternatives": [
+      {
+        "file": "vatra.alt1.svg",
+        "commons": "vatra.alt1.svg"
+      },
+      {
+        "file": "vatra.jpg",
+        "commons": "vatra.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Vulcănești",
+    "region": "Vulcănești District",
+    "lat": 45.684166666,
+    "lon": 28.402777777,
+    "file": "Valkaneş gerbı.gif",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/md/media/coats/vulcănești.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:435x600:85c2e02e88efa99a",
+    "alternatives": [
+      {
+        "file": "vulcănești.alt1.svg",
+        "commons": "vulcănești.alt1.svg"
+      },
+      {
+        "file": "vulcănești.alt1.jpg",
+        "commons": "vulcănești.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ștefan Vodă",
+    "region": "Ștefan Vodă District",
+    "lat": 46.515277777,
+    "lon": 29.663055555,
+    "file": "Ștefan Vodă (stema).png",
+    "flagFile": "Ștefan Vodă,drapel.jpg",
+    "tier": "town",
+    "localPath": "data/md/media/coats/ștefan-vodă.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:442x600:c3216ddc316d3c1b",
+    "alternatives": [
+      {
+        "file": "ștefan-vodă.alt1.svg",
+        "commons": "ștefan-vodă.alt1.svg"
+      },
+      {
+        "file": "ștefan-vodă.alt1.jpg",
+        "commons": "ștefan-vodă.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Anenii Noi",
+    "region": "Anenii Noi District",
+    "lat": 46.881666666,
+    "lon": 29.230833333,
+    "file": "Stema Anenii Noi.jpg",
+    "flagFile": "Flag of Anenii Noi.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Basarabeasca",
+    "region": "Basarabeasca District",
+    "lat": 46.333611111,
+    "lon": 28.961388888,
+    "file": "Stema Basarabeasca, Moldova.jpg",
+    "flagFile": "Drapel Basarabeasca, Moldova.jpg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Crasnoe",
+    "region": "Administrative-Territorial Units of the Left Bank of the Dniester",
+    "lat": 46.6513889,
+    "lon": 29.80472223,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Frunză",
+    "region": "Ocnița District",
+    "lat": 48.4075,
+    "lon": 27.598611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Maiac",
+    "region": "Administrative-Territorial Units of the Left Bank of the Dniester",
+    "lat": 47.2375,
+    "lon": 29.385833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "New Tiraspol",
+    "region": "Administrative-Territorial Units of the Left Bank of the Dniester",
+    "lat": 46.8319,
+    "lon": 29.5767,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ungheni",
+    "region": "Ungheni District",
+    "lat": 47.204166666,
+    "lon": 27.795833333,
+    "file": "Stema Ungheni.png",
+    "flagFile": "Bandera Ungheni.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Podolia",
@@ -259,31 +1595,6 @@
     ]
   },
   {
-    "name": "Republica Moldova",
-    "region": "Moldova",
-    "lat": 47.25,
-    "lon": 28.516667,
-    "file": "Coat of arms of Moldova.svg",
-    "flagFile": "Flag of Moldova.svg",
-    "tier": "village",
-    "localPath": "data/md/media/coats/republica-moldova.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3b7574dc93aa7083",
-    "alternatives": [
-      {
-        "file": "republica-moldova.svg",
-        "commons": "republica-moldova.svg"
-      },
-      {
-        "file": "republica-moldova.alt4.svg",
-        "commons": "republica-moldova.alt4.svg"
-      }
-    ]
-  },
-  {
     "name": "Tiraspol",
     "region": "Republica Moldova",
     "lat": 46.85,
@@ -305,457 +1616,6 @@
       {
         "file": "tiraspol.svg",
         "commons": "tiraspol.svg"
-      }
-    ]
-  },
-  {
-    "name": "Briceni",
-    "region": "Raionul Briceni",
-    "lat": 48.362777777,
-    "lon": 27.085,
-    "file": "Stema Briceni.jpg",
-    "flagFile": "Flag of Briceni.svg",
-    "tier": "town",
-    "localPath": "data/md/media/coats/briceni.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:340x520:cadd14e9cab0e2ac",
-    "alternatives": [
-      {
-        "file": "briceni.jpg",
-        "commons": "briceni.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Cahul",
-    "region": "Raionul Cahul",
-    "lat": 45.9075,
-    "lon": 28.194444444,
-    "file": "CoA of Cahul.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/md/media/coats/cahul.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:437x520:ef8763cec33c69d0",
-    "alternatives": [
-      {
-        "file": "cahul.jpg",
-        "commons": "cahul.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Camenca",
-    "region": "raionul Camenca",
-    "lat": 48.03333333,
-    "lon": 28.7,
-    "file": "Camenca PMR Wappen.jpg",
-    "flagFile": "Camenca PMR Flagge.jpg",
-    "tier": "town",
-    "localPath": "data/md/media/coats/camenca.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:8c77993a198d5b80",
-    "alternatives": [
-      {
-        "file": "camenca.alt1.svg",
-        "commons": "camenca.alt1.svg"
-      },
-      {
-        "file": "camenca.jpg",
-        "commons": "camenca.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Cantemir",
-    "region": "Raionul Cantemir",
-    "lat": 46.278055555,
-    "lon": 28.200833333,
-    "file": "Cantemir CoatOfArms.png",
-    "flagFile": "Cantemir Bandera.png",
-    "tier": "town",
-    "localPath": "data/md/media/coats/cantemir.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:322x520:d21d04f1f1226680",
-    "alternatives": [
-      {
-        "file": "cantemir.jpg",
-        "commons": "cantemir.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Codru",
-    "region": "Municipiul Chișinău",
-    "lat": 46.975277777,
-    "lon": 28.819444444,
-    "file": "Stema Codru.jpg",
-    "flagFile": "Drapel Codru.jpg",
-    "tier": "town",
-    "localPath": "data/md/media/coats/codru.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:319x520:e058626b8f33396e",
-    "alternatives": [
-      {
-        "file": "codru.alt1.svg",
-        "commons": "codru.alt1.svg"
-      },
-      {
-        "file": "codru.jpg",
-        "commons": "codru.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Comrat",
-    "region": "Găgăuzia",
-    "lat": 46.300277777,
-    "lon": 28.657222222,
-    "file": "Coat of arms of Comrat.png",
-    "flagFile": "Komrat flag.png",
-    "tier": "town",
-    "localPath": "data/md/media/coats/comrat.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:384x520:567ac481f4209688",
-    "alternatives": [
-      {
-        "file": "comrat.jpg",
-        "commons": "comrat.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Dnestrovsc",
-    "region": "raionul Slobozia",
-    "lat": 46.62222222,
-    "lon": 29.91333333,
-    "file": "Dnestrovsk gerb.gif",
-    "flagFile": "Dnestrovsk flag.GIF",
-    "tier": "town",
-    "localPath": "data/md/media/coats/dnestrovsc.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:372x520:022c6d61026bf7f0",
-    "alternatives": [
-      {
-        "file": "dnestrovsc.jpg",
-        "commons": "dnestrovsc.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Drochia",
-    "region": "Raionul Drochia",
-    "lat": 48.030766,
-    "lon": 27.812643,
-    "file": "Stema Drochiei.jpg",
-    "flagFile": "Flag of Drochia.svg",
-    "tier": "town",
-    "localPath": "data/md/media/coats/drochia.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x346:d18f2c9bbb5d896a",
-    "alternatives": [
-      {
-        "file": "drochia.alt1.svg",
-        "commons": "drochia.alt1.svg"
-      },
-      {
-        "file": "drochia.jpg",
-        "commons": "drochia.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Glodeni",
-    "region": "Raionul Glodeni",
-    "lat": 47.770833333,
-    "lon": 27.514444444,
-    "file": "CoA of Glodeni city (Moldova).jpg",
-    "flagFile": "Flag of Glodeni city (Moldova).jpg",
-    "tier": "town",
-    "localPath": "data/md/media/coats/glodeni.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:356x520:c417b7f2218fc214",
-    "alternatives": [
-      {
-        "file": "glodeni.jpg",
-        "commons": "glodeni.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Grigoriopol",
-    "region": "raionul Grigoriopol",
-    "lat": 47.15361111,
-    "lon": 29.29638889,
-    "file": "Coat of arms Grigoriopol.gif",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/md/media/coats/grigoriopol.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:c6c5dc5fbcc9dee7",
-    "alternatives": [
-      {
-        "file": "grigoriopol.jpg",
-        "commons": "grigoriopol.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Leova",
-    "region": "uezdul Ismail",
-    "lat": 46.478611111,
-    "lon": 28.255277777,
-    "file": "CoA of Leova.gif",
-    "flagFile": "Flag of Leova.gif",
-    "tier": "town",
-    "localPath": "data/md/media/coats/leova.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:332x520:45f9623a649c5e20",
-    "alternatives": [
-      {
-        "file": "leova.alt1.svg",
-        "commons": "leova.alt1.svg"
-      },
-      {
-        "file": "leova.jpg",
-        "commons": "leova.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Lipcani",
-    "region": "Raionul Briceni",
-    "lat": 48.265277777,
-    "lon": 26.803888888,
-    "file": "Stema orașului Lipcani, Moldova.jpg",
-    "flagFile": "Drapelul orașului Lipcani, Moldova.jpg",
-    "tier": "town",
-    "localPath": "data/md/media/coats/lipcani.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x362:ca45899313f494e8",
-    "alternatives": [
-      {
-        "file": "lipcani.alt1.svg",
-        "commons": "lipcani.alt1.svg"
-      },
-      {
-        "file": "lipcani.jpg",
-        "commons": "lipcani.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Nisporeni",
-    "region": "Raionul Nisporeni",
-    "lat": 47.081388888,
-    "lon": 28.178333333,
-    "file": "Stema Nisporeni.png",
-    "flagFile": "Drapel Nisporeni.png",
-    "tier": "town",
-    "localPath": "data/md/media/coats/nisporeni.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:329x520:2a250e61516ed61c",
-    "alternatives": [
-      {
-        "file": "nisporeni.alt3.svg",
-        "commons": "nisporeni.alt3.svg"
-      },
-      {
-        "file": "nisporeni.alt2.jpg",
-        "commons": "nisporeni.alt2.jpg"
-      },
-      {
-        "file": "nisporeni.jpg",
-        "commons": "nisporeni.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Orhei",
-    "region": "Raionul Orhei",
-    "lat": 47.383055555,
-    "lon": 28.823055555,
-    "file": "Orhei CoA.png",
-    "flagFile": "Flag of Orhei.svg",
-    "tier": "town",
-    "localPath": "data/md/media/coats/orhei.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x470:b080171b30f73033",
-    "alternatives": [
-      {
-        "file": "orhei.jpg",
-        "commons": "orhei.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Otaci",
-    "region": "uezdul Soroca",
-    "lat": 48.43,
-    "lon": 27.793888888,
-    "file": "CoA of Otaci.gif",
-    "flagFile": "Flag of Otaci.gif",
-    "tier": "town",
-    "localPath": "data/md/media/coats/otaci.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:317x520:e93bcfd678cd3fb3",
-    "alternatives": [
-      {
-        "file": "otaci.alt1.svg",
-        "commons": "otaci.alt1.svg"
-      },
-      {
-        "file": "otaci.jpg",
-        "commons": "otaci.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Rezina",
-    "region": "Raionul Rezina",
-    "lat": 47.749166666,
-    "lon": 28.962222222,
-    "file": "CoA of Rezina.gif",
-    "flagFile": "Flag of Rezina.svg",
-    "tier": "town",
-    "localPath": "data/md/media/coats/rezina.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:332x520:bd2604433048f771",
-    "alternatives": [
-      {
-        "file": "rezina.alt2.svg",
-        "commons": "rezina.alt2.svg"
-      },
-      {
-        "file": "rezina.alt1.jpg",
-        "commons": "rezina.alt1.jpg"
-      },
-      {
-        "file": "rezina.jpg",
-        "commons": "rezina.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Slobozia",
-    "region": "raionul Slobozia",
-    "lat": 46.72527778,
-    "lon": 29.70777778,
-    "file": "Slobozia Coat-of-Arms.png",
-    "flagFile": "Flag Slobozia.png",
-    "tier": "town",
-    "localPath": "data/md/media/coats/slobozia.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:419x520:d5dc62a982f698a6",
-    "alternatives": [
-      {
-        "file": "slobozia.jpg",
-        "commons": "slobozia.jpg"
-      },
-      {
-        "file": "slobozia.alt2.jpg",
-        "commons": "slobozia.alt2.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Soroca",
-    "region": "Raionul Soroca",
-    "lat": 48.155833333,
-    "lon": 28.2975,
-    "file": "Interbelic Soroca CoA.png",
-    "flagFile": "Flag of Soroca city.png",
-    "tier": "town",
-    "localPath": "data/md/media/coats/soroca.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:351x520:c8820424995361c0",
-    "alternatives": [
-      {
-        "file": "soroca.alt1.svg",
-        "commons": "soroca.alt1.svg"
-      },
-      {
-        "file": "soroca.jpg",
-        "commons": "soroca.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Vatra",
-    "region": "Municipiul Chișinău",
-    "lat": 47.073888888,
-    "lon": 28.735,
-    "file": "Stema Vatra.jpg",
-    "flagFile": "Drapel Vatra.jpg",
-    "tier": "town",
-    "localPath": "data/md/media/coats/vatra.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:326x520:33550c6772e39c88",
-    "alternatives": [
-      {
-        "file": "vatra.alt1.svg",
-        "commons": "vatra.alt1.svg"
-      },
-      {
-        "file": "vatra.jpg",
-        "commons": "vatra.jpg"
       }
     ]
   },
@@ -2214,2688 +3074,5 @@
         "commons": "zberoaia.alt1.jpg"
       }
     ]
-  },
-  {
-    "name": "Anenii Noi",
-    "region": "Raionul Anenii Noi",
-    "lat": 46.881666666,
-    "lon": 29.230833333,
-    "file": "Stema Anenii Noi.jpg",
-    "flagFile": "Flag of Anenii Noi.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Basarabeasca",
-    "region": "Raionul Basarabeasca",
-    "lat": 46.333611111,
-    "lon": 28.961388888,
-    "file": "Stema Basarabeasca, Moldova.jpg",
-    "flagFile": "Drapel Basarabeasca, Moldova.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Biruința",
-    "region": "Raionul Sîngerei",
-    "lat": 47.816111111,
-    "lon": 28.068611111,
-    "file": "Stema orasului Biruinta.jpg",
-    "flagFile": "Drapelul orașului Biruința.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bucovăț",
-    "region": "Raionul Strășeni",
-    "lat": 47.188611111,
-    "lon": 28.456944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bălți",
-    "region": "Municipiul Bălți",
-    "lat": 47.761666666,
-    "lon": 27.928888888,
-    "file": "Coat of Arms of Balti.png",
-    "flagFile": "Flag of Bălți.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ceadîr-Lunga",
-    "region": "Găgăuzia",
-    "lat": 46.055,
-    "lon": 28.830277777,
-    "file": "Gerb Çadır.png",
-    "flagFile": "Flag of Ceadîr-Lunga.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Chișinău",
-    "region": "Municipiul Chișinău",
-    "lat": 47.022777777,
-    "lon": 28.835277777,
-    "file": "Coat of Arms of Chișinău.svg",
-    "flagFile": "Drapel Municipiul Chisinau.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cimișlia",
-    "region": "Raionul Cimișlia",
-    "lat": 46.52,
-    "lon": 28.784166666,
-    "file": "Stema Cimislia, Moldova.jpg",
-    "flagFile": "Flag of Cimișlia.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cornești",
-    "region": "Raionul Ungheni",
-    "lat": 47.36924,
-    "lon": 27.99534,
-    "file": "Stema Cornesti, Moldova.jpg",
-    "flagFile": "Drapel Cornesti, Moldova.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Costești",
-    "region": "Raionul Ialoveni",
-    "lat": 46.867777777,
-    "lon": 28.802222222,
-    "file": "Stema Costesti Ialoveni.jpg",
-    "flagFile": "Drapel Costesti Ialoveni.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Crasnoe",
-    "region": "Unitățile administrativ-teritoriale din stînga Nistrului",
-    "lat": 46.6513889,
-    "lon": 29.80472223,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Criuleni",
-    "region": "Raionul Criuleni",
-    "lat": 47.216666666,
-    "lon": 29.161388888,
-    "file": "Coat of arms of Criuleni.jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Căinari",
-    "region": "Raionul Căușeni",
-    "lat": 46.678888888,
-    "lon": 29.046111111,
-    "file": "Stema Cainari.jpg",
-    "flagFile": "Drapel Cainari.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Călărași",
-    "region": "Raionul Călărași",
-    "lat": 47.254444444,
-    "lon": 28.308055555,
-    "file": "CoA of Călărași (Moldova).jpg",
-    "flagFile": "Flag of Călărași (Moldova).jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Căușeni",
-    "region": "Raionul Căușeni",
-    "lat": 46.644166666,
-    "lon": 29.413888888,
-    "file": "CoA of Căușeni.gif",
-    "flagFile": "Flag of Căușeni.gif",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dondușeni",
-    "region": "Raionul Dondușeni",
-    "lat": 48.224444444,
-    "lon": 27.585277777,
-    "file": "Stema Donduseni.jpg",
-    "flagFile": "Drapel Donduseni.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dubăsari",
-    "region": "raionul Dubăsari",
-    "lat": 47.266666666,
-    "lon": 29.166666666,
-    "file": "Coat of arms of Dubossary.png",
-    "flagFile": "Flag of Dubossary.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Durlești",
-    "region": "Municipiul Chișinău",
-    "lat": 47.017777777,
-    "lon": 28.7625,
-    "file": "Stema Durlesti.jpg",
-    "flagFile": "Drapel Durlesti.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Edineț",
-    "region": "Raionul Edineț",
-    "lat": 48.168055555,
-    "lon": 27.305,
-    "file": "CoA of Edineț.gif",
-    "flagFile": "Flag of Edineț.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Florești",
-    "region": "Raionul Florești",
-    "lat": 47.893333333,
-    "lon": 28.301388888,
-    "file": "Coat of Arms of Florești.svg",
-    "flagFile": "Flag of Florești.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Frunză",
-    "region": "Raionul Ocnița",
-    "lat": 48.4075,
-    "lon": 27.598611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Fălești",
-    "region": "județul Bălți",
-    "lat": 47.573611111,
-    "lon": 27.709166666,
-    "file": "Stema Fălești.png",
-    "flagFile": "Falesti Drapel.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ghindești",
-    "region": "uezdul Soroca",
-    "lat": 47.857777777,
-    "lon": 28.382777777,
-    "file": "Stema Ghindesti.jpg",
-    "flagFile": "Drapel Ghindesti.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Hîncești",
-    "region": "județul Chișinău",
-    "lat": 46.825833333,
-    "lon": 28.593611111,
-    "file": "Stema Hancesti.png",
-    "flagFile": "Drapel Hancesti.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ialoveni",
-    "region": "Raionul Ialoveni",
-    "lat": 46.943055555,
-    "lon": 28.777777777,
-    "file": "Stema Ialoveni.jpg",
-    "flagFile": "Drapel Ialoveni.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Maiac",
-    "region": "Unitățile administrativ-teritoriale din stînga Nistrului",
-    "lat": 47.2375,
-    "lon": 29.385833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mărculești",
-    "region": "Raionul Florești",
-    "lat": 47.868611111,
-    "lon": 28.2475,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ocnița",
-    "region": "Raionul Ocnița",
-    "lat": 48.385277777,
-    "lon": 27.439166666,
-    "file": "Stema Ocnita, Moldova.jpg",
-    "flagFile": "Drapel Ocnita, Moldova.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Rîbnița",
-    "region": "Unitățile administrativ-teritoriale din stînga Nistrului",
-    "lat": 47.76638889,
-    "lon": 29.00055556,
-    "file": "Coat of Arms of Rîbnița.jpg",
-    "flagFile": "Flag of Rybnitsa.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Rîșcani",
-    "region": "Raionul Rîșcani",
-    "lat": 47.956088,
-    "lon": 27.553643,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Strășeni",
-    "region": "Raionul Strășeni",
-    "lat": 47.141388888,
-    "lon": 28.610277777,
-    "file": "Stema Strășeni, Moldova.jpg",
-    "flagFile": "Drapel Strășeni, Moldova.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Stăuceni",
-    "region": "Municipiul Chișinău",
-    "lat": 47.0875,
-    "lon": 28.870277777,
-    "file": "Stema Stauceni.jpg",
-    "flagFile": "Drapel Stauceni.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sîngera",
-    "region": "Municipiul Chișinău",
-    "lat": 46.913055555,
-    "lon": 28.9775,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sîngerei",
-    "region": "județul Bălți",
-    "lat": 47.640555555,
-    "lon": 28.141944444,
-    "file": "Stema Singerei.png",
-    "flagFile": "Drapel Singerei.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Telenești",
-    "region": "Raionul Telenești",
-    "lat": 47.499722222,
-    "lon": 28.365555555,
-    "file": "Stema or. Telenesti, Moldova.jpg",
-    "flagFile": "Drapelul or. Telenesti, Moldova.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tighina",
-    "region": "Ținutul Nistru",
-    "lat": 46.833333333,
-    "lon": 29.483333333,
-    "file": "Coat of arms of Bendery.svg",
-    "flagFile": "Flag of Bendery District.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tiraspolul Nou",
-    "region": "Unitățile administrativ-teritoriale din stînga Nistrului",
-    "lat": 46.8319,
-    "lon": 29.5767,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tvardița",
-    "region": "Raionul Taraclia",
-    "lat": 46.154722222,
-    "lon": 28.965555555,
-    "file": "Stema orașului Tvardița, Moldova.png",
-    "flagFile": "Drapelul orașului Tvardița, Moldova.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ungheni",
-    "region": "Raionul Ungheni",
-    "lat": 47.204166666,
-    "lon": 27.795833333,
-    "file": "Stema Ungheni.png",
-    "flagFile": "Bandera Ungheni.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vadul lui Vodă",
-    "region": "Municipiul Chișinău",
-    "lat": 47.091666666,
-    "lon": 29.075555555,
-    "file": "Stema Vadul lui Voda.jpg",
-    "flagFile": "Drapel Vadul lui Voda.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vulcănești",
-    "region": "Raionul Vulcănești",
-    "lat": 45.684166666,
-    "lon": 28.402777777,
-    "file": "Valkaneş gerbı.gif",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Șoldănești",
-    "region": "Raionul Șoldănești",
-    "lat": 47.815277777,
-    "lon": 28.796666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ștefan Vodă",
-    "region": "Raionul Ștefan Vodă",
-    "lat": 46.515277777,
-    "lon": 29.663055555,
-    "file": "Ștefan Vodă (stema).png",
-    "flagFile": "Ștefan Vodă,drapel.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Adunarea Populară a UTA Găgăuzia",
-    "region": "Comrat",
-    "lat": 46.299006194,
-    "lon": 28.655624111,
-    "file": "Stema Găgăuziei.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Andrușul de Jos",
-    "region": "Raionul Cahul",
-    "lat": 45.983333333,
-    "lon": 28.216666666,
-    "file": "Stema Andrusul de Jos, Moldova.jpg",
-    "flagFile": "Drapel Andrusul de Jos, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Andrușul de Sus",
-    "region": "Raionul Cahul",
-    "lat": 46,
-    "lon": 28.25,
-    "file": "Stema Andrusul de Sus, Moldova.jpg",
-    "flagFile": "Drapel Andrusul de Sus, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Avdarma",
-    "region": "Raionul Basarabeasca",
-    "lat": 46.254166666,
-    "lon": 28.839444444,
-    "file": "Stema satului Avdarma, Găgăguzia, Moldova.jpg",
-    "flagFile": "Drapelul satului Avdarma, Găgăguzia, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": [
-      {
-        "file": "avdarma.alt8.jpg",
-        "commons": "avdarma.alt8.jpg"
-      },
-      {
-        "file": "avdarma.alt5.jpg",
-        "commons": "avdarma.alt5.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Balasinești",
-    "region": "Raionul Briceni",
-    "lat": 48.243888888,
-    "lon": 26.960555555,
-    "file": "Stema Balasinesti, Moldova.jpg",
-    "flagFile": "Drapel Balasinesti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Boldurești",
-    "region": "Raionul Nisporeni",
-    "lat": 47.020833333,
-    "lon": 28.063611111,
-    "file": "Stema Bolduresti.jpg",
-    "flagFile": "Drapel Bolduresti.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Brăila",
-    "region": "Municipiul Chișinău",
-    "lat": 46.915833333,
-    "lon": 28.843055555,
-    "file": "Stema Brăila, Moldova.jpg",
-    "flagFile": "Drapel Brăila, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Brătușeni",
-    "region": "județul Bălți",
-    "lat": 48.077222222,
-    "lon": 27.395833333,
-    "file": "Stema satului Brătușeni, Moldova.jpg",
-    "flagFile": "Drapel Bratuseni, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Budești",
-    "region": "Municipiul Chișinău",
-    "lat": 47.065277777,
-    "lon": 29.006666666,
-    "file": "CoA of Budeşti, Chişinău.gif",
-    "flagFile": "Flag of Budeşti, Chişinău.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Buțeni",
-    "region": "Raionul Hîncești",
-    "lat": 46.824166666,
-    "lon": 28.675,
-    "file": "Stema Buteni, Lapusna.jpg",
-    "flagFile": "Drapel Buteni.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Băcioi",
-    "region": "Sectorul Botanica",
-    "lat": 46.912222222,
-    "lon": 28.883888888,
-    "file": "Stema Bacioi, Moldova.jpg",
-    "flagFile": "Drapel Bacioi, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bălceana",
-    "region": "Raionul Hîncești",
-    "lat": 46.85,
-    "lon": 28.4,
-    "file": "Stema Balceana.jpg",
-    "flagFile": "Drapel Balceana.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Chișcăreni",
-    "region": "Raionul Sîngerei",
-    "lat": 47.556666666,
-    "lon": 28.0075,
-    "file": "Stema Chișcăreni, Moldova.jpg",
-    "flagFile": "Drapel Chiscareni, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ciutulești",
-    "region": "Raionul Florești",
-    "lat": 47.75,
-    "lon": 28.38333333,
-    "file": "Stema Ciutulesti.gif",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cojușna",
-    "region": "Raionul Strășeni",
-    "lat": 47.093055555,
-    "lon": 28.658333333,
-    "file": "Stema Cojusna, Moldova.jpg",
-    "flagFile": "Drapel Cojusna, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Colibași",
-    "region": "Raionul Cahul",
-    "lat": 45.733333333,
-    "lon": 28.166666666,
-    "file": "Stema Colibasi, Moldova.jpg",
-    "flagFile": "Drapel Colibasi, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Colonița",
-    "region": "Municipiul Chișinău",
-    "lat": 47.037777777,
-    "lon": 28.958333333,
-    "file": "Stema Colonita.jpg",
-    "flagFile": "Drapel Colonita.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Condrița",
-    "region": "Municipiul Chișinău",
-    "lat": 47.056666666,
-    "lon": 28.568611111,
-    "file": "Stema Condrita.jpg",
-    "flagFile": "Drapel Condrita.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Constantinești",
-    "region": "Raionul Cantemir",
-    "lat": 46.111388888,
-    "lon": 28.215,
-    "file": "Stema satului Constantinești raionul Cantemir.png",
-    "flagFile": "Drapel Constatinesti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Corjeuți",
-    "region": "Raionul Briceni",
-    "lat": 48.21666667,
-    "lon": 27.05,
-    "file": "Stema satului Corjeuti, Moldova.jpg",
-    "flagFile": "Drapelul satului Corjeuti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Coșcalia",
-    "region": "Coșcalia",
-    "lat": 46.685555555,
-    "lon": 29.156944444,
-    "file": "Stema Coscalia, Moldova.jpg",
-    "flagFile": "Drapel Coscalia, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cuhnești",
-    "region": "Raionul Glodeni",
-    "lat": 47.655833333,
-    "lon": 27.374444444,
-    "file": "Stema Cuhnesti, Moldova.jpg",
-    "flagFile": "Drapel Cuhnesti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cuhureștii de Sus",
-    "region": "Raionul Florești",
-    "lat": 47.921111111,
-    "lon": 28.553611111,
-    "file": "Stema Cuhurestii de Sus, Moldova.jpg",
-    "flagFile": "Drapel Cuhureștii de Sus, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cureșnița Nouă",
-    "region": "Raionul Soroca",
-    "lat": 48.181388888,
-    "lon": 28.1225,
-    "file": "Stema Curesnita Noua, Moldova.jpg",
-    "flagFile": "Drapel Curesnita Noua, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Căinarii Vechi",
-    "region": "Raionul Soroca",
-    "lat": 48.008055555,
-    "lon": 28.125,
-    "file": "Stema Cainarii Vechi, Moldova.jpg",
-    "flagFile": "Drapel Cainarii Vechi, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cărbuna",
-    "region": "Raionul Ialoveni",
-    "lat": 46.712222222,
-    "lon": 28.951666666,
-    "file": "Stema Carbuna, Moldova.jpg",
-    "flagFile": "Drapelul Carbuna, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dișcova",
-    "region": "Raionul Orhei",
-    "lat": 47.375555555,
-    "lon": 28.5975,
-    "file": "Stema Discova, Moldova.jpg",
-    "flagFile": "Drapel Discova, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Doroțcaia",
-    "region": "Raionul Dubăsari",
-    "lat": 47.171944444,
-    "lon": 29.206388888,
-    "file": "Stema Dorotcaia.jpg",
-    "flagFile": "Drapel Dorotcaia.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dubăsarii Vechi",
-    "region": "Ținutul Nistru",
-    "lat": 47.135555555,
-    "lon": 29.200833333,
-    "file": "Stema Dubasarii Vechi, Moldova.jpg",
-    "flagFile": "Drapel Dubasarii Vechi, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Frumușica",
-    "region": "Municipiul Chișinău",
-    "lat": 46.901111111,
-    "lon": 28.892222222,
-    "file": "Stema Frumusica, Bacioi, Moldova.jpg",
-    "flagFile": "Drapel Frumusica, Bacioi, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Fîntîna Albă",
-    "region": "Parcova",
-    "lat": 48.163055555,
-    "lon": 27.428333333,
-    "file": "Stema Fantana Alba, Moldova.jpg",
-    "flagFile": "Drapel Fantana Alba, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Fîrlădeni",
-    "region": "Raionul Hîncești",
-    "lat": 46.7875,
-    "lon": 28.6875,
-    "file": "Stema Farladeni, Lapusna, Moldova.jpg",
-    "flagFile": "Drapel Farladeni, Lapusna, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Făurești",
-    "region": "Municipiul Chișinău",
-    "lat": 47.14722222,
-    "lon": 28.895,
-    "file": "Stema Fauresti, Moldova.jpg",
-    "flagFile": "Drapel Fauresti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Giurgiulești",
-    "region": "Raionul Cahul",
-    "lat": 45.483333333,
-    "lon": 28.2,
-    "file": "Stema Giurgiulesti.jpg",
-    "flagFile": "Drapel Giurgiulesti.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Gotești",
-    "region": "Raionul Cantemir",
-    "lat": 46.147777777,
-    "lon": 28.167222222,
-    "file": "Stema satului Gotești.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Grozești",
-    "region": "Raionul Nisporeni",
-    "lat": 46.998611111,
-    "lon": 28.078333333,
-    "file": "Stema Grozesti.jpg",
-    "flagFile": "Drapel Grozesti.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Gura Căinarului",
-    "region": "Raionul Florești",
-    "lat": 47.866944444,
-    "lon": 28.183888888,
-    "file": "Stema Gura Cainarului, Moldova.jpg",
-    "flagFile": "Drapel Gura Cainarului, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Găgăuzia",
-    "region": "Republica Moldova",
-    "lat": 46.316389,
-    "lon": 28.666389,
-    "file": "Coat of arms of Gagauzia.svg",
-    "flagFile": "Flag of Gagauzia.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Gălești",
-    "region": "Raionul Strășeni",
-    "lat": 47.225277777,
-    "lon": 28.491111111,
-    "file": "Stema Galesti, Moldova.jpg",
-    "flagFile": "Drapel Galesti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Găureni",
-    "region": "Raionul Ialoveni",
-    "lat": 46.826944444,
-    "lon": 28.843611111,
-    "file": "Stema s. Găureni.png",
-    "flagFile": "Drapelul s. GĂURENI.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Hagichioi",
-    "region": "Raionul Taraclia",
-    "lat": 45.916666666,
-    "lon": 28.45,
-    "file": "Stema Hagichioi, Moldova.jpg",
-    "flagFile": "Drapel Hagichioi, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Haragîș",
-    "region": "Raionul Cantemir",
-    "lat": 46.289444444,
-    "lon": 28.378333333,
-    "file": "Stema Haragas, Moldova.jpg",
-    "flagFile": "Drapel Haragas, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Hîjdieni",
-    "region": "Raionul Glodeni",
-    "lat": 47.769722222,
-    "lon": 27.460277777,
-    "file": "Stema Hajdieni.jpg",
-    "flagFile": "Drapel Hajdieni.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Hîrtop",
-    "region": "Raionul Taraclia",
-    "lat": 45.916666666,
-    "lon": 28.483333333,
-    "file": "Stema Hartop, Albota de Jos, Moldova.jpg",
-    "flagFile": "Drapel Hartop, Albota de Jos, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Hănăseni",
-    "region": "Raionul Cantemir",
-    "lat": 46.348055555,
-    "lon": 28.330277777,
-    "file": "Stema satului Hănăseni.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Iezărenii Vechi",
-    "region": "Raionul Sîngerei",
-    "lat": 47.566388888,
-    "lon": 28.088611111,
-    "file": "Stema satului Iezărenii Vechi, Moldova.jpg",
-    "flagFile": "Drapel satului Iezărenii Vechi, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Izvoare",
-    "region": "Raionul Florești",
-    "lat": 47.977222222,
-    "lon": 28.132777777,
-    "file": "CoA of Izvoare, Florești.png",
-    "flagFile": "Flag of Izvoare, Florești.png",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Jevreni",
-    "region": "Raionul Criuleni",
-    "lat": 47.258055555,
-    "lon": 29.063888888,
-    "file": "Stema Jevreni.jpg",
-    "flagFile": "Drapel Jevreni.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Județul Orhei",
-    "region": "Regatul României",
-    "lat": 47.4167,
-    "lon": 28.8333,
-    "file": "Interbelic Orhei County CoA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Larga",
-    "region": "Raionul Briceni",
-    "lat": 48.372222222,
-    "lon": 26.843333333,
-    "file": "Satul Larga (stema).jpg",
-    "flagFile": "Drapelul satului Larga, Briceni.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Lipnic",
-    "region": "Raionul Ocnița",
-    "lat": 48.393611111,
-    "lon": 27.5125,
-    "file": "Stema Lipnic, Moldova.jpg",
-    "flagFile": "Drapel Lipnic, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Lăpușna",
-    "region": "Raionul Hîncești",
-    "lat": 46.884166666,
-    "lon": 28.411944444,
-    "file": "Stema Lăpușna, Moldova.jpg",
-    "flagFile": "Drapelul Lăpușnei, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Maiovca",
-    "region": "Raionul Ocnița",
-    "lat": 48.371944444,
-    "lon": 27.393611111,
-    "file": "Stema Maiovca, Moldova.jpg",
-    "flagFile": "Drapelul satului Maiovca, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Malcoci",
-    "region": "Raionul Ialoveni",
-    "lat": 47.045555555,
-    "lon": 28.489444444,
-    "file": "Stema Malcoci.jpg",
-    "flagFile": "Drapel Malcoci.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mașcăuți",
-    "region": "Raionul Criuleni",
-    "lat": 47.291111111,
-    "lon": 28.996388888,
-    "file": "Stema Mascauti, Moldova.jpg",
-    "flagFile": "Drapel Mascauti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Meșeni",
-    "region": "Raionul Leova",
-    "lat": 46.418611111,
-    "lon": 28.465277777,
-    "file": "Stema Meseni, Leova.jpg",
-    "flagFile": "Drapel Meseni, Leova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Miclești",
-    "region": "Raionul Criuleni",
-    "lat": 47.24,
-    "lon": 28.805277777,
-    "file": "Stema Miclesti, Moldova.jpg",
-    "flagFile": "Drapel Miclesti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mingir",
-    "region": "Raionul Hîncești",
-    "lat": 46.666666666,
-    "lon": 28.327222222,
-    "file": "Stema Mingir.jpg",
-    "flagFile": "Flag of Mingir.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Movileni",
-    "region": "Cuhnești",
-    "lat": 47.641944444,
-    "lon": 27.400277777,
-    "file": "Stema Movileni, Moldova.jpg",
-    "flagFile": "Drapel Movileni, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Municipiul Chișinău",
-    "region": "Republica Moldova",
-    "lat": 47,
-    "lon": 28.83333,
-    "file": "Coat of arms of Chișinău 1991.svg",
-    "flagFile": "Flag of Chișinău.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mîndrești",
-    "region": "Raionul Telenești",
-    "lat": 47.502222222,
-    "lon": 28.278055555,
-    "file": "Stema Mandresti, Moldova.jpg",
-    "flagFile": "Drapel Mandresti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mîndîc",
-    "region": "Raionul Drochia",
-    "lat": 48.153333333,
-    "lon": 27.793055555,
-    "file": "Stema Mandac Moldova.jpg",
-    "flagFile": "Drapel Mandac Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mîrzaci",
-    "region": "Mîrzești",
-    "lat": 47.489444444,
-    "lon": 28.994722222,
-    "file": "Stema satului Mîrzaci, Orhei, Moldova.png",
-    "flagFile": "Drapelul satului Mîrzaci, Orhei, Moldova.png",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Măcărești",
-    "region": "Raionul Ungheni",
-    "lat": 47.049722222,
-    "lon": 27.974722222,
-    "file": "Stema Macaresti, Moldova.jpg",
-    "flagFile": "Drapel Macaresti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Nemțeni",
-    "region": "Raionul Hîncești",
-    "lat": 46.908611111,
-    "lon": 28.118055555,
-    "file": "Stema Nemteni, Moldova.jpg",
-    "flagFile": "Drapel Nemteni, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Nimoreni",
-    "region": "Raionul Ialoveni",
-    "lat": 47.01,
-    "lon": 28.67,
-    "file": "Stema Nimoreni.jpg",
-    "flagFile": "Drapel Nimoreni.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Opaci",
-    "region": "Raionul Căușeni",
-    "lat": 46.579722222,
-    "lon": 29.35,
-    "file": "Stema Opaci, Moldova.jpg",
-    "flagFile": "Drapel Opaci, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Parcova",
-    "region": "Raionul Edineț",
-    "lat": 48.153055555,
-    "lon": 27.403888888,
-    "file": "Stema Parcova, Moldova.jpg",
-    "flagFile": "Drapel Parcova, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Paustova",
-    "region": "Raionul Ocnița",
-    "lat": 48.406944444,
-    "lon": 27.506666666,
-    "file": "Stema Paustova, Moldova.jpg",
-    "flagFile": "Drapel Paustova, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pavlovca",
-    "region": "Raionul Briceni",
-    "lat": 48.37972222,
-    "lon": 26.87638889,
-    "file": "Satul Pavlovca (stema).jpg",
-    "flagFile": "Drapelul satului Pavlovca, Briceni.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Petrești",
-    "region": "Raionul Ungheni",
-    "lat": 47.308611111,
-    "lon": 27.745,
-    "file": "Stema Petresti, Moldova.jpg",
-    "flagFile": "Drapel Petresti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pleșeni",
-    "region": "Raionul Cantemir",
-    "lat": 46.356666666,
-    "lon": 28.3425,
-    "file": "Stema satului Pleșeni.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pociumbăuți",
-    "region": "Raionul Rîșcani",
-    "lat": 48,
-    "lon": 27.316666666,
-    "file": "Pociumbauti Stema.jpg",
-    "flagFile": "Pociumbauti Drapel.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pojăreni",
-    "region": "Raionul Ialoveni",
-    "lat": 46.785833333,
-    "lon": 28.778055555,
-    "file": "Stema Pojareni, Moldova.jpg",
-    "flagFile": "Drapel Pojareni, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Primăria municipiului Chișinău",
-    "region": "Chișinău",
-    "lat": 47.023,
-    "lon": 28.8343,
-    "file": "Stema Chișinăului 2020.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Puțintei",
-    "region": "Raionul Orhei",
-    "lat": 47.373888888,
-    "lon": 28.576111111,
-    "file": "Stema Putintei, Moldova.jpg",
-    "flagFile": "Drapel Putintei, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pîrlița",
-    "region": "ținutul Iașilor",
-    "lat": 47.739266,
-    "lon": 27.802019,
-    "file": "Stema Parlita, Falesti.jpg",
-    "flagFile": "Drapel Parlita, Falesti.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Păulești",
-    "region": "Raionul Călărași",
-    "lat": 47.267777777,
-    "lon": 28.372222222,
-    "file": "Stema Paulesti.jpg",
-    "flagFile": "Drapel Paulesti.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q9333973",
-    "region": "Moldova",
-    "lat": 47.7947,
-    "lon": 27.2536,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Cimișlia",
-    "region": "Republica Moldova",
-    "lat": 46.583333333,
-    "lon": 28.833333333,
-    "file": "CoA of Cimișlia District.gif",
-    "flagFile": "Cimislia flag.png",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Criuleni",
-    "region": "Republica Moldova",
-    "lat": 47.166666666,
-    "lon": 29,
-    "file": "Blazon criuleni.png",
-    "flagFile": "Drapel Raionul Criuleni.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Călărași",
-    "region": "Republica Moldova",
-    "lat": 47.25,
-    "lon": 28.333333333,
-    "file": "Coat of Arms Calarasi Moldova.png",
-    "flagFile": "Rajon Calarasi flag.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Căușeni",
-    "region": "Republica Moldova",
-    "lat": 46.666666666,
-    "lon": 29.25,
-    "file": "CoA of Căușeni District.jpg",
-    "flagFile": "Flag of Căușeni District.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Dondușeni",
-    "region": "Republica Moldova",
-    "lat": 48.333333333,
-    "lon": 27.666666666,
-    "file": "CoA of Dondușeni District.gif",
-    "flagFile": "Flag of Dondușeni District.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Dubăsari",
-    "region": "Republica Moldova",
-    "lat": 47.25,
-    "lon": 29.116666666,
-    "file": "Dubasari rajon coa.png",
-    "flagFile": "Dubăsari District flag.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Edineț",
-    "region": "Republica Moldova",
-    "lat": 48.166666666,
-    "lon": 27.25,
-    "file": "CoA of Edineț District.gif",
-    "flagFile": "Flag of Edineț District.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Fălești",
-    "region": "Republica Moldova",
-    "lat": 47.583333333,
-    "lon": 27.75,
-    "file": "Rajon Fălești Coat of Arms.gif",
-    "flagFile": "Rajon Fălești Flag.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Hîncești",
-    "region": "Republica Moldova",
-    "lat": 46.833333333,
-    "lon": 28.416666666,
-    "file": "Escudo de Hîncești.svg",
-    "flagFile": "Hincesti rajon flag.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Ocnița",
-    "region": "Republica Moldova",
-    "lat": 48.416666666,
-    "lon": 27.5,
-    "file": "Escudo de Ocniţa.svg",
-    "flagFile": "Ocnitar.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Rîșcani",
-    "region": "Republica Moldova",
-    "lat": 47.916666666,
-    "lon": 27.416666666,
-    "file": "Riscani rajon coa.gif",
-    "flagFile": "Riscani rajon flag.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Strășeni",
-    "region": "Republica Moldova",
-    "lat": 47.166666666,
-    "lon": 28.583333333,
-    "file": "Straseni rajon coa.gif",
-    "flagFile": "Straseni rajon flag.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Sîngerei",
-    "region": "Republica Moldova",
-    "lat": 47.666666666,
-    "lon": 28.166666666,
-    "file": "Stema rain sangerei.jpg",
-    "flagFile": "Singerei rajon flag.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Telenești",
-    "region": "Republica Moldova",
-    "lat": 47.583333333,
-    "lon": 28.5,
-    "file": "CoA of Telenești District.gif",
-    "flagFile": "Flag of Telenești District.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Șoldănești",
-    "region": "Republica Moldova",
-    "lat": 47.833333333,
-    "lon": 28.666666666,
-    "file": "Soldanesti rajon coa.gif",
-    "flagFile": "Soldanesti rajon flag.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raionul Ștefan Vodă",
-    "region": "Republica Moldova",
-    "lat": 46.5,
-    "lon": 29.666666666,
-    "file": "Stefan voda rajon coa.gif",
-    "flagFile": "Stefan voda rajon flag.gif",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Republica Moldovenească Nistreană",
-    "region": "Moldova",
-    "lat": 47.3,
-    "lon": 29.25,
-    "file": "Coat of arms of Transnistria.svg",
-    "flagFile": "Flag of Transnistria (state).svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Roșcani",
-    "region": "Raionul Anenii Noi",
-    "lat": 46.9025,
-    "lon": 29.318888888,
-    "file": "Stema Roscani, Moldova.jpg",
-    "flagFile": "Drapel Roscani, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Roșu",
-    "region": "Raionul Cahul",
-    "lat": 45.95,
-    "lon": 28.2,
-    "file": "Stema Rosu, Moldova.jpg",
-    "flagFile": "Drapel Rosu, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sectorul Rîșcani",
-    "region": "Chișinău",
-    "lat": 47.04444444,
-    "lon": 28.85333333,
-    "file": "COA Râșcani.png",
-    "flagFile": "Flag of Râșcani.png",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sireți",
-    "region": "Raionul Strășeni",
-    "lat": 47.147222222,
-    "lon": 28.6775,
-    "file": "Stema Sireti.jpg",
-    "flagFile": "Drapel Sireti.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sofia",
-    "region": "Raionul Drochia",
-    "lat": 47.945,
-    "lon": 27.863055555,
-    "file": "Stema Sofia, Moldova.jpg",
-    "flagFile": "Drapel Sofia, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": [
-      {
-        "file": "sofia.alt4.svg",
-        "commons": "sofia.alt4.svg"
-      },
-      {
-        "file": "sofia.alt5.svg",
-        "commons": "sofia.alt5.svg"
-      }
-    ]
-  },
-  {
-    "name": "Stețcani",
-    "region": "Raionul Criuleni",
-    "lat": 47.235833333,
-    "lon": 28.819444444,
-    "file": "Stema satului Stetcani, Moldova.jpg",
-    "flagFile": "Drapel Stetcani, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Străisteni",
-    "region": "Municipiul Chișinău",
-    "lat": 46.907222222,
-    "lon": 28.862222222,
-    "file": "Stema Straisteni, Moldova.jpg",
-    "flagFile": "Drapel Straisteni, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sîrcova",
-    "region": "Raionul Rezina",
-    "lat": 47.741388888,
-    "lon": 28.783611111,
-    "file": "Stema Sarcova, Moldova.jpg",
-    "flagFile": "Drapel Sarcova, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Săiți",
-    "region": "Raionul Căușeni",
-    "lat": 46.496666666,
-    "lon": 29.4075,
-    "file": "Stema Saiti, Moldova.jpg",
-    "flagFile": "Drapel Saiti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sămășcani",
-    "region": "Raionul Șoldănești",
-    "lat": 47.755,
-    "lon": 28.696666666,
-    "file": "Stema Samascani, Moldova.jpg",
-    "flagFile": "Drapel Samascani, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sărata Veche",
-    "region": "Sărata Veche",
-    "lat": 47.51,
-    "lon": 27.738333333,
-    "file": "Stema satului Sărata Veche, Fălești.jpg",
-    "flagFile": "Drapelul satului Sărata Veche, Fălești.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sărata-Galbenă",
-    "region": "Raionul Hîncești",
-    "lat": 46.7275,
-    "lon": 28.515,
-    "file": "Stema Sarata Galbena.jpg",
-    "flagFile": "Drapel Sarata-Galbena.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Trușeni",
-    "region": "Municipiul Chișinău",
-    "lat": 47.068888888,
-    "lon": 28.679722222,
-    "file": "Stema Truseni.jpg",
-    "flagFile": "Drapel Truseni.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tătărășeni",
-    "region": "Raionul Cantemir",
-    "lat": 46.340277777,
-    "lon": 28.301944444,
-    "file": "Stema satului Tătărășeni, comuna Pleșeni.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Unchitești",
-    "region": "Raionul Florești",
-    "lat": 47.929166666,
-    "lon": 28.525833333,
-    "file": "Stema satului Unchitești, Moldova.jpg",
-    "flagFile": "Drapel Unchitesti, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Unchitești (stație c.f.)",
-    "region": "Raionul Florești",
-    "lat": 47.9078,
-    "lon": 28.4897,
-    "file": "Stema Unchitesti-Statie, Moldova.jpg",
-    "flagFile": "Drapel Unchitesti-Statie, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Varnița",
-    "region": "Raionul Anenii Noi",
-    "lat": 46.861388888,
-    "lon": 29.469166666,
-    "file": "Stema Varnița, Moldova.jpg",
-    "flagFile": "Drapel Varnița, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vișniovca",
-    "region": "Raionul Cantemir",
-    "lat": 46.333333333,
-    "lon": 28.449444444,
-    "file": "Stema satului Vișniovca.png",
-    "flagFile": "Drapelul satului Vișniovca, raionul Cantemir.png",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Volintiri",
-    "region": "Raionul Ștefan Vodă",
-    "lat": 46.426666666,
-    "lon": 29.605833333,
-    "file": "Stema Volintiri, Moldova.jpg",
-    "flagFile": "Drapel Volintiri, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": [
-      {
-        "file": "volintiri.alt4.svg",
-        "commons": "volintiri.alt4.svg"
-      },
-      {
-        "file": "volintiri.alt2.svg",
-        "commons": "volintiri.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vîprova",
-    "region": "Raionul Orhei",
-    "lat": 47.383333333,
-    "lon": 28.570555555,
-    "file": "Stema Vaprova, Moldova.jpg",
-    "flagFile": "Drapel Vaprova, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vălcineț",
-    "region": "Raionul Călărași",
-    "lat": 47.263055555,
-    "lon": 28.130833333,
-    "file": "Stema Valcinet, Calarasi.jpg",
-    "flagFile": "Drapel Valcinet, Calarasi.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Zîmbreni",
-    "region": "Raionul Ialoveni",
-    "lat": 46.835722222,
-    "lon": 28.849444444,
-    "file": "Stema Zambreni.jpg",
-    "flagFile": "Drapelul s. Zîmbreni.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Zăluceni",
-    "region": "Raionul Florești",
-    "lat": 48.049444444,
-    "lon": 28.556388888,
-    "file": "Stema Zaluceni, Moldova.jpg",
-    "flagFile": "Drapel Zaluceni, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Șaptebani",
-    "region": "Raionul Rîșcani",
-    "lat": 47.9,
-    "lon": 27.35,
-    "file": "Stema Saptebani, Moldova.jpg",
-    "flagFile": "Drapel Saptebani, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Șolcani",
-    "region": "Raionul Soroca",
-    "lat": 48.173333333,
-    "lon": 28.110555555,
-    "file": "Stema Solcani, Moldova.jpg",
-    "flagFile": "Drapel Solcani, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Țarigrad",
-    "region": "Raionul Drochia",
-    "lat": 48.041388888,
-    "lon": 27.765,
-    "file": "Stema Tarigrad, Moldova.jpg",
-    "flagFile": "Drapel Tarigrad, Moldova.jpg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Țiganca",
-    "region": "Raionul Cantemir",
-    "lat": 46.233333333,
-    "lon": 28.155833333,
-    "file": "Stema satului Țiganca, comuna Țiganca, raionul Cantemir.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
   }
 ]

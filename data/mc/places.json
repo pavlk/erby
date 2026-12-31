@@ -1,5 +1,46 @@
 [
   {
+    "name": "Monte Carlo",
+    "region": "Monte Carlo",
+    "lat": 43.738942,
+    "lon": 7.425237,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mc/media/coats/monte-carlo.jpg",
+    "coatQuality": "medium",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x499:adc718a261e676f8",
+    "alternatives": [
+      {
+        "file": "monte-carlo.alt1.svg",
+        "commons": "monte-carlo.alt1.svg"
+      },
+      {
+        "file": "monte-carlo.jpg",
+        "commons": "monte-carlo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Q49755141",
+    "region": "Monaco",
+    "lat": 43.733333333,
+    "lon": 7.416666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "commune de Monaco",
     "region": "Monaco",
     "lat": 43.730555555,
@@ -23,112 +64,5 @@
         "commons": "commune-de-monaco.alt1.jpg"
       }
     ]
-  },
-  {
-    "name": "Monte-Carlo",
-    "region": "Monte-Carlo",
-    "lat": 43.738942,
-    "lon": 7.425237,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mc/media/coats/monte-carlo.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x499:adc718a261e676f8",
-    "alternatives": [
-      {
-        "file": "monte-carlo.alt1.svg",
-        "commons": "monte-carlo.alt1.svg"
-      },
-      {
-        "file": "monte-carlo.jpg",
-        "commons": "monte-carlo.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Monaco",
-    "region": "Monaco",
-    "lat": 43.731111111,
-    "lon": 7.42,
-    "file": "Coat of arms of Monaco.svg",
-    "flagFile": "Flag of Monaco.svg",
-    "tier": "village",
-    "localPath": "data/mc/media/coats/monaco.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x499:adc718a261e676f8",
-    "alternatives": [
-      {
-        "file": "monaco.alt8.svg",
-        "commons": "monaco.alt8.svg"
-      },
-      {
-        "file": "monaco.alt3.svg",
-        "commons": "monaco.alt3.svg"
-      },
-      {
-        "file": "monaco.jpg",
-        "commons": "monaco.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Monaco-Ville",
-    "region": "commune de Monaco",
-    "lat": 43.73097,
-    "lon": 7.424815,
-    "file": "Coat of arms of Monaco.svg",
-    "flagFile": "Flag of Monaco.svg",
-    "tier": "village",
-    "localPath": "data/mc/media/coats/monaco-ville.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x499:adc718a261e676f8",
-    "alternatives": [
-      {
-        "file": "monaco-ville.jpg",
-        "commons": "monaco-ville.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Q49755141",
-    "region": "Monaco",
-    "lat": 43.733333333,
-    "lon": 7.416666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "La Colle",
-    "region": "commune de Monaco",
-    "lat": 43.733111,
-    "lon": 7.413959,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
   }
 ]

@@ -147,27 +147,6 @@
     ]
   },
   {
-    "name": "Canning",
-    "region": "Buenos Aires Province",
-    "lat": -34.88333333,
-    "lon": -58.51666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/canning.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:024f333fd1f20a0c",
-    "alternatives": [
-      {
-        "file": "canning.svg",
-        "commons": "canning.svg"
-      }
-    ]
-  },
-  {
     "name": "Ciudad Jardín El Libertador",
     "region": "San Martín Partido",
     "lat": -34.5492826,
@@ -376,35 +355,6 @@
     ]
   },
   {
-    "name": "Goya",
-    "region": "Goya Department",
-    "lat": -29.133333333,
-    "lon": -59.25,
-    "file": "Escudo de Curuzú Cuatiá.svg",
-    "flagFile": "Bandera del Municipio de Curuzú Cuatiá.svg",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/goya.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
-    "alternatives": [
-      {
-        "file": "goya.svg",
-        "commons": "goya.svg"
-      },
-      {
-        "file": "goya.alt1.svg",
-        "commons": "goya.alt1.svg"
-      },
-      {
-        "file": "goya.alt2.svg",
-        "commons": "goya.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "Juan Bautista Alberdi",
     "region": "Leandro N. Alem Partido",
     "lat": -34.4333,
@@ -424,12 +374,12 @@
         "commons": "juan-bautista-alberdi.alt1.svg"
       },
       {
-        "file": "juan-bautista-alberdi.svg",
-        "commons": "juan-bautista-alberdi.svg"
-      },
-      {
         "file": "juan-bautista-alberdi.alt2.svg",
         "commons": "juan-bautista-alberdi.alt2.svg"
+      },
+      {
+        "file": "juan-bautista-alberdi.svg",
+        "commons": "juan-bautista-alberdi.svg"
       }
     ]
   },
@@ -517,7 +467,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ce45625296206b6f",
+    "contentHash": "svg:SVG:3aee611bfec3ccca",
     "alternatives": [
       {
         "file": "monte-caseros.svg",
@@ -538,7 +488,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ce45625296206b6f",
+    "contentHash": "svg:SVG:3aee611bfec3ccca",
     "alternatives": [
       {
         "file": "paso-de-los-libres.svg",
@@ -643,27 +593,6 @@
     ]
   },
   {
-    "name": "Río Tercero",
-    "region": "Primero Abajo departament",
-    "lat": -32.170019444,
-    "lon": -64.113194444,
-    "file": "Escudo municipal de Río Tercero (Córdoba).png",
-    "flagFile": "Banderario3.svg",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/rio-tercero.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:62218c334c71fcd8",
-    "alternatives": [
-      {
-        "file": "rio-tercero.svg",
-        "commons": "rio-tercero.svg"
-      }
-    ]
-  },
-  {
     "name": "Salto",
     "region": "Salto Partido",
     "lat": -34.283333333,
@@ -714,27 +643,6 @@
     ]
   },
   {
-    "name": "San Jorge",
-    "region": "San Martín Department",
-    "lat": -31.896111111,
-    "lon": -61.859722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/san-jorge.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1ae9832d09eb2f9c",
-    "alternatives": [
-      {
-        "file": "san-jorge.svg",
-        "commons": "san-jorge.svg"
-      }
-    ]
-  },
-  {
     "name": "San José",
     "region": "Fray Mamerto Esquiú Department",
     "lat": -28.366666666,
@@ -768,7 +676,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ce45625296206b6f",
+    "contentHash": "svg:SVG:3aee611bfec3ccca",
     "alternatives": [
       {
         "file": "san-martin-de-los-andes.svg",
@@ -856,7 +764,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e82706b14235724b",
+    "contentHash": "svg:SVG:91a573a13b8a0a92",
     "alternatives": [
       {
         "file": "santa-coloma.svg",
@@ -965,7 +873,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a2de0ef9415ca6d1",
+    "contentHash": "svg:SVG:0dfc618ed321ba3e",
     "alternatives": [
       {
         "file": "aranguren.alt1.svg",
@@ -1186,7 +1094,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "contentHash": "svg:SVG:77240279d1685236",
     "alternatives": [
       {
         "file": "bombal.alt1.svg",
@@ -1316,7 +1224,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "contentHash": "svg:SVG:77240279d1685236",
     "alternatives": [
       {
         "file": "canals.alt1.svg",
@@ -1358,7 +1266,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2307a44aff76f530",
+    "contentHash": "svg:SVG:85ce98be2ea008ea",
     "alternatives": [
       {
         "file": "carlos-casares-partido.svg",
@@ -1576,7 +1484,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "contentHash": "svg:SVG:77240279d1685236",
     "alternatives": [
       {
         "file": "cervantes.alt1.svg",
@@ -1618,7 +1526,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ce45625296206b6f",
+    "contentHash": "svg:SVG:3aee611bfec3ccca",
     "alternatives": [
       {
         "file": "chajari.alt1.svg",
@@ -1664,7 +1572,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:56fb773d80ebadd1",
+    "contentHash": "svg:SVG:ad643258b4cbc2e3",
     "alternatives": [
       {
         "file": "choele-choel.svg",
@@ -1727,7 +1635,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ce45625296206b6f",
+    "contentHash": "svg:SVG:3aee611bfec3ccca",
     "alternatives": [
       {
         "file": "comandante-luis-piedrabuena.alt1.svg",
@@ -1811,7 +1719,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b4db450ae2e6a261",
+    "contentHash": "svg:SVG:aba717a0d9f53158",
     "alternatives": [
       {
         "file": "corral-de-bustos.alt1.svg",
@@ -1832,7 +1740,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a56c7d4c15c2a24f",
+    "contentHash": "svg:SVG:835d5095c4ee8463",
     "alternatives": [
       {
         "file": "corrientes.alt1.svg",
@@ -1995,7 +1903,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d9b222f94962c0f1",
+    "contentHash": "svg:SVG:ff57cab0a44d745a",
     "alternatives": [
       {
         "file": "el-chalten.alt1.svg",
@@ -2020,7 +1928,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cc99beb76b722228",
+    "contentHash": "svg:SVG:10d87570cdac4d1b",
     "alternatives": [
       {
         "file": "elisa.svg",
@@ -2104,7 +2012,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ce45625296206b6f",
+    "contentHash": "svg:SVG:3aee611bfec3ccca",
     "alternatives": [
       {
         "file": "esquel.alt1.svg",
@@ -2125,7 +2033,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "contentHash": "svg:SVG:77240279d1685236",
     "alternatives": [
       {
         "file": "esquina.alt1.svg",
@@ -2149,12 +2057,12 @@
     "contentHash": "svg:SVG:7ef14cb33adcab20",
     "alternatives": [
       {
-        "file": "esther.svg",
-        "commons": "esther.svg"
-      },
-      {
         "file": "esther.alt1.svg",
         "commons": "esther.alt1.svg"
+      },
+      {
+        "file": "esther.svg",
+        "commons": "esther.svg"
       }
     ]
   },
@@ -2246,7 +2154,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "contentHash": "svg:SVG:77240279d1685236",
     "alternatives": [
       {
         "file": "florencia.alt2.svg",
@@ -2346,7 +2254,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "contentHash": "svg:SVG:77240279d1685236",
     "alternatives": [
       {
         "file": "frontera.svg",
@@ -2923,7 +2831,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ce45625296206b6f",
+    "contentHash": "svg:SVG:3aee611bfec3ccca",
     "alternatives": [
       {
         "file": "junin-de-los-andes.svg",
@@ -2944,7 +2852,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b4db450ae2e6a261",
+    "contentHash": "svg:SVG:aba717a0d9f53158",
     "alternatives": [
       {
         "file": "justiniano-posse.alt1.svg",
@@ -3141,7 +3049,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d982a076fd1df7bc",
+    "contentHash": "svg:SVG:4c31e91ed82d5c0c",
     "alternatives": [
       {
         "file": "la-merced.svg",
@@ -3485,7 +3393,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e9f8faee7642c500",
+    "contentHash": "svg:SVG:cf41252042c96591",
     "alternatives": [
       {
         "file": "maipu-department.svg",
@@ -3686,7 +3594,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "contentHash": "svg:SVG:77240279d1685236",
     "alternatives": [
       {
         "file": "martires.alt1.svg",
@@ -3733,27 +3641,6 @@
       {
         "file": "nicanor-molinas.svg",
         "commons": "nicanor-molinas.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nono",
-    "region": "San Alberto Department",
-    "lat": -31.8,
-    "lon": -65,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/nono.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:98cac7cc96baf6d1",
-    "alternatives": [
-      {
-        "file": "nono.svg",
-        "commons": "nono.svg"
       }
     ]
   },
@@ -4001,19 +3888,19 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:830bae5bb7bbe831",
+    "contentHash": "svg:SVG:c127983b465178fe",
     "alternatives": [
       {
         "file": "resistencia.alt1.svg",
         "commons": "resistencia.alt1.svg"
       },
       {
-        "file": "resistencia.svg",
-        "commons": "resistencia.svg"
-      },
-      {
         "file": "resistencia.alt2.svg",
         "commons": "resistencia.alt2.svg"
+      },
+      {
+        "file": "resistencia.svg",
+        "commons": "resistencia.svg"
       }
     ]
   },
@@ -4051,7 +3938,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f2355f8dd5f394a5",
+    "contentHash": "svg:SVG:4cf1795354cfef4f",
     "alternatives": [
       {
         "file": "rincon-de-los-sauces.alt1.svg",
@@ -4135,7 +4022,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:71ad984e3292cd5e",
+    "contentHash": "svg:SVG:f46deae5f46b2340",
     "alternatives": [
       {
         "file": "rio-piedras.svg",
@@ -4294,7 +4181,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ce45625296206b6f",
+    "contentHash": "svg:SVG:3aee611bfec3ccca",
     "alternatives": [
       {
         "file": "san-antonio-de-los-cobres.alt1.svg",
@@ -4483,7 +4370,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
+    "contentHash": "svg:SVG:77240279d1685236",
     "alternatives": [
       {
         "file": "san-pablo.alt1.svg",
@@ -4504,7 +4391,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:023fb46f91e0ae44",
+    "contentHash": "svg:SVG:015484f065c22439",
     "alternatives": [
       {
         "file": "san-roque.alt1.svg",
@@ -4579,7 +4466,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ce45625296206b6f",
+    "contentHash": "svg:SVG:3aee611bfec3ccca",
     "alternatives": [
       {
         "file": "santa-catalina-rio-cuarto.alt1.svg",
@@ -4789,39 +4676,6 @@
     ]
   },
   {
-    "name": "Sauce",
-    "region": "Sauce Department",
-    "lat": -30.066666666,
-    "lon": -58.766666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/sauce.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ac1399a4176f79b2",
-    "alternatives": [
-      {
-        "file": "sauce.alt3.svg",
-        "commons": "sauce.alt3.svg"
-      },
-      {
-        "file": "sauce.alt1.svg",
-        "commons": "sauce.alt1.svg"
-      },
-      {
-        "file": "sauce.alt4.svg",
-        "commons": "sauce.alt4.svg"
-      },
-      {
-        "file": "sauce.svg",
-        "commons": "sauce.svg"
-      }
-    ]
-  },
-  {
     "name": "Selva",
     "region": "Rivadavia Department",
     "lat": -29.76666667,
@@ -4939,27 +4793,6 @@
     ]
   },
   {
-    "name": "Timbúes",
-    "region": "San Lorenzo Department",
-    "lat": -32.666666666,
-    "lon": -60.8,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/timbues.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
-    "alternatives": [
-      {
-        "file": "timbues.alt1.svg",
-        "commons": "timbues.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Toay",
     "region": "La Pampa Province",
     "lat": -36.675,
@@ -4997,7 +4830,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:af11bb394e9a5431",
+    "contentHash": "svg:SVG:b0871ec03f8fb024",
     "alternatives": [
       {
         "file": "toba.alt1.svg",
@@ -5026,7 +4859,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:13df9cb2898742ee",
+    "contentHash": "svg:SVG:3bf70ffe1c258cb3",
     "alternatives": [
       {
         "file": "tolhuin.svg",
@@ -5240,7 +5073,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ce45625296206b6f",
+    "contentHash": "svg:SVG:3aee611bfec3ccca",
     "alternatives": [
       {
         "file": "villaguay.alt1.svg",
@@ -5278,27 +5111,6 @@
       {
         "file": "virginia.alt1.svg",
         "commons": "virginia.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Yuto",
-    "region": "Jujuy Province",
-    "lat": -23.643333333,
-    "lon": -64.471944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/yuto.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6540a88adcf774c7",
-    "alternatives": [
-      {
-        "file": "yuto.alt1.svg",
-        "commons": "yuto.alt1.svg"
       }
     ]
   },
@@ -6743,16 +6555,16 @@
     "contentHash": "jpg:588x600:fbf6dfb28e61bfc5",
     "alternatives": [
       {
-        "file": "san-francisco.alt4.svg",
-        "commons": "san-francisco.alt4.svg"
-      },
-      {
         "file": "san-francisco.alt2.svg",
         "commons": "san-francisco.alt2.svg"
       },
       {
         "file": "san-francisco.alt1.svg",
         "commons": "san-francisco.alt1.svg"
+      },
+      {
+        "file": "san-francisco.alt4.svg",
+        "commons": "san-francisco.alt4.svg"
       },
       {
         "file": "san-francisco.jpg",
@@ -6885,12 +6697,12 @@
     "contentHash": "jpg:449x600:3d3d944d52030f22",
     "alternatives": [
       {
-        "file": "tartagal.alt1.svg",
-        "commons": "tartagal.alt1.svg"
-      },
-      {
         "file": "tartagal.alt2.svg",
         "commons": "tartagal.alt2.svg"
+      },
+      {
+        "file": "tartagal.alt1.svg",
+        "commons": "tartagal.alt1.svg"
       },
       {
         "file": "tartagal.jpg",
@@ -9186,12 +8998,12 @@
     "contentHash": "jpg:534x600:129c727a1a2f352d",
     "alternatives": [
       {
-        "file": "la-paz.alt3.svg",
-        "commons": "la-paz.alt3.svg"
-      },
-      {
         "file": "la-paz.alt2.svg",
         "commons": "la-paz.alt2.svg"
+      },
+      {
+        "file": "la-paz.alt3.svg",
+        "commons": "la-paz.alt3.svg"
       },
       {
         "file": "la-paz.alt2.jpg",
@@ -9963,12 +9775,12 @@
     "contentHash": "jpg:546x600:c3a2daf2bdcce1a1",
     "alternatives": [
       {
-        "file": "posadas.alt2.svg",
-        "commons": "posadas.alt2.svg"
-      },
-      {
         "file": "posadas.alt1.svg",
         "commons": "posadas.alt1.svg"
+      },
+      {
+        "file": "posadas.alt2.svg",
+        "commons": "posadas.alt2.svg"
       },
       {
         "file": "posadas.alt1.jpg",
@@ -10352,12 +10164,12 @@
     "contentHash": "jpg:596x600:cb35f305a3972134",
     "alternatives": [
       {
-        "file": "san-agustin.alt2.svg",
-        "commons": "san-agustin.alt2.svg"
-      },
-      {
         "file": "san-agustin.alt3.svg",
         "commons": "san-agustin.alt3.svg"
+      },
+      {
+        "file": "san-agustin.alt2.svg",
+        "commons": "san-agustin.alt2.svg"
       },
       {
         "file": "san-agustin.alt2.jpg",
@@ -10619,12 +10431,12 @@
     "contentHash": "jpg:404x600:95899d45073882d1",
     "alternatives": [
       {
-        "file": "san-martin.alt5.svg",
-        "commons": "san-martin.alt5.svg"
-      },
-      {
         "file": "san-martin.alt1.svg",
         "commons": "san-martin.alt1.svg"
+      },
+      {
+        "file": "san-martin.alt5.svg",
+        "commons": "san-martin.alt5.svg"
       },
       {
         "file": "san-martin.jpg",
@@ -11685,6 +11497,27 @@
     "alternatives": []
   },
   {
+    "name": "Canning",
+    "region": "Buenos Aires Province",
+    "lat": -34.88333333,
+    "lon": -58.51666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/canning.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:024f333fd1f20a0c",
+    "alternatives": [
+      {
+        "file": "canning.svg",
+        "commons": "canning.svg"
+      }
+    ]
+  },
+  {
     "name": "Caucete",
     "region": "Caucete Department",
     "lat": -31.65417384,
@@ -11939,6 +11772,35 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Goya",
+    "region": "Goya Department",
+    "lat": -29.133333333,
+    "lon": -59.25,
+    "file": "Escudo de Curuzú Cuatiá.svg",
+    "flagFile": "Bandera del Municipio de Curuzú Cuatiá.svg",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/goya.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
+    "alternatives": [
+      {
+        "file": "goya.svg",
+        "commons": "goya.svg"
+      },
+      {
+        "file": "goya.alt1.svg",
+        "commons": "goya.alt1.svg"
+      },
+      {
+        "file": "goya.alt2.svg",
+        "commons": "goya.alt2.svg"
+      }
+    ]
   },
   {
     "name": "Granadero Baigorria",
@@ -12531,6 +12393,48 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Río Tercero",
+    "region": "Primero Abajo departament",
+    "lat": -32.170019444,
+    "lon": -64.113194444,
+    "file": "Escudo municipal de Río Tercero (Córdoba).png",
+    "flagFile": "Banderario3.svg",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/rio-tercero.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:62218c334c71fcd8",
+    "alternatives": [
+      {
+        "file": "rio-tercero.svg",
+        "commons": "rio-tercero.svg"
+      }
+    ]
+  },
+  {
+    "name": "San Jorge",
+    "region": "San Martín Department",
+    "lat": -31.896111111,
+    "lon": -61.859722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ar/media/coats/san-jorge.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1ae9832d09eb2f9c",
+    "alternatives": [
+      {
+        "file": "san-jorge.svg",
+        "commons": "san-jorge.svg"
+      }
+    ]
   },
   {
     "name": "San Ramón de la Nueva Orán",
@@ -22875,6 +22779,27 @@
     "alternatives": []
   },
   {
+    "name": "Nono",
+    "region": "San Alberto Department",
+    "lat": -31.8,
+    "lon": -65,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/nono.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:98cac7cc96baf6d1",
+    "alternatives": [
+      {
+        "file": "nono.svg",
+        "commons": "nono.svg"
+      }
+    ]
+  },
+  {
     "name": "Nueva Esperanza",
     "region": "Copo Department",
     "lat": -26.0311,
@@ -26040,6 +25965,39 @@
     "alternatives": []
   },
   {
+    "name": "Sauce",
+    "region": "Sauce Department",
+    "lat": -30.066666666,
+    "lon": -58.766666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/sauce.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ac1399a4176f79b2",
+    "alternatives": [
+      {
+        "file": "sauce.alt3.svg",
+        "commons": "sauce.alt3.svg"
+      },
+      {
+        "file": "sauce.alt1.svg",
+        "commons": "sauce.alt1.svg"
+      },
+      {
+        "file": "sauce.alt4.svg",
+        "commons": "sauce.alt4.svg"
+      },
+      {
+        "file": "sauce.svg",
+        "commons": "sauce.svg"
+      }
+    ]
+  },
+  {
     "name": "Sauce Viejo",
     "region": "La Capital Department",
     "lat": -31.766666666,
@@ -26662,6 +26620,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Timbúes",
+    "region": "San Lorenzo Department",
+    "lat": -32.666666666,
+    "lon": -60.8,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/timbues.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
+    "alternatives": [
+      {
+        "file": "timbues.alt1.svg",
+        "commons": "timbues.alt1.svg"
+      }
+    ]
   },
   {
     "name": "Tinogasta",
@@ -28470,6 +28449,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Yuto",
+    "region": "Jujuy Province",
+    "lat": -23.643333333,
+    "lon": -64.471944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ar/media/coats/yuto.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6540a88adcf774c7",
+    "alternatives": [
+      {
+        "file": "yuto.alt1.svg",
+        "commons": "yuto.alt1.svg"
+      }
+    ]
   },
   {
     "name": "Zanjitas",

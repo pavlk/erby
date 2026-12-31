@@ -1,7 +1,7 @@
 [
   {
     "name": "Alajuela",
-    "region": "Cantón de Alajuela",
+    "region": "Alajuela Canton",
     "lat": 10.016475,
     "lon": -84.213866666,
     "file": "",
@@ -33,7 +33,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
+    "contentHash": "svg:SVG:4254065d9f886a95",
     "alternatives": [
       {
         "file": "bribri.svg",
@@ -43,7 +43,7 @@
   },
   {
     "name": "Buenos Aires",
-    "region": "Cantón de Buenos Aires",
+    "region": "Buenos Aires Canton",
     "lat": 9.1984622,
     "lon": -83.2816226,
     "file": "",
@@ -64,7 +64,7 @@
   },
   {
     "name": "Carate",
-    "region": "Península de Osa",
+    "region": "Osa Peninsula",
     "lat": 8.4419471,
     "lon": -83.4510971,
     "file": "",
@@ -96,7 +96,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
+    "contentHash": "svg:SVG:4254065d9f886a95",
     "alternatives": [
       {
         "file": "ciudad-cortes.svg",
@@ -105,8 +105,29 @@
     ]
   },
   {
+    "name": "Desamparados",
+    "region": "Desamparados Canton",
+    "lat": 9.8966632,
+    "lon": -84.0706388,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cr/media/coats/desamparados.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:bbaac81401669973",
+    "alternatives": [
+      {
+        "file": "desamparados.svg",
+        "commons": "desamparados.svg"
+      }
+    ]
+  },
+  {
     "name": "Guápiles",
-    "region": "Provincia de Limón",
+    "region": "Limón Province",
     "lat": 10.214102,
     "lon": -83.7918094,
     "file": "",
@@ -117,7 +138,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
+    "contentHash": "svg:SVG:4254065d9f886a95",
     "alternatives": [
       {
         "file": "guapiles.svg",
@@ -127,7 +148,7 @@
   },
   {
     "name": "Limón",
-    "region": "Cantón de Limón",
+    "region": "Limón Canton",
     "lat": 10.0022155,
     "lon": -83.0840367,
     "file": "",
@@ -148,7 +169,7 @@
   },
   {
     "name": "Puntarenas",
-    "region": "Provincia de Puntarenas",
+    "region": "Puntarenas Province",
     "lat": 9.977302777,
     "lon": -84.834641666,
     "file": "Escudo de Puntarenas.svg",
@@ -169,7 +190,7 @@
   },
   {
     "name": "San José",
-    "region": "Provincia de San José",
+    "region": "San José Province",
     "lat": 9.932738888,
     "lon": -84.079613888,
     "file": "Blason de San José (Costa Rica).svg",
@@ -180,7 +201,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:bbf2a835f79293ad",
+    "contentHash": "svg:SVG:d3cd0d0ee25aafe8",
     "alternatives": [
       {
         "file": "san-jose.svg",
@@ -190,7 +211,7 @@
   },
   {
     "name": "Santiago",
-    "region": "Cantón de Puriscal",
+    "region": "Puriscal Canton",
     "lat": 9.8290594,
     "lon": -84.3043974,
     "file": "",
@@ -211,7 +232,7 @@
   },
   {
     "name": "Tambor",
-    "region": "Cantón de Puntarenas",
+    "region": "Puntarenas Canton",
     "lat": 9.734123,
     "lon": -85.011613,
     "file": "",
@@ -236,7 +257,7 @@
   },
   {
     "name": "Zarcero",
-    "region": "Cantón de Zarcero",
+    "region": "Zarcero Canton",
     "lat": 10.1890471,
     "lon": -84.37505,
     "file": "",
@@ -256,67 +277,136 @@
     ]
   },
   {
-    "name": "Alajuelita",
-    "region": "Alajuelita",
-    "lat": 9.90163,
-    "lon": -84.10042,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/alajuelita.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "alajuelita.svg",
-        "commons": "alajuelita.svg"
-      }
-    ]
-  },
-  {
-    "name": "Barrio chino de San José",
-    "region": "San José",
-    "lat": 9.93166667,
-    "lon": -84.07444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/barrio-chino-de-san-jose.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "barrio-chino-de-san-jose.svg",
-        "commons": "barrio-chino-de-san-jose.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cantón de Acosta",
-    "region": "Provincia de San José",
-    "lat": 9.75,
-    "lon": -84.23333333,
-    "file": "Escudo del cantón de Acosta.svg",
-    "flagFile": "Bandera de Acosta (Costa Rica).svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/canton-de-acosta.svg",
-    "coatQuality": "noisy",
+    "name": "Cartago",
+    "region": "Cartago Province",
+    "lat": 9.864291666,
+    "lon": -83.920711111,
+    "file": "Escudo de Cartago (Costa Rica).svg",
+    "flagFile": "Bandera de Cartago (Costa Rica).svg",
+    "tier": "town",
+    "localPath": "data/cr/media/coats/cartago.jpg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f0c08c3fb9b64288",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:402x520:2eae57c82af6c942",
     "alternatives": [
       {
-        "file": "canton-de-acosta.svg",
-        "commons": "canton-de-acosta.svg"
+        "file": "cartago.jpg",
+        "commons": "cartago.jpg"
       }
     ]
+  },
+  {
+    "name": "Heredia",
+    "region": "Heredia Canton",
+    "lat": 9.998394444,
+    "lon": -84.117122222,
+    "file": "Coat of arms of Heredia.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cr/media/coats/heredia.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:381x520:c201d47daefc5426",
+    "alternatives": [
+      {
+        "file": "heredia.jpg",
+        "commons": "heredia.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Juan",
+    "region": "San José Province",
+    "lat": 9.9609348,
+    "lon": -84.0730993,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cr/media/coats/san-juan.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:520x359:736321aa5f304479",
+    "alternatives": [
+      {
+        "file": "san-juan.jpg",
+        "commons": "san-juan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Santa Ana",
+    "region": "Santa Ana Canton",
+    "lat": 9.9319879,
+    "lon": -84.1759787,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/cr/media/coats/santa-ana.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:7723515723a20d5f",
+    "alternatives": [
+      {
+        "file": "santa-ana.jpg",
+        "commons": "santa-ana.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Brasilito",
+    "region": "Guanacaste Province",
+    "lat": 10.40609,
+    "lon": -85.795,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "El Roble",
+    "region": "Puntarenas Canton",
+    "lat": 9.977073,
+    "lon": -84.7442821,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Llano Brenes",
+    "region": "Costa Rica",
+    "lat": 9.9946,
+    "lon": -84.4756,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Cantón de Alajuela",
@@ -340,27 +430,6 @@
       {
         "file": "canton-de-alajuela.alt1.jpg",
         "commons": "canton-de-alajuela.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Cantón de Alajuelita",
-    "region": "Provincia de San José",
-    "lat": 9.890805555,
-    "lon": -84.111527777,
-    "file": "Escudo del cantón de Alajuelita.svg",
-    "flagFile": "Bandera Cantón Alajuelita, San José, Costa Rica.svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/canton-de-alajuelita.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f0c08c3fb9b64288",
-    "alternatives": [
-      {
-        "file": "canton-de-alajuelita.svg",
-        "commons": "canton-de-alajuelita.svg"
       }
     ]
   },
@@ -671,27 +740,6 @@
     ]
   },
   {
-    "name": "Cantón de Tibás",
-    "region": "Provincia de San José",
-    "lat": 9.958888888,
-    "lon": -84.0825,
-    "file": "Escudo del cantón de Tibás.svg",
-    "flagFile": "Bandera Tibás.svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/canton-de-tibas.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f0c08c3fb9b64288",
-    "alternatives": [
-      {
-        "file": "canton-de-tibas.svg",
-        "commons": "canton-de-tibas.svg"
-      }
-    ]
-  },
-  {
     "name": "Capellades",
     "region": "Cantón de Alvarado",
     "lat": 9.9536353,
@@ -709,77 +757,6 @@
       {
         "file": "capellades.svg",
         "commons": "capellades.svg"
-      }
-    ]
-  },
-  {
-    "name": "Carrillos",
-    "region": "Provincia de Alajuela",
-    "lat": 10.029166666,
-    "lon": -84.274166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/carrillos.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "carrillos.svg",
-        "commons": "carrillos.svg"
-      }
-    ]
-  },
-  {
-    "name": "Costa Rica",
-    "region": "Costa Rica",
-    "lat": 10,
-    "lon": -84,
-    "file": "Coat of arms of Costa Rica.svg",
-    "flagFile": "Flag of Costa Rica.svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/costa-rica.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f0c08c3fb9b64288",
-    "alternatives": [
-      {
-        "file": "costa-rica.alt2.svg",
-        "commons": "costa-rica.alt2.svg"
-      },
-      {
-        "file": "costa-rica.alt5.svg",
-        "commons": "costa-rica.alt5.svg"
-      },
-      {
-        "file": "costa-rica.svg",
-        "commons": "costa-rica.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hermosa",
-    "region": "Provincia de Puntarenas",
-    "lat": 9.6686177,
-    "lon": -85.190819,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/hermosa.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:496470cc9990ef8e",
-    "alternatives": [
-      {
-        "file": "hermosa.svg",
-        "commons": "hermosa.svg"
       }
     ]
   },
@@ -805,90 +782,6 @@
     ]
   },
   {
-    "name": "Montezuma",
-    "region": "Cóbano",
-    "lat": 9.6547,
-    "lon": -85.0694,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/montezuma.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "montezuma.svg",
-        "commons": "montezuma.svg"
-      }
-    ]
-  },
-  {
-    "name": "Montezuma (Costa Rica)",
-    "region": "Provincia de Puntarenas",
-    "lat": 9.65,
-    "lon": -85.066666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/montezuma-costa-rica.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "montezuma-costa-rica.svg",
-        "commons": "montezuma-costa-rica.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pacayas",
-    "region": "Provincia de Cartago",
-    "lat": 9.807222222,
-    "lon": -84.0475,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/pacayas.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "pacayas.svg",
-        "commons": "pacayas.svg"
-      }
-    ]
-  },
-  {
-    "name": "Palmar Sur",
-    "region": "Cantón de Osa",
-    "lat": 8.96666667,
-    "lon": -83.45,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/palmar-sur.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "palmar-sur.svg",
-        "commons": "palmar-sur.svg"
-      }
-    ]
-  },
-  {
     "name": "Parque Valle del Sol",
     "region": "Pozos",
     "lat": 9.95256,
@@ -906,27 +799,6 @@
       {
         "file": "parque-valle-del-sol.svg",
         "commons": "parque-valle-del-sol.svg"
-      }
-    ]
-  },
-  {
-    "name": "Paso Canoas",
-    "region": "Provincia de Chiriquí",
-    "lat": 8.533966,
-    "lon": -82.838626,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/paso-canoas.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "paso-canoas.svg",
-        "commons": "paso-canoas.svg"
       }
     ]
   },
@@ -1061,69 +933,6 @@
     ]
   },
   {
-    "name": "Salitre",
-    "region": "Cantón de Buenos Aires",
-    "lat": 9.2366289,
-    "lon": -83.2469122,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/salitre.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "salitre.svg",
-        "commons": "salitre.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Isidro de El General",
-    "region": "Cantón de Pérez Zeledón",
-    "lat": 9.3403459,
-    "lon": -83.7337922,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/san-isidro-de-el-general.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "san-isidro-de-el-general.svg",
-        "commons": "san-isidro-de-el-general.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Pablo",
-    "region": "San Pablo",
-    "lat": 9.99559,
-    "lon": -84.09656,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/san-pablo.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "san-pablo.svg",
-        "commons": "san-pablo.svg"
-      }
-    ]
-  },
-  {
     "name": "San Vicente",
     "region": "Provincia de San José",
     "lat": 9.960277777,
@@ -1145,195 +954,6 @@
       {
         "file": "san-vicente.alt1.svg",
         "commons": "san-vicente.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Santa Elena",
-    "region": "Costa Rica",
-    "lat": 10.3175,
-    "lon": -84.8241,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/santa-elena.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "santa-elena.svg",
-        "commons": "santa-elena.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tejar",
-    "region": "Provincia de San José",
-    "lat": 9.746111111,
-    "lon": -84.233611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/tejar.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "tejar.svg",
-        "commons": "tejar.svg"
-      }
-    ]
-  },
-  {
-    "name": "Territorio Indígena Bajo Chirripó",
-    "region": "Matama",
-    "lat": 9.9083506,
-    "lon": -83.2994777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/territorio-indigena-bajo-chirripo.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "territorio-indigena-bajo-chirripo.svg",
-        "commons": "territorio-indigena-bajo-chirripo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Territorio Indígena Bribri de Talamanca",
-    "region": "Cantón de Talamanca",
-    "lat": 9.5086354,
-    "lon": -82.9726262,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/territorio-indigena-bribri-de-talamanca.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "territorio-indigena-bribri-de-talamanca.svg",
-        "commons": "territorio-indigena-bribri-de-talamanca.svg"
-      }
-    ]
-  },
-  {
-    "name": "Territorio Indígena Curré",
-    "region": "Cantón de Buenos Aires",
-    "lat": 8.9566962,
-    "lon": -83.3214493,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/territorio-indigena-curre.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "territorio-indigena-curre.svg",
-        "commons": "territorio-indigena-curre.svg"
-      }
-    ]
-  },
-  {
-    "name": "Territorio Indígena de Cabagra",
-    "region": "Costa Rica",
-    "lat": 9.2025372,
-    "lon": -83.1606008,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/territorio-indigena-de-cabagra.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "territorio-indigena-de-cabagra.svg",
-        "commons": "territorio-indigena-de-cabagra.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tres Ríos",
-    "region": "Cantón de La Unión",
-    "lat": 9.907172,
-    "lon": -83.9864611,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/tres-rios.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "tres-rios.svg",
-        "commons": "tres-rios.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ujarrás",
-    "region": "Cantón de Paraíso",
-    "lat": 9.82765,
-    "lon": -83.83626,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/ujarras.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "ujarras.svg",
-        "commons": "ujarras.svg"
-      }
-    ]
-  },
-  {
-    "name": "Unión",
-    "region": "Cantón de Tilarán",
-    "lat": 10.5,
-    "lon": -84.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/union.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:496470cc9990ef8e",
-    "alternatives": [
-      {
-        "file": "union.svg",
-        "commons": "union.svg"
       }
     ]
   },
@@ -1380,132 +1000,6 @@
     ]
   },
   {
-    "name": "Zapatón (territorio indígena)",
-    "region": "Cantón de Puriscal",
-    "lat": 9.6866,
-    "lon": -84.3316,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/zapaton-territorio-indigena.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "zapaton-territorio-indigena.svg",
-        "commons": "zapaton-territorio-indigena.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ángeles",
-    "region": "Provincia de Heredia",
-    "lat": 9.995833333,
-    "lon": -84.051388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/angeles.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "angeles.svg",
-        "commons": "angeles.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cartago",
-    "region": "Provincia de Cartago",
-    "lat": 9.864291666,
-    "lon": -83.920711111,
-    "file": "Escudo de Cartago (Costa Rica).svg",
-    "flagFile": "Bandera de Cartago (Costa Rica).svg",
-    "tier": "town",
-    "localPath": "data/cr/media/coats/cartago.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:402x520:2eae57c82af6c942",
-    "alternatives": [
-      {
-        "file": "cartago.jpg",
-        "commons": "cartago.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Heredia",
-    "region": "Cantón de Heredia",
-    "lat": 9.998394444,
-    "lon": -84.117122222,
-    "file": "Coat of arms of Heredia.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/cr/media/coats/heredia.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:381x520:c201d47daefc5426",
-    "alternatives": [
-      {
-        "file": "heredia.jpg",
-        "commons": "heredia.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Juan",
-    "region": "Provincia de San José",
-    "lat": 9.9609348,
-    "lon": -84.0730993,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/cr/media/coats/san-juan.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x359:736321aa5f304479",
-    "alternatives": [
-      {
-        "file": "san-juan.jpg",
-        "commons": "san-juan.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Santa Ana",
-    "region": "Cantón de Santa Ana",
-    "lat": 9.9319879,
-    "lon": -84.1759787,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/cr/media/coats/santa-ana.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:7723515723a20d5f",
-    "alternatives": [
-      {
-        "file": "santa-ana.jpg",
-        "commons": "santa-ana.jpg"
-      }
-    ]
-  },
-  {
     "name": "Cantón de Abangares",
     "region": "Provincia de Guanacaste",
     "lat": 10.283843,
@@ -1523,27 +1017,6 @@
       {
         "file": "canton-de-abangares.jpg",
         "commons": "canton-de-abangares.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Cantón de Barva",
-    "region": "Provincia de Heredia",
-    "lat": 10.0763757,
-    "lon": -84.115545,
-    "file": "Escudo oficial de la Municipalidad de Barva. Corrección cromática y disposición de la bandera cantonal.png",
-    "flagFile": "Bandera de Barva (Costa Rica).svg",
-    "tier": "village",
-    "localPath": "data/cr/media/coats/canton-de-barva.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:292x520:38b7ccbcd934959a",
-    "alternatives": [
-      {
-        "file": "canton-de-barva.jpg",
-        "commons": "canton-de-barva.jpg"
       }
     ]
   },
@@ -2473,798 +1946,5 @@
         "commons": "tucurrique.jpg"
       }
     ]
-  },
-  {
-    "name": "Brasilito",
-    "region": "Provincia de Guanacaste",
-    "lat": 10.40609,
-    "lon": -85.795,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Desamparados",
-    "region": "Provincia de Alajuela",
-    "lat": 9.947222222,
-    "lon": -84.506388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "El Roble",
-    "region": "Cantón de Puntarenas",
-    "lat": 9.977073,
-    "lon": -84.7442821,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cantón de Montes de Oca",
-    "region": "Provincia de San José",
-    "lat": 9.941111111,
-    "lon": -84.009444444,
-    "file": "Escudo del cantón de Montes de Oca.svg",
-    "flagFile": "Bandera de Montes de Oca.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cantón de Mora",
-    "region": "Provincia de San José",
-    "lat": 9.87416667,
-    "lon": -84.28222222,
-    "file": "Escudo del cantón de Mora.svg",
-    "flagFile": "Bandera Mora.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cantón de Moravia",
-    "region": "Provincia de San José",
-    "lat": 10.012778,
-    "lon": -84.022222,
-    "file": "Escudo del cantón de Moravia.svg",
-    "flagFile": "Bandera Cantón Moravia, San José, Costa Rica.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cantón de Puriscal",
-    "region": "Provincia de San José",
-    "lat": 9.73336,
-    "lon": -84.40942,
-    "file": "Escudo del cantón de Puriscal.svg",
-    "flagFile": "Bandera Cantón Puriscal, San José, Costa Rica.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cantón de Santa Ana",
-    "region": "Provincia de San José",
-    "lat": 9.93333333,
-    "lon": -84.18333333,
-    "file": "Escudo del cantón de Santa Ana.svg",
-    "flagFile": "Bandera Cantón Santa Ana, San José, Costa Rica.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Chapernal",
-    "region": "Pitahaya",
-    "lat": 10.0592467,
-    "lon": -84.8263806,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Chomes",
-    "region": "Chomes",
-    "lat": 10.0411255,
-    "lon": -84.9116542,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ciudad Neily",
-    "region": "Corredor",
-    "lat": 8.6487,
-    "lon": -82.94362,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Colorado",
-    "region": "Cantón de Abangares",
-    "lat": 10.2132561,
-    "lon": -85.1256356,
-    "file": "Escudo municipal de Colorado.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": [
-      {
-        "file": "colorado.alt3.svg",
-        "commons": "colorado.alt3.svg"
-      },
-      {
-        "file": "colorado.alt4.svg",
-        "commons": "colorado.alt4.svg"
-      }
-    ]
-  },
-  {
-    "name": "Dominical",
-    "region": "Cantón de Osa",
-    "lat": 9.25,
-    "lon": -83.866666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "El Silencio",
-    "region": "Cantón de Tilarán",
-    "lat": 10.483333333,
-    "lon": -84.916666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Finca Bellavista",
-    "region": "Costa Rica",
-    "lat": 8.78338,
-    "lon": -83.2113,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Finca Sonador",
-    "region": "Cantón de Buenos Aires",
-    "lat": 9.2275,
-    "lon": -83.38305556,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Guaitil",
-    "region": "Cantón de Santa Cruz",
-    "lat": 10.2675,
-    "lon": -85.51111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "La Casona, Puntarena, Costa Rica",
-    "region": "Costa Rica",
-    "lat": 8.836388888,
-    "lon": -83.073888888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "La Gamba",
-    "region": "Provincia de Puntarenas",
-    "lat": 8.70833333,
-    "lon": -83.18333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Llano Brenes",
-    "region": "Costa Rica",
-    "lat": 9.9946,
-    "lon": -84.4756,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Malpais",
-    "region": "Provincia de Puntarenas",
-    "lat": 9.6031,
-    "lon": -85.1424,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Marazul",
-    "region": "Costa Rica",
-    "lat": 10.45583333,
-    "lon": -85.77083333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Nandayure",
-    "region": "Provincia de Guanacaste",
-    "lat": 10.033333333,
-    "lon": -85.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Peñas Blancas",
-    "region": "Cantón de San Ramón",
-    "lat": 10.3641086,
-    "lon": -84.6650389,
-    "file": "Escudo municipal de Peñas Blancas.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Playa Grande",
-    "region": "Provincia de Guanacaste",
-    "lat": 10.33666667,
-    "lon": -85.85083333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Playa Herradura",
-    "region": "Cantón de Garabito",
-    "lat": 9.659748,
-    "lon": -84.634638,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Playa Zancudo",
-    "region": "Cantón de Golfito",
-    "lat": 8.544052777,
-    "lon": -83.146708333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Playas del Coco",
-    "region": "Provincia de Guanacaste",
-    "lat": 10.55143056,
-    "lon": -85.69804444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pochote",
-    "region": "Provincia de Puntarenas",
-    "lat": 9.75,
-    "lon": -85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Puerto Viejo de Talamanca",
-    "region": "Cahuita",
-    "lat": 9.65639,
-    "lon": -82.7542,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q116214649",
-    "region": "Cantón de Cartago",
-    "lat": 9.946983695,
-    "lon": -83.863466127,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q14207966",
-    "region": "Cantón de Osa",
-    "lat": 9.25,
-    "lon": -83.866667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q14219776",
-    "region": "Alajuela",
-    "lat": 10.0525,
-    "lon": -84.205,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q16613520",
-    "region": "Costa Rica",
-    "lat": 9.56667,
-    "lon": -83.7167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q19654431",
-    "region": "Sierpe",
-    "lat": 8.86247,
-    "lon": -83.47198,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q894260",
-    "region": "Provincia de Puntarenas",
-    "lat": 9,
-    "lon": -83.3,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q9195683",
-    "region": "Cantón de Alajuelita",
-    "lat": 9.89639,
-    "lon": -84.0953,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q9252241",
-    "region": "Provincia de Cartago",
-    "lat": 9.85,
-    "lon": -83.9167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q9333465",
-    "region": "Provincia de San José",
-    "lat": 9.90611,
-    "lon": -84.1081,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q9333485",
-    "region": "Provincia de San José",
-    "lat": 9.87111,
-    "lon": -84.0608,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q9333490",
-    "region": "Provincia de San José",
-    "lat": 9.9,
-    "lon": -84.0833,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Quesada de San Carlos",
-    "region": "Cantón de San Carlos",
-    "lat": 10.323611,
-    "lon": -84.426944,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Río Segundo",
-    "region": "Provincia de Alajuela",
-    "lat": 10.241388888,
-    "lon": -84.279444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Santa Teresa, Costa Rica",
-    "region": "Provincia de Puntarenas",
-    "lat": 9.64861111,
-    "lon": -85.175,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Shiroles",
-    "region": "Cantón de Talamanca",
-    "lat": 9.58666667,
-    "lon": -82.95694444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tejona",
-    "region": "Cantón de Tilarán",
-    "lat": 10.5,
-    "lon": -84.966666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Territorio Indígena Boruca",
-    "region": "Cantón de Buenos Aires",
-    "lat": 8.9954008,
-    "lon": -83.3592307,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Territorio Indígena de Kéköldi",
-    "region": "Cantón de Talamanca",
-    "lat": 9.6373582,
-    "lon": -82.7985331,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tortuguero",
-    "region": "Provincia de Limón",
-    "lat": 10.5833,
-    "lon": -83.5167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
   }
 ]
