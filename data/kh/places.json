@@ -33,7 +33,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
         "file": "stung-treng.svg",
@@ -63,69 +63,6 @@
     ]
   },
   {
-    "name": "Takéo",
-    "region": "Doun Kaev Municipality",
-    "lat": 10.983333333,
-    "lon": 104.783333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/kh/media/coats/takeo.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:a0ca3d07daf8f8cd",
-    "alternatives": [
-      {
-        "file": "takeo.jpg",
-        "commons": "takeo.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Arey Ksat",
-    "region": "Kandal Province",
-    "lat": 11.570555555,
-    "lon": 104.959722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/kh/media/coats/arey-ksat.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:9b29f659480fa7e9",
-    "alternatives": [
-      {
-        "file": "arey-ksat.alt1.jpg",
-        "commons": "arey-ksat.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Arey Ksat Municipality",
-    "region": "Cambodia",
-    "lat": 11.570194444,
-    "lon": 104.959416666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/kh/media/coats/arey-ksat-municipality.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:9b29f659480fa7e9",
-    "alternatives": [
-      {
-        "file": "arey-ksat-municipality.alt1.jpg",
-        "commons": "arey-ksat-municipality.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Angkor",
     "region": "Siem Reap Province",
     "lat": 13.433333333,
@@ -147,6 +84,69 @@
       {
         "file": "angkor.jpg",
         "commons": "angkor.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Takéo",
+    "region": "Doun Kaev Municipality",
+    "lat": 10.983333333,
+    "lon": 104.783333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/kh/media/coats/takeo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:0163f7fa0d39c418",
+    "alternatives": [
+      {
+        "file": "takeo.jpg",
+        "commons": "takeo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Arey Ksat",
+    "region": "Kandal Province",
+    "lat": 11.570555555,
+    "lon": 104.959722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/kh/media/coats/arey-ksat.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:40a3db5e512718b1",
+    "alternatives": [
+      {
+        "file": "arey-ksat.alt1.jpg",
+        "commons": "arey-ksat.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Arey Ksat Municipality",
+    "region": "Cambodia",
+    "lat": 11.570194444,
+    "lon": 104.959416666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/kh/media/coats/arey-ksat-municipality.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:40a3db5e512718b1",
+    "alternatives": [
+      {
+        "file": "arey-ksat-municipality.alt1.jpg",
+        "commons": "arey-ksat-municipality.alt1.jpg"
       }
     ]
   },

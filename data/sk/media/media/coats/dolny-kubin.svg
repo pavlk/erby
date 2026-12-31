@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="580" viewBox="0 0 500 580">
+  <title>Coat of Arms of Dolný Kubín</title>
+  <path id="field" d="M500,330V0H0V330C0,468.071,111.929,580,250,580S500,468.071,500,330Z" fill="#fafafa"/>
+  <g id="coa" fill="#cc3026" stroke="#111" stroke-width="3.4">
+    <path d="M497.377,347.5H250v115H459.66A246.534,246.534,0,0,0,497.377,347.5Z"/>
+    <rect x="250" y="117.5" width="248" height="115"/>
+    <line x1="250" y1="2" x2="250" y2="578" fill="#fafafa" stroke-width="4"/>
+    <g>
+      <path d="M12.775,318.464C38.557,319.317,116.222,375.744,125,400c8.778-24.256,86.443-80.683,112.225-81.536C216.868,302.62,187.2,211.319,194.359,186.536,173,201,77,201,55.641,186.536,62.8,211.319,33.132,302.62,12.775,318.464Z"/>
+      <g id="leaf">
+        <path d="M170.421,185.1C159.087,179,140.217,175,125,175S90.913,179,79.579,185.1s-7.127,24.58-4.252,28.536L125,282l49.673-68.369C177.548,209.675,181.755,191.19,170.421,185.1Z"/>
+        <path d="M149,190c-9.13,0-13.13,4-24,4s-14.87-4-24-4-19,6.652-19,18c0,0,7.3-14,18-14s14.739,4,25,4,14.3-4,25-4,18,14,18,14C168,196.652,158.13,190,149,190Z" fill="#111" stroke="none"/>
+      </g>
+      <use xlink:href="#leaf" transform="rotate(-144, 125, 282)"/>
+      <use xlink:href="#leaf" transform="rotate(-72, 125, 282)"/>
+      <use xlink:href="#leaf" transform="rotate(72, 125, 282)"/>
+      <use xlink:href="#leaf" transform="rotate(144, 125, 282)"/>
+      <circle cx="125" cy="282" r="35" fill="#fafafa"/>
+    </g>
+  </g>
+  <path id="border" d="M497,330V3H3V330C3,466.414,113.586,577,250,577S497,466.414,497,330Z" fill="none" stroke="#111" stroke-width="6"/>
+</svg>

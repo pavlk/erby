@@ -180,7 +180,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cf210978ee196c4f",
+    "contentHash": "svg:SVG:2f93a6ae112f3eac",
     "alternatives": [
       {
         "file": "goranboy.alt3.svg",
@@ -331,7 +331,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8fce4e56cbe38c3d",
+    "contentHash": "svg:SVG:a334cdccca199148",
     "alternatives": [
       {
         "file": "lerik.svg",
@@ -440,7 +440,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:eb5e6747ef672412",
+    "contentHash": "svg:SVG:77ef60930e44de14",
     "alternatives": [
       {
         "file": "ordubad.svg",
@@ -507,7 +507,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2a4708b29a18d85b",
+    "contentHash": "svg:SVG:f879a61bec638bf1",
     "alternatives": [
       {
         "file": "qusar.svg",
@@ -557,15 +557,15 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e13426eb18bbdcc3",
+    "contentHash": "svg:SVG:49676ace46a0caf9",
     "alternatives": [
-      {
-        "file": "salyan.alt4.svg",
-        "commons": "salyan.alt4.svg"
-      },
       {
         "file": "salyan.svg",
         "commons": "salyan.svg"
+      },
+      {
+        "file": "salyan.alt4.svg",
+        "commons": "salyan.alt4.svg"
       }
     ]
   },
@@ -649,7 +649,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:64735bb952aa8fe9",
+    "contentHash": "svg:SVG:30ff9f8cbe883ad0",
     "alternatives": [
       {
         "file": "tovuz.svg",
@@ -695,7 +695,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c8cd886e55a2b153",
+    "contentHash": "svg:SVG:a2aa65818e57927e",
     "alternatives": [
       {
         "file": "xudat.svg",
@@ -834,27 +834,6 @@
     ]
   },
   {
-    "name": "Barda",
-    "region": "Dzhevanshirsky Uyezd",
-    "lat": 40.383055555,
-    "lon": 47.118611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/az/media/coats/barda.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:873774e8e1296a8c",
-    "alternatives": [
-      {
-        "file": "barda.alt1.jpg",
-        "commons": "barda.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Alat",
     "region": "Garadagh region",
     "lat": 39.943931526,
@@ -867,11 +846,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:387x600:3349fc21d4476c8e",
+    "contentHash": "jpg:335x520:4ed0070f50dec2a4",
     "alternatives": [
       {
         "file": "alat.alt1.jpg",
         "commons": "alat.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Barda",
+    "region": "Dzhevanshirsky Uyezd",
+    "lat": 40.383055555,
+    "lon": 47.118611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/az/media/coats/barda.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:29605cd8339dfa5e",
+    "alternatives": [
+      {
+        "file": "barda.alt1.jpg",
+        "commons": "barda.alt1.jpg"
       }
     ]
   },
@@ -888,7 +888,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:485x600:07d580e6a786771e",
+    "contentHash": "jpg:420x520:878af27bfbc72c35",
     "alternatives": [
       {
         "file": "guba.jpg",
@@ -897,10 +897,6 @@
       {
         "file": "guba.alt2.jpg",
         "commons": "guba.alt2.jpg"
-      },
-      {
-        "file": "guba.alt1.jpg",
-        "commons": "guba.alt1.jpg"
       }
     ]
   },
@@ -917,7 +913,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x292:3b8abfd2d39066bd",
+    "contentHash": "jpg:520x292:2da902f1a02f1ba1",
     "alternatives": [
       {
         "file": "qovlar.alt2.svg",
@@ -946,7 +942,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x234:0a1258b864ee38bd",
+    "contentHash": "jpg:520x234:4252ec2ad78a0e16",
     "alternatives": [
       {
         "file": "alpan.alt2.jpg",
@@ -2408,10 +2404,6 @@
       {
         "file": "samux.alt2.svg",
         "commons": "samux.alt2.svg"
-      },
-      {
-        "file": "samux.svg",
-        "commons": "samux.svg"
       }
     ]
   },
@@ -2437,10 +2429,6 @@
       {
         "file": "ucar.alt6.svg",
         "commons": "ucar.alt6.svg"
-      },
-      {
-        "file": "ucar.svg",
-        "commons": "ucar.svg"
       }
     ]
   },
@@ -2512,10 +2500,6 @@
       {
         "file": "abdinli.alt2.svg",
         "commons": "abdinli.alt2.svg"
-      },
-      {
-        "file": "abdinli.svg",
-        "commons": "abdinli.svg"
       }
     ]
   },
@@ -2583,10 +2567,6 @@
       {
         "file": "adiabla.alt1.svg",
         "commons": "adiabla.alt1.svg"
-      },
-      {
-        "file": "adiabla.svg",
-        "commons": "adiabla.svg"
       }
     ]
   },
@@ -2612,10 +2592,6 @@
       {
         "file": "adur.alt1.svg",
         "commons": "adur.alt1.svg"
-      },
-      {
-        "file": "adur.svg",
-        "commons": "adur.svg"
       }
     ]
   },
@@ -3143,10 +3119,6 @@
       {
         "file": "kum.alt1.svg",
         "commons": "kum.alt1.svg"
-      },
-      {
-        "file": "kum.svg",
-        "commons": "kum.svg"
       }
     ]
   },
@@ -3306,10 +3278,6 @@
       {
         "file": "miki.alt4.svg",
         "commons": "miki.alt4.svg"
-      },
-      {
-        "file": "miki.svg",
-        "commons": "miki.svg"
       }
     ]
   },
@@ -3435,10 +3403,6 @@
       {
         "file": "otmanoba.alt1.svg",
         "commons": "otmanoba.alt1.svg"
-      },
-      {
-        "file": "otmanoba.svg",
-        "commons": "otmanoba.svg"
       }
     ]
   },
@@ -3556,10 +3520,6 @@
       {
         "file": "sus.alt2.svg",
         "commons": "sus.alt2.svg"
-      },
-      {
-        "file": "sus.svg",
-        "commons": "sus.svg"
       }
     ]
   },
@@ -3752,10 +3712,6 @@
       {
         "file": "zar.alt3.svg",
         "commons": "zar.alt3.svg"
-      },
-      {
-        "file": "zar.svg",
-        "commons": "zar.svg"
       }
     ]
   },
@@ -3952,10 +3908,6 @@
       {
         "file": "aran.alt1.jpg",
         "commons": "aran.alt1.jpg"
-      },
-      {
-        "file": "aran.jpg",
-        "commons": "aran.jpg"
       }
     ]
   },
@@ -4165,10 +4117,6 @@
       {
         "file": "gəncə.alt3.jpg",
         "commons": "gəncə.alt3.jpg"
-      },
-      {
-        "file": "gəncə.jpg",
-        "commons": "gəncə.jpg"
       }
     ]
   },
@@ -4328,10 +4276,6 @@
       {
         "file": "sarov.alt2.jpg",
         "commons": "sarov.alt2.jpg"
-      },
-      {
-        "file": "sarov.jpg",
-        "commons": "sarov.jpg"
       }
     ]
   },

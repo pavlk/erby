@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="580" viewBox="0 0 500 580">
+  <defs>
+    <clipPath id="clip-path">
+      <path d="M438,365V211a50,50,0,0,0-50-50H196.2V365Z"/>
+    </clipPath>
+  </defs>
+  <title>Coat of Arms of Ivanka pri Dunaji</title>
+  <g id="coa_ivanka_pri_dunaji">
+    <path id="field" d="M500,330V0H0V330C0,468.071,111.929,580,250,580S500,468.071,500,330Z" fill="#0a66aa"/>
+    <g id="coa" stroke="#111" stroke-width="3.6">
+      <path d="M198,319V58H62V452H438V319ZM108,106a22,22,0,0,1,44,0v46H108Zm57,334H95V359a35,35,0,0,1,70,0Z" fill="#fafafa"/>
+      <g clip-path="url(#clip-path)">
+        <g id="roof">
+          <g id="r2">
+            <path id="r1" d="M228,340V305H198v35C198.789,359.9,227.213,359.892,228,340Z" fill="#cc3026"/>
+            <use xlink:href="#r1" x="30"/>
+            <use xlink:href="#r1" x="60"/>
+          </g>
+          <use xlink:href="#r2" x="90"/>
+          <use xlink:href="#r2" x="180"/>
+        </g>
+        <use xlink:href="#roof" x="-15" y="-36"/>
+        <use xlink:href="#roof" y="-72"/>
+        <use xlink:href="#roof" x="-15" y="-108"/>
+        <use xlink:href="#roof" y="-144"/>
+      </g>
+      <path d="M438,365V211a50,50,0,0,0-50-50H198V319" fill="none"/>
+    </g>
+    <path id="border" d="M497,330V3H3V330C3,466.414,113.586,577,250,577S497,466.414,497,330Z" fill="none" stroke="#111" stroke-width="6"/>
+  </g>
+</svg>

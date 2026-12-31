@@ -189,48 +189,6 @@
     ]
   },
   {
-    "name": "Mit Ghamr",
-    "region": "Mit Ghamr",
-    "lat": 30.719166666,
-    "lon": 31.262777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/eg/media/coats/mit-ghamr.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:32029726cddcb399",
-    "alternatives": [
-      {
-        "file": "mit-ghamr.alt1.jpg",
-        "commons": "mit-ghamr.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "New Borg El Arab",
-    "region": "Alexandria Governorate",
-    "lat": 30.881691666,
-    "lon": 29.577736111,
-    "file": "New Borg El Arab city emblem.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/eg/media/coats/new-borg-el-arab.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:33e071fe4f4ef350",
-    "alternatives": [
-      {
-        "file": "new-borg-el-arab.alt1.jpg",
-        "commons": "new-borg-el-arab.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Aswan",
     "region": "Aswan Governorate",
     "lat": 24.088919444,
@@ -243,7 +201,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:378x600:b980cf3b96e7a200",
+    "contentHash": "jpg:327x520:fdbebb1aa924bae9",
     "alternatives": [
       {
         "file": "aswan.alt1.jpg",
@@ -264,7 +222,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x593:16427398f1633792",
+    "contentHash": "jpg:520x514:e10f45d54a005510",
     "alternatives": [
       {
         "file": "damanhur.alt1.jpg",
@@ -289,7 +247,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:540x600:e168abca4bfdd40f",
+    "contentHash": "jpg:468x520:f26c487935eab166",
     "alternatives": [
       {
         "file": "damietta.alt1.jpg",
@@ -331,7 +289,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:570x600:239d0ad75cf58fe1",
+    "contentHash": "jpg:494x520:ef692897504490e1",
     "alternatives": [
       {
         "file": "helwan.alt2.svg",
@@ -340,10 +298,6 @@
       {
         "file": "helwan.alt2.jpg",
         "commons": "helwan.alt2.jpg"
-      },
-      {
-        "file": "helwan.alt1.jpg",
-        "commons": "helwan.alt1.jpg"
       }
     ]
   },
@@ -381,7 +335,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:522x600:01a483a434542e5c",
+    "contentHash": "jpg:452x520:a22a8a41d250e5a9",
     "alternatives": [
       {
         "file": "hurghada.alt1.svg",
@@ -406,7 +360,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:540x600:e791883153cc0c37",
+    "contentHash": "jpg:468x520:2895741839b3fabc",
     "alternatives": [
       {
         "file": "ismailia.alt1.jpg",
@@ -427,7 +381,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:381x600:3f53001054da90ac",
+    "contentHash": "jpg:330x520:28e8c7ca81780905",
     "alternatives": [
       {
         "file": "luxor.alt2.svg",
@@ -456,7 +410,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:583x600:683c5b87982ac894",
+    "contentHash": "jpg:505x520:165431a0ac6def39",
     "alternatives": [
       {
         "file": "minya.alt2.jpg",
@@ -465,6 +419,48 @@
       {
         "file": "minya.alt1.jpg",
         "commons": "minya.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mit Ghamr",
+    "region": "Mit Ghamr",
+    "lat": 30.719166666,
+    "lon": 31.262777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/eg/media/coats/mit-ghamr.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:5cd992d669f1131f",
+    "alternatives": [
+      {
+        "file": "mit-ghamr.alt1.jpg",
+        "commons": "mit-ghamr.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "New Borg El Arab",
+    "region": "Alexandria Governorate",
+    "lat": 30.881691666,
+    "lon": 29.577736111,
+    "file": "New Borg El Arab city emblem.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/eg/media/coats/new-borg-el-arab.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:73fa3ed75705edbb",
+    "alternatives": [
+      {
+        "file": "new-borg-el-arab.alt1.jpg",
+        "commons": "new-borg-el-arab.alt1.jpg"
       }
     ]
   },
@@ -481,7 +477,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x594:10c1ba7020c8bb5f",
+    "contentHash": "jpg:520x514:bf95b1925752694d",
     "alternatives": [
       {
         "file": "new-qena.jpg",
@@ -523,7 +519,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:509x600:ef0870aa65503c8f",
+    "contentHash": "jpg:441x520:8906b897fb5b45f7",
     "alternatives": [
       {
         "file": "sadat-city.alt1.jpg",
@@ -548,7 +544,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:531x600:e2da174032a3675c",
+    "contentHash": "jpg:460x520:69f12a685011da80",
     "alternatives": [
       {
         "file": "sharm-el-sheikh.alt1.jpg",
@@ -594,7 +590,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:474x600:96890061b9003e6c",
+    "contentHash": "jpg:411x520:2d42fbb7ad50e1e5",
     "alternatives": [
       {
         "file": "tima.alt2.jpg",
@@ -603,10 +599,6 @@
       {
         "file": "tima.jpg",
         "commons": "tima.jpg"
-      },
-      {
-        "file": "tima.alt1.jpg",
-        "commons": "tima.alt1.jpg"
       }
     ]
   },
@@ -623,7 +615,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x593:cbc0aa1229a8b43a",
+    "contentHash": "jpg:520x514:6d0e8fae40342fa6",
     "alternatives": [
       {
         "file": "البرلس.alt1.svg",

@@ -12,15 +12,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:904054b9dc5e8bcc",
+    "contentHash": "svg:SVG:709d632dbdbbf28a",
     "alternatives": [
-      {
-        "file": "alor-setar.alt1.svg",
-        "commons": "alor-setar.alt1.svg"
-      },
       {
         "file": "alor-setar.svg",
         "commons": "alor-setar.svg"
+      },
+      {
+        "file": "alor-setar.alt1.svg",
+        "commons": "alor-setar.alt1.svg"
       }
     ]
   },
@@ -499,7 +499,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9a2c4fa0645ca884",
+    "contentHash": "svg:SVG:81664023fe080456",
     "alternatives": [
       {
         "file": "kota-kinabalu.svg",
@@ -604,7 +604,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
         "file": "kuantan.svg",
@@ -814,7 +814,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:53f3f60ccc09b9fd",
+    "contentHash": "svg:SVG:b120f86e7676ff8a",
     "alternatives": [
       {
         "file": "panchor.svg",
@@ -1264,157 +1264,6 @@
     ]
   },
   {
-    "name": "Baling",
-    "region": "Baling District",
-    "lat": 5.678055555,
-    "lon": 100.917777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/my/media/coats/baling.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:d163315402197105",
-    "alternatives": [
-      {
-        "file": "baling.jpg",
-        "commons": "baling.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Kangar",
-    "region": "Perlis",
-    "lat": 6.441388888,
-    "lon": 100.198611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/my/media/coats/kangar.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:cc3232242068542a",
-    "alternatives": [
-      {
-        "file": "kangar.alt1.jpg",
-        "commons": "kangar.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Kulim",
-    "region": "Kedah",
-    "lat": 5.36,
-    "lon": 100.549722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/my/media/coats/kulim.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:cb411b75334c63a9",
-    "alternatives": [
-      {
-        "file": "kulim.jpg",
-        "commons": "kulim.jpg"
-      },
-      {
-        "file": "kulim.alt1.jpg",
-        "commons": "kulim.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Mersing",
-    "region": "Mersing District",
-    "lat": 2.43,
-    "lon": 103.83,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/my/media/coats/mersing.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:333056f724b7f1f5",
-    "alternatives": [
-      {
-        "file": "mersing.jpg",
-        "commons": "mersing.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Segamat",
-    "region": "Segamat District",
-    "lat": 2.514722222,
-    "lon": 102.815833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/my/media/coats/segamat.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:0984dff4ca9150b6",
-    "alternatives": [
-      {
-        "file": "segamat.alt1.jpg",
-        "commons": "segamat.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Teluk Intan",
-    "region": "Perak",
-    "lat": 4.0259,
-    "lon": 101.0213,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/my/media/coats/teluk-intan.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:96b4ae878a0e48ec",
-    "alternatives": [
-      {
-        "file": "teluk-intan.jpg",
-        "commons": "teluk-intan.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Tumpat",
-    "region": "Tumpat",
-    "lat": 6.2,
-    "lon": 102.166666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/my/media/coats/tumpat.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:1177203bf12ebe48",
-    "alternatives": [
-      {
-        "file": "tumpat.alt1.jpg",
-        "commons": "tumpat.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Ayer Keroh",
     "region": "Malacca",
     "lat": 2.27,
@@ -1436,6 +1285,27 @@
       {
         "file": "ayer-keroh.alt1.jpg",
         "commons": "ayer-keroh.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Baling",
+    "region": "Baling District",
+    "lat": 5.678055555,
+    "lon": 100.917777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/my/media/coats/baling.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:3a8c7be74833e8ed",
+    "alternatives": [
+      {
+        "file": "baling.jpg",
+        "commons": "baling.jpg"
       }
     ]
   },
@@ -1477,7 +1347,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:592x600:ad667e6e23929169",
+    "contentHash": "jpg:513x520:fdbbc91338c99dc8",
     "alternatives": [
       {
         "file": "bau.alt2.svg",
@@ -1486,10 +1356,6 @@
       {
         "file": "bau.jpg",
         "commons": "bau.jpg"
-      },
-      {
-        "file": "bau.alt1.jpg",
-        "commons": "bau.alt1.jpg"
       }
     ]
   },
@@ -1556,7 +1422,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:467x600:a6adfd95d99adb7e",
+    "contentHash": "jpg:404x520:f069c7a89d86828a",
     "alternatives": [
       {
         "file": "jerantut.jpg",
@@ -1577,7 +1443,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:377x600:edab02a17853024f",
+    "contentHash": "jpg:326x520:d4477c17f9d4e265",
     "alternatives": [
       {
         "file": "kajang.alt1.svg",
@@ -1586,6 +1452,31 @@
       {
         "file": "kajang.jpg",
         "commons": "kajang.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kangar",
+    "region": "Perlis",
+    "lat": 6.441388888,
+    "lon": 100.198611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/my/media/coats/kangar.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:e448f1327ac40c1c",
+    "alternatives": [
+      {
+        "file": "kangar.jpg",
+        "commons": "kangar.jpg"
+      },
+      {
+        "file": "kangar.alt1.jpg",
+        "commons": "kangar.alt1.jpg"
       }
     ]
   },
@@ -1602,7 +1493,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:06da0a8bde9b2296",
+    "contentHash": "jpg:520x520:05edaa569648f863",
     "alternatives": [
       {
         "file": "kluang.jpg",
@@ -1623,7 +1514,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:490x600:8575b73c31389a66",
+    "contentHash": "jpg:424x520:a439360cf21143b5",
     "alternatives": [
       {
         "file": "kota-bharu.alt1.jpg",
@@ -1686,7 +1577,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:551x600:30e3dea4c9597d1d",
+    "contentHash": "jpg:477x520:ba0fd6e4df992cd0",
     "alternatives": [
       {
         "file": "kuala-krai.jpg",
@@ -1728,7 +1619,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x600:21f3adc5700715a1",
+    "contentHash": "jpg:390x520:c076494c6881d47b",
     "alternatives": [
       {
         "file": "kulai.alt2.svg",
@@ -1739,8 +1630,33 @@
         "commons": "kulai.alt1.jpg"
       },
       {
-        "file": "kulai.alt2.jpg",
-        "commons": "kulai.alt2.jpg"
+        "file": "kulai.jpg",
+        "commons": "kulai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kulim",
+    "region": "Kedah",
+    "lat": 5.36,
+    "lon": 100.549722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/my/media/coats/kulim.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:5e986736fcebff3f",
+    "alternatives": [
+      {
+        "file": "kulim.jpg",
+        "commons": "kulim.jpg"
+      },
+      {
+        "file": "kulim.alt1.jpg",
+        "commons": "kulim.alt1.jpg"
       }
     ]
   },
@@ -1782,7 +1698,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:589x600:c5be0b63440a3c6b",
+    "contentHash": "jpg:510x520:5e3a8f1d58b3392d",
     "alternatives": [
       {
         "file": "lahad-datu.alt1.jpg",
@@ -1807,7 +1723,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:549x600:abdc9224f14f13ad",
+    "contentHash": "jpg:476x520:e10e1cd7ed96af2f",
     "alternatives": [
       {
         "file": "lawas.jpg",
@@ -1870,11 +1786,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:485x600:45290f9f7e829f61",
+    "contentHash": "jpg:420x520:dbc173f51c0cf2c6",
     "alternatives": [
       {
         "file": "marudi.jpg",
         "commons": "marudi.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Mersing",
+    "region": "Mersing District",
+    "lat": 2.43,
+    "lon": 103.83,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/my/media/coats/mersing.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:f210171f4a1d0025",
+    "alternatives": [
+      {
+        "file": "mersing.jpg",
+        "commons": "mersing.jpg"
       }
     ]
   },
@@ -1891,7 +1828,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:514x520:e8b5a064672988a8",
+    "contentHash": "jpg:514x520:95404523755d1a78",
     "alternatives": [
       {
         "file": "pasir-gudang.jpg",
@@ -1921,14 +1858,6 @@
       {
         "file": "pengerang.alt2.jpg",
         "commons": "pengerang.alt2.jpg"
-      },
-      {
-        "file": "pengerang.jpg",
-        "commons": "pengerang.jpg"
-      },
-      {
-        "file": "pengerang.alt1.jpg",
-        "commons": "pengerang.alt1.jpg"
       }
     ]
   },
@@ -1966,7 +1895,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:520x600:ca5a91d3e1065a2c",
+    "contentHash": "jpg:450x520:d26051f4523bb53c",
     "alternatives": [
       {
         "file": "raub.jpg",
@@ -1987,7 +1916,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:368x520:075a1e807c769895",
+    "contentHash": "jpg:368x520:90b31eb2fadd8559",
     "alternatives": [
       {
         "file": "sandakan.jpg",
@@ -2008,7 +1937,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:575x600:ca5144ad291e890d",
+    "contentHash": "jpg:498x520:c1cc5c18a82312b1",
     "alternatives": [
       {
         "file": "seberang-perai.alt1.svg",
@@ -2017,6 +1946,27 @@
       {
         "file": "seberang-perai.jpg",
         "commons": "seberang-perai.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Segamat",
+    "region": "Segamat District",
+    "lat": 2.514722222,
+    "lon": 102.815833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/my/media/coats/segamat.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:ff13bab7567b431b",
+    "alternatives": [
+      {
+        "file": "segamat.alt1.jpg",
+        "commons": "segamat.alt1.jpg"
       }
     ]
   },
@@ -2033,7 +1983,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:588x600:2d48a7d313a89676",
+    "contentHash": "jpg:509x520:c288b38f7a00af67",
     "alternatives": [
       {
         "file": "selayang.alt1.svg",
@@ -2058,7 +2008,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:577x600:21a37c99e62d0156",
+    "contentHash": "jpg:500x520:8b1ce6cae191c974",
     "alternatives": [
       {
         "file": "simanggang.alt1.jpg",
@@ -2104,7 +2054,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:517x600:ec59003d0904de6a",
+    "contentHash": "jpg:448x520:51d8b1f4e1b95cbb",
     "alternatives": [
       {
         "file": "sungai-petani.alt1.jpg",
@@ -2167,7 +2117,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:482x600:555bcc523b686d37",
+    "contentHash": "jpg:417x520:a4066dc0b73eb871",
     "alternatives": [
       {
         "file": "tapah.alt1.svg",
@@ -2176,6 +2126,48 @@
       {
         "file": "tapah.jpg",
         "commons": "tapah.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Teluk Intan",
+    "region": "Perak",
+    "lat": 4.0259,
+    "lon": 101.0213,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/my/media/coats/teluk-intan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:5233990bcb52212d",
+    "alternatives": [
+      {
+        "file": "teluk-intan.jpg",
+        "commons": "teluk-intan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tumpat",
+    "region": "Tumpat",
+    "lat": 6.2,
+    "lon": 102.166666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/my/media/coats/tumpat.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:9409575df4871955",
+    "alternatives": [
+      {
+        "file": "tumpat.alt1.jpg",
+        "commons": "tumpat.alt1.jpg"
       }
     ]
   },
@@ -2192,7 +2184,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:568x600:2ca2561aa6bd1126",
+    "contentHash": "jpg:492x520:39602cc63c329eed",
     "alternatives": [
       {
         "file": "yong-peng.jpg",

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="580" viewBox="0 0 500 580">
+  <defs>
+    <clipPath id="clip-path">
+      <use xlink:href="#border"/>
+    </clipPath>
+  </defs>
+  <title>Coat of Arms of Brezno</title>
+  <g id="field" clip-path="url(#clip-path)" stroke="#111" stroke-width="4">
+    <rect width="500" height="580" fill="#cc3026"/>
+    <rect width="250" height="580" fill="#0a66aa"/>
+  </g>
+  <g id="coa" clip-path="url(#clip-path)" fill="#fafafa" stroke="#111">
+    <rect id="bar" x="0" y="66" width="250" height="64" stroke-width="4"/>
+    <use xlink:href="#bar" y="128"/>
+    <use xlink:href="#bar" y="256"/>
+    <use xlink:href="#bar" y="384"/>
+    <g id="fld_row" stroke-width="3">
+      <g id="fld">
+        <path id="leaf" d="M278.5,99.5S269,96.5,269,81s23.23-27.84,34.86-4.17,11.64,66.67-8.36,66.67-13-18-13-18,6,11,16,2,6-41-11-41C275.5,86.5,278.5,99.5,278.5,99.5Z"/>
+        <use xlink:href="#leaf" transform="matrix(-1 0 0 1 634 0)"/>
+        <path d="M317,157s8-7,8-21-5.5-34.5,4-56c8.44-19.11.5-32.5-4.5-39.5A68,68,0,0,1,317,27a68,68,0,0,1-7.5,13.5c-5,7-12.94,20.39-4.5,39.5,9.5,21.5,4,42,4,56S317,157,317,157Z"/>
+        <line x1="317" y1="68" x2="317" y2="112" stroke-linecap="round"/>
+        <rect x="294" y="104" width="46" height="16" rx="8"/>
+      </g>
+      <use xlink:href="#fld" x="112"/>
+    </g>
+    <use xlink:href="#fld_row" y="145"/>
+    <use xlink:href="#fld_row" y="290"/>
+  </g>
+  <path id="border" d="M497,330V3H3V330C3,466.414,113.586,577,250,577S497,466.414,497,330Z" fill="none" stroke="#111" stroke-width="6"/>
+</svg>

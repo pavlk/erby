@@ -12,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
         "file": "eldoret.svg",
@@ -105,27 +105,6 @@
     ]
   },
   {
-    "name": "Marsabit",
-    "region": "Rift Valley Province",
-    "lat": 2.333333333,
-    "lon": 37.983333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ke/media/coats/marsabit.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:9714ee919dbe8c34",
-    "alternatives": [
-      {
-        "file": "marsabit.alt1.jpg",
-        "commons": "marsabit.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Homa Bay",
     "region": "Homa Bay County",
     "lat": -0.51666667,
@@ -138,7 +117,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:458x600:ea1d8e4677984ecc",
+    "contentHash": "jpg:397x520:efa407db4b24cad5",
     "alternatives": [
       {
         "file": "homa-bay.alt1.jpg",
@@ -159,7 +138,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:545x600:1f39674b3d9dcf66",
+    "contentHash": "jpg:472x520:5fcc39ce0adce356",
     "alternatives": [
       {
         "file": "kajiado.alt1.jpg",
@@ -180,7 +159,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x594:ed8dc29196350df4",
+    "contentHash": "jpg:520x514:74d03337fdec0908",
     "alternatives": [
       {
         "file": "kilifi.jpg",
@@ -189,6 +168,27 @@
       {
         "file": "kilifi.alt1.jpg",
         "commons": "kilifi.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Marsabit",
+    "region": "Rift Valley Province",
+    "lat": 2.333333333,
+    "lon": 37.983333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ke/media/coats/marsabit.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:fc629f45f6de694e",
+    "alternatives": [
+      {
+        "file": "marsabit.alt1.jpg",
+        "commons": "marsabit.alt1.jpg"
       }
     ]
   },
@@ -205,7 +205,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:510496c1ec353ffb",
+    "contentHash": "jpg:450x520:489c6770a2573421",
     "alternatives": [
       {
         "file": "mombasa.jpg",

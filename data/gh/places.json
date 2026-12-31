@@ -12,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:77240279d1685236",
+    "contentHash": "svg:SVG:9710b9dd742fb75a",
     "alternatives": [
       {
         "file": "accra.svg",
@@ -33,7 +33,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:458ae19bf3c0091a",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
         "file": "apam.svg",
@@ -159,7 +159,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b66c9948bd55365e",
+    "contentHash": "svg:SVG:171c7a0e26975bd6",
     "alternatives": [
       {
         "file": "kumasi.svg",
@@ -294,48 +294,6 @@
     ]
   },
   {
-    "name": "Swedru",
-    "region": "Central Region",
-    "lat": 5.534454,
-    "lon": -0.700763,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/gh/media/coats/swedru.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:f7f5075f573f0f62",
-    "alternatives": [
-      {
-        "file": "swedru.alt1.jpg",
-        "commons": "swedru.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Zambo",
-    "region": "Lawra",
-    "lat": 10.6613,
-    "lon": -2.82,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/gh/media/coats/zambo.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:fc9c14f3f6b4950b",
-    "alternatives": [
-      {
-        "file": "zambo.alt1.jpg",
-        "commons": "zambo.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Darkuman",
     "region": "Ablekuma North Municipal District",
     "lat": 5.58333333,
@@ -348,7 +306,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:428x600:0623c3172d5e0ab4",
+    "contentHash": "jpg:371x520:f5739f66b728a0ae",
     "alternatives": [
       {
         "file": "darkuman.alt1.jpg",
@@ -369,7 +327,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:591x600:f92e68474bbc8a57",
+    "contentHash": "jpg:512x520:fcb29885d8e22c0f",
     "alternatives": [
       {
         "file": "kibi.alt1.svg",
@@ -424,6 +382,48 @@
       {
         "file": "peki.jpg",
         "commons": "peki.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Swedru",
+    "region": "Central Region",
+    "lat": 5.534454,
+    "lon": -0.700763,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/gh/media/coats/swedru.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:957475e229b3192b",
+    "alternatives": [
+      {
+        "file": "swedru.alt1.jpg",
+        "commons": "swedru.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Zambo",
+    "region": "Lawra",
+    "lat": 10.6613,
+    "lon": -2.82,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/gh/media/coats/zambo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:958134e9650b5c60",
+    "alternatives": [
+      {
+        "file": "zambo.alt1.jpg",
+        "commons": "zambo.alt1.jpg"
       }
     ]
   },

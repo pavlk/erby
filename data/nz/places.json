@@ -12,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
         "file": "auckland.svg",
@@ -36,8 +36,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "blenheim.svg",
-        "commons": "blenheim.svg"
+        "file": "blenheim.alt1.svg",
+        "commons": "blenheim.alt1.svg"
       }
     ]
   },
@@ -75,7 +75,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:49f38d92c3a5a5d9",
+    "contentHash": "svg:SVG:91a5ee44acddd8c0",
     "alternatives": [
       {
         "file": "cambridge.svg",
@@ -103,8 +103,58 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "charlton.svg",
-        "commons": "charlton.svg"
+        "file": "charlton.alt1.svg",
+        "commons": "charlton.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Christchurch",
+    "region": "Christchurch City",
+    "lat": -43.531111111,
+    "lon": 172.636111111,
+    "file": "Christchurch Coat of Arms with supporters, mantle, crest, motto.svg",
+    "flagFile": "Flag of Christchurch.svg",
+    "tier": "town",
+    "localPath": "data/nz/media/coats/christchurch.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f1d3bc06671d3844",
+    "alternatives": [
+      {
+        "file": "christchurch.svg",
+        "commons": "christchurch.svg"
+      },
+      {
+        "file": "christchurch.jpg",
+        "commons": "christchurch.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clive",
+    "region": "Hawke's Bay Region",
+    "lat": -39.583333333,
+    "lon": 176.916666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/nz/media/coats/clive.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3909764dd6ecbc26",
+    "alternatives": [
+      {
+        "file": "clive.svg",
+        "commons": "clive.svg"
+      },
+      {
+        "file": "clive.alt1.svg",
+        "commons": "clive.alt1.svg"
       }
     ]
   },
@@ -124,8 +174,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "coromandel.svg",
-        "commons": "coromandel.svg"
+        "file": "coromandel.alt1.svg",
+        "commons": "coromandel.alt1.svg"
       }
     ]
   },
@@ -170,8 +220,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "fairfax.svg",
-        "commons": "fairfax.svg"
+        "file": "fairfax.alt1.svg",
+        "commons": "fairfax.alt1.svg"
       }
     ]
   },
@@ -191,8 +241,29 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "geraldine.svg",
-        "commons": "geraldine.svg"
+        "file": "geraldine.alt1.svg",
+        "commons": "geraldine.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Gisborne",
+    "region": "Gisborne District",
+    "lat": -38.6625,
+    "lon": 178.017777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/nz/media/coats/gisborne.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:148c2d2e705016e2",
+    "alternatives": [
+      {
+        "file": "gisborne.svg",
+        "commons": "gisborne.svg"
       }
     ]
   },
@@ -212,8 +283,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "gore.svg",
-        "commons": "gore.svg"
+        "file": "gore.alt1.svg",
+        "commons": "gore.alt1.svg"
       }
     ]
   },
@@ -239,6 +310,27 @@
     ]
   },
   {
+    "name": "Havelock North",
+    "region": "Hawke's Bay Region",
+    "lat": -39.666666666,
+    "lon": 176.883333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/nz/media/coats/havelock-north.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:90a57c7537f60a08",
+    "alternatives": [
+      {
+        "file": "havelock-north.svg",
+        "commons": "havelock-north.svg"
+      }
+    ]
+  },
+  {
     "name": "Hibiscus Coast",
     "region": "Auckland Region",
     "lat": -36.6058,
@@ -251,7 +343,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4254065d9f886a95",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
     "alternatives": [
       {
         "file": "hibiscus-coast.svg",
@@ -275,8 +367,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "levin.svg",
-        "commons": "levin.svg"
+        "file": "levin.alt1.svg",
+        "commons": "levin.alt1.svg"
       }
     ]
   },
@@ -296,8 +388,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "lincoln.svg",
-        "commons": "lincoln.svg"
+        "file": "lincoln.alt1.svg",
+        "commons": "lincoln.alt1.svg"
       }
     ]
   },
@@ -317,8 +409,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "lyttelton.svg",
-        "commons": "lyttelton.svg"
+        "file": "lyttelton.alt1.svg",
+        "commons": "lyttelton.alt1.svg"
       }
     ]
   },
@@ -338,8 +430,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "milton.svg",
-        "commons": "milton.svg"
+        "file": "milton.alt1.svg",
+        "commons": "milton.alt1.svg"
       }
     ]
   },
@@ -401,8 +493,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "picton.svg",
-        "commons": "picton.svg"
+        "file": "picton.alt1.svg",
+        "commons": "picton.alt1.svg"
       }
     ]
   },
@@ -422,8 +514,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "richmond.svg",
-        "commons": "richmond.svg"
+        "file": "richmond.alt1.svg",
+        "commons": "richmond.alt1.svg"
       }
     ]
   },
@@ -440,7 +532,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
         "file": "tauranga.svg",
@@ -449,367 +541,27 @@
     ]
   },
   {
-    "name": "Anglican Diocese of Auckland",
-    "region": "Auckland Region",
-    "lat": -36.8584,
-    "lon": 174.784,
-    "file": "Angl-NZ-Auckland-Arms.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/anglican-diocese-of-auckland.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e9e697bbcb864c0d",
-    "alternatives": [
-      {
-        "file": "anglican-diocese-of-auckland.svg",
-        "commons": "anglican-diocese-of-auckland.svg"
-      }
-    ]
-  },
-  {
-    "name": "Anglican Diocese of Dunedin",
-    "region": "New Zealand",
-    "lat": -45.902907,
-    "lon": 170.428629,
-    "file": "Angl-NZ-Dunedin-Arms.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/anglican-diocese-of-dunedin.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0d29c9cc7f72a25c",
-    "alternatives": [
-      {
-        "file": "anglican-diocese-of-dunedin.svg",
-        "commons": "anglican-diocese-of-dunedin.svg"
-      }
-    ]
-  },
-  {
-    "name": "Anglican Diocese of Nelson",
-    "region": "Nelson City",
-    "lat": -41.271,
-    "lon": 173.286,
-    "file": "Angl-NZ-Nelson-Arms.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/anglican-diocese-of-nelson.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b052cbca06458609",
-    "alternatives": [
-      {
-        "file": "anglican-diocese-of-nelson.svg",
-        "commons": "anglican-diocese-of-nelson.svg"
-      }
-    ]
-  },
-  {
-    "name": "Anglican Diocese of Waiapu",
-    "region": "New Zealand",
-    "lat": -39.4944,
-    "lon": 176.9165,
-    "file": "Angl-NZ-Waiapu-Arms.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/anglican-diocese-of-waiapu.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f6540f7bb5a27139",
-    "alternatives": [
-      {
-        "file": "anglican-diocese-of-waiapu.svg",
-        "commons": "anglican-diocese-of-waiapu.svg"
-      }
-    ]
-  },
-  {
-    "name": "Anglican Diocese of Waikato and Taranaki",
-    "region": "New Zealand",
-    "lat": -37.791901,
-    "lon": 175.286484,
-    "file": "Angl-NZ-Waikato-Arms.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/anglican-diocese-of-waikato-and-taranaki.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e343cf47396dc1a6",
-    "alternatives": [
-      {
-        "file": "anglican-diocese-of-waikato-and-taranaki.svg",
-        "commons": "anglican-diocese-of-waikato-and-taranaki.svg"
-      }
-    ]
-  },
-  {
-    "name": "Anglican Diocese of Wellington",
-    "region": "New Zealand",
-    "lat": -41.2761,
-    "lon": 174.7766,
-    "file": "Angl-NZ-Wellington-Arms.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/anglican-diocese-of-wellington.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0ca21a2e887a3d87",
-    "alternatives": [
-      {
-        "file": "anglican-diocese-of-wellington.svg",
-        "commons": "anglican-diocese-of-wellington.svg"
-      }
-    ]
-  },
-  {
-    "name": "Auckland City",
-    "region": "Auckland Region",
-    "lat": -36.873,
-    "lon": 174.755,
-    "file": "Coat of arms of Auckland.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/auckland-city.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a24aa9249d7f8a3",
-    "alternatives": [
-      {
-        "file": "auckland-city.svg",
-        "commons": "auckland-city.svg"
-      }
-    ]
-  },
-  {
-    "name": "Becks",
-    "region": "Otago Region",
-    "lat": -44.99531,
-    "lon": 169.74602,
+    "name": "Thames",
+    "region": "Thames-Coromandel District",
+    "lat": -37.1384,
+    "lon": 175.5405,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/becks.svg",
-    "coatQuality": "noisy",
+    "tier": "town",
+    "localPath": "data/nz/media/coats/thames.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "contentHash": "svg:SVG:e13600f11e90f5c4",
     "alternatives": [
       {
-        "file": "becks.svg",
-        "commons": "becks.svg"
-      }
-    ]
-  },
-  {
-    "name": "Diocese of Polynesia",
-    "region": "New Zealand",
-    "lat": -18.142391666,
-    "lon": 178.424469444,
-    "file": "Angl-NZ-Polynesia-Arms.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/diocese-of-polynesia.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a0dca8c5e530b125",
-    "alternatives": [
-      {
-        "file": "diocese-of-polynesia.svg",
-        "commons": "diocese-of-polynesia.svg"
+        "file": "thames.alt1.svg",
+        "commons": "thames.alt1.svg"
       },
       {
-        "file": "diocese-of-polynesia.alt1.jpg",
-        "commons": "diocese-of-polynesia.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Hastings District",
-    "region": "Hawke's Bay Region",
-    "lat": -39.641944444,
-    "lon": 176.843055555,
-    "file": "Hastings District coat of arms full achievement.svg",
-    "flagFile": "Hastings District banner of arms.svg",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/hastings-district.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "hastings-district.svg",
-        "commons": "hastings-district.svg"
-      }
-    ]
-  },
-  {
-    "name": "Henderson North",
-    "region": "New Zealand",
-    "lat": -36.8714,
-    "lon": 174.621,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/henderson-north.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4254065d9f886a95",
-    "alternatives": [
-      {
-        "file": "henderson-north.svg",
-        "commons": "henderson-north.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hindon",
-    "region": "Dunedin City",
-    "lat": -45.72777778,
-    "lon": 170.30277778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/hindon.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "hindon.svg",
-        "commons": "hindon.svg"
-      }
-    ]
-  },
-  {
-    "name": "Occupation",
-    "region": "Tasman District",
-    "lat": -40.71733,
-    "lon": 172.686537,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/occupation.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "occupation.svg",
-        "commons": "occupation.svg"
-      }
-    ]
-  },
-  {
-    "name": "Order of Friars Minor",
-    "region": "New Zealand",
-    "lat": 41.898046132,
-    "lon": 12.445600596,
-    "file": "Coat of Arms of the Order of Friars Minor.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/order-of-friars-minor.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:14135f517d8cb1a0",
-    "alternatives": [
-      {
-        "file": "order-of-friars-minor.svg",
-        "commons": "order-of-friars-minor.svg"
-      },
-      {
-        "file": "order-of-friars-minor.alt1.svg",
-        "commons": "order-of-friars-minor.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pahi",
-    "region": "Kaipara District",
-    "lat": -36.15694444,
-    "lon": 174.22777778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/pahi.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "pahi.svg",
-        "commons": "pahi.svg"
-      }
-    ]
-  },
-  {
-    "name": "Thornton",
-    "region": "Whakatāne District",
-    "lat": -37.923,
-    "lon": 176.869,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/thornton.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "thornton.svg",
-        "commons": "thornton.svg"
-      }
-    ]
-  },
-  {
-    "name": "Wellington",
-    "region": "Wellington City",
-    "lat": -41.288888888,
-    "lon": 174.777222222,
-    "file": "Wellington coat of arms full achievement (based on official emblazonment).svg",
-    "flagFile": "Flag of Wellington.svg",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/wellington.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c795601177cc3fb6",
-    "alternatives": [
-      {
-        "file": "wellington.svg",
-        "commons": "wellington.svg"
+        "file": "thames.jpg",
+        "commons": "thames.jpg"
       }
     ]
   },
@@ -826,8 +578,12 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:f6523d066053dba2",
+    "contentHash": "jpg:520x520:cd54a027c71911c1",
     "alternatives": [
+      {
+        "file": "brighton.alt1.svg",
+        "commons": "brighton.alt1.svg"
+      },
       {
         "file": "brighton.alt2.svg",
         "commons": "brighton.alt2.svg"
@@ -839,48 +595,23 @@
     ]
   },
   {
-    "name": "Christchurch",
-    "region": "Christchurch City",
-    "lat": -43.531111111,
-    "lon": 172.636111111,
-    "file": "Christchurch Coat of Arms with supporters, mantle, crest, motto.svg",
-    "flagFile": "Flag of Christchurch.svg",
-    "tier": "town",
-    "localPath": "data/nz/media/coats/christchurch.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x498:467aa546a93e000f",
-    "alternatives": [
-      {
-        "file": "christchurch.jpg",
-        "commons": "christchurch.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Clive",
-    "region": "Hawke's Bay Region",
-    "lat": -39.583333333,
-    "lon": 176.916666666,
+    "name": "Kaikōura",
+    "region": "Kaikōura District",
+    "lat": -42.400011111,
+    "lon": 173.681358333,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/nz/media/coats/clive.jpg",
+    "localPath": "data/nz/media/coats/kaikōura.jpg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:422x520:b16e95a37350201b",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x450:63dba3106d60a7ca",
     "alternatives": [
       {
-        "file": "clive.alt1.svg",
-        "commons": "clive.alt1.svg"
-      },
-      {
-        "file": "clive.jpg",
-        "commons": "clive.jpg"
+        "file": "kaikōura.jpg",
+        "commons": "Fur_seal_at_kaikoura.jpg"
       }
     ]
   },
@@ -897,7 +628,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:402x520:3365741a2ce5c6ec",
+    "contentHash": "jpg:402x520:86fd163a5fa99d77",
     "alternatives": [
       {
         "file": "masterton.jpg",
@@ -939,7 +670,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:502x520:7abe05f6072f22ad",
+    "contentHash": "jpg:502x520:ce5ed882a707156c",
     "alternatives": [
       {
         "file": "rotorua.jpg",
@@ -948,211 +679,48 @@
     ]
   },
   {
-    "name": "Thames",
-    "region": "Thames-Coromandel District",
-    "lat": -37.1384,
-    "lon": 175.5405,
+    "name": "Stoke",
+    "region": "Nelson City",
+    "lat": -41.317,
+    "lon": 173.232,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/nz/media/coats/thames.jpg",
+    "localPath": "data/nz/media/coats/stoke.jpg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x561:d6ee79bec09cb61c",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:345x520:ae07e923afba590d",
     "alternatives": [
       {
-        "file": "thames.jpg",
-        "commons": "thames.jpg"
+        "file": "stoke.alt1.svg",
+        "commons": "stoke.alt1.svg"
+      },
+      {
+        "file": "stoke.jpg",
+        "commons": "stoke.jpg"
       }
     ]
   },
   {
-    "name": "Burnbrae",
-    "region": "Tasman District",
-    "lat": -42.05,
-    "lon": 172.261,
+    "name": "Waitakere City",
+    "region": "Auckland Region",
+    "lat": -36.91754,
+    "lon": 174.65773,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/burnbrae.jpg",
+    "tier": "town",
+    "localPath": "data/nz/media/coats/waitakere-city.jpg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:398x520:b80fdba6b6a56b05",
+    "contentHash": "jpg:432x520:8751e1889ee23942",
     "alternatives": [
       {
-        "file": "burnbrae.jpg",
-        "commons": "burnbrae.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Christ's College, Christchurch",
-    "region": "Christchurch City",
-    "lat": -43.529721,
-    "lon": 172.627122,
-    "file": "Christ's College Seal (Christchurch).jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/christ-s-college-christchurch.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:424x520:2cb60514f85e2f71",
-    "alternatives": [
-      {
-        "file": "christ-s-college-christchurch.jpg",
-        "commons": "christ-s-college-christchurch.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Colony of New Zealand",
-    "region": "New Zealand",
-    "lat": -41.2889,
-    "lon": 174.7772,
-    "file": "Coat of arms of the United Kingdom (1901–1952).svg",
-    "flagFile": "Flag of New Zealand.svg",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/colony-of-new-zealand.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:513x520:4f38e47b94e988cb",
-    "alternatives": [
-      {
-        "file": "colony-of-new-zealand.alt1.jpg",
-        "commons": "colony-of-new-zealand.alt1.jpg"
-      },
-      {
-        "file": "colony-of-new-zealand.jpg",
-        "commons": "colony-of-new-zealand.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Dominion of New Zealand",
-    "region": "New Zealand",
-    "lat": -41.288888888,
-    "lon": 174.777222222,
-    "file": "Coat of arms of New Zealand (1911–1956).svg",
-    "flagFile": "Flag of New Zealand.svg",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/dominion-of-new-zealand.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:513x520:4f38e47b94e988cb",
-    "alternatives": [
-      {
-        "file": "dominion-of-new-zealand.alt1.jpg",
-        "commons": "dominion-of-new-zealand.alt1.jpg"
-      },
-      {
-        "file": "dominion-of-new-zealand.jpg",
-        "commons": "dominion-of-new-zealand.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Manawa O Te Wheke",
-    "region": "New Zealand",
-    "lat": -37.41,
-    "lon": 175.198,
-    "file": "MoTW LOGO.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/manawa-o-te-wheke.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:299x520:8dc84d28a599169c",
-    "alternatives": [
-      {
-        "file": "manawa-o-te-wheke.jpg",
-        "commons": "manawa-o-te-wheke.jpg"
-      }
-    ]
-  },
-  {
-    "name": "New Zealand",
-    "region": "New Zealand",
-    "lat": -41.2,
-    "lon": 174,
-    "file": "Coat of arms of New Zealand.svg",
-    "flagFile": "Flag of New Zealand.svg",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/new-zealand.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x578:e2800c1c1ed3790f",
-    "alternatives": [
-      {
-        "file": "new-zealand.alt2.svg",
-        "commons": "new-zealand.alt2.svg"
-      },
-      {
-        "file": "new-zealand.alt3.svg",
-        "commons": "new-zealand.alt3.svg"
-      }
-    ]
-  },
-  {
-    "name": "Reserve Bank of New Zealand",
-    "region": "New Zealand",
-    "lat": -41.278813888,
-    "lon": 174.775030555,
-    "file": "Coat of Arms of the Reserve Bank of New Zealand.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/reserve-bank-of-new-zealand.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x525:4040a6208e8d40dd",
-    "alternatives": [
-      {
-        "file": "reserve-bank-of-new-zealand.alt1.svg",
-        "commons": "reserve-bank-of-new-zealand.alt1.svg"
-      },
-      {
-        "file": "reserve-bank-of-new-zealand.jpg",
-        "commons": "reserve-bank-of-new-zealand.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Tokelau",
-    "region": "New Zealand",
-    "lat": -9.166666666,
-    "lon": -171.833333333,
-    "file": "Badge of Tokelau.svg",
-    "flagFile": "Flag of Tokelau.svg",
-    "tier": "village",
-    "localPath": "data/nz/media/coats/tokelau.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:ee32342a8e0de416",
-    "alternatives": [
-      {
-        "file": "tokelau.alt3.svg",
-        "commons": "tokelau.alt3.svg"
-      },
-      {
-        "file": "tokelau.jpg",
-        "commons": "tokelau.jpg"
+        "file": "waitakere-city.jpg",
+        "commons": "waitakere-city.jpg"
       }
     ]
   },
@@ -1388,13 +956,18 @@
     "file": "Dunedin coat of arms full achievement (vectorisation of official emblazonment).svg",
     "flagFile": "Flag of Dunedin.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "localPath": "data/nz/media/coats/dunedin.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cef42a6e71d33fb9",
+    "alternatives": [
+      {
+        "file": "dunedin.svg",
+        "commons": "Dunedin coat of arms full achievement (vectorisation of official emblazonment).svg"
+      }
+    ]
   },
   {
     "name": "Featherston",
@@ -1449,22 +1022,6 @@
     "region": "Southland District",
     "lat": -45.46916667,
     "lon": 168.68333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Gisborne",
-    "region": "Gisborne District",
-    "lat": -38.6625,
-    "lon": 178.017777777,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1580,35 +1137,24 @@
     "file": "City of Hastings, New Zealand CoA.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
+    "localPath": "data/nz/media/coats/hastings.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:af5af1cd36dbb576",
+    "alternatives": [
+      {
+        "file": "hastings.svg",
+        "commons": "City of Hastings, New Zealand CoA.svg"
+      }
+    ]
   },
   {
     "name": "Haumoana",
     "region": "Hawke's Bay Region",
     "lat": -39.6072711,
     "lon": 176.9457704,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Havelock North",
-    "region": "Hawke's Bay Region",
-    "lat": -39.666666666,
-    "lon": 176.883333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1753,22 +1299,6 @@
     "region": "Far North District",
     "lat": -35.4075,
     "lon": 173.799722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kaikōura",
-    "region": "Kaikōura District",
-    "lat": -42.400011111,
-    "lon": 173.681358333,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -2412,13 +1942,18 @@
     "file": "",
     "flagFile": "Flag of Palmerston North.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/palmerston-north.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1ced603e6a40c6aa",
+    "alternatives": [
+      {
+        "file": "palmerston-north.svg",
+        "commons": "Palmerston_North_coat_of_arms_full_achievement.svg"
+      }
+    ]
   },
   {
     "name": "Paraparaumu",
@@ -2476,13 +2011,18 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/porirua.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e2889425f3360483",
+    "alternatives": [
+      {
+        "file": "porirua.svg",
+        "commons": "Porirua_coat_of_arms_full_achievement.svg"
+      }
+    ]
   },
   {
     "name": "Port Chalmers",
@@ -2729,22 +2269,6 @@
     "region": "Gisborne District",
     "lat": -37.892,
     "lon": 178.317,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Stoke",
-    "region": "Nelson City",
-    "lat": -41.317,
-    "lon": 173.232,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -3100,13 +2624,18 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/upper-hutt.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:adb8229bcdf8e71a",
+    "alternatives": [
+      {
+        "file": "upper-hutt.svg",
+        "commons": "Upper_Hutt_CoA.svg"
+      }
+    ]
   },
   {
     "name": "Waikanae",
@@ -3269,22 +2798,6 @@
     "alternatives": []
   },
   {
-    "name": "Waitakere City",
-    "region": "Auckland Region",
-    "lat": -36.91754,
-    "lon": 174.65773,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Waitara",
     "region": "New Plymouth District",
     "lat": -38.995833333,
@@ -3404,13 +2917,18 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/whanganui.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b1c99c7e70f5144a",
+    "alternatives": [
+      {
+        "file": "whanganui.svg",
+        "commons": "Whanganui_coat_of_arms_full_achievement.svg"
+      }
+    ]
   },
   {
     "name": "Whangaparāoa",
@@ -3653,659 +3171,409 @@
     "alternatives": []
   },
   {
-    "name": "Anglican Diocese of Christchurch",
-    "region": "Christchurch City",
-    "lat": -43.5319,
-    "lon": 172.638,
-    "file": "Angl-NZ-Christchurch-Arms.svg",
+    "name": "Anglican Diocese of Auckland",
+    "region": "Auckland Region",
+    "lat": -36.8584,
+    "lon": 174.784,
+    "file": "Angl-NZ-Auckland-Arms.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
+    "localPath": "data/nz/media/coats/anglican-diocese-of-auckland.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e9e697bbcb864c0d",
+    "alternatives": [
+      {
+        "file": "anglican-diocese-of-auckland.svg",
+        "commons": "anglican-diocese-of-auckland.svg"
+      }
+    ]
   },
   {
-    "name": "Brooklands",
-    "region": "Nelson Region",
-    "lat": -41.25555556,
-    "lon": 173.30277778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cable Bay",
+    "name": "Anglican Diocese of Dunedin",
     "region": "New Zealand",
-    "lat": -41.166666666,
-    "lon": 173.416666666,
-    "file": "",
+    "lat": -45.902907,
+    "lon": 170.428629,
+    "file": "Angl-NZ-Dunedin-Arms.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/anglican-diocese-of-dunedin.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0d29c9cc7f72a25c",
+    "alternatives": [
+      {
+        "file": "anglican-diocese-of-dunedin.svg",
+        "commons": "anglican-diocese-of-dunedin.svg"
+      }
+    ]
   },
   {
-    "name": "Camerontown",
-    "region": "Waikato District",
-    "lat": -37.259,
-    "lon": 174.88,
-    "file": "",
+    "name": "Anglican Diocese of Nelson",
+    "region": "Nelson City",
+    "lat": -41.271,
+    "lon": 173.286,
+    "file": "Angl-NZ-Nelson-Arms.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/anglican-diocese-of-nelson.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b052cbca06458609",
+    "alternatives": [
+      {
+        "file": "anglican-diocese-of-nelson.svg",
+        "commons": "anglican-diocese-of-nelson.svg"
+      }
+    ]
   },
   {
-    "name": "Cape Roberts Project",
-    "region": "Antarctic Treaty area",
-    "lat": -77,
-    "lon": 163.71666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Centrepoint",
+    "name": "Anglican Diocese of Waiapu",
     "region": "New Zealand",
-    "lat": -36.71972222,
-    "lon": 174.70444444,
-    "file": "",
+    "lat": -39.4944,
+    "lon": 176.9165,
+    "file": "Angl-NZ-Waiapu-Arms.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/anglican-diocese-of-waiapu.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:f6540f7bb5a27139",
+    "alternatives": [
+      {
+        "file": "anglican-diocese-of-waiapu.svg",
+        "commons": "anglican-diocese-of-waiapu.svg"
+      }
+    ]
   },
   {
-    "name": "Fairview",
-    "region": "Western Bay of Plenty District",
-    "lat": -37.59,
-    "lon": 175.92,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Goldsborough / Waimea",
-    "region": "Westland District",
-    "lat": -42.678,
-    "lon": 171.114,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Great Barrier Local Board",
-    "region": "Auckland Council",
-    "lat": -36.243632114,
-    "lon": 175.46681535,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Horohoro",
-    "region": "Rotorua Lakes District",
-    "lat": -38.237,
-    "lon": 176.159,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Jack's Bay",
+    "name": "Anglican Diocese of Waikato and Taranaki",
     "region": "New Zealand",
-    "lat": -46.49553,
-    "lon": 169.7075,
-    "file": "",
+    "lat": -37.791901,
+    "lon": 175.286484,
+    "file": "Angl-NZ-Waikato-Arms.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/anglican-diocese-of-waikato-and-taranaki.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e343cf47396dc1a6",
+    "alternatives": [
+      {
+        "file": "anglican-diocese-of-waikato-and-taranaki.svg",
+        "commons": "anglican-diocese-of-waikato-and-taranaki.svg"
+      }
+    ]
   },
   {
-    "name": "Jack's Point",
-    "region": "Queenstown Lakes District",
-    "lat": -45.074471,
-    "lon": 168.740974,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kaiaua",
-    "region": "Hauraki District",
-    "lat": -37.111,
-    "lon": 175.296,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kaihere",
-    "region": "Hauraki District",
-    "lat": -37.371,
-    "lon": 175.419,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Karaka Bays",
+    "name": "Anglican Diocese of Wellington",
     "region": "New Zealand",
-    "lat": -41.30333333,
-    "lon": 174.83111111,
-    "file": "",
+    "lat": -41.2761,
+    "lon": 174.7766,
+    "file": "Angl-NZ-Wellington-Arms.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/anglican-diocese-of-wellington.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0ca21a2e887a3d87",
+    "alternatives": [
+      {
+        "file": "anglican-diocese-of-wellington.svg",
+        "commons": "anglican-diocese-of-wellington.svg"
+      }
+    ]
   },
   {
-    "name": "Kyeburn",
-    "region": "Otago Region",
-    "lat": -45.14666667,
-    "lon": 170.25666667,
-    "file": "",
+    "name": "Auckland City",
+    "region": "Auckland Region",
+    "lat": -36.873,
+    "lon": 174.755,
+    "file": "Coat of arms of Auckland.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/auckland-city.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5a24aa9249d7f8a3",
+    "alternatives": [
+      {
+        "file": "auckland-city.svg",
+        "commons": "auckland-city.svg"
+      }
+    ]
   },
   {
-    "name": "Lauder",
-    "region": "Otago Region",
-    "lat": -45.0528,
-    "lon": 169.672,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mokai",
-    "region": "Taupō District",
-    "lat": -38.534,
-    "lon": 175.904,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Motuhaga",
+    "name": "Diocese of Polynesia",
     "region": "New Zealand",
-    "lat": 9.203333333,
-    "lon": 171.845966666,
-    "file": "",
+    "lat": -18.142391666,
+    "lon": 178.424469444,
+    "file": "Angl-NZ-Polynesia-Arms.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/diocese-of-polynesia.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a0dca8c5e530b125",
+    "alternatives": [
+      {
+        "file": "diocese-of-polynesia.svg",
+        "commons": "diocese-of-polynesia.svg"
+      },
+      {
+        "file": "diocese-of-polynesia.alt1.jpg",
+        "commons": "diocese-of-polynesia.alt1.jpg"
+      }
+    ]
   },
   {
-    "name": "Ngākuta Bay",
+    "name": "Henderson North",
     "region": "New Zealand",
-    "lat": -41.273,
-    "lon": 173.962,
+    "lat": -36.8714,
+    "lon": 174.621,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/henderson-north.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4254065d9f886a95",
+    "alternatives": [
+      {
+        "file": "henderson-north.svg",
+        "commons": "henderson-north.svg"
+      }
+    ]
   },
   {
-    "name": "Ohinewai",
-    "region": "Waikato District",
-    "lat": -37.48888889,
-    "lon": 175.15555556,
-    "file": "",
+    "name": "Order of Friars Minor",
+    "region": "New Zealand",
+    "lat": 41.898046132,
+    "lon": 12.445600596,
+    "file": "Coat of Arms of the Order of Friars Minor.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/order-of-friars-minor.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:14135f517d8cb1a0",
+    "alternatives": [
+      {
+        "file": "order-of-friars-minor.svg",
+        "commons": "order-of-friars-minor.svg"
+      },
+      {
+        "file": "order-of-friars-minor.alt1.svg",
+        "commons": "order-of-friars-minor.alt1.svg"
+      }
+    ]
   },
   {
-    "name": "One Tree Point",
-    "region": "Whangarei District",
-    "lat": -35.81925,
-    "lon": 174.454611,
-    "file": "",
-    "flagFile": "",
+    "name": "Wellington",
+    "region": "Wellington City",
+    "lat": -41.288888888,
+    "lon": 174.777222222,
+    "file": "Wellington coat of arms full achievement (based on official emblazonment).svg",
+    "flagFile": "Flag of Wellington.svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/wellington.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c795601177cc3fb6",
+    "alternatives": [
+      {
+        "file": "wellington.svg",
+        "commons": "wellington.svg"
+      }
+    ]
   },
   {
-    "name": "Otamatea",
-    "region": "Whanganui District",
-    "lat": -39.9,
-    "lon": 175.016666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Paparore",
-    "region": "Far North District",
-    "lat": -34.988,
-    "lon": 173.213,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q133859001",
-    "region": "Waikato Region",
-    "lat": -37.62321527,
-    "lon": 175.7878515,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q15107463",
+    "name": "Burnbrae",
     "region": "Tasman District",
-    "lat": -41.44938611,
-    "lon": 172.95958889,
+    "lat": -42.05,
+    "lon": 172.261,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/burnbrae.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:398x520:b80fdba6b6a56b05",
+    "alternatives": [
+      {
+        "file": "burnbrae.jpg",
+        "commons": "burnbrae.jpg"
+      }
+    ]
   },
   {
-    "name": "Q25662406",
+    "name": "Christ's College, Christchurch",
+    "region": "Christchurch City",
+    "lat": -43.529721,
+    "lon": 172.627122,
+    "file": "Christ's College Seal (Christchurch).jpg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/nz/media/coats/christ-s-college-christchurch.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:424x520:2cb60514f85e2f71",
+    "alternatives": [
+      {
+        "file": "christ-s-college-christchurch.jpg",
+        "commons": "christ-s-college-christchurch.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Colony of New Zealand",
     "region": "New Zealand",
-    "lat": -41.532,
-    "lon": 171.94,
-    "file": "",
-    "flagFile": "",
+    "lat": -41.2889,
+    "lon": 174.7772,
+    "file": "Coat of arms of the United Kingdom (1901–1952).svg",
+    "flagFile": "Flag of New Zealand.svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/colony-of-new-zealand.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:513x520:4f38e47b94e988cb",
+    "alternatives": [
+      {
+        "file": "colony-of-new-zealand.alt1.jpg",
+        "commons": "colony-of-new-zealand.alt1.jpg"
+      },
+      {
+        "file": "colony-of-new-zealand.jpg",
+        "commons": "colony-of-new-zealand.jpg"
+      }
+    ]
   },
   {
-    "name": "Q65430012",
+    "name": "Dominion of New Zealand",
     "region": "New Zealand",
-    "lat": -40.913,
-    "lon": 172.791,
-    "file": "",
-    "flagFile": "",
+    "lat": -41.288888888,
+    "lon": 174.777222222,
+    "file": "Coat of arms of New Zealand (1911–1956).svg",
+    "flagFile": "Flag of New Zealand.svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/dominion-of-new-zealand.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:513x520:4f38e47b94e988cb",
+    "alternatives": [
+      {
+        "file": "dominion-of-new-zealand.alt1.jpg",
+        "commons": "dominion-of-new-zealand.alt1.jpg"
+      },
+      {
+        "file": "dominion-of-new-zealand.jpg",
+        "commons": "dominion-of-new-zealand.jpg"
+      }
+    ]
   },
   {
-    "name": "Q65430866",
+    "name": "New Zealand",
     "region": "New Zealand",
-    "lat": -46.375,
-    "lon": 168.029,
-    "file": "",
-    "flagFile": "",
+    "lat": -41.2,
+    "lon": 174,
+    "file": "Coat of arms of New Zealand.svg",
+    "flagFile": "Flag of New Zealand.svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/new-zealand.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x578:e2800c1c1ed3790f",
+    "alternatives": [
+      {
+        "file": "new-zealand.alt2.svg",
+        "commons": "new-zealand.alt2.svg"
+      },
+      {
+        "file": "new-zealand.alt3.svg",
+        "commons": "new-zealand.alt3.svg"
+      }
+    ]
   },
   {
-    "name": "Q65431464",
+    "name": "Reserve Bank of New Zealand",
     "region": "New Zealand",
-    "lat": -36.71,
-    "lon": 174.728,
-    "file": "",
+    "lat": -41.278813888,
+    "lon": 174.775030555,
+    "file": "Coat of Arms of the Reserve Bank of New Zealand.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/reserve-bank-of-new-zealand.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x525:4040a6208e8d40dd",
+    "alternatives": [
+      {
+        "file": "reserve-bank-of-new-zealand.alt1.svg",
+        "commons": "reserve-bank-of-new-zealand.alt1.svg"
+      },
+      {
+        "file": "reserve-bank-of-new-zealand.jpg",
+        "commons": "reserve-bank-of-new-zealand.jpg"
+      }
+    ]
   },
   {
-    "name": "Q97265923",
+    "name": "Tokelau",
     "region": "New Zealand",
-    "lat": -39.016,
-    "lon": 174.217,
-    "file": "",
-    "flagFile": "",
+    "lat": -9.166666666,
+    "lon": -171.833333333,
+    "file": "Badge of Tokelau.svg",
+    "flagFile": "Flag of Tokelau.svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Quail Rise",
-    "region": "New Zealand",
-    "lat": -45.00054169,
-    "lon": 168.75486755,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tanners Point",
-    "region": "Western Bay of Plenty District",
-    "lat": -37.482,
-    "lon": 175.944,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Te Mārua",
-    "region": "New Zealand",
-    "lat": -40.764,
-    "lon": 173.957,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Te Puna",
-    "region": "Western Bay of Plenty District",
-    "lat": -37.696,
-    "lon": 176.073,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tieke Kāinga",
-    "region": "Manawatū-Whanganui Region",
-    "lat": -39.3375,
-    "lon": 174.99305556,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tikapa",
-    "region": "Gisborne District",
-    "lat": -37.799,
-    "lon": 178.444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tukurua",
-    "region": "Tasman District",
-    "lat": -40.7381,
-    "lon": 172.7001,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tutukaka",
-    "region": "Whangarei District",
-    "lat": -35.61,
-    "lon": 174.524,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Waerenga",
-    "region": "Waikato District",
-    "lat": -37.368,
-    "lon": 175.244,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Waipapa Bay",
-    "region": "New Zealand",
-    "lat": -42.163055555,
-    "lon": 173.909722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/nz/media/coats/tokelau.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:ee32342a8e0de416",
+    "alternatives": [
+      {
+        "file": "tokelau.alt3.svg",
+        "commons": "tokelau.alt3.svg"
+      },
+      {
+        "file": "tokelau.jpg",
+        "commons": "tokelau.jpg"
+      }
+    ]
   }
 ]

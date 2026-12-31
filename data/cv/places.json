@@ -117,7 +117,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ef42d3cb7f87133c",
+    "contentHash": "svg:SVG:d4271e3707845930",
     "alternatives": [
       {
         "file": "mindelo.svg",
@@ -155,11 +155,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/cv/media/coats/pedra-badejo.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:582746ac7535172d",
+    "contentHash": "svg:SVG:b6f97b84d1263f34",
     "alternatives": [
       {
         "file": "pedra-badejo.svg",
@@ -306,15 +306,15 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7e0faec417aab8fb",
+    "contentHash": "svg:SVG:7f4e6f3a86a21ab0",
     "alternatives": [
-      {
-        "file": "santa-maria.alt3.svg",
-        "commons": "santa-maria.alt3.svg"
-      },
       {
         "file": "santa-maria.alt4.svg",
         "commons": "santa-maria.alt4.svg"
+      },
+      {
+        "file": "santa-maria.alt3.svg",
+        "commons": "santa-maria.alt3.svg"
       },
       {
         "file": "santa-maria.svg",
@@ -356,7 +356,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x292:7db94c6e50b582cc",
+    "contentHash": "jpg:520x292:983db53a4b46d9cc",
     "alternatives": [
       {
         "file": "cidade-velha.jpg",
@@ -377,7 +377,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:11140184bf5d3f75",
+    "contentHash": "jpg:391x520:13d4eaf76864b824",
     "alternatives": [
       {
         "file": "picos.alt1.svg",
@@ -423,7 +423,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:47e93c7f9e8ad5ce",
+    "contentHash": "jpg:520x520:2138b45c2b9cc22f",
     "alternatives": [
       {
         "file": "ribeira-brava.jpg",
@@ -444,7 +444,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x260:d1c96dbc828f8b36",
+    "contentHash": "jpg:520x260:6d0f4d0558de918b",
     "alternatives": [
       {
         "file": "tarrafal.alt1.jpg",
@@ -929,10 +929,6 @@
       {
         "file": "belem.alt1.svg",
         "commons": "belem.alt1.svg"
-      },
-      {
-        "file": "belem.jpg",
-        "commons": "belem.jpg"
       }
     ]
   },

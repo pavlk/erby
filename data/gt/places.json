@@ -33,7 +33,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0b6dc20f78488103",
+    "contentHash": "svg:SVG:46f3b0c5a8db6825",
     "alternatives": [
       {
         "file": "ciudad-tecun-uman.svg",
@@ -61,12 +61,12 @@
         "commons": "escuintla.alt4.svg"
       },
       {
-        "file": "escuintla.alt3.svg",
-        "commons": "escuintla.alt3.svg"
-      },
-      {
         "file": "escuintla.svg",
         "commons": "escuintla.svg"
+      },
+      {
+        "file": "escuintla.alt3.svg",
+        "commons": "escuintla.alt3.svg"
       }
     ]
   },
@@ -125,7 +125,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:458ae19bf3c0091a",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
     "alternatives": [
       {
         "file": "guatemala-city.svg",
@@ -330,7 +330,7 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0b6dc20f78488103",
+    "contentHash": "svg:SVG:46f3b0c5a8db6825",
     "alternatives": [
       {
         "file": "santa-cruz-del-quiche.svg",
@@ -351,15 +351,15 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c2ac5cc12a6c8e04",
+    "contentHash": "svg:SVG:17e6e21af9d7da45",
     "alternatives": [
-      {
-        "file": "totonicapan.alt1.svg",
-        "commons": "totonicapan.alt1.svg"
-      },
       {
         "file": "totonicapan.svg",
         "commons": "totonicapan.svg"
+      },
+      {
+        "file": "totonicapan.alt1.svg",
+        "commons": "totonicapan.alt1.svg"
       }
     ]
   },
@@ -385,48 +385,6 @@
     ]
   },
   {
-    "name": "Livingston",
-    "region": "Izabal Department",
-    "lat": 15.83,
-    "lon": -88.75,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/gt/media/coats/livingston.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:cd85f577a522f885",
-    "alternatives": [
-      {
-        "file": "livingston.alt1.jpg",
-        "commons": "livingston.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Villa Nueva",
-    "region": "Guatemala Department",
-    "lat": 14.5314,
-    "lon": -90.5964,
-    "file": "Municipalidad-villanueva-escudo-1.jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/gt/media/coats/villa-nueva.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:4c86433f696f608a",
-    "alternatives": [
-      {
-        "file": "villa-nueva.alt1.jpg",
-        "commons": "villa-nueva.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Jalapa",
     "region": "Jalapa Department",
     "lat": 14.637861111,
@@ -439,11 +397,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:bff98b0a00d532b7",
+    "contentHash": "jpg:520x520:a510bdb6027b4a8d",
     "alternatives": [
       {
         "file": "jalapa.jpg",
         "commons": "jalapa.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Livingston",
+    "region": "Izabal Department",
+    "lat": 15.83,
+    "lon": -88.75,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/gt/media/coats/livingston.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:276742da68db52d9",
+    "alternatives": [
+      {
+        "file": "livingston.alt1.jpg",
+        "commons": "livingston.alt1.jpg"
       }
     ]
   },
@@ -460,7 +439,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:fad46fbd6d3b4821",
+    "contentHash": "jpg:520x520:ed0e62e64980322d",
     "alternatives": [
       {
         "file": "puerto-barrios.jpg",
@@ -502,7 +481,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:565x600:83f7db1354835500",
+    "contentHash": "jpg:489x520:c8fd50b810b42921",
     "alternatives": [
       {
         "file": "san-juan-ostuncalco.alt1.svg",
@@ -582,6 +561,27 @@
       {
         "file": "villa-canales.jpg",
         "commons": "villa-canales.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Villa Nueva",
+    "region": "Guatemala Department",
+    "lat": 14.5314,
+    "lon": -90.5964,
+    "file": "Municipalidad-villanueva-escudo-1.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/gt/media/coats/villa-nueva.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:7a585cf14d058833",
+    "alternatives": [
+      {
+        "file": "villa-nueva.alt1.jpg",
+        "commons": "villa-nueva.alt1.jpg"
       }
     ]
   },

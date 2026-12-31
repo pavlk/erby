@@ -16,7 +16,7 @@
     "alternatives": [
       {
         "file": "ann.svg",
-        "commons": "Emblem_of_Annaka,_Gunma.svg"
+        "commons": "ann.svg"
       }
     ]
   },
@@ -37,7 +37,7 @@
     "alternatives": [
       {
         "file": "kama.svg",
-        "commons": "Emblem_of_Kama,_Fukuoka.svg"
+        "commons": "kama.svg"
       }
     ]
   },
@@ -58,7 +58,7 @@
     "alternatives": [
       {
         "file": "naypyidaw.svg",
-        "commons": "Seal_of_the_Naypyidaw_Union_Territory.svg"
+        "commons": "naypyidaw.svg"
       }
     ]
   },
@@ -79,7 +79,7 @@
     "alternatives": [
       {
         "file": "sale.svg",
-        "commons": "Emblem_of_Saleha,_Raja_Isteri_of_Brunei_(Order_of_the_Seraphim.svg"
+        "commons": "sale.svg"
       }
     ]
   },
@@ -100,28 +100,7 @@
     "alternatives": [
       {
         "file": "ye.svg",
-        "commons": "Seal_of_Yeselbein_Sayn-Ka.svg"
-      }
-    ]
-  },
-  {
-    "name": "Yangon",
-    "region": "Yangon Region",
-    "lat": 16.795,
-    "lon": 96.16,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mm/media/coats/yangon.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:d897090ba49e9618",
-    "alternatives": [
-      {
-        "file": "yangon.jpg",
-        "commons": "Seal_of_Yangon_Region_Government.png"
+        "commons": "ye.svg"
       }
     ]
   },
@@ -138,11 +117,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:577x600:1bafacfd03698ec9",
+    "contentHash": "jpg:500x520:9ef05e33f94b22a2",
     "alternatives": [
       {
         "file": "muse.jpg",
-        "commons": "Nine_muses_and_mnemosyne_symbols_disc_from_elis_greece.jpg"
+        "commons": "muse.jpg"
       }
     ]
   },
@@ -159,11 +138,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x596:af3308e79d0fbfd7",
+    "contentHash": "jpg:520x516:3107230b181ecbdd",
     "alternatives": [
       {
         "file": "sagaing.jpg",
-        "commons": "Logo_of_Sagaing_PDF.jpg"
+        "commons": "sagaing.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Yangon",
+    "region": "Yangon Region",
+    "lat": 16.795,
+    "lon": 96.16,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/mm/media/coats/yangon.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:5723e2444ff9070a",
+    "alternatives": [
+      {
+        "file": "yangon.jpg",
+        "commons": "yangon.jpg"
       }
     ]
   },

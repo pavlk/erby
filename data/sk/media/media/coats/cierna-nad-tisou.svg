@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="580" viewBox="0 0 500 580">
+  <title>Coat of Arms of Čierna nad Tisou</title>
+  <path id="field" d="M500,330V0H0V330C0,468.071,111.929,580,250,580S500,468.071,500,330Z" fill="#111"/>
+  <g id="coa" fill="none">
+    <g id="b">
+      <line id="a" x1="250" y1="97" x2="250" y2="483" stroke="#fafafa" stroke-width="12"/>
+      <use xlink:href="#a" transform="rotate(30 250 290)"/>
+      <use xlink:href="#a" transform="rotate(60 250 290)"/>
+    </g>
+    <use xlink:href="#b" transform="rotate(90 250 290)"/>
+    <polygon points="78 288 252 462 162 462 78 382 78 292" fill="#fafafa"/>
+    <circle cx="250" cy="290" r="193" stroke="#fafafa" stroke-width="46"/>
+    <circle cx="250" cy="290" r="41" fill="#fafafa"/>
+    <circle cx="250" cy="290" r="186" stroke="#111" stroke-width="9"/>
+    <circle cx="250" cy="290" r="27" stroke="#111" stroke-width="8"/>
+  </g>
+  <path id="border" d="M497,330V3H3V330C3,466.414,113.586,577,250,577S497,466.414,497,330Z" fill="none" stroke="#111" stroke-width="6"/>
+</svg>

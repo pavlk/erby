@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="580" viewBox="0 0 500 580">
+  <title>Coat of Arms of Hurbanovo</title>
+  <path id="field" d="M500,330V0H0V330C0,468.071,111.929,580,250,580S500,468.071,500,330Z" fill="#0a66aa"/>
+  <g id="coa" fill="#fdda2a" stroke="#111" stroke-width="3">
+    <path d="M316,221v48H294V236l-44-22-44,22v33H184V221H52V435H448V221ZM136,382H100V332h36Zm0-89H100V243h36ZM285,422H215V332h70Zm115-40H364V332h36Zm0-89H364V243h36Z"/>
+    <g id="a">
+      <path d="M48,204a70,70,0,0,1,140,0v8H48Z"/>
+      <path d="M102,115.419A90.026,90.026,0,0,0,28,204H38a80.026,80.026,0,0,1,64-78.4Z"/>
+      <polygon id="star" points="250 64 255.789 73.972 267.321 74 261.579 84 267.321 94 255.789 94.028 250 104 244.211 94.028 232.679 94 238.421 84 232.679 74 244.211 73.972 250 64"/>
+      <use xlink:href="#star" x="-162" y="-34"/>
+      <use xlink:href="#star" x="-108"/>
+      <use xlink:href="#star" x="-54" y="-34"/>
+    </g>
+    <use xlink:href="#a" transform="matrix(-1 0 0 1 500 0)"/>
+  </g>
+  <path id="border" d="M497,330V3H3V330C3,466.414,113.586,577,250,577S497,466.414,497,330Z" fill="none" stroke="#111" stroke-width="6"/>
+</svg>

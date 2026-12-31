@@ -147,27 +147,6 @@
     ]
   },
   {
-    "name": "Tarhuna",
-    "region": "Murqub",
-    "lat": 32.433888888,
-    "lon": 13.634444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ly/media/coats/tarhuna.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:837bf7c4256137cf",
-    "alternatives": [
-      {
-        "file": "tarhuna.jpg",
-        "commons": "tarhuna.jpg"
-      }
-    ]
-  },
-  {
     "name": "Sabha",
     "region": "Sabha District",
     "lat": 27.033333333,
@@ -180,11 +159,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:585x600:1265badb2eefd337",
+    "contentHash": "jpg:507x520:5442ac16fd0ba439",
     "alternatives": [
       {
         "file": "sabha.alt1.jpg",
         "commons": "sabha.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tarhuna",
+    "region": "Murqub",
+    "lat": 32.433888888,
+    "lon": 13.634444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ly/media/coats/tarhuna.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:7df3b519d11a2c2c",
+    "alternatives": [
+      {
+        "file": "tarhuna.jpg",
+        "commons": "tarhuna.jpg"
       }
     ]
   },
@@ -201,7 +201,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x437:b03058ac9f65209b",
+    "contentHash": "jpg:520x378:67d5be55ea71e351",
     "alternatives": [
       {
         "file": "tiji.jpg",
@@ -222,7 +222,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x597:b76f18f45cc62ce9",
+    "contentHash": "jpg:520x517:fed721232d5db617",
     "alternatives": [
       {
         "file": "zliten.alt1.jpg",
@@ -243,7 +243,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:523x600:4d9778c338eef76d",
+    "contentHash": "jpg:453x520:5eb79cbe4ab6c22d",
     "alternatives": [
       {
         "file": "zuwara.jpg",

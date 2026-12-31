@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="580" viewBox="0 0 500 580">
+  <title>Coat of Arms of Pruské</title>
+  <g id="coa_pruske">
+    <path id="field" d="M500,330V0H0V330C0,468.071,111.929,580,250,580S500,468.071,500,330Z" fill="#0a66aa"/>
+    <g id="coa" fill="#fdda2a" stroke="#111" stroke-width="3">
+      <path d="M270,270a110.042,110.042,0,0,1,72.5-103.439,110,110,0,1,0,0,206.878A110.042,110.042,0,0,1,270,270Z"/>
+      <polygon id="star" points="153 150 176.962 180 139 174.249 125 210 111 174.249 73.038 180 97 150 73.038 120 111 125.751 125 90 139 125.751 176.962 120 153 150"/>
+      <use xlink:href="#star" x="260" y="120"/>
+      <use xlink:href="#star" x="-10" y="240"/>
+    </g>
+    <path id="border" d="M497,330V3H3V330C3,466.414,113.586,577,250,577S497,466.414,497,330Z" fill="none" stroke="#111" stroke-width="6"/>
+  </g>
+</svg>
