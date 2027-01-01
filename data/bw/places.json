@@ -1,68 +1,5 @@
 [
   {
-    "name": "Francistown",
-    "region": "North-East District",
-    "lat": -21.173611111,
-    "lon": 27.5125,
-    "file": "",
-    "flagFile": "Flag of Francistown.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "francistown.svg",
-        "commons": "francistown.svg"
-      }
-    ]
-  },
-  {
-    "name": "Gaborone",
-    "region": "South-East District",
-    "lat": -24.656944444,
-    "lon": 25.908611111,
-    "file": "",
-    "flagFile": "Flag of Gaborone.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "gaborone.svg",
-        "commons": "gaborone.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kasane",
-    "region": "Chobe District",
-    "lat": -17.798333333,
-    "lon": 25.153611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
-    "alternatives": [
-      {
-        "file": "kasane.svg",
-        "commons": "kasane.svg"
-      }
-    ]
-  },
-  {
     "name": "Bobonong",
     "region": "Central District",
     "lat": -21.9655,
@@ -111,6 +48,22 @@
     "alternatives": []
   },
   {
+    "name": "Francistown",
+    "region": "North-East District",
+    "lat": -21.173611111,
+    "lon": 27.5125,
+    "file": "",
+    "flagFile": "Flag of Francistown.png",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Gabane",
     "region": "Kweneng District",
     "lat": -24.666666666,
@@ -120,6 +73,22 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Gaborone",
+    "region": "South-East District",
+    "lat": -24.656944444,
+    "lon": 25.908611111,
+    "file": "",
+    "flagFile": "Flag of Gaborone.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
@@ -205,6 +174,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Kasane",
+    "region": "Chobe District",
+    "lat": -17.798333333,
+    "lon": 25.153611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/bw/media/coats/kasane.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b28f01f0e88340a8",
+    "alternatives": [
+      {
+        "file": "kasane.svg",
+        "commons": "kasane.svg"
+      }
+    ]
   },
   {
     "name": "Kopong",
