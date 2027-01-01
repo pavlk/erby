@@ -1,28 +1,7 @@
 [
   {
-    "name": "Ali Sabieh",
-    "region": "Ali Sabieh",
-    "lat": 11.155833333,
-    "lon": 42.7125,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dj/media/coats/ali-sabieh.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:583efba2ea4c329a",
-    "alternatives": [
-      {
-        "file": "ali-sabieh.svg",
-        "commons": "ali-sabieh.svg"
-      }
-    ]
-  },
-  {
     "name": "Arta",
-    "region": "Arta",
+    "region": "Arta Region",
     "lat": 11.52187,
     "lon": 42.84003,
     "file": "",
@@ -37,32 +16,36 @@
     "alternatives": [
       {
         "file": "arta.alt1.svg",
-        "commons": "Coat_of_arms_of_Greece.svg"
+        "commons": "arta.alt1.svg"
       },
       {
         "file": "arta.svg",
-        "commons": "Emblem_of_Ethiopia.svg"
+        "commons": "arta.svg"
       }
     ]
   },
   {
-    "name": "As Eila",
-    "region": "Dikhil",
-    "lat": 11.5167,
-    "lon": 42.1,
+    "name": "Ali Sabieh",
+    "region": "Ali Sabieh Region",
+    "lat": 11.155833333,
+    "lon": 42.7125,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/dj/media/coats/as-eila.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:583efba2ea4c329a",
+    "localPath": "data/dj/media/coats/ali-sabieh.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:b4a87dbb643b214d",
     "alternatives": [
       {
-        "file": "as-eila.svg",
-        "commons": "as-eila.svg"
+        "file": "ali-sabieh.alt1.svg",
+        "commons": "ali-sabieh.alt1.svg"
+      },
+      {
+        "file": "ali-sabieh.alt1.jpg",
+        "commons": "ali-sabieh.alt1.jpg"
       }
     ]
   },
@@ -74,81 +57,133 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/dj/media/coats/dikhil.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3c59dd181f5701ae",
+    "localPath": "data/dj/media/coats/dikhil.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x518:c079fabe8ab49da3",
     "alternatives": [
       {
-        "file": "dikhil.svg",
-        "commons": "dikhil.svg"
+        "file": "dikhil.alt1.svg",
+        "commons": "dikhil.alt1.svg"
+      },
+      {
+        "file": "dikhil.alt1.jpg",
+        "commons": "dikhil.alt1.jpg"
       }
     ]
   },
   {
+    "name": "Djibouti",
+    "region": "Djibouti Region",
+    "lat": 11.595,
+    "lon": 43.148055555,
+    "file": "Coat of arms of Djibouti City.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/dj/media/coats/djibouti.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:427x520:732c795d44e4dbad",
+    "alternatives": [
+      {
+        "file": "djibouti.jpg",
+        "commons": "djibouti.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bondara",
+    "region": "Dikhil Region",
+    "lat": 11.01666667,
+    "lon": 42.33333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/dj/media/coats/bondara.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:520x138:ddb85e63f8026722",
+    "alternatives": [
+      {
+        "file": "bondara.jpg",
+        "commons": "bondara.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Adoyla",
+    "region": "Tadjourah Region",
+    "lat": 11.95861111,
+    "lon": 42.64777778,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Obock",
-    "region": "Obock",
+    "region": "Obock Region",
     "lat": 11.966666666,
     "lon": 43.283333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/dj/media/coats/obock.svg",
+    "localPath": null,
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3c59dd181f5701ae",
+    "contentHash": "svg:SVG:271e715ebda05592",
     "alternatives": [
       {
         "file": "obock.svg",
-        "commons": "obock.svg"
+        "commons": "Logo_travaux_orange-simple.svg"
       }
     ]
   },
   {
-    "name": "Adaylou",
-    "region": "Tadjourah",
-    "lat": 11.95,
-    "lon": 42.7333,
+    "name": "Tadjourah",
+    "region": "Tadjourah Region",
+    "lat": 11.783333333,
+    "lon": 42.883333333,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/adaylou.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3c59dd181f5701ae",
-    "alternatives": [
-      {
-        "file": "adaylou.svg",
-        "commons": "adaylou.svg"
-      }
-    ]
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
-    "name": "Alaili Dadda",
-    "region": "Obock",
-    "lat": 12.416666666,
-    "lon": 42.9,
+    "name": "`As `Ela",
+    "region": "Dikhil Region",
+    "lat": 11.5167,
+    "lon": 42.1,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/alaili-dadda.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:583efba2ea4c329a",
-    "alternatives": [
-      {
-        "file": "alaili-dadda.svg",
-        "commons": "alaili-dadda.svg"
-      }
-    ]
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Anaba",
@@ -158,116 +193,20 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/dj/media/coats/anaba.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
     "contentHash": "svg:SVG:f080e4d4ca837afd",
     "alternatives": [
       {
-        "file": "anaba.svg",
-        "commons": "Coat_of_Arms_of_Anabarsky_national_rayon_(Yakutia).svg"
-      },
-      {
         "file": "anaba.alt2.svg",
-        "commons": "Logo_Tipi_Indien_1.svg"
+        "commons": "anaba.alt2.svg"
       },
       {
-        "file": "anaba.alt1.jpg",
-        "commons": "Coat_of_Arms_of_Anabarsky_national_rayon_(Yakutia).png"
-      }
-    ]
-  },
-  {
-    "name": "Andali",
-    "region": "Obock",
-    "lat": 12.48333333,
-    "lon": 42.98333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/andali.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:276c73d537cd1082",
-    "alternatives": [
-      {
-        "file": "andali.svg",
-        "commons": "Andali-Stemma.svg"
-      },
-      {
-        "file": "andali.alt1.svg",
-        "commons": "Coat_of_arms_of_Calabria.svg"
-      },
-      {
-        "file": "andali.alt2.svg",
-        "commons": "Coat_of_Arms_of_the_Province_of_Catanzaro.svg"
-      }
-    ]
-  },
-  {
-    "name": "Balbala",
-    "region": "Djibouti",
-    "lat": 11.561484,
-    "lon": 43.1068632,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/balbala.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3c59dd181f5701ae",
-    "alternatives": [
-      {
-        "file": "balbala.svg",
-        "commons": "balbala.svg"
-      }
-    ]
-  },
-  {
-    "name": "Balho",
-    "region": "Tadjourah",
-    "lat": 12.058333333,
-    "lon": 42.195555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/balho.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:583efba2ea4c329a",
-    "alternatives": [
-      {
-        "file": "balho.svg",
-        "commons": "balho.svg"
-      }
-    ]
-  },
-  {
-    "name": "Damerjog",
-    "region": "Arta",
-    "lat": 11.48333333,
-    "lon": 43.18333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/damerjog.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:583efba2ea4c329a",
-    "alternatives": [
-      {
-        "file": "damerjog.svg",
-        "commons": "damerjog.svg"
+        "file": "anaba.svg",
+        "commons": "anaba.svg"
       }
     ]
   },
@@ -279,8 +218,8 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/dj/media/coats/dorra.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -288,133 +227,7 @@
     "alternatives": [
       {
         "file": "dorra.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
-      }
-    ]
-  },
-  {
-    "name": "Galafi",
-    "region": "Dikhil",
-    "lat": 11.715833333,
-    "lon": 41.836111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/galafi.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3c59dd181f5701ae",
-    "alternatives": [
-      {
-        "file": "galafi.svg",
-        "commons": "galafi.svg"
-      }
-    ]
-  },
-  {
-    "name": "Khor Angar",
-    "region": "Obock",
-    "lat": 12.383333333,
-    "lon": 43.333333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/khor-angar.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:583efba2ea4c329a",
-    "alternatives": [
-      {
-        "file": "khor-angar.svg",
-        "commons": "khor-angar.svg"
-      }
-    ]
-  },
-  {
-    "name": "Loyada",
-    "region": "Arta",
-    "lat": 11.46111111,
-    "lon": 43.25277778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/loyada.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:583efba2ea4c329a",
-    "alternatives": [
-      {
-        "file": "loyada.svg",
-        "commons": "loyada.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mouddo",
-    "region": "Tadjourah",
-    "lat": 12.3,
-    "lon": 42.433333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/mouddo.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3c59dd181f5701ae",
-    "alternatives": [
-      {
-        "file": "mouddo.svg",
-        "commons": "mouddo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Oueah",
-    "region": "Arta",
-    "lat": 11.503055555,
-    "lon": 42.855277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/oueah.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:583efba2ea4c329a",
-    "alternatives": [
-      {
-        "file": "oueah.svg",
-        "commons": "oueah.svg"
-      }
-    ]
-  },
-  {
-    "name": "Randa",
-    "region": "Tadjourah",
-    "lat": 11.846944444,
-    "lon": 42.660555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/randa.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e3b45ff92476eab0",
-    "alternatives": [
-      {
-        "file": "randa.svg",
-        "commons": "randa.svg"
+        "commons": "dorra.svg"
       }
     ]
   },
@@ -427,36 +240,15 @@
     "flagFile": "Flag of Russia.svg",
     "tier": "village",
     "localPath": "data/dj/media/coats/sagallou.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3c59dd181f5701ae",
+    "contentHash": "svg:SVG:d7545238a5b7d8dd",
     "alternatives": [
       {
         "file": "sagallou.svg",
         "commons": "sagallou.svg"
-      }
-    ]
-  },
-  {
-    "name": "Yoboki",
-    "region": "Dikhil",
-    "lat": 11.528055555,
-    "lon": 42.106388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/yoboki.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:583efba2ea4c329a",
-    "alternatives": [
-      {
-        "file": "yoboki.svg",
-        "commons": "yoboki.svg"
       }
     ]
   },
@@ -473,15 +265,40 @@
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ea9dc2bad493f5f1",
+    "contentHash": "svg:SVG:f71a2520602b64a5",
     "alternatives": [
       {
         "file": "arta.alt1.svg",
-        "commons": "Coat_of_arms_of_Greece.svg"
+        "commons": "arta.alt1.svg"
       },
       {
         "file": "arta.svg",
-        "commons": "Emblem_of_Ethiopia.svg"
+        "commons": "arta.svg"
+      }
+    ]
+  },
+  {
+    "name": "Andali",
+    "region": "Obock",
+    "lat": 12.48333333,
+    "lon": 42.98333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/dj/media/coats/andali.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:405x520:3360b9eb383d12c1",
+    "alternatives": [
+      {
+        "file": "andali.alt1.svg",
+        "commons": "andali.alt1.svg"
+      },
+      {
+        "file": "andali.jpg",
+        "commons": "andali.jpg"
       }
     ]
   },
@@ -494,798 +311,20 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/dj/media/coats/waddi.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x600:a207ff97cf135546",
+    "contentHash": "jpg:600x450:f9d19d49330a3860",
     "alternatives": [
       {
         "file": "waddi.alt2.jpg",
-        "commons": "Waddi_Tree_Art_Gallery_and_Store_Herbert_St_Boulia_Queensland_P1030610aj.jpg"
-      },
-      {
-        "file": "waddi.alt4.jpg",
-        "commons": "Waddi_Tree_Art_Gallery_and_Donohue_House_store_Herbert_St_Boulia_Central_Western_Queensland_P1080220.jpg"
+        "commons": "waddi.alt2.jpg"
       },
       {
         "file": "waddi.alt3.jpg",
-        "commons": "Waddi_Tree_Art_Gallery_and_Donohue_House_store_Herbert_St_Boulia_Central_Western_Queensland_P1080219.jpg"
-      },
-      {
-        "file": "waddi.alt1.jpg",
-        "commons": "Waddi_Tree_Art_Gallery_and_Store_Herbert_St_Boulia_Queensland_P1030607ai.jpg"
-      },
-      {
-        "file": "waddi.alt5.jpg",
-        "commons": "Waddi_Tree_Art_Gallery_and_Donohue_House_store_Herbert_St_Boulia_Central_Western_Queensland_P1080303.jpg"
-      },
-      {
-        "file": "waddi.jpg",
-        "commons": "Waddi_Tree_Art_Gallery_and_Store_Herbert_St_Boulia_Queensland_P1030238ah.jpg"
+        "commons": "waddi.alt3.jpg"
       }
     ]
-  },
-  {
-    "name": "Djibouti",
-    "region": "région de Djibouti",
-    "lat": 11.595,
-    "lon": 43.148055555,
-    "file": "Coat of arms of Djibouti City.png",
-    "flagFile": "Flag of Djibouti.svg",
-    "tier": "town",
-    "localPath": "data/dj/media/coats/djibouti.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:507x617:95231b61909575d0",
-    "alternatives": [
-      {
-        "file": "djibouti.jpg",
-        "commons": "djibouti.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Bondara",
-    "region": "Dikhil",
-    "lat": 11.01666667,
-    "lon": 42.33333333,
-    "file": "Bondara-logo.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dj/media/coats/bondara.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:lo",
-    "contentHash": "jpg:100x10:a3996423c8aefa94",
-    "alternatives": [
-      {
-        "file": "bondara.jpg",
-        "commons": "Bondara-logo.png"
-      }
-    ]
-  },
-  {
-    "name": "Adoyla",
-    "region": "Tadjourah",
-    "lat": 11.95861111,
-    "lon": 42.64777778,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tadjourah",
-    "region": "Tadjourah",
-    "lat": 11.783333333,
-    "lon": 42.883333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Airolaf",
-    "region": "Tadjourah",
-    "lat": 11.76666667,
-    "lon": 42.65,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ali Addé",
-    "region": "Ali Sabieh",
-    "lat": 11.15,
-    "lon": 42.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ali Oune",
-    "region": "Ali Sabieh",
-    "lat": 11.36666667,
-    "lon": 43.13333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ambabbo",
-    "region": "Tadjourah",
-    "lat": 11.75,
-    "lon": 42.81666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Assa Hougoud",
-    "region": "Djibouti",
-    "lat": 11.38882,
-    "lon": 42.80284,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Assamo",
-    "region": "Ali Sabieh",
-    "lat": 10.98333333,
-    "lon": 42.83333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bankouale",
-    "region": "Tadjourah",
-    "lat": 11.81666667,
-    "lon": 42.66666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bissidiro",
-    "region": "Obock",
-    "lat": 12.65,
-    "lon": 42.9667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Boul'aos",
-    "region": "région de Djibouti",
-    "lat": 11.583333333,
-    "lon": 43.15,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bouyya",
-    "region": "Tadjourah",
-    "lat": 12.36666667,
-    "lon": 42.35,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Chabelley",
-    "region": "Arta",
-    "lat": 11.48916667,
-    "lon": 43.0775,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dadahalou",
-    "region": "Djibouti",
-    "lat": 11.107777777,
-    "lon": 42.529444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dadda`to",
-    "region": "Obock",
-    "lat": 12.366666666,
-    "lon": 42.7,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dagguirou",
-    "region": "Dikhil",
-    "lat": 11.75,
-    "lon": 42.133333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Damêrdjôg",
-    "region": "Djibouti",
-    "lat": 11.48333333,
-    "lon": 43.18333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Daoudaouga",
-    "region": "Djibouti",
-    "lat": 11.76055556,
-    "lon": 42.14083333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dasbiyo",
-    "region": "Ali Sabieh",
-    "lat": 11.25,
-    "lon": 42.78333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Debne",
-    "region": "Tadjourah",
-    "lat": 11.95,
-    "lon": 42.83333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Doudoub Bolole",
-    "region": "Ali Sabieh",
-    "lat": 11.2,
-    "lon": 42.63333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dânan",
-    "region": "Ali Sabieh",
-    "lat": 11.16666667,
-    "lon": 42.93333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Egahlou",
-    "region": "Obock",
-    "lat": 12.11666667,
-    "lon": 42.93333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Fagal",
-    "region": "Obock",
-    "lat": 12.4567819,
-    "lon": 43.297632,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Gorabous",
-    "region": "Dikhil",
-    "lat": 11.30416667,
-    "lon": 42.21694444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Goubetto",
-    "region": "Ali Sabieh",
-    "lat": 11.423888888,
-    "lon": 43.000277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Guelile",
-    "region": "Ali Sabieh",
-    "lat": 11.09393,
-    "lon": 42.64802,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Guirrari",
-    "region": "Tadjourah",
-    "lat": 12.05,
-    "lon": 42.78333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Guisti",
-    "region": "Ali Sabieh",
-    "lat": 11,
-    "lon": 42.95,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Holhol",
-    "region": "Ali Sabieh",
-    "lat": 11.310277777,
-    "lon": 42.929166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Koussour",
-    "region": "Arta",
-    "lat": 11.53333333,
-    "lon": 42.46666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kouta Bouyya",
-    "region": "Dikhil",
-    "lat": 11.01666667,
-    "lon": 41.96666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "La`assa",
-    "region": "Obock",
-    "lat": 12.35,
-    "lon": 43.15,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Madgoul",
-    "region": "Tadjourah",
-    "lat": 12.36277778,
-    "lon": 42.465,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Malaho",
-    "region": "Tadjourah",
-    "lat": 12.08333333,
-    "lon": 42.21666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Medeho",
-    "region": "Obock",
-    "lat": 11.9667,
-    "lon": 43.0333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Moulhoule",
-    "region": "Obock",
-    "lat": 12.58333333,
-    "lon": 43.18333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mouloud",
-    "region": "Dikhil",
-    "lat": 11.15,
-    "lon": 42.5,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Omar Jagaa",
-    "region": "Djibouti",
-    "lat": 11.375833333,
-    "lon": 42.756944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Oued Ouea",
-    "region": "Tadjourah",
-    "lat": 11.665555555,
-    "lon": 42.698333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ribta",
-    "region": "Obock",
-    "lat": 12.45666667,
-    "lon": 42.84611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sankal",
-    "region": "Dikhil",
-    "lat": 11.01666667,
-    "lon": 42.15,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sedorre",
-    "region": "Obock",
-    "lat": 12.36666667,
-    "lon": 43.18333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tew'o",
-    "region": "Dikhil",
-    "lat": 11.4383,
-    "lon": 42.0572,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "`Assa Gaila",
-    "region": "Tadjourah",
-    "lat": 12.183333333,
-    "lon": 42.633333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
   }
 ]

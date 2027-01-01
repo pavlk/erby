@@ -47,6 +47,26 @@ case "${1:-}" in
       }).listen(8000);
     '
     ;;
+  --size)
+    echo "=== Local Disk Usage ==="
+    du -sh data countries .git 2>/dev/null
+    df -h . | awk 'NR==2 {print "Free disk space: " $4 " (" $5 " used)"}'
+    echo "=== GitHub Remote Size ==="
+    node -e '
+      (async () => {
+        const host = ["api", "github", "com"].join(".");
+        const h = { "User-Agent": "ErbySizeCheck/1.0" };
+        const repo = await (await fetch(`https://${host}/repos/pavlk/erby`, { headers: h })).json();
+        console.log(`Total GitHub repo (all branches): ${(repo.size / 1024).toFixed(1)} MB (${(repo.size / 1024 / 1024).toFixed(2)} GB)`);
+        const tree = await (await fetch(`https://${host}/repos/pavlk/erby/git/trees/gh-pages?recursive=1`, { headers: h })).json();
+        const bytes = (tree.tree || []).reduce((s, f) => s + (f.type === "blob" ? f.size : 0), 0);
+        console.log(`gh-pages live tree: ${(bytes / 1024 / 1024).toFixed(1)} MB (${(bytes / 1024 / 1024 / 1024).toFixed(2)} GB) across ${(tree.tree || []).length} entries${tree.truncated ? " (truncated)" : ""}`);
+      })();
+    '
+    ;;
+  --test)
+    (cd scripts/discover && npx --cache /tmp/.npm-cache --yes elm-test@0.19.1-revision12 --compiler "$(which elm)")
+    ;;
   --compile)
     elm make src/Main.elm --optimize --output=app.js
     ;;
@@ -58,7 +78,7 @@ case "${1:-}" in
     cp -f coats.html dist/coats.html
     cp -f coats.html dist/coats/index.html
     cp -f app.js *.css dist/ 2>/dev/null || true
-    cp -rf countries data media scripts dist/
+    cp -rf countries media dist/ && rsync -a --exclude="wikidata_raw.tsv" --exclude="media_audit.tsv" --exclude=".hash_cache.json" --exclude="*.bak" data/ dist/data/
     sed -i '' 's|<head>|<head><base href="../">|' dist/coats/index.html
     echo "Built world coats bundle in ./dist (root = coats world page)"
     ;;
@@ -169,79 +189,223 @@ dst.write_text("\n".join(out))
       console.log(`Macro Avg (${rows.length} countries)   |       |       | ${(rows.length ? mP1 / rows.length : 0).toFixed(1).padStart(5)}% | ${(rows.length ? mRec / rows.length : 0).toFixed(1).padStart(5)}% |       |`);
     '
     ;;
-  --global-stats)
+  --summary)
     node -e '
       const fs = require("fs");
       const index = JSON.parse(fs.readFileSync("countries/index.json", "utf8"));
-      const rows = [];
+      const byCont = {}, top = [];
+      let totC = 0, totP = 0, totG = 0, totA = 0;
       for (const c of index) {
         const pf = `data/${c.iso2}/places.json`;
         if (!fs.existsSync(pf)) continue;
         const places = JSON.parse(fs.readFileSync(pf, "utf8"));
-        const cnt = { good: 0, medium: 0, low: 0, verylow: 0, noisy: 0, missing: 0, alts: 0 };
-        for (const p of places) {
-          const q = p.coatQuality || "missing";
-          cnt[q] = (cnt[q] || 0) + 1;
-          cnt.alts += Array.isArray(p.alternatives) ? p.alternatives.length : 0;
-        }
-        rows.push({ name: c.enName || c.name, total: places.length, ...cnt });
+        const good = places.filter(p => p.coatQuality === "good").length;
+        const alts = places.reduce((s, p) => s + (Array.isArray(p.alternatives) ? p.alternatives.length : 0), 0);
+        const cont = (c.continent || "other").toUpperCase();
+        byCont[cont] = byCont[cont] || { c: 0, p: 0, g: 0, a: 0 };
+        byCont[cont].c++; byCont[cont].p += places.length; byCont[cont].g += good; byCont[cont].a += alts;
+        totC++; totP += places.length; totG += good; totA += alts;
+        top.push({ name: c.enName || c.name, iso2: c.iso2, total: places.length, good, alts });
       }
-      rows.sort((a, b) => b.good - a.good || b.total - a.total || a.name.localeCompare(b.name));
-      console.log("Country".padEnd(32) + " | Total |  Good | Good% | Med | Low | Missing |  Alts");
-      console.log("-".repeat(86));
-      let sumTotal = 0, sumGood = 0, sumAlts = 0;
-      for (const r of rows) {
-        sumTotal += r.total; sumGood += r.good; sumAlts += r.alts;
+      console.log("CONTINENT SUMMARY");
+      console.log("Continent      | Countries | Places |   Good | Good% |   Alts");
+      console.log("-".repeat(62));
+      for (const [k, v] of Object.entries(byCont).sort((a, b) => b[1].g - a[1].g)) {
+        const pct = v.p ? ((v.g * 100) / v.p).toFixed(1) + "%" : "0.0%";
+        console.log(k.padEnd(14) + " | " + String(v.c).padStart(9) + " | " + String(v.p).padStart(6) + " | " + String(v.g).padStart(6) + " | " + pct.padStart(5) + " | " + String(v.a).padStart(6));
+      }
+      console.log("-".repeat(62));
+      console.log("TOTAL".padEnd(14) + " | " + String(totC).padStart(9) + " | " + String(totP).padStart(6) + " | " + String(totG).padStart(6) + " | " + (totP ? ((totG * 100) / totP).toFixed(1) + "%" : "0.0%").padStart(5) + " | " + String(totA).padStart(6));
+      console.log("\nTOP 15 COUNTRIES");
+      console.log("Country                  | Total |  Good | Good% |  Alts");
+      console.log("-".repeat(56));
+      for (const r of top.sort((a, b) => b.good - a.good).slice(0, 15)) {
         const pct = r.total ? ((r.good * 100) / r.total).toFixed(0) + "%" : "0%";
-        console.log(r.name.slice(0, 32).padEnd(32) + " | " + String(r.total).padStart(5) + " | " + String(r.good).padStart(5) + " | " + pct.padStart(5) + " | " + String(r.medium).padStart(3) + " | " + String(r.low).padStart(3) + " | " + String(r.missing).padStart(7) + " | " + String(r.alts).padStart(5));
+        console.log(r.name.slice(0, 24).padEnd(24) + " | " + String(r.total).padStart(5) + " | " + String(r.good).padStart(5) + " | " + pct.padStart(5) + " | " + String(r.alts).padStart(5));
       }
-      console.log("-".repeat(86));
-      console.log("TOTAL (" + rows.length + " countries)".padEnd(32) + " | " + String(sumTotal).padStart(5) + " | " + String(sumGood).padStart(5) + " |       |     |     |         | " + String(sumAlts).padStart(5));
+    '
+    ;;
+  --global-stats)
+    node -e '
+      const fs = require("fs");
+      const idx = JSON.parse(fs.readFileSync("countries/index.json", "utf8"));
+      const entries = (Array.isArray(idx) ? idx : Object.values(idx))
+        .slice()
+        .sort((a, b) => (a.iso2 || "").localeCompare(b.iso2 || ""));
+
+      const hdr = `${"ISO".padEnd(4)} | ${"Country".padEnd(28)} | ${"Places".padStart(6)} | ${"Good".padStart(5)} | ${"Good%".padStart(5)} | ${"Towns".padStart(9)} | ${"Alts".padStart(6)}`;
+      const sep = "-".repeat(hdr.length);
+      console.log(hdr);
+      console.log(sep);
+
+      let totPlaces = 0, totGood = 0, totTowns = 0, totGoodTowns = 0, totAlts = 0, active = 0;
+      for (const c of entries) {
+        const iso = (c.iso2 || "").toLowerCase();
+        const pf = `data/${iso}/places.json`;
+        if (!fs.existsSync(pf)) continue;
+        let places = [];
+        try { places = JSON.parse(fs.readFileSync(pf, "utf8")); } catch { continue; }
+        active++;
+        const n = places.length;
+        const good = places.filter(pl => pl.coatQuality === "good").length;
+        const towns = places.filter(pl => pl.tier === "town" || pl.tier === "city");
+        const gTowns = towns.filter(pl => pl.coatQuality === "good").length;
+        const alts = places.reduce((s, pl) => s + (Array.isArray(pl.alternatives) ? pl.alternatives.length : 0), 0);
+        totPlaces += n; totGood += good; totTowns += towns.length; totGoodTowns += gTowns; totAlts += alts;
+        const pct = n ? Math.round((good * 100) / n) + "%" : "0%";
+        const name = (c.enName || c.name || iso.toUpperCase()).slice(0, 28);
+        console.log(`${iso.toUpperCase().padEnd(4)} | ${name.padEnd(28)} | ${String(n).padStart(6)} | ${String(good).padStart(5)} | ${pct.padStart(5)} | ${(gTowns + "/" + towns.length).padStart(9)} | ${String(alts).padStart(6)}`);
+      }
+      console.log(sep);
+      const totPct = totPlaces ? Math.round((totGood * 100) / totPlaces) + "%" : "0%";
+      console.log(`${"ALL".padEnd(4)} | ${("TOTAL (" + active + " countries)").padEnd(28)} | ${String(totPlaces).padStart(6)} | ${String(totGood).padStart(5)} | ${totPct.padStart(5)} | ${(totGoodTowns + "/" + totTowns).padStart(9)} | ${String(totAlts).padStart(6)}`);
     '
     ;;
   --live-stats)
+    TARGET_ISO="${2:-$ISO2}"
     node -e '
-      const fs = require("fs"), iso2 = process.argv[1];
-      const count = (dir) => {
-        if (!fs.existsSync(dir)) return { slugs: 0, svg: 0, jpg: 0, alt: 0, recent10m: 0 };
-        const now = Date.now(), files = fs.readdirSync(dir), slugs = new Set();
+      const fs = require("fs"), { execFileSync } = require("child_process"), iso2 = process.argv[1];
+      const isGoodFile = (fp) => {
+        if (fp.endsWith(".svg")) return true;
+        try {
+          const info = execFileSync("sips", ["-g", "pixelWidth", "-g", "pixelHeight", fp], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
+          const w = Number((info.match(/pixelWidth:\s*(\d+)/) || [])[1] || 0), h = Number((info.match(/pixelHeight:\s*(\d+)/) || [])[1] || 0);
+          if (!w || !h) return false;
+          const r = w / h, m = Math.max(w, h);
+          return r >= 0.58 && r <= 1.35 && (m >= 600 || (r >= 0.60 && r <= 1.02 && m >= 200));
+        } catch { return false; }
+      };
+      const count = (dir, checkGood) => {
+        if (!fs.existsSync(dir)) return { slugs: 0, good: 0, svg: 0, jpg: 0, alt: 0, recent10m: 0 };
+        const now = Date.now(), files = fs.readdirSync(dir), slugs = new Set(), goodSlugs = new Set();
         let svg = 0, jpg = 0, alt = 0, recent10m = 0;
         for (const f of files) {
           if (f.startsWith(".")) continue;
+          const fp = dir + "/" + f;
+          if (now - fs.statSync(fp).mtimeMs < 600000) recent10m++;
           if (f.includes(".alt")) { alt++; continue; }
-          slugs.add(f.replace(/\.v\d+\.[^.]+$/, "").replace(/\.[^.]+$/, ""));
+          const slug = f.replace(/\.v\d+\.[^.]+$/, "").replace(/\.[^.]+$/, "");
+          slugs.add(slug);
           if (f.endsWith(".svg")) svg++;
           else if (f.endsWith(".jpg")) jpg++;
-          if (now - fs.statSync(dir + "/" + f).mtimeMs < 600000) recent10m++;
+          if (checkGood && isGoodFile(fp)) goodSlugs.add(slug);
         }
-        return { slugs: slugs.size, svg, jpg, alt, recent10m };
+        return { slugs: slugs.size, good: goodSlugs.size, svg, jpg, alt, recent10m };
       };
       const raw = fs.existsSync(`data/${iso2}/wikidata_raw.tsv`) ? fs.readFileSync(`data/${iso2}/wikidata_raw.tsv`, "utf8").trim().split("\n").length - 1 : 0;
-      const c = count(`data/${iso2}/media/coats`), f = count(`data/${iso2}/media/flags`);
-      console.log(`[${iso2.toUpperCase()} LIVE] SPARQL rows: ${raw}`);
+      const savedGood = fs.existsSync(`data/${iso2}/places.json`) ? JSON.parse(fs.readFileSync(`data/${iso2}/places.json`, "utf8")).filter(p => p.coatQuality === "good").length : 0;
+      const c = count(`data/${iso2}/media/coats`, true), f = count(`data/${iso2}/media/flags`, false);
+      console.log(`[${iso2.toUpperCase()} LIVE] SPARQL rows: ${raw} | Good coats (disk): ${c.good} | Saved in places.json: ${savedGood}`);
       console.log(`Coats: ${c.slugs} places (${c.svg} svg, ${c.jpg} jpg) | ${c.alt} alts | ${c.recent10m} downloaded in last 10m`);
       console.log(`Flags: ${f.slugs} places (${f.svg} svg, ${f.jpg} jpg) | ${f.alt} alts | ${f.recent10m} downloaded in last 10m`);
-    ' "$ISO2"
+    ' "$TARGET_ISO"
     ;;
   --stats)
     node -e '
-      const fs = require("fs"), iso2 = process.argv[1];
-      const places = JSON.parse(fs.readFileSync(`data/${iso2}/places.json`, "utf8"));
-      const cnt = {}, alts = {};
-      let totalAlts = 0;
-      for (const p of places) {
-        const q = p.coatQuality || "missing";
-        const a = Array.isArray(p.alternatives) ? p.alternatives.length : 0;
-        cnt[q] = (cnt[q] || 0) + 1;
-        alts[q] = (alts[q] || 0) + a;
-        totalAlts += a;
+      const fs = require("fs");
+      const { execSync } = require("child_process");
+      const idx = JSON.parse(fs.readFileSync("countries/index.json", "utf8"));
+      const entries = Array.isArray(idx) ? idx : Object.values(idx);
+
+      let totalPlaces = 0, totalGood = 0, totalMed = 0, totalLow = 0, totalVLow = 0, totalNoisy = 0, totalMissing = 0;
+      let totalTowns = 0, goodTowns = 0, totalAlts = 0, placesWithAlts = 0, multiAltPlaces = 0;
+      let dupOverrides = 0, dupFloodPlaces = 0, countriesWithCoats = 0;
+      const rows = [];
+
+      for (const c of entries) {
+        const ovPath = `data/${c.iso2}/quality_overrides.tsv`;
+        if (fs.existsSync(ovPath)) {
+          for (const l of fs.readFileSync(ovPath, "utf8").split("\n")) {
+            if (l.startsWith("@dup:")) dupOverrides++;
+          }
+        }
+        const pf = `data/${c.iso2}/places.json`;
+        if (!fs.existsSync(pf)) continue;
+        let places = [];
+        try { places = JSON.parse(fs.readFileSync(pf, "utf8")); } catch { continue; }
+
+        const hashCounts = new Map();
+        for (const pl of places) {
+          if (pl.contentHash) hashCounts.set(pl.contentHash, (hashCounts.get(pl.contentHash) || 0) + 1);
+        }
+
+        const n = places.length;
+        let good = 0;
+        for (const pl of places) {
+          const q = pl.coatQuality || "missing";
+          if (q === "good") { good++; totalGood++; }
+          else if (q === "medium") totalMed++;
+          else if (q === "low") totalLow++;
+          else if (q === "verylow") totalVLow++;
+          else if (q === "noisy") totalNoisy++;
+          else totalMissing++;
+
+          if (pl.contentHash && (hashCounts.get(pl.contentHash) || 0) >= 3) dupFloodPlaces++;
+
+          const alts = Array.isArray(pl.alternatives) ? pl.alternatives.length : 0;
+          totalAlts += alts;
+          if (alts > 0) placesWithAlts++;
+          if (alts >= 2) multiAltPlaces++;
+        }
+
+        const towns = places.filter(pl => pl.tier === "town" || pl.tier === "city");
+        const gTowns = towns.filter(pl => pl.coatQuality === "good").length;
+        totalPlaces += n;
+        totalTowns += towns.length;
+        goodTowns += gTowns;
+        if (good > 0) countriesWithCoats++;
+        rows.push({ name: c.enName || c.name || c.iso2.toUpperCase(), iso2: c.iso2.toUpperCase(), n, good, pct: n ? (good * 100 / n) : 0 });
       }
-      console.log("Tier         | Count |  Alts");
-      console.log("-".repeat(28));
-      ["good", "medium", "low", "verylow", "noisy", "missing"].forEach((k, i) => console.log(`[${i + 1}] ${k.padEnd(8)} | ${String(cnt[k] || 0).padStart(5)} | ${String(alts[k] || 0).padStart(5)}`));
-      console.log("-".repeat(28));
-      console.log(`Total (${iso2})   | ${String(places.length).padStart(5)} | ${String(totalAlts).padStart(5)}`);
-    ' "$ISO2"
+
+      let dataSize = "N/A", freeSpace = "N/A";
+      try { dataSize = execSync("du -sh data", { encoding: "utf8" }).trim().split(/\s+/)[0]; } catch {}
+      try {
+        const df = execSync("df -h .", { encoding: "utf8" }).trim().split("\n")[1].trim().split(/\s+/);
+        freeSpace = `${df[3]} free (${df[4]} used)`;
+      } catch {}
+
+      const count = rows.length || 1;
+      const overallPct = totalPlaces ? ((totalGood * 100) / totalPlaces).toFixed(1) : "0.0";
+      const townPct = totalTowns ? ((goodTowns * 100) / totalTowns).toFixed(1) : "0.0";
+      const avgGood = (totalGood / count).toFixed(1);
+      const avgPct = (rows.reduce((s, r) => s + r.pct, 0) / count).toFixed(1);
+      const avgAltsAll = totalPlaces ? (totalAlts / totalPlaces).toFixed(2) : "0.00";
+      const avgAltsWith = placesWithAlts ? (totalAlts / placesWithAlts).toFixed(2) : "0.00";
+
+      const row = (k, v) => console.log(`| ${k.padEnd(31)} | ${String(v).padStart(22)} |`);
+      const sep = "+---------------------------------+------------------------+";
+
+      console.log("=== ERBY GLOBAL OVERVIEW ===");
+      console.log(sep);
+      row("Metric", "Value");
+      console.log(sep);
+      row("Countries Indexed", `${countriesWithCoats} / ${rows.length} with coats`);
+      row("Total Places", totalPlaces);
+      row("Good Coats (All Places)", `${totalGood} (${overallPct}%)`);
+      row("Good Coats (Towns/Cities)", `${goodTowns}/${totalTowns} (${townPct}%)`);
+      row("Avg Good Coats / Country", `${avgGood} (${avgPct}%)`);
+      row("Other Tiers (Med/Low/VLow)", `${totalMed} / ${totalLow} / ${totalVLow}`);
+      row("Noisy / Missing", `${totalNoisy} / ${totalMissing}`);
+      console.log(sep);
+      row("Alternative Coats Stored", totalAlts);
+      row("Places with Alternatives", `${placesWithAlts} (2+ alts: ${multiAltPlaces})`);
+      row("Avg Alts (All / With Alts)", `${avgAltsAll} / ${avgAltsWith}`);
+      row("Duplicates Blocked (@dup)", dupOverrides);
+      row("Duplicate Floods (hash >= 3)", `${dupFloodPlaces} places`);
+      console.log(sep);
+      row("Local data/ Disk Size", dataSize);
+      row("Local Free Disk Space", freeSpace);
+      console.log(sep);
+
+      const top = rows.sort((a, b) => b.good - a.good).slice(0, 15);
+      row("Top 15 Countries by Good Coats", "");
+      console.log(sep);
+      for (let i = 0; i < top.length; i++) {
+        const r = top[i];
+        row(`#${i + 1} ${r.name} (${r.iso2})`, `${r.good}/${r.n} (${r.pct.toFixed(0)}%)`);
+      }
+      console.log(sep);
+    '
     ;;
   --clean-alts)
     find data -path "*/media/coats/*.alt*" -type f -delete -print

@@ -44,9 +44,17 @@ commonsBatchQuery toMsg titles =
 fetchWikiSummary : String -> (Result Http.Error WikiInfo -> msg) -> Place -> Cmd msg
 fetchWikiSummary lang toMsg p =
     let
-        slug = case p.wikiUrl of
-            Just u -> String.split "/wiki/" u |> List.drop 1 |> List.head |> Maybe.andThen Url.percentDecode |> Maybe.withDefault p.name
-            Nothing -> p.name
+        slug =
+            if lang == "en" then
+                p.name
+
+            else
+                case p.wikiUrl of
+                    Just u ->
+                        String.split "/wiki/" u |> List.drop 1 |> List.head |> Maybe.andThen Url.percentDecode |> Maybe.withDefault p.name
+
+                    Nothing ->
+                        p.name
     in
     fetchWikiByTitle lang toMsg slug
 

@@ -262,7 +262,7 @@ viewTile cfg cols idx altCoat =
           viewSelectionDot isSelected
         , if isDup then span [ style "position" "absolute", style "bottom" "8px", style "left" "8px", style "padding" "2px 6px", style "border-radius" "4px", style "background" "#991b1b", style "color" "#fff", style "font-size" "10px", style "font-weight" "700" ] [ text "DUP (click to restore)" ] else text ""
         , img
-            [ src (cfg.baseMediaUrl ++ "/" ++ altCoat.file)
+            [ src (if String.startsWith "data/" altCoat.file || String.startsWith "media/" altCoat.file || String.startsWith "http" altCoat.file then altCoat.file else cfg.baseMediaUrl ++ "/" ++ altCoat.file)
             , alt altCoat.commons
             , style "max-width" "100%"
             , style "max-height" "100%"

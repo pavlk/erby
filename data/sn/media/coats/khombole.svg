@@ -1,6 +1,7 @@
-<?xml version="1.0"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600">
-<path fill="#e31b23" d="m0,0h900v600H0"/>
-<path fill="#fdef42" d="m0,0h600v600H0"/>
-<path fill="#00853f" d="m0,0h300v600H0M391,382l59-181 59,181-154-112h190"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 0.6 14 17.5">
+	<defs>
+		<clipPath id="b"><use href="#a"/></clipPath>
+	</defs>
+	<path id="a" d="M-1 3c1-3 1-3 2 0l4 13h1a1 1 0 0 1 0 2H-6a1 1 0 0 1 0-2h1" fill="#f63"/>
+	<path clip-path="url(#b)" fill="#eee" d="M-5 5H5v3h-9v3h9v3H-5"/>
 </svg>

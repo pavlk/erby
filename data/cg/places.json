@@ -1,7 +1,7 @@
 [
   {
     "name": "Brazzaville",
-    "region": "Afrique-Équatoriale française",
+    "region": "Republic of the Congo",
     "lat": -4.269444444,
     "lon": 15.271111111,
     "file": "Coat of arms of Brazzaville.svg",
@@ -16,13 +16,34 @@
     "alternatives": [
       {
         "file": "brazzaville.svg",
-        "commons": "Coat of arms of Brazzaville.svg"
+        "commons": "brazzaville.svg"
+      }
+    ]
+  },
+  {
+    "name": "Etoumbi",
+    "region": "Cuvette-Ouest Department",
+    "lat": 0.020833333,
+    "lon": 14.893333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a9ac24760a29f496",
+    "alternatives": [
+      {
+        "file": "etoumbi.svg",
+        "commons": "etoumbi.svg"
       }
     ]
   },
   {
     "name": "Ewo",
-    "region": "Cuvette-Ouest",
+    "region": "Cuvette-Ouest Department",
     "lat": -0.874166666,
     "lon": 14.816666666,
     "file": "",
@@ -37,13 +58,13 @@
     "alternatives": [
       {
         "file": "ewo.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "ewo.svg"
       }
     ]
   },
   {
     "name": "Makabana",
-    "region": "district de Makabana",
+    "region": "Makabana District",
     "lat": -3.483333333,
     "lon": 12.606666666,
     "file": "",
@@ -58,13 +79,13 @@
     "alternatives": [
       {
         "file": "makabana.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "makabana.svg"
       }
     ]
   },
   {
     "name": "Mossaka",
-    "region": "Mossaka",
+    "region": "Mossaka District",
     "lat": -1.225833333,
     "lon": 16.794722222,
     "file": "",
@@ -79,13 +100,13 @@
     "alternatives": [
       {
         "file": "mossaka.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "mossaka.svg"
       }
     ]
   },
   {
     "name": "Mouyondzi",
-    "region": "district de Mouyondzi",
+    "region": "Mouyondzi District",
     "lat": -3.995555555,
     "lon": 13.921944444,
     "file": "",
@@ -100,20 +121,20 @@
     "alternatives": [
       {
         "file": "mouyondzi.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "mouyondzi.svg"
       }
     ]
   },
   {
     "name": "Oyo",
-    "region": "Cuvette",
+    "region": "Cuvette Department",
     "lat": -1.160277777,
     "lon": 15.973611111,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/cg/media/coats/oyo.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -121,21 +142,17 @@
     "alternatives": [
       {
         "file": "oyo.svg",
-        "commons": "Emblem_of_Oyodo,_Nara.svg"
+        "commons": "oyo.svg"
       },
       {
         "file": "oyo.alt1.jpg",
-        "commons": "Coat_of_Arms_of_Oyokskoe_(Irkutsk_oblast).png"
-      },
-      {
-        "file": "oyo.alt2.jpg",
-        "commons": "Oyo_Hotel_&_Casino_logo.png"
+        "commons": "oyo.alt1.jpg"
       }
     ]
   },
   {
     "name": "Pointe-Noire",
-    "region": "département de Pointe-Noire",
+    "region": "Pointe-Noire Department",
     "lat": -4.7975,
     "lon": 11.850277777,
     "file": "Coat of arms of Pointe-Noire.svg",
@@ -150,17 +167,17 @@
     "alternatives": [
       {
         "file": "pointe-noire.svg",
-        "commons": "Coat of arms of Pointe-Noire.svg"
+        "commons": "pointe-noire.svg"
       },
       {
         "file": "pointe-noire.alt1.jpg",
-        "commons": "Pointe_Noire_Congo_Coats_of_Arms.jpg"
+        "commons": "pointe-noire.alt1.jpg"
       }
     ]
   },
   {
     "name": "Sibiti",
-    "region": "Lékoumou",
+    "region": "Lékoumou Department",
     "lat": -3.685,
     "lon": 13.351111111,
     "file": "",
@@ -175,30 +192,457 @@
     "alternatives": [
       {
         "file": "sibiti.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "sibiti.svg"
       }
     ]
   },
   {
-    "name": "Hamon",
-    "region": "Pool",
-    "lat": -4.193333333,
-    "lon": 14.7975,
+    "name": "Abala",
+    "region": "Plateaux Department",
+    "lat": -1.333916666,
+    "lon": 15.519944444,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cg/media/coats/hamon.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "hamon.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bouansa",
+    "region": "Bouenza Department",
+    "lat": -4.21861111,
+    "lon": 13.76166667,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Boundji",
+    "region": "Boundji District",
+    "lat": -1.026388888,
+    "lon": 15.347777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bétou",
+    "region": "Dongou District",
+    "lat": 3.059444444,
+    "lon": 18.514166666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Divénié",
+    "region": "Divénié District",
+    "lat": -2.707222222,
+    "lon": 12.027777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Djambala",
+    "region": "Plateaux Department",
+    "lat": -2.54,
+    "lon": 14.751944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Dolisie",
+    "region": "Niari Department",
+    "lat": -4.200555555,
+    "lon": 12.679166666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Dongou",
+    "region": "Dongou District",
+    "lat": 2.044722222,
+    "lon": 18.0525,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Gamboma",
+    "region": "Nkéni-Alima Department",
+    "lat": -1.871111111,
+    "lon": 15.878055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Impfondo",
+    "region": "Likouala Department",
+    "lat": 1.618611111,
+    "lon": 18.062222222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kibangou",
+    "region": "Niari Department",
+    "lat": -3.482222222,
+    "lon": 12.317777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kinkala",
+    "region": "Pool Department",
+    "lat": -4.356666666,
+    "lon": 14.758888888,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Kintélé",
+    "region": "Pool Department",
+    "lat": -4.135833333,
+    "lon": 15.349166666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Loango, Republic of Congo",
+    "region": "Kouilou Department",
+    "lat": -4.656111111,
+    "lon": 11.811388888,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Loudima",
+    "region": "Loudima District",
+    "lat": -4.112222222,
+    "lon": 13.06,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Loutété",
+    "region": "Bouenza Department",
+    "lat": -4.297222222,
+    "lon": 13.855555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Louvakou",
+    "region": "Niari Department",
+    "lat": -4.21805556,
+    "lon": 12.69888889,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Madingo-Kayes",
+    "region": "Madingo-Kayes District",
+    "lat": -4.431111111,
+    "lon": 11.701944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Madingou",
+    "region": "Bouenza Department",
+    "lat": -4.164166666,
+    "lon": 13.551666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Makoua",
+    "region": "Makoua District",
+    "lat": -0.006666666,
+    "lon": 15.618055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Mindouli",
+    "region": "Pool Department",
+    "lat": -4.274722222,
+    "lon": 14.3575,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Monto Bello",
+    "region": "Loudima District",
+    "lat": -4.14277778,
+    "lon": 12.91361111,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Mossendjo",
+    "region": "Niari Department",
+    "lat": -2.945277777,
+    "lon": 12.715555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nkayi",
+    "region": "Bouenza Department",
+    "lat": -4.184166666,
+    "lon": 13.288333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Okoyo",
+    "region": "Okoyo District",
+    "lat": -1.46666667,
+    "lon": 15.08333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ouésso",
+    "region": "Sangha Department",
+    "lat": 1.610555555,
+    "lon": 16.051388888,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Owando",
+    "region": "Cuvette Department",
+    "lat": -0.483333333,
+    "lon": 15.8975,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Pokola",
+    "region": "Sangha Department",
+    "lat": 1.411666666,
+    "lon": 16.322777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Kari",
@@ -208,8 +652,8 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/cg/media/coats/kari.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -217,119 +661,11 @@
     "alternatives": [
       {
         "file": "kari.svg",
-        "commons": "Emblem_of_Kariwa,_Niigata.svg"
+        "commons": "kari.svg"
       },
       {
         "file": "kari.alt1.svg",
-        "commons": "Emblem_of_Kariya,_Aichi.svg"
-      },
-      {
-        "file": "kari.alt4.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "kari.alt3.jpg",
-        "commons": "Emblem_of_Kariwa_Niigata.jpg"
-      },
-      {
-        "file": "kari.alt2.jpg",
-        "commons": "Emblem_of_Kariwa,_Niigata.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Komono",
-    "region": "Lékoumou",
-    "lat": -3.2775,
-    "lon": 13.22056,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cg/media/coats/komono.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c4e6a28846e13b3d",
-    "alternatives": [
-      {
-        "file": "komono.alt2.svg",
-        "commons": "KintetsuLogo.svg"
-      },
-      {
-        "file": "komono.alt1.svg",
-        "commons": "Emblem_of_Komono%2C_Mie.svg"
-      },
-      {
-        "file": "komono.jpg",
-        "commons": "Komono_Mie_chapter.JPG"
-      }
-    ]
-  },
-  {
-    "name": "Loubetsi",
-    "region": "Niari",
-    "lat": -3.793253373,
-    "lon": 12.266135988,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cg/media/coats/loubetsi.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
-    "alternatives": [
-      {
-        "file": "loubetsi.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ngo",
-    "region": "Republic of the Congo",
-    "lat": -2.485278,
-    "lon": 15.747222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cg/media/coats/ngo.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
-    "alternatives": [
-      {
-        "file": "ngo.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "ngo.alt1.svg",
-        "commons": "Wikiquote-logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ollombo",
-    "region": "Plateaux",
-    "lat": -1.2668861,
-    "lon": 15.8854139,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cg/media/coats/ollombo.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
-    "alternatives": [
-      {
-        "file": "ollombo.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
+        "commons": "kari.alt1.svg"
       }
     ]
   },
@@ -349,40 +685,12 @@
     "contentHash": "svg:SVG:89f36f3d78c00d7e",
     "alternatives": [
       {
-        "file": "paris.alt2.svg",
-        "commons": "Blason_Clichy_92.svg"
-      },
-      {
-        "file": "paris.alt6.svg",
-        "commons": "Blason_ville_fr_Pantin_(Seine-Saint-Denis).svg"
-      },
-      {
         "file": "paris.alt7.svg",
-        "commons": "Blason_ville_fr_Bagnolet_(Seine-Saint-Denis).svg"
+        "commons": "paris.alt7.svg"
       },
       {
         "file": "paris.alt5.svg",
-        "commons": "Blason_de_Saint-Denis.svg"
-      },
-      {
-        "file": "paris.svg",
-        "commons": "Blason_paris_75.svg"
-      },
-      {
-        "file": "paris.alt4.svg",
-        "commons": "Blason_Nogent_sur_Marne_94.svg"
-      },
-      {
-        "file": "paris.alt8.svg",
-        "commons": "Blason_ville_fr_Montreuil_(Seine-Saint-Denis).svg"
-      },
-      {
-        "file": "paris.alt3.svg",
-        "commons": "Blason_Les_Lilas_93.svg"
-      },
-      {
-        "file": "paris.alt1.jpg",
-        "commons": "Paris-metropolitan-area-symbol.png"
+        "commons": "paris.alt5.svg"
       }
     ]
   },
@@ -403,937 +711,37 @@
     "alternatives": [
       {
         "file": "republique-du-congo.alt7.svg",
-        "commons": "Wikiversity_logo_2017.svg"
-      },
-      {
-        "file": "republique-du-congo.alt2.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "republique-du-congo.alt3.svg",
-        "commons": "Symbol_portal_class.svg"
+        "commons": "republique-du-congo.alt7.svg"
       },
       {
         "file": "republique-du-congo.alt5.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "republique-du-congo.alt4.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "republique-du-congo.alt1.svg",
-        "commons": "Emblem_of_La_Francophonie.svg"
-      },
-      {
-        "file": "republique-du-congo.svg",
-        "commons": "Coat of arms of the Republic of the Congo.svg"
-      },
-      {
-        "file": "republique-du-congo.alt6.svg",
-        "commons": "Wikibooks-logo.svg"
+        "commons": "republique-du-congo.alt5.svg"
       }
     ]
   },
   {
-    "name": "Etoumbi",
-    "region": "Cuvette-Ouest",
-    "lat": 0.020833333,
-    "lon": 14.893333333,
+    "name": "Komono",
+    "region": "Lékoumou",
+    "lat": -3.2775,
+    "lon": 13.22056,
     "file": "",
     "flagFile": "",
-    "tier": "town",
-    "localPath": "data/cg/media/coats/etoumbi.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:a9ac24760a29f496",
+    "tier": "village",
+    "localPath": "data/cg/media/coats/komono.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x586:b43b74b8b5dca656",
     "alternatives": [
       {
-        "file": "etoumbi.svg",
-        "commons": "Wikinews-logo.svg"
+        "file": "komono.alt1.svg",
+        "commons": "komono.alt1.svg"
+      },
+      {
+        "file": "komono.alt2.jpg",
+        "commons": "komono.alt2.jpg"
       }
     ]
-  },
-  {
-    "name": "Abala",
-    "region": "Plateaux",
-    "lat": -1.333916666,
-    "lon": 15.519944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bouansa",
-    "region": "Bouenza",
-    "lat": -4.21861111,
-    "lon": 13.76166667,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Boundji",
-    "region": "Boundji",
-    "lat": -1.026388888,
-    "lon": 15.347777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bétou",
-    "region": "Dongou",
-    "lat": 3.059444444,
-    "lon": 18.514166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Divénié",
-    "region": "Divénié",
-    "lat": -2.707222222,
-    "lon": 12.027777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Djambala",
-    "region": "Plateaux",
-    "lat": -2.54,
-    "lon": 14.751944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dolisie",
-    "region": "Niari",
-    "lat": -4.200555555,
-    "lon": 12.679166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dongou",
-    "region": "Dongou",
-    "lat": 2.044722222,
-    "lon": 18.0525,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Gamboma",
-    "region": "Nkéni-Alima",
-    "lat": -1.871111111,
-    "lon": 15.878055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Impfondo",
-    "region": "Likouala",
-    "lat": 1.618611111,
-    "lon": 18.062222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kibangou",
-    "region": "Niari",
-    "lat": -3.482222222,
-    "lon": 12.317777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kinkala",
-    "region": "Pool",
-    "lat": -4.356666666,
-    "lon": 14.758888888,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kintélé",
-    "region": "Pool",
-    "lat": -4.135833333,
-    "lon": 15.349166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Loango",
-    "region": "Kouilou",
-    "lat": -4.656111111,
-    "lon": 11.811388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Loudima",
-    "region": "district de Loudima",
-    "lat": -4.112222222,
-    "lon": 13.06,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Loutété",
-    "region": "Bouenza",
-    "lat": -4.297222222,
-    "lon": 13.855555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Louvakou",
-    "region": "Niari",
-    "lat": -4.21805556,
-    "lon": 12.69888889,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Madingo-Kayes",
-    "region": "Madingo-Kayes",
-    "lat": -4.431111111,
-    "lon": 11.701944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Madingou",
-    "region": "Bouenza",
-    "lat": -4.164166666,
-    "lon": 13.551666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Makoua",
-    "region": "Makoua",
-    "lat": -0.006666666,
-    "lon": 15.618055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mindouli",
-    "region": "Pool",
-    "lat": -4.274722222,
-    "lon": 14.3575,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mont-Bélo",
-    "region": "district de Loudima",
-    "lat": -4.14277778,
-    "lon": 12.91361111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mossendjo",
-    "region": "Niari",
-    "lat": -2.945277777,
-    "lon": 12.715555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Nkayi",
-    "region": "Bouenza",
-    "lat": -4.184166666,
-    "lon": 13.288333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Okoyo",
-    "region": "Okoyo",
-    "lat": -1.46666667,
-    "lon": 15.08333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ouesso",
-    "region": "département de la Sangha",
-    "lat": 1.610555555,
-    "lon": 16.051388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Owando",
-    "region": "Cuvette",
-    "lat": -0.483333333,
-    "lon": 15.8975,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pokola",
-    "region": "département de la Sangha",
-    "lat": 1.411666666,
-    "lon": 16.322777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bambama",
-    "region": "Lékoumou",
-    "lat": -2.54056,
-    "lon": 13.54611,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bounda",
-    "region": "département de la Sangha",
-    "lat": 2.19722,
-    "lon": 16.095,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Djeno",
-    "region": "Tchiamba-Nzassi",
-    "lat": -4.9225,
-    "lon": 11.948055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Edou",
-    "region": "Cuvette",
-    "lat": -1.114166666,
-    "lon": 15.957777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kabadisou",
-    "region": "Bouenza",
-    "lat": -4.583611111,
-    "lon": 13.485555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kakamoéka",
-    "region": "Kouilou",
-    "lat": -4.13083,
-    "lon": 12.0675,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kikouangou",
-    "region": "Pool",
-    "lat": -4.065,
-    "lon": 14.339444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kingondala-Tsanga",
-    "region": "Bouenza",
-    "lat": -4.475833333,
-    "lon": 13.706388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kinkembo",
-    "region": "district de Mindouli",
-    "lat": -4.23222,
-    "lon": 14.20222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kinkengué",
-    "region": "Bouenza",
-    "lat": -4.533333333,
-    "lon": 13.7,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Louingui",
-    "region": "Pool",
-    "lat": -4.4727223,
-    "lon": 14.7524071,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Loukoléla",
-    "region": "Cuvette",
-    "lat": -1.038055555,
-    "lon": 17.111666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mambangue",
-    "region": "Likouala",
-    "lat": -0.736666666,
-    "lon": 17.466111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mayoko",
-    "region": "Niari",
-    "lat": -2.28,
-    "lon": 12.81,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mozolonmba",
-    "region": "Cuvette",
-    "lat": -0.682777777,
-    "lon": 17.175833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mpouo",
-    "region": "Pool",
-    "lat": -3.475833333,
-    "lon": 14.369722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ngouane",
-    "region": "Cuvette",
-    "lat": -1.131944444,
-    "lon": 15.968055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ntokou",
-    "region": "Cuvette",
-    "lat": 0.02639,
-    "lon": 16.33389,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Olongone",
-    "region": "Cuvette",
-    "lat": -0.955277777,
-    "lon": 15.411666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ouésso",
-    "region": "département de la Sangha",
-    "lat": 1.613333,
-    "lon": 16.051667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Quartier Moukondo",
-    "region": "Brazzaville",
-    "lat": -4.2363039,
-    "lon": 15.2010636,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Renéville",
-    "region": "Pool",
-    "lat": -3.985555555,
-    "lon": 14.629444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sossolo",
-    "region": "Cuvette",
-    "lat": -0.891666666,
-    "lon": 17.130277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Titi, Republic of the Congo",
-    "region": "Niari",
-    "lat": -2.44417,
-    "lon": 12.3167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Touboula",
-    "region": "Brazzaville",
-    "lat": -4.369444444,
-    "lon": 15.139722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Vindza",
-    "region": "Republic of the Congo",
-    "lat": -3.41806,
-    "lon": 14.55,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "communauté urbaine de Tchiamba-Nzassi",
-    "region": "Kouilou",
-    "lat": -4.986111111,
-    "lon": 12.040277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
   }
 ]

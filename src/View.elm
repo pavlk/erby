@@ -6,6 +6,7 @@ import Html exposing (..)
 import Html.Attributes as Attr exposing (class, href, placeholder, src, target, title, type_, value)
 import Html.Events exposing (onClick, onDoubleClick, onInput, preventDefaultOn)
 import Json.Decode as D
+import Media
 import MapLayer exposing (renderPinGroup, viewManualButton)
 import Svg
 import Svg.Attributes as SA
@@ -76,7 +77,7 @@ view state =
     in
     main_ [ class "layout" ]
         [ section [ class "left-col" ] [ viewBreadcrumb state.config, viewRuleToast state, viewMap state towns villages, viewTitleNav state, viewErbFlagPanel state, viewSearch state ]
-        , section [ class "erb-stage" ] [ div [ class "erb-frame", onDoubleClick state.onToggleChessboard ] [ if state.showChessboard then Chessboard.viewChessboard { nativeCoatSize = state.nativeCoatSize, onToggleNativeCoat = state.onToggleNativeCoat, baseMediaUrl = "data/" ++ state.config.iso2 ++ "/media/coats", activeFile = (state.selected.localPath |> Maybe.andThen (\lp -> String.split "/" lp |> List.reverse |> List.head) |> Maybe.withDefault state.selected.file), alternatives = effectiveAlternatives state.selected, currentQuality = Maybe.withDefault "missing" state.selected.coatQuality, currentShape = Maybe.withDefault "" state.selected.shape, duplicateFiles = state.duplicateFiles, onSetQuality = state.onSetQuality, onMarkDuplicate = state.onMarkDuplicate, onSelectFile = state.onSelectAlternativeFile, onClose = state.onToggleChessboard } else viewCoat state ] ]
+        , section [ class "erb-stage" ] [ div [ class "erb-frame", onDoubleClick state.onToggleChessboard ] [ if state.showChessboard then Chessboard.viewChessboard { nativeCoatSize = state.nativeCoatSize, onToggleNativeCoat = state.onToggleNativeCoat, baseMediaUrl = "data/" ++ state.config.iso2 ++ "/media/coats", activeFile = (if isWorldOrContinent state.config.iso2 then Maybe.withDefault state.selected.file state.selected.localPath else (state.selected.localPath |> Maybe.andThen (\lp -> String.split "/" lp |> List.reverse |> List.head) |> Maybe.withDefault state.selected.file)), alternatives = (if isWorldOrContinent state.config.iso2 then [{ file = Maybe.withDefault state.selected.file state.selected.localPath, commons = state.selected.name, sources = ["local"] }] else effectiveAlternatives state.selected), currentQuality = Maybe.withDefault "missing" state.selected.coatQuality, currentShape = Maybe.withDefault "" state.selected.shape, duplicateFiles = state.duplicateFiles, onSetQuality = state.onSetQuality, onMarkDuplicate = state.onMarkDuplicate, onSelectFile = state.onSelectAlternativeFile, onClose = state.onToggleChessboard } else viewCoat state ] ], Media.viewPreloadPool state.filtered state.selected
         ]
 
 viewMap : ViewState msg -> List Place -> List Place -> Html msg
@@ -116,20 +117,21 @@ viewTitleNav : ViewState msg -> Html msg
 viewTitleNav state =
     let
         wikiUrl =
-            Dict.get state.selected.name state.wikiCache |> Maybe.andThen identity |> Maybe.map .pageUrl |> Maybe.withDefault ""
-                |> (\u ->
-                        if u /= "" then
-                            Just u
-                        else
-                            case state.selected.wikiUrl of
-                                Just su ->
-                                    Just su
-                                Nothing ->
-                                    if isWorldOrContinent state.config.iso2 then
-                                        Just ("https://wikipedia.org" ++ String.replace " " "_" state.selected.name)
-                                    else
-                                        Nothing
-                   )
+            case Dict.get state.selected.name state.wikiCache of
+                Just (Just info) ->
+                    if info.pageUrl /= "" then
+                        Just info.pageUrl
+                    else
+                        state.selected.wikiUrl
+
+                Just Nothing ->
+                    state.selected.wikiUrl
+
+                Nothing ->
+                    if isWorldOrContinent state.config.iso2 then
+                        Just ("https://wikipedia.org" ++ String.replace " " "_" state.selected.name)
+                    else
+                        Nothing
     in
     div [ class "title-nav-row" ]
         [ button [ type_ "button", class "nav-arrow-btn nav-arrow-prev", title "Previous (←)", onClick (state.onStep -1) ] [ text "←" ]

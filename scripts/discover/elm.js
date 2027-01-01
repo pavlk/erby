@@ -519,11 +519,11 @@ function _Debug_crash_UNUSED(identifier, fact1, fact2, fact3, fact4)
 
 function _Debug_regionToString(region)
 {
-	if (region.Y.G === region._.G)
+	if (region.aQ.aj === region.a1.aj)
 	{
-		return 'on line ' + region.Y.G;
+		return 'on line ' + region.aQ.aj;
 	}
-	return 'on lines ' + region.Y.G + ' through ' + region._.G;
+	return 'on lines ' + region.aQ.aj + ' through ' + region.a1.aj;
 }
 
 
@@ -1857,9 +1857,9 @@ var _Platform_worker = F4(function(impl, flagDecoder, debugMetadata, args)
 	return _Platform_initialize(
 		flagDecoder,
 		args,
-		impl.ap,
-		impl.aw,
-		impl.av,
+		impl.bW,
+		impl.cq,
+		impl.cm,
 		function() { return function() {} }
 	);
 });
@@ -2766,25 +2766,25 @@ var $elm$core$Array$treeFromBuilder = F2(
 	});
 var $elm$core$Array$builderToArray = F2(
 	function (reverseNodeList, builder) {
-		if (!builder.c) {
+		if (!builder.i) {
 			return A4(
 				$elm$core$Array$Array_elm_builtin,
-				$elm$core$Elm$JsArray$length(builder.d),
+				$elm$core$Elm$JsArray$length(builder.k),
 				$elm$core$Array$shiftStep,
 				$elm$core$Elm$JsArray$empty,
-				builder.d);
+				builder.k);
 		} else {
-			var treeLen = builder.c * $elm$core$Array$branchFactor;
+			var treeLen = builder.i * $elm$core$Array$branchFactor;
 			var depth = $elm$core$Basics$floor(
 				A2($elm$core$Basics$logBase, $elm$core$Array$branchFactor, treeLen - 1));
-			var correctNodeList = reverseNodeList ? $elm$core$List$reverse(builder.e) : builder.e;
-			var tree = A2($elm$core$Array$treeFromBuilder, correctNodeList, builder.c);
+			var correctNodeList = reverseNodeList ? $elm$core$List$reverse(builder.l) : builder.l;
+			var tree = A2($elm$core$Array$treeFromBuilder, correctNodeList, builder.i);
 			return A4(
 				$elm$core$Array$Array_elm_builtin,
-				$elm$core$Elm$JsArray$length(builder.d) + treeLen,
+				$elm$core$Elm$JsArray$length(builder.k) + treeLen,
 				A2($elm$core$Basics$max, 5, depth * $elm$core$Array$shiftStep),
 				tree,
-				builder.d);
+				builder.k);
 		}
 	});
 var $elm$core$Basics$idiv = _Basics_idiv;
@@ -2797,7 +2797,7 @@ var $elm$core$Array$initializeHelp = F5(
 				return A2(
 					$elm$core$Array$builderToArray,
 					false,
-					{e: nodeList, c: (len / $elm$core$Array$branchFactor) | 0, d: tail});
+					{l: nodeList, i: (len / $elm$core$Array$branchFactor) | 0, k: tail});
 			} else {
 				var leaf = $elm$core$Array$Leaf(
 					A3($elm$core$Elm$JsArray$initialize, $elm$core$Array$branchFactor, fromIndex, fn));
@@ -2983,12 +2983,24 @@ var $author$project$Sources$Wiki$encTitle = function (s) {
 					'_',
 					$elm$core$String$trim(s)))));
 };
-var $author$project$Sources$Wiki$apiUrls = F2(
-	function (lang, place) {
-		return _List_fromArray(
+var $author$project$Sources$Wiki$apiUrls = F3(
+	function (iso2, lang, place) {
+		var base = 'https://' + (lang + '.wikipedia.org/w/api.php?action=parse&prop=images%7Ctext&redirects=1&format=json&page=');
+		var extra = ((iso2 === 'in') && (lang === 'en')) ? _List_fromArray(
 			[
-				'https://' + (lang + ('.wikipedia.org/w/api.php?action=parse&prop=images%7Ctext&redirects=1&format=json&page=' + $author$project$Sources$Wiki$encTitle(place.as)))
-			]);
+				_Utils_ap(
+				base,
+				$author$project$Sources$Wiki$encTitle('Emblem of ' + place.b3)),
+				_Utils_ap(
+				base,
+				$author$project$Sources$Wiki$encTitle(place.b3 + ' Municipal Corporation'))
+			]) : _List_Nil;
+		return A2(
+			$elm$core$List$cons,
+			_Utils_ap(
+				base,
+				$author$project$Sources$Wiki$encTitle(place.b3)),
+			extra);
 	});
 var $elm$core$Platform$Cmd$batch = _Platform_batch;
 var $author$project$Sources$Wiki$commonsFileApiUrl = function (file) {
@@ -2999,11 +3011,11 @@ var $author$project$Sources$Wiki$commonsFileApiUrl = function (file) {
 			['commons', 'wikimedia', 'org'])) + ('/w/api.php?action=query&titles=File:' + ($author$project$Sources$Wiki$encTitle(file) + '&prop=imageinfo&iiprop=url%7Csize&format=json')));
 };
 var $elm$core$String$contains = _String_contains;
+var $author$project$Types$Missing = 5;
+var $author$project$Types$Noisy = 4;
 var $author$project$Types$Good = 0;
 var $author$project$Types$Low = 2;
 var $author$project$Types$Medium = 1;
-var $author$project$Types$Missing = 5;
-var $author$project$Types$Noisy = 4;
 var $author$project$Types$VeryLow = 3;
 var $elm$core$Basics$ge = _Utils_ge;
 var $elm$core$String$isEmpty = function (string) {
@@ -3020,13 +3032,13 @@ var $elm$core$Maybe$withDefault = F2(
 		}
 	});
 var $author$project$Audit$classify = function (res) {
-	if ($elm$core$String$isEmpty(res.X) || (res.D === '0x0')) {
+	if ($elm$core$String$isEmpty(res.aO) || (res.ac === '0x0')) {
 		return 5;
 	} else {
-		if (res.D === 'SVG') {
+		if (res.ac === 'SVG') {
 			return 0;
 		} else {
-			var _v0 = A2($elm$core$String$split, 'x', res.D);
+			var _v0 = A2($elm$core$String$split, 'x', res.ac);
 			if ((_v0.b && _v0.b.b) && (!_v0.b.b.b)) {
 				var wS = _v0.a;
 				var _v1 = _v0.b;
@@ -3133,7 +3145,7 @@ var $elm$json$Json$Encode$object = function (pairs) {
 			_Json_emptyObject(0),
 			pairs));
 };
-var $author$project$Codegen$qualityStr = function (q) {
+var $author$project$Overrides$qualityToString = function (q) {
 	switch (q) {
 		case 0:
 			return 'good';
@@ -3149,6 +3161,28 @@ var $author$project$Codegen$qualityStr = function (q) {
 			return 'missing';
 	}
 };
+var $author$project$Overrides$resolveQuality = F2(
+	function (item, ovs) {
+		var _v0 = A2($elm$core$Dict$get, item.b3, ovs.O);
+		if (!_v0.$) {
+			var q = _v0.a;
+			return $elm$core$Maybe$Just(q);
+		} else {
+			var _v1 = $elm$core$String$isEmpty(item.au) ? $elm$core$Maybe$Nothing : A2($elm$core$Dict$get, item.au, ovs.ag);
+			if (!_v1.$) {
+				var hq = _v1.a;
+				return $elm$core$Maybe$Just(hq);
+			} else {
+				var _v2 = A2($elm$core$Dict$get, item.cl, ovs.ao);
+				if (!_v2.$) {
+					var sq = _v2.a;
+					return $elm$core$Maybe$Just(sq);
+				} else {
+					return A2($elm$core$Dict$get, item.ck, ovs.an);
+				}
+			}
+		}
+	});
 var $elm$core$List$head = function (list) {
 	if (list.b) {
 		var x = list.a;
@@ -3160,17 +3194,16 @@ var $elm$core$List$head = function (list) {
 };
 var $elm$core$String$length = _String_length;
 var $author$project$Codegen$sourceTag = function (r) {
-	return (!$elm$core$String$isEmpty(r.o.al)) ? 'wikidata-P94' : ((!$elm$core$String$isEmpty(r.N.X)) ? 'wiki' : 'none');
+	return (!$elm$core$String$isEmpty(r.E.bK)) ? 'wikidata-P94' : ((!$elm$core$String$isEmpty(r.at.aO)) ? 'wiki' : 'none');
 };
 var $elm$core$String$toLower = _String_toLower;
 var $author$project$Codegen$ruleSignature = function (r) {
-	var src = $author$project$Codegen$sourceTag(r);
-	var fileName = (!$elm$core$String$isEmpty(r.o.al)) ? r.o.al : A2(
+	var fileName = (!$elm$core$String$isEmpty(r.E.bK)) ? r.E.bK : A2(
 		$elm$core$Maybe$withDefault,
 		'',
 		$elm$core$List$head(
 			$elm$core$List$reverse(
-				A2($elm$core$String$split, '/', r.N.X))));
+				A2($elm$core$String$split, '/', r.at.aO))));
 	var lower = $elm$core$String$toLower(fileName);
 	var pref = function () {
 		var _v2 = A2($elm$core$String$split, '_', lower);
@@ -3193,90 +3226,75 @@ var $author$project$Codegen$ruleSignature = function (r) {
 			return 'none';
 		}
 	}();
-	return 'src:' + (src + ('|pref:' + (pref + ('|ext:' + ext))));
+	return 'src:' + ($author$project$Codegen$sourceTag(r) + ('|pref:' + (pref + ('|ext:' + ext))));
 };
 var $elm$json$Json$Encode$string = _Json_wrap;
 var $author$project$Codegen$encodeRow = F3(
 	function (ovs, hashCounts, r) {
 		var rule = $author$project$Codegen$ruleSignature(r);
-		var h = r.N.T;
+		var h = r.at.au;
 		var isDupPlaceholder = (!$elm$core$String$isEmpty(h)) && (A2(
 			$elm$core$Maybe$withDefault,
 			0,
-			A2($elm$core$Dict$get, h, hashCounts)) >= 3);
+			A2($elm$core$Dict$get, h, hashCounts)) >= 2);
 		var encAlt = function (a) {
 			return $elm$json$Json$Encode$object(
 				_List_fromArray(
 					[
 						_Utils_Tuple2(
 						'file',
-						$elm$json$Json$Encode$string(a.an)),
+						$elm$json$Json$Encode$string(a.bT)),
 						_Utils_Tuple2(
 						'commons',
-						$elm$json$Json$Encode$string(a.am))
+						$elm$json$Json$Encode$string(a.bL))
 					]));
 		};
-		var _v0 = $author$project$Codegen$classifyGeometry(r.N.D);
+		var _v0 = $author$project$Codegen$classifyGeometry(r.at.ac);
 		var shape = _v0.a;
 		var resB = _v0.b;
 		var shapeRule = 'src:' + ($author$project$Codegen$sourceTag(r) + ('|shape:' + (shape + ('|res:' + resB))));
-		var qual = function () {
-			var _v1 = A2($elm$core$Dict$get, r.o.as, ovs);
+		var resolvedQual = function () {
+			var _v1 = A2(
+				$author$project$Overrides$resolveQuality,
+				{au: h, b3: r.E.b3, ck: rule, cl: shapeRule},
+				ovs);
 			if (!_v1.$) {
 				var q = _v1.a;
 				return q;
 			} else {
-				var _v2 = $elm$core$String$isEmpty(h) ? $elm$core$Maybe$Nothing : A2($elm$core$Dict$get, '@hash:' + h, ovs);
-				if (!_v2.$) {
-					var hq = _v2.a;
-					return hq;
-				} else {
-					var _v3 = A2($elm$core$Dict$get, '@shape-rule:' + shapeRule, ovs);
-					if (!_v3.$) {
-						var sq = _v3.a;
-						return sq;
-					} else {
-						var _v4 = A2($elm$core$Dict$get, '@rule:' + rule, ovs);
-						if (!_v4.$) {
-							var rq = _v4.a;
-							return rq;
-						} else {
-							return isDupPlaceholder ? 'noisy' : $author$project$Codegen$qualityStr(
-								$author$project$Audit$classify(r.N));
-						}
-					}
-				}
+				return isDupPlaceholder ? 4 : $author$project$Audit$classify(r.at);
 			}
 		}();
-		var localPath = ($elm$core$String$isEmpty(r.N.X) || (qual === 'missing')) ? $elm$json$Json$Encode$null : $elm$json$Json$Encode$string(r.N.X);
+		var localPath = ($elm$core$String$isEmpty(r.at.aO) || (resolvedQual === 5)) ? $elm$json$Json$Encode$null : $elm$json$Json$Encode$string(r.at.aO);
+		var qualStr = $author$project$Overrides$qualityToString(resolvedQual);
 		return $elm$json$Json$Encode$object(
 			_List_fromArray(
 				[
 					_Utils_Tuple2(
 					'name',
-					$elm$json$Json$Encode$string(r.o.as)),
+					$elm$json$Json$Encode$string(r.E.b3)),
 					_Utils_Tuple2(
 					'region',
-					$elm$json$Json$Encode$string(r.o.au)),
+					$elm$json$Json$Encode$string(r.E.cg)),
 					_Utils_Tuple2(
 					'lat',
-					$elm$json$Json$Encode$float(r.o.aq)),
+					$elm$json$Json$Encode$float(r.E.bZ)),
 					_Utils_Tuple2(
 					'lon',
-					$elm$json$Json$Encode$float(r.o.ar)),
+					$elm$json$Json$Encode$float(r.E.b0)),
 					_Utils_Tuple2(
 					'file',
-					$elm$json$Json$Encode$string(r.o.al)),
+					$elm$json$Json$Encode$string(r.E.bK)),
 					_Utils_Tuple2(
 					'flagFile',
-					$elm$json$Json$Encode$string(r.o.ao)),
+					$elm$json$Json$Encode$string(r.E.bU)),
 					_Utils_Tuple2(
 					'tier',
-					$elm$json$Json$Encode$string(r.o.Z)),
+					$elm$json$Json$Encode$string(r.E.aU)),
 					_Utils_Tuple2('localPath', localPath),
 					_Utils_Tuple2(
 					'coatQuality',
-					$elm$json$Json$Encode$string(qual)),
+					$elm$json$Json$Encode$string(qualStr)),
 					_Utils_Tuple2(
 					'rule',
 					$elm$json$Json$Encode$string(rule)),
@@ -3291,7 +3309,7 @@ var $author$project$Codegen$encodeRow = F3(
 					$elm$json$Json$Encode$string(h)),
 					_Utils_Tuple2(
 					'alternatives',
-					A2($elm$json$Json$Encode$list, encAlt, r.ak))
+					A2($elm$json$Json$Encode$list, encAlt, r.bD))
 				]));
 	});
 var $elm$core$Dict$Black = 1;
@@ -3781,9 +3799,9 @@ var $author$project$Codegen$emitPlacesJson = F2(
 			$elm$core$List$foldl,
 			F2(
 				function (r, acc) {
-					return $elm$core$String$isEmpty(r.N.T) ? acc : A3(
+					return $elm$core$String$isEmpty(r.at.au) ? acc : A3(
 						$elm$core$Dict$update,
-						r.N.T,
+						r.at.au,
 						function (v) {
 							return $elm$core$Maybe$Just(
 								A2($elm$core$Maybe$withDefault, 0, v) + 1);
@@ -3849,19 +3867,19 @@ var $author$project$Learn$encodeWeights = function (w) {
 				[
 					_Utils_Tuple2(
 					'prefixes',
-					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$int, b.l)),
+					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$int, b.B)),
 					_Utils_Tuple2(
 					'exts',
-					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$int, b.k)),
+					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$int, b.z)),
 					_Utils_Tuple2(
 					'shapes',
-					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$int, b.m)),
+					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$int, b.C)),
 					_Utils_Tuple2(
 					'sources',
-					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$int, b.h)),
+					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$int, b.t)),
 					_Utils_Tuple2(
 					'tokens',
-					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$int, b.s))
+					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, $elm$json$Json$Encode$int, b.J))
 				]));
 	};
 	return A2(
@@ -3872,10 +3890,10 @@ var $author$project$Learn$encodeWeights = function (w) {
 				[
 					_Utils_Tuple2(
 					'global',
-					encBucket(w.q)),
+					encBucket(w.G)),
 					_Utils_Tuple2(
 					'byIso',
-					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, encBucket, w.p))
+					A3($elm$json$Json$Encode$dict, $elm$core$Basics$identity, encBucket, w.F))
 				]))) + '\n';
 };
 var $author$project$Sources$Wiki$localFileApiUrl = F2(
@@ -3925,11 +3943,11 @@ var $author$project$Main$fetchCmd = F5(
 						$elm$json$Json$Encode$int(altIdx)),
 						_Utils_Tuple2(
 						'done',
-						$elm$json$Json$Encode$int(model.E)),
+						$elm$json$Json$Encode$int(model.ad)),
 						_Utils_Tuple2(
 						'total',
 						$elm$json$Json$Encode$int(
-							$elm$core$List$length(model.ae) * 2)),
+							$elm$core$List$length(model.bk) * 2)),
 						_Utils_Tuple2(
 						'dir',
 						$elm$json$Json$Encode$string(
@@ -3980,7 +3998,7 @@ var $author$project$Audit$formatSummary = F2(
 		var towns = A2(
 			$elm$core$List$filter,
 			function (r) {
-				return (r.o.Z === 'town') || (r.o.Z === 'city');
+				return (r.E.aU === 'town') || (r.E.aU === 'city');
 			},
 			rows);
 		var tot = $elm$core$List$length(rows);
@@ -3993,14 +4011,14 @@ var $author$project$Audit$formatSummary = F2(
 			A2(
 				$elm$core$List$filter,
 				function (r) {
-					return !$author$project$Audit$classify(r.N);
+					return !$author$project$Audit$classify(r.at);
 				},
 				towns));
 		var goodAll = $elm$core$List$length(
 			A2(
 				$elm$core$List$filter,
 				function (r) {
-					return !$author$project$Audit$classify(r.N);
+					return !$author$project$Audit$classify(r.at);
 				},
 				rows));
 		return '[' + ($elm$core$String$toUpper(iso2) + ('] places: ' + ($elm$core$String$fromInt(tot) + (' | good coats: ' + ($elm$core$String$fromInt(goodAll) + (' (' + (A2(pct, goodAll, tot) + (')' + (' | towns: ' + ($elm$core$String$fromInt(goodTowns) + ('/' + ($elm$core$String$fromInt(
@@ -4009,14 +4027,27 @@ var $author$project$Audit$formatSummary = F2(
 			goodTowns,
 			$elm$core$List$length(towns)) + ')'))))))))))))));
 	});
-var $author$project$Overrides$getOverride = F3(
-	function (kind, slug, overrides) {
+var $author$project$Overrides$getMediaOverride = F3(
+	function (kind, slug, ovs) {
 		return A2(
 			$elm$core$Dict$get,
 			_Utils_Tuple2(
 				slug,
 				(!kind) ? 'coa' : 'flag'),
-			overrides);
+			ovs.ak);
+	});
+var $elm$core$Dict$member = F2(
+	function (key, dict) {
+		var _v0 = A2($elm$core$Dict$get, key, dict);
+		if (!_v0.$) {
+			return true;
+		} else {
+			return false;
+		}
+	});
+var $author$project$Overrides$hasPlaceOverride = F2(
+	function (name, ovs) {
+		return A2($elm$core$Dict$member, name, ovs.O);
 	});
 var $elm$core$Dict$isEmpty = function (dict) {
 	if (dict.$ === -2) {
@@ -4032,6 +4063,12 @@ var $elm$core$List$isEmpty = function (xs) {
 		return false;
 	}
 };
+var $author$project$Overrides$isExplicitGood = F2(
+	function (name, ovs) {
+		return _Utils_eq(
+			A2($elm$core$Dict$get, name, ovs.O),
+			$elm$core$Maybe$Just(0));
+	});
 var $elm$core$Maybe$map = F2(
 	function (f, maybe) {
 		if (!maybe.$) {
@@ -4055,15 +4092,6 @@ var $elm$core$Maybe$map2 = F3(
 				return $elm$core$Maybe$Just(
 					A2(func, a, b));
 			}
-		}
-	});
-var $elm$core$Dict$member = F2(
-	function (key, dict) {
-		var _v0 = A2($elm$core$Dict$get, key, dict);
-		if (!_v0.$) {
-			return true;
-		} else {
-			return false;
 		}
 	});
 var $elm$core$Basics$composeR = F3(
@@ -4100,6 +4128,87 @@ var $elm$core$List$member = F2(
 				return _Utils_eq(a, x);
 			},
 			xs);
+	});
+var $author$project$Sources$Wiki$countryPrefixes = F2(
+	function (iso2, slug) {
+		switch (iso2) {
+			case 'de':
+				return _List_fromArray(
+					['DEU_' + (slug + '_COA'), 'Wappen_' + slug, 'Wappen_von_' + slug]);
+			case 'at':
+				return _List_fromArray(
+					['AUT_' + (slug + '_COA'), 'Wappen_' + slug]);
+			case 'ch':
+				return _List_fromArray(
+					[slug + '_blazon', 'Wappen_' + slug, 'Armoiries_' + slug]);
+			case 'it':
+				return _List_fromArray(
+					[slug + '-Stemma', 'Stemma_di_' + slug]);
+			case 'es':
+				return _List_fromArray(
+					['Escudo_de_' + slug, 'Escudo_de_armas_de_' + slug]);
+			case 'pt':
+				return _List_fromArray(
+					['Brasão_de_' + slug, 'Brasao_de_' + slug]);
+			case 'br':
+				return _List_fromArray(
+					['Brasão_de_' + slug, 'Brasao_de_' + slug]);
+			case 'fr':
+				return _List_fromArray(
+					['Blason_ville_fr_' + slug, 'Blason_' + slug]);
+			case 'nl':
+				return _List_fromArray(
+					['Wapen_van_' + slug, slug + '_wapen']);
+			case 'be':
+				return _List_fromArray(
+					['Wapen_van_' + slug, 'Blason_' + slug]);
+			case 'no':
+				return _List_fromArray(
+					[slug + '_komm', 'Coat_of_arms_of_' + slug]);
+			case 'se':
+				return _List_fromArray(
+					[slug + '_vapen', 'Coat_of_arms_of_' + slug]);
+			case 'fi':
+				return _List_fromArray(
+					[slug + '.vaakuna', slug + '_vaakuna']);
+			case 'dk':
+				return _List_fromArray(
+					[slug + '_Kommune_våben', 'Coat_of_arms_of_' + slug]);
+			case 'ua':
+				return _List_fromArray(
+					['Coat_of_arms_of_' + slug, 'Герб_' + slug]);
+			case 'bg':
+				return _List_fromArray(
+					['Герб_на_' + slug, 'Coat_of_arms_of_' + slug]);
+			case 'gb':
+				return _List_fromArray(
+					['Arms_of_' + slug, 'Coat_of_arms_of_' + slug, 'Coat_of_arms_of_the_City_of_' + slug]);
+			case 'au':
+				return _List_fromArray(
+					['Coat_of_arms_of_' + slug, 'Coat_of_arms_of_the_City_of_' + slug, 'Arms_of_' + slug]);
+			case 'ca':
+				return _List_fromArray(
+					['Arms_of_' + slug, 'Coat_of_arms_of_' + slug, 'Coat_of_arms_of_the_City_of_' + slug]);
+			case 'nz':
+				return _List_fromArray(
+					['Coat_of_arms_of_' + slug, 'Coat_of_arms_of_the_City_of_' + slug]);
+			case 'us':
+				return _List_fromArray(
+					['Seal_of_' + slug, 'Coat_of_arms_of_' + slug, 'Emblem_of_' + slug]);
+			case 'in':
+				return _List_fromArray(
+					['Emblem_of_' + slug, 'Seal_of_' + slug, 'Logo_of_' + slug]);
+			case 'jp':
+				return _List_fromArray(
+					['Emblem_of_' + slug, 'Symbol_of_' + slug]);
+			default:
+				return A2(
+					$elm$core$List$member,
+					iso2,
+					_List_fromArray(
+						['ar', 'cl', 'co', 'cr', 'cu', 'do', 'ec', 'gt', 'hn', 'mx', 'ni', 'pa', 'pe', 'py', 'sv', 'uy', 've'])) ? _List_fromArray(
+					['Escudo_de_' + slug]) : _List_Nil;
+		}
 	});
 var $elm$core$Basics$negate = function (n) {
 	return -n;
@@ -4233,8 +4342,8 @@ var $elm$core$List$take = F2(
 	});
 var $author$project$Sources$Wiki$prefixApiUrls = F5(
 	function (iso2, iso3, cfgPrefixes, weights, place) {
-		var slugUnder = A3($elm$core$String$replace, ' ', '_', place.as);
-		var searchQ = '\"' + (place.as + '\" (COA OR coat OR arms OR emblem OR symbol OR wappen OR blason OR herb OR escudo OR stemma OR crest OR gerb OR vapp OR grb OR cimer)');
+		var slugUnder = A3($elm$core$String$replace, ' ', '_', place.b3);
+		var searchQ = '\"' + (place.b3 + '\" (COA OR coat OR arms OR emblem OR seal OR logo OR symbol OR wappen OR blason OR herb OR escudo OR stemma OR crest OR gerb OR vapp OR grb OR cimer)');
 		var searchUrl = 'https://' + (A2(
 			$elm$core$String$join,
 			'.',
@@ -4248,7 +4357,7 @@ var $author$project$Sources$Wiki$prefixApiUrls = F5(
 				A2(
 					$elm$core$Basics$composeR,
 					function ($) {
-						return $.l;
+						return $.B;
 					},
 					A2(
 						$elm$core$Basics$composeR,
@@ -4275,14 +4384,14 @@ var $author$project$Sources$Wiki$prefixApiUrls = F5(
 											var p = _v2.a;
 											return _Utils_ap(p, slugUnder);
 										})))))),
-				A2($elm$core$Dict$get, iso2, weights.p)));
+				A2($elm$core$Dict$get, iso2, weights.F)));
 		var defaults = _Utils_ap(
 			$elm$core$String$isEmpty(iso3) ? _List_Nil : _List_fromArray(
 				[
 					$elm$core$String$toUpper(iso3) + ('_' + slugUnder)
 				]),
 			_List_fromArray(
-				['Coat_of_Arms_of_' + slugUnder, 'Emblem_of_' + slugUnder, 'Symbol_of_' + slugUnder, slugUnder + '_']));
+				['Coat_of_Arms_of_' + slugUnder, 'Emblem_of_' + slugUnder, 'Seal_of_' + slugUnder, 'Logo_of_' + slugUnder, 'Symbol_of_' + slugUnder, slugUnder + '_']));
 		var configured = A2(
 			$elm$core$List$map,
 			function (tpl) {
@@ -4308,7 +4417,9 @@ var $author$project$Sources$Wiki$prefixApiUrls = F5(
 				_List_Nil,
 				_Utils_ap(
 					configured,
-					_Utils_ap(learnedPrefs, defaults))));
+					_Utils_ap(
+						A2($author$project$Sources$Wiki$countryPrefixes, iso2, slugUnder),
+						_Utils_ap(learnedPrefs, defaults)))));
 		var prefixUrls = A2(
 			$elm$core$List$map,
 			function (p) {
@@ -4335,9 +4446,9 @@ var $author$project$Sources$Wiki$hasHeraldicToken = function (fn) {
 			},
 			$elm$core$String$toLower(fn)));
 	var shortKeys = _List_fromArray(
-		['coa', 'erb', 'grb']);
+		['coa', 'erb', 'grb', 'komm']);
 	var longKeys = _List_fromArray(
-		['coat', 'emblem', 'symbol', 'chapter', 'znak', 'crest', 'wappen', 'herb', 'blason', 'escudo', 'stemma', 'arma', 'gerb', 'vapen', 'vaakun', 'vapp', 'erbonis', 'herbas', 'brasao', 'brasão', 'cimer', 'címer', '章']);
+		['coat', 'emblem', 'seal', 'symbol', 'chapter', 'znak', 'crest', 'wappen', 'herb', 'blason', 'escudo', 'stemma', 'arma', 'gerb', 'vapen', 'vaakun', 'vapp', 'erbonis', 'herbas', 'brasao', 'brasão', 'cimer', 'címer', '章']);
 	return A2(
 		$elm$core$List$any,
 		function (k) {
@@ -4361,7 +4472,7 @@ var $author$project$Sources$Wiki$isIgnored = function (fn) {
 			return A2($elm$core$String$contains, bad, l);
 		},
 		_List_fromArray(
-			['commons-logo', 'wikimedia', 'wikidata', 'wikivoyage', 'wikisource', 'question_book', 'red_pog', 'oojs_ui', 'nuvola_', 'ambox', 'edit-ltr', 'cc_by', 'arrow', 'disambig', 'blank', 'locator', 'location', 'karte', 'mapa', 'harita', 'districts', 'monument', 'church', 'ratusz', 'rathaus', 'station', 'panorama', 'coat_of_arms_of_none', 'zastupitelstvo', 'linka_', 'city_parts', 'zamok', 'zámok', 'hrad']));
+			['commons-logo', 'wikimedia', 'wikidata', 'wikivoyage', 'wikisource', 'question_book', 'red_pog', 'oojs_ui', 'nuvola_', 'ambox', 'edit-ltr', 'cc_by', 'arrow', 'disambig', 'blank', 'locator', 'location', 'karte', 'mapa', 'harita', 'districts', 'monument', 'church', 'ratusz', 'rathaus', 'station', 'panorama', 'coat_of_arms_of_none', 'emblem_of_india', 'lion_capital_of_ashoka', 'government_of_india', 'symbol_', 'portal-puzzle', 'portal_puzzle', 'folder_hexagonal', 'padlock', 'wikiversity', 'wikiquote', 'wikibooks', 'wiktionary', 'wikinews', 'speaker_icon', 'loudspeaker', 'ambox', 'stub_icon', 'zastupitelstvo', 'linka_', 'city_parts', 'zamok', 'zámok', 'hrad']));
 };
 var $author$project$Learn$extractTokens = function (fn) {
 	return A2(
@@ -4432,7 +4543,7 @@ var $author$project$Learn$scoreRichCandidate = F5(
 					A2(
 						$elm$core$List$filterMap,
 						function (t) {
-							return A2($elm$core$Dict$get, t, b.s);
+							return A2($elm$core$Dict$get, t, b.J);
 						},
 						toks)));
 			var srcBonus = function (w) {
@@ -4441,21 +4552,21 @@ var $author$project$Learn$scoreRichCandidate = F5(
 				A2(
 					$elm$core$Maybe$withDefault,
 					0,
-					A2($elm$core$Dict$get, src, b.h)));
+					A2($elm$core$Dict$get, src, b.t)));
 			var shieldBonus = function (w) {
 				return (w / 4) | 0;
 			}(
 				A2(
 					$elm$core$Maybe$withDefault,
 					0,
-					A2($elm$core$Dict$get, shape, b.m)));
+					A2($elm$core$Dict$get, shape, b.C)));
 			return (((A2(
 				$elm$core$Maybe$withDefault,
 				0,
-				A2($elm$core$Dict$get, ext, b.k)) + A2(
+				A2($elm$core$Dict$get, ext, b.z)) + A2(
 				$elm$core$Maybe$withDefault,
 				0,
-				A2($elm$core$Dict$get, pref, b.l))) + shieldBonus) + srcBonus) + tokBonus;
+				A2($elm$core$Dict$get, pref, b.B))) + shieldBonus) + srcBonus) + tokBonus;
 		};
 		var isoScore = A2(
 			$elm$core$Maybe$withDefault,
@@ -4463,8 +4574,8 @@ var $author$project$Learn$scoreRichCandidate = F5(
 			A2(
 				$elm$core$Maybe$map,
 				scoreFrom,
-				A2($elm$core$Dict$get, iso2, weights.p)));
-		return scoreFrom(weights.q) + isoScore;
+				A2($elm$core$Dict$get, iso2, weights.F)));
+		return scoreFrom(weights.G) + isoScore;
 	});
 var $author$project$Learn$scoreCandidate = F3(
 	function (weights, iso2, filename) {
@@ -4474,10 +4585,10 @@ var $elm$core$String$startsWith = _String_startsWith;
 var $author$project$Sources$Wiki$rankFiles = F5(
 	function (iso2, iso3, weights, place, files) {
 		var cleanPlace = $elm$core$String$toLower(
-			A3($elm$core$String$replace, ' ', '_', place.as));
+			A3($elm$core$String$replace, ' ', '_', place.b3));
 		var scoreOne = function (fn) {
 			var l = $elm$core$String$toLower(fn);
-			var logoP = A2($elm$core$String$contains, 'logo', l) ? (-20) : 0;
+			var logoP = A2($elm$core$String$contains, 'logo', l) ? ((iso2 === 'in') ? 15 : (-20)) : 0;
 			var neighP = A2(
 				$elm$core$List$any,
 				function (prep) {
@@ -4525,7 +4636,7 @@ var $author$project$Main$recordResult = F5(
 		var _v0 = A2(
 			$elm$core$Maybe$withDefault,
 			_Utils_Tuple2($elm$core$Maybe$Nothing, $elm$core$Maybe$Nothing),
-			A2($elm$core$Dict$get, p.n, model.y));
+			A2($elm$core$Dict$get, p.bq, model.U));
 		var coa = _v0.a;
 		var flag = _v0.b;
 		var prevScore = A2(
@@ -4537,12 +4648,12 @@ var $author$project$Main$recordResult = F5(
 					$elm$core$Basics$composeR,
 					$elm$core$Tuple$first,
 					function ($) {
-						return $.a;
+						return $.d;
 					}),
 				coa));
-		var isNewGood = (!kind) && ((res.a >= 360000) && (prevScore < 360000));
-		var nextGood = model.F + (isNewGood ? 1 : 0);
-		var nextPending = (_Utils_cmp(nextGood, model.A) > -1) ? _List_Nil : model.v;
+		var isNewGood = (!kind) && ((res.d >= 360000) && (prevScore < 360000));
+		var nextGood = model.af + (isNewGood ? 1 : 0);
+		var nextPending = (_Utils_cmp(nextGood, model.W) > -1) ? _List_Nil : model.N;
 		var updated = (!kind) ? _Utils_Tuple2(
 			$elm$core$Maybe$Just(
 				_Utils_Tuple2(res, alts)),
@@ -4552,10 +4663,10 @@ var $author$project$Main$recordResult = F5(
 		return _Utils_update(
 			model,
 			{
-				E: model.E + 1,
-				F: nextGood,
-				v: nextPending,
-				y: A3($elm$core$Dict$insert, p.n, updated, model.y)
+				ad: model.ad + 1,
+				af: nextGood,
+				N: nextPending,
+				U: A3($elm$core$Dict$insert, p.bq, updated, model.U)
 			});
 	});
 var $elm$core$Dict$sizeHelp = F2(
@@ -4587,17 +4698,17 @@ var $author$project$Audit$toAuditTsv = function (rows) {
 			'\t',
 			_List_fromArray(
 				[
-					r.o.as,
-					r.o.au,
-					$elm$core$String$fromFloat(r.o.aq),
-					$elm$core$String$fromFloat(r.o.ar),
-					r.o.Z,
-					r.o.al,
-					r.N.X,
-					r.N.D,
-					r.o.ao,
-					r.aa.X,
-					r.aa.D
+					r.E.b3,
+					r.E.cg,
+					$elm$core$String$fromFloat(r.E.bZ),
+					$elm$core$String$fromFloat(r.E.b0),
+					r.E.aU,
+					r.E.bK,
+					r.at.aO,
+					r.at.ac,
+					r.E.bU,
+					r.a3.aO,
+					r.a3.ac
 				]));
 	};
 	return A2(
@@ -4615,105 +4726,103 @@ var $author$project$Main$completeJob = F3(
 			_List_Nil,
 			A5(
 				$author$project$Main$recordResult,
-				job.o,
-				job.g,
-				job.j,
-				job.i,
+				job.E,
+				job.bb,
+				job.y,
+				job.x,
 				_Utils_update(
 					model,
 					{
-						b: A2($elm$core$Dict$remove, jid, model.b)
+						g: A2($elm$core$Dict$remove, jid, model.g)
 					})));
 	});
 var $author$project$Main$fillPool = F2(
 	function (cmds, model) {
 		fillPool:
 		while (true) {
-			if ($elm$core$Dict$size(model.b) >= 48) {
+			if ($elm$core$Dict$size(model.g) >= 24) {
 				return _Utils_Tuple2(
 					model,
 					$elm$core$Platform$Cmd$batch(cmds));
 			} else {
-				var _v7 = model.v;
+				var _v7 = model.N;
 				if (_v7.b) {
 					var _v8 = _v7.a;
 					var p = _v8.a;
 					var kind = _v8.b;
 					var rest = _v7.b;
-					var overLimit = (model.x > 0) && (_Utils_cmp(model.z, model.x) > -1);
+					var overLimit = (model.T > 0) && (_Utils_cmp(model.V, model.T) > -1);
 					var kStr = (!kind) ? 'coa' : 'flag';
-					var jid = p.n + (':' + kStr);
+					var jid = p.bq + (':' + kStr);
 					var existingAlts = (!kind) ? A2(
 						$elm$core$Maybe$withDefault,
 						_List_Nil,
-						A2($elm$core$Dict$get, p.n, model.R)) : _List_Nil;
+						A2($elm$core$Dict$get, p.bq, model.aG)) : _List_Nil;
 					var cached = A2(
 						$elm$core$Dict$get,
-						_Utils_Tuple2(kStr, p.n),
-						model.S);
+						_Utils_Tuple2(kStr, p.bq),
+						model.aH);
 					var best = {
-						T: A2(
+						au: A2(
 							$elm$core$Maybe$withDefault,
 							'',
 							A2(
 								$elm$core$Maybe$map,
 								function ($) {
-									return $.T;
+									return $.au;
 								},
 								cached)),
-						D: A2(
+						ac: A2(
 							$elm$core$Maybe$withDefault,
 							'0x0',
 							A2(
 								$elm$core$Maybe$map,
 								function ($) {
-									return $.D;
+									return $.ac;
 								},
 								cached)),
-						X: A2(
+						aO: A2(
 							$elm$core$Maybe$withDefault,
 							'',
 							A2(
 								$elm$core$Maybe$map,
 								function ($) {
-									return $.X;
+									return $.aO;
 								},
 								cached)),
-						a: A2(
+						d: A2(
 							$elm$core$Maybe$withDefault,
 							0,
 							A2(
 								$elm$core$Maybe$map,
 								function ($) {
-									return $.a;
+									return $.d;
 								},
 								cached))
 					};
-					var isAlreadyGood = (best.a >= 360000) || _Utils_eq(
-						A2($elm$core$Dict$get, p.as, model.H),
-						$elm$core$Maybe$Just('good'));
-					var isManualLocked = (!kind) && ((best.a > 0) && A2($elm$core$Dict$member, p.as, model.H));
-					var wfile = isManualLocked ? '' : ((!kind) ? p.al : p.ao);
+					var isAlreadyGood = (best.d >= 360000) || A2($author$project$Overrides$isExplicitGood, p.b3, model.aN);
+					var isManualLocked = (!kind) && ((best.d > 0) && A2($author$project$Overrides$hasPlaceOverride, p.b3, model.aN));
+					var wfile = isManualLocked ? '' : ((!kind) ? p.bK : p.bU);
 					var direct = A2(
 						$elm$core$List$filterMap,
 						$elm$core$Basics$identity,
 						_List_fromArray(
 							[
-								A3($author$project$Overrides$getOverride, kind, p.n, model.V),
+								A3($author$project$Overrides$getMediaOverride, kind, p.bq, model.aN),
 								$elm$core$String$isEmpty(wfile) ? $elm$core$Maybe$Nothing : $elm$core$Maybe$Just(
 								$author$project$Sources$Wiki$commonsFileApiUrl(wfile))
 							]));
 					var job = {
-						i: existingAlts,
-						j: best,
-						C: wfile,
-						g: kind,
-						o: p,
-						r: $elm$core$String$isEmpty(wfile) ? _List_Nil : _List_fromArray(
+						x: existingAlts,
+						y: best,
+						aa: wfile,
+						bb: kind,
+						E: p,
+						I: $elm$core$String$isEmpty(wfile) ? _List_Nil : _List_fromArray(
 							[wfile]),
-						f: isManualLocked ? $author$project$Main$CheckHomepageUrls(_List_Nil) : $author$project$Main$CheckDirect(direct)
+						n: isManualLocked ? $author$project$Main$CheckHomepageUrls(_List_Nil) : $author$project$Main$CheckDirect(direct)
 					};
-					var skipNet = model.I || (overLimit || (((!model.K) && (best.a > 0)) || isAlreadyGood));
+					var skipNet = model.am || (overLimit || (((!model.aq) && (best.d > 0)) || isAlreadyGood));
 					if (skipNet) {
 						var $temp$cmds = cmds,
 							$temp$model = A5(
@@ -4724,19 +4833,19 @@ var $author$project$Main$fillPool = F2(
 							existingAlts,
 							_Utils_update(
 								model,
-								{v: rest}));
+								{N: rest}));
 						cmds = $temp$cmds;
 						model = $temp$model;
 						continue fillPool;
 					} else {
-						var nextStarted = (!kind) ? (model.z + 1) : model.z;
+						var nextStarted = (!kind) ? (model.V + 1) : model.V;
 						var _v9 = A3(
 							$author$project$Main$stepJob,
 							jid,
 							job,
 							_Utils_update(
 								model,
-								{v: rest, z: nextStarted}));
+								{N: rest, V: nextStarted}));
 						var mNext = _v9.a;
 						var cmd = _v9.b;
 						var $temp$cmds = A2($elm$core$List$cons, cmd, cmds),
@@ -4746,40 +4855,40 @@ var $author$project$Main$fillPool = F2(
 						continue fillPool;
 					}
 				} else {
-					if ($elm$core$Dict$isEmpty(model.b) && $elm$core$List$isEmpty(cmds)) {
+					if ($elm$core$Dict$isEmpty(model.g) && $elm$core$List$isEmpty(cmds)) {
 						var rankRow = function (r) {
-							return (r.N.a >= 100000000) ? 0 : ((r.N.a >= 360000) ? 1 : ((r.N.a >= 90000) ? 2 : ((r.N.a >= 22500) ? 3 : ((r.N.a > 1) ? 4 : ((r.N.a === 1) ? 5 : 6)))));
+							return (r.at.d >= 100000000) ? 0 : ((r.at.d >= 360000) ? 1 : ((r.at.d >= 90000) ? 2 : ((r.at.d >= 22500) ? 3 : ((r.at.d > 1) ? 4 : ((r.at.d === 1) ? 5 : 6)))));
 						};
 						var ordered = A2(
 							$elm$core$List$sortBy,
 							function (r) {
 								return _Utils_Tuple3(
 									rankRow(r),
-									(r.o.Z === 'town') ? 0 : 1,
-									r.o.as);
+									(r.E.aU === 'town') ? 0 : 1,
+									r.E.b3);
 							},
 							A2(
 								$elm$core$List$filterMap,
 								function (p) {
 									return A2(
 										$elm$core$Maybe$andThen,
-										function (_v10) {
-											var c = _v10.a;
-											var f = _v10.b;
+										function (_v11) {
+											var c = _v11.a;
+											var f = _v11.b;
 											return A3(
 												$elm$core$Maybe$map2,
 												F2(
-													function (_v11, flag) {
-														var coa = _v11.a;
-														var alts = _v11.b;
-														return {ak: alts, N: coa, aa: flag, o: p};
+													function (_v12, flag) {
+														var coa = _v12.a;
+														var alts = _v12.b;
+														return {bD: alts, at: coa, a3: flag, E: p};
 													}),
 												c,
 												f);
 										},
-										A2($elm$core$Dict$get, p.n, model.y));
+										A2($elm$core$Dict$get, p.bq, model.U));
 								},
-								model.ae));
+								model.bk));
 						return _Utils_Tuple2(
 							model,
 							$author$project$Main$sendCommand(
@@ -4796,15 +4905,29 @@ var $author$project$Main$fillPool = F2(
 											_Utils_Tuple2(
 											'placesJson',
 											$elm$json$Json$Encode$string(
-												A2($author$project$Codegen$emitPlacesJson, model.H, ordered))),
+												A2($author$project$Codegen$emitPlacesJson, model.aN, ordered))),
 											_Utils_Tuple2(
 											'weightsJson',
 											$elm$json$Json$Encode$string(
-												$author$project$Learn$encodeWeights(model.L))),
+												$author$project$Learn$encodeWeights(model.ar))),
 											_Utils_Tuple2(
 											'summary',
 											$elm$json$Json$Encode$string(
-												A2($author$project$Audit$formatSummary, model.ad, ordered)))
+												A2($author$project$Audit$formatSummary, model.a9, ordered))),
+											_Utils_Tuple2(
+											'newDups',
+											A2(
+												$elm$json$Json$Encode$list,
+												function (_v10) {
+													var k = _v10.a;
+													var v = _v10.b;
+													return A2(
+														$elm$json$Json$Encode$list,
+														$elm$json$Json$Encode$string,
+														_List_fromArray(
+															[k, v]));
+												},
+												model.b5))
 										]))));
 					} else {
 						return _Utils_Tuple2(
@@ -4819,16 +4942,16 @@ var $author$project$Main$stepJob = F3(
 	function (jid, job, model) {
 		stepJob:
 		while (true) {
-			var maxAlts = (model.F >= 1000) ? 2 : 4;
-			if ((job.g === 1) && (job.j.a >= 100000000)) {
+			var maxAlts = (model.af >= 1000) ? 2 : 4;
+			if ((job.bb === 1) && (job.y.d >= 100000000)) {
 				return A3($author$project$Main$completeJob, jid, job, model);
 			} else {
-				if ((!job.g) && ((job.j.a >= 100000000) || (_Utils_cmp(
-					$elm$core$List$length(job.i),
+				if ((!job.bb) && ((job.y.d >= 100000000) || (_Utils_cmp(
+					$elm$core$List$length(job.x),
 					maxAlts) > -1))) {
 					return A3($author$project$Main$completeJob, jid, job, model);
 				} else {
-					var _v0 = job.f;
+					var _v0 = job.n;
 					switch (_v0.$) {
 						case 0:
 							if (_v0.a.b) {
@@ -4840,32 +4963,32 @@ var $author$project$Main$stepJob = F3(
 									_Utils_update(
 										model,
 										{
-											b: A3(
+											g: A3(
 												$elm$core$Dict$insert,
 												jid,
 												_Utils_update(
 													job,
 													{
-														f: $author$project$Main$CheckDirect(rest)
+														n: $author$project$Main$CheckDirect(rest)
 													}),
-												model.b)
+												model.g)
 										}),
 									A5($author$project$Main$fetchCmd, mode, jid, u, 0, model));
 							} else {
-								if ((job.g === 1) && (job.j.a > 0)) {
+								if ((job.bb === 1) && (job.y.d > 0)) {
 									return A3($author$project$Main$completeJob, jid, job, model);
 								} else {
 									var $temp$jid = jid,
 										$temp$job = _Utils_update(
 										job,
 										{
-											f: $author$project$Main$CheckWikiApi(
+											n: $author$project$Main$CheckWikiApi(
 												A2(
 													$elm$core$List$concatMap,
 													function (l) {
-														return A2($author$project$Sources$Wiki$apiUrls, l, job.o);
+														return A3($author$project$Sources$Wiki$apiUrls, model.a9, l, job.E);
 													},
-													model.u))
+													model.K))
 										}),
 										$temp$model = model;
 									jid = $temp$jid;
@@ -4883,25 +5006,25 @@ var $author$project$Main$stepJob = F3(
 									_Utils_update(
 										model,
 										{
-											b: A3(
+											g: A3(
 												$elm$core$Dict$insert,
 												jid,
 												_Utils_update(
 													job,
 													{
-														f: $author$project$Main$CheckWikiApi(rest)
+														n: $author$project$Main$CheckWikiApi(rest)
 													}),
-												model.b)
+												model.g)
 										}),
 									A5($author$project$Main$fetchCmd, 'text', jid, wu, 0, model));
 							} else {
-								if (!job.g) {
+								if (!job.bb) {
 									var $temp$jid = jid,
 										$temp$job = _Utils_update(
 										job,
 										{
-											f: $author$project$Main$CheckPrefixApi(
-												A5($author$project$Sources$Wiki$prefixApiUrls, model.ad, model.w, model.B, model.L, job.o))
+											n: $author$project$Main$CheckPrefixApi(
+												A5($author$project$Sources$Wiki$prefixApiUrls, model.a9, model.S, model._, model.ar, job.E))
 										}),
 										$temp$model = model;
 									jid = $temp$jid;
@@ -4913,11 +5036,11 @@ var $author$project$Main$stepJob = F3(
 										$temp$job = _Utils_update(
 										job,
 										{
-											f: $author$project$Main$CheckWikiFiles(
+											n: $author$project$Main$CheckWikiFiles(
 												A2(
 													$author$project$Main$expandFileUrls,
-													model.u,
-													A2($elm$core$List$take, 3, job.r)))
+													model.K,
+													A2($elm$core$List$take, 3, job.I)))
 										}),
 										$temp$model = model;
 									jid = $temp$jid;
@@ -4935,27 +5058,27 @@ var $author$project$Main$stepJob = F3(
 									_Utils_update(
 										model,
 										{
-											b: A3(
+											g: A3(
 												$elm$core$Dict$insert,
 												jid,
 												_Utils_update(
 													job,
 													{
-														f: $author$project$Main$CheckPrefixApi(rest)
+														n: $author$project$Main$CheckPrefixApi(rest)
 													}),
-												model.b)
+												model.g)
 										}),
 									A5($author$project$Main$fetchCmd, 'text', jid, pu, 0, model));
 							} else {
-								var ranked = A5($author$project$Sources$Wiki$rankFiles, model.ad, model.w, model.L, job.o, job.r);
+								var ranked = A5($author$project$Sources$Wiki$rankFiles, model.a9, model.S, model.ar, job.E, job.I);
 								var $temp$jid = jid,
 									$temp$job = _Utils_update(
 									job,
 									{
-										f: $author$project$Main$CheckWikiFiles(
+										n: $author$project$Main$CheckWikiFiles(
 											A2(
 												$author$project$Main$expandFileUrls,
-												model.u,
+												model.K,
 												A2($elm$core$List$take, 4, ranked)))
 									}),
 									$temp$model = model;
@@ -4974,55 +5097,55 @@ var $author$project$Main$stepJob = F3(
 								var nextJob = _Utils_update(
 									job,
 									{
-										C: fn,
-										f: $author$project$Main$CheckWikiFiles(rest)
+										aa: fn,
+										n: $author$project$Main$CheckWikiFiles(rest)
 									});
 								return _Utils_Tuple2(
 									_Utils_update(
 										model,
 										{
-											b: A3($elm$core$Dict$insert, jid, nextJob, model.b)
+											g: A3($elm$core$Dict$insert, jid, nextJob, model.g)
 										}),
 									A5(
 										$author$project$Main$fetchCmd,
 										'text',
 										jid,
 										apiUrl,
-										$elm$core$List$length(job.i),
+										$elm$core$List$length(job.x),
 										model));
 							} else {
-								return ((job.j.a > 0) || $elm$core$String$isEmpty(job.o.J)) ? A3($author$project$Main$completeJob, jid, job, model) : _Utils_Tuple2(
+								return ((job.y.d > 0) || $elm$core$String$isEmpty(job.E.ap)) ? A3($author$project$Main$completeJob, jid, job, model) : _Utils_Tuple2(
 									_Utils_update(
 										model,
 										{
-											b: A3(
+											g: A3(
 												$elm$core$Dict$insert,
 												jid,
 												_Utils_update(
 													job,
 													{
-														f: $author$project$Main$CheckHomepageUrls(_List_Nil)
+														n: $author$project$Main$CheckHomepageUrls(_List_Nil)
 													}),
-												model.b)
+												model.g)
 										}),
-									A5($author$project$Main$fetchCmd, 'html', jid, job.o.J, 0, model));
+									A5($author$project$Main$fetchCmd, 'html', jid, job.E.ap, 0, model));
 							}
 						case 4:
-							return $elm$core$String$isEmpty(job.o.J) ? A3($author$project$Main$completeJob, jid, job, model) : _Utils_Tuple2(
+							return $elm$core$String$isEmpty(job.E.ap) ? A3($author$project$Main$completeJob, jid, job, model) : _Utils_Tuple2(
 								_Utils_update(
 									model,
 									{
-										b: A3(
+										g: A3(
 											$elm$core$Dict$insert,
 											jid,
 											_Utils_update(
 												job,
 												{
-													f: $author$project$Main$CheckHomepageUrls(_List_Nil)
+													n: $author$project$Main$CheckHomepageUrls(_List_Nil)
 												}),
-											model.b)
+											model.g)
 									}),
-								A5($author$project$Main$fetchCmd, 'html', jid, job.o.J, 0, model));
+								A5($author$project$Main$fetchCmd, 'html', jid, job.E.ap, 0, model));
 						default:
 							if (_v0.a.b) {
 								var _v6 = _v0.a;
@@ -5032,23 +5155,23 @@ var $author$project$Main$stepJob = F3(
 									_Utils_update(
 										model,
 										{
-											b: A3(
+											g: A3(
 												$elm$core$Dict$insert,
 												jid,
 												_Utils_update(
 													job,
 													{
-														C: u,
-														f: $author$project$Main$CheckHomepageUrls(rest)
+														aa: u,
+														n: $author$project$Main$CheckHomepageUrls(rest)
 													}),
-												model.b)
+												model.g)
 										}),
 									A5(
 										$author$project$Main$fetchCmd,
 										'media',
 										jid,
 										u,
-										$elm$core$List$length(job.i),
+										$elm$core$List$length(job.x),
 										model));
 							} else {
 								return A3($author$project$Main$completeJob, jid, job, model);
@@ -5058,6 +5181,8 @@ var $author$project$Main$stepJob = F3(
 			}
 		}
 	});
+var $elm$core$Set$Set_elm_builtin = $elm$core$Basics$identity;
+var $elm$core$Set$empty = $elm$core$Dict$empty;
 var $elm$core$Dict$fromList = function (assocs) {
 	return A3(
 		$elm$core$List$foldl,
@@ -5070,6 +5195,99 @@ var $elm$core$Dict$fromList = function (assocs) {
 		$elm$core$Dict$empty,
 		assocs);
 };
+var $elm$core$Set$insert = F2(
+	function (key, _v0) {
+		var dict = _v0;
+		return A3($elm$core$Dict$insert, key, 0, dict);
+	});
+var $elm$core$Set$member = F2(
+	function (key, _v0) {
+		var dict = _v0;
+		return A2($elm$core$Dict$member, key, dict);
+	});
+var $author$project$Overrides$isDuplicateFile = F3(
+	function (iso2, file, ovs) {
+		return A2(
+			$elm$core$Set$member,
+			_Utils_Tuple2(
+				$elm$core$String$toLower(iso2),
+				file),
+			ovs.ae);
+	});
+var $elm$core$Basics$neq = _Utils_notEqual;
+var $elm$core$Tuple$second = function (_v0) {
+	var y = _v0.b;
+	return y;
+};
+var $author$project$Dedup$filterFlagDuplicates = F3(
+	function (iso2, overrides, cache) {
+		var isoLower = $elm$core$String$toLower(iso2);
+		var flagBySlug = $elm$core$Dict$fromList(
+			A2(
+				$elm$core$List$map,
+				function (c) {
+					return _Utils_Tuple2(c.bq, c);
+				},
+				A2(
+					$elm$core$List$filter,
+					function (c) {
+						return (c.bb === 'flag') && (!c.bX);
+					},
+					cache)));
+		var isFlagMatch = function (coat) {
+			var _v4 = A2($elm$core$Dict$get, coat.bq, flagBySlug);
+			if (_v4.$ === 1) {
+				return false;
+			} else {
+				var flag = _v4.a;
+				return ((!$elm$core$String$isEmpty(coat.au)) && _Utils_eq(coat.au, flag.au)) || ((!$elm$core$String$isEmpty(coat.aV)) && _Utils_eq(coat.aV, flag.aV));
+			}
+		};
+		var step = F2(
+			function (item, _v3) {
+				var kept = _v3.a;
+				var detected = _v3.b;
+				return (item.bb !== 'coa') ? _Utils_Tuple2(
+					A2($elm$core$List$cons, item, kept),
+					detected) : (A3($author$project$Overrides$isDuplicateFile, isoLower, item.bT, overrides) ? _Utils_Tuple2(kept, detected) : (isFlagMatch(item) ? _Utils_Tuple2(
+					kept,
+					A2(
+						$elm$core$List$cons,
+						_Utils_Tuple2('@dup:' + (isoLower + (':' + item.bT)), '1'),
+						detected)) : _Utils_Tuple2(
+					A2($elm$core$List$cons, item, kept),
+					detected)));
+			});
+		var _v0 = A3(
+			$elm$core$List$foldl,
+			step,
+			_Utils_Tuple2(_List_Nil, _List_Nil),
+			cache);
+		var revKept = _v0.a;
+		var revDetected = _v0.b;
+		var uniqueDups = $elm$core$List$reverse(
+			A3(
+				$elm$core$List$foldl,
+				F2(
+					function (_v1, _v2) {
+						var k = _v1.a;
+						var v = _v1.b;
+						var seen = _v2.a;
+						var acc = _v2.b;
+						return A2($elm$core$Set$member, k, seen) ? _Utils_Tuple2(seen, acc) : _Utils_Tuple2(
+							A2($elm$core$Set$insert, k, seen),
+							A2(
+								$elm$core$List$cons,
+								_Utils_Tuple2(k, v),
+								acc));
+					}),
+				_Utils_Tuple2($elm$core$Set$empty, _List_Nil),
+				$elm$core$List$reverse(revDetected)).b);
+		return {
+			bJ: $elm$core$List$reverse(revKept),
+			b5: uniqueDups
+		};
+	});
 var $elm$core$Dict$values = function (dict) {
 	return A3(
 		$elm$core$Dict$foldr,
@@ -5085,11 +5303,11 @@ var $author$project$Main$mergeAlts = function (list) {
 		function (alt, _v2) {
 			var byKey = _v2.a;
 			var noKey = _v2.b;
-			if ($elm$core$String$isEmpty(alt.t)) {
+			if ($elm$core$String$isEmpty(alt.aV)) {
 				return A2(
 					$elm$core$List$any,
 					function (a) {
-						return _Utils_eq(a.an, alt.an);
+						return _Utils_eq(a.bT, alt.bT);
 					},
 					noKey) ? _Utils_Tuple2(byKey, noKey) : _Utils_Tuple2(
 					byKey,
@@ -5098,15 +5316,15 @@ var $author$project$Main$mergeAlts = function (list) {
 						_List_fromArray(
 							[alt])));
 			} else {
-				var _v1 = A2($elm$core$Dict$get, alt.t, byKey);
+				var _v1 = A2($elm$core$Dict$get, alt.aV, byKey);
 				if (_v1.$ === 1) {
 					return _Utils_Tuple2(
-						A3($elm$core$Dict$insert, alt.t, alt, byKey),
+						A3($elm$core$Dict$insert, alt.aV, alt, byKey),
 						noKey);
 				} else {
 					var prev = _v1.a;
-					return (_Utils_cmp(alt.a, prev.a) > 0) ? _Utils_Tuple2(
-						A3($elm$core$Dict$insert, alt.t, alt, byKey),
+					return (_Utils_cmp(alt.d, prev.d) > 0) ? _Utils_Tuple2(
+						A3($elm$core$Dict$insert, alt.aV, alt, byKey),
 						noKey) : _Utils_Tuple2(byKey, noKey);
 				}
 			}
@@ -5121,7 +5339,7 @@ var $author$project$Main$mergeAlts = function (list) {
 	return A2(
 		$elm$core$List$sortBy,
 		function (a) {
-			return -a.a;
+			return -a.d;
 		},
 		_Utils_ap(
 			$elm$core$Dict$values(keptMap),
@@ -5235,11 +5453,11 @@ var $author$project$Wikidata$mergePlace = F2(
 		return _Utils_update(
 			older,
 			{
-				al: $elm$core$String$isEmpty(older.al) ? newer.al : older.al,
-				ao: $elm$core$String$isEmpty(older.ao) ? newer.ao : older.ao,
-				au: $elm$core$String$isEmpty(older.au) ? newer.au : older.au,
-				J: $elm$core$String$isEmpty(older.J) ? newer.J : older.J,
-				Z: ((newer.Z === 'town') || (older.Z === 'town')) ? 'town' : 'village'
+				bK: $elm$core$String$isEmpty(older.bK) ? newer.bK : older.bK,
+				bU: $elm$core$String$isEmpty(older.bU) ? newer.bU : older.bU,
+				cg: $elm$core$String$isEmpty(older.cg) ? newer.cg : older.cg,
+				ap: $elm$core$String$isEmpty(older.ap) ? newer.ap : older.ap,
+				aU: ((newer.aU === 'town') || (older.aU === 'town')) ? 'town' : 'village'
 			});
 	});
 var $elm$core$Tuple$pair = F2(
@@ -5347,15 +5565,15 @@ var $author$project$Wikidata$step = F2(
 					var lat = _v6.a;
 					var lon = _v6.b;
 					var item = {
-						al: $author$project$Wikidata$cleanWikiFile(cRaw),
-						ao: $author$project$Wikidata$cleanWikiFile(fRaw),
-						aq: lat,
-						ar: lon,
-						as: name,
-						au: $author$project$Wikidata$cleanRegion(rawDist),
-						J: $author$project$Wikidata$cleanSite(sRaw),
-						n: $author$project$Wikidata$slugify(name),
-						Z: A2($elm$core$String$contains, '1', rawTown) ? 'town' : 'village'
+						bK: $author$project$Wikidata$cleanWikiFile(cRaw),
+						bU: $author$project$Wikidata$cleanWikiFile(fRaw),
+						bZ: lat,
+						b0: lon,
+						b3: name,
+						cg: $author$project$Wikidata$cleanRegion(rawDist),
+						ap: $author$project$Wikidata$cleanSite(sRaw),
+						bq: $author$project$Wikidata$slugify(name),
+						aU: A2($elm$core$String$contains, '1', rawTown) ? 'town' : 'village'
 					};
 					return A3(
 						$elm$core$Dict$update,
@@ -5382,9 +5600,9 @@ var $author$project$Wikidata$normalizeRawTsv = function (raw) {
 		$elm$core$List$sortBy,
 		function (p) {
 			return _Utils_Tuple3(
-				(p.Z === 'town') ? 0 : 1,
-				$elm$core$String$isEmpty(p.al) ? 1 : 0,
-				p.as);
+				(p.aU === 'town') ? 0 : 1,
+				$elm$core$String$isEmpty(p.bK) ? 1 : 0,
+				p.b3);
 		},
 		$elm$core$Dict$values(
 			A3(
@@ -5396,58 +5614,182 @@ var $author$project$Wikidata$normalizeRawTsv = function (raw) {
 					1,
 					$elm$core$String$lines(raw)))));
 };
-var $author$project$Codegen$parseNameOverrides = function (tsv) {
-	return $elm$core$Dict$fromList(
-		A2(
-			$elm$core$List$filterMap,
-			function (line) {
-				var _v0 = A2($elm$core$String$split, '\t', line);
-				if (_v0.b && _v0.b.b) {
-					var name = _v0.a;
-					var _v1 = _v0.b;
-					var qual = _v1.a;
-					var _v2 = _Utils_Tuple2(
-						$elm$core$String$trim(name),
-						$elm$core$String$trim(qual));
-					var n = _v2.a;
-					var q = _v2.b;
-					return ($elm$core$String$isEmpty(n) || (A2($elm$core$String$startsWith, '#', n) || $elm$core$String$isEmpty(q))) ? $elm$core$Maybe$Nothing : $elm$core$Maybe$Just(
-						_Utils_Tuple2(n, q));
-				} else {
-					return $elm$core$Maybe$Nothing;
-				}
-			},
-			$elm$core$String$lines(tsv)));
+var $author$project$Overrides$empty = {ae: $elm$core$Set$empty, ag: $elm$core$Dict$empty, ak: $elm$core$Dict$empty, O: $elm$core$Dict$empty, an: $elm$core$Dict$empty, ao: $elm$core$Dict$empty};
+var $author$project$Overrides$qualityFromString = function (raw) {
+	var _v0 = $elm$core$String$toLower(
+		$elm$core$String$trim(raw));
+	switch (_v0) {
+		case 'good':
+			return $elm$core$Maybe$Just(0);
+		case 'medium':
+			return $elm$core$Maybe$Just(1);
+		case 'low':
+			return $elm$core$Maybe$Just(2);
+		case 'verylow':
+			return $elm$core$Maybe$Just(3);
+		case 'noisy':
+			return $elm$core$Maybe$Just(4);
+		case 'missing':
+			return $elm$core$Maybe$Just(5);
+		default:
+			return $elm$core$Maybe$Nothing;
+	}
 };
-var $author$project$Overrides$parseOverrides = function (tsv) {
-	return $elm$core$Dict$fromList(
-		A2(
-			$elm$core$List$filterMap,
-			function (line) {
-				var _v0 = A2($elm$core$String$split, '\t', line);
-				if ((_v0.b && _v0.b.b) && _v0.b.b.b) {
-					var slug = _v0.a;
+var $author$project$Overrides$parseTwoCol = F3(
+	function (k, v, acc) {
+		if (A2($elm$core$String$startsWith, '@dup:', k)) {
+			var _v0 = A2(
+				$elm$core$String$split,
+				':',
+				A2($elm$core$String$dropLeft, 5, k));
+			if (_v0.b) {
+				var iso = _v0.a;
+				var fileParts = _v0.b;
+				var file = A2($elm$core$String$join, ':', fileParts);
+				return ((v === '1') && ((!$elm$core$String$isEmpty(iso)) && (!$elm$core$String$isEmpty(file)))) ? _Utils_update(
+					acc,
+					{
+						ae: A2(
+							$elm$core$Set$insert,
+							_Utils_Tuple2(
+								$elm$core$String$toLower(iso),
+								file),
+							acc.ae)
+					}) : acc;
+			} else {
+				return acc;
+			}
+		} else {
+			if (A2($elm$core$String$startsWith, '@hash:', k)) {
+				return A2(
+					$elm$core$Maybe$withDefault,
+					acc,
+					A2(
+						$elm$core$Maybe$map,
+						function (q) {
+							return _Utils_update(
+								acc,
+								{
+									ag: A3(
+										$elm$core$Dict$insert,
+										A2($elm$core$String$dropLeft, 6, k),
+										q,
+										acc.ag)
+								});
+						},
+						$author$project$Overrides$qualityFromString(v)));
+			} else {
+				if (A2($elm$core$String$startsWith, '@shape-rule:', k)) {
+					return A2(
+						$elm$core$Maybe$withDefault,
+						acc,
+						A2(
+							$elm$core$Maybe$map,
+							function (q) {
+								return _Utils_update(
+									acc,
+									{
+										ao: A3(
+											$elm$core$Dict$insert,
+											A2($elm$core$String$dropLeft, 12, k),
+											q,
+											acc.ao)
+									});
+							},
+							$author$project$Overrides$qualityFromString(v)));
+				} else {
+					if (A2($elm$core$String$startsWith, '@rule:', k)) {
+						return A2(
+							$elm$core$Maybe$withDefault,
+							acc,
+							A2(
+								$elm$core$Maybe$map,
+								function (q) {
+									return _Utils_update(
+										acc,
+										{
+											an: A3(
+												$elm$core$Dict$insert,
+												A2($elm$core$String$dropLeft, 6, k),
+												q,
+												acc.an)
+										});
+								},
+								$author$project$Overrides$qualityFromString(v)));
+					} else {
+						if (A2($elm$core$String$startsWith, '@', k)) {
+							return acc;
+						} else {
+							return A2(
+								$elm$core$Maybe$withDefault,
+								acc,
+								A2(
+									$elm$core$Maybe$map,
+									function (q) {
+										return _Utils_update(
+											acc,
+											{
+												O: A3($elm$core$Dict$insert, k, q, acc.O)
+											});
+									},
+									$author$project$Overrides$qualityFromString(v)));
+						}
+					}
+				}
+			}
+		}
+	});
+var $author$project$Overrides$parseLine = F2(
+	function (rawLine, acc) {
+		var line = $elm$core$String$trim(rawLine);
+		if ($elm$core$String$isEmpty(line) || A2($elm$core$String$startsWith, '#', line)) {
+			return acc;
+		} else {
+			var _v0 = A2($elm$core$String$split, '\t', line);
+			if (_v0.b && _v0.b.b) {
+				if (_v0.b.b.b) {
+					var col1 = _v0.a;
 					var _v1 = _v0.b;
-					var kind = _v1.a;
+					var col2 = _v1.a;
 					var _v2 = _v1.b;
 					var target = _v2.a;
-					return $elm$core$Maybe$Just(
-						_Utils_Tuple2(
-							_Utils_Tuple2(
-								$elm$core$String$trim(slug),
-								$elm$core$String$trim(kind)),
-							$elm$core$String$trim(target)));
-				} else {
-					return $elm$core$Maybe$Nothing;
-				}
-			},
-			A2(
-				$elm$core$List$filter,
-				function (l) {
 					return (!$elm$core$String$isEmpty(
-						$elm$core$String$trim(l))) && (!A2($elm$core$String$startsWith, '#', l));
-				},
-				$elm$core$String$lines(tsv))));
+						$elm$core$String$trim(target))) ? _Utils_update(
+						acc,
+						{
+							ak: A3(
+								$elm$core$Dict$insert,
+								_Utils_Tuple2(
+									$elm$core$String$trim(col1),
+									$elm$core$String$trim(col2)),
+								$elm$core$String$trim(target),
+								acc.ak)
+						}) : A3(
+						$author$project$Overrides$parseTwoCol,
+						$elm$core$String$trim(col1),
+						$elm$core$String$trim(col2),
+						acc);
+				} else {
+					var col1 = _v0.a;
+					var _v3 = _v0.b;
+					var col2 = _v3.a;
+					return A3(
+						$author$project$Overrides$parseTwoCol,
+						$elm$core$String$trim(col1),
+						$elm$core$String$trim(col2),
+						acc);
+				}
+			} else {
+				return acc;
+			}
+		}
+	});
+var $author$project$Overrides$parseOverrides = function (tsv) {
+	return A3(
+		$elm$core$List$foldl,
+		$author$project$Overrides$parseLine,
+		$author$project$Overrides$empty,
+		$elm$core$String$lines(tsv));
 };
 var $author$project$Learn$bump = F3(
 	function (key, delta, dict) {
@@ -5464,19 +5806,19 @@ var $author$project$Learn$applyRuleOverride = F2(
 	function (ov, _v0) {
 		var gB = _v0.a;
 		var iB = _v0.b;
-		var delta = (ov.O === 'good') ? 3 : (A2(
+		var delta = (ov.ay === 'good') ? 3 : (A2(
 			$elm$core$List$member,
-			ov.O,
+			ov.ay,
 			_List_fromArray(
 				['noisy', 'missing', 'verylow'])) ? (-3) : 0);
 		if (!delta) {
 			return _Utils_Tuple2(gB, iB);
 		} else {
-			if (A2($elm$core$String$startsWith, '@shape-rule:', ov.as)) {
+			if (A2($elm$core$String$startsWith, '@shape-rule:', ov.b3)) {
 				var parts = A2(
 					$elm$core$String$split,
 					'|',
-					A2($elm$core$String$dropLeft, 12, ov.as));
+					A2($elm$core$String$dropLeft, 12, ov.b3));
 				var getTag = function (tagPref) {
 					return A2(
 						$elm$core$Maybe$withDefault,
@@ -5500,19 +5842,19 @@ var $author$project$Learn$applyRuleOverride = F2(
 					return _Utils_update(
 						b,
 						{
-							m: A3($author$project$Learn$bump, shp, delta, b.m),
-							h: A3($author$project$Learn$bump, src, delta, b.h)
+							C: A3($author$project$Learn$bump, shp, delta, b.C),
+							t: A3($author$project$Learn$bump, src, delta, b.t)
 						});
 				};
 				return _Utils_Tuple2(
 					upd(gB),
 					upd(iB));
 			} else {
-				if (A2($elm$core$String$startsWith, '@rule:', ov.as)) {
+				if (A2($elm$core$String$startsWith, '@rule:', ov.b3)) {
 					var parts = A2(
 						$elm$core$String$split,
 						'|',
-						A2($elm$core$String$dropLeft, 6, ov.as));
+						A2($elm$core$String$dropLeft, 6, ov.b3));
 					var getTag = function (tagPref) {
 						return A2(
 							$elm$core$Maybe$withDefault,
@@ -5540,9 +5882,9 @@ var $author$project$Learn$applyRuleOverride = F2(
 						return _Utils_update(
 							b,
 							{
-								k: A3($author$project$Learn$bump, cleanExt, delta, b.k),
-								l: A3($author$project$Learn$bump, cleanPref, delta, b.l),
-								h: A3($author$project$Learn$bump, src, delta, b.h)
+								z: A3($author$project$Learn$bump, cleanExt, delta, b.z),
+								B: A3($author$project$Learn$bump, cleanPref, delta, b.B),
+								t: A3($author$project$Learn$bump, src, delta, b.t)
 							});
 					};
 					return _Utils_Tuple2(
@@ -5568,23 +5910,23 @@ var $author$project$Learn$bumpMany = F3(
 var $author$project$Learn$bumpBucket = F5(
 	function (fn, shape, src, delta, b) {
 		return {
-			k: A3(
+			z: A3(
 				$author$project$Learn$bump,
 				$author$project$Learn$getExt(fn),
 				delta,
-				b.k),
-			l: A3(
+				b.z),
+			B: A3(
 				$author$project$Learn$bump,
 				$author$project$Learn$getPrefix(fn),
 				delta,
-				b.l),
-			m: A3($author$project$Learn$bump, shape, delta, b.m),
-			h: A3($author$project$Learn$bump, src, delta, b.h),
-			s: A3(
+				b.B),
+			C: A3($author$project$Learn$bump, shape, delta, b.C),
+			t: A3($author$project$Learn$bump, src, delta, b.t),
+			J: A3(
 				$author$project$Learn$bumpMany,
 				$author$project$Learn$extractTokens(fn),
 				delta,
-				b.s)
+				b.J)
 		};
 	});
 var $elm$core$Basics$clamp = F3(
@@ -5616,21 +5958,21 @@ var $author$project$Learn$clampBucket = function (b) {
 			return A3($elm$core$Basics$clamp, -40, 60, v * 3);
 		});
 	return {
-		k: A2($elm$core$Dict$map, clampVal, b.k),
-		l: A2($elm$core$Dict$map, clampVal, b.l),
-		m: A2($elm$core$Dict$map, clampVal, b.m),
-		h: A2($elm$core$Dict$map, clampVal, b.h),
-		s: A2(
+		z: A2($elm$core$Dict$map, clampVal, b.z),
+		B: A2($elm$core$Dict$map, clampVal, b.B),
+		C: A2($elm$core$Dict$map, clampVal, b.C),
+		t: A2($elm$core$Dict$map, clampVal, b.t),
+		J: A2(
 			$elm$core$Dict$map,
 			F2(
 				function (_v0, v) {
 					return A3($elm$core$Basics$clamp, -25, 35, v * 2);
 				}),
-			b.s)
+			b.J)
 	};
 };
-var $author$project$Learn$emptyBucket = {k: $elm$core$Dict$empty, l: $elm$core$Dict$empty, m: $elm$core$Dict$empty, h: $elm$core$Dict$empty, s: $elm$core$Dict$empty};
-var $author$project$Learn$emptyWeights = {p: $elm$core$Dict$empty, q: $author$project$Learn$emptyBucket};
+var $author$project$Learn$emptyBucket = {z: $elm$core$Dict$empty, B: $elm$core$Dict$empty, C: $elm$core$Dict$empty, t: $elm$core$Dict$empty, J: $elm$core$Dict$empty};
+var $author$project$Learn$emptyWeights = {F: $elm$core$Dict$empty, G: $author$project$Learn$emptyBucket};
 var $author$project$Learn$train = function (countries) {
 	var stepCountry = F2(
 		function (c, acc) {
@@ -5638,17 +5980,17 @@ var $author$project$Learn$train = function (countries) {
 				A2(
 					$elm$core$List$map,
 					function (o) {
-						return _Utils_Tuple2(o.as, o.O);
+						return _Utils_Tuple2(o.b3, o.ay);
 					},
-					c.V));
+					c.aN));
 			var stepPlace = F2(
 				function (p, _v4) {
 					var gB = _v4.a;
 					var iB = _v4.b;
-					var ovStatus = A2($elm$core$Dict$get, p.as, ovDict);
+					var ovStatus = A2($elm$core$Dict$get, p.b3, ovDict);
 					var isGood = _Utils_eq(
 						ovStatus,
-						$elm$core$Maybe$Just('good')) || (($elm$core$List$length(p.ak) > 1) && (p.O === 'good'));
+						$elm$core$Maybe$Just('good')) || (($elm$core$List$length(p.bD) > 1) && (p.ay === 'good'));
 					var isBadOv = function () {
 						if (!ovStatus.$) {
 							var s = ovStatus.a;
@@ -5661,32 +6003,32 @@ var $author$project$Learn$train = function (countries) {
 							return false;
 						}
 					}();
-					if (isBadOv && (!$elm$core$String$isEmpty(p.an))) {
+					if (isBadOv && (!$elm$core$String$isEmpty(p.bT))) {
 						return _Utils_Tuple2(
-							A5($author$project$Learn$bumpBucket, p.an, p.P, p.Q, -2, gB),
-							A5($author$project$Learn$bumpBucket, p.an, p.P, p.Q, -3, iB));
+							A5($author$project$Learn$bumpBucket, p.bT, p.aC, p.aD, -2, gB),
+							A5($author$project$Learn$bumpBucket, p.bT, p.aC, p.aD, -3, iB));
 					} else {
-						if (isGood && (!$elm$core$String$isEmpty(p.an))) {
-							var items = $elm$core$List$isEmpty(p.ak) ? _List_fromArray(
+						if (isGood && (!$elm$core$String$isEmpty(p.bT))) {
+							var items = $elm$core$List$isEmpty(p.bD) ? _List_fromArray(
 								[
-									{M: true, an: p.an}
+									{as: true, bT: p.bT}
 								]) : A2(
 								$elm$core$List$map,
 								function (a) {
 									return {
-										M: _Utils_eq(a, p.an),
-										an: a
+										as: _Utils_eq(a, p.bT),
+										bT: a
 									};
 								},
-								p.ak);
+								p.bD);
 							var applyItem = F2(
 								function (it, _v2) {
 									var gAcc = _v2.a;
 									var iAcc = _v2.b;
-									var d = it.M ? 2 : (-1);
+									var d = it.as ? 2 : (-1);
 									return _Utils_Tuple2(
-										A5($author$project$Learn$bumpBucket, it.an, p.P, p.Q, d, gAcc),
-										A5($author$project$Learn$bumpBucket, it.an, p.P, p.Q, d * 2, iAcc));
+										A5($author$project$Learn$bumpBucket, it.bT, p.aC, p.aD, d, gAcc),
+										A5($author$project$Learn$bumpBucket, it.bT, p.aC, p.aD, d * 2, iAcc));
 								});
 							return A3(
 								$elm$core$List$foldl,
@@ -5701,51 +6043,34 @@ var $author$project$Learn$train = function (countries) {
 			var _v0 = A3(
 				$elm$core$List$foldl,
 				$author$project$Learn$applyRuleOverride,
-				_Utils_Tuple2(acc.q, $author$project$Learn$emptyBucket),
-				c.V);
+				_Utils_Tuple2(acc.G, $author$project$Learn$emptyBucket),
+				c.aN);
 			var gRule = _v0.a;
 			var iRule = _v0.b;
 			var _v1 = A3(
 				$elm$core$List$foldl,
 				stepPlace,
 				_Utils_Tuple2(gRule, iRule),
-				c.ae);
+				c.bk);
 			var nextGlobal = _v1.a;
 			var nextIso = _v1.b;
 			return {
-				p: A3(
+				F: A3(
 					$elm$core$Dict$insert,
-					c.ad,
+					c.a9,
 					$author$project$Learn$clampBucket(nextIso),
-					acc.p),
-				q: nextGlobal
+					acc.F),
+				G: nextGlobal
 			};
 		});
 	var raw = A3($elm$core$List$foldl, stepCountry, $author$project$Learn$emptyWeights, countries);
 	return {
-		p: raw.p,
-		q: $author$project$Learn$clampBucket(raw.q)
+		F: raw.F,
+		G: $author$project$Learn$clampBucket(raw.G)
 	};
 };
 var $author$project$Main$init = function (flags) {
-	var primaryCache = $elm$core$Dict$fromList(
-		A2(
-			$elm$core$List$map,
-			function (c) {
-				return _Utils_Tuple2(
-					_Utils_Tuple2(c.g, c.n),
-					c);
-			},
-			A2(
-				$elm$core$List$filter,
-				A2(
-					$elm$core$Basics$composeL,
-					$elm$core$Basics$not,
-					function ($) {
-						return $.ac;
-					}),
-				flags.U)));
-	var places = $author$project$Wikidata$normalizeRawTsv(flags.af);
+	var places = $author$project$Wikidata$normalizeRawTsv(flags.bm);
 	var queue = A2(
 		$elm$core$List$concatMap,
 		function (p) {
@@ -5756,15 +6081,34 @@ var $author$project$Main$init = function (flags) {
 				]);
 		},
 		places);
-	var langs = $elm$core$List$isEmpty(flags.u) ? _List_fromArray(
-		[flags.aj]) : flags.u;
+	var parsedOverrides = $author$project$Overrides$parseOverrides(flags.bj);
+	var langs = $elm$core$List$isEmpty(flags.K) ? _List_fromArray(
+		[flags.bA]) : flags.K;
+	var deduped = A3($author$project$Dedup$filterFlagDuplicates, flags.a9, parsedOverrides, flags.a2);
+	var primaryCache = $elm$core$Dict$fromList(
+		A2(
+			$elm$core$List$map,
+			function (c) {
+				return _Utils_Tuple2(
+					_Utils_Tuple2(c.bb, c.bq),
+					c);
+			},
+			A2(
+				$elm$core$List$filter,
+				A2(
+					$elm$core$Basics$composeL,
+					$elm$core$Basics$not,
+					function ($) {
+						return $.bX;
+					}),
+				deduped.bJ)));
 	var altCache = A3(
 		$elm$core$List$foldl,
 		F2(
 			function (c, acc) {
 				return A3(
 					$elm$core$Dict$update,
-					c.n,
+					c.bq,
 					function (prev) {
 						return $elm$core$Maybe$Just(
 							$author$project$Main$mergeAlts(
@@ -5772,7 +6116,7 @@ var $author$project$Main$init = function (flags) {
 									A2($elm$core$Maybe$withDefault, _List_Nil, prev),
 									_List_fromArray(
 										[
-											{am: c.an, an: c.an, a: c.a, t: c.t}
+											{bL: c.bT, bT: c.bT, d: c.d, aV: c.aV}
 										]))));
 					},
 					acc);
@@ -5781,33 +6125,33 @@ var $author$project$Main$init = function (flags) {
 		A2(
 			$elm$core$List$filter,
 			function (c) {
-				return c.g === 'coa';
+				return c.bb === 'coa';
 			},
-			flags.U));
+			deduped.bJ));
 	return A2(
 		$author$project$Main$fillPool,
 		_List_Nil,
 		{
-			R: altCache,
-			S: primaryCache,
-			B: flags.B,
-			E: 0,
-			F: 0,
-			ad: flags.ad,
-			w: flags.w,
-			b: $elm$core$Dict$empty,
-			x: flags.x,
-			H: $author$project$Codegen$parseNameOverrides(flags.W),
-			I: flags.I,
-			V: $author$project$Overrides$parseOverrides(flags.W),
-			v: queue,
-			ae: places,
-			y: $elm$core$Dict$empty,
-			K: flags.K,
-			z: 0,
-			A: (flags.A > 0) ? flags.A : 1000,
-			L: $author$project$Learn$train(flags.ag),
-			u: langs
+			aG: altCache,
+			aH: primaryCache,
+			_: flags._,
+			ad: 0,
+			af: 0,
+			a9: flags.a9,
+			S: flags.S,
+			g: $elm$core$Dict$empty,
+			T: flags.T,
+			b5: deduped.b5,
+			am: flags.am,
+			aN: parsedOverrides,
+			N: queue,
+			bk: places,
+			U: $elm$core$Dict$empty,
+			aq: flags.aq,
+			V: 0,
+			W: (flags.W > 0) ? flags.W : 1000,
+			ar: $author$project$Learn$train(flags.bw),
+			K: langs
 		});
 };
 var $elm$json$Json$Decode$int = _Json_decodeInt;
@@ -5903,7 +6247,7 @@ var $author$project$Sources$Wiki$decodeImageInfo = F2(
 			$elm$json$Json$Decode$map3,
 			F3(
 				function (u, w, h) {
-					return {ab: h, ah: u, ai: w};
+					return {a7: h, bx: u, by: w};
 				}),
 			A2($elm$json$Json$Decode$field, 'url', $elm$json$Json$Decode$string),
 			$elm$json$Json$Decode$oneOf(
@@ -5940,9 +6284,9 @@ var $author$project$Sources$Wiki$decodeImageInfo = F2(
 			var score = A2(
 				$elm$core$String$endsWith,
 				'.svg',
-				$elm$core$String$toLower(info.ah)) ? 100000000 : (info.ai * info.ab);
+				$elm$core$String$toLower(info.bx)) ? 100000000 : (info.by * info.a7);
 			return (_Utils_cmp(score, minScore) > 0) ? $elm$core$Maybe$Just(
-				{Q: 'wikimedia_imageinfo', ah: info.ah}) : $elm$core$Maybe$Nothing;
+				{aD: 'wikimedia_imageinfo', bx: info.bx}) : $elm$core$Maybe$Nothing;
 		} else {
 			return $elm$core$Maybe$Nothing;
 		}
@@ -6029,7 +6373,7 @@ var $author$project$Sources$Homepage$extractCandidates = F3(
 		return (A2($elm$core$String$contains, 'hcaptcha', lower) || (A2($elm$core$String$contains, 'bezpečnostné overenie', lower) || A2($elm$core$String$contains, 'cf-browser-verification', lower))) ? _List_Nil : A2(
 			$elm$core$List$map,
 			function (u) {
-				return {Q: 'municipal_homepage', ah: u};
+				return {aD: 'municipal_homepage', bx: u};
 			},
 			A2(
 				$elm$core$List$take,
@@ -6146,7 +6490,7 @@ var $author$project$Main$update = F2(
 				$elm$json$Json$Decode$decodeValue,
 				A2($elm$json$Json$Decode$field, 'body', $elm$json$Json$Decode$string),
 				val));
-		var _v1 = A2($elm$core$Dict$get, jid, model.b);
+		var _v1 = A2($elm$core$Dict$get, jid, model.g);
 		if (_v1.$ === 1) {
 			return _Utils_Tuple2(model, $elm$core$Platform$Cmd$none);
 		} else {
@@ -6160,7 +6504,7 @@ var $author$project$Main$update = F2(
 				if (!_v2.$) {
 					switch (_v2.a) {
 						case 'text':
-							var _v3 = job.f;
+							var _v3 = job.n;
 							switch (_v3.$) {
 								case 1:
 									return A3(
@@ -6169,9 +6513,9 @@ var $author$project$Main$update = F2(
 										_Utils_update(
 											job,
 											{
-												r: _Utils_ap(
-													job.r,
-													A2($author$project$Sources$Wiki$extractCandidates, job.g, body))
+												I: _Utils_ap(
+													job.I,
+													A2($author$project$Sources$Wiki$extractCandidates, job.bb, body))
 											}),
 										model);
 								case 2:
@@ -6181,8 +6525,8 @@ var $author$project$Main$update = F2(
 										_Utils_update(
 											job,
 											{
-												r: _Utils_ap(
-													job.r,
+												I: _Utils_ap(
+													job.I,
 													$author$project$Sources$Wiki$decodeAllImages(body))
 											}),
 										model);
@@ -6196,8 +6540,8 @@ var $author$project$Main$update = F2(
 												$author$project$Main$fetchCmd,
 												'media',
 												jid,
-												cand.ah,
-												$elm$core$List$length(job.i),
+												cand.bx,
+												$elm$core$List$length(job.x),
 												model));
 									} else {
 										return A3($author$project$Main$stepJob, jid, job, model);
@@ -6210,13 +6554,13 @@ var $author$project$Main$update = F2(
 								_Utils_update(
 									job,
 									{
-										f: $author$project$Main$CheckHomepageUrls(
+										n: $author$project$Main$CheckHomepageUrls(
 											A2(
 												$elm$core$List$map,
 												function ($) {
-													return $.ah;
+													return $.bx;
 												},
-												A3($author$project$Sources$Homepage$extractCandidates, job.g, job.o.J, body)))
+												A3($author$project$Sources$Homepage$extractCandidates, job.bb, job.E.ap, body)))
 									}),
 								model);
 						case 'media':
@@ -6247,13 +6591,13 @@ var $author$project$Main$update = F2(
 								$elm$core$List$head(
 									$elm$core$List$reverse(
 										A2($elm$core$String$split, '/', p))));
-							var nextAlts = ((!job.g) && ((sc > 0) && (!$elm$core$String$isEmpty(fname)))) ? $author$project$Main$mergeAlts(
+							var nextAlts = ((!job.bb) && ((sc > 0) && (!$elm$core$String$isEmpty(fname)))) ? $author$project$Main$mergeAlts(
 								_Utils_ap(
-									job.i,
+									job.x,
 									_List_fromArray(
 										[
-											{am: job.C, an: fname, a: sc, t: vKey}
-										]))) : job.i;
+											{bL: job.aa, bT: fname, d: sc, aV: vKey}
+										]))) : job.x;
 							var dim = A2(
 								$elm$core$Result$withDefault,
 								'0x0',
@@ -6268,13 +6612,13 @@ var $author$project$Main$update = F2(
 									$elm$json$Json$Decode$decodeValue,
 									A2($elm$json$Json$Decode$field, 'contentHash', $elm$json$Json$Decode$string),
 									val));
-							var best = (_Utils_cmp(sc, job.j.a) > 0) ? {T: cHash, D: dim, X: p, a: sc} : job.j;
+							var best = (_Utils_cmp(sc, job.y.d) > 0) ? {au: cHash, ac: dim, aO: p, d: sc} : job.y;
 							return A3(
 								$author$project$Main$stepJob,
 								jid,
 								_Utils_update(
 									job,
-									{i: nextAlts, j: best}),
+									{x: nextAlts, y: best}),
 								model);
 						default:
 							break _v2$3;
@@ -6289,11 +6633,11 @@ var $author$project$Main$update = F2(
 var $elm$core$Platform$worker = _Platform_worker;
 var $author$project$Main$main = $elm$core$Platform$worker(
 	{
-		ap: $author$project$Main$init,
-		av: function (_v0) {
+		bW: $author$project$Main$init,
+		cm: function (_v0) {
 			return $author$project$Main$recvEvent($elm$core$Basics$identity);
 		},
-		aw: $author$project$Main$update
+		cq: $author$project$Main$update
 	});
 _Platform_export({'Main':{'init':$author$project$Main$main(
 	A2(
@@ -6339,7 +6683,7 @@ _Platform_export({'Main':{'init':$author$project$Main$main(
 																												$elm$json$Json$Decode$andThen,
 																												function (coatPrefixes) {
 																													return $elm$json$Json$Decode$succeed(
-																														{B: coatPrefixes, U: existingCache, ad: iso2, w: iso3, x: limit, I: offline, W: overridesTsv, af: rawTsv, at: refresh, K: slow, A: targetGood, ag: trainingData, aj: wikiLang, u: wikiLangs});
+																														{_: coatPrefixes, a2: existingCache, a9: iso2, S: iso3, T: limit, am: offline, bj: overridesTsv, bm: rawTsv, ce: refresh, aq: slow, W: targetGood, bw: trainingData, bA: wikiLang, K: wikiLangs});
 																												},
 																												A2(
 																													$elm$json$Json$Decode$field,
@@ -6378,7 +6722,7 @@ _Platform_export({'Main':{'init':$author$project$Main$main(
 																																													$elm$json$Json$Decode$andThen,
 																																													function (contentHash) {
 																																														return $elm$json$Json$Decode$succeed(
-																																															{T: contentHash, D: dim, an: file, ac: isAlt, g: kind, X: path, a: score, n: slug, t: visualKey});
+																																															{au: contentHash, ac: dim, bT: file, bX: isAlt, bb: kind, aO: path, d: score, bq: slug, aV: visualKey});
 																																													},
 																																													A2($elm$json$Json$Decode$field, 'contentHash', $elm$json$Json$Decode$string));
 																																											},
@@ -6430,7 +6774,7 @@ _Platform_export({'Main':{'init':$author$project$Main$main(
 													$elm$json$Json$Decode$andThen,
 													function (iso2) {
 														return $elm$json$Json$Decode$succeed(
-															{ad: iso2, V: overrides, ae: places});
+															{a9: iso2, aN: overrides, bk: places});
 													},
 													A2($elm$json$Json$Decode$field, 'iso2', $elm$json$Json$Decode$string));
 											},
@@ -6445,7 +6789,7 @@ _Platform_export({'Main':{'init':$author$project$Main$main(
 																$elm$json$Json$Decode$andThen,
 																function (name) {
 																	return $elm$json$Json$Decode$succeed(
-																		{as: name, O: quality});
+																		{b3: name, ay: quality});
 																},
 																A2($elm$json$Json$Decode$field, 'name', $elm$json$Json$Decode$string));
 														},
@@ -6474,7 +6818,7 @@ _Platform_export({'Main':{'init':$author$project$Main$main(
 																						$elm$json$Json$Decode$andThen,
 																						function (alternatives) {
 																							return $elm$json$Json$Decode$succeed(
-																								{ak: alternatives, an: file, as: name, O: quality, P: shape, Q: source});
+																								{bD: alternatives, bT: file, b3: name, ay: quality, aC: shape, aD: source});
 																						},
 																						A2(
 																							$elm$json$Json$Decode$field,

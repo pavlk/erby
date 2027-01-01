@@ -1,223 +1,53 @@
 [
   {
     "name": "Bissau",
-    "region": "Bissau",
+    "region": "Bissau Autonomous Sector",
     "lat": 11.86,
     "lon": -15.583333333,
     "file": "Bissau City Emblem.png",
     "flagFile": "Bissau City Flag.png",
     "tier": "town",
-    "localPath": "data/gw/media/coats/bissau.alt1.svg",
+    "localPath": "data/gw/media/coats/bissau.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:36fcc678b395b87e",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:7c2f67718d76a8b8",
     "alternatives": [
       {
         "file": "bissau.alt1.svg",
-        "commons": "Coat_of_Arms_of_Bissau_(1941-1974).svg"
+        "commons": "bissau.alt1.svg"
       },
       {
         "file": "bissau.alt2.svg",
-        "commons": "Symbol_portal_class.svg"
-      },
-      {
-        "file": "bissau.jpg",
-        "commons": "Bissau City Emblem.png"
-      }
-    ]
-  },
-  {
-    "name": "Barro",
-    "region": "Região de Cacheu",
-    "lat": 12.3893,
-    "lon": -15.6231,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/barro.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:692bea93d54d3841",
-    "alternatives": [
-      {
-        "file": "barro.svg",
-        "commons": "Wiktionary-logo.svg"
-      },
-      {
-        "file": "barro.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Có",
-    "region": "Bula",
-    "lat": 12.0806,
-    "lon": -15.8118,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/co.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8db586c1ebb240b0",
-    "alternatives": [
-      {
-        "file": "co.svg",
-        "commons": "Coat_of_Arms_of_Córdoba_(Spain).svg"
-      },
-      {
-        "file": "co.alt1.svg",
-        "commons": "Coat_of_Arms_of_Córdoba_(Spain)_-_Variant.svg"
-      },
-      {
-        "file": "co.alt2.svg",
-        "commons": "Coat_of_Arms_of_Córdoba_Province_(Spain).svg"
-      }
-    ]
-  },
-  {
-    "name": "Geba",
-    "region": "Gã-Mamudo",
-    "lat": 12.15992,
-    "lon": -14.76009,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/geba.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "geba.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Guiné-Bissau",
-    "region": "Guinea-Bissau",
-    "lat": 12,
-    "lon": -15,
-    "file": "Emblem of Guinea-Bissau.svg",
-    "flagFile": "Flag of Guinea-Bissau.svg",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/guine-bissau.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cce9d5448e748233",
-    "alternatives": [
-      {
-        "file": "guine-bissau.alt3.svg",
-        "commons": "Coat_of_arms_of_Guinea-Bissau_%28variant%29.svg"
-      },
-      {
-        "file": "guine-bissau.alt1.svg",
-        "commons": "Lesser_coat_of_arms_of_Portuguese_Guinea.svg"
-      },
-      {
-        "file": "guine-bissau.alt2.svg",
-        "commons": "Symbol_portal_class.svg"
-      },
-      {
-        "file": "guine-bissau.svg",
-        "commons": "Emblem of Guinea-Bissau.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ordem dos Frades Menores",
-    "region": "Guinea-Bissau",
-    "lat": 41.898046132,
-    "lon": 12.445600596,
-    "file": "Franciscan Order - Heraldry.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/ordem-dos-frades-menores.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:bf20c67237f9792f",
-    "alternatives": [
-      {
-        "file": "ordem-dos-frades-menores.alt3.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "ordem-dos-frades-menores.alt2.svg",
-        "commons": "Emblem_of_the_Papacy_SE.svg"
-      },
-      {
-        "file": "ordem-dos-frades-menores.svg",
-        "commons": "Franciscan Order - Heraldry.svg"
-      },
-      {
-        "file": "ordem-dos-frades-menores.alt1.svg",
-        "commons": "Coat_of_Arms_of_the_Order_of_Friars_Minor.svg"
-      }
-    ]
-  },
-  {
-    "name": "São Vicente",
-    "region": "Bula",
-    "lat": 12.2325,
-    "lon": -15.7561,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/s-o-vicente.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "s-o-vicente.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "s-o-vicente.jpg",
-        "commons": "Coat_of_Arms_of_São_Vicente.png"
+        "commons": "bissau.alt2.svg"
       }
     ]
   },
   {
     "name": "Bissorã",
-    "region": "Oio",
+    "region": "Oio Region",
     "lat": 12.216666666,
     "lon": -15.45,
     "file": "Bissorã.PNG",
     "flagFile": "Flag of Bissorã.gif",
     "tier": "town",
-    "localPath": "data/gw/media/coats/bissor.jpg",
+    "localPath": "data/gw/media/coats/bissorã.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x782:075919c7782ad125",
+    "contentHash": "jpg:600x586:d2d5ca6d371bb5c8",
     "alternatives": [
       {
-        "file": "bissor.jpg",
-        "commons": "Bissorã.PNG"
+        "file": "bissorã.alt1.jpg",
+        "commons": "bissorã.alt1.jpg"
       }
     ]
   },
   {
     "name": "Canchungo",
-    "region": "Região de Cacheu",
+    "region": "Cacheu Region",
     "lat": 12.067222222,
     "lon": -16.033333333,
     "file": "Canchungo.PNG",
@@ -228,11 +58,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x793:ae00934b8cc673e2",
+    "contentHash": "jpg:520x514:f765efc2902ff536",
     "alternatives": [
       {
         "file": "canchungo.jpg",
-        "commons": "Canchungo.PNG"
+        "commons": "canchungo.jpg"
       }
     ]
   },
@@ -249,17 +79,17 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x800:c299a26f693be282",
+    "contentHash": "jpg:520x520:5807c088dc165f63",
     "alternatives": [
       {
         "file": "catio.jpg",
-        "commons": "Catió.PNG"
+        "commons": "catio.jpg"
       }
     ]
   },
   {
     "name": "Farim",
-    "region": "Oio",
+    "region": "Oio Region",
     "lat": 12.483333,
     "lon": -15.216667,
     "file": "Farim.PNG",
@@ -270,11 +100,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x789:5e81752f3bfe518e",
+    "contentHash": "jpg:520x512:5e8280e3bfcb640e",
     "alternatives": [
       {
         "file": "farim.jpg",
-        "commons": "Farim.PNG"
+        "commons": "farim.jpg"
       }
     ]
   },
@@ -291,57 +121,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x770:e2ddb1b38c6298f1",
+    "contentHash": "jpg:600x577:2ad090b1cc064197",
     "alternatives": [
       {
         "file": "gabu.jpg",
-        "commons": "Gabu.PNG"
-      }
-    ]
-  },
-  {
-    "name": "Blom",
-    "region": "Biombo",
-    "lat": 11.95,
-    "lon": -15.65,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/blom.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:lo",
-    "contentHash": "jpg:100x10:3c94035fc39579ef",
-    "alternatives": [
-      {
-        "file": "blom.alt1.jpg",
-        "commons": "Blom_logo.jpg"
-      },
-      {
-        "file": "blom.jpg",
-        "commons": "Blom_ASA_logo.png"
-      }
-    ]
-  },
-  {
-    "name": "Susana",
-    "region": "Guinea-Bissau",
-    "lat": 12.30131,
-    "lon": -16.46992,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gw/media/coats/susana.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:lo",
-    "contentHash": "jpg:100x10:f11ea3322b8f309f",
-    "alternatives": [
-      {
-        "file": "susana.jpg",
-        "commons": "Susana_(revista)_logotipo.png"
+        "commons": "gabu.jpg"
       }
     ]
   },
@@ -379,7 +163,7 @@
   },
   {
     "name": "Buba",
-    "region": "Quinara",
+    "region": "Quinara Region",
     "lat": 11.59,
     "lon": -14.99,
     "file": "",
@@ -411,7 +195,7 @@
   },
   {
     "name": "Cacheu",
-    "region": "Cacheu",
+    "region": "Cacheu Sector",
     "lat": 12.2780115,
     "lon": -16.1649709,
     "file": "",
@@ -427,7 +211,7 @@
   },
   {
     "name": "Fulacunda",
-    "region": "Quinara",
+    "region": "Quinara Region",
     "lat": 11.7756114,
     "lon": -15.1822151,
     "file": "",
@@ -459,7 +243,7 @@
   },
   {
     "name": "Mansôa",
-    "region": "Oio",
+    "region": "Oio Region",
     "lat": 12.066666666,
     "lon": -15.316666666,
     "file": "",
@@ -475,7 +259,7 @@
   },
   {
     "name": "Nhacra",
-    "region": "Oio",
+    "region": "Oio Region",
     "lat": 11.984247222,
     "lon": -15.544969444,
     "file": "",
@@ -522,643 +306,124 @@
     "alternatives": []
   },
   {
-    "name": "Alabato",
-    "region": "Farim",
-    "lat": 12.48916667,
-    "lon": -15.35555556,
+    "name": "Barro",
+    "region": "Região de Cacheu",
+    "lat": 12.3893,
+    "lon": -15.6231,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:496470cc9990ef8e",
+    "alternatives": [
+      {
+        "file": "barro.svg",
+        "commons": "barro.svg"
+      },
+      {
+        "file": "barro.alt1.svg",
+        "commons": "barro.alt1.svg"
+      }
+    ]
   },
   {
-    "name": "Antotinha",
-    "region": "Bula",
-    "lat": 12.29611111,
-    "lon": -15.80833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Badancar",
-    "region": "Farim",
-    "lat": 12.56666667,
-    "lon": -15.33333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bambaia",
-    "region": "Mansabá",
-    "lat": 12.36555556,
-    "lon": -15.06694444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bijine",
-    "region": "Guiné-Bissau",
-    "lat": 12.10128,
-    "lon": -14.6879609,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Buruntuma",
-    "region": "Pitche",
-    "lat": 12.43333333,
-    "lon": -13.65,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cadique",
-    "region": "Bedanda",
-    "lat": 11.288333333,
-    "lon": 15.130833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Camajábà",
-    "region": "Pitche",
-    "lat": 12.36666667,
-    "lon": -13.76666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Canjadude",
-    "region": "Pitche",
-    "lat": 12.08333333,
-    "lon": -14.23333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Canjia",
-    "region": "Sonaco",
-    "lat": 12.23388889,
-    "lon": -14.41861111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Canquelifá",
-    "region": "Região de Gabu",
-    "lat": 12.58333333,
-    "lon": -13.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cansisse",
-    "region": "Região de Gabu",
-    "lat": 12.18333333,
-    "lon": -14.36666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cansunco",
-    "region": "Xitole",
-    "lat": 11.7125,
-    "lon": -14.69277778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cantacunda",
+    "name": "Geba",
     "region": "Gã-Mamudo",
-    "lat": 12.422,
-    "lon": -14.8036,
+    "lat": 12.15992,
+    "lon": -14.76009,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "alternatives": [
+      {
+        "file": "geba.svg",
+        "commons": "geba.svg"
+      }
+    ]
   },
   {
-    "name": "Carantaba",
-    "region": "Região de Gabu",
-    "lat": 12.33333333,
-    "lon": -14.1,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Chumael",
-    "region": "Xitole",
-    "lat": 11.68333333,
-    "lon": -14.65,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Chéché",
-    "region": "Região de Gabu",
-    "lat": 11.9275,
-    "lon": -14.21444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cufar",
-    "region": "Tombali",
-    "lat": 11.288055555,
-    "lon": -15.180555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cufeu",
-    "region": "Farim",
-    "lat": 12.49472222,
-    "lon": -15.38416667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cumeré",
-    "region": "Oio",
-    "lat": 11.9,
-    "lon": -15.53333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cã Mamudo",
-    "region": "Sonaco",
-    "lat": 12.36666667,
-    "lon": -14.41666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Darsalame",
-    "region": "Empada",
-    "lat": 11.45,
-    "lon": -15.4,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Enxalé",
-    "region": "Oio",
-    "lat": 11.98333333,
-    "lon": -14.96666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Enxude",
+    "name": "Guiné-Bissau",
     "region": "Guinea-Bissau",
-    "lat": 11.833333055,
-    "lon": -15.416666944,
-    "file": "",
+    "lat": 12,
+    "lon": -15,
+    "file": "Emblem of Guinea-Bissau.svg",
+    "flagFile": "Flag of Guinea-Bissau.svg",
+    "tier": "village",
+    "localPath": "data/gw/media/coats/guine-bissau.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:cce9d5448e748233",
+    "alternatives": [
+      {
+        "file": "guine-bissau.alt3.svg",
+        "commons": "guine-bissau.alt3.svg"
+      },
+      {
+        "file": "guine-bissau.alt1.svg",
+        "commons": "guine-bissau.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ordem dos Frades Menores",
+    "region": "Guinea-Bissau",
+    "lat": 41.898046132,
+    "lon": 12.445600596,
+    "file": "Franciscan Order - Heraldry.svg",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:bf20c67237f9792f",
+    "alternatives": [
+      {
+        "file": "ordem-dos-frades-menores.alt1.svg",
+        "commons": "ordem-dos-frades-menores.alt1.svg"
+      },
+      {
+        "file": "ordem-dos-frades-menores.alt2.svg",
+        "commons": "ordem-dos-frades-menores.alt2.svg"
+      }
+    ]
   },
   {
-    "name": "Eticoga",
-    "region": "Região de Bolama",
-    "lat": 11.1578,
-    "lon": -16.1414,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Jabadá",
-    "region": "Oio",
-    "lat": 11.88472222,
-    "lon": -15.34555556,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Jolmete",
+    "name": "Có",
     "region": "Bula",
-    "lat": 12.22444444,
-    "lon": -15.86138889,
+    "lat": 12.0806,
+    "lon": -15.8118,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Lenquete",
-    "region": "Região de Gabu",
-    "lat": 12.35,
-    "lon": -14.35,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mampata",
-    "region": "Xitole",
-    "lat": 11.63638889,
-    "lon": -14.6875,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ondame",
-    "region": "Biombo",
-    "lat": 11.76666667,
-    "lon": -15.93333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pelundo",
-    "region": "Canchungo",
-    "lat": 12.1172,
-    "lon": -15.9544,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q56294308",
-    "region": "Guinea-Bissau",
-    "lat": 12.28625,
-    "lon": -16.59454,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q56294398",
-    "region": "Guinea-Bissau",
-    "lat": 11.8667,
-    "lon": -15.6,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q56294412",
-    "region": "Guinea-Bissau",
-    "lat": 11.883333,
-    "lon": -15.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q56294416",
-    "region": "Bissau",
-    "lat": 11.618611,
-    "lon": -14.684167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q56294427",
-    "region": "Guinea-Bissau",
-    "lat": 12.171944,
-    "lon": -14.6575,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tombali",
-    "region": "Tombali",
-    "lat": 11.3,
-    "lon": -15.41666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tubo",
-    "region": "Guinea-Bissau",
-    "lat": 11.758470204,
-    "lon": -15.45630455,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Uacaba",
-    "region": "Região de Gabu",
-    "lat": 12.2167,
-    "lon": -14.45,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Uelíngarà",
-    "region": "Região de Gabu",
-    "lat": 12.1606,
-    "lon": -14.2042,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/gw/media/coats/co.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:411x520:5831db0866d07216",
+    "alternatives": [
+      {
+        "file": "co.jpg",
+        "commons": "co.jpg"
+      },
+      {
+        "file": "co.alt1.jpg",
+        "commons": "co.alt1.jpg"
+      }
+    ]
   }
 ]

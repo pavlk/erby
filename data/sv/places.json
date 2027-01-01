@@ -1,35 +1,14 @@
 [
   {
-    "name": "Acajutla",
-    "region": "Sonsonate Oeste",
-    "lat": 13.589766666,
-    "lon": -89.829763888,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/sv/media/coats/acajutla.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "acajutla.svg",
-        "commons": "acajutla.svg"
-      }
-    ]
-  },
-  {
     "name": "Chalatenango",
-    "region": "Chalatenango Sur",
+    "region": "Southern Chalatenango",
     "lat": 14.041355555,
     "lon": -88.939411111,
     "file": "",
     "flagFile": "Flag of Chalatenango.svg",
     "tier": "town",
     "localPath": "data/sv/media/coats/chalatenango.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -42,321 +21,319 @@
     ]
   },
   {
-    "name": "Cojutepeque",
-    "region": "Cuscatlán Sur",
-    "lat": 13.721666666,
-    "lon": -88.934444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/sv/media/coats/cojutepeque.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "cojutepeque.svg",
-        "commons": "cojutepeque.svg"
-      }
-    ]
-  },
-  {
     "name": "La Unión",
-    "region": "La Unión Sur",
+    "region": "Southern La Unión",
     "lat": 13.337122222,
     "lon": -87.843055555,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/sv/media/coats/la-union.alt1.svg",
+    "localPath": "data/sv/media/coats/la-union.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
+    "contentHash": "svg:SVG:0fe1b1e1695e60d4",
     "alternatives": [
-      {
-        "file": "la-union.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
       {
         "file": "la-union.svg",
-        "commons": "Coat_of_Arms_of_La_Unión_(Murcia).svg"
+        "commons": "la-union.svg"
+      },
+      {
+        "file": "la-union.alt1.svg",
+        "commons": "la-union.alt1.svg"
       }
     ]
   },
   {
-    "name": "San Francisco Gotera",
-    "region": "Morazán Sur",
-    "lat": 13.695183333,
-    "lon": -88.106075,
+    "name": "San Sebastián Salitrillo",
+    "region": "Western Santa Ana",
+    "lat": 13.966375,
+    "lon": -89.634872222,
     "file": "",
     "flagFile": "",
-    "tier": "town",
-    "localPath": "data/sv/media/coats/san-francisco-gotera.svg",
-    "coatQuality": "noisy",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/san-sebastian-salitrillo.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
+    "contentHash": "svg:SVG:ae46b4e33dd531e4",
     "alternatives": [
       {
-        "file": "san-francisco-gotera.svg",
-        "commons": "san-francisco-gotera.svg"
+        "file": "san-sebastian-salitrillo.svg",
+        "commons": "san-sebastian-salitrillo.svg"
       }
     ]
   },
   {
-    "name": "Sensuntepeque",
-    "region": "Cabañas Este",
-    "lat": 13.876152777,
-    "lon": -88.628494444,
-    "file": "",
-    "flagFile": "",
+    "name": "San Vicente",
+    "region": "Southern San Vicente",
+    "lat": 13.643286111,
+    "lon": -88.783641666,
+    "file": "Escudosanvicente es.jpg",
+    "flagFile": "Flag of San Vicente Department.svg",
     "tier": "town",
-    "localPath": "data/sv/media/coats/sensuntepeque.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
+    "localPath": "data/sv/media/coats/san-vicente.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:466x520:a3e165249c197722",
     "alternatives": [
       {
-        "file": "sensuntepeque.svg",
-        "commons": "sensuntepeque.svg"
+        "file": "san-vicente.jpg",
+        "commons": "san-vicente.jpg"
       }
     ]
   },
   {
     "name": "Sonsonate",
-    "region": "Sonsonate Centro",
+    "region": "Central Sonsonate",
     "lat": 13.720613888,
     "lon": -89.727486111,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/sv/media/coats/sonsonate.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
+    "localPath": "data/sv/media/coats/sonsonate.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:439x520:9e0534c7d112975f",
     "alternatives": [
       {
-        "file": "sonsonate.svg",
-        "commons": "sonsonate.svg"
+        "file": "sonsonate.alt1.jpg",
+        "commons": "sonsonate.alt1.jpg"
       }
     ]
   },
   {
+    "name": "Acajutla",
+    "region": "Western Sonsonate",
+    "lat": 13.589766666,
+    "lon": -89.829763888,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cojutepeque",
+    "region": "Southern Cuscatlán",
+    "lat": 13.721666666,
+    "lon": -88.934444444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Los Planes de Renderos",
+    "region": "San Salvador Department",
+    "lat": 13.644041666,
+    "lon": -89.184397222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "San Francisco Gotera",
+    "region": "Southern Morazán",
+    "lat": 13.695183333,
+    "lon": -88.106075,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Sensuntepeque",
+    "region": "Eastern Cabañas",
+    "lat": 13.876152777,
+    "lon": -88.628494444,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Usulután",
-    "region": "Usulután Este",
+    "region": "Eastern Usulután",
     "lat": 13.343788888,
     "lon": -88.438230555,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/sv/media/coats/usulutan.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "usulutan.svg",
-        "commons": "usulutan.svg"
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Zacatecoluca",
-    "region": "La Paz Este",
+    "region": "Eastern La Paz",
     "lat": 13.507286111,
     "lon": -88.870208333,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/sv/media/coats/zacatecoluca.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "zacatecoluca.svg",
-        "commons": "zacatecoluca.svg"
-      }
-    ]
-  },
-  {
-    "name": "Apaneca",
-    "region": "Ahuachapán Centro",
-    "lat": 13.858822222,
-    "lon": -89.803980555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/apaneca.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "apaneca.svg",
-        "commons": "apaneca.svg"
-      }
-    ]
-  },
-  {
-    "name": "Caluco",
-    "region": "Sonsonate Este",
-    "lat": 13.725313888,
-    "lon": -89.661547222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/caluco.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "caluco.svg",
-        "commons": "caluco.svg"
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Candelaria de la Frontera",
-    "region": "Santa Ana Oeste",
+    "region": "Western Santa Ana",
     "lat": 14.114919444,
     "lon": -89.650288888,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/sv/media/coats/candelaria-de-la-frontera.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "candelaria-de-la-frontera.svg",
-        "commons": "candelaria-de-la-frontera.svg"
-      }
-    ]
-  },
-  {
-    "name": "Citalá",
-    "region": "Chalatenango Norte",
-    "lat": 14.374872222,
-    "lon": -89.213958333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/citala.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "citala.svg",
-        "commons": "citala.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ciudad Arce",
-    "region": "La Libertad Centro",
-    "lat": 13.840258333,
-    "lon": -89.443763888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/ciudad-arce.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "ciudad-arce.svg",
-        "commons": "ciudad-arce.svg"
-      }
-    ]
-  },
-  {
-    "name": "Concepción de Ataco",
-    "region": "Ahuachapán Centro",
-    "lat": 13.870338888,
-    "lon": -89.8509,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/concepcion-de-ataco.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "concepcion-de-ataco.svg",
-        "commons": "concepcion-de-ataco.svg"
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Cuisnahuat",
-    "region": "Sonsonate Este",
+    "region": "Eastern Sonsonate",
     "lat": 13.638594444,
     "lon": -89.603877777,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/sv/media/coats/cuisnahuat.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "cuisnahuat.svg",
-        "commons": "cuisnahuat.svg"
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
-    "name": "Cuscatancingo",
-    "region": "San Salvador Centro",
-    "lat": 13.727247222,
-    "lon": -89.180802777,
-    "file": "Alcaldía de Cuscatancingo.svg",
+    "name": "El Congo",
+    "region": "Eastern Santa Ana",
+    "lat": 13.905308333,
+    "lon": -89.496391666,
+    "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/sv/media/coats/cuscatancingo.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "El Porvenir",
+    "region": "Western Santa Ana",
+    "lat": 14.017761111,
+    "lon": -89.647738888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Juayúa",
+    "region": "Northern Sonsonate",
+    "lat": 13.843197222,
+    "lon": -89.746475,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Nahulingo",
+    "region": "Central Sonsonate",
+    "lat": 13.705291666,
+    "lon": -89.714683333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Antiguo Cuscatlán",
+    "region": "La Libertad Este",
+    "lat": 13.673297222,
+    "lon": -89.241611111,
+    "file": "Cuscatlan glifo.svg",
+    "flagFile": "Flag of La Libertad Department (El Salvador).svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:024cb4934fb30b3c",
+    "contentHash": "svg:SVG:ac00eef6efd62e32",
     "alternatives": [
       {
-        "file": "cuscatancingo.svg",
-        "commons": "Alcaldía de Cuscatancingo.svg"
+        "file": "antiguo-cuscatlan.svg",
+        "commons": "antiguo-cuscatlan.svg"
       }
     ]
   },
@@ -368,58 +345,16 @@
     "file": "Escudo de San Salvador (1943).svg",
     "flagFile": "Flag of San Salvador Department.svg",
     "tier": "village",
-    "localPath": "data/sv/media/coats/departamento-de-san-salvador.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:33bfc624420fca7b",
+    "contentHash": "svg:SVG:3414eefec5919457",
     "alternatives": [
       {
         "file": "departamento-de-san-salvador.svg",
-        "commons": "Escudo de San Salvador (1943).svg"
-      }
-    ]
-  },
-  {
-    "name": "Dulce Nombre de María",
-    "region": "Chalatenango Centro",
-    "lat": 14.156883333,
-    "lon": -89.011230555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/dulce-nombre-de-maria.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "dulce-nombre-de-maria.svg",
-        "commons": "dulce-nombre-de-maria.svg"
-      }
-    ]
-  },
-  {
-    "name": "El Congo",
-    "region": "Santa Ana Este",
-    "lat": 13.905308333,
-    "lon": -89.496391666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/el-congo.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "el-congo.svg",
-        "commons": "el-congo.svg"
+        "commons": "departamento-de-san-salvador.svg"
       }
     ]
   },
@@ -436,360 +371,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6a54d157709775bc",
+    "contentHash": "svg:SVG:a535db20786f6439",
     "alternatives": [
       {
         "file": "el-salvador.alt1.svg",
-        "commons": "UN_emblem_blue.svg"
-      },
-      {
-        "file": "el-salvador.svg",
-        "commons": "Coat of arms of El Salvador.svg"
+        "commons": "el-salvador.alt1.svg"
       },
       {
         "file": "el-salvador.alt5.svg",
-        "commons": "Symbol_comment_vote.svg"
-      },
-      {
-        "file": "el-salvador.alt2.svg",
-        "commons": "Escudo_de_San_Salvador_(2021).svg"
-      },
-      {
-        "file": "el-salvador.alt3.jpg",
-        "commons": "Lago_de_coatepeque_de_color.jpg"
-      },
-      {
-        "file": "el-salvador.alt6.jpg",
-        "commons": "Coat%C3%AD_de_nariz_blanca_%28Nasua_narica%29.jpg"
-      },
-      {
-        "file": "el-salvador.alt4.jpg",
-        "commons": "Armadillo2.jpg"
+        "commons": "el-salvador.alt5.svg"
       }
     ]
   },
   {
-    "name": "El Zonte",
-    "region": "Chiltiupán",
-    "lat": 13.497755555,
-    "lon": -89.440738888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/el-zonte.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
-    "alternatives": [
-      {
-        "file": "el-zonte.svg",
-        "commons": "Symbol_category_class.svg"
-      }
-    ]
-  },
-  {
-    "name": "Juayúa",
-    "region": "Sonsonate Norte",
-    "lat": 13.843197222,
-    "lon": -89.746475,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/juayua.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "juayua.svg",
-        "commons": "juayua.svg"
-      }
-    ]
-  },
-  {
-    "name": "Jujutla",
-    "region": "Ahuachapán Sur",
-    "lat": 13.786127777,
-    "lon": -89.860530555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/jujutla.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "jujutla.svg",
-        "commons": "jujutla.svg"
-      }
-    ]
-  },
-  {
-    "name": "La Palma",
-    "region": "Chalatenango Norte",
-    "lat": 14.317291666,
-    "lon": -89.170480555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/la-palma.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1ef05e98202a8195",
-    "alternatives": [
-      {
-        "file": "la-palma.svg",
-        "commons": "la-palma.svg"
-      }
-    ]
-  },
-  {
-    "name": "La Reina",
-    "region": "Chalatenango Centro",
-    "lat": 14.194905555,
-    "lon": -89.148925,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/la-reina.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:13e1d5736fbfe21c",
-    "alternatives": [
-      {
-        "file": "la-reina.svg",
-        "commons": "la-reina.svg"
-      }
-    ]
-  },
-  {
-    "name": "Masahuat",
+    "name": "Metapán",
     "region": "Santa Ana Norte",
-    "lat": 14.191394444,
-    "lon": -89.429725,
+    "lat": 14.332147222,
+    "lon": -89.448105555,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/sv/media/coats/masahuat.svg",
+    "localPath": null,
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
+    "contentHash": "svg:SVG:aa4b12795d93646d",
     "alternatives": [
       {
-        "file": "masahuat.svg",
-        "commons": "masahuat.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nahuizalco",
-    "region": "Sonsonate Norte",
-    "lat": 13.779188888,
-    "lon": -89.737297222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/nahuizalco.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "nahuizalco.svg",
-        "commons": "nahuizalco.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nahulingo",
-    "region": "Sonsonate Centro",
-    "lat": 13.705291666,
-    "lon": -89.714683333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/nahulingo.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "nahulingo.svg",
-        "commons": "nahulingo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nueva Concepción",
-    "region": "Chalatenango Centro",
-    "lat": 14.128916666,
-    "lon": -89.290844444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/nueva-concepcion.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "nueva-concepcion.svg",
-        "commons": "nueva-concepcion.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Francisco Menéndez",
-    "region": "Ahuachapán Sur",
-    "lat": 13.777263888,
-    "lon": -90.032416666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-francisco-menendez.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:20bf4c3b91d2ec2a",
-    "alternatives": [
-      {
-        "file": "san-francisco-menendez.svg",
-        "commons": "san-francisco-menendez.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Lorenzo",
-    "region": "Ahuachapán Norte",
-    "lat": 14.026052777,
-    "lon": -89.784027777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-lorenzo.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "san-lorenzo.alt2.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "san-lorenzo.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "san-lorenzo.svg",
-        "commons": "Coat_of_Arms_of_San_Lorenzo_de_El_Escorial.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Martín",
-    "region": "Departamento de Cuscatlán",
-    "lat": 13.783333333,
-    "lon": -88.916666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-martin.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cfc8d576b474f050",
-    "alternatives": [
-      {
-        "file": "san-martin.alt5.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "san-martin.svg",
-        "commons": "Coat_of_Arms_of_San_Martín_del_Rey_Aurelio.svg"
-      },
-      {
-        "file": "san-martin.alt3.svg",
-        "commons": "Coat_of_Arms_of_San_Martín_de_Valdeiglesias.svg"
-      },
-      {
-        "file": "san-martin.alt2.svg",
-        "commons": "Coat_of_Arms_of_San_Martín_de_Montalbán.svg"
-      },
-      {
-        "file": "san-martin.alt1.svg",
-        "commons": "Coat_of_Arms_of_San_Martín.svg"
-      },
-      {
-        "file": "san-martin.alt4.svg",
-        "commons": "Coat_of_Arms_of_San_Martín_de_la_Vega.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Salvador",
-    "region": "Departamento de San Salvador",
-    "lat": 13.698889,
-    "lon": -89.191389,
-    "file": "Escudo de San Salvador (2021).svg",
-    "flagFile": "Bandera de San Salvador (2021).svg",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-salvador.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d70e992bb6a212e6",
-    "alternatives": [
-      {
-        "file": "san-salvador.alt6.svg",
-        "commons": "Wikiversity_logo_2017.svg"
-      },
-      {
-        "file": "san-salvador.alt3.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "san-salvador.alt5.svg",
-        "commons": "Logo_of_the_Organization_of_Ibero-American_States.svg"
-      },
-      {
-        "file": "san-salvador.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "san-salvador.alt4.svg",
-        "commons": "Wikibooks-logo.svg"
-      },
-      {
-        "file": "san-salvador.svg",
-        "commons": "Escudo de San Salvador (2021).svg"
-      },
-      {
-        "file": "san-salvador.alt1.svg",
-        "commons": "Wikinews-logo.svg"
+        "file": "metapan.svg",
+        "commons": "metapan.svg"
       }
     ]
   },
@@ -801,116 +412,20 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/sv/media/coats/santo-domingo-de-guzman.alt2.svg",
+    "localPath": "data/sv/media/coats/santo-domingo-de-guzman.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c692e06df3e3ec54",
+    "contentHash": "svg:SVG:5f26fb6c2d7936fd",
     "alternatives": [
-      {
-        "file": "santo-domingo-de-guzman.alt2.svg",
-        "commons": "Seal_of_the_Dominican_Order.svg"
-      },
       {
         "file": "santo-domingo-de-guzman.svg",
-        "commons": "Escudo_del_Municipio_Santo_Domingo.svg"
+        "commons": "santo-domingo-de-guzman.svg"
       },
       {
-        "file": "santo-domingo-de-guzman.alt1.jpg",
-        "commons": "Coat_of_Arms_of_Santo_Domingo_de_Guzmán_(C._XVII).png"
-      }
-    ]
-  },
-  {
-    "name": "Segundo Montes",
-    "region": "Meanguera",
-    "lat": 13.856544444,
-    "lon": -88.144530555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/segundo-montes.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:934a39fcd8820e2c",
-    "alternatives": [
-      {
-        "file": "segundo-montes.alt2.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "segundo-montes.alt1.svg",
-        "commons": "Emblem_of_the_Papacy_SE.svg"
-      },
-      {
-        "file": "segundo-montes.svg",
-        "commons": "Symbol_portal_class.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tacuba",
-    "region": "Ahuachapán Centro",
-    "lat": 13.900252777,
-    "lon": -89.932055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/tacuba.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:02cd22e387203459",
-    "alternatives": [
-      {
-        "file": "tacuba.svg",
-        "commons": "tacuba.svg"
-      }
-    ]
-  },
-  {
-    "name": "Turín",
-    "region": "Ahuachapán Norte",
-    "lat": 13.964655555,
-    "lon": -89.766219444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/turin.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7d29672287a2954f",
-    "alternatives": [
-      {
-        "file": "turin.svg",
-        "commons": "turin.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Vicente",
-    "region": "San Vicente Sur",
-    "lat": 13.643286111,
-    "lon": -88.783641666,
-    "file": "Escudosanvicente es.jpg",
-    "flagFile": "Flag of San Vicente Department.svg",
-    "tier": "town",
-    "localPath": "data/sv/media/coats/san-vicente.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:718x800:f7d94302f65eb364",
-    "alternatives": [
-      {
-        "file": "san-vicente.jpg",
-        "commons": "san-vicente.jpg"
+        "file": "santo-domingo-de-guzman.alt2.svg",
+        "commons": "santo-domingo-de-guzman.alt2.svg"
       }
     ]
   },
@@ -922,37 +437,37 @@
     "file": "Escudo del departamento de ahuachapan..png",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/sv/media/coats/ahuachapan.jpg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:591x800:047949cf55436068",
+    "contentHash": "jpg:384x520:2edf7b8ce0e4cfbd",
     "alternatives": [
       {
         "file": "ahuachapan.jpg",
-        "commons": "Escudo del departamento de ahuachapan..png"
+        "commons": "ahuachapan.jpg"
       }
     ]
   },
   {
-    "name": "Antiguo Cuscatlán",
-    "region": "La Libertad Este",
-    "lat": 13.673297222,
-    "lon": -89.241611111,
-    "file": "Cuscatlan glifo.svg",
-    "flagFile": "Flag of La Libertad Department (El Salvador).svg",
+    "name": "Armenia",
+    "region": "Sonsonate Este",
+    "lat": 13.745413888,
+    "lon": -89.500583333,
+    "file": "ArmeniaSonsonateCOA.png",
+    "flagFile": "Flag of Armenia, El Salvador.svg",
     "tier": "village",
-    "localPath": "data/sv/media/coats/antiguo-cuscatlan.svg",
-    "coatQuality": "low",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:47b89f5d9de66a52",
+    "localPath": "data/sv/media/coats/armenia.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:418x520:5ed732c6b07d3ab2",
     "alternatives": [
       {
-        "file": "antiguo-cuscatlan.svg",
-        "commons": "Cuscatlan glifo.svg"
+        "file": "armenia.jpg",
+        "commons": "armenia.jpg"
       }
     ]
   },
@@ -964,57 +479,41 @@
     "file": "Chirilagua Logo.png",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/sv/media/coats/chirilagua.alt1.svg",
-    "coatQuality": "noisy",
+    "localPath": "data/sv/media/coats/chirilagua.jpg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "unknown",
-    "shapeRule": "src:wikidata-P94|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:66c3ab74f5ca10ef",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:30ade8c1a67e9f4b",
     "alternatives": [
       {
-        "file": "chirilagua.alt1.svg",
-        "commons": "PDC_El_Salvador_logo.svg"
+        "file": "chirilagua.jpg",
+        "commons": "chirilagua.jpg"
       },
       {
-        "file": "chirilagua.jpg",
-        "commons": "Chirilagua Logo.png"
+        "file": "chirilagua.alt1.jpg",
+        "commons": "chirilagua.alt1.jpg"
       }
     ]
   },
   {
-    "name": "Coatepeque",
-    "region": "Santa Ana Este",
-    "lat": 13.925413888,
-    "lon": -89.504280555,
-    "file": "",
+    "name": "Cuscatancingo",
+    "region": "San Salvador Centro",
+    "lat": 13.727247222,
+    "lon": -89.180802777,
+    "file": "Alcaldía de Cuscatancingo.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/sv/media/coats/coatepeque.alt4.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x601:fc35eb020a5b91ad",
+    "localPath": "data/sv/media/coats/cuscatancingo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:489x520:448174781580372c",
     "alternatives": [
       {
-        "file": "coatepeque.alt4.jpg",
-        "commons": "Coatepeque_Lake.jpg"
-      },
-      {
-        "file": "coatepeque.alt3.jpg",
-        "commons": "Coatepeque_Lake.JPG"
-      },
-      {
-        "file": "coatepeque.alt2.jpg",
-        "commons": "Coatepeque_Caldera.jpg"
-      },
-      {
-        "file": "coatepeque.jpg",
-        "commons": "Coatepeque_-_santa_ana_by_mimamor.png"
-      },
-      {
-        "file": "coatepeque.alt1.jpg",
-        "commons": "Coatepeque_Aerial.jpg"
+        "file": "cuscatancingo.jpg",
+        "commons": "cuscatancingo.jpg"
       }
     ]
   },
@@ -1026,16 +525,16 @@
     "file": "Escudo del departamento de ahuachapan..png",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/sv/media/coats/departamento-de-ahuachapan.jpg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:591x800:047949cf55436068",
+    "contentHash": "jpg:384x520:2edf7b8ce0e4cfbd",
     "alternatives": [
       {
         "file": "departamento-de-ahuachapan.jpg",
-        "commons": "Escudo del departamento de ahuachapan..png"
+        "commons": "departamento-de-ahuachapan.jpg"
       }
     ]
   },
@@ -1052,11 +551,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:718x800:a91b71b50a945f5e",
+    "contentHash": "jpg:466x520:8d1a6db00e479830",
     "alternatives": [
       {
         "file": "departamento-de-san-vicente.jpg",
-        "commons": "Escudosanvicente es.jpg"
+        "commons": "departamento-de-san-vicente.jpg"
       }
     ]
   },
@@ -1073,11 +572,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:800x658:a9a75b14972415ac",
+    "contentHash": "jpg:600x493:eb6ada0118fc3bf0",
     "alternatives": [
       {
         "file": "departamento-de-usulutan.jpg",
-        "commons": "Usulután.png"
+        "commons": "departamento-de-usulutan.jpg"
       }
     ]
   },
@@ -1094,11 +593,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:587x800:4b2feccf53954ddd",
+    "contentHash": "jpg:381x520:a1b4619eb9606de6",
     "alternatives": [
       {
         "file": "el-transito.jpg",
-        "commons": "Eltransito.jpg"
+        "commons": "el-transito.jpg"
+      }
+    ]
+  },
+  {
+    "name": "El Zonte",
+    "region": "Chiltiupán",
+    "lat": 13.497755555,
+    "lon": -89.440738888,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:513x520:4f38e47b94e988cb",
+    "alternatives": [
+      {
+        "file": "el-zonte.jpg",
+        "commons": "el-zonte.jpg"
       }
     ]
   },
@@ -1115,271 +635,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:757x800:724e80a3fd1f4889",
+    "contentHash": "jpg:491x520:917204988c23ee1e",
     "alternatives": [
       {
         "file": "escuela-militar-capitan-general-gerardo-barrios.jpg",
-        "commons": "Escudo Escuela Militar.png"
-      }
-    ]
-  },
-  {
-    "name": "Metapán",
-    "region": "Santa Ana Norte",
-    "lat": 14.332147222,
-    "lon": -89.448105555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/metapan.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:ae46b4e33dd531e4",
-    "alternatives": [
-      {
-        "file": "metapan.svg",
-        "commons": "Incubator-logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nuevo Cuscatlán",
-    "region": "La Libertad Este",
-    "lat": 13.647091666,
-    "lon": -89.265261111,
-    "file": "Logo Nuevo Cuscatlán.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/nuevo-cuscatlan.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x800:e9d6e5534279d0c6",
-    "alternatives": [
-      {
-        "file": "nuevo-cuscatlan.jpg",
-        "commons": "Logo_Nuevo_Cuscatlán.png"
-      }
-    ]
-  },
-  {
-    "name": "Sacacoyo",
-    "region": "La Libertad Oeste",
-    "lat": 13.736744444,
-    "lon": -89.470686111,
-    "file": "Sacacoyo.JPG",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/sacacoyo.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:742x800:c825305b9093e161",
-    "alternatives": [
-      {
-        "file": "sacacoyo.jpg",
-        "commons": "Sacacoyo.JPG"
-      }
-    ]
-  },
-  {
-    "name": "Salcoatitán",
-    "region": "Sonsonate Norte",
-    "lat": 13.829922222,
-    "lon": -89.757566666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/salcoatitan.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x600:c83a2c5f9b62ec06",
-    "alternatives": [
-      {
-        "file": "salcoatitan.jpg",
-        "commons": "salcoatitan.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Antonio del Monte",
-    "region": "Sonsonate Centro",
-    "lat": 13.7194,
-    "lon": -89.738825,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-antonio-del-monte.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:66c3ab74f5ca10ef",
-    "alternatives": [
-      {
-        "file": "san-antonio-del-monte.svg",
-        "commons": "PDC_El_Salvador_logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Sebastián Salitrillo",
-    "region": "Santa Ana Oeste",
-    "lat": 13.966375,
-    "lon": -89.634872222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/san-sebastian-salitrillo.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:ae46b4e33dd531e4",
-    "alternatives": [
-      {
-        "file": "san-sebastian-salitrillo.svg",
-        "commons": "Incubator-logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Santa Ana",
-    "region": "Santa Ana Centro",
-    "lat": 13.994744444,
-    "lon": -89.556608333,
-    "file": "Escudo de Santa Ana, El Salvador.svg",
-    "flagFile": "Bandera de Santa Ana, El Salvador.svg",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/santa-ana.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x800:96e2177ebaa07080",
-    "alternatives": [
-      {
-        "file": "santa-ana.jpg",
-        "commons": "Coat_of_Arms_of_Santa_Ana_de_Coro.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Santa Tecla",
-    "region": "La Libertad Sur",
-    "lat": 13.673722222,
-    "lon": -89.288597222,
-    "file": "Escudo-santa tecla.jpg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/santa-tecla.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:798x800:e5359b22461e8737",
-    "alternatives": [
-      {
-        "file": "santa-tecla.jpg",
-        "commons": "Escudo-santa tecla.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Sonzacate",
-    "region": "Sonsonate Centro",
-    "lat": 13.737,
-    "lon": -89.715111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/sonzacate.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:66c3ab74f5ca10ef",
-    "alternatives": [
-      {
-        "file": "sonzacate.svg",
-        "commons": "PDC_El_Salvador_logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Universidad Dr. José Matías Delgado",
-    "region": "Antiguo Cuscatlán",
-    "lat": 13.675325,
-    "lon": -89.256858333,
-    "file": "Escudo-UJMD.gif",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/universidad-dr-jose-matias-delgado.alt1.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x775:40774c13cf4d6055",
-    "alternatives": [
-      {
-        "file": "universidad-dr-jose-matias-delgado.alt1.jpg",
-        "commons": "UJMD-logo.png"
-      },
-      {
-        "file": "universidad-dr-jose-matias-delgado.jpg",
-        "commons": "Escudo-UJMD.gif"
-      },
-      {
-        "file": "universidad-dr-jose-matias-delgado.alt2.jpg",
-        "commons": "UJMD_Logo_Text_Transparent.png"
-      }
-    ]
-  },
-  {
-    "name": "Armenia",
-    "region": "Sonsonate Este",
-    "lat": 13.745413888,
-    "lon": -89.500583333,
-    "file": "ArmeniaSonsonateCOA.png",
-    "flagFile": "Flag of Armenia, El Salvador.svg",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/armenia.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:270x335:c5b7c32a3d5d25e7",
-    "alternatives": [
-      {
-        "file": "armenia.jpg",
-        "commons": "armenia.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Atiquizaya",
-    "region": "Ahuachapán Norte",
-    "lat": 13.974238888,
-    "lon": -89.755025,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sv/media/coats/atiquizaya.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:mid",
-    "contentHash": "jpg:341x358:bab8eac10eef736b",
-    "alternatives": [
-      {
-        "file": "atiquizaya.jpg",
-        "commons": "atiquizaya.jpg"
+        "commons": "escuela-militar-capitan-general-gerardo-barrios.jpg"
       }
     ]
   },
@@ -1396,11 +656,124 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:385x456:cf42ee333ea436c2",
+    "contentHash": "jpg:438x520:35cd031486ca60d6",
     "alternatives": [
       {
         "file": "guaymango.jpg",
         "commons": "guaymango.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Nuevo Cuscatlán",
+    "region": "La Libertad Este",
+    "lat": 13.647091666,
+    "lon": -89.265261111,
+    "file": "Logo Nuevo Cuscatlán.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/nuevo-cuscatlan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:de5abd86b8b97916",
+    "alternatives": [
+      {
+        "file": "nuevo-cuscatlan.jpg",
+        "commons": "nuevo-cuscatlan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sacacoyo",
+    "region": "La Libertad Oeste",
+    "lat": 13.736744444,
+    "lon": -89.470686111,
+    "file": "Sacacoyo.JPG",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/sacacoyo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:482x520:1abd54bb61a00342",
+    "alternatives": [
+      {
+        "file": "sacacoyo.jpg",
+        "commons": "sacacoyo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Salcoatitán",
+    "region": "Sonsonate Norte",
+    "lat": 13.829922222,
+    "lon": -89.757566666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/salcoatitan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x450:1556e78a67af8849",
+    "alternatives": [
+      {
+        "file": "salcoatitan.jpg",
+        "commons": "salcoatitan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Lorenzo",
+    "region": "Ahuachapán Norte",
+    "lat": 14.026052777,
+    "lon": -89.784027777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/san-lorenzo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wiki|shape:tall|res:hi",
+    "contentHash": "jpg:324x520:019bd88da09e1212",
+    "alternatives": [
+      {
+        "file": "san-lorenzo.alt2.svg",
+        "commons": "san-lorenzo.alt2.svg"
+      },
+      {
+        "file": "san-lorenzo.alt1.svg",
+        "commons": "san-lorenzo.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "San Martín",
+    "region": "Departamento de Cuscatlán",
+    "lat": 13.783333333,
+    "lon": -88.916666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/sv/media/coats/san-martin.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:400x520:7df7c55316371279",
+    "alternatives": [
+      {
+        "file": "san-martin.alt5.svg",
+        "commons": "san-martin.alt5.svg"
+      },
+      {
+        "file": "san-martin.alt2.svg",
+        "commons": "san-martin.alt2.svg"
       }
     ]
   },
@@ -1413,560 +786,133 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/sv/media/coats/san-miguel.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:gif",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:lo",
-    "contentHash": "jpg:100x10:a76c070f58686d56",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:341x520:9439a0434fc15db0",
     "alternatives": [
       {
         "file": "san-miguel.jpg",
-        "commons": "Escudo de la ciudad de San miguel.gif"
+        "commons": "san-miguel.jpg"
       }
     ]
   },
   {
-    "name": "Los Planes de Renderos",
+    "name": "San Salvador",
     "region": "Departamento de San Salvador",
-    "lat": 13.644041666,
-    "lon": -89.184397222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Agua Caliente",
-    "region": "Chalatenango Centro",
-    "lat": 14.1853,
-    "lon": -89.227216666,
-    "file": "",
-    "flagFile": "",
+    "lat": 13.698889,
+    "lon": -89.191389,
+    "file": "Escudo de San Salvador (2021).svg",
+    "flagFile": "Bandera de San Salvador (2021).svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/sv/media/coats/san-salvador.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:66a83683f63bde89",
+    "alternatives": [
+      {
+        "file": "san-salvador.alt6.svg",
+        "commons": "san-salvador.alt6.svg"
+      },
+      {
+        "file": "san-salvador.alt3.svg",
+        "commons": "san-salvador.alt3.svg"
+      }
+    ]
   },
   {
-    "name": "Chalchuapa",
-    "region": "Santa Ana Oeste",
-    "lat": 13.985291666,
-    "lon": -89.680244444,
-    "file": "",
-    "flagFile": "",
+    "name": "Santa Ana",
+    "region": "Santa Ana Centro",
+    "lat": 13.994744444,
+    "lon": -89.556608333,
+    "file": "Escudo de Santa Ana, El Salvador.svg",
+    "flagFile": "Bandera de Santa Ana, El Salvador.svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/sv/media/coats/santa-ana.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:7723515723a20d5f",
+    "alternatives": [
+      {
+        "file": "santa-ana.jpg",
+        "commons": "santa-ana.jpg"
+      }
+    ]
   },
   {
-    "name": "Departamento de La Libertad",
-    "region": "El Salvador",
+    "name": "Santa Tecla",
+    "region": "La Libertad Sur",
     "lat": 13.673722222,
     "lon": -89.288597222,
-    "file": "Escudo Departamental de La Libertad, El Salvador.svg",
-    "flagFile": "Flag of La Libertad Department (El Salvador).svg",
+    "file": "Escudo-santa tecla.jpg",
+    "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/sv/media/coats/santa-tecla.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:518x520:c931014460e3ea87",
+    "alternatives": [
+      {
+        "file": "santa-tecla.jpg",
+        "commons": "santa-tecla.jpg"
+      }
+    ]
   },
   {
-    "name": "El Chupadero",
-    "region": "Santa Rita",
-    "lat": 14.23333333,
-    "lon": -88.98333333,
+    "name": "Segundo Montes",
+    "region": "Meanguera",
+    "lat": 13.856544444,
+    "lon": -88.144530555,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:513x520:7c9e62379709a09e",
+    "alternatives": [
+      {
+        "file": "segundo-montes.alt1.svg",
+        "commons": "segundo-montes.alt1.svg"
+      },
+      {
+        "file": "segundo-montes.jpg",
+        "commons": "segundo-montes.jpg"
+      }
+    ]
   },
   {
-    "name": "El Limón",
-    "region": "El Limón",
-    "lat": 13.641822222,
-    "lon": -89.315183333,
-    "file": "",
+    "name": "Universidad Dr. José Matías Delgado",
+    "region": "Antiguo Cuscatlán",
+    "lat": 13.675325,
+    "lon": -89.256858333,
+    "file": "Escudo-UJMD.gif",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "El Mozote",
-    "region": "Arambala",
-    "lat": 13.898644444,
-    "lon": -88.115016666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "El Palmarcito",
-    "region": "Tamanique",
-    "lat": 13.503005555,
-    "lon": -89.423183333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "El Paraíso",
-    "region": "Chalatenango Centro",
-    "lat": 14.105933333,
-    "lon": -89.068869444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "El Porvenir",
-    "region": "Santa Ana Oeste",
-    "lat": 14.017761111,
-    "lon": -89.647738888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "El Refugio",
-    "region": "Ahuachapán Norte",
-    "lat": 13.974975,
-    "lon": -89.705988888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Hacienda Atalaya",
-    "region": "Acajutla",
-    "lat": 13.6,
-    "lon": -89.83333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Izalco",
-    "region": "Sonsonate Este",
-    "lat": 13.746183333,
-    "lon": -89.675633333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "La Estancia",
-    "region": "El Salvador",
-    "lat": 13.71,
-    "lon": -89.209,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "La Hachadura",
-    "region": "San Francisco Menéndez",
-    "lat": 13.846236111,
-    "lon": -90.090111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Quezalapa",
-    "region": "Apaneca",
-    "lat": 13.847502777,
-    "lon": -89.823125,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Quezaltepeque",
-    "region": "La Libertad Norte",
-    "lat": 13.833697222,
-    "lon": -89.270858333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San Antonio Pajonal",
-    "region": "Santa Ana Oeste",
-    "lat": 14.196563888,
-    "lon": -89.580947222,
-    "file": "Escudo Municipal de San Antonio Pajonal.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San Ignacio",
-    "region": "Chalatenango Norte",
-    "lat": 14.338713888,
-    "lon": -89.178491666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San Isidro Lempa",
-    "region": "San Pablo Tacachico",
-    "lat": 14.03895,
-    "lon": -89.35605,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San Jacinto",
-    "region": "Departamento de San Salvador",
-    "lat": 13.687805555,
-    "lon": -89.19025,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San José La Majada",
-    "region": "San José La Majada",
-    "lat": 13.849141666,
-    "lon": -89.710933333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San José Las Flores",
-    "region": "Coatepeque",
-    "lat": 13.861327777,
-    "lon": -89.487658333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San Juan Opico",
-    "region": "La Libertad Centro",
-    "lat": 13.876372222,
-    "lon": -89.358458333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San Julián",
-    "region": "Sonsonate Este",
-    "lat": 13.697330555,
-    "lon": -89.558158333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San Matías",
-    "region": "La Libertad Norte",
-    "lat": 13.886069444,
-    "lon": -89.316530555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San Pablo Tacachico",
-    "region": "La Libertad Norte",
-    "lat": 13.976152777,
-    "lon": -89.338988888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "San Pedro Puxtla",
-    "region": "Ahuachapán Sur",
-    "lat": 13.774497222,
-    "lon": -89.807575,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Santa Catarina Masahuat",
-    "region": "Sonsonate Norte",
-    "lat": 13.788233333,
-    "lon": -89.766175,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Santa Isabel Ishuatán",
-    "region": "Sonsonate Este",
-    "lat": 13.614652777,
-    "lon": -89.583388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Santa Rosa Guachipilín",
-    "region": "Santa Ana Norte",
-    "lat": 14.206138888,
-    "lon": -89.351802777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Santiago de la Frontera",
-    "region": "Santa Ana Oeste",
-    "lat": 14.183372222,
-    "lon": -89.608016666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tecoluca",
-    "region": "Departamento de Cuscatlán",
-    "lat": 13.789166666,
-    "lon": -89.005277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Texistepeque",
-    "region": "Santa Ana Norte",
-    "lat": 14.124327777,
-    "lon": -89.495613888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/sv/media/coats/universidad-dr-jose-matias-delgado.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:gif",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:460x520:1b1ac58772e40fbd",
+    "alternatives": [
+      {
+        "file": "universidad-dr-jose-matias-delgado.alt1.jpg",
+        "commons": "universidad-dr-jose-matias-delgado.alt1.jpg"
+      },
+      {
+        "file": "universidad-dr-jose-matias-delgado.jpg",
+        "commons": "universidad-dr-jose-matias-delgado.jpg"
+      }
+    ]
   }
 ]

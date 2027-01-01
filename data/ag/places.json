@@ -1,30 +1,5 @@
 [
   {
-    "name": "Freetown",
-    "region": "Saint Philip",
-    "lat": 17.05,
-    "lon": -61.7,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ag/media/coats/freetown.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ee900235b283ae88",
-    "alternatives": [
-      {
-        "file": "freetown.alt1.svg",
-        "commons": "Coat_of_Arms_of_Kingston_upon_Hull.svg"
-      },
-      {
-        "file": "freetown.jpg",
-        "commons": "Coatofarms_freetown.png"
-      }
-    ]
-  },
-  {
     "name": "Parham",
     "region": "Saint Peter",
     "lat": 17.1,
@@ -32,7 +7,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ag/media/coats/parham.svg",
+    "localPath": null,
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -40,8 +15,8 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "parham.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "file": "parham.alt1.svg",
+        "commons": "parham.alt1.svg"
       }
     ]
   },
@@ -53,7 +28,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ag/media/coats/st-john-s.svg",
+    "localPath": null,
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -61,516 +36,54 @@
     "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
     "alternatives": [
       {
-        "file": "st-john-s.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "file": "st-john-s.alt1.svg",
+        "commons": "st-john-s.alt1.svg"
       }
     ]
   },
   {
-    "name": "Bethesda",
+    "name": "Falmouth",
     "region": "Saint Paul",
-    "lat": 17.05,
-    "lon": -61.75,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/bethesda.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "bethesda.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Buckleys",
-    "region": "Saint John",
-    "lat": 17.0667,
-    "lon": -61.8167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/buckleys.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "buckleys.svg",
-        "commons": "buckleys.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cades Bay",
-    "region": "Saint Mary",
-    "lat": 17.02581,
-    "lon": -61.86446,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/cades-bay.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "cades-bay.svg",
-        "commons": "cades-bay.svg"
-      }
-    ]
-  },
-  {
-    "name": "Carlisle",
-    "region": "Barbuda",
-    "lat": 17.1167,
-    "lon": -61.7833,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/carlisle.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:020591fe417f71da",
-    "alternatives": [
-      {
-        "file": "carlisle.svg",
-        "commons": "Coat_of_Arms_of_Carlisle.svg"
-      },
-      {
-        "file": "carlisle.alt1.svg",
-        "commons": "Open_Government_Licence_logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Crab Hill",
-    "region": "Saint Mary",
-    "lat": 17.03437,
-    "lon": -61.89114,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/crab-hill.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7b3655d01b9415e",
-    "alternatives": [
-      {
-        "file": "crab-hill.svg",
-        "commons": "crab-hill.svg"
-      }
-    ]
-  },
-  {
-    "name": "Diocese of the North East Caribbean and Aruba",
-    "region": "Antigua and Barbuda",
-    "lat": 17.124117,
-    "lon": -61.840869,
-    "file": "Diocese of the North East Caribbean and Aruba arms.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/diocese-of-the-north-east-caribbean-and-aruba.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:99addbcc1b1f15c6",
-    "alternatives": [
-      {
-        "file": "diocese-of-the-north-east-caribbean-and-aruba.svg",
-        "commons": "Diocese of the North East Caribbean and Aruba arms.svg"
-      }
-    ]
-  },
-  {
-    "name": "English Harbour Town",
-    "region": "Saint Paul",
-    "lat": 17.01667,
-    "lon": -61.76667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/english-harbour-town.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "english-harbour-town.svg",
-        "commons": "english-harbour-town.svg"
-      }
-    ]
-  },
-  {
-    "name": "Greenbay",
-    "region": "Antigua",
-    "lat": 17.117222222,
-    "lon": -61.848055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/greenbay.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "greenbay.svg",
-        "commons": "greenbay.svg"
-      }
-    ]
-  },
-  {
-    "name": "Half Moon Bay",
-    "region": "Antigua and Barbuda",
-    "lat": 17.050277777,
-    "lon": -61.691666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/half-moon-bay.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f821e8533fe9fd15",
-    "alternatives": [
-      {
-        "file": "half-moon-bay.svg",
-        "commons": "half-moon-bay.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hodges Bay",
-    "region": "Antigua and Barbuda",
-    "lat": 17.1701,
-    "lon": -61.8026,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/hodges-bay.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "hodges-bay.svg",
-        "commons": "hodges-bay.svg"
-      }
-    ]
-  },
-  {
-    "name": "Johnsons Point",
-    "region": "Saint Mary",
-    "lat": 17.034444444,
-    "lon": -61.883611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/johnsons-point.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "johnsons-point.svg",
-        "commons": "johnsons-point.svg"
-      }
-    ]
-  },
-  {
-    "name": "Jolly Harbour",
-    "region": "Antigua and Barbuda",
-    "lat": 17.066111111,
-    "lon": -61.887222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/jolly-harbour.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "jolly-harbour.svg",
-        "commons": "jolly-harbour.svg"
-      }
-    ]
-  },
-  {
-    "name": "Liberta",
-    "region": "Saint Paul",
-    "lat": 17.033333333,
-    "lon": -61.783333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/liberta.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "liberta.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Middle Ground",
-    "region": "Antigua and Barbuda",
-    "lat": 17.008786,
-    "lon": -61.762115,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/middle-ground.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "middle-ground.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Osbourn",
-    "region": "Saint George",
     "lat": 17.016666666,
-    "lon": -61.116666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/osbourn.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "osbourn.svg",
-        "commons": "osbourn.svg"
-      }
-    ]
-  },
-  {
-    "name": "Paradise View",
-    "region": "Antigua and Barbuda",
-    "lat": 17.1335,
-    "lon": -61.8501,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/paradise-view.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "paradise-view.svg",
-        "commons": "paradise-view.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pares",
-    "region": "Saint Peter",
-    "lat": 17.083333333,
-    "lon": -61.75,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/pares.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "pares.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Prison Farm, Antigua and Barbuda",
-    "region": "Antigua and Barbuda",
-    "lat": 17.138333333,
-    "lon": -61.843611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/prison-farm-antigua-and-barbuda.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "prison-farm-antigua-and-barbuda.svg",
-        "commons": "prison-farm-antigua-and-barbuda.svg"
-      }
-    ]
-  },
-  {
-    "name": "Rooms Estate",
-    "region": "Antigua and Barbuda",
-    "lat": 17.09722222,
-    "lon": -61.70277778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/rooms-estate.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b2602e32b8b0179a",
-    "alternatives": [
-      {
-        "file": "rooms-estate.svg",
-        "commons": "rooms-estate.svg"
-      }
-    ]
-  },
-  {
-    "name": "Seaton's",
-    "region": "Saint Philip",
-    "lat": 17.095,
-    "lon": -61.725,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/seaton-s.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:acde5026e3386064",
-    "alternatives": [
-      {
-        "file": "seaton-s.svg",
-        "commons": "seaton-s.svg"
-      }
-    ]
-  },
-  {
-    "name": "Seatons",
-    "region": "Antigua and Barbuda",
-    "lat": 17.0858,
-    "lon": -61.72,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/seatons.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b2602e32b8b0179a",
-    "alternatives": [
-      {
-        "file": "seatons.svg",
-        "commons": "seatons.svg"
-      }
-    ]
-  },
-  {
-    "name": "Swetes",
-    "region": "Saint Paul",
-    "lat": 17.05,
-    "lon": -61.8,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/swetes.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "swetes.svg",
-        "commons": "swetes.svg"
-      }
-    ]
-  },
-  {
-    "name": "Urlings",
-    "region": "Saint Mary",
-    "lat": 17.0288,
-    "lon": -61.8775,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/urlings.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:240808ee7a821741",
-    "alternatives": [
-      {
-        "file": "urlings.svg",
-        "commons": "urlings.svg"
-      }
-    ]
-  },
-  {
-    "name": "Freemans",
-    "region": "Barbuda",
-    "lat": 17.05,
     "lon": -61.783333333,
     "file": "",
     "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ag/media/coats/freemans.jpg",
-    "coatQuality": "noisy",
+    "tier": "town",
+    "localPath": "data/ag/media/coats/falmouth.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x519:befa80e09f31246e",
+    "alternatives": [
+      {
+        "file": "falmouth.jpg",
+        "commons": "falmouth.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Freetown",
+    "region": "Saint Philip",
+    "lat": 17.05,
+    "lon": -61.7,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ag/media/coats/freetown.jpg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:lo",
-    "contentHash": "jpg:100x10:a1dec8f57df1f65a",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x462:4894c3c91e454220",
     "alternatives": [
       {
-        "file": "freemans.jpg",
-        "commons": "Freemans_logo.png"
+        "file": "freetown.alt1.svg",
+        "commons": "freetown.alt1.svg"
+      },
+      {
+        "file": "freetown.alt1.jpg",
+        "commons": "freetown.alt1.jpg"
       }
     ]
   },
@@ -595,22 +108,6 @@
     "region": "Saint George",
     "lat": 17.146944444,
     "lon": -61.796111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Falmouth",
-    "region": "Saint Paul",
-    "lat": 17.016666666,
-    "lon": -61.783333333,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -655,132 +152,92 @@
     "alternatives": []
   },
   {
-    "name": "All Saints",
-    "region": "Saint John",
-    "lat": 17.05,
-    "lon": -61.78333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bendals",
-    "region": "Saint John",
-    "lat": 17.066666666,
-    "lon": -61.833333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Cedar Grove",
-    "region": "Saint John",
-    "lat": 17.16225,
-    "lon": -61.8178,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Clare Hill",
+    "name": "Diocese of the North East Caribbean and Aruba",
     "region": "Antigua and Barbuda",
+    "lat": 17.124117,
+    "lon": -61.840869,
+    "file": "Diocese of the North East Caribbean and Aruba arms.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ag/media/coats/diocese-of-the-north-east-caribbean-and-aruba.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4af8ffa5e764f608",
+    "alternatives": [
+      {
+        "file": "diocese-of-the-north-east-caribbean-and-aruba.alt1.svg",
+        "commons": "diocese-of-the-north-east-caribbean-and-aruba.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Seaton's",
+    "region": "Saint Philip",
+    "lat": 17.095,
+    "lon": -61.725,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ag/media/coats/seaton-s.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:baae663bf7872da8",
+    "alternatives": [
+      {
+        "file": "seaton-s.svg",
+        "commons": "seaton-s.svg"
+      }
+    ]
+  },
+  {
+    "name": "Seatons",
+    "region": "Antigua and Barbuda",
+    "lat": 17.0858,
+    "lon": -61.72,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ag/media/coats/seatons.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:32b7f8de938a4c6b",
+    "alternatives": [
+      {
+        "file": "seatons.svg",
+        "commons": "seatons.svg"
+      }
+    ]
+  },
+  {
+    "name": "Carlisle",
+    "region": "Barbuda",
     "lat": 17.1167,
-    "lon": -61.8167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ffryes",
-    "region": "Antigua and Barbuda",
-    "lat": 17.05,
-    "lon": -61.73333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Five Islands",
-    "region": "Saint John",
-    "lat": 17.118888888,
-    "lon": -61.883333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Freemans Village",
-    "region": "Saint Peter",
-    "lat": 17.05,
     "lon": -61.7833,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Golden Grove",
-    "region": "Saint John",
-    "lat": 17.1032,
-    "lon": -61.8452,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/ag/media/coats/carlisle.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x466:f7bc6d0c38bc1148",
+    "alternatives": [
+      {
+        "file": "carlisle.alt1.svg",
+        "commons": "carlisle.alt1.svg"
+      },
+      {
+        "file": "carlisle.jpg",
+        "commons": "carlisle.jpg"
+      }
+    ]
   },
   {
     "name": "Herberts",
@@ -790,204 +247,17 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Jennings",
-    "region": "Saint Mary",
-    "lat": 17.083333333,
-    "lon": -61.866666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Montpelier",
-    "region": "Saint Philip",
-    "lat": 17.05,
-    "lon": -61.716666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Old Road",
-    "region": "Saint Mary",
-    "lat": 17.016666666,
-    "lon": -61.833333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Potters Village",
-    "region": "Saint John",
-    "lat": 17.103055555,
-    "lon": -61.806944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q109671770",
-    "region": "Antigua and Barbuda",
-    "lat": 17.14227,
-    "lon": -61.80788,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q9168670",
-    "region": "Antigua and Barbuda",
-    "lat": 17.0667,
-    "lon": -61.8167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sawcolts",
-    "region": "John Hughes",
-    "lat": 17.05,
-    "lon": -61.816666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Sea View Farm",
-    "region": "Saint George",
-    "lat": 17.083333333,
-    "lon": -61.8,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "St. Johnston",
-    "region": "Antigua and Barbuda",
-    "lat": 17.1193,
-    "lon": -61.8164,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Table Hill Gardens",
-    "region": "Antigua and Barbuda",
-    "lat": 17.043707,
-    "lon": -61.780726,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Willikies",
-    "region": "Saint Philip",
-    "lat": 17.083333333,
-    "lon": -61.7,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Yeptons",
-    "region": "Saint John",
-    "lat": 17.12512,
-    "lon": -61.87908,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/ag/media/coats/herberts.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x450:25eae636e7b25f42",
+    "alternatives": [
+      {
+        "file": "herberts.jpg",
+        "commons": "herberts.jpg"
+      }
+    ]
   }
 ]

@@ -1,5 +1,30 @@
 [
   {
+    "name": "Debe",
+    "region": "Penal-Debe Regional Corporation",
+    "lat": 10.2,
+    "lon": -61.45,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tt/media/coats/debe.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:8de41bcc574d85c8",
+    "alternatives": [
+      {
+        "file": "debe.svg",
+        "commons": "debe.svg"
+      },
+      {
+        "file": "debe.alt2.jpg",
+        "commons": "debe.alt2.jpg"
+      }
+    ]
+  },
+  {
     "name": "Endeavour",
     "region": "Chaguanas",
     "lat": 10.5382,
@@ -16,7 +41,7 @@
     "alternatives": [
       {
         "file": "endeavour.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "endeavour.svg"
       }
     ]
   },
@@ -37,44 +62,7 @@
     "alternatives": [
       {
         "file": "hermitage.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Port of Spain",
-    "region": "Trinidad and Tobago",
-    "lat": 10.666666666,
-    "lon": -61.516666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tt/media/coats/port-of-spain.alt1.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "port-of-spain.alt4.svg",
-        "commons": "Wikiversity_logo_2017.svg"
-      },
-      {
-        "file": "port-of-spain.alt2.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "port-of-spain.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "port-of-spain.alt3.svg",
-        "commons": "Wikibooks-logo.svg"
-      },
-      {
-        "file": "port-of-spain.jpg",
-        "commons": "Brasão_Port_of_Spain.png"
+        "commons": "hermitage.svg"
       }
     ]
   },
@@ -86,8 +74,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/tt/media/coats/saint-joseph.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -95,52 +83,11 @@
     "alternatives": [
       {
         "file": "saint-joseph.alt1.svg",
-        "commons": "Symbol_category_class.svg"
+        "commons": "saint-joseph.alt1.svg"
       },
       {
         "file": "saint-joseph.svg",
-        "commons": "Emblem_of_the_Papacy_SE.svg"
-      },
-      {
-        "file": "saint-joseph.alt2.svg",
-        "commons": "Symbol_portal_class.svg"
-      },
-      {
-        "file": "saint-joseph.alt4.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "saint-joseph.alt3.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Fernando",
-    "region": "Trinidad and Tobago",
-    "lat": 10.283333333,
-    "lon": -61.466666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tt/media/coats/san-fernando.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9df71af97e929566",
-    "alternatives": [
-      {
-        "file": "san-fernando.svg",
-        "commons": "Coat_of_Arms_of_San_Fernando_(Cádiz).svg"
-      },
-      {
-        "file": "san-fernando.alt2.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "san-fernando.alt1.svg",
-        "commons": "Coat_of_Arms_of_San_Fernando_de_Henares.svg"
+        "commons": "saint-joseph.svg"
       }
     ]
   },
@@ -161,110 +108,82 @@
     "alternatives": [
       {
         "file": "spring-village.alt1.svg",
-        "commons": "Wikiquote-logo.svg"
+        "commons": "spring-village.alt1.svg"
       },
       {
         "file": "spring-village.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
+        "commons": "spring-village.svg"
       }
     ]
   },
   {
-    "name": "Trinidad and Tobago",
+    "name": "Port of Spain",
     "region": "Trinidad and Tobago",
     "lat": 10.666666666,
     "lon": -61.516666666,
-    "file": "Coat of arms of Trinidad and Tobago (2025).svg",
-    "flagFile": "Flag of Trinidad and Tobago.svg",
-    "tier": "village",
-    "localPath": "data/tt/media/coats/trinidad-and-tobago.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e9d5ffaba07a3fbf",
-    "alternatives": [
-      {
-        "file": "trinidad-and-tobago.svg",
-        "commons": "Coat of arms of Trinidad and Tobago (2025).svg"
-      }
-    ]
-  },
-  {
-    "name": "Valencia",
-    "region": "Sangre Grande Regional Corporation",
-    "lat": 10.65,
-    "lon": -61.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/tt/media/coats/valencia.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5a905765f6df63ab",
-    "alternatives": [
-      {
-        "file": "valencia.svg",
-        "commons": "Coat_of_Arms_of_Valencia_%28Spain%29.svg"
-      },
-      {
-        "file": "valencia.alt3.svg",
-        "commons": "Coat_of_Arms_of_Valencia_de_Don_Juan.svg"
-      },
-      {
-        "file": "valencia.alt1.svg",
-        "commons": "Coat_of_Arms_of_Valencia_(14th-16th_Centuries).svg"
-      },
-      {
-        "file": "valencia.alt7.svg",
-        "commons": "Wikiquote-logo.svg"
-      },
-      {
-        "file": "valencia.alt4.svg",
-        "commons": "Coat_of_Arms_of_Valencia_(1503,_Spain).svg"
-      },
-      {
-        "file": "valencia.alt6.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      },
-      {
-        "file": "valencia.alt2.svg",
-        "commons": "Coat_of_Arms_of_Valencia_(16th-18th_Centuries).svg"
-      },
-      {
-        "file": "valencia.alt5.svg",
-        "commons": "Coat_of_Arms_of_Valencia_Province.svg"
-      }
-    ]
-  },
-  {
-    "name": "Debe",
-    "region": "Penal-Debe Regional Corporation",
-    "lat": 10.2,
-    "lon": -61.45,
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/tt/media/coats/debe.svg",
-    "coatQuality": "low",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "unknown",
-    "shapeRule": "src:wiki|shape:unknown|res:lo",
-    "contentHash": "svg:SVG:8de41bcc574d85c8",
+    "localPath": "data/tt/media/coats/port-of-spain.alt2.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:b8f863e72b203d8b",
     "alternatives": [
       {
-        "file": "debe.svg",
-        "commons": "Coat_of_Arms_of_Debessky_rayon_(Udmurtia).svg"
+        "file": "port-of-spain.alt4.svg",
+        "commons": "port-of-spain.alt4.svg"
       },
       {
-        "file": "debe.alt2.jpg",
-        "commons": "Coat_of_Arms_of_Debessky_rayon_(Udmurtia).jpg"
+        "file": "port-of-spain.alt3.svg",
+        "commons": "port-of-spain.alt3.svg"
+      }
+    ]
+  },
+  {
+    "name": "St. Mary's",
+    "region": "Couva-Tabaquite-Talparo",
+    "lat": 10.4654,
+    "lon": -61.426,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tt/media/coats/st-mary-s.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:dcdd73f80778c8a1",
+    "alternatives": [
+      {
+        "file": "st-mary-s.jpg",
+        "commons": "Seal_of_St._Mary's_County,_Maryland.png"
+      }
+    ]
+  },
+  {
+    "name": "San Fernando",
+    "region": "Trinidad and Tobago",
+    "lat": 10.283333333,
+    "lon": -61.466666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tt/media/coats/san-fernando.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:449x520:8d10d3f34ae97514",
+    "alternatives": [
+      {
+        "file": "san-fernando.alt2.svg",
+        "commons": "san-fernando.alt2.svg"
       },
       {
-        "file": "debe.alt1.jpg",
-        "commons": "Coat_of_Arms_of_Debessky_rayon_(Udmurtia).png"
+        "file": "san-fernando.jpg",
+        "commons": "san-fernando.jpg"
       }
     ]
   },
@@ -281,32 +200,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:800x800:869475db28af3015",
+    "contentHash": "jpg:520x520:f502d8ca39974ebe",
     "alternatives": [
       {
         "file": "siparia.jpg",
-        "commons": "Brasão_de_Siparia.png"
-      }
-    ]
-  },
-  {
-    "name": "Princes Town",
-    "region": "Trinidad and Tobago",
-    "lat": 10.266667,
-    "lon": -61.383333,
-    "file": "Brasão de Princess Town.png",
-    "flagFile": "Bandeira de Princess Town.jpg",
-    "tier": "village",
-    "localPath": "data/tt/media/coats/princes-town.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:800x800:048f9c40f4ddddf0",
-    "alternatives": [
-      {
-        "file": "princes-town.jpg",
-        "commons": "Brasão de Princess Town.png"
+        "commons": "siparia.jpg"
       }
     ]
   },
@@ -1735,22 +1633,6 @@
     "alternatives": []
   },
   {
-    "name": "St. Mary's",
-    "region": "Couva-Tabaquite-Talparo",
-    "lat": 10.4654,
-    "lon": -61.426,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Teschier",
     "region": "Point Fortin",
     "lat": 10.171,
@@ -1767,371 +1649,70 @@
     "alternatives": []
   },
   {
-    "name": "Arouca",
-    "region": "Tunapuna–Piarco",
-    "lat": 10.633333333,
-    "lon": -61.333333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Blanchisseuse",
-    "region": "Tunapuna–Piarco",
-    "lat": 10.783333,
-    "lon": -61.3,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Carapichaima",
-    "region": "Couva-Tabaquite-Talparo",
-    "lat": 10.46666667,
-    "lon": -61.45,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Chaguanas",
-    "region": "Chaguanas",
-    "lat": 10.516666666,
-    "lon": -61.416666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dibe",
+    "name": "Princes Town",
     "region": "Trinidad and Tobago",
-    "lat": 10.68333333,
-    "lon": -61.53333333,
-    "file": "",
-    "flagFile": "",
+    "lat": 10.266667,
+    "lon": -61.383333,
+    "file": "Brasão de Princess Town.png",
+    "flagFile": "Bandeira de Princess Town.jpg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/tt/media/coats/princes-town.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:fe221df37bccea91",
+    "alternatives": [
+      {
+        "file": "princes-town.jpg",
+        "commons": "princes-town.jpg"
+      }
+    ]
   },
   {
-    "name": "Dębe, Legionowo County",
-    "region": "Legionowo County",
-    "lat": 10.2,
-    "lon": -61.45,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "La Brea",
-    "region": "Siparia Regional Corporation",
-    "lat": 10.25,
-    "lon": -61.616666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Marabella",
-    "region": "San Fernando",
-    "lat": 10.3,
-    "lon": -61.45,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Maraval",
-    "region": "Diego Martin Regional Corporation",
-    "lat": 10.7,
-    "lon": -61.51666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mount Hope",
-    "region": "San Juan–Laventille",
-    "lat": 10.654035594,
-    "lon": -61.434563656,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mucurapo",
-    "region": "Port of Spain",
-    "lat": 10.6625,
-    "lon": -61.536944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pembroke, Tobago",
+    "name": "Trinidad and Tobago",
     "region": "Trinidad and Tobago",
-    "lat": 11.217,
-    "lon": -60.617,
-    "file": "",
-    "flagFile": "",
+    "lat": 10.666666666,
+    "lon": -61.516666666,
+    "file": "Coat of arms of Trinidad and Tobago (2025).svg",
+    "flagFile": "Flag of Trinidad and Tobago.svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/tt/media/coats/trinidad-and-tobago.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x585:6b50a8f69f89bede",
+    "alternatives": [
+      {
+        "file": "trinidad-and-tobago.jpg",
+        "commons": "trinidad-and-tobago.jpg"
+      }
+    ]
   },
   {
-    "name": "Petit Trou",
-    "region": "Trinidad and Tobago",
-    "lat": 10.833333333,
-    "lon": -60.933333333,
+    "name": "Valencia",
+    "region": "Sangre Grande Regional Corporation",
+    "lat": 10.65,
+    "lon": -61.2,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pigeon Point, Tobago",
-    "region": "Trinidad and Tobago",
-    "lat": 11.172861111,
-    "lon": -60.8385,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q120694234",
-    "region": "Chaguanas",
-    "lat": 10.5651,
-    "lon": -61.396,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q14220982",
-    "region": "Trinidad and Tobago",
-    "lat": 11.155,
-    "lon": -60.84111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q49359968",
-    "region": "Trinidad and Tobago",
-    "lat": 10.653055555,
-    "lon": -61.363055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q5684998",
-    "region": "Trinidad and Tobago",
-    "lat": 10.71666667,
-    "lon": -61.56666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q8332511",
-    "region": "Trinidad and Tobago",
-    "lat": 10.25,
-    "lon": -61.15,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Scarborough",
-    "region": "Saint David County",
-    "lat": 11.183333333,
-    "lon": -60.733333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tacarigua (Trinidad and Tobago)",
-    "region": "Tunapuna–Piarco",
-    "lat": 10.63333333,
-    "lon": -61.36666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Trincity",
-    "region": "Tunapuna–Piarco",
-    "lat": 10.635278,
-    "lon": -61.356111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Williamsville",
-    "region": "Princes Town",
-    "lat": 10.312777777,
-    "lon": -61.383055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/tt/media/coats/valencia.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:486x520:b7695978e55594bc",
+    "alternatives": [
+      {
+        "file": "valencia.alt1.svg",
+        "commons": "valencia.alt1.svg"
+      },
+      {
+        "file": "valencia.alt7.svg",
+        "commons": "valencia.alt7.svg"
+      }
+    ]
   }
 ]

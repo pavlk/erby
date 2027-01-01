@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="640.5" height="603.75" viewBox="-45.25 10.62 640.5 603.75" id="chlum_svate_mari_coa_svg">
+<desc>Coat of arms of Chlum Svate Mari CZ</desc>
+
+<defs><clipPath id="shield_mask">
+ <path id="shield" d="M 275,600 a275,275 0 0,0 275,-275 v-325 h-550 v325 a275,275 0 0,0 275,275 z" /> </clipPath></defs>
+
+<use xlink:href="#shield" fill="#05f" />
+
+<path d="M 275,211 290.44134,253.25481 334.75575,245.5 305.88269,280 334.75575,314.5 290.44134,306.74519 275,349 259.55865,306.74519 215.24425,314.5 244.11731,280 l -28.87306,-34.5 44.3144,7.75481 z" fill="#f00" stroke="#000" stroke-width="3"/>
+
+<g fill="#0a0" stroke="#000" stroke-width="3" clip-path="url(#shield_mask)">
+<path d="M 270,600 L -30,600 C 35,350 215,350 270,600 z" />
+<path d="M 280,600 L 580,600 C 515,350 335,350 280,600 z" />
+<path d="M 450,600 L 100,600 C 175,290 375,290 450,600 z" />
+</g>
+
+<path d="M 195,110 L 190,82 L 197,82 202,95 L 260,95 L 260,37 L 247,32 L 247,25 L 275,30 L 303,25 L 303,32 L 290,37  290,95 L 348,95 L 353,82 L 360,82 L 355,110 L 360,138 L 353,138 L 348,125 L 290,125 L 290,183 L 303,188 L 303,195 L 275,190  L 247,195 L 247,188 L 260,183 L 260,125 L 202,125 L 197,132 L 190,132 L 195,110 z" fill="#f00" stroke="#000" stroke-width="3px" id="cross" />
+
+<use xlink:href="#shield" fill="none" stroke="#000" stroke-width="4px" id="shield_outline" />
+</svg>

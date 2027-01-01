@@ -20,6 +20,7 @@ import WorldMap exposing (CountryPoly, isWorldOrContinent, parsePolys)
 port saveOverrides : E.Value -> Cmd msg
 port saveOverride : { id : String, slug : String, tier : Maybe Int, selectedCoat : Maybe String } -> Cmd msg
 port copyOverridesTsv : String -> Cmd msg
+port setPageTitle : String -> Cmd msg
 port selectByName : (String -> msg) -> Sub msg
 
 main : Program E.Value Model Msg
@@ -58,7 +59,19 @@ init rawFlags =
     ( m0, Cmd.batch [ cmd0, mapCmd ] )
 
 selectPlace : Place -> Model -> ( Model, Cmd Msg )
-selectPlace p model = Media.loadSelectedMedia (GotErb p.name) (GotFlag p.name) (GotWiki p.name True) p model
+selectPlace p model =
+    let
+        ( m1, c1 ) = Media.loadSelectedMedia (GotErb p.name) (GotFlag p.name) (GotWiki p.name True) p model
+        ( m2, c2 ) = Media.preloadAround GotErb GotFlag p (filteredPlaces m1) m1
+    in
+    let
+        titleStr =
+            if isWorldOrContinent model.config.iso2 then
+                p.name ++ " — Erby"
+            else
+                p.name ++ " (" ++ model.config.name ++ ") — Erby"
+    in
+    ( m2, Cmd.batch [ c1, c2, setPageTitle titleStr ] )
 
 update : Msg -> Model -> ( Model, Cmd Msg )
 update msg model =
@@ -94,9 +107,16 @@ update msg model =
         MarkCurrentDuplicate ->
             let
                 oldSel = model.selected
-                activeFile = oldSel.localPath |> Maybe.andThen (\lp -> String.split "/" lp |> List.reverse |> List.head) |> Maybe.withDefault oldSel.file
-                newOvs0 = Dict.insert ("@dup:" ++ model.config.iso2 ++ ":" ++ activeFile) "1" model.overrides
-                remaining = effectiveAlternatives oldSel |> List.filter (\a -> a.file /= activeFile && not (Dict.member ("@dup:" ++ model.config.iso2 ++ ":" ++ a.file) newOvs0))
+                targetHash = oldSel.contentHash |> Maybe.withDefault ""
+                fileOf pl =
+                    pl.localPath
+
+                        |> Maybe.andThen (\lp -> String.split "/" lp |> List.reverse |> List.head)
+                        |> Maybe.withDefault pl.file
+                isTarget pl =
+                    pl.name == oldSel.name || (targetHash /= "" && pl.contentHash == Just targetHash)
+                targets = List.filter isTarget model.places
+                matchCount = List.length targets
                 extRank f =
                     let lf = String.toLower f in
                     if String.endsWith ".svg" lf then 0
@@ -104,30 +124,60 @@ update msg model =
                     else if String.endsWith ".webp" lf then 2
                     else if String.endsWith ".jpg" lf || String.endsWith ".jpeg" lf then 3
                     else 4
-                bestAlt = remaining |> List.indexedMap (\idx a -> ( extRank a.file, idx, a )) |> List.sortBy (\( r, idx, _ ) -> ( r, idx )) |> List.head |> Maybe.map (\( _, _, a ) -> a)
-                slug = normalizeText oldSel.name |> String.replace " " "-"
+                ovsWithDups =
+                    List.foldl
+                        (\pl acc ->
+                            let f = fileOf pl in
+                            if f /= "" then Dict.insert ("@dup:" ++ model.config.iso2 ++ ":" ++ f) "1" acc else acc
+                        )
+                        (if targetHash /= "" then Dict.insert ("@hash:" ++ targetHash) "noisy" model.overrides else model.overrides)
+                        targets
+                findBestAlt pl ovs =
+                    let af = fileOf pl in
+                    effectiveAlternatives pl
+                        |> List.filter (\a -> a.file /= af && not (Dict.member ("@dup:" ++ model.config.iso2 ++ ":" ++ a.file) ovs))
+                        |> List.indexedMap (\idx a -> ( extRank a.file, idx, a ))
+                        |> List.sortBy (\( r, idx, _ ) -> ( r, idx ))
+                        |> List.head
+                        |> Maybe.map (\( _, _, a ) -> a)
+                accRes =
+                    List.foldl
+                        (\pl acc ->
+                            if not (isTarget pl) then
+                                { acc | places = pl :: acc.places }
+                            else
+                                let slug = normalizeText pl.name |> String.replace " " "-" in
+                                case findBestAlt pl acc.ovs of
+                                    Just alt ->
+                                        let
+                                            url = "data/" ++ model.config.iso2 ++ "/media/coats/" ++ alt.file
+                                            nextOvs = Dict.insert pl.name "good" acc.ovs
+                                            nextPl = { pl | localPath = Just url, coatQuality = Just "good" }
+                                        in
+                                        { ovs = nextOvs, places = nextPl :: acc.places, erb = Dict.insert pl.name (Loaded url) acc.erb, cmds = saveOverride { id = pl.name, slug = slug, tier = Just 1, selectedCoat = Just alt.file } :: acc.cmds }
+                                    Nothing ->
+                                        let
+                                            nextOvs = Dict.insert pl.name "noisy" acc.ovs
+                                            nextPl = { pl | localPath = Nothing, coatQuality = Just "noisy" }
+                                        in
+                                        { ovs = nextOvs, places = nextPl :: acc.places, erb = Dict.remove pl.name acc.erb, cmds = saveOverride { id = pl.name, slug = slug, tier = Just 5, selectedCoat = Nothing } :: acc.cmds }
+                        )
+                        { ovs = ovsWithDups, places = [], erb = model.erbCache, cmds = [] }
+                        model.places
+                newPlaces = applyOverrides accRes.ovs (List.reverse accRes.places)
+                newSel = List.filter (\pl -> pl.name == oldSel.name) newPlaces |> List.head |> Maybe.withDefault oldSel
+                toastMsg =
+                    if matchCount > 1 then
+                        Just ("Marked " ++ String.fromInt matchCount ++ " places sharing this duplicate image")
+                    else
+                        model.ruleToast
+                m2 = { model | selected = newSel, places = newPlaces, overrides = accRes.ovs, undoOverrides = Just model.overrides, ruleToast = toastMsg, erbCache = accRes.erb }
             in
-            case bestAlt of
-                Just alt ->
-                    let
-                        url = "data/" ++ model.config.iso2 ++ "/media/coats/" ++ alt.file
-                        newOvs = Dict.insert oldSel.name "good" newOvs0
-                        newSel = { oldSel | localPath = Just url, coatQuality = Just "good" }
-                        newPlaces = applyOverrides newOvs (List.map (\pl -> if pl.name == oldSel.name then newSel else pl) model.places)
-                    in
-                    ( { model | selected = newSel, places = newPlaces, overrides = newOvs, erbCache = Dict.insert oldSel.name (Loaded url) model.erbCache }
-                    , Cmd.batch [ saveOverrides (E.dict identity E.string newOvs), saveOverride { id = oldSel.name, slug = slug, tier = Just 1, selectedCoat = Just alt.file } ]
-                    )
-
-                Nothing ->
-                    let
-                        newOvs = Dict.insert oldSel.name "missing" newOvs0
-                        newSel = { oldSel | localPath = Nothing, coatQuality = Just "missing" }
-                        newPlaces = applyOverrides newOvs (List.map (\pl -> if pl.name == oldSel.name then newSel else pl) model.places)
-                        m2 = { model | selected = newSel, places = newPlaces, overrides = newOvs }
-                        ( m3, cmd ) = selectPlace (selectAfterQuality "missing" oldSel (filteredPlaces model) (filteredPlaces m2)) m2
-                    in
-                    ( m3, Cmd.batch [ cmd, saveOverrides (E.dict identity E.string newOvs), saveOverride { id = oldSel.name, slug = slug, tier = Just 6, selectedCoat = Nothing } ] )
+            if newSel.localPath == Nothing then
+                let ( m3, stepCmd ) = selectPlace (selectAfterQuality "noisy" oldSel (filteredPlaces model) (filteredPlaces m2)) m2 in
+                ( m3, Cmd.batch (stepCmd :: saveOverrides (E.dict identity E.string accRes.ovs) :: accRes.cmds) )
+            else
+                ( m2, Cmd.batch (saveOverrides (E.dict identity E.string accRes.ovs) :: accRes.cmds) )
 
         ChessboardKey action ->
             let slug = normalizeText model.selected.name |> String.replace " " "-"
@@ -206,30 +256,20 @@ update msg model =
         GotResolvedInfoboxErb name (Err _) -> ( { model | erbCache = Dict.insert name (Media.fallbackErbStatus name model.places) model.erbCache }, Cmd.none )
         GotResolvedInfoboxFlag name (Ok url) -> ( { model | flagCache = Dict.insert name (Loaded url) model.flagCache }, Cmd.none )
         GotResolvedInfoboxFlag name (Err _) -> ( { model | flagCache = Dict.insert name (Failed model.config.labels.missingFlag) model.flagCache }, Cmd.none )
-        GotWiki name _ (Ok info) ->
+        GotWiki name True (Ok info) ->
             if String.trim info.intro == "" && model.config.wikiLang /= "en" then
-                ( model, Api.fetchWikiByTitle "en" (GotWiki name False) name )
+                ( model, Api.fetchWikiByTitle model.config.wikiLang (GotWiki name False) name )
             else
                 ( { model | wikiCache = Dict.insert name (Just info) model.wikiCache }, Cmd.none )
+        GotWiki name False (Ok info) ->
+            ( { model | wikiCache = Dict.insert name (Just info) model.wikiCache }, Cmd.none )
         GotWiki name True (Err _) ->
-            let
-                altTitle =
-                    List.filter (\p -> p.name == name) model.places
-                        |> List.head
-                        |> Maybe.map .region
-                        |> Maybe.withDefault ""
-            in
-            if altTitle /= "" && altTitle /= name then
-                ( model, Api.fetchWikiByTitle model.config.wikiLang (GotWiki name False) altTitle )
-            else if model.config.wikiLang /= "en" then
-                ( model, Api.fetchWikiByTitle "en" (GotWiki name False) name )
+            if model.config.wikiLang /= "en" then
+                ( model, Api.fetchWikiByTitle model.config.wikiLang (GotWiki name False) name )
             else
                 ( { model | wikiCache = Dict.insert name Nothing model.wikiCache }, Cmd.none )
         GotWiki name False (Err _) ->
-            if model.config.wikiLang /= "en" then
-                ( model, Api.fetchWikiByTitle "en" (GotWiki name False) name )
-            else
-                ( { model | wikiCache = Dict.insert name Nothing model.wikiCache }, Cmd.none )
+            ( { model | wikiCache = Dict.insert name Nothing model.wikiCache }, Cmd.none )
 
 tierNumber : String -> Int
 tierNumber q =

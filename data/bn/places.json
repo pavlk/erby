@@ -1,122 +1,5 @@
 [
   {
-    "name": "Brunei",
-    "region": "Brunei",
-    "lat": 4.4,
-    "lon": 114.566667,
-    "file": "Emblem of Brunei.svg",
-    "flagFile": "Flag of Brunei.svg",
-    "tier": "village",
-    "localPath": "data/bn/media/coats/brunei.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:12eba1e008c8920f",
-    "alternatives": [
-      {
-        "file": "brunei.svg",
-        "commons": "Emblem of Brunei.svg"
-      },
-      {
-        "file": "brunei.alt1.svg",
-        "commons": "Symbol_category_class.svg"
-      },
-      {
-        "file": "brunei.alt2.svg",
-        "commons": "Wikinews-logo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kampong Sungai Duhon",
-    "region": "Mukim Kuala Belait",
-    "lat": 4.566666666,
-    "lon": 114.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bn/media/coats/kampong-sungai-duhon.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d1b58eea9adc88a7",
-    "alternatives": [
-      {
-        "file": "kampong-sungai-duhon.svg",
-        "commons": "kampong-sungai-duhon.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kerahiban Saudara Lelaki Kecil",
-    "region": "Brunei",
-    "lat": 41.898046132,
-    "lon": 12.445600596,
-    "file": "Franciscan Order - Heraldry.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bn/media/coats/kerahiban-saudara-lelaki-kecil.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:bf20c67237f9792f",
-    "alternatives": [
-      {
-        "file": "kerahiban-saudara-lelaki-kecil.svg",
-        "commons": "Franciscan Order - Heraldry.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lumut",
-    "region": "Mukim Liang",
-    "lat": 4.655544342,
-    "lon": 114.433665279,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bn/media/coats/lumut.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06a124754e37252e",
-    "alternatives": [
-      {
-        "file": "lumut.svg",
-        "commons": "Wikispecies-logo.svg"
-      },
-      {
-        "file": "lumut.alt1.svg",
-        "commons": "Wiktionary-logo-en-v2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mentiri",
-    "region": "Brunei",
-    "lat": 4.968111111,
-    "lon": 115.025694444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/bn/media/coats/mentiri.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d1b58eea9adc88a7",
-    "alternatives": [
-      {
-        "file": "mentiri.svg",
-        "commons": "mentiri.svg"
-      }
-    ]
-  },
-  {
     "name": "Kuala Belait",
     "region": "Mukim Kuala Belait",
     "lat": 4.5828,
@@ -133,7 +16,7 @@
     "alternatives": []
   },
   {
-    "name": "Pekan Muara",
+    "name": "Muara Town",
     "region": "Mukim Serasa",
     "lat": 5.0268,
     "lon": 115.0693,
@@ -149,7 +32,7 @@
     "alternatives": []
   },
   {
-    "name": "Pekan Seria",
+    "name": "Seria",
     "region": "Mukim Seria",
     "lat": 4.614166666,
     "lon": 114.330277777,
@@ -166,7 +49,7 @@
   },
   {
     "name": "Bandar Seri Begawan",
-    "region": "Daerah Brunei dan Muara",
+    "region": "Brunei-Muara District",
     "lat": 4.916666666,
     "lon": 114.916666666,
     "file": "",
@@ -181,56 +64,8 @@
     "alternatives": []
   },
   {
-    "name": "Berakas Town",
-    "region": "Brunei",
-    "lat": 4.95,
-    "lon": 114.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kampong Ayer",
-    "region": "Daerah Brunei dan Muara",
-    "lat": 4.8825,
-    "lon": 114.9425,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "North East Metropolitan Area of Brunei",
-    "region": "Brunei",
-    "lat": 4.95,
-    "lon": 114.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Pekan Tutong",
-    "region": "Daerah Tutong",
+    "name": "Tutong",
+    "region": "Tutong District",
     "lat": 4.806666666,
     "lon": 114.659166666,
     "file": "",
@@ -245,115 +80,74 @@
     "alternatives": []
   },
   {
-    "name": "Q16531957",
+    "name": "Brunei",
     "region": "Brunei",
-    "lat": 4.66556,
-    "lon": 115.046,
-    "file": "",
-    "flagFile": "",
+    "lat": 4.4,
+    "lon": 114.566667,
+    "file": "Emblem of Brunei.svg",
+    "flagFile": "Flag of Brunei.svg",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/bn/media/coats/brunei.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e75841cffb78010f",
+    "alternatives": [
+      {
+        "file": "brunei.alt1.svg",
+        "commons": "brunei.alt1.svg"
+      },
+      {
+        "file": "brunei.svg",
+        "commons": "brunei.svg"
+      }
+    ]
   },
   {
-    "name": "Q16534037",
+    "name": "Kerahiban Saudara Lelaki Kecil",
     "region": "Brunei",
-    "lat": 4.6825,
-    "lon": 115.043,
-    "file": "",
+    "lat": 41.898046132,
+    "lon": 12.445600596,
+    "file": "Franciscan Order - Heraldry.svg",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:bf20c67237f9792f",
+    "alternatives": [
+      {
+        "file": "kerahiban-saudara-lelaki-kecil.svg",
+        "commons": "kerahiban-saudara-lelaki-kecil.svg"
+      }
+    ]
   },
   {
-    "name": "Q16534225",
-    "region": "Brunei",
-    "lat": 4.65194,
-    "lon": 115.052,
+    "name": "Lumut",
+    "region": "Mukim Liang",
+    "lat": 4.655544342,
+    "lon": 114.433665279,
     "file": "",
     "flagFile": "",
     "tier": "village",
     "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q16593683",
-    "region": "Brunei",
-    "lat": 4.6975,
-    "lon": 115.046,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q16600879",
-    "region": "Brunei",
-    "lat": 4.62222,
-    "lon": 115.107,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Rasau",
-    "region": "Brunei",
-    "lat": 4.566666666,
-    "lon": 114.183333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tungku",
-    "region": "Brunei",
-    "lat": 4.923833333,
-    "lon": 114.889861111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:06a124754e37252e",
+    "alternatives": [
+      {
+        "file": "lumut.svg",
+        "commons": "lumut.svg"
+      },
+      {
+        "file": "lumut.alt1.svg",
+        "commons": "lumut.alt1.svg"
+      }
+    ]
   }
 ]

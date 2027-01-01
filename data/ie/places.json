@@ -1,24 +1,19 @@
 [
   {
-    "name": "Blackrock",
+    "name": "Cork",
     "region": "Republic of Ireland",
-    "lat": 53.3015,
-    "lon": -6.1778,
-    "file": "",
-    "flagFile": "",
+    "lat": 51.9,
+    "lon": -8.473055555,
+    "file": "Cork (Ireland) coat of arms.svg",
+    "flagFile": "Colours of Cork.svg",
     "tier": "town",
-    "localPath": "data/ie/media/coats/blackrock.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
+    "localPath": "data/ie/media/coats/cork.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:89a1ca9cb65db351",
-    "alternatives": [
-      {
-        "file": "blackrock.svg",
-        "commons": "blackrock.svg"
-      }
-    ]
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9a583997d1b1fcec",
+    "alternatives": []
   },
   {
     "name": "Donegal",
@@ -42,6 +37,22 @@
     ]
   },
   {
+    "name": "Dublin",
+    "region": "Republic of Ireland",
+    "lat": 53.349722222,
+    "lon": -6.260277777,
+    "file": "Coat-of-arms-of-Dublin.svg",
+    "flagFile": "IRL Dublin flag.svg",
+    "tier": "town",
+    "localPath": "data/ie/media/coats/dublin.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:186200749afcfbd4",
+    "alternatives": []
+  },
+  {
     "name": "Galway",
     "region": "Republic of Ireland",
     "lat": 53.2719,
@@ -59,27 +70,6 @@
       {
         "file": "galway.svg",
         "commons": "galway.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kilkenny",
-    "region": "Republic of Ireland",
-    "lat": 52.650555555,
-    "lon": -7.251388888,
-    "file": "COA IRL Kilkenny City.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ie/media/coats/kilkenny.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:019a2044e323d23b",
-    "alternatives": [
-      {
-        "file": "kilkenny.svg",
-        "commons": "kilkenny.svg"
       }
     ]
   },
@@ -105,23 +95,254 @@
     ]
   },
   {
-    "name": "An Caladh",
+    "name": "Annacotty",
     "region": "Republic of Ireland",
-    "lat": 53.9718,
-    "lon": -9.03639,
+    "lat": 52.668888888,
+    "lon": -8.530555555,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ie/media/coats/an-caladh.svg",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c70907b2e62df4d9",
+    "alternatives": [
+      {
+        "file": "annacotty.svg",
+        "commons": "IRL_COA_Limerick.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ashford",
+    "region": "Republic of Ireland",
+    "lat": 53.00992,
+    "lon": -6.11309,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:751a88212c2dc24e",
+    "alternatives": [
+      {
+        "file": "ashford.svg",
+        "commons": "Coat_of_Arms_of_Borough_of_Ashford.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ballynanty",
+    "region": "Republic of Ireland",
+    "lat": 52.666666666,
+    "lon": -8.633333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c70907b2e62df4d9",
+    "alternatives": [
+      {
+        "file": "ballynanty.svg",
+        "commons": "IRL_COA_Limerick.svg"
+      }
+    ]
+  },
+  {
+    "name": "Baltimore",
+    "region": "Republic of Ireland",
+    "lat": 51.483333333,
+    "lon": -9.366666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:97fbc7679caf6811",
+    "alternatives": [
+      {
+        "file": "baltimore.svg",
+        "commons": "Seal_of_Baltimore%2C_Maryland.svg"
+      }
+    ]
+  },
+  {
+    "name": "Beaumont",
+    "region": "Republic of Ireland",
+    "lat": 53.391,
+    "lon": -6.241,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/beaumont.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "alternatives": [
+      {
+        "file": "beaumont.svg",
+        "commons": "Dublin_crest.svg"
+      }
+    ]
+  },
+  {
+    "name": "Belfield",
+    "region": "Republic of Ireland",
+    "lat": 53.306801,
+    "lon": -6.21882,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/belfield.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "alternatives": [
+      {
+        "file": "belfield.svg",
+        "commons": "Dublin_crest.svg"
+      }
+    ]
+  },
+  {
+    "name": "Blanchardstown",
+    "region": "Republic of Ireland",
+    "lat": 53.386944444,
+    "lon": -6.38,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/blanchardstown.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "alternatives": [
+      {
+        "file": "blanchardstown.svg",
+        "commons": "Dublin_crest.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bluebell",
+    "region": "Republic of Ireland",
+    "lat": 53.19,
+    "lon": -6.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/bluebell.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "alternatives": [
+      {
+        "file": "bluebell.svg",
+        "commons": "Dublin_crest.svg"
+      }
+    ]
+  },
+  {
+    "name": "Boston",
+    "region": "Republic of Ireland",
+    "lat": 53.03083333,
+    "lon": -8.93166667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/boston.svg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ea6d06fe21600665",
+    "contentHash": "svg:SVG:44fa5830e51eca07",
     "alternatives": [
       {
-        "file": "an-caladh.svg",
-        "commons": "an-caladh.svg"
+        "file": "boston.svg",
+        "commons": "Seal_of_Boston%2C_Massachusetts.svg"
+      }
+    ]
+  },
+  {
+    "name": "Bridgetown",
+    "region": "Republic of Ireland",
+    "lat": 52.245666,
+    "lon": -6.548788,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c518896d81f7a4be",
+    "alternatives": [
+      {
+        "file": "bridgetown.svg",
+        "commons": "Coat_of_arms_of_Bridgetown%2C_Barbados.svg"
+      }
+    ]
+  },
+  {
+    "name": "Broadstone",
+    "region": "Republic of Ireland",
+    "lat": 53.35,
+    "lon": -6.266666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/broadstone.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "alternatives": [
+      {
+        "file": "broadstone.svg",
+        "commons": "Dublin_crest.svg"
+      }
+    ]
+  },
+  {
+    "name": "Cabra",
+    "region": "Republic of Ireland",
+    "lat": 53.365714,
+    "lon": -6.290789,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/cabra.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "alternatives": [
+      {
+        "file": "cabra.svg",
+        "commons": "Dublin_crest.svg"
       }
     ]
   },
@@ -147,6 +368,27 @@
     ]
   },
   {
+    "name": "Camp",
+    "region": "Republic of Ireland",
+    "lat": 52.21666667,
+    "lon": -9.91666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/camp.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:ea64cce9b16ca97b",
+    "alternatives": [
+      {
+        "file": "camp.svg",
+        "commons": "Coat_of_Arms_of_Campezo-Montaña_Alavesa_Cuadrilla.svg"
+      }
+    ]
+  },
+  {
     "name": "Castletroy",
     "region": "Republic of Ireland",
     "lat": 52.667038888,
@@ -168,23 +410,426 @@
     ]
   },
   {
-    "name": "Harold's Cross",
+    "name": "Charlestown",
     "region": "Republic of Ireland",
-    "lat": 53.326388888,
-    "lon": -6.294722222,
+    "lat": 53.9642,
+    "lon": -8.7942,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ie/media/coats/harold-s-cross.svg",
+    "localPath": "data/ie/media/coats/charlestown.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:920c35911c597b55",
+    "alternatives": [
+      {
+        "file": "charlestown.svg",
+        "commons": "Coat_of_Arms_of_Charlestown,_RI.svg"
+      }
+    ]
+  },
+  {
+    "name": "Churchill",
+    "region": "Republic of Ireland",
+    "lat": 54.989722222,
+    "lon": -7.893333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:89a1ca9cb65db351",
+    "contentHash": "svg:SVG:69e565a1529c04fc",
     "alternatives": [
       {
-        "file": "harold-s-cross.svg",
-        "commons": "harold-s-cross.svg"
+        "file": "churchill.svg",
+        "commons": "Emblem-money.svg"
+      }
+    ]
+  },
+  {
+    "name": "Coolock",
+    "region": "Republic of Ireland",
+    "lat": 53.383333333,
+    "lon": -6.2,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/coolock.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "alternatives": [
+      {
+        "file": "coolock.svg",
+        "commons": "Dublin_crest.svg"
+      }
+    ]
+  },
+  {
+    "name": "Cross",
+    "region": "Republic of Ireland",
+    "lat": 53.5444,
+    "lon": -9.2167,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/cross.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:660851987681a4db",
+    "alternatives": [
+      {
+        "file": "cross.svg",
+        "commons": "Coa_Illustration_Cross_Of_St_Catherine.svg"
+      }
+    ]
+  },
+  {
+    "name": "Decies-without-Drum",
+    "region": "Republic of Ireland",
+    "lat": 52.148645,
+    "lon": -7.5847532,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/decies-without-drum.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1b8329564a259677",
+    "alternatives": [
+      {
+        "file": "decies-without-drum.svg",
+        "commons": "Coat_of_arms_of_Ireland.svg"
+      }
+    ]
+  },
+  {
+    "name": "Derry",
+    "region": "Republic of Ireland",
+    "lat": 51.58,
+    "lon": -9.05774,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/derry.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3599ba6e1b5eb8ab",
+    "alternatives": [
+      {
+        "file": "derry.svg",
+        "commons": "Londonderry_COA.svg"
+      }
+    ]
+  },
+  {
+    "name": "Drom",
+    "region": "Republic of Ireland",
+    "lat": 52.7675,
+    "lon": -7.89638889,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/drom.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:75fdda22a6776a36",
+    "alternatives": [
+      {
+        "file": "drom.svg",
+        "commons": "Blason_d%C3%A9partement_fr_Ain.svg"
+      }
+    ]
+  },
+  {
+    "name": "Emil",
+    "region": "Republic of Ireland",
+    "lat": 52.32136,
+    "lon": -7.28281,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/emil.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:abd72b815984d83e",
+    "alternatives": [
+      {
+        "file": "emil.svg",
+        "commons": "Coat_of_Arms_of_Emilia_Márquez_de_la_Plata.svg"
+      }
+    ]
+  },
+  {
+    "name": "Enfield",
+    "region": "Republic of Ireland",
+    "lat": 53.414,
+    "lon": -6.83,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3cf57d6e42d2e909",
+    "alternatives": [
+      {
+        "file": "enfield.svg",
+        "commons": "Seal_of_Enfield,_Massachusetts.svg"
+      }
+    ]
+  },
+  {
+    "name": "Glen",
+    "region": "Republic of Ireland",
+    "lat": 54.646944444,
+    "lon": -8.177777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/glen.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:504d90ad0019d7ce",
+    "alternatives": [
+      {
+        "file": "glen.alt1.svg",
+        "commons": "Seal_of_Glenn_County,_California.svg"
+      },
+      {
+        "file": "glen.jpg",
+        "commons": "IRL_Glenealy_COA.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Gorey",
+    "region": "Republic of Ireland",
+    "lat": 52.676902,
+    "lon": -6.291733,
+    "file": "IRL Gorey COA ver2.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/gorey.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5b99ea63fef2f3c5",
+    "alternatives": [
+      {
+        "file": "gorey.svg",
+        "commons": "IRL Gorey COA ver2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Grangegorman",
+    "region": "Republic of Ireland",
+    "lat": 53.354793,
+    "lon": -6.278158,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/grangegorman.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "alternatives": [
+      {
+        "file": "grangegorman.svg",
+        "commons": "Dublin_crest.svg"
+      }
+    ]
+  },
+  {
+    "name": "Hollywood",
+    "region": "Republic of Ireland",
+    "lat": 53.09056,
+    "lon": -6.601956,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:e53466a83812ecfc",
+    "alternatives": [
+      {
+        "file": "hollywood.svg",
+        "commons": "Seal_of_Hollywood,_Florida.svg"
+      }
+    ]
+  },
+  {
+    "name": "Inch",
+    "region": "Republic of Ireland",
+    "lat": 52.676902,
+    "lon": -6.291733,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/inch.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:dd73a7e2928f7762",
+    "alternatives": [
+      {
+        "file": "inch.svg",
+        "commons": "Emblem_of_Incheon-bu.svg"
+      }
+    ]
+  },
+  {
+    "name": "Irishtown",
+    "region": "Republic of Ireland",
+    "lat": 52.65677778,
+    "lon": -7.25714444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/irishtown.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "alternatives": [
+      {
+        "file": "irishtown.svg",
+        "commons": "Dublin_crest.svg"
+      }
+    ]
+  },
+  {
+    "name": "Keel",
+    "region": "Republic of Ireland",
+    "lat": 53.9667,
+    "lon": -10.0833,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d7e3fd644259ba7c",
+    "alternatives": [
+      {
+        "file": "keel.svg",
+        "commons": "Seal_of_Keelung.svg"
+      }
+    ]
+  },
+  {
+    "name": "Lagore",
+    "region": "Republic of Ireland",
+    "lat": 53.51498,
+    "lon": -6.50706,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/lagore.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1b8329564a259677",
+    "alternatives": [
+      {
+        "file": "lagore.svg",
+        "commons": "Coat_of_arms_of_Ireland.svg"
+      }
+    ]
+  },
+  {
+    "name": "Legan",
+    "region": "Republic of Ireland",
+    "lat": 53.61667,
+    "lon": -7.61667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/legan.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:31b13daf24473a0e",
+    "alternatives": [
+      {
+        "file": "legan.svg",
+        "commons": "Coat_of_Arms_of_Leganés.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mahon",
+    "region": "Republic of Ireland",
+    "lat": 51.8894,
+    "lon": -8.3948,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/mahon.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:0dcbe3b79cb5710e",
+    "alternatives": [
+      {
+        "file": "mahon.svg",
+        "commons": "Coat_of_Arms_of_Port_Mahon.svg"
+      }
+    ]
+  },
+  {
+    "name": "Mayo",
+    "region": "Republic of Ireland",
+    "lat": 53.75,
+    "lon": -9.1167,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/mayo.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:176a87c4053c8781",
+    "alternatives": [
+      {
+        "file": "mayo.svg",
+        "commons": "Seal_of_Mayotte.svg"
       }
     ]
   },
@@ -210,6 +855,27 @@
     ]
   },
   {
+    "name": "Montpelier",
+    "region": "Republic of Ireland",
+    "lat": 52.75,
+    "lon": -8.5,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/montpelier.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c0a9e5681e469560",
+    "alternatives": [
+      {
+        "file": "montpelier.svg",
+        "commons": "Seal_of_Montpelier,_Vermont.svg"
+      }
+    ]
+  },
+  {
     "name": "Moyross",
     "region": "Republic of Ireland",
     "lat": 52.68198,
@@ -231,23 +897,530 @@
     ]
   },
   {
-    "name": "Rockbrook",
+    "name": "Nad",
     "region": "Republic of Ireland",
-    "lat": 53.25,
-    "lon": -6.3,
+    "lat": 52.068333333,
+    "lon": -8.835,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ie/media/coats/rockbrook.svg",
+    "localPath": null,
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:89a1ca9cb65db351",
+    "contentHash": "svg:SVG:6516eee0cd99be25",
     "alternatives": [
       {
-        "file": "rockbrook.svg",
-        "commons": "rockbrook.svg"
+        "file": "nad.svg",
+        "commons": "Emblem_of_Nadasaki,_Okayama_(1959–2005).svg"
+      }
+    ]
+  },
+  {
+    "name": "Newport",
+    "region": "Republic of Ireland",
+    "lat": 52.71,
+    "lon": -8.407,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/newport.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:4b32f29be3349d2b",
+    "alternatives": [
+      {
+        "file": "newport.svg",
+        "commons": "Seal_of_Newport,_Rhode_Island.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ongar",
+    "region": "Republic of Ireland",
+    "lat": 53.395555555,
+    "lon": -6.439722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/ongar.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:feb6e7392df9eb11",
+    "alternatives": [
+      {
+        "file": "ongar.svg",
+        "commons": "Dublin_crest.svg"
+      }
+    ]
+  },
+  {
+    "name": "Ovens",
+    "region": "Republic of Ireland",
+    "lat": 51.878,
+    "lon": -8.665,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:dfea7f1400001eab",
+    "alternatives": [
+      {
+        "file": "ovens.svg",
+        "commons": "Foodlogo2.svg"
+      }
+    ]
+  },
+  {
+    "name": "Portobello",
+    "region": "Republic of Ireland",
+    "lat": 53.32926,
+    "lon": -6.270426,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/portobello.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:fecb38400cd926c5",
+    "alternatives": [
+      {
+        "file": "portobello.svg",
+        "commons": "Coat_of_Arms_of_Portobello,_The_Book_of_Public_Arms,_1915.svg"
+      }
+    ]
+  },
+  {
+    "name": "Quin",
+    "region": "Republic of Ireland",
+    "lat": 52.8183,
+    "lon": -8.86535833,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/quin.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:871c2da0542ea935",
+    "alternatives": [
+      {
+        "file": "quin.svg",
+        "commons": "Seal_of_Quincy,_Massachusetts.svg"
+      }
+    ]
+  },
+  {
+    "name": "Rush",
+    "region": "Republic of Ireland",
+    "lat": 53.521788,
+    "lon": -6.089087,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/rush.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:b625ee43e6d5e83d",
+    "alternatives": [
+      {
+        "file": "rush.svg",
+        "commons": "Coat_of_Arms_of_Rushen_Abbey.svg"
+      }
+    ]
+  },
+  {
+    "name": "Spa",
+    "region": "Republic of Ireland",
+    "lat": 52.28333,
+    "lon": -9.78333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/spa.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:7991fdc34463366c",
+    "alternatives": [
+      {
+        "file": "spa.svg",
+        "commons": "Emblem_of_Space_Base_Delta_1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Stonetown",
+    "region": "Republic of Ireland",
+    "lat": 53.9644,
+    "lon": -6.60028,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:6519c6d9bc4d5c9c",
+    "alternatives": [
+      {
+        "file": "stonetown.svg",
+        "commons": "World_Heritage_Logo_global.svg"
+      }
+    ]
+  },
+  {
+    "name": "Tang",
+    "region": "Republic of Ireland",
+    "lat": 53.536,
+    "lon": -7.793,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3483e90e0f77daad",
+    "alternatives": [
+      {
+        "file": "tang.svg",
+        "commons": "Emblem_of_Tango,_Kyoto_(1957–2004).svg"
+      }
+    ]
+  },
+  {
+    "name": "Tuam",
+    "region": "Republic of Ireland",
+    "lat": 53.5167,
+    "lon": -8.85,
+    "file": "Tuam Coat of Arms.svg",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/tuam.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:c2b32d455f52370b",
+    "alternatives": [
+      {
+        "file": "tuam.svg",
+        "commons": "Tuam Coat of Arms.svg"
+      }
+    ]
+  },
+  {
+    "name": "Tullogher",
+    "region": "Republic of Ireland",
+    "lat": 52.42963889,
+    "lon": -7.05544444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/tullogher.svg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:1b8329564a259677",
+    "alternatives": [
+      {
+        "file": "tullogher.svg",
+        "commons": "Coat_of_arms_of_Ireland.svg"
+      }
+    ]
+  },
+  {
+    "name": "Youghal",
+    "region": "Republic of Ireland",
+    "lat": 51.951671,
+    "lon": -7.845612,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/youghal.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:a22bb25d72051472",
+    "alternatives": [
+      {
+        "file": "youghal.alt1.svg",
+        "commons": "Coat_of_Arms_of_Youghal,_The_Book_of_Public_Arms,_1915.svg"
+      },
+      {
+        "file": "youghal.jpg",
+        "commons": "Municipal_Seal_of_Youghal_1527.png"
+      }
+    ]
+  },
+  {
+    "name": "Fatima",
+    "region": "Republic of Ireland",
+    "lat": 53.338317842,
+    "lon": -6.292845649,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ie/media/coats/fatima.alt1.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:52341ca3d188e66a",
+    "alternatives": [
+      {
+        "file": "fatima.alt1.jpg",
+        "commons": "Ghadir_logo.png"
+      },
+      {
+        "file": "fatima.jpg",
+        "commons": "Seal_of_Fatima_Ⅰ.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Littleton",
+    "region": "Republic of Ireland",
+    "lat": 52.639444444,
+    "lon": -7.738055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/littleton.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:3b6e9362b1213790",
+    "alternatives": [
+      {
+        "file": "littleton.jpg",
+        "commons": "Seal_of_Littleton,_Massachusetts.png"
+      }
+    ]
+  },
+  {
+    "name": "Milford",
+    "region": "Republic of Ireland",
+    "lat": 52.340833333,
+    "lon": -8.855555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/milford.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:51c4e2793797631f",
+    "alternatives": [
+      {
+        "file": "milford.jpg",
+        "commons": "Seal_of_Milford,_Massachusetts.png"
+      }
+    ]
+  },
+  {
+    "name": "Raheens",
+    "region": "Republic of Ireland",
+    "lat": 53.8518,
+    "lon": -9.35258,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/raheens.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:d6aa3109420886d8",
+    "alternatives": [
+      {
+        "file": "raheens.jpg",
+        "commons": "Raheens_crest.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Williamstown",
+    "region": "Republic of Ireland",
+    "lat": 53.683333333,
+    "lon": -8.583333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/williamstown.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x600:a44fe3b8d2a3392e",
+    "alternatives": [
+      {
+        "file": "williamstown.jpg",
+        "commons": "Seal_of_Williamstown,_Massachusetts.png"
+      }
+    ]
+  },
+  {
+    "name": "Blackrock",
+    "region": "Republic of Ireland",
+    "lat": 53.3015,
+    "lon": -6.1778,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ie/media/coats/blackrock.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:36091b989a35a066",
+    "alternatives": [
+      {
+        "file": "blackrock.jpg",
+        "commons": "blackrock.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kilkenny",
+    "region": "Republic of Ireland",
+    "lat": 52.650555555,
+    "lon": -7.251388888,
+    "file": "COA IRL Kilkenny City.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ie/media/coats/kilkenny.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:431x520:013aacfa765a4358",
+    "alternatives": [
+      {
+        "file": "kilkenny.jpg",
+        "commons": "kilkenny.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Waterford",
+    "region": "Republic of Ireland",
+    "lat": 52.2583,
+    "lon": -7.119,
+    "file": "Waterford coa.png",
+    "flagFile": "Flag of County Waterford.svg",
+    "tier": "town",
+    "localPath": "data/ie/media/coats/waterford.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:420x520:212798c66db799d1",
+    "alternatives": [
+      {
+        "file": "waterford.jpg",
+        "commons": "waterford.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ardee",
+    "region": "Republic of Ireland",
+    "lat": 53.855362,
+    "lon": -6.537895,
+    "file": "Ardee Coat of Arms.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/ardee.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:600x493:e0d2f2fb6bf9ad05",
+    "alternatives": []
+  },
+  {
+    "name": "Ardnaree",
+    "region": "Republic of Ireland",
+    "lat": 54.1055,
+    "lon": -9.14675,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/ardnaree.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:545x600:f20179e1bf2f60dc",
+    "alternatives": [
+      {
+        "file": "ardnaree.jpg",
+        "commons": "Ballina_Coat_of_Arms.png"
+      }
+    ]
+  },
+  {
+    "name": "Arklow",
+    "region": "Republic of Ireland",
+    "lat": 52.7941,
+    "lon": -6.1649,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/arklow.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x586:b35a594dcb3971dd",
+    "alternatives": [
+      {
+        "file": "arklow.jpg",
+        "commons": "Arklow%2C_County_Wicklow_COA.png"
+      }
+    ]
+  },
+  {
+    "name": "Balbriggan",
+    "region": "Republic of Ireland",
+    "lat": 53.608611111,
+    "lon": -6.183055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/balbriggan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x583:bb826e02f913468c",
+    "alternatives": [
+      {
+        "file": "balbriggan.jpg",
+        "commons": "Coat_of_arms_of_Balbriggan%2C_County_Dublin.png"
       }
     ]
   },
@@ -264,7 +1437,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:301x520:8698086759ca2137",
     "alternatives": [
       {
         "file": "ballindine.jpg",
@@ -285,11 +1458,53 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:301x520:8698086759ca2137",
     "alternatives": [
       {
         "file": "ballintubber.jpg",
         "commons": "ballintubber.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ballybay",
+    "region": "Republic of Ireland",
+    "lat": 54.129444444,
+    "lon": -6.903055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/ballybay.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:588x600:9927be9cb30f62ad",
+    "alternatives": [
+      {
+        "file": "ballybay.jpg",
+        "commons": "Coat_of_arms_of_Ballybay%2C_Monaghan.png"
+      }
+    ]
+  },
+  {
+    "name": "Banagher",
+    "region": "Republic of Ireland",
+    "lat": 53.183333,
+    "lon": -7.983333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/banagher.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:520x349:5e5d6e6e96c0f18f",
+    "alternatives": [
+      {
+        "file": "banagher.jpg",
+        "commons": "banagher.jpg"
       }
     ]
   },
@@ -306,11 +1521,78 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:735x800:f5242c03be3f7781",
+    "contentHash": "jpg:477x520:8a2cfd849f3dc3b2",
     "alternatives": [
       {
         "file": "bandon.jpg",
         "commons": "bandon.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Bantry",
+    "region": "Republic of Ireland",
+    "lat": 51.679794,
+    "lon": -9.45322,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/bantry.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x450:07199c11af9c22e4",
+    "alternatives": [
+      {
+        "file": "bantry.jpg",
+        "commons": "French_armada_anchor_in_Bantry.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Belmont",
+    "region": "Republic of Ireland",
+    "lat": 53.255,
+    "lon": -7.893611111,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/belmont.alt1.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:584x600:bc74457e3a682c9e",
+    "alternatives": [
+      {
+        "file": "belmont.alt1.jpg",
+        "commons": "Seal_of_Belmont,_Massachusetts.png"
+      },
+      {
+        "file": "belmont.jpg",
+        "commons": "Seal_of_Belmont,_California.png"
+      }
+    ]
+  },
+  {
+    "name": "Bray",
+    "region": "Republic of Ireland",
+    "lat": 53.201388888,
+    "lon": -6.110833333,
+    "file": "Bray COA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/bray.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:510x600:0b00bf9dac2db8a4",
+    "alternatives": [
+      {
+        "file": "bray.jpg",
+        "commons": "Bray COA.png"
       }
     ]
   },
@@ -327,11 +1609,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:773x800:cb8dbdb02c8c6362",
+    "contentHash": "jpg:502x520:e5eafe66e096d941",
     "alternatives": [
       {
         "file": "buncrana.jpg",
         "commons": "buncrana.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Castlebar",
+    "region": "Republic of Ireland",
+    "lat": 53.8608,
+    "lon": -9.2988,
+    "file": "Coat of arms of Castlebar.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/castlebar.alt1.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:565x600:5376a58f8b0f8e4c",
+    "alternatives": [
+      {
+        "file": "castlebar.alt1.jpg",
+        "commons": "Castlebar_Coat_of_Arms.png"
+      },
+      {
+        "file": "castlebar.jpg",
+        "commons": "Coat of arms of Castlebar.png"
       }
     ]
   },
@@ -348,11 +1655,95 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:301x520:8698086759ca2137",
     "alternatives": [
       {
         "file": "ceathru-thaidhg.jpg",
         "commons": "ceathru-thaidhg.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dungarvan",
+    "region": "Republic of Ireland",
+    "lat": 52.5867,
+    "lon": -7.09533,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/dungarvan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:600x574:b84a4c9b819ffec9",
+    "alternatives": [
+      {
+        "file": "dungarvan.jpg",
+        "commons": "Dungarvan%2C_County_Waterford_Coat_of_Arms.png"
+      }
+    ]
+  },
+  {
+    "name": "Edenderry",
+    "region": "Republic of Ireland",
+    "lat": 53.345,
+    "lon": -7.05116,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/edenderry.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:546x600:5222b439f5373481",
+    "alternatives": [
+      {
+        "file": "edenderry.jpg",
+        "commons": "Edenderry_Coat_of_Arms.png"
+      }
+    ]
+  },
+  {
+    "name": "Fermoy",
+    "region": "Republic of Ireland",
+    "lat": 52.142022,
+    "lon": -8.276138,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/fermoy.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:570x600:85f43521031b056d",
+    "alternatives": [
+      {
+        "file": "fermoy.jpg",
+        "commons": "Coat_of_Arms_of_Fermoy%2C_County_Cork.png"
+      }
+    ]
+  },
+  {
+    "name": "Glenealy",
+    "region": "Republic of Ireland",
+    "lat": 52.966666666,
+    "lon": -6.15,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/glenealy.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:445x600:a1e3c22b800c2321",
+    "alternatives": [
+      {
+        "file": "glenealy.jpg",
+        "commons": "IRL_Glenealy_COA.jpg"
       }
     ]
   },
@@ -369,11 +1760,78 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:301x520:8698086759ca2137",
     "alternatives": [
       {
         "file": "glenhest.jpg",
         "commons": "glenhest.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Harold's Cross",
+    "region": "Republic of Ireland",
+    "lat": 53.326388888,
+    "lon": -6.294722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/harold-s-cross.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:36091b989a35a066",
+    "alternatives": [
+      {
+        "file": "harold-s-cross.jpg",
+        "commons": "harold-s-cross.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Hospital",
+    "region": "Republic of Ireland",
+    "lat": 52.473611111,
+    "lon": -8.431944444,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/hospital.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:573x600:33ead04b80ec0f96",
+    "alternatives": [
+      {
+        "file": "hospital.jpg",
+        "commons": "Seal_of_Hospital_Corpsman_Basic.png"
+      },
+      {
+        "file": "hospital.alt1.jpg",
+        "commons": "Seal_of_Hospitallers.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kilkee",
+    "region": "Republic of Ireland",
+    "lat": 52.684,
+    "lon": -9.65,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/kilkee.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:552x600:783adccc236d6d53",
+    "alternatives": [
+      {
+        "file": "kilkee.jpg",
+        "commons": "Kilkee_coat_of_arms.png"
       }
     ]
   },
@@ -390,11 +1848,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:301x520:8698086759ca2137",
     "alternatives": [
       {
         "file": "killala.jpg",
         "commons": "killala.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kilmaine",
+    "region": "Republic of Ireland",
+    "lat": 53.5833,
+    "lon": -9.1167,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/kilmaine.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:471x600:2943e780a2c786ac",
+    "alternatives": [
+      {
+        "file": "kilmaine.jpg",
+        "commons": "KilmainelogoB.jpg"
       }
     ]
   },
@@ -411,11 +1890,53 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:737x800:ae65af4baf35958f",
+    "contentHash": "jpg:478x520:553735a8358a289b",
     "alternatives": [
       {
         "file": "kilrush.jpg",
         "commons": "kilrush.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kiltyclogher",
+    "region": "Republic of Ireland",
+    "lat": 54.3583,
+    "lon": -8.0367,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x449:2616ce338224ecd9",
+    "alternatives": [
+      {
+        "file": "kiltyclogher.jpg",
+        "commons": "Sign%2C_Se%C3%A1n_Mac_Diarmada%27s_House_-_geograph.org.uk_-_1118478.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Kinsealy",
+    "region": "Republic of Ireland",
+    "lat": 53.4,
+    "lon": -6.166666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x450:6737f042e05f59bc",
+    "alternatives": [
+      {
+        "file": "kinsealy.jpg",
+        "commons": "Farmland_at_Kinsealy_from_the_air_(geograph_6022330).jpg"
       }
     ]
   },
@@ -432,7 +1953,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:301x520:8698086759ca2137",
     "alternatives": [
       {
         "file": "lecanvey.jpg",
@@ -453,11 +1974,74 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:799x800:8f04c6926a01a1f1",
+    "contentHash": "jpg:519x520:76a61013c56bc6d2",
     "alternatives": [
       {
         "file": "letterkenny.jpg",
         "commons": "letterkenny.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Loughrea",
+    "region": "Republic of Ireland",
+    "lat": 53.1969,
+    "lon": -8.5669,
+    "file": "Loughrea crest.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/loughrea.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:600x568:3a2eb80a3a2d5319",
+    "alternatives": [
+      {
+        "file": "loughrea.jpg",
+        "commons": "Loughrea crest.png"
+      }
+    ]
+  },
+  {
+    "name": "Midleton",
+    "region": "Republic of Ireland",
+    "lat": 51.9088,
+    "lon": -8.1747,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/midleton.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:518x600:d096d4ab5de28760",
+    "alternatives": [
+      {
+        "file": "midleton.jpg",
+        "commons": "Midleton_crest.png"
+      }
+    ]
+  },
+  {
+    "name": "Mountmellick",
+    "region": "Republic of Ireland",
+    "lat": 53.116284,
+    "lon": -7.324104,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/mountmellick.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:595x600:06c5d8dbaf61c54c",
+    "alternatives": [
+      {
+        "file": "mountmellick.jpg",
+        "commons": "Mountmellick_Coat_of_Arms.png"
       }
     ]
   },
@@ -470,15 +2054,141 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/ie/media/coats/murroe.jpg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:800x600:88f60221c0812cac",
+    "contentHash": "jpg:600x450:2fa9f90f1a686287",
     "alternatives": [
       {
         "file": "murroe.jpg",
         "commons": "murroe.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Navan",
+    "region": "Republic of Ireland",
+    "lat": 53.6528,
+    "lon": -6.6814,
+    "file": "Navan Coat of Arms.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/navan.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:546x600:23725a9c89ae4bd7",
+    "alternatives": [
+      {
+        "file": "navan.jpg",
+        "commons": "Navan Coat of Arms.png"
+      }
+    ]
+  },
+  {
+    "name": "New Ross",
+    "region": "Republic of Ireland",
+    "lat": 52.395611,
+    "lon": -6.945076,
+    "file": "New Ross CoA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/new-ross.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:511x600:7ab98ddcf8ac9dcb",
+    "alternatives": [
+      {
+        "file": "new-ross.jpg",
+        "commons": "New Ross CoA.png"
+      }
+    ]
+  },
+  {
+    "name": "Oxmantown",
+    "region": "Republic of Ireland",
+    "lat": 53.348053174,
+    "lon": -6.274646899,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/oxmantown.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:464x600:92701207fb9ff4ef",
+    "alternatives": [
+      {
+        "file": "oxmantown.jpg",
+        "commons": "The_foundation_of_the_Hospital_and_Free_school_of_King_Charles_II.%2C_Oxmantown_Dublin_-_commonly_called_the_Blue_coat_school_-_with_notices_of_some_of_its_governors%2C_and_of_contemporary_events_in_%2814782444035%29.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Palatine",
+    "region": "Republic of Ireland",
+    "lat": 52.869,
+    "lon": -6.86,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/palatine.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:540x600:7a1c8dc6bbe3ec08",
+    "alternatives": [
+      {
+        "file": "palatine.jpg",
+        "commons": "Coat_of_Arms_of_Palatine-Zweibruecken.png"
+      }
+    ]
+  },
+  {
+    "name": "Rockbrook",
+    "region": "Republic of Ireland",
+    "lat": 53.25,
+    "lon": -6.3,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/rockbrook.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:36091b989a35a066",
+    "alternatives": [
+      {
+        "file": "rockbrook.jpg",
+        "commons": "rockbrook.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Roscommon",
+    "region": "Republic of Ireland",
+    "lat": 53.6333,
+    "lon": -8.1833,
+    "file": "Logo-contea-Roscommon.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/roscommon.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:e7be17f361540afc",
+    "alternatives": [
+      {
+        "file": "roscommon.jpg",
+        "commons": "roscommon.jpg"
       }
     ]
   },
@@ -495,7 +2205,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:465x800:ce77435b49883dec",
+    "contentHash": "jpg:301x520:8698086759ca2137",
     "alternatives": [
       {
         "file": "shrule.jpg",
@@ -504,65 +2214,153 @@
     ]
   },
   {
-    "name": "Banagher",
+    "name": "Sutton",
     "region": "Republic of Ireland",
-    "lat": 53.183333,
-    "lon": -7.983333,
+    "lat": 53.38947,
+    "lon": -6.11059,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ie/media/coats/banagher.jpg",
-    "coatQuality": "noisy",
+    "localPath": "data/ie/media/coats/sutton.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:597x600:b312eff27cea08eb",
+    "alternatives": [
+      {
+        "file": "sutton.jpg",
+        "commons": "Seal_of_Sutton,_Massachusetts.png"
+      }
+    ]
+  },
+  {
+    "name": "Termon",
+    "region": "Republic of Ireland",
+    "lat": 55.04525009,
+    "lon": -7.82789856,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/termon.jpg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:640x430:12df17ca75354b8a",
+    "contentHash": "jpg:600x450:72256a13de2c9712",
     "alternatives": [
       {
-        "file": "banagher.jpg",
-        "commons": "banagher.jpg"
+        "file": "termon.jpg",
+        "commons": "Antearmann.JPG"
+      },
+      {
+        "file": "termon.alt1.jpg",
+        "commons": "Antearmanncross.JPG"
       }
     ]
   },
   {
-    "name": "Waterford",
+    "name": "Thurles",
     "region": "Republic of Ireland",
-    "lat": 52.2583,
-    "lon": -7.119,
-    "file": "Waterford coa.png",
-    "flagFile": "Flag of County Waterford.svg",
-    "tier": "town",
-    "localPath": "data/ie/media/coats/waterford.jpg",
+    "lat": 52.67888,
+    "lon": -7.814369,
+    "file": "Thurles Coat of arms.png",
+    "flagFile": "Thurles sarsfields flag.png",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/thurles.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:mid",
-    "contentHash": "jpg:173x214:d8fe560c7b8335d8",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:484x600:dae0851da48706ec",
     "alternatives": [
       {
-        "file": "waterford.jpg",
-        "commons": "waterford.jpg"
+        "file": "thurles.jpg",
+        "commons": "Thurles Coat of arms.png"
       }
     ]
   },
   {
-    "name": "Roscommon",
+    "name": "Tramore",
     "region": "Republic of Ireland",
-    "lat": 53.6333,
-    "lon": -8.1833,
-    "file": "Logo-contea-Roscommon.png",
+    "lat": 52.1588,
+    "lon": -7.1463,
+    "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ie/media/coats/roscommon.jpg",
-    "coatQuality": "low",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:mid",
-    "contentHash": "jpg:250x250:4db86e978f6a0479",
+    "localPath": "data/ie/media/coats/tramore.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:489x600:1109f71ead123898",
     "alternatives": [
       {
-        "file": "roscommon.jpg",
-        "commons": "roscommon.jpg"
+        "file": "tramore.jpg",
+        "commons": "Tramore_CoA.png"
+      }
+    ]
+  },
+  {
+    "name": "Trim",
+    "region": "Republic of Ireland",
+    "lat": 53.552241,
+    "lon": -6.793413,
+    "file": "Trim, County Meath CoA.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/trim.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:586x600:d993ff01a89eae26",
+    "alternatives": [
+      {
+        "file": "trim.jpg",
+        "commons": "Trim, County Meath CoA.png"
+      }
+    ]
+  },
+  {
+    "name": "Upton",
+    "region": "Republic of Ireland",
+    "lat": 51.78766944,
+    "lon": -8.67186944,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/upton.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:599x600:b8a901ab9c4ea3d0",
+    "alternatives": [
+      {
+        "file": "upton.jpg",
+        "commons": "Seal_of_Upton,_Massachusetts.png"
+      }
+    ]
+  },
+  {
+    "name": "Whitehall",
+    "region": "Republic of Ireland",
+    "lat": 53.38672,
+    "lon": -6.24828,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/whitehall.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:598x600:b47225b2539c32ca",
+    "alternatives": [
+      {
+        "file": "whitehall.jpg",
+        "commons": "Seal_of_Whitehall_Township,_Pennsylvania.png"
       }
     ]
   },
@@ -647,38 +2445,6 @@
     "alternatives": []
   },
   {
-    "name": "Cork",
-    "region": "Republic of Ireland",
-    "lat": 51.9,
-    "lon": -8.473055555,
-    "file": "Cork (Ireland) coat of arms.svg",
-    "flagFile": "Colours of Cork.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Dublin",
-    "region": "Republic of Ireland",
-    "lat": 53.349722222,
-    "lon": -6.260277777,
-    "file": "Coat-of-arms-of-Dublin.svg",
-    "flagFile": "IRL Dublin flag.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Dublin City",
     "region": "Republic of Ireland",
     "lat": 53.35512,
@@ -699,22 +2465,6 @@
     "region": "Republic of Ireland",
     "lat": 53.1979,
     "lon": -6.93137,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Fatima",
-    "region": "Republic of Ireland",
-    "lat": 53.338317842,
-    "lon": -6.292845649,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -1335,6 +3085,22 @@
     "alternatives": []
   },
   {
+    "name": "An Caladh",
+    "region": "Republic of Ireland",
+    "lat": 53.9718,
+    "lon": -9.03639,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "An Chloich Mhóir",
     "region": "Republic of Ireland",
     "lat": 53.8793,
@@ -1575,22 +3341,6 @@
     "alternatives": []
   },
   {
-    "name": "Annacotty",
-    "region": "Republic of Ireland",
-    "lat": 52.668888888,
-    "lon": -8.530555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Annacurra",
     "region": "Republic of Ireland",
     "lat": 52.842,
@@ -1767,22 +3517,6 @@
     "alternatives": []
   },
   {
-    "name": "Ardee",
-    "region": "Republic of Ireland",
-    "lat": 53.855362,
-    "lon": -6.537895,
-    "file": "Ardee Coat of Arms.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Ardfert",
     "region": "Republic of Ireland",
     "lat": 52.35,
@@ -1879,22 +3613,6 @@
     "alternatives": []
   },
   {
-    "name": "Ardnaree",
-    "region": "Republic of Ireland",
-    "lat": 54.1055,
-    "lon": -9.14675,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Ardpatrick",
     "region": "Republic of Ireland",
     "lat": 52.341361,
@@ -1931,22 +3649,6 @@
     "region": "Republic of Ireland",
     "lat": 54.0778,
     "lon": -8.1056,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Arklow",
-    "region": "Republic of Ireland",
-    "lat": 52.7941,
-    "lon": -6.1649,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2027,22 +3729,6 @@
     "region": "Republic of Ireland",
     "lat": 53.512,
     "lon": -6.398,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ashford",
-    "region": "Republic of Ireland",
-    "lat": 53.00992,
-    "lon": -6.11309,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -2315,22 +4001,6 @@
     "region": "Republic of Ireland",
     "lat": 53.28,
     "lon": -6.232,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Balbriggan",
-    "region": "Republic of Ireland",
-    "lat": 53.608611111,
-    "lon": -6.183055555,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3083,22 +4753,6 @@
     "region": "Republic of Ireland",
     "lat": 52.40139,
     "lon": -8.78583,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Ballybay",
-    "region": "Republic of Ireland",
-    "lat": 54.129444444,
-    "lon": -6.903055555,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -3895,22 +5549,6 @@
     "alternatives": []
   },
   {
-    "name": "Ballynanty",
-    "region": "Republic of Ireland",
-    "lat": 52.666666666,
-    "lon": -8.633333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Ballyneety",
     "region": "Republic of Ireland",
     "lat": 52.597222222,
@@ -4183,22 +5821,6 @@
     "alternatives": []
   },
   {
-    "name": "Baltimore",
-    "region": "Republic of Ireland",
-    "lat": 51.483333333,
-    "lon": -9.366666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Baltinglass",
     "region": "Republic of Ireland",
     "lat": 52.9389,
@@ -4251,22 +5873,6 @@
     "region": "Republic of Ireland",
     "lat": 52.116666666,
     "lon": -8.883333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bantry",
-    "region": "Republic of Ireland",
-    "lat": 51.679794,
-    "lon": -9.45322,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -4423,22 +6029,6 @@
     "alternatives": []
   },
   {
-    "name": "Beaumont",
-    "region": "Republic of Ireland",
-    "lat": 53.391,
-    "lon": -6.241,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Beechfield",
     "region": "Republic of Ireland",
     "lat": 53.402882,
@@ -4475,22 +6065,6 @@
     "region": "Republic of Ireland",
     "lat": 53.48333333,
     "lon": -8.93333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Belfield",
-    "region": "Republic of Ireland",
-    "lat": 53.306801,
-    "lon": -6.21882,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -4587,22 +6161,6 @@
     "region": "Republic of Ireland",
     "lat": 53.641992,
     "lon": -6.350613,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Belmont",
-    "region": "Republic of Ireland",
-    "lat": 53.255,
-    "lon": -7.893611111,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -4743,22 +6301,6 @@
     "alternatives": []
   },
   {
-    "name": "Blanchardstown",
-    "region": "Republic of Ireland",
-    "lat": 53.386944444,
-    "lon": -6.38,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Blennerville",
     "region": "Republic of Ireland",
     "lat": 52.256,
@@ -4795,22 +6337,6 @@
     "region": "Republic of Ireland",
     "lat": 53.216666666,
     "lon": -7.616666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bluebell",
-    "region": "Republic of Ireland",
-    "lat": 53.19,
-    "lon": -6.2,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -5063,22 +6589,6 @@
     "alternatives": []
   },
   {
-    "name": "Boston",
-    "region": "Republic of Ireland",
-    "lat": 53.03083333,
-    "lon": -8.93166667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Bouladuff",
     "region": "Republic of Ireland",
     "lat": 52.716666666,
@@ -5187,22 +6697,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Bray",
-    "region": "Republic of Ireland",
-    "lat": 53.201388888,
-    "lon": -6.110833333,
-    "file": "Bray COA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -5319,22 +6813,6 @@
     "alternatives": []
   },
   {
-    "name": "Bridgetown",
-    "region": "Republic of Ireland",
-    "lat": 52.245666,
-    "lon": -6.548788,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Brinlack",
     "region": "Republic of Ireland",
     "lat": 55.116666666,
@@ -5371,22 +6849,6 @@
     "region": "Republic of Ireland",
     "lat": 52.3450991,
     "lon": -8.9740563,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Broadstone",
-    "region": "Republic of Ireland",
-    "lat": 53.35,
-    "lon": -6.266666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -5687,22 +7149,6 @@
     "alternatives": []
   },
   {
-    "name": "Cabra",
-    "region": "Republic of Ireland",
-    "lat": 53.365714,
-    "lon": -6.290789,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Cadamstown",
     "region": "Republic of Ireland",
     "lat": 53.126666666,
@@ -5835,22 +7281,6 @@
     "region": "Republic of Ireland",
     "lat": 53.373,
     "lon": -9.55888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Camp",
-    "region": "Republic of Ireland",
-    "lat": 52.21666667,
-    "lon": -9.91666667,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -6419,22 +7849,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Castlebar",
-    "region": "Republic of Ireland",
-    "lat": 53.8608,
-    "lon": -9.2988,
-    "file": "Coat of arms of Castlebar.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -7031,22 +8445,6 @@
     "alternatives": []
   },
   {
-    "name": "Charlestown",
-    "region": "Republic of Ireland",
-    "lat": 53.9642,
-    "lon": -8.7942,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Charlestown-Bellahy",
     "region": "Republic of Ireland",
     "lat": 53.964027777,
@@ -7083,22 +8481,6 @@
     "region": "Republic of Ireland",
     "lat": 51.7958,
     "lon": -8.282,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Churchill",
-    "region": "Republic of Ireland",
-    "lat": 54.989722222,
-    "lon": -7.893333333,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -8151,22 +9533,6 @@
     "alternatives": []
   },
   {
-    "name": "Coolock",
-    "region": "Republic of Ireland",
-    "lat": 53.383333333,
-    "lon": -6.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Coolrain",
     "region": "Republic of Ireland",
     "lat": 52.9797,
@@ -8615,22 +9981,6 @@
     "alternatives": []
   },
   {
-    "name": "Cross",
-    "region": "Republic of Ireland",
-    "lat": 53.5444,
-    "lon": -9.2167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Crossabeg",
     "region": "Republic of Ireland",
     "lat": 52.385,
@@ -8983,22 +10333,6 @@
     "alternatives": []
   },
   {
-    "name": "Decies-without-Drum",
-    "region": "Republic of Ireland",
-    "lat": 52.148645,
-    "lon": -7.5847532,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Delphi",
     "region": "Republic of Ireland",
     "lat": 53.63223,
@@ -9083,22 +10417,6 @@
     "region": "Republic of Ireland",
     "lat": 53.282664,
     "lon": -6.881561,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Derry",
-    "region": "Republic of Ireland",
-    "lat": 51.58,
-    "lon": -9.05774,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -9607,22 +10925,6 @@
     "alternatives": []
   },
   {
-    "name": "Drom",
-    "region": "Republic of Ireland",
-    "lat": 52.7675,
-    "lon": -7.89638889,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Dromcolliher",
     "region": "Republic of Ireland",
     "lat": 52.33953,
@@ -10103,22 +11405,6 @@
     "alternatives": []
   },
   {
-    "name": "Dungarvan",
-    "region": "Republic of Ireland",
-    "lat": 52.5867,
-    "lon": -7.09533,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Dungourney",
     "region": "Republic of Ireland",
     "lat": 51.969553,
@@ -10439,22 +11725,6 @@
     "alternatives": []
   },
   {
-    "name": "Edenderry",
-    "region": "Republic of Ireland",
-    "lat": 53.345,
-    "lon": -7.05116,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Edgeworthstown",
     "region": "Republic of Ireland",
     "lat": 53.6966,
@@ -10535,22 +11805,6 @@
     "alternatives": []
   },
   {
-    "name": "Emil",
-    "region": "Republic of Ireland",
-    "lat": 52.32136,
-    "lon": -7.28281,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Emly",
     "region": "Republic of Ireland",
     "lat": 52.466666666,
@@ -10587,22 +11841,6 @@
     "region": "Republic of Ireland",
     "lat": 54.341944444,
     "lon": -6.958611111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Enfield",
-    "region": "Republic of Ireland",
-    "lat": 53.414,
-    "lon": -6.83,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -10875,22 +12113,6 @@
     "region": "Republic of Ireland",
     "lat": 53.267,
     "lon": -7.833,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Fermoy",
-    "region": "Republic of Ireland",
-    "lat": 52.142022,
-    "lon": -8.276138,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -11511,22 +12733,6 @@
     "alternatives": []
   },
   {
-    "name": "Glen",
-    "region": "Republic of Ireland",
-    "lat": 54.646944444,
-    "lon": -8.177777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Glen Ellen",
     "region": "Republic of Ireland",
     "lat": 52.14611,
@@ -11659,22 +12865,6 @@
     "region": "Republic of Ireland",
     "lat": 52.9325,
     "lon": -8.720833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Glenealy",
-    "region": "Republic of Ireland",
-    "lat": 52.966666666,
-    "lon": -6.15,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -11879,22 +13069,6 @@
     "alternatives": []
   },
   {
-    "name": "Gorey",
-    "region": "Republic of Ireland",
-    "lat": 52.676902,
-    "lon": -6.291733,
-    "file": "IRL Gorey COA ver2.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Gormanston",
     "region": "Republic of Ireland",
     "lat": 53.633333333,
@@ -12075,22 +13249,6 @@
     "region": "Republic of Ireland",
     "lat": 52.997778,
     "lon": -6.745107,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Grangegorman",
-    "region": "Republic of Ireland",
-    "lat": 53.354793,
-    "lon": -6.278158,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -12439,22 +13597,6 @@
     "alternatives": []
   },
   {
-    "name": "Hollywood",
-    "region": "Republic of Ireland",
-    "lat": 53.09056,
-    "lon": -6.601956,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Holy Cross Abbey",
     "region": "Republic of Ireland",
     "lat": 52.6393989,
@@ -12507,22 +13649,6 @@
     "region": "Republic of Ireland",
     "lat": 53.392709,
     "lon": -7.582047,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Hospital",
-    "region": "Republic of Ireland",
-    "lat": 52.473611111,
-    "lon": -8.431944444,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -12603,22 +13729,6 @@
     "region": "Republic of Ireland",
     "lat": 52.875,
     "lon": -9.175,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Inch",
-    "region": "Republic of Ireland",
-    "lat": 52.676902,
-    "lon": -6.291733,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -12747,22 +13857,6 @@
     "region": "Republic of Ireland",
     "lat": 53.3269,
     "lon": -9.82166,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Irishtown",
-    "region": "Republic of Ireland",
-    "lat": 52.65677778,
-    "lon": -7.25714444,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -12955,22 +14049,6 @@
     "region": "Republic of Ireland",
     "lat": 51.75,
     "lon": -9.4,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Keel",
-    "region": "Republic of Ireland",
-    "lat": 53.9667,
-    "lon": -10.0833,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -13671,22 +14749,6 @@
     "alternatives": []
   },
   {
-    "name": "Kilkee",
-    "region": "Republic of Ireland",
-    "lat": 52.684,
-    "lon": -9.65,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Kilkee (parish)",
     "region": "Republic of Ireland",
     "lat": 52.6789,
@@ -14267,22 +15329,6 @@
     "region": "Republic of Ireland",
     "lat": 52.206816,
     "lon": -7.422491,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kilmaine",
-    "region": "Republic of Ireland",
-    "lat": 53.5833,
-    "lon": -9.1167,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -14951,22 +15997,6 @@
     "alternatives": []
   },
   {
-    "name": "Kiltyclogher",
-    "region": "Republic of Ireland",
-    "lat": 54.3583,
-    "lon": -8.0367,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Kilworth",
     "region": "Republic of Ireland",
     "lat": 52.142022,
@@ -15019,22 +16049,6 @@
     "region": "Republic of Ireland",
     "lat": 54.45,
     "lon": -8.2833,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Kinsealy",
-    "region": "Republic of Ireland",
-    "lat": 53.4,
-    "lon": -6.166666666,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -15399,22 +16413,6 @@
     "alternatives": []
   },
   {
-    "name": "Lagore",
-    "region": "Republic of Ireland",
-    "lat": 53.51498,
-    "lon": -6.50706,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Lahardane",
     "region": "Republic of Ireland",
     "lat": 54.029444444,
@@ -15595,22 +16593,6 @@
     "region": "Republic of Ireland",
     "lat": 53.6,
     "lon": -9.683,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Legan",
-    "region": "Republic of Ireland",
-    "lat": 53.61667,
-    "lon": -7.61667,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -15975,22 +16957,6 @@
     "alternatives": []
   },
   {
-    "name": "Littleton",
-    "region": "Republic of Ireland",
-    "lat": 52.639444444,
-    "lon": -7.738055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Lobinstown",
     "region": "Republic of Ireland",
     "lat": 53.785308,
@@ -16147,22 +17113,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Loughrea",
-    "region": "Republic of Ireland",
-    "lat": 53.1969,
-    "lon": -8.5669,
-    "file": "Loughrea crest.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -16455,22 +17405,6 @@
     "alternatives": []
   },
   {
-    "name": "Mahon",
-    "region": "Republic of Ireland",
-    "lat": 51.8894,
-    "lon": -8.3948,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Mahon Bridge",
     "region": "Republic of Ireland",
     "lat": 52.2,
@@ -16647,22 +17581,6 @@
     "alternatives": []
   },
   {
-    "name": "Mayo",
-    "region": "Republic of Ireland",
-    "lat": 53.75,
-    "lon": -9.1167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Meelick",
     "region": "Republic of Ireland",
     "lat": 53.921611111,
@@ -16823,22 +17741,6 @@
     "alternatives": []
   },
   {
-    "name": "Midleton",
-    "region": "Republic of Ireland",
-    "lat": 51.9088,
-    "lon": -8.1747,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Midleton Abbey",
     "region": "Republic of Ireland",
     "lat": 51.90861111,
@@ -16859,22 +17761,6 @@
     "region": "Republic of Ireland",
     "lat": 52.68,
     "lon": -8.09,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Milford",
-    "region": "Republic of Ireland",
-    "lat": 52.340833333,
-    "lon": -8.855555555,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -17159,22 +18045,6 @@
     "alternatives": []
   },
   {
-    "name": "Montpelier",
-    "region": "Republic of Ireland",
-    "lat": 52.75,
-    "lon": -8.5,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Mooncoin",
     "region": "Republic of Ireland",
     "lat": 52.283,
@@ -17323,22 +18193,6 @@
     "region": "Republic of Ireland",
     "lat": 52.316667,
     "lon": -9.233333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Mountmellick",
-    "region": "Republic of Ireland",
-    "lat": 53.116284,
-    "lon": -7.324104,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -17783,22 +18637,6 @@
     "alternatives": []
   },
   {
-    "name": "Nad",
-    "region": "Republic of Ireland",
-    "lat": 52.068333333,
-    "lon": -8.835,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Narin",
     "region": "Republic of Ireland",
     "lat": 54.7975,
@@ -17811,22 +18649,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Navan",
-    "region": "Republic of Ireland",
-    "lat": 53.6528,
-    "lon": -6.6814,
-    "file": "Navan Coat of Arms.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -17907,22 +18729,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "New Ross",
-    "region": "Republic of Ireland",
-    "lat": 52.395611,
-    "lon": -6.945076,
-    "file": "New Ross CoA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -18027,22 +18833,6 @@
     "region": "Republic of Ireland",
     "lat": 52.7597,
     "lon": -8.8935,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Newport",
-    "region": "Republic of Ireland",
-    "lat": 52.71,
-    "lon": -8.407,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -18343,22 +19133,6 @@
     "alternatives": []
   },
   {
-    "name": "Ongar",
-    "region": "Republic of Ireland",
-    "lat": 53.395555555,
-    "lon": -6.439722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Oola",
     "region": "Republic of Ireland",
     "lat": 52.533333333,
@@ -18423,58 +19197,10 @@
     "alternatives": []
   },
   {
-    "name": "Ovens",
-    "region": "Republic of Ireland",
-    "lat": 51.878,
-    "lon": -8.665,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Oxmantown",
-    "region": "Republic of Ireland",
-    "lat": 53.348053174,
-    "lon": -6.274646899,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Oylegate",
     "region": "Republic of Ireland",
     "lat": 52.42667,
     "lon": -6.53889,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Palatine",
-    "region": "Republic of Ireland",
-    "lat": 52.869,
-    "lon": -6.86,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -18811,22 +19537,6 @@
     "region": "Republic of Ireland",
     "lat": 54.8378,
     "lon": -8.46696,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Portobello",
-    "region": "Republic of Ireland",
-    "lat": 53.32926,
-    "lon": -6.270426,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -20007,22 +20717,6 @@
     "alternatives": []
   },
   {
-    "name": "Quin",
-    "region": "Republic of Ireland",
-    "lat": 52.8183,
-    "lon": -8.86535833,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Rahara",
     "region": "Republic of Ireland",
     "lat": 53.535536,
@@ -20075,22 +20769,6 @@
     "region": "Republic of Ireland",
     "lat": 52.524722222,
     "lon": -6.381944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Raheens",
-    "region": "Republic of Ireland",
-    "lat": 53.8518,
-    "lon": -9.35258,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -21191,22 +21869,6 @@
     "alternatives": []
   },
   {
-    "name": "Rush",
-    "region": "Republic of Ireland",
-    "lat": 53.521788,
-    "lon": -6.089087,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Rushbrooke",
     "region": "Republic of Ireland",
     "lat": 51.85,
@@ -22007,22 +22669,6 @@
     "alternatives": []
   },
   {
-    "name": "Spa",
-    "region": "Republic of Ireland",
-    "lat": 52.28333,
-    "lon": -9.78333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Spancill Hill",
     "region": "Republic of Ireland",
     "lat": 52.87103333,
@@ -22187,22 +22833,6 @@
     "region": "Republic of Ireland",
     "lat": 53.252833333,
     "lon": -6.214083333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Stonetown",
-    "region": "Republic of Ireland",
-    "lat": 53.9644,
-    "lon": -6.60028,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -22407,22 +23037,6 @@
     "alternatives": []
   },
   {
-    "name": "Sutton",
-    "region": "Republic of Ireland",
-    "lat": 53.38947,
-    "lon": -6.11059,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Sutton Park",
     "region": "Republic of Ireland",
     "lat": 53.3904,
@@ -22583,22 +23197,6 @@
     "alternatives": []
   },
   {
-    "name": "Tang",
-    "region": "Republic of Ireland",
-    "lat": 53.536,
-    "lon": -7.793,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Tarmon",
     "region": "Republic of Ireland",
     "lat": 52.5381,
@@ -22731,22 +23329,6 @@
     "region": "Republic of Ireland",
     "lat": 53.3097,
     "lon": -6.2853,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Termon",
-    "region": "Republic of Ireland",
-    "lat": 55.04525009,
-    "lon": -7.82789856,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -22899,22 +23481,6 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Thurles",
-    "region": "Republic of Ireland",
-    "lat": 52.67888,
-    "lon": -7.814369,
-    "file": "Thurles Coat of arms.png",
-    "flagFile": "Thurles sarsfields flag.png",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -23175,54 +23741,6 @@
     "alternatives": []
   },
   {
-    "name": "Tramore",
-    "region": "Republic of Ireland",
-    "lat": 52.1588,
-    "lon": -7.1463,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Trim",
-    "region": "Republic of Ireland",
-    "lat": 53.552241,
-    "lon": -6.793413,
-    "file": "Trim, County Meath CoA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tuam",
-    "region": "Republic of Ireland",
-    "lat": 53.5167,
-    "lon": -8.85,
-    "file": "Tuam Coat of Arms.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Tuar Mhic Éadaigh",
     "region": "Republic of Ireland",
     "lat": 53.65,
@@ -23307,22 +23825,6 @@
     "region": "Republic of Ireland",
     "lat": 52.666667,
     "lon": -7.433333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Tullogher",
-    "region": "Republic of Ireland",
-    "lat": 52.42963889,
-    "lon": -7.05544444,
     "file": "",
     "flagFile": "",
     "tier": "village",
@@ -23527,22 +24029,6 @@
     "alternatives": []
   },
   {
-    "name": "Upton",
-    "region": "Republic of Ireland",
-    "lat": 51.78766944,
-    "lon": -8.67186944,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Urlingford",
     "region": "Republic of Ireland",
     "lat": 52.7203,
@@ -23719,38 +24205,6 @@
     "alternatives": []
   },
   {
-    "name": "Whitehall",
-    "region": "Republic of Ireland",
-    "lat": 53.38672,
-    "lon": -6.24828,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Williamstown",
-    "region": "Republic of Ireland",
-    "lat": 53.683333333,
-    "lon": -8.583333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
     "name": "Willsborough",
     "region": "Republic of Ireland",
     "lat": 52.952223,
@@ -23867,22 +24321,6 @@
     "region": "Republic of Ireland",
     "lat": 53.673347222,
     "lon": -6.571936111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Youghal",
-    "region": "Republic of Ireland",
-    "lat": 51.951671,
-    "lon": -7.845612,
     "file": "",
     "flagFile": "",
     "tier": "village",

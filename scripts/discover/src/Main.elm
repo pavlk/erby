@@ -1,12 +1,13 @@
 port module Main exposing (main)
 
 import Audit
+import Dedup
 import Codegen
 import Dict exposing (Dict)
 import Json.Decode as D
 import Json.Encode as E
 import Learn
-import Overrides exposing (OverrideMap)
+import Overrides exposing (ParsedOverrides)
 import Sources.Homepage as Homepage
 import Sources.Wiki as Wiki
 import Types exposing (..)
@@ -43,8 +44,8 @@ type alias Model =
     , wikiLangs : List String
     , coatPrefixes : List String
     , targetGood : Int
-    , overrides : OverrideMap
-    , nameOverrides : Dict String String
+    , overrides : ParsedOverrides
+    , newDups : List ( String, String )
     , weights : Learn.Weights
     , cache : Dict ( String, String ) CachedFile
     , altCache : Dict String (List AltFile)
@@ -85,14 +86,16 @@ init : Flags -> ( Model, Cmd Msg )
 init flags =
     let
         places = Wikidata.normalizeRawTsv flags.rawTsv
+        parsedOverrides = Overrides.parseOverrides flags.overridesTsv
+        deduped = Dedup.filterFlagDuplicates flags.iso2 parsedOverrides flags.existingCache
         primaryCache =
-            flags.existingCache
+            deduped.cleanCache
                 |> List.filter (not << .isAlt)
                 |> List.map (\c -> ( ( c.kind, c.slug ), c ))
                 |> Dict.fromList
 
         altCache =
-            flags.existingCache
+            deduped.cleanCache
                 |> List.filter (\c -> c.kind == "coa")
                 |> List.foldl
                     (\c acc -> Dict.update c.slug (\prev -> Just (mergeAlts (Maybe.withDefault [] prev ++ [ { file = c.file, commons = c.file, score = c.score, visualKey = c.visualKey } ]))) acc)
@@ -111,8 +114,8 @@ init flags =
         , wikiLangs = langs
         , coatPrefixes = flags.coatPrefixes
         , targetGood = if flags.targetGood > 0 then flags.targetGood else 1000
-        , overrides = Overrides.parseOverrides flags.overridesTsv
-        , nameOverrides = Codegen.parseNameOverrides flags.overridesTsv
+        , overrides = parsedOverrides
+        , newDups = deduped.newDups
         , weights = Learn.train flags.trainingData
         , cache = primaryCache
         , altCache = altCache
@@ -138,7 +141,7 @@ recordResult p kind res alts model =
 
 fillPool : List (Cmd Msg) -> Model -> ( Model, Cmd Msg )
 fillPool cmds model =
-    if Dict.size model.jobs >= 48 then
+    if Dict.size model.jobs >= 24 then
         ( model, Cmd.batch cmds )
     else
         case model.pending of
@@ -154,11 +157,11 @@ fillPool cmds model =
                         , contentHash = Maybe.withDefault "" (Maybe.map .contentHash cached)
                         }
                     existingAlts = if kind == Coat then Dict.get p.slug model.altCache |> Maybe.withDefault [] else []
-                    isManualLocked = kind == Coat && best.score > 0 && Dict.member p.name model.nameOverrides
+                    isManualLocked = kind == Coat && best.score > 0 && Overrides.hasPlaceOverride p.name model.overrides
                     wfile = if isManualLocked then "" else if kind == Coat then p.coaFile else p.flagFile
-                    direct = List.filterMap identity [ Overrides.getOverride kind p.slug model.overrides, if String.isEmpty wfile then Nothing else Just (Wiki.commonsFileApiUrl wfile) ]
+                    direct = List.filterMap identity [ Overrides.getMediaOverride kind p.slug model.overrides, if String.isEmpty wfile then Nothing else Just (Wiki.commonsFileApiUrl wfile) ]
                     job = { place = p, kind = kind, stage = if isManualLocked then CheckHomepageUrls [] else CheckDirect direct, best = best, rawFiles = if String.isEmpty wfile then [] else [ wfile ], alts = existingAlts, currentFile = wfile }
-                    isAlreadyGood = best.score >= 360000 || Dict.get p.name model.nameOverrides == Just "good"
+                    isAlreadyGood = best.score >= 360000 || Overrides.isExplicitGood p.name model.overrides
                     overLimit = model.limit > 0 && model.startedNet >= model.limit
                     skipNet = model.offline || overLimit || (not model.slow && best.score > 0) || isAlreadyGood
                 in
@@ -198,9 +201,10 @@ fillPool cmds model =
                         (E.object
                             [ ( "type", E.string "finish" )
                             , ( "auditTsv", E.string (Audit.toAuditTsv ordered) )
-                            , ( "placesJson", E.string (Codegen.emitPlacesJson model.nameOverrides ordered) )
+                            , ( "placesJson", E.string (Codegen.emitPlacesJson model.overrides ordered) )
                             , ( "weightsJson", E.string (Learn.encodeWeights model.weights) )
                             , ( "summary", E.string (Audit.formatSummary model.iso2 ordered) )
+                            , ( "newDups", E.list (\( k, v ) -> E.list E.string [ k, v ]) model.newDups )
                             ]
                         )
                     )
@@ -237,7 +241,7 @@ stepJob jid job model =
                 if job.kind == Flag && job.best.score > 0 then
                     completeJob jid job model
                 else
-                    stepJob jid { job | stage = CheckWikiApi (List.concatMap (\l -> Wiki.apiUrls l job.place) model.wikiLangs) } model
+                    stepJob jid { job | stage = CheckWikiApi (List.concatMap (\l -> Wiki.apiUrls model.iso2 l job.place) model.wikiLangs) } model
 
             CheckWikiApi (wu :: rest) ->
                 ( { model | jobs = Dict.insert jid { job | stage = CheckWikiApi rest } model.jobs }, fetchCmd "text" jid wu 0 model )

@@ -1,32 +1,10 @@
-module Codegen exposing (emitPlacesJson, parseNameOverrides)
+module Codegen exposing (emitPlacesJson)
 
 import Audit
 import Dict exposing (Dict)
 import Json.Encode as E
-import Types exposing (AltFile, AuditRow, Quality(..))
-
-parseNameOverrides : String -> Dict String String
-parseNameOverrides tsv =
-    tsv
-        |> String.lines
-        |> List.filterMap (\line ->
-            case String.split "\t" line of
-                name :: qual :: _ ->
-                    let ( n, q ) = ( String.trim name, String.trim qual )
-                    in if String.isEmpty n || String.startsWith "#" n || String.isEmpty q then Nothing else Just ( n, q )
-                _ -> Nothing
-           )
-        |> Dict.fromList
-
-qualityStr : Quality -> String
-qualityStr q =
-    case q of
-        Good -> "good"
-        Medium -> "medium"
-        Low -> "low"
-        VeryLow -> "verylow"
-        Noisy -> "noisy"
-        Missing -> "missing"
+import Overrides exposing (ParsedOverrides)
+import Types exposing (AuditRow, Quality(..))
 
 classifyGeometry : String -> ( String, String )
 classifyGeometry dim =
@@ -51,7 +29,8 @@ classifyGeometry dim =
                         else "lo"
                 in
                 ( shape, resB )
-            _ -> ( "unknown", "lo" )
+            _ ->
+                ( "unknown", "lo" )
 
 sourceTag : AuditRow -> String
 sourceTag r =
@@ -62,57 +41,49 @@ sourceTag r =
 ruleSignature : AuditRow -> String
 ruleSignature r =
     let
-        src = sourceTag r
         fileName =
             if not (String.isEmpty r.place.coaFile) then r.place.coaFile
             else String.split "/" r.coa.path |> List.reverse |> List.head |> Maybe.withDefault ""
         lower = String.toLower fileName
         pref =
             case String.split "_" lower of
-                p :: _ :: _ -> if String.length p >= 2 && String.length p <= 10 then p ++ "_" else "none"
-                _ -> "none"
+                p :: _ :: _ ->
+                    if String.length p >= 2 && String.length p <= 10 then p ++ "_" else "none"
+                _ ->
+                    "none"
         ext =
             case List.reverse (String.split "." lower) of
-                e :: _ :: _ -> if String.length e <= 5 then e else "none"
-                _ -> "none"
+                e :: _ :: _ ->
+                    if String.length e <= 5 then e else "none"
+                _ ->
+                    "none"
     in
-    "src:" ++ src ++ "|pref:" ++ pref ++ "|ext:" ++ ext
+    "src:" ++ sourceTag r ++ "|pref:" ++ pref ++ "|ext:" ++ ext
 
-encodeRow : Dict String String -> Dict String Int -> AuditRow -> E.Value
+encodeRow : ParsedOverrides -> Dict String Int -> AuditRow -> E.Value
 encodeRow ovs hashCounts r =
     let
         rule = ruleSignature r
         ( shape, resB ) = classifyGeometry r.coa.dim
         shapeRule = "src:" ++ sourceTag r ++ "|shape:" ++ shape ++ "|res:" ++ resB
         h = r.coa.contentHash
-        isDupPlaceholder = not (String.isEmpty h) && (Dict.get h hashCounts |> Maybe.withDefault 0) >= 3
-        qual =
-            case Dict.get r.place.name ovs of
+        isDupPlaceholder = not (String.isEmpty h) && (Dict.get h hashCounts |> Maybe.withDefault 0) >= 2
+        resolvedQual =
+            case Overrides.resolveQuality { name = r.place.name, contentHash = h, shapeRule = shapeRule, rule = rule } ovs of
                 Just q -> q
-                Nothing ->
-                    case ( if String.isEmpty h then Nothing else Dict.get ("@hash:" ++ h) ovs ) of
-                        Just hq -> hq
-                        Nothing ->
-                            case Dict.get ("@shape-rule:" ++ shapeRule) ovs of
-                                Just sq -> sq
-                                Nothing ->
-                                    case Dict.get ("@rule:" ++ rule) ovs of
-                                        Just rq -> rq
-                                        Nothing -> if isDupPlaceholder then "noisy" else qualityStr (Audit.classify r.coa)
-        localPath = if String.isEmpty r.coa.path || qual == "missing" then E.null else E.string r.coa.path
+                Nothing -> if isDupPlaceholder then Noisy else Audit.classify r.coa
+        qualStr = Overrides.qualityToString resolvedQual
+        localPath = if String.isEmpty r.coa.path || resolvedQual == Missing then E.null else E.string r.coa.path
         encAlt a = E.object [ ( "file", E.string a.file ), ( "commons", E.string a.commons ) ]
     in
     E.object
-        [ ( "name", E.string r.place.name ), ( "region", E.string r.place.region )
-        , ( "lat", E.float r.place.lat ), ( "lon", E.float r.place.lon )
-        , ( "file", E.string r.place.coaFile ), ( "flagFile", E.string r.place.flagFile )
-        , ( "tier", E.string r.place.tier ), ( "localPath", localPath )
-        , ( "coatQuality", E.string qual ), ( "rule", E.string rule )
-        , ( "shape", E.string shape ), ( "shapeRule", E.string shapeRule )
+        [ ( "name", E.string r.place.name ), ( "region", E.string r.place.region ), ( "lat", E.float r.place.lat ), ( "lon", E.float r.place.lon )
+        , ( "file", E.string r.place.coaFile ), ( "flagFile", E.string r.place.flagFile ), ( "tier", E.string r.place.tier ), ( "localPath", localPath )
+        , ( "coatQuality", E.string qualStr ), ( "rule", E.string rule ), ( "shape", E.string shape ), ( "shapeRule", E.string shapeRule )
         , ( "contentHash", E.string h ), ( "alternatives", E.list encAlt r.alternatives )
         ]
 
-emitPlacesJson : Dict String String -> List AuditRow -> String
+emitPlacesJson : ParsedOverrides -> List AuditRow -> String
 emitPlacesJson ovs rows =
     let
         hashCounts =
