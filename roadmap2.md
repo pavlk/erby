@@ -48,3 +48,23 @@
   - **Trim `dist/` size from 5.6 GB to < 1 GB for GitHub Pages**:
     - Update `./go --dist` to exclude non-runtime build/cache files (`wikidata_raw.tsv`, `.hash_cache.json`, `media_audit.tsv`, `scripts/`) when assembling `./dist`.
     - Prune unreferenced media files and cap/exclude `.alt*` files from `./dist` (or run `python3 scripts/cleanup_media.py` + aggressive raster resizing) so total `./dist` size stays safely under GitHub Pages' 1 GB soft limit.
+
+- [ ] **Step 6 — Add UI Visibility & `v`-Key Cycle Counts to `./go --stats`**
+  - Inspect `CycleMaxTier` in `src/Main.elm` and `src/Filter.elm` to confirm the exact default `maxTier` and each `v`-key press step (`maxTier` progression across quality tiers `1..6`).
+  - Add a row in `./go --stats` showing the exact number of coats visible in the UI by default (`0` `v`-presses) and the cumulative count shown after each consecutive `v`-key press (`1× v`, `2× v`, `3× v`, `4× v`, `5× v`).
+
+- [ ] **Step 7 — Add "Super Clean" SVG-Only Mode to the UI (`v`-Key Cycle)**
+  - Add an SVG-only filter tier (`localPath` ending in `.svg`, excluding bitmaps) to the `v`-key quality/visibility cycle in `src/Main.elm` and `src/Filter.elm` (either as default or triggered on the first `v`-key press).
+  - Reflect the "Super Clean" SVG-only count in the `./go --stats` `v`-key progression breakdown.
+
+- [ ] **Step 8 — Semantic Heraldic Symbol Search (Metadata + CV Pattern Recognition)**
+  - Collect heraldic descriptions, blazons, and Commons categories/metadata during discovery (`scripts/discover/`) and store structured symbol tags per place.
+  - Extract visual symbol features from coat images using CV pattern recognition matched against reference symbol sets (e.g., heraldic charges from coat of arms editors such as lions, eagles, stars, towers, crosses, crowns).
+  - Add semantic symbol search in the UI search bar so queries like `"lion"`, `"eagle"`, or `"crown"` filter matching coats across countries.
+
+- [ ] **Step 9 — "Show Similar" Visual Coat Explorer (Tiled Grid + Map Highlight & Navigation)**
+  - Compute perceptual/structural image similarity embeddings across coats so any selected town can query its top 10–20 most visually similar coats (with full scrollable access to all others).
+  - Render a tiled raster grid view of similar coats: **single-click** highlights that town's location on the map; **double-click** navigates directly to that town.
+
+- [ ] **Step 10 — Add Short Global Stats Summary Table to the Info View (`📖` Book Icon)**
+  - Render a concise global statistics summary table (countries covered, total places, good coats count & percentage, SVG vs. raster counts, and top countries) inside the Info modal/view opened via the book icon (`📖`).
