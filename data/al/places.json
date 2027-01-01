@@ -154,8 +154,8 @@
     "file": "Stema e Bashkisë Fier.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/al/media/coats/fier.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -733,8 +733,8 @@
     "file": "Stema e Bashkisë Selenicë.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/al/media/coats/selenicë.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -775,8 +775,8 @@
     "file": "Stema e Bashkisë Shkodër.svg",
     "flagFile": "Flamuri i Bashkisë Shkodër.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/al/media/coats/shkodër.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -885,7 +885,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:85926ac53533d4ec",
+    "contentHash": "jpg:520x520:5001f47eb101704f",
     "alternatives": [
       {
         "file": "bajram-curri.jpg",
@@ -906,7 +906,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x325:e61487150cbad2ad",
+    "contentHash": "jpg:520x325:c37d76c9cc440088",
     "alternatives": [
       {
         "file": "ballsh.alt1.svg",
@@ -952,7 +952,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x346:50764cf54c7b7d67",
+    "contentHash": "jpg:520x346:973fcf2405fd0fc3",
     "alternatives": [
       {
         "file": "mamurras.alt1.jpg",
@@ -977,7 +977,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:414x520:9d3b6454abfb665d",
+    "contentHash": "jpg:414x520:0504b82b4dea180e",
     "alternatives": [
       {
         "file": "milot.jpg",
@@ -1725,31 +1725,6 @@
     ]
   },
   {
-    "name": "Librazhdi",
-    "region": "Albania",
-    "lat": 41.183333333,
-    "lon": 20.316666666,
-    "file": "Stema e Bashkisë Librazhd.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4ece910eeb8d3715",
-    "alternatives": [
-      {
-        "file": "librazhdi.alt3.svg",
-        "commons": "librazhdi.alt3.svg"
-      },
-      {
-        "file": "librazhdi.alt1.svg",
-        "commons": "librazhdi.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Përmeti",
     "region": "Albania",
     "lat": 40.233333333,
@@ -1775,52 +1750,6 @@
     ]
   },
   {
-    "name": "Rrogozhina",
-    "region": "Albania",
-    "lat": 41.07639,
-    "lon": 19.66528,
-    "file": "Stema e Bashkisë Rrogozhinë.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aa41ae808b218506",
-    "alternatives": [
-      {
-        "file": "rrogozhina.svg",
-        "commons": "rrogozhina.svg"
-      }
-    ]
-  },
-  {
-    "name": "Selenica",
-    "region": "Albania",
-    "lat": 40.53056,
-    "lon": 19.63583,
-    "file": "Stema e Bashkisë Selenicë.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aa0493830050d4d0",
-    "alternatives": [
-      {
-        "file": "selenica.alt1.svg",
-        "commons": "selenica.alt1.svg"
-      },
-      {
-        "file": "selenica.svg",
-        "commons": "selenica.svg"
-      }
-    ]
-  },
-  {
     "name": "Shijaku",
     "region": "Albania",
     "lat": 41.34556,
@@ -1838,27 +1767,6 @@
       {
         "file": "shijaku.svg",
         "commons": "shijaku.svg"
-      }
-    ]
-  },
-  {
-    "name": "Shkodra",
-    "region": "Albania",
-    "lat": 42.068132,
-    "lon": 19.512138,
-    "file": "Stema e Bashkisë Shkodër.svg",
-    "flagFile": "Flamuri i Bashkisë Shkodër.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b36a30a75d843c43",
-    "alternatives": [
-      {
-        "file": "shkodra.svg",
-        "commons": "shkodra.svg"
       }
     ]
   },
@@ -1926,48 +1834,6 @@
     ]
   },
   {
-    "name": "Ana Malit",
-    "region": "Albania",
-    "lat": 42.032525,
-    "lon": 19.41401389,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c970f0ed0454bd2c",
-    "alternatives": [
-      {
-        "file": "ana-malit.svg",
-        "commons": "ana-malit.svg"
-      }
-    ]
-  },
-  {
-    "name": "Arrëza",
-    "region": "Albania",
-    "lat": 40.50111111,
-    "lon": 20.83972222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:067c4c92f1a921fb",
-    "alternatives": [
-      {
-        "file": "arrëza.svg",
-        "commons": "arrëza.svg"
-      }
-    ]
-  },
-  {
     "name": "Belsh",
     "region": "Albania",
     "lat": 40.983333333,
@@ -2010,27 +1876,6 @@
       {
         "file": "kalush.alt1.svg",
         "commons": "kalush.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Zogaj",
-    "region": "Albania",
-    "lat": 42.0708,
-    "lon": 19.3992,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c970f0ed0454bd2c",
-    "alternatives": [
-      {
-        "file": "zogaj.svg",
-        "commons": "zogaj.svg"
       }
     ]
   },

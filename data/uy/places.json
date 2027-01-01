@@ -7,8 +7,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/uy/media/coats/abayuba.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -16,7 +16,7 @@
     "alternatives": [
       {
         "file": "abayuba.svg",
-        "commons": "Coat_of_arms_of_Montevideo_Department.svg"
+        "commons": "abayuba.svg"
       }
     ]
   },
@@ -37,28 +37,7 @@
     "alternatives": [
       {
         "file": "chuy.svg",
-        "commons": "Escudo del municipio de Chuy.svg"
-      }
-    ]
-  },
-  {
-    "name": "Fray Bentos",
-    "region": "Río Negro Department",
-    "lat": -33.116544444,
-    "lon": -58.3131,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6519c6d9bc4d5c9c",
-    "alternatives": [
-      {
-        "file": "fray-bentos.svg",
-        "commons": "World_Heritage_Logo_global.svg"
+        "commons": "chuy.svg"
       }
     ]
   },
@@ -79,70 +58,7 @@
     "alternatives": [
       {
         "file": "jose-batlle-y-ordoñez.svg",
-        "commons": "Coat_of_arms_of_Uruguay.svg"
-      }
-    ]
-  },
-  {
-    "name": "La Paz",
-    "region": "Municipality of La Paz",
-    "lat": -34.347749,
-    "lon": -57.307137,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d7c8ec58fd9e41aa",
-    "alternatives": [
-      {
-        "file": "la-paz.svg",
-        "commons": "Escudo_de_La_Paz.svg"
-      }
-    ]
-  },
-  {
-    "name": "Melilla",
-    "region": "Montevideo Department",
-    "lat": -34.78305556,
-    "lon": -56.34388889,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uy/media/coats/melilla.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:47cee1c2da2fb542",
-    "alternatives": [
-      {
-        "file": "melilla.svg",
-        "commons": "Escudo_de_Melilla.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nueva Palmira",
-    "region": "Colonia Department",
-    "lat": -33.882581,
-    "lon": -58.403311,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uy/media/coats/nueva-palmira.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:eb4e1b942aaa0103",
-    "alternatives": [
-      {
-        "file": "nueva-palmira.svg",
-        "commons": "Coat_of_arms_of_Colonia_Department.svg"
+        "commons": "jose-batlle-y-ordoñez.svg"
       }
     ]
   },
@@ -163,7 +79,7 @@
     "alternatives": [
       {
         "file": "rodriguez.svg",
-        "commons": "Escudo_de_Rodríguez_Becudo.svg"
+        "commons": "rodriguez.svg"
       }
     ]
   },
@@ -180,15 +96,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:456x600:fad6e3bbf90bdaaa",
+    "contentHash": "jpg:395x520:c7095dbc025a9db7",
     "alternatives": [
       {
         "file": "cardona.jpg",
-        "commons": "LogoCardona.jpg"
+        "commons": "cardona.jpg"
       },
       {
         "file": "cardona.alt1.jpg",
-        "commons": "Escudo_de_Cardona_(Piferrer,_1860).jpg"
+        "commons": "cardona.alt1.jpg"
       }
     ]
   },
@@ -205,7 +121,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:428x520:b55b110ef5cb7701",
+    "contentHash": "jpg:428x520:f053814b62eec172",
     "alternatives": [
       {
         "file": "durazno.jpg",
@@ -226,7 +142,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:400x520:3ca5ce3edbed037b",
+    "contentHash": "jpg:400x520:a326cbfdb8dc1191",
     "alternatives": [
       {
         "file": "rocha.jpg",
@@ -247,7 +163,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:ddcf7f3347974b5f",
+    "contentHash": "jpg:391x520:65c1a4834194945c",
     "alternatives": [
       {
         "file": "treinta-y-tres.jpg",
@@ -400,6 +316,22 @@
     "alternatives": []
   },
   {
+    "name": "Fray Bentos",
+    "region": "Río Negro Department",
+    "lat": -33.116544444,
+    "lon": -58.3131,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "General Líber Seregni",
     "region": "Municipality of Colonia Nicolich",
     "lat": -34.816111111,
@@ -512,6 +444,22 @@
     "alternatives": []
   },
   {
+    "name": "La Paz",
+    "region": "Municipality of La Paz",
+    "lat": -34.347749,
+    "lon": -57.307137,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "La Pedrera",
     "region": "Municipality of La Paloma",
     "lat": -34.59055556,
@@ -544,6 +492,27 @@
     "alternatives": []
   },
   {
+    "name": "Melilla",
+    "region": "Montevideo Department",
+    "lat": -34.78305556,
+    "lon": -56.34388889,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/uy/media/coats/melilla.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:47cee1c2da2fb542",
+    "alternatives": [
+      {
+        "file": "melilla.svg",
+        "commons": "Escudo_de_Melilla.svg"
+      }
+    ]
+  },
+  {
     "name": "Migues",
     "region": "Canelones Department",
     "lat": -34.485439,
@@ -558,6 +527,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Nueva Palmira",
+    "region": "Colonia Department",
+    "lat": -33.882581,
+    "lon": -58.403311,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/uy/media/coats/nueva-palmira.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:eb4e1b942aaa0103",
+    "alternatives": [
+      {
+        "file": "nueva-palmira.svg",
+        "commons": "Coat_of_arms_of_Colonia_Department.svg"
+      }
+    ]
   },
   {
     "name": "Pan de Azúcar",

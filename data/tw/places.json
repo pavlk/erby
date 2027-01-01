@@ -16,7 +16,7 @@
     "alternatives": [
       {
         "file": "miaoli-city.svg",
-        "commons": "Miaoli_City_emblem.svg"
+        "commons": "miaoli-city.svg"
       }
     ]
   },
@@ -37,7 +37,7 @@
     "alternatives": [
       {
         "file": "new-taipei-city.svg",
-        "commons": "New Taipei City seal.svg"
+        "commons": "new-taipei-city.svg"
       }
     ]
   },
@@ -79,7 +79,7 @@
     "alternatives": [
       {
         "file": "tainan-city.svg",
-        "commons": "Seal_of_Tainan_City_(1978-2014).svg"
+        "commons": "tainan-city.svg"
       }
     ]
   },
@@ -138,7 +138,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x304:f6ac349830412055",
+    "contentHash": "jpg:520x304:2601b97a8d251805",
     "alternatives": [
       {
         "file": "tainan.jpg",
@@ -177,27 +177,6 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Keelung",
-    "region": "Taiwan",
-    "lat": 25.12825,
-    "lon": 121.7419,
-    "file": "Seal of Keelung.svg",
-    "flagFile": "Flag of Keelung City.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d7e3fd644259ba7c",
-    "alternatives": [
-      {
-        "file": "keelung.svg",
-        "commons": "keelung.svg"
-      }
-    ]
   },
   {
     "name": "Yuanlin City",

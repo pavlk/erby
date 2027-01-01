@@ -8,37 +8,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:176bd3fcaef6366d",
-    "alternatives": [
-      {
-        "file": "apia.svg",
-        "commons": "Coats_of_arms_of_None.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lefaga",
-    "region": "Samoa",
-    "lat": -13.955,
-    "lon": -171.959,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:5f3eaa9bd6cd7ad5",
-    "alternatives": [
-      {
-        "file": "lefaga.jpg",
-        "commons": "lefaga.jpg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   }
 ]

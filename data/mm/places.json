@@ -117,7 +117,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:500x520:eae12678f26459b4",
+    "contentHash": "jpg:500x520:f20d161d36c3d7c7",
     "alternatives": [
       {
         "file": "muse.jpg",
@@ -138,7 +138,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x516:376d65650fe6e4d3",
+    "contentHash": "jpg:520x516:a84defe91b9a29a9",
     "alternatives": [
       {
         "file": "sagaing.jpg",
@@ -159,7 +159,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:ec7f65e611357c46",
+    "contentHash": "jpg:520x520:ac21107f32badba2",
     "alternatives": [
       {
         "file": "yangon.jpg",
@@ -1622,26 +1622,5 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Wuntho",
-    "region": "Myanmar",
-    "lat": 23.8833,
-    "lon": 95.6667,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:53f3f60ccc09b9fd",
-    "alternatives": [
-      {
-        "file": "wuntho.svg",
-        "commons": "wuntho.svg"
-      }
-    ]
   }
 ]

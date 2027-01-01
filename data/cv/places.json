@@ -259,7 +259,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/cv/media/coats/rabil.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -280,7 +280,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/cv/media/coats/sal-rei.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -352,7 +352,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x292:db023a89b9f93167",
+    "contentHash": "jpg:520x292:14e5bee462dd7685",
     "alternatives": [
       {
         "file": "cidade-velha.jpg",
@@ -373,7 +373,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:915286ebc668cd8f",
+    "contentHash": "jpg:391x520:8e1788dba616907f",
     "alternatives": [
       {
         "file": "picos.alt1.svg",
@@ -419,7 +419,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:d5a8a7c7266cf38c",
+    "contentHash": "jpg:520x520:fb5959ebf1dc8865",
     "alternatives": [
       {
         "file": "ribeira-brava.jpg",
@@ -440,7 +440,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x260:23a10b2eaaca127d",
+    "contentHash": "jpg:520x260:74d4f17858c3f54f",
     "alternatives": [
       {
         "file": "tarrafal.alt1.jpg",
@@ -741,52 +741,6 @@
     "alternatives": []
   },
   {
-    "name": "Calabaceira",
-    "region": "Ribeira Grande de Santiago",
-    "lat": 14.932,
-    "lon": -23.595,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06a124754e37252e",
-    "alternatives": [
-      {
-        "file": "calabaceira.svg",
-        "commons": "calabaceira.svg"
-      },
-      {
-        "file": "calabaceira.alt1.svg",
-        "commons": "calabaceira.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Corvo",
-    "region": "Cape Verde",
-    "lat": 14.999,
-    "lon": -24.305,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "corvo.svg",
-        "commons": "corvo.svg"
-      }
-    ]
-  },
-  {
     "name": "Fragata",
     "region": "Tarrafal de São Nicolau",
     "lat": 16.645,
@@ -804,52 +758,6 @@
       {
         "file": "fragata.svg",
         "commons": "fragata.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lem",
-    "region": "Cape Verde",
-    "lat": 14.8784,
-    "lon": -24.6958,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
-    "alternatives": [
-      {
-        "file": "lem.svg",
-        "commons": "lem.svg"
-      },
-      {
-        "file": "lem.alt1.svg",
-        "commons": "lem.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Morro",
-    "region": "Maio",
-    "lat": 15.18333333,
-    "lon": -23.23333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "morro.svg",
-        "commons": "morro.svg"
       }
     ]
   },

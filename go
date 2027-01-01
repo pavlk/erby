@@ -2,9 +2,7 @@
 set -euo pipefail
 ISO2="${ISO2:-sk}"
 
-case "${1:-}" in
-  --run)
-    ./go --dist
+start_server() {
     echo "Serving ./dist at http://localhost:8000/ (frozen erby) and http://localhost:8000/coats/ (multi-country)"
     node -e '
       const http = require("http"), fs = require("fs"), path = require("path"), { execSync } = require("child_process");
@@ -46,6 +44,17 @@ case "${1:-}" in
         fs.createReadStream(f).pipe(res);
       }).listen(8000);
     '
+}
+
+case "${1:-}" in
+  --run)
+    ./go --dist
+    start_server
+    ;;
+  --runfast)
+    [[ -d dist ]] || ./go --dist
+    cp -f *.css coats.html dist/ 2>/dev/null || true
+    start_server
     ;;
   --size)
     echo "=== Local Disk Usage ==="
@@ -517,6 +526,6 @@ dst.write_text("\n".join(out))
     ./go --compile
     ;;
   *)
-    echo "Usage: [ISO2=sk] ./go <--run|--compile|--dist|--deploy|--embed|--check|--stats|--offline|--slow|--refresh>"
+    echo "Usage: [ISO2=sk] ./go <--run|--runfast|--compile|--dist|--deploy|--embed|--check|--stats|--offline|--slow|--refresh>"
     ;;
 esac

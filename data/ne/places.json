@@ -7,7 +7,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/ne/media/coats/lido.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -74,7 +74,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/ne/media/coats/tera.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -100,7 +100,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:470x520:2213ca4ef32d975d",
+    "contentHash": "jpg:470x520:fa9cd2bfc8183306",
     "alternatives": [
       {
         "file": "bilma.jpg",
@@ -317,27 +317,6 @@
     "alternatives": []
   },
   {
-    "name": "Tera",
-    "region": "Tera (sashe)",
-    "lat": 14.010555555,
-    "lon": 0.753055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "tera.svg",
-        "commons": "tera.svg"
-      }
-    ]
-  },
-  {
     "name": "Marradi",
     "region": "Tchirozérine (gari)",
     "lat": 17.0222,
@@ -355,31 +334,6 @@
       {
         "file": "marradi.svg",
         "commons": "marradi.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nijar",
-    "region": "Niger",
-    "lat": 17,
-    "lon": 10,
-    "file": "Coat of arms of Niger.svg",
-    "flagFile": "Flag of Niger.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4592115ae8ef981f",
-    "alternatives": [
-      {
-        "file": "nijar.svg",
-        "commons": "nijar.svg"
-      },
-      {
-        "file": "nijar.alt1.svg",
-        "commons": "nijar.alt1.svg"
       }
     ]
   }

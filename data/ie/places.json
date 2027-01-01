@@ -1,21 +1,5 @@
 [
   {
-    "name": "Cork",
-    "region": "Republic of Ireland",
-    "lat": 51.9,
-    "lon": -8.473055555,
-    "file": "Cork (Ireland) coat of arms.svg",
-    "flagFile": "Colours of Cork.svg",
-    "tier": "town",
-    "localPath": "data/ie/media/coats/cork.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9a583997d1b1fcec",
-    "alternatives": []
-  },
-  {
     "name": "Donegal",
     "region": "Republic of Ireland",
     "lat": 54.65,
@@ -35,22 +19,6 @@
         "commons": "donegal.svg"
       }
     ]
-  },
-  {
-    "name": "Dublin",
-    "region": "Republic of Ireland",
-    "lat": 53.349722222,
-    "lon": -6.260277777,
-    "file": "Coat-of-arms-of-Dublin.svg",
-    "flagFile": "IRL Dublin flag.svg",
-    "tier": "town",
-    "localPath": "data/ie/media/coats/dublin.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:186200749afcfbd4",
-    "alternatives": []
   },
   {
     "name": "Galway",
@@ -102,7 +70,7 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/ie/media/coats/annacotty.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -111,7 +79,7 @@
     "alternatives": [
       {
         "file": "annacotty.svg",
-        "commons": "IRL_COA_Limerick.svg"
+        "commons": "annacotty.svg"
       }
     ]
   },
@@ -132,7 +100,7 @@
     "alternatives": [
       {
         "file": "ashford.svg",
-        "commons": "Coat_of_Arms_of_Borough_of_Ashford.svg"
+        "commons": "ashford.svg"
       }
     ]
   },
@@ -144,7 +112,7 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/ie/media/coats/ballynanty.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -153,7 +121,7 @@
     "alternatives": [
       {
         "file": "ballynanty.svg",
-        "commons": "IRL_COA_Limerick.svg"
+        "commons": "ballynanty.svg"
       }
     ]
   },
@@ -165,8 +133,8 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/ie/media/coats/baltimore.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -174,7 +142,7 @@
     "alternatives": [
       {
         "file": "baltimore.svg",
-        "commons": "Seal_of_Baltimore%2C_Maryland.svg"
+        "commons": "baltimore.svg"
       }
     ]
   },
@@ -195,7 +163,7 @@
     "alternatives": [
       {
         "file": "beaumont.svg",
-        "commons": "Dublin_crest.svg"
+        "commons": "beaumont.svg"
       }
     ]
   },
@@ -216,7 +184,7 @@
     "alternatives": [
       {
         "file": "belfield.svg",
-        "commons": "Dublin_crest.svg"
+        "commons": "belfield.svg"
       }
     ]
   },
@@ -237,7 +205,7 @@
     "alternatives": [
       {
         "file": "blanchardstown.svg",
-        "commons": "Dublin_crest.svg"
+        "commons": "blanchardstown.svg"
       }
     ]
   },
@@ -258,7 +226,7 @@
     "alternatives": [
       {
         "file": "bluebell.svg",
-        "commons": "Dublin_crest.svg"
+        "commons": "bluebell.svg"
       }
     ]
   },
@@ -279,7 +247,7 @@
     "alternatives": [
       {
         "file": "boston.svg",
-        "commons": "Seal_of_Boston%2C_Massachusetts.svg"
+        "commons": "boston.svg"
       }
     ]
   },
@@ -300,7 +268,7 @@
     "alternatives": [
       {
         "file": "bridgetown.svg",
-        "commons": "Coat_of_arms_of_Bridgetown%2C_Barbados.svg"
+        "commons": "bridgetown.svg"
       }
     ]
   },
@@ -321,7 +289,7 @@
     "alternatives": [
       {
         "file": "broadstone.svg",
-        "commons": "Dublin_crest.svg"
+        "commons": "broadstone.svg"
       }
     ]
   },
@@ -342,7 +310,7 @@
     "alternatives": [
       {
         "file": "cabra.svg",
-        "commons": "Dublin_crest.svg"
+        "commons": "cabra.svg"
       }
     ]
   },
@@ -384,7 +352,7 @@
     "alternatives": [
       {
         "file": "camp.svg",
-        "commons": "Coat_of_Arms_of_Campezo-Montaña_Alavesa_Cuadrilla.svg"
+        "commons": "camp.svg"
       }
     ]
   },
@@ -426,7 +394,7 @@
     "alternatives": [
       {
         "file": "charlestown.svg",
-        "commons": "Coat_of_Arms_of_Charlestown,_RI.svg"
+        "commons": "charlestown.svg"
       }
     ]
   },
@@ -447,7 +415,7 @@
     "alternatives": [
       {
         "file": "churchill.svg",
-        "commons": "Emblem-money.svg"
+        "commons": "churchill.svg"
       }
     ]
   },
@@ -468,7 +436,7 @@
     "alternatives": [
       {
         "file": "coolock.svg",
-        "commons": "Dublin_crest.svg"
+        "commons": "coolock.svg"
       }
     ]
   },
@@ -489,7 +457,7 @@
     "alternatives": [
       {
         "file": "cross.svg",
-        "commons": "Coa_Illustration_Cross_Of_St_Catherine.svg"
+        "commons": "cross.svg"
       }
     ]
   },
@@ -510,7 +478,7 @@
     "alternatives": [
       {
         "file": "decies-without-drum.svg",
-        "commons": "Coat_of_arms_of_Ireland.svg"
+        "commons": "decies-without-drum.svg"
       }
     ]
   },
@@ -531,7 +499,7 @@
     "alternatives": [
       {
         "file": "derry.svg",
-        "commons": "Londonderry_COA.svg"
+        "commons": "derry.svg"
       }
     ]
   },
@@ -552,7 +520,7 @@
     "alternatives": [
       {
         "file": "drom.svg",
-        "commons": "Blason_d%C3%A9partement_fr_Ain.svg"
+        "commons": "drom.svg"
       }
     ]
   },
@@ -573,7 +541,7 @@
     "alternatives": [
       {
         "file": "emil.svg",
-        "commons": "Coat_of_Arms_of_Emilia_Márquez_de_la_Plata.svg"
+        "commons": "emil.svg"
       }
     ]
   },
@@ -594,32 +562,7 @@
     "alternatives": [
       {
         "file": "enfield.svg",
-        "commons": "Seal_of_Enfield,_Massachusetts.svg"
-      }
-    ]
-  },
-  {
-    "name": "Glen",
-    "region": "Republic of Ireland",
-    "lat": 54.646944444,
-    "lon": -8.177777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/glen.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:504d90ad0019d7ce",
-    "alternatives": [
-      {
-        "file": "glen.alt1.svg",
-        "commons": "Seal_of_Glenn_County,_California.svg"
-      },
-      {
-        "file": "glen.jpg",
-        "commons": "IRL_Glenealy_COA.jpg"
+        "commons": "enfield.svg"
       }
     ]
   },
@@ -640,7 +583,7 @@
     "alternatives": [
       {
         "file": "gorey.svg",
-        "commons": "IRL Gorey COA ver2.svg"
+        "commons": "gorey.svg"
       }
     ]
   },
@@ -661,7 +604,7 @@
     "alternatives": [
       {
         "file": "grangegorman.svg",
-        "commons": "Dublin_crest.svg"
+        "commons": "grangegorman.svg"
       }
     ]
   },
@@ -682,7 +625,7 @@
     "alternatives": [
       {
         "file": "hollywood.svg",
-        "commons": "Seal_of_Hollywood,_Florida.svg"
+        "commons": "hollywood.svg"
       }
     ]
   },
@@ -703,7 +646,7 @@
     "alternatives": [
       {
         "file": "inch.svg",
-        "commons": "Emblem_of_Incheon-bu.svg"
+        "commons": "inch.svg"
       }
     ]
   },
@@ -724,7 +667,7 @@
     "alternatives": [
       {
         "file": "irishtown.svg",
-        "commons": "Dublin_crest.svg"
+        "commons": "irishtown.svg"
       }
     ]
   },
@@ -736,8 +679,8 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/ie/media/coats/keel.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -745,7 +688,7 @@
     "alternatives": [
       {
         "file": "keel.svg",
-        "commons": "Seal_of_Keelung.svg"
+        "commons": "keel.svg"
       }
     ]
   },
@@ -766,7 +709,7 @@
     "alternatives": [
       {
         "file": "lagore.svg",
-        "commons": "Coat_of_arms_of_Ireland.svg"
+        "commons": "lagore.svg"
       }
     ]
   },
@@ -787,7 +730,7 @@
     "alternatives": [
       {
         "file": "legan.svg",
-        "commons": "Coat_of_Arms_of_Leganés.svg"
+        "commons": "legan.svg"
       }
     ]
   },
@@ -808,7 +751,7 @@
     "alternatives": [
       {
         "file": "mahon.svg",
-        "commons": "Coat_of_Arms_of_Port_Mahon.svg"
+        "commons": "mahon.svg"
       }
     ]
   },
@@ -829,7 +772,7 @@
     "alternatives": [
       {
         "file": "mayo.svg",
-        "commons": "Seal_of_Mayotte.svg"
+        "commons": "mayo.svg"
       }
     ]
   },
@@ -871,7 +814,7 @@
     "alternatives": [
       {
         "file": "montpelier.svg",
-        "commons": "Seal_of_Montpelier,_Vermont.svg"
+        "commons": "montpelier.svg"
       }
     ]
   },
@@ -904,8 +847,8 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/ie/media/coats/nad.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -913,7 +856,7 @@
     "alternatives": [
       {
         "file": "nad.svg",
-        "commons": "Emblem_of_Nadasaki,_Okayama_(1959–2005).svg"
+        "commons": "nad.svg"
       }
     ]
   },
@@ -934,7 +877,7 @@
     "alternatives": [
       {
         "file": "newport.svg",
-        "commons": "Seal_of_Newport,_Rhode_Island.svg"
+        "commons": "newport.svg"
       }
     ]
   },
@@ -955,7 +898,7 @@
     "alternatives": [
       {
         "file": "ongar.svg",
-        "commons": "Dublin_crest.svg"
+        "commons": "ongar.svg"
       }
     ]
   },
@@ -976,7 +919,7 @@
     "alternatives": [
       {
         "file": "ovens.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "ovens.svg"
       }
     ]
   },
@@ -997,7 +940,7 @@
     "alternatives": [
       {
         "file": "portobello.svg",
-        "commons": "Coat_of_Arms_of_Portobello,_The_Book_of_Public_Arms,_1915.svg"
+        "commons": "portobello.svg"
       }
     ]
   },
@@ -1018,7 +961,7 @@
     "alternatives": [
       {
         "file": "quin.svg",
-        "commons": "Seal_of_Quincy,_Massachusetts.svg"
+        "commons": "quin.svg"
       }
     ]
   },
@@ -1039,7 +982,7 @@
     "alternatives": [
       {
         "file": "rush.svg",
-        "commons": "Coat_of_Arms_of_Rushen_Abbey.svg"
+        "commons": "rush.svg"
       }
     ]
   },
@@ -1060,7 +1003,7 @@
     "alternatives": [
       {
         "file": "spa.svg",
-        "commons": "Emblem_of_Space_Base_Delta_1.svg"
+        "commons": "spa.svg"
       }
     ]
   },
@@ -1081,7 +1024,7 @@
     "alternatives": [
       {
         "file": "stonetown.svg",
-        "commons": "World_Heritage_Logo_global.svg"
+        "commons": "stonetown.svg"
       }
     ]
   },
@@ -1093,8 +1036,8 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/ie/media/coats/tang.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -1102,7 +1045,7 @@
     "alternatives": [
       {
         "file": "tang.svg",
-        "commons": "Emblem_of_Tango,_Kyoto_(1957–2004).svg"
+        "commons": "tang.svg"
       }
     ]
   },
@@ -1123,7 +1066,7 @@
     "alternatives": [
       {
         "file": "tuam.svg",
-        "commons": "Tuam Coat of Arms.svg"
+        "commons": "tuam.svg"
       }
     ]
   },
@@ -1144,141 +1087,7 @@
     "alternatives": [
       {
         "file": "tullogher.svg",
-        "commons": "Coat_of_arms_of_Ireland.svg"
-      }
-    ]
-  },
-  {
-    "name": "Youghal",
-    "region": "Republic of Ireland",
-    "lat": 51.951671,
-    "lon": -7.845612,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/youghal.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a22bb25d72051472",
-    "alternatives": [
-      {
-        "file": "youghal.alt1.svg",
-        "commons": "Coat_of_Arms_of_Youghal,_The_Book_of_Public_Arms,_1915.svg"
-      },
-      {
-        "file": "youghal.jpg",
-        "commons": "Municipal_Seal_of_Youghal_1527.png"
-      }
-    ]
-  },
-  {
-    "name": "Fatima",
-    "region": "Republic of Ireland",
-    "lat": 53.338317842,
-    "lon": -6.292845649,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ie/media/coats/fatima.alt1.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:52341ca3d188e66a",
-    "alternatives": [
-      {
-        "file": "fatima.alt1.jpg",
-        "commons": "Ghadir_logo.png"
-      },
-      {
-        "file": "fatima.jpg",
-        "commons": "Seal_of_Fatima_Ⅰ.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Littleton",
-    "region": "Republic of Ireland",
-    "lat": 52.639444444,
-    "lon": -7.738055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/littleton.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:3b6e9362b1213790",
-    "alternatives": [
-      {
-        "file": "littleton.jpg",
-        "commons": "Seal_of_Littleton,_Massachusetts.png"
-      }
-    ]
-  },
-  {
-    "name": "Milford",
-    "region": "Republic of Ireland",
-    "lat": 52.340833333,
-    "lon": -8.855555555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/milford.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:51c4e2793797631f",
-    "alternatives": [
-      {
-        "file": "milford.jpg",
-        "commons": "Seal_of_Milford,_Massachusetts.png"
-      }
-    ]
-  },
-  {
-    "name": "Raheens",
-    "region": "Republic of Ireland",
-    "lat": 53.8518,
-    "lon": -9.35258,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/raheens.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:d6aa3109420886d8",
-    "alternatives": [
-      {
-        "file": "raheens.jpg",
-        "commons": "Raheens_crest.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Williamstown",
-    "region": "Republic of Ireland",
-    "lat": 53.683333333,
-    "lon": -8.583333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/williamstown.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:a44fe3b8d2a3392e",
-    "alternatives": [
-      {
-        "file": "williamstown.jpg",
-        "commons": "Seal_of_Williamstown,_Massachusetts.png"
+        "commons": "tullogher.svg"
       }
     ]
   },
@@ -1295,11 +1104,36 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:36091b989a35a066",
+    "contentHash": "jpg:520x520:946c84df167fda8c",
     "alternatives": [
       {
         "file": "blackrock.jpg",
         "commons": "blackrock.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Fatima",
+    "region": "Republic of Ireland",
+    "lat": 53.338317842,
+    "lon": -6.292845649,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ie/media/coats/fatima.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x512:d529209fe424199b",
+    "alternatives": [
+      {
+        "file": "fatima.alt1.jpg",
+        "commons": "fatima.alt1.jpg"
+      },
+      {
+        "file": "fatima.jpg",
+        "commons": "fatima.jpg"
       }
     ]
   },
@@ -1316,7 +1150,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:431x520:013aacfa765a4358",
+    "contentHash": "jpg:431x520:3e8f3df9950c8a73",
     "alternatives": [
       {
         "file": "kilkenny.jpg",
@@ -1337,29 +1171,13 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:420x520:212798c66db799d1",
+    "contentHash": "jpg:420x520:2cfd09d55516e5f2",
     "alternatives": [
       {
         "file": "waterford.jpg",
         "commons": "waterford.jpg"
       }
     ]
-  },
-  {
-    "name": "Ardee",
-    "region": "Republic of Ireland",
-    "lat": 53.855362,
-    "lon": -6.537895,
-    "file": "Ardee Coat of Arms.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ie/media/coats/ardee.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x493:e0d2f2fb6bf9ad05",
-    "alternatives": []
   },
   {
     "name": "Ardnaree",
@@ -1374,11 +1192,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:545x600:f20179e1bf2f60dc",
+    "contentHash": "jpg:472x520:0f855645ff604ac5",
     "alternatives": [
       {
         "file": "ardnaree.jpg",
-        "commons": "Ballina_Coat_of_Arms.png"
+        "commons": "ardnaree.jpg"
       }
     ]
   },
@@ -1437,7 +1255,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:301x520:8698086759ca2137",
+    "contentHash": "jpg:301x520:23e7a8b9b30770a7",
     "alternatives": [
       {
         "file": "ballindine.jpg",
@@ -1458,7 +1276,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:301x520:8698086759ca2137",
+    "contentHash": "jpg:301x520:23e7a8b9b30770a7",
     "alternatives": [
       {
         "file": "ballintubber.jpg",
@@ -1479,11 +1297,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:588x600:9927be9cb30f62ad",
+    "contentHash": "jpg:509x520:75abdd820998c807",
     "alternatives": [
       {
         "file": "ballybay.jpg",
-        "commons": "Coat_of_arms_of_Ballybay%2C_Monaghan.png"
+        "commons": "ballybay.jpg"
       }
     ]
   },
@@ -1500,7 +1318,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x349:5e5d6e6e96c0f18f",
+    "contentHash": "jpg:520x349:a71da74ba8519c38",
     "alternatives": [
       {
         "file": "banagher.jpg",
@@ -1521,7 +1339,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:477x520:8a2cfd849f3dc3b2",
+    "contentHash": "jpg:477x520:a5fdf7857a56b77c",
     "alternatives": [
       {
         "file": "bandon.jpg",
@@ -1588,11 +1406,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:510x600:0b00bf9dac2db8a4",
+    "contentHash": "jpg:442x520:20eec25a8034eb97",
     "alternatives": [
       {
         "file": "bray.jpg",
-        "commons": "Bray COA.png"
+        "commons": "bray.jpg"
       }
     ]
   },
@@ -1609,7 +1427,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:502x520:e5eafe66e096d941",
+    "contentHash": "jpg:502x520:18ae6c194ea370cd",
     "alternatives": [
       {
         "file": "buncrana.jpg",
@@ -1625,20 +1443,20 @@
     "file": "Coat of arms of Castlebar.png",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ie/media/coats/castlebar.alt1.jpg",
+    "localPath": "data/ie/media/coats/castlebar.jpg",
     "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:565x600:5376a58f8b0f8e4c",
+    "contentHash": "jpg:450x520:d7fc4f004d2a27c2",
     "alternatives": [
       {
         "file": "castlebar.alt1.jpg",
-        "commons": "Castlebar_Coat_of_Arms.png"
+        "commons": "castlebar.alt1.jpg"
       },
       {
         "file": "castlebar.jpg",
-        "commons": "Coat of arms of Castlebar.png"
+        "commons": "castlebar.jpg"
       }
     ]
   },
@@ -1655,7 +1473,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:301x520:8698086759ca2137",
+    "contentHash": "jpg:301x520:23e7a8b9b30770a7",
     "alternatives": [
       {
         "file": "ceathru-thaidhg.jpg",
@@ -1697,11 +1515,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:546x600:5222b439f5373481",
+    "contentHash": "jpg:473x520:f0bdf6527ab43f94",
     "alternatives": [
       {
         "file": "edenderry.jpg",
-        "commons": "Edenderry_Coat_of_Arms.png"
+        "commons": "edenderry.jpg"
       }
     ]
   },
@@ -1718,11 +1536,36 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:570x600:85f43521031b056d",
+    "contentHash": "jpg:494x520:4930cc2a6e5362c3",
     "alternatives": [
       {
         "file": "fermoy.jpg",
-        "commons": "Coat_of_Arms_of_Fermoy%2C_County_Cork.png"
+        "commons": "fermoy.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Glen",
+    "region": "Republic of Ireland",
+    "lat": 54.646944444,
+    "lon": -8.177777777,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/glen.alt1.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:504d90ad0019d7ce",
+    "alternatives": [
+      {
+        "file": "glen.alt1.svg",
+        "commons": "Seal_of_Glenn_County,_California.svg"
+      },
+      {
+        "file": "glen.jpg",
+        "commons": "IRL_Glenealy_COA.jpg"
       }
     ]
   },
@@ -1760,7 +1603,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:301x520:8698086759ca2137",
+    "contentHash": "jpg:301x520:23e7a8b9b30770a7",
     "alternatives": [
       {
         "file": "glenhest.jpg",
@@ -1781,7 +1624,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:36091b989a35a066",
+    "contentHash": "jpg:520x520:946c84df167fda8c",
     "alternatives": [
       {
         "file": "harold-s-cross.jpg",
@@ -1802,15 +1645,15 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:573x600:33ead04b80ec0f96",
+    "contentHash": "jpg:496x520:c175456589ea78e8",
     "alternatives": [
       {
         "file": "hospital.jpg",
-        "commons": "Seal_of_Hospital_Corpsman_Basic.png"
+        "commons": "hospital.jpg"
       },
       {
         "file": "hospital.alt1.jpg",
-        "commons": "Seal_of_Hospitallers.jpg"
+        "commons": "hospital.alt1.jpg"
       }
     ]
   },
@@ -1827,11 +1670,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:552x600:783adccc236d6d53",
+    "contentHash": "jpg:478x520:ade558422df122d6",
     "alternatives": [
       {
         "file": "kilkee.jpg",
-        "commons": "Kilkee_coat_of_arms.png"
+        "commons": "kilkee.jpg"
       }
     ]
   },
@@ -1848,7 +1691,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:301x520:8698086759ca2137",
+    "contentHash": "jpg:301x520:23e7a8b9b30770a7",
     "alternatives": [
       {
         "file": "killala.jpg",
@@ -1869,11 +1712,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:471x600:2943e780a2c786ac",
+    "contentHash": "jpg:408x520:b556c28dd92590bf",
     "alternatives": [
       {
         "file": "kilmaine.jpg",
-        "commons": "KilmainelogoB.jpg"
+        "commons": "kilmaine.jpg"
       }
     ]
   },
@@ -1890,7 +1733,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:478x520:553735a8358a289b",
+    "contentHash": "jpg:478x520:c770e5aaa1b283b9",
     "alternatives": [
       {
         "file": "kilrush.jpg",
@@ -1906,16 +1749,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/ie/media/coats/kiltyclogher.jpg",
+    "coatQuality": "medium",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x449:2616ce338224ecd9",
+    "contentHash": "jpg:520x389:1ef4e3625ca64100",
     "alternatives": [
       {
         "file": "kiltyclogher.jpg",
-        "commons": "Sign%2C_Se%C3%A1n_Mac_Diarmada%27s_House_-_geograph.org.uk_-_1118478.jpg"
+        "commons": "kiltyclogher.jpg"
       }
     ]
   },
@@ -1927,16 +1770,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/ie/media/coats/kinsealy.jpg",
+    "coatQuality": "medium",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:6737f042e05f59bc",
+    "contentHash": "jpg:520x390:8f3b8f3b15688b71",
     "alternatives": [
       {
         "file": "kinsealy.jpg",
-        "commons": "Farmland_at_Kinsealy_from_the_air_(geograph_6022330).jpg"
+        "commons": "kinsealy.jpg"
       }
     ]
   },
@@ -1953,7 +1796,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:301x520:8698086759ca2137",
+    "contentHash": "jpg:301x520:23e7a8b9b30770a7",
     "alternatives": [
       {
         "file": "lecanvey.jpg",
@@ -1974,11 +1817,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:519x520:76a61013c56bc6d2",
+    "contentHash": "jpg:519x520:79e5d56c8874be3a",
     "alternatives": [
       {
         "file": "letterkenny.jpg",
         "commons": "letterkenny.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Littleton",
+    "region": "Republic of Ireland",
+    "lat": 52.639444444,
+    "lon": -7.738055555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/littleton.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:3f6284ab0e0c3286",
+    "alternatives": [
+      {
+        "file": "littleton.jpg",
+        "commons": "littleton.jpg"
       }
     ]
   },
@@ -2016,11 +1880,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:518x600:d096d4ab5de28760",
+    "contentHash": "jpg:449x520:15534034a70b5afc",
     "alternatives": [
       {
         "file": "midleton.jpg",
-        "commons": "Midleton_crest.png"
+        "commons": "midleton.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Milford",
+    "region": "Republic of Ireland",
+    "lat": 52.340833333,
+    "lon": -8.855555555,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/milford.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:2a91394388767f38",
+    "alternatives": [
+      {
+        "file": "milford.jpg",
+        "commons": "milford.jpg"
       }
     ]
   },
@@ -2037,11 +1922,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:595x600:06c5d8dbaf61c54c",
+    "contentHash": "jpg:515x520:daa7fd255004cc25",
     "alternatives": [
       {
         "file": "mountmellick.jpg",
-        "commons": "Mountmellick_Coat_of_Arms.png"
+        "commons": "mountmellick.jpg"
       }
     ]
   },
@@ -2079,11 +1964,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:546x600:23725a9c89ae4bd7",
+    "contentHash": "jpg:473x520:2881f0703d630844",
     "alternatives": [
       {
         "file": "navan.jpg",
-        "commons": "Navan Coat of Arms.png"
+        "commons": "navan.jpg"
       }
     ]
   },
@@ -2100,11 +1985,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:511x600:7ab98ddcf8ac9dcb",
+    "contentHash": "jpg:443x520:9edc15a96eec8deb",
     "alternatives": [
       {
         "file": "new-ross.jpg",
-        "commons": "New Ross CoA.png"
+        "commons": "new-ross.jpg"
       }
     ]
   },
@@ -2121,11 +2006,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:464x600:92701207fb9ff4ef",
+    "contentHash": "jpg:402x520:4b7af16d0b95a886",
     "alternatives": [
       {
         "file": "oxmantown.jpg",
-        "commons": "The_foundation_of_the_Hospital_and_Free_school_of_King_Charles_II.%2C_Oxmantown_Dublin_-_commonly_called_the_Blue_coat_school_-_with_notices_of_some_of_its_governors%2C_and_of_contemporary_events_in_%2814782444035%29.jpg"
+        "commons": "oxmantown.jpg"
       }
     ]
   },
@@ -2142,11 +2027,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:540x600:7a1c8dc6bbe3ec08",
+    "contentHash": "jpg:468x520:eee6f64661c88fe4",
     "alternatives": [
       {
         "file": "palatine.jpg",
-        "commons": "Coat_of_Arms_of_Palatine-Zweibruecken.png"
+        "commons": "palatine.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Raheens",
+    "region": "Republic of Ireland",
+    "lat": 53.8518,
+    "lon": -9.35258,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/raheens.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:a7dc7200536d5567",
+    "alternatives": [
+      {
+        "file": "raheens.jpg",
+        "commons": "raheens.jpg"
       }
     ]
   },
@@ -2163,7 +2069,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:36091b989a35a066",
+    "contentHash": "jpg:520x520:946c84df167fda8c",
     "alternatives": [
       {
         "file": "rockbrook.jpg",
@@ -2184,7 +2090,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:e7be17f361540afc",
+    "contentHash": "jpg:520x520:b9c0778cba52080d",
     "alternatives": [
       {
         "file": "roscommon.jpg",
@@ -2205,7 +2111,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:301x520:8698086759ca2137",
+    "contentHash": "jpg:301x520:23e7a8b9b30770a7",
     "alternatives": [
       {
         "file": "shrule.jpg",
@@ -2226,11 +2132,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:597x600:b312eff27cea08eb",
+    "contentHash": "jpg:517x520:27e316ced17da2a1",
     "alternatives": [
       {
         "file": "sutton.jpg",
-        "commons": "Seal_of_Sutton,_Massachusetts.png"
+        "commons": "sutton.jpg"
       }
     ]
   },
@@ -2272,11 +2178,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:484x600:dae0851da48706ec",
+    "contentHash": "jpg:419x520:8a5fd3776a76c99e",
     "alternatives": [
       {
         "file": "thurles.jpg",
-        "commons": "Thurles Coat of arms.png"
+        "commons": "thurles.jpg"
       }
     ]
   },
@@ -2293,11 +2199,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:489x600:1109f71ead123898",
+    "contentHash": "jpg:424x520:7d75a09c61a86f77",
     "alternatives": [
       {
         "file": "tramore.jpg",
-        "commons": "Tramore_CoA.png"
+        "commons": "tramore.jpg"
       }
     ]
   },
@@ -2314,11 +2220,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:586x600:d993ff01a89eae26",
+    "contentHash": "jpg:508x520:4f2d190779458a44",
     "alternatives": [
       {
         "file": "trim.jpg",
-        "commons": "Trim, County Meath CoA.png"
+        "commons": "trim.jpg"
       }
     ]
   },
@@ -2335,11 +2241,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:599x600:b8a901ab9c4ea3d0",
+    "contentHash": "jpg:519x520:8a3239bf7429311d",
     "alternatives": [
       {
         "file": "upton.jpg",
-        "commons": "Seal_of_Upton,_Massachusetts.png"
+        "commons": "upton.jpg"
       }
     ]
   },
@@ -2356,11 +2262,57 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:598x600:b47225b2539c32ca",
+    "contentHash": "jpg:518x520:4e0b94d2e17f6f2b",
     "alternatives": [
       {
         "file": "whitehall.jpg",
-        "commons": "Seal_of_Whitehall_Township,_Pennsylvania.png"
+        "commons": "whitehall.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Williamstown",
+    "region": "Republic of Ireland",
+    "lat": 53.683333333,
+    "lon": -8.583333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/williamstown.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:22396530881176b9",
+    "alternatives": [
+      {
+        "file": "williamstown.jpg",
+        "commons": "williamstown.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Youghal",
+    "region": "Republic of Ireland",
+    "lat": 51.951671,
+    "lon": -7.845612,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": "data/ie/media/coats/youghal.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:513x520:b1e5b5f23edf9449",
+    "alternatives": [
+      {
+        "file": "youghal.alt1.svg",
+        "commons": "youghal.alt1.svg"
+      },
+      {
+        "file": "youghal.jpg",
+        "commons": "youghal.jpg"
       }
     ]
   },
@@ -2441,6 +2393,38 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Cork",
+    "region": "Republic of Ireland",
+    "lat": 51.9,
+    "lon": -8.473055555,
+    "file": "Cork (Ireland) coat of arms.svg",
+    "flagFile": "Colours of Cork.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Dublin",
+    "region": "Republic of Ireland",
+    "lat": 53.349722222,
+    "lon": -6.260277777,
+    "file": "Coat-of-arms-of-Dublin.svg",
+    "flagFile": "IRL Dublin flag.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -3513,6 +3497,22 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Ardee",
+    "region": "Republic of Ireland",
+    "lat": 53.855362,
+    "lon": -6.537895,
+    "file": "Ardee Coat of Arms.png",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },

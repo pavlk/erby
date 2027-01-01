@@ -7,7 +7,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/nz/media/coats/auckland.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -254,8 +254,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/nz/media/coats/gisborne.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -527,7 +527,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/nz/media/coats/tauranga.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -566,31 +566,6 @@
     ]
   },
   {
-    "name": "Brighton",
-    "region": "Dunedin City",
-    "lat": -45.948583333,
-    "lon": 170.327277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:31daa2003020ce56",
-    "alternatives": [
-      {
-        "file": "brighton.alt1.svg",
-        "commons": "brighton.alt1.svg"
-      },
-      {
-        "file": "brighton.alt2.svg",
-        "commons": "brighton.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "Kaikōura",
     "region": "Kaikōura District",
     "lat": -42.400011111,
@@ -624,7 +599,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:402x520:8fc493de11726ea6",
+    "contentHash": "jpg:402x520:8f2f280a330f0850",
     "alternatives": [
       {
         "file": "masterton.jpg",
@@ -666,7 +641,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:502x520:aac480e2844c0c21",
+    "contentHash": "jpg:502x520:ab20eb86cd176bec",
     "alternatives": [
       {
         "file": "rotorua.jpg",
@@ -687,7 +662,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:345x520:6d4238a8957fc118",
+    "contentHash": "jpg:345x520:9c3ae4f9c5af3c14",
     "alternatives": [
       {
         "file": "stoke.alt1.svg",
@@ -712,7 +687,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:432x520:820e59d8e50b846a",
+    "contentHash": "jpg:432x520:520bd278788c8b0a",
     "alternatives": [
       {
         "file": "waitakere-city.jpg",
@@ -847,6 +822,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Brighton",
+    "region": "Dunedin City",
+    "lat": -45.948583333,
+    "lon": 170.327277777,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "brighton.alt1.svg",
+        "commons": "brighton.alt1.svg"
+      },
+      {
+        "file": "brighton.alt2.svg",
+        "commons": "brighton.alt2.svg"
+      }
+    ]
   },
   {
     "name": "Carterton",
@@ -3339,52 +3339,6 @@
     ]
   },
   {
-    "name": "Henderson North",
-    "region": "New Zealand",
-    "lat": -36.8714,
-    "lon": 174.621,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4254065d9f886a95",
-    "alternatives": [
-      {
-        "file": "henderson-north.svg",
-        "commons": "henderson-north.svg"
-      }
-    ]
-  },
-  {
-    "name": "Order of Friars Minor",
-    "region": "New Zealand",
-    "lat": 41.898046132,
-    "lon": 12.445600596,
-    "file": "Coat of Arms of the Order of Friars Minor.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:14135f517d8cb1a0",
-    "alternatives": [
-      {
-        "file": "order-of-friars-minor.svg",
-        "commons": "order-of-friars-minor.svg"
-      },
-      {
-        "file": "order-of-friars-minor.alt1.svg",
-        "commons": "order-of-friars-minor.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Wellington",
     "region": "Wellington City",
     "lat": -41.288888888,
@@ -3444,56 +3398,6 @@
       {
         "file": "christ-s-college-christchurch.jpg",
         "commons": "christ-s-college-christchurch.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Colony of New Zealand",
-    "region": "New Zealand",
-    "lat": -41.2889,
-    "lon": 174.7772,
-    "file": "Coat of arms of the United Kingdom (1901–1952).svg",
-    "flagFile": "Flag of New Zealand.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:513x520:4f38e47b94e988cb",
-    "alternatives": [
-      {
-        "file": "colony-of-new-zealand.alt1.jpg",
-        "commons": "colony-of-new-zealand.alt1.jpg"
-      },
-      {
-        "file": "colony-of-new-zealand.jpg",
-        "commons": "colony-of-new-zealand.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Dominion of New Zealand",
-    "region": "New Zealand",
-    "lat": -41.288888888,
-    "lon": 174.777222222,
-    "file": "Coat of arms of New Zealand (1911–1956).svg",
-    "flagFile": "Flag of New Zealand.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:513x520:4f38e47b94e988cb",
-    "alternatives": [
-      {
-        "file": "dominion-of-new-zealand.alt1.jpg",
-        "commons": "dominion-of-new-zealand.alt1.jpg"
-      },
-      {
-        "file": "dominion-of-new-zealand.jpg",
-        "commons": "dominion-of-new-zealand.jpg"
       }
     ]
   },

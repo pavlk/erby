@@ -7,7 +7,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/ly/media/coats/ghadames.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -70,8 +70,8 @@
     "file": "MISRATA MUNICIPALITY logo.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/ly/media/coats/misrata.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -91,7 +91,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/ly/media/coats/sabratha.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -159,7 +159,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:507x520:814d148d7a3a32b3",
+    "contentHash": "jpg:507x520:a5e393cb918e6ea6",
     "alternatives": [
       {
         "file": "sabha.alt1.jpg",
@@ -180,7 +180,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:3aa99356c1de0c9c",
+    "contentHash": "jpg:520x520:e92bf330c5103df8",
     "alternatives": [
       {
         "file": "tarhuna.jpg",
@@ -201,7 +201,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x378:e227cca28e43a76b",
+    "contentHash": "jpg:520x378:27f4e7605c1f22a4",
     "alternatives": [
       {
         "file": "tiji.jpg",
@@ -222,7 +222,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x517:2a825934dc1e331c",
+    "contentHash": "jpg:520x517:f394a7b2a0397ec9",
     "alternatives": [
       {
         "file": "zliten.alt1.jpg",
@@ -243,7 +243,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:453x520:8262191616eb6db8",
+    "contentHash": "jpg:453x520:45d446b707ec4a97",
     "alternatives": [
       {
         "file": "zuwara.jpg",
@@ -1066,26 +1066,5 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Kassala",
-    "region": "Libya",
-    "lat": 32.840716666,
-    "lon": 13.428268333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
-    "alternatives": [
-      {
-        "file": "kassala.svg",
-        "commons": "kassala.svg"
-      }
-    ]
   }
 ]

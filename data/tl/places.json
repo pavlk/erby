@@ -1,26 +1,5 @@
 [
   {
-    "name": "Same",
-    "region": "Manufahi Municipality",
-    "lat": -9,
-    "lon": 125.65,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tl/media/coats/same.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:481a910eca0f67e5",
-    "alternatives": [
-      {
-        "file": "same.svg",
-        "commons": "Emblem_of_Samegawa,_Fukushima.svg"
-      }
-    ]
-  },
-  {
     "name": "Baucau",
     "region": "Baucau Municipality",
     "lat": -8.466666666,
@@ -33,11 +12,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:586x600:be4ce9f84dbf3639",
+    "contentHash": "jpg:508x520:45de02bfc52dba53",
     "alternatives": [
       {
         "file": "baucau.jpg",
-        "commons": "Coat_of_Arms_of_Baucau.jpg"
+        "commons": "baucau.jpg"
       }
     ]
   },
@@ -152,6 +131,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Same",
+    "region": "Manufahi Municipality",
+    "lat": -9,
+    "lon": 125.65,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/tl/media/coats/same.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:481a910eca0f67e5",
+    "alternatives": [
+      {
+        "file": "same.svg",
+        "commons": "Emblem_of_Samegawa,_Fukushima.svg"
+      }
+    ]
   },
   {
     "name": "Viqueque",

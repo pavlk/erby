@@ -1,47 +1,5 @@
 [
   {
-    "name": "Parham",
-    "region": "Saint Peter",
-    "lat": 17.1,
-    "lon": -61.766666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "parham.alt1.svg",
-        "commons": "parham.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "St. John's",
-    "region": "Saint John",
-    "lat": 17.121111111,
-    "lon": -61.844722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "st-john-s.alt1.svg",
-        "commons": "st-john-s.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Falmouth",
     "region": "Saint Paul",
     "lat": 17.016666666,
@@ -54,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x519:befa80e09f31246e",
+    "contentHash": "jpg:520x519:49d4c85e5f8c83be",
     "alternatives": [
       {
         "file": "falmouth.jpg",
@@ -120,6 +78,27 @@
     "alternatives": []
   },
   {
+    "name": "Parham",
+    "region": "Saint Peter",
+    "lat": 17.1,
+    "lon": -61.766666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "parham.alt1.svg",
+        "commons": "parham.alt1.svg"
+      }
+    ]
+  },
+  {
     "name": "Piggotts",
     "region": "Saint George",
     "lat": 17.116666666,
@@ -134,6 +113,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "St. John's",
+    "region": "Saint John",
+    "lat": 17.121111111,
+    "lon": -61.844722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "st-john-s.alt1.svg",
+        "commons": "st-john-s.alt1.svg"
+      }
+    ]
   },
   {
     "name": "Tyrells",

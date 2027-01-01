@@ -7,8 +7,8 @@
     "file": "Coat of arms of Bridgetown, Barbados.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/bb/media/coats/bridgetown.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -49,12 +49,12 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/bb/media/coats/brighton.jpg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:31daa2003020ce56",
+    "contentHash": "jpg:520x520:b460829fff2f031b",
     "alternatives": [
       {
         "file": "brighton.alt2.svg",
@@ -195,27 +195,6 @@
     "alternatives": []
   },
   {
-    "name": "Bushy Park",
-    "region": "Barbados",
-    "lat": 13.133333333,
-    "lon": -59.466666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ee3727fb178b54b1",
-    "alternatives": [
-      {
-        "file": "bushy-park.svg",
-        "commons": "bushy-park.svg"
-      }
-    ]
-  },
-  {
     "name": "Roman Catholic Diocese of Bridgetown",
     "region": "Barbados",
     "lat": 13.091833,
@@ -279,27 +258,6 @@
       {
         "file": "cambridge.jpg",
         "commons": "cambridge.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Clapham",
-    "region": "Barbados",
-    "lat": 13.083333333,
-    "lon": -59.583333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:fea032e26fad1e89",
-    "alternatives": [
-      {
-        "file": "clapham.jpg",
-        "commons": "clapham.jpg"
       }
     ]
   },

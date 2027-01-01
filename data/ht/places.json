@@ -28,8 +28,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/ht/media/coats/carrefour.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -146,7 +146,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:af0f7a337b3880f5",
+    "contentHash": "jpg:520x520:285a4543b4d6e169",
     "alternatives": [
       {
         "file": "gonaïves.alt1.jpg",
@@ -167,7 +167,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:a64266927f7c49a3",
+    "contentHash": "jpg:520x520:9be5d73c969554f1",
     "alternatives": [
       {
         "file": "les-cayes.alt1.jpg",
@@ -232,17 +232,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
-    "alternatives": [
-      {
-        "file": "kenscoff.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Léogâne",
@@ -408,27 +403,6 @@
       {
         "file": "saint-medard.alt1.svg",
         "commons": "saint-medard.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Trouin",
-    "region": "Ouest",
-    "lat": 18.316666666,
-    "lon": -72.783333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
-    "alternatives": [
-      {
-        "file": "trouin.svg",
-        "commons": "trouin.svg"
       }
     ]
   },

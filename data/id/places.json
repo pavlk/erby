@@ -7,8 +7,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/id/media/coats/amuntai.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -91,8 +91,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/id/media/coats/cikarang.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -243,7 +243,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:411x520:9b4332cbeb87211e",
+    "contentHash": "jpg:411x520:4b2e6e955f15c201",
     "alternatives": [
       {
         "file": "makale.alt1.jpg",
@@ -264,7 +264,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:483x520:2c6560111068c773",
+    "contentHash": "jpg:483x520:42a4ec094f2c9ad0",
     "alternatives": [
       {
         "file": "maros.alt1.svg",
@@ -289,7 +289,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:472x520:56cedad6b211eca1",
+    "contentHash": "jpg:472x520:1a205418add5b583",
     "alternatives": [
       {
         "file": "rantau.alt1.jpg",
@@ -642,17 +642,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b140458047928759",
-    "alternatives": [
-      {
-        "file": "sofifi.svg",
-        "commons": "Coat_of_arms_of_North_Maluku.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Sungai Guntung",
@@ -695,17 +690,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e8deb2ad4e0acd04",
-    "alternatives": [
-      {
-        "file": "tentena.svg",
-        "commons": "Coat_of_arms_of_Central_Sulawesi.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Ubud",
@@ -761,48 +751,6 @@
     ]
   },
   {
-    "name": "Bangli",
-    "region": "Indonesia",
-    "lat": -8.45416667,
-    "lon": 115.35444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ef02882fc973347a",
-    "alternatives": [
-      {
-        "file": "bangli.svg",
-        "commons": "bangli.svg"
-      }
-    ]
-  },
-  {
-    "name": "Banjarbaru",
-    "region": "Indonesia",
-    "lat": -3.438903059,
-    "lon": 114.830880915,
-    "file": "Lambang Kota Banjarbaru.svg",
-    "flagFile": "City Flag of Banjarbaru.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:bd693ed7674d54f1",
-    "alternatives": [
-      {
-        "file": "banjarbaru.svg",
-        "commons": "banjarbaru.svg"
-      }
-    ]
-  },
-  {
     "name": "Banjarmasin",
     "region": "Indonesia",
     "lat": -3.314429472,
@@ -820,69 +768,6 @@
       {
         "file": "banjarmasin.svg",
         "commons": "banjarmasin.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bantul",
-    "region": "Indonesia",
-    "lat": -7.886830551,
-    "lon": 110.327658471,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c2278344a104fc59",
-    "alternatives": [
-      {
-        "file": "bantul.svg",
-        "commons": "bantul.svg"
-      }
-    ]
-  },
-  {
-    "name": "Biak",
-    "region": "Indonesia",
-    "lat": -1.18,
-    "lon": 136.08,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:496470cc9990ef8e",
-    "alternatives": [
-      {
-        "file": "biak.svg",
-        "commons": "biak.svg"
-      }
-    ]
-  },
-  {
-    "name": "Blitar",
-    "region": "Indonesia",
-    "lat": -8.1,
-    "lon": 112.166666666,
-    "file": "Lambang Kota Blitar.jpeg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpeg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e350b659cd220c9f",
-    "alternatives": [
-      {
-        "file": "blitar.svg",
-        "commons": "blitar.svg"
       }
     ]
   },
@@ -929,69 +814,6 @@
     ]
   },
   {
-    "name": "Daruba",
-    "region": "Indonesia",
-    "lat": 2.0550775,
-    "lon": 128.2950823,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b140458047928759",
-    "alternatives": [
-      {
-        "file": "daruba.svg",
-        "commons": "daruba.svg"
-      }
-    ]
-  },
-  {
-    "name": "Dumai",
-    "region": "Indonesia",
-    "lat": 1.666666666,
-    "lon": 101.45,
-    "file": "Lambang Kota Dumai.png",
-    "flagFile": "Flag of Dumai.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:98616d00e08be1dc",
-    "alternatives": [
-      {
-        "file": "dumai.svg",
-        "commons": "dumai.svg"
-      }
-    ]
-  },
-  {
-    "name": "Gianyar",
-    "region": "Indonesia",
-    "lat": -8.549131,
-    "lon": 115.32508,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ef02882fc973347a",
-    "alternatives": [
-      {
-        "file": "gianyar.svg",
-        "commons": "gianyar.svg"
-      }
-    ]
-  },
-  {
     "name": "Jambi",
     "region": "Indonesia",
     "lat": -1.628794452,
@@ -1030,27 +852,6 @@
       {
         "file": "jayapura.svg",
         "commons": "jayapura.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kanigoro",
-    "region": "Indonesia",
-    "lat": -8.129938694,
-    "lon": 112.220277544,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e350b659cd220c9f",
-    "alternatives": [
-      {
-        "file": "kanigoro.svg",
-        "commons": "kanigoro.svg"
       }
     ]
   },
@@ -1118,48 +919,6 @@
     ]
   },
   {
-    "name": "Labuha",
-    "region": "Indonesia",
-    "lat": -0.62777778,
-    "lon": 127.48055556,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b140458047928759",
-    "alternatives": [
-      {
-        "file": "labuha.svg",
-        "commons": "labuha.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lahat",
-    "region": "Indonesia",
-    "lat": -3.778153008,
-    "lon": 103.550582223,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:05ddd6487d7f1058",
-    "alternatives": [
-      {
-        "file": "lahat.svg",
-        "commons": "lahat.svg"
-      }
-    ]
-  },
-  {
     "name": "Lumajang",
     "region": "Indonesia",
     "lat": -8.141666666,
@@ -1198,69 +957,6 @@
       {
         "file": "magelang.svg",
         "commons": "magelang.svg"
-      }
-    ]
-  },
-  {
-    "name": "Manna",
-    "region": "Indonesia",
-    "lat": -4.440044997,
-    "lon": 102.895122919,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:024f333fd1f20a0c",
-    "alternatives": [
-      {
-        "file": "manna.svg",
-        "commons": "manna.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mojosari",
-    "region": "Indonesia",
-    "lat": -7.500833333,
-    "lon": 112.541666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b98de3a9808f9d85",
-    "alternatives": [
-      {
-        "file": "mojosari.svg",
-        "commons": "mojosari.svg"
-      }
-    ]
-  },
-  {
-    "name": "Muara Enim",
-    "region": "Indonesia",
-    "lat": -3.667279965,
-    "lon": 103.772473671,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:05ddd6487d7f1058",
-    "alternatives": [
-      {
-        "file": "muara-enim.svg",
-        "commons": "muara-enim.svg"
       }
     ]
   },
@@ -1370,27 +1066,6 @@
     ]
   },
   {
-    "name": "Selatpanjang",
-    "region": "Indonesia",
-    "lat": 1,
-    "lon": 102.71,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:98616d00e08be1dc",
-    "alternatives": [
-      {
-        "file": "selatpanjang.svg",
-        "commons": "selatpanjang.svg"
-      }
-    ]
-  },
-  {
     "name": "Semarang",
     "region": "Indonesia",
     "lat": -6.99,
@@ -1412,48 +1087,6 @@
     ]
   },
   {
-    "name": "Sidoarjo",
-    "region": "Indonesia",
-    "lat": -7.446111111,
-    "lon": 112.717777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b98de3a9808f9d85",
-    "alternatives": [
-      {
-        "file": "sidoarjo.svg",
-        "commons": "sidoarjo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Sumedang",
-    "region": "Indonesia",
-    "lat": -6.84,
-    "lon": 107.921,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f94496367c0683aa",
-    "alternatives": [
-      {
-        "file": "sumedang.svg",
-        "commons": "sumedang.svg"
-      }
-    ]
-  },
-  {
     "name": "Surabaya",
     "region": "Indonesia",
     "lat": -7.246283611,
@@ -1471,27 +1104,6 @@
       {
         "file": "surabaya.svg",
         "commons": "surabaya.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tarutung",
-    "region": "Indonesia",
-    "lat": 2.01667,
-    "lon": 98.9667,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:496470cc9990ef8e",
-    "alternatives": [
-      {
-        "file": "tarutung.svg",
-        "commons": "tarutung.svg"
       }
     ]
   },
@@ -1664,27 +1276,6 @@
     ]
   },
   {
-    "name": "Sewon",
-    "region": "Indonesia",
-    "lat": -7.876388888,
-    "lon": 110.358888888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c2278344a104fc59",
-    "alternatives": [
-      {
-        "file": "sewon.svg",
-        "commons": "sewon.svg"
-      }
-    ]
-  },
-  {
     "name": "Banda Aceh",
     "region": "Indonesia",
     "lat": 5.55,
@@ -1849,27 +1440,6 @@
       {
         "file": "muara-bungo.jpg",
         "commons": "muara-bungo.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Mulia",
-    "region": "Indonesia",
-    "lat": -3.70226,
-    "lon": 137.964571111,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:472x520:d3fcc0e1424aab91",
-    "alternatives": [
-      {
-        "file": "mulia.jpg",
-        "commons": "mulia.jpg"
       }
     ]
   },
@@ -2122,69 +1692,6 @@
       {
         "file": "watang-sawitto.jpg",
         "commons": "watang-sawitto.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Blok M",
-    "region": "Indonesia",
-    "lat": -6.246724,
-    "lon": 106.800658,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:460x520:07533ceb48119d70",
-    "alternatives": [
-      {
-        "file": "blok-m.jpg",
-        "commons": "blok-m.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Genteng",
-    "region": "Indonesia",
-    "lat": -8.366666666,
-    "lon": 114.15,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:472x520:d3fcc0e1424aab91",
-    "alternatives": [
-      {
-        "file": "genteng.jpg",
-        "commons": "genteng.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Kemang",
-    "region": "Indonesia",
-    "lat": -6.2608,
-    "lon": 106.8208,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:460x520:07533ceb48119d70",
-    "alternatives": [
-      {
-        "file": "kemang.jpg",
-        "commons": "kemang.jpg"
       }
     ]
   }

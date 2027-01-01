@@ -201,7 +201,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:367x520:9f961ef5ff3ef461",
+    "contentHash": "jpg:367x520:20686be2a814afdc",
     "alternatives": [
       {
         "file": "bongor.alt1.jpg",
@@ -709,47 +709,5 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Anoa",
-    "region": "Chad",
-    "lat": 20.905555555,
-    "lon": 17.731944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:53f3f60ccc09b9fd",
-    "alternatives": [
-      {
-        "file": "anoa.svg",
-        "commons": "anoa.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lagon",
-    "region": "Chad",
-    "lat": 9.473055555,
-    "lon": 14.534166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4c9aff1bb8ad1777",
-    "alternatives": [
-      {
-        "file": "lagon.svg",
-        "commons": "lagon.svg"
-      }
-    ]
   }
 ]

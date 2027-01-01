@@ -7,7 +7,7 @@
     "file": "Escudo de armas de Sacatepéquez.svg",
     "flagFile": "Flag of Sacatepéquez Department.svg",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gt/media/coats/antigua-guatemala.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -28,7 +28,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gt/media/coats/ciudad-tecun-uman.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -229,7 +229,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gt/media/coats/sacatepequez.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -321,7 +321,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gt/media/coats/santa-cruz-del-quiche.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -393,7 +393,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:30474ff13292c76c",
+    "contentHash": "jpg:520x520:af9c5617b72aed1f",
     "alternatives": [
       {
         "file": "jalapa.jpg",
@@ -414,7 +414,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:f2db6391e99c194d",
+    "contentHash": "jpg:520x520:0869ea2e0384ae6c",
     "alternatives": [
       {
         "file": "livingston.alt1.jpg",
@@ -435,7 +435,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:e4bd70d8f84eafa2",
+    "contentHash": "jpg:520x520:6553c518ce7cf469",
     "alternatives": [
       {
         "file": "puerto-barrios.jpg",
@@ -445,18 +445,18 @@
   },
   {
     "name": "Quetzaltenango",
-    "region": "Guatemala",
+    "region": "Quetzaltenango Department",
     "lat": 14.833333333,
     "lon": -91.516666666,
     "file": "",
     "flagFile": "Bandera de Quetzaltenango.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gt/media/coats/quetzaltenango.jpg",
+    "coatQuality": "medium",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x581:f03f918285e32a16",
+    "contentHash": "jpg:520x503:d02f3f7709907ea4",
     "alternatives": [
       {
         "file": "quetzaltenango.jpg",
@@ -477,7 +477,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:489x520:2331006785186af1",
+    "contentHash": "jpg:489x520:3c17fd7f4fa6ec5e",
     "alternatives": [
       {
         "file": "san-juan-ostuncalco.alt1.svg",
@@ -486,56 +486,6 @@
       {
         "file": "san-juan-ostuncalco.alt1.jpg",
         "commons": "san-juan-ostuncalco.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Pedro La Laguna",
-    "region": "Sololá Department",
-    "lat": 14.691772222,
-    "lon": -91.273,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x581:be1fd7130c13cf4c",
-    "alternatives": [
-      {
-        "file": "san-pedro-la-laguna.alt1.svg",
-        "commons": "san-pedro-la-laguna.alt1.svg"
-      },
-      {
-        "file": "san-pedro-la-laguna.alt1.jpg",
-        "commons": "san-pedro-la-laguna.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Santa Cruz La Laguna",
-    "region": "Santa Cruz La Laguna",
-    "lat": 14.7445,
-    "lon": -91.207,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x581:be1fd7130c13cf4c",
-    "alternatives": [
-      {
-        "file": "santa-cruz-la-laguna.alt1.svg",
-        "commons": "santa-cruz-la-laguna.alt1.svg"
-      },
-      {
-        "file": "santa-cruz-la-laguna.alt1.jpg",
-        "commons": "santa-cruz-la-laguna.alt1.jpg"
       }
     ]
   },
@@ -573,7 +523,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:888ae31c244c4c37",
+    "contentHash": "jpg:520x520:0637c725d4b8fb38",
     "alternatives": [
       {
         "file": "villa-nueva.alt1.jpg",
@@ -662,69 +612,52 @@
     "alternatives": []
   },
   {
-    "name": "Acatenango",
-    "region": "Guatemala",
-    "lat": 14.55451,
-    "lon": -90.94368,
+    "name": "San Pedro La Laguna",
+    "region": "Sololá Department",
+    "lat": 14.691772222,
+    "lon": -91.273,
     "file": "",
     "flagFile": "",
-    "tier": "village",
+    "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:396f6d14f779996a",
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": [
       {
-        "file": "acatenango.alt1.svg",
-        "commons": "acatenango.alt1.svg"
+        "file": "san-pedro-la-laguna.alt1.svg",
+        "commons": "san-pedro-la-laguna.alt1.svg"
       },
       {
-        "file": "acatenango.svg",
-        "commons": "acatenango.svg"
+        "file": "san-pedro-la-laguna.alt1.jpg",
+        "commons": "san-pedro-la-laguna.alt1.jpg"
       }
     ]
   },
   {
-    "name": "Ostuncalco",
-    "region": "Guatemala",
-    "lat": 14.866666666,
-    "lon": -91.616666666,
+    "name": "Santa Cruz La Laguna",
+    "region": "Santa Cruz La Laguna",
+    "lat": 14.7445,
+    "lon": -91.207,
     "file": "",
     "flagFile": "",
-    "tier": "village",
+    "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c35bae016d730c4b",
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": [
       {
-        "file": "ostuncalco.svg",
-        "commons": "ostuncalco.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pajapita",
-    "region": "Guatemala",
-    "lat": 14.72152,
-    "lon": -92.03521,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d5cd409544f1c8e0",
-    "alternatives": [
+        "file": "santa-cruz-la-laguna.alt1.svg",
+        "commons": "santa-cruz-la-laguna.alt1.svg"
+      },
       {
-        "file": "pajapita.svg",
-        "commons": "pajapita.svg"
+        "file": "santa-cruz-la-laguna.alt1.jpg",
+        "commons": "santa-cruz-la-laguna.alt1.jpg"
       }
     ]
   },
@@ -771,27 +704,6 @@
     ]
   },
   {
-    "name": "San Juan Bautista",
-    "region": "Guatemala",
-    "lat": 14.416666666,
-    "lon": -91.183333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c659b6dae32c79e2",
-    "alternatives": [
-      {
-        "file": "san-juan-bautista.svg",
-        "commons": "san-juan-bautista.svg"
-      }
-    ]
-  },
-  {
     "name": "Santa María de Jesús",
     "region": "Guatemala",
     "lat": 14.518333333,
@@ -830,27 +742,6 @@
       {
         "file": "zacapa.svg",
         "commons": "zacapa.svg"
-      }
-    ]
-  },
-  {
-    "name": "Zunil",
-    "region": "Guatemala",
-    "lat": 14.783333333,
-    "lon": -91.483333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d5cd409544f1c8e0",
-    "alternatives": [
-      {
-        "file": "zunil.svg",
-        "commons": "zunil.svg"
       }
     ]
   },
@@ -935,27 +826,6 @@
       {
         "file": "san-bernardino.jpg",
         "commons": "san-bernardino.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Rafael La Independencia",
-    "region": "Guatemala",
-    "lat": 15.7015,
-    "lon": -91.53553,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x581:f03f918285e32a16",
-    "alternatives": [
-      {
-        "file": "san-rafael-la-independencia.jpg",
-        "commons": "san-rafael-la-independencia.jpg"
       }
     ]
   },

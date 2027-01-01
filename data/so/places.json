@@ -16,7 +16,7 @@
     "alternatives": [
       {
         "file": "bosaso.svg",
-        "commons": "Minneapolis_seal.svg"
+        "commons": "bosaso.svg"
       }
     ]
   },
@@ -37,28 +37,7 @@
     "alternatives": [
       {
         "file": "mogadishu.svg",
-        "commons": "Coat_of_Arms_of_Mogadishu_City_and_Banaadir_Region.svg"
-      }
-    ]
-  },
-  {
-    "name": "Garowe",
-    "region": "Nugal",
-    "lat": 8.4,
-    "lon": 48.483333333,
-    "file": "Logo of Garowe District.jpg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/so/media/coats/garowe.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:84fd412f833d533c",
-    "alternatives": [
-      {
-        "file": "garowe.jpg",
-        "commons": "Logo of Garowe District.jpg"
+        "commons": "mogadishu.svg"
       }
     ]
   },
@@ -75,11 +54,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:576x600:8785e7cc1c6b1f97",
+    "contentHash": "jpg:499x520:0821f4799c5fbd02",
     "alternatives": [
       {
         "file": "boon.jpg",
-        "commons": "Logo_of_Boon_Lay_Secondary_School,_Singapore.jpg"
+        "commons": "boon.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Garowe",
+    "region": "Nugal",
+    "lat": 8.4,
+    "lon": 48.483333333,
+    "file": "Logo of Garowe District.jpg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/so/media/coats/garowe.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:14a2c11bc87034c9",
+    "alternatives": [
+      {
+        "file": "garowe.jpg",
+        "commons": "garowe.jpg"
       }
     ]
   },
@@ -96,7 +96,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x518:55388a3673205277",
+    "contentHash": "jpg:520x518:5576d8770e8f6f83",
     "alternatives": [
       {
         "file": "xudun.jpg",
@@ -1481,48 +1481,6 @@
     "alternatives": []
   },
   {
-    "name": "Buuro Magacleh",
-    "region": "Somalia",
-    "lat": 7.3167,
-    "lon": 49.1333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dcae884cb3f44354",
-    "alternatives": [
-      {
-        "file": "buuro-magacleh.svg",
-        "commons": "buuro-magacleh.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ceelbuur",
-    "region": "Somalia",
-    "lat": 4.685,
-    "lon": 46.6175,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2834f1a8a8e1da65",
-    "alternatives": [
-      {
-        "file": "ceelbuur.svg",
-        "commons": "ceelbuur.svg"
-      }
-    ]
-  },
-  {
     "name": "Jamaame",
     "region": "Somalia",
     "lat": 0.066666666,
@@ -1540,27 +1498,6 @@
       {
         "file": "jamaame.svg",
         "commons": "jamaame.svg"
-      }
-    ]
-  },
-  {
-    "name": "Warshiikh",
-    "region": "Somalia",
-    "lat": 2.3,
-    "lon": 45.8,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:943ce4b1d933e86d",
-    "alternatives": [
-      {
-        "file": "warshiikh.svg",
-        "commons": "warshiikh.svg"
       }
     ]
   },

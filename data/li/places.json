@@ -7,8 +7,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/li/media/coats/valüna.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -46,31 +46,6 @@
     ]
   },
   {
-    "name": "Bendern",
-    "region": "Liechtenstein",
-    "lat": 47.21667,
-    "lon": 9.5,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a5775dbaa42ed323",
-    "alternatives": [
-      {
-        "file": "bendern.alt1.svg",
-        "commons": "bendern.alt1.svg"
-      },
-      {
-        "file": "bendern.svg",
-        "commons": "bendern.svg"
-      }
-    ]
-  },
-  {
     "name": "Eschen",
     "region": "Liechtenstein",
     "lat": 47.2,
@@ -92,52 +67,6 @@
       {
         "file": "eschen.svg",
         "commons": "eschen.svg"
-      }
-    ]
-  },
-  {
-    "name": "Gaflei",
-    "region": "Liechtenstein",
-    "lat": 47.143188,
-    "lon": 9.544587,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a445a86ed3013bd4",
-    "alternatives": [
-      {
-        "file": "gaflei.svg",
-        "commons": "gaflei.svg"
-      }
-    ]
-  },
-  {
-    "name": "Gamprin",
-    "region": "Liechtenstein",
-    "lat": 47.21986,
-    "lon": 9.50995,
-    "file": "Wappen Gamprin.svg",
-    "flagFile": "Flag of Gamprin Liechtenstein-1.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a5775dbaa42ed323",
-    "alternatives": [
-      {
-        "file": "gamprin.alt2.svg",
-        "commons": "gamprin.alt2.svg"
-      },
-      {
-        "file": "gamprin.svg",
-        "commons": "gamprin.svg"
       }
     ]
   },
@@ -272,69 +201,6 @@
       {
         "file": "schellenberg.svg",
         "commons": "schellenberg.svg"
-      }
-    ]
-  },
-  {
-    "name": "Silum",
-    "region": "Triesenberg",
-    "lat": 47.131361111,
-    "lon": 9.554222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a445a86ed3013bd4",
-    "alternatives": [
-      {
-        "file": "silum.svg",
-        "commons": "silum.svg"
-      }
-    ]
-  },
-  {
-    "name": "Steg",
-    "region": "Triesenberg",
-    "lat": 47.1125,
-    "lon": 9.575,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "steg.svg",
-        "commons": "steg.svg"
-      }
-    ]
-  },
-  {
-    "name": "Triesen",
-    "region": "Liechtenstein",
-    "lat": 47.1,
-    "lon": 9.516666666,
-    "file": "Wappen Triesen.svg",
-    "flagFile": "Flag of Triesen Liechtenstein-1.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ff7c6c6991e09bbd",
-    "alternatives": [
-      {
-        "file": "triesen.svg",
-        "commons": "triesen.svg"
       }
     ]
   },

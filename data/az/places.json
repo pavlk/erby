@@ -351,8 +351,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/az/media/coats/liman.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -502,8 +502,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/az/media/coats/qusar.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -552,8 +552,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/az/media/coats/salyan.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -577,8 +577,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/az/media/coats/shamakhi.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -644,8 +644,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/az/media/coats/tovuz.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -846,7 +846,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:335x520:105c089fa38ab30b",
+    "contentHash": "jpg:335x520:c82375260a3b42ba",
     "alternatives": [
       {
         "file": "alat.alt1.jpg",
@@ -867,7 +867,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:cfc47ac8b03be044",
+    "contentHash": "jpg:520x520:c23e75717e2d03d5",
     "alternatives": [
       {
         "file": "barda.alt1.jpg",
@@ -888,7 +888,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:420x520:a3b29d5c1389512d",
+    "contentHash": "jpg:420x520:f5c3ce49c11b84e4",
     "alternatives": [
       {
         "file": "guba.jpg",
@@ -913,7 +913,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x292:c76734fbe4dea5e7",
+    "contentHash": "jpg:520x292:58c98c163aaa288d",
     "alternatives": [
       {
         "file": "qovlar.alt2.svg",
@@ -938,7 +938,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x234:1eae139a83965dc1",
+    "contentHash": "jpg:520x234:299f8e3cbabd2acb",
     "alternatives": [
       {
         "file": "alpan.alt2.jpg",
@@ -2425,52 +2425,6 @@
     ]
   },
   {
-    "name": "Xırdalan",
-    "region": "Azerbaijan",
-    "lat": 40.448611111,
-    "lon": 49.756388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5c66bc1038252ae7",
-    "alternatives": [
-      {
-        "file": "xırdalan.svg",
-        "commons": "xırdalan.svg"
-      }
-    ]
-  },
-  {
-    "name": "Şamaxı",
-    "region": "Azerbaijan",
-    "lat": 40.633888888,
-    "lon": 48.639166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a4ee82385cb1347d",
-    "alternatives": [
-      {
-        "file": "şamaxı.svg",
-        "commons": "şamaxı.svg"
-      },
-      {
-        "file": "şamaxı.alt1.svg",
-        "commons": "şamaxı.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Abdinli",
     "region": "Azerbaijan",
     "lat": 38.921833607,
@@ -2563,56 +2517,6 @@
     ]
   },
   {
-    "name": "Adur",
-    "region": "Azerbaijan",
-    "lat": 41.122764465,
-    "lon": 48.301834405,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7dc5b814d40f0bf",
-    "alternatives": [
-      {
-        "file": "adur.alt2.svg",
-        "commons": "adur.alt2.svg"
-      },
-      {
-        "file": "adur.alt1.svg",
-        "commons": "adur.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Afurca",
-    "region": "Azerbaijan",
-    "lat": 41.163662465,
-    "lon": 48.616595371,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7dc5b814d40f0bf",
-    "alternatives": [
-      {
-        "file": "afurca.svg",
-        "commons": "afurca.svg"
-      },
-      {
-        "file": "afurca.alt3.jpg",
-        "commons": "afurca.alt3.jpg"
-      }
-    ]
-  },
-  {
     "name": "Agasibeyli",
     "region": "Azerbaijan",
     "lat": 41.13333333,
@@ -2630,69 +2534,6 @@
       {
         "file": "agasibeyli.svg",
         "commons": "agasibeyli.svg"
-      }
-    ]
-  },
-  {
-    "name": "Agirdzha",
-    "region": "Azerbaijan",
-    "lat": 40.65888889,
-    "lon": 49.46166667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2c4f3e2120ab76d5",
-    "alternatives": [
-      {
-        "file": "agirdzha.svg",
-        "commons": "agirdzha.svg"
-      }
-    ]
-  },
-  {
-    "name": "Agsiazan",
-    "region": "Azerbaijan",
-    "lat": 40.96166667,
-    "lon": 49.1625,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2c4f3e2120ab76d5",
-    "alternatives": [
-      {
-        "file": "agsiazan.svg",
-        "commons": "agsiazan.svg"
-      }
-    ]
-  },
-  {
-    "name": "Alakol",
-    "region": "Azerbaijan",
-    "lat": 40.906697148,
-    "lon": 45.77163005,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:30ff9f8cbe883ad0",
-    "alternatives": [
-      {
-        "file": "alakol.svg",
-        "commons": "alakol.svg"
       }
     ]
   },
@@ -2718,27 +2559,6 @@
       {
         "file": "alxasava.alt1.svg",
         "commons": "alxasava.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Arabbabirkhanly",
-    "region": "Azerbaijan",
-    "lat": 39.5,
-    "lon": 49,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:49676ace46a0caf9",
-    "alternatives": [
-      {
-        "file": "arabbabirkhanly.svg",
-        "commons": "arabbabirkhanly.svg"
       }
     ]
   },
@@ -2835,94 +2655,6 @@
     ]
   },
   {
-    "name": "Bum",
-    "region": "Azerbaijan",
-    "lat": 41.011927461,
-    "lon": 47.778345742,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5c66bc1038252ae7",
-    "alternatives": [
-      {
-        "file": "bum.svg",
-        "commons": "bum.svg"
-      },
-      {
-        "file": "bum.alt1.svg",
-        "commons": "bum.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cardam",
-    "region": "Azerbaijan",
-    "lat": 40.57253771,
-    "lon": 47.513336177,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:733cee61d4c4816b",
-    "alternatives": [
-      {
-        "file": "cardam.svg",
-        "commons": "cardam.svg"
-      }
-    ]
-  },
-  {
-    "name": "Chapand",
-    "region": "Azerbaijan",
-    "lat": 39.37166667,
-    "lon": 47.13111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0c064e58d2d5862a",
-    "alternatives": [
-      {
-        "file": "chapand.svg",
-        "commons": "chapand.svg"
-      }
-    ]
-  },
-  {
-    "name": "Daşkənd",
-    "region": "Azerbaijan",
-    "lat": 39.79991167,
-    "lon": 46.782584733,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e52b80eb33853fac",
-    "alternatives": [
-      {
-        "file": "daşkənd.svg",
-        "commons": "daşkənd.svg"
-      }
-    ]
-  },
-  {
     "name": "Hacılar",
     "region": "Azerbaijan",
     "lat": 40.049170046,
@@ -2969,77 +2701,6 @@
     ]
   },
   {
-    "name": "Hat",
-    "region": "Azerbaijan",
-    "lat": 39.489577953,
-    "lon": 46.712189762,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4842e42cb185f958",
-    "alternatives": [
-      {
-        "file": "hat.alt1.svg",
-        "commons": "hat.alt1.svg"
-      },
-      {
-        "file": "hat.svg",
-        "commons": "hat.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hil",
-    "region": "Azerbaijan",
-    "lat": 41.469536743,
-    "lon": 48.341629043,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f879a61bec638bf1",
-    "alternatives": [
-      {
-        "file": "hil.svg",
-        "commons": "hil.svg"
-      },
-      {
-        "file": "hil.alt1.jpg",
-        "commons": "hil.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Kakhay",
-    "region": "Azerbaijan",
-    "lat": 40.33333333,
-    "lon": 47.43333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:733cee61d4c4816b",
-    "alternatives": [
-      {
-        "file": "kakhay.svg",
-        "commons": "kakhay.svg"
-      }
-    ]
-  },
-  {
     "name": "Kamo",
     "region": "Azerbaijan",
     "lat": 40.48333333,
@@ -3065,98 +2726,6 @@
     ]
   },
   {
-    "name": "Kirk",
-    "region": "Azerbaijan",
-    "lat": 40.679760771,
-    "lon": 48.108590153,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06a124754e37252e",
-    "alternatives": [
-      {
-        "file": "kirk.svg",
-        "commons": "kirk.svg"
-      },
-      {
-        "file": "kirk.alt1.svg",
-        "commons": "kirk.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kum",
-    "region": "Azerbaijan",
-    "lat": 40.2275,
-    "lon": 49.419444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:72272e4f45cae7ea",
-    "alternatives": [
-      {
-        "file": "kum.alt4.svg",
-        "commons": "kum.alt4.svg"
-      },
-      {
-        "file": "kum.alt1.svg",
-        "commons": "kum.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kürd",
-    "region": "Azerbaijan",
-    "lat": 40.637455468,
-    "lon": 47.733283491,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4086ac608afad139",
-    "alternatives": [
-      {
-        "file": "kürd.svg",
-        "commons": "kürd.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kürdlər",
-    "region": "Azerbaijan",
-    "lat": 39.215665809,
-    "lon": 48.392235825,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4086ac608afad139",
-    "alternatives": [
-      {
-        "file": "kürdlər.svg",
-        "commons": "kürdlər.svg"
-      }
-    ]
-  },
-  {
     "name": "Lahıc",
     "region": "Azerbaijan",
     "lat": 40.844948242,
@@ -3174,52 +2743,6 @@
       {
         "file": "lahıc.svg",
         "commons": "lahıc.svg"
-      }
-    ]
-  },
-  {
-    "name": "Laman",
-    "region": "Azerbaijan",
-    "lat": 41.41616304,
-    "lon": 48.845131264,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
-    "alternatives": [
-      {
-        "file": "laman.svg",
-        "commons": "laman.svg"
-      }
-    ]
-  },
-  {
-    "name": "Malay",
-    "region": "Azerbaijan",
-    "lat": 40.605001575,
-    "lon": 47.373207683,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:df0af5dab3834593",
-    "alternatives": [
-      {
-        "file": "malay.alt5.svg",
-        "commons": "malay.alt5.svg"
-      },
-      {
-        "file": "malay.svg",
-        "commons": "malay.svg"
       }
     ]
   },
@@ -3274,31 +2797,6 @@
     ]
   },
   {
-    "name": "Mirik",
-    "region": "Azerbaijan",
-    "lat": 39.68908027,
-    "lon": 46.33163843,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ac1399a4176f79b2",
-    "alternatives": [
-      {
-        "file": "mirik.alt1.svg",
-        "commons": "mirik.alt1.svg"
-      },
-      {
-        "file": "mirik.svg",
-        "commons": "mirik.svg"
-      }
-    ]
-  },
-  {
     "name": "Nic",
     "region": "Azerbaijan",
     "lat": 40.931687717,
@@ -3320,31 +2818,6 @@
       {
         "file": "nic.svg",
         "commons": "nic.svg"
-      }
-    ]
-  },
-  {
-    "name": "Niyazqullar",
-    "region": "Azerbaijan",
-    "lat": 39.25701419,
-    "lon": 46.955521677,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0c064e58d2d5862a",
-    "alternatives": [
-      {
-        "file": "niyazqullar.svg",
-        "commons": "niyazqullar.svg"
-      },
-      {
-        "file": "niyazqullar.alt1.svg",
-        "commons": "niyazqullar.alt1.svg"
       }
     ]
   },
@@ -3420,31 +2893,6 @@
     ]
   },
   {
-    "name": "Qacar",
-    "region": "Azerbaijan",
-    "lat": 39.649832279,
-    "lon": 47.056461128,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6feb4f2c7f3e6ec6",
-    "alternatives": [
-      {
-        "file": "qacar.svg",
-        "commons": "qacar.svg"
-      },
-      {
-        "file": "qacar.jpg",
-        "commons": "qacar.jpg"
-      }
-    ]
-  },
-  {
     "name": "Sos",
     "region": "Azerbaijan",
     "lat": 39.711842465,
@@ -3491,56 +2939,6 @@
     ]
   },
   {
-    "name": "Sus",
-    "region": "Azerbaijan",
-    "lat": 39.626314751,
-    "lon": 46.514382216,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c2a9ba1bdfb2bfac",
-    "alternatives": [
-      {
-        "file": "sus.alt1.svg",
-        "commons": "sus.alt1.svg"
-      },
-      {
-        "file": "sus.alt2.svg",
-        "commons": "sus.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tap",
-    "region": "Azerbaijan",
-    "lat": 40.424089134,
-    "lon": 46.777757099,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c0bd9a73b9fc47bd",
-    "alternatives": [
-      {
-        "file": "tap.alt2.svg",
-        "commons": "tap.alt2.svg"
-      },
-      {
-        "file": "tap.svg",
-        "commons": "tap.svg"
-      }
-    ]
-  },
-  {
     "name": "Tatar",
     "region": "Azerbaijan",
     "lat": 39.447780049,
@@ -3583,31 +2981,6 @@
       {
         "file": "taynaq.svg",
         "commons": "taynaq.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tel",
-    "region": "Azerbaijan",
-    "lat": 41.759120067,
-    "lon": 48.642725132,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4ace879acc2a027c",
-    "alternatives": [
-      {
-        "file": "tel.svg",
-        "commons": "tel.svg"
-      },
-      {
-        "file": "tel.alt8.svg",
-        "commons": "tel.alt8.svg"
       }
     ]
   },
@@ -3662,52 +3035,6 @@
     ]
   },
   {
-    "name": "Xınalıq",
-    "region": "Azerbaijan",
-    "lat": 41.179128467,
-    "lon": 48.125746271,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:85b167afbf1dc59a",
-    "alternatives": [
-      {
-        "file": "xınalıq.svg",
-        "commons": "xınalıq.svg"
-      }
-    ]
-  },
-  {
-    "name": "Zar",
-    "region": "Azerbaijan",
-    "lat": 40.003208875,
-    "lon": 45.954659106,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7fb8a333307b87ae",
-    "alternatives": [
-      {
-        "file": "zar.alt4.svg",
-        "commons": "zar.alt4.svg"
-      },
-      {
-        "file": "zar.alt3.svg",
-        "commons": "zar.alt3.svg"
-      }
-    ]
-  },
-  {
     "name": "Zor",
     "region": "Azerbaijan",
     "lat": 39.303697333,
@@ -3750,31 +3077,6 @@
       {
         "file": "i̇nstitut.svg",
         "commons": "i̇nstitut.svg"
-      }
-    ]
-  },
-  {
-    "name": "Şəhadət",
-    "region": "Azerbaijan",
-    "lat": 40.62931852,
-    "lon": 47.708246171,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
-    "alternatives": [
-      {
-        "file": "şəhadət.svg",
-        "commons": "şəhadət.svg"
-      },
-      {
-        "file": "şəhadət.alt1.svg",
-        "commons": "şəhadət.alt1.svg"
       }
     ]
   },
@@ -3850,31 +3152,6 @@
       {
         "file": "agalarbeyli.jpg",
         "commons": "agalarbeyli.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Anzov",
-    "region": "Azerbaijan",
-    "lat": 38.86962816,
-    "lon": 48.26156294,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x459:0e6ad8bbaed5db1a",
-    "alternatives": [
-      {
-        "file": "anzov.alt1.svg",
-        "commons": "anzov.alt1.svg"
-      },
-      {
-        "file": "anzov.jpg",
-        "commons": "anzov.jpg"
       }
     ]
   },
@@ -3992,27 +3269,6 @@
       {
         "file": "boradigah.alt1.jpg",
         "commons": "boradigah.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Bozayran",
-    "region": "Azerbaijan",
-    "lat": 39.31666667,
-    "lon": 48.33333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x459:0e6ad8bbaed5db1a",
-    "alternatives": [
-      {
-        "file": "bozayran.jpg",
-        "commons": "bozayran.jpg"
       }
     ]
   },

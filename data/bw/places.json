@@ -183,18 +183,13 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/bw/media/coats/kasane.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
-    "alternatives": [
-      {
-        "file": "kasane.svg",
-        "commons": "kasane.svg"
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Kopong",

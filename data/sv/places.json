@@ -79,7 +79,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:466x520:a3e165249c197722",
+    "contentHash": "jpg:466x520:4fb8797b15ca4558",
     "alternatives": [
       {
         "file": "san-vicente.jpg",
@@ -100,7 +100,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:439x520:9e0534c7d112975f",
+    "contentHash": "jpg:439x520:c6d40472a69c1e21",
     "alternatives": [
       {
         "file": "sonsonate.alt1.jpg",
@@ -317,48 +317,6 @@
     "alternatives": []
   },
   {
-    "name": "Antiguo Cuscatlán",
-    "region": "La Libertad Este",
-    "lat": 13.673297222,
-    "lon": -89.241611111,
-    "file": "Cuscatlan glifo.svg",
-    "flagFile": "Flag of La Libertad Department (El Salvador).svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ac00eef6efd62e32",
-    "alternatives": [
-      {
-        "file": "antiguo-cuscatlan.svg",
-        "commons": "antiguo-cuscatlan.svg"
-      }
-    ]
-  },
-  {
-    "name": "Departamento de San Salvador",
-    "region": "El Salvador",
-    "lat": 13.697597222,
-    "lon": -89.191155555,
-    "file": "Escudo de San Salvador (1943).svg",
-    "flagFile": "Flag of San Salvador Department.svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3414eefec5919457",
-    "alternatives": [
-      {
-        "file": "departamento-de-san-salvador.svg",
-        "commons": "departamento-de-san-salvador.svg"
-      }
-    ]
-  },
-  {
     "name": "El Salvador",
     "region": "El Salvador",
     "lat": 13.668889,
@@ -384,27 +342,6 @@
     ]
   },
   {
-    "name": "Metapán",
-    "region": "Santa Ana Norte",
-    "lat": 14.332147222,
-    "lon": -89.448105555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aa4b12795d93646d",
-    "alternatives": [
-      {
-        "file": "metapan.svg",
-        "commons": "metapan.svg"
-      }
-    ]
-  },
-  {
     "name": "Santo Domingo de Guzmán",
     "region": "Sonsonate Centro",
     "lat": 13.717811111,
@@ -426,27 +363,6 @@
       {
         "file": "santo-domingo-de-guzman.alt2.svg",
         "commons": "santo-domingo-de-guzman.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ahuachapán",
-    "region": "Ahuachapán Centro",
-    "lat": 13.923388888,
-    "lon": -89.846294444,
-    "file": "Escudo del departamento de ahuachapan..png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:384x520:2edf7b8ce0e4cfbd",
-    "alternatives": [
-      {
-        "file": "ahuachapan.jpg",
-        "commons": "ahuachapan.jpg"
       }
     ]
   },
@@ -518,27 +434,6 @@
     ]
   },
   {
-    "name": "Departamento de Ahuachapán",
-    "region": "El Salvador",
-    "lat": 13.923388888,
-    "lon": -89.846294444,
-    "file": "Escudo del departamento de ahuachapan..png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:384x520:2edf7b8ce0e4cfbd",
-    "alternatives": [
-      {
-        "file": "departamento-de-ahuachapan.jpg",
-        "commons": "departamento-de-ahuachapan.jpg"
-      }
-    ]
-  },
-  {
     "name": "Departamento de San Vicente",
     "region": "El Salvador",
     "lat": 13.643286111,
@@ -598,27 +493,6 @@
       {
         "file": "el-transito.jpg",
         "commons": "el-transito.jpg"
-      }
-    ]
-  },
-  {
-    "name": "El Zonte",
-    "region": "Chiltiupán",
-    "lat": 13.497755555,
-    "lon": -89.440738888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:513x520:4f38e47b94e988cb",
-    "alternatives": [
-      {
-        "file": "el-zonte.jpg",
-        "commons": "el-zonte.jpg"
       }
     ]
   },
@@ -862,31 +736,6 @@
       {
         "file": "santa-tecla.jpg",
         "commons": "santa-tecla.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Segundo Montes",
-    "region": "Meanguera",
-    "lat": 13.856544444,
-    "lon": -88.144530555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:513x520:7c9e62379709a09e",
-    "alternatives": [
-      {
-        "file": "segundo-montes.alt1.svg",
-        "commons": "segundo-montes.alt1.svg"
-      },
-      {
-        "file": "segundo-montes.jpg",
-        "commons": "segundo-montes.jpg"
       }
     ]
   },

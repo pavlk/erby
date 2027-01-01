@@ -28,7 +28,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/ke/media/coats/embu.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -49,7 +49,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/ke/media/coats/hola.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -117,7 +117,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:397x520:312a25011e13c4bc",
+    "contentHash": "jpg:397x520:6615217e625266d4",
     "alternatives": [
       {
         "file": "homa-bay.alt1.jpg",
@@ -138,7 +138,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:472x520:c5d3470634e12efa",
+    "contentHash": "jpg:472x520:e2b546eb38c7aaca",
     "alternatives": [
       {
         "file": "kajiado.alt1.jpg",
@@ -159,7 +159,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x514:9284f635756b44b6",
+    "contentHash": "jpg:520x514:b9064fe48eb436bd",
     "alternatives": [
       {
         "file": "kilifi.jpg",
@@ -184,7 +184,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:569d50cfb15052e3",
+    "contentHash": "jpg:520x520:1eac384e5ee30f09",
     "alternatives": [
       {
         "file": "marsabit.alt1.jpg",
@@ -205,7 +205,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:0b06438453d4eb7b",
+    "contentHash": "jpg:450x520:83cc8ed481d34aa6",
     "alternatives": [
       {
         "file": "mombasa.jpg",
@@ -1120,27 +1120,6 @@
       {
         "file": "tukeli.jpg",
         "commons": "tukeli.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Umoja",
-    "region": "Kenya",
-    "lat": 0.633333,
-    "lon": 37.6333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:fea032e26fad1e89",
-    "alternatives": [
-      {
-        "file": "umoja.jpg",
-        "commons": "umoja.jpg"
       }
     ]
   }

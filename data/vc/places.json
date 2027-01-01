@@ -7,20 +7,20 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/vc/media/coats/georgetown.alt1.jpg",
+    "localPath": "data/vc/media/coats/georgetown.jpg",
     "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:314a9a72446b339e",
+    "contentHash": "jpg:520x516:5347d75ecfea6ec7",
     "alternatives": [
       {
         "file": "georgetown.alt1.jpg",
-        "commons": "Seal_of_Georgetown_Visitation_Preparatory_School.png"
+        "commons": "georgetown.alt1.jpg"
       },
       {
         "file": "georgetown.jpg",
-        "commons": "Seal_of_Georgetown,_Massachusetts.png"
+        "commons": "georgetown.jpg"
       }
     ]
   },
@@ -37,11 +37,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:579x600:a64de4f9f80a7863",
+    "contentHash": "jpg:502x520:9272269ae180fc47",
     "alternatives": [
       {
         "file": "port-elizabeth.jpg",
-        "commons": "Port_Elizabeth_Coat_of_Arms.jpg"
+        "commons": "port-elizabeth.jpg"
       }
     ]
   },
@@ -58,7 +58,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:264x520:aa1ba52ac379d919",
+    "contentHash": "jpg:264x520:0a366993a2b5288f",
     "alternatives": [
       {
         "file": "villa.alt1.svg",
@@ -165,27 +165,6 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Lower Bay",
-    "region": "Grenadines Parish",
-    "lat": 12.99611,
-    "lon": -61.24609,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:79c60e8a9383997b",
-    "alternatives": [
-      {
-        "file": "lower-bay.svg",
-        "commons": "lower-bay.svg"
-      }
-    ]
   },
   {
     "name": "Roman Catholic Diocese of Kingstown",

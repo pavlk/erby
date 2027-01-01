@@ -1,30 +1,5 @@
 [
   {
-    "name": "Aden",
-    "region": "Aden Governorate",
-    "lat": 12.8,
-    "lon": 45.033333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ye/media/coats/aden.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:89457d5d3449bd3b",
-    "alternatives": [
-      {
-        "file": "aden.alt1.svg",
-        "commons": "Emblem_of_Djibouti.svg"
-      },
-      {
-        "file": "aden.jpg",
-        "commons": "Emblem_of_Aden.png"
-      }
-    ]
-  },
-  {
     "name": "Hami",
     "region": "Ash Shihr District",
     "lat": 14.81666667,
@@ -41,7 +16,7 @@
     "alternatives": [
       {
         "file": "hami.svg",
-        "commons": "Seal_of_Hamilon_County,_Illinois.svg"
+        "commons": "hami.svg"
       }
     ]
   },
@@ -62,7 +37,7 @@
     "alternatives": [
       {
         "file": "harad.svg",
-        "commons": "Coat_of_Arms_of_Haradok,_Belarus.svg"
+        "commons": "harad.svg"
       }
     ]
   },
@@ -83,7 +58,7 @@
     "alternatives": [
       {
         "file": "shabwa.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "shabwa.svg"
       }
     ]
   },
@@ -104,7 +79,7 @@
     "alternatives": [
       {
         "file": "shibam.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "shibam.svg"
       }
     ]
   },
@@ -150,7 +125,7 @@
     "alternatives": [
       {
         "file": "zabid.svg",
-        "commons": "World_Heritage_Logo_global.svg"
+        "commons": "zabid.svg"
       }
     ]
   },
@@ -171,7 +146,7 @@
     "alternatives": [
       {
         "file": "الجديدة،-مأرب.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "الجديدة،-مأرب.svg"
       }
     ]
   },
@@ -192,7 +167,7 @@
     "alternatives": [
       {
         "file": "الحرف،-عمران.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "الحرف،-عمران.svg"
       }
     ]
   },
@@ -213,7 +188,7 @@
     "alternatives": [
       {
         "file": "الشغادره،-حجة.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "الشغادره،-حجة.svg"
       }
     ]
   },
@@ -234,7 +209,7 @@
     "alternatives": [
       {
         "file": "الطلح،-صعدة.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "الطلح،-صعدة.svg"
       }
     ]
   },
@@ -255,7 +230,7 @@
     "alternatives": [
       {
         "file": "الملاحيط،-صعدة.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "الملاحيط،-صعدة.svg"
       }
     ]
   },
@@ -276,7 +251,7 @@
     "alternatives": [
       {
         "file": "النظير،-صعدة.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "النظير،-صعدة.svg"
       }
     ]
   },
@@ -297,7 +272,7 @@
     "alternatives": [
       {
         "file": "باقم،-صعدة.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "باقم،-صعدة.svg"
       }
     ]
   },
@@ -318,7 +293,7 @@
     "alternatives": [
       {
         "file": "حبابة،-عمران.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "حبابة،-عمران.svg"
       }
     ]
   },
@@ -339,7 +314,7 @@
     "alternatives": [
       {
         "file": "حبور،-عمران.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "حبور،-عمران.svg"
       }
     ]
   },
@@ -360,7 +335,7 @@
     "alternatives": [
       {
         "file": "رضوم،-شبوة.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "رضوم،-شبوة.svg"
       }
     ]
   },
@@ -381,7 +356,7 @@
     "alternatives": [
       {
         "file": "ساقين،-صعدة.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "ساقين،-صعدة.svg"
       }
     ]
   },
@@ -402,7 +377,7 @@
     "alternatives": [
       {
         "file": "عسيلان،-شبوة.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "عسيلان،-شبوة.svg"
       }
     ]
   },
@@ -423,7 +398,32 @@
     "alternatives": [
       {
         "file": "كتاف،-صعدة.svg",
-        "commons": "Foodlogo2.svg"
+        "commons": "كتاف،-صعدة.svg"
+      }
+    ]
+  },
+  {
+    "name": "Aden",
+    "region": "Aden Governorate",
+    "lat": 12.8,
+    "lon": 45.033333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ye/media/coats/aden.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:518x520:a182296e777ed616",
+    "alternatives": [
+      {
+        "file": "aden.alt1.svg",
+        "commons": "aden.alt1.svg"
+      },
+      {
+        "file": "aden.jpg",
+        "commons": "aden.jpg"
       }
     ]
   },

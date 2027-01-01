@@ -91,8 +91,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gh/media/coats/ho.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -154,8 +154,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gh/media/coats/kumasi.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -196,7 +196,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gh/media/coats/seva.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -238,7 +238,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gh/media/coats/tolon.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -280,8 +280,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gh/media/coats/wa.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -290,27 +290,6 @@
       {
         "file": "wa.svg",
         "commons": "wa.svg"
-      }
-    ]
-  },
-  {
-    "name": "Darkuman",
-    "region": "Ablekuma North Municipal District",
-    "lat": 5.58333333,
-    "lon": -0.25,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:371x520:15ca3e30b3c79647",
-    "alternatives": [
-      {
-        "file": "darkuman.alt1.jpg",
-        "commons": "darkuman.alt1.jpg"
       }
     ]
   },
@@ -327,7 +306,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:512x520:dad06a2b72bfc8af",
+    "contentHash": "jpg:512x520:d8c709dd51a3cae3",
     "alternatives": [
       {
         "file": "kibi.alt1.svg",
@@ -398,7 +377,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:4cc2e71f5a4772f9",
+    "contentHash": "jpg:520x520:6076763dfc1e7150",
     "alternatives": [
       {
         "file": "swedru.alt1.jpg",
@@ -419,7 +398,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:8728a40343fdc2c3",
+    "contentHash": "jpg:520x520:6abab1d784a6aea6",
     "alternatives": [
       {
         "file": "zambo.alt1.jpg",
@@ -1114,6 +1093,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Darkuman",
+    "region": "Ablekuma North Municipal District",
+    "lat": 5.58333333,
+    "lon": -0.25,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "darkuman.alt1.jpg",
+        "commons": "darkuman.alt1.jpg"
+      }
+    ]
   },
   {
     "name": "Datano",
@@ -2380,48 +2380,6 @@
     "alternatives": []
   },
   {
-    "name": "Achami",
-    "region": "Ghana",
-    "lat": 6.03333,
-    "lon": 0.86667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f6bc1b2b7123cc7d",
-    "alternatives": [
-      {
-        "file": "achami.svg",
-        "commons": "achami.svg"
-      }
-    ]
-  },
-  {
-    "name": "Awaso",
-    "region": "Ghana",
-    "lat": 6.233333333,
-    "lon": -2.266666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "awaso.svg",
-        "commons": "awaso.svg"
-      }
-    ]
-  },
-  {
     "name": "Bunso",
     "region": "Ghana",
     "lat": 6.29166667,
@@ -2439,27 +2397,6 @@
       {
         "file": "bunso.svg",
         "commons": "bunso.svg"
-      }
-    ]
-  },
-  {
-    "name": "Elmina",
-    "region": "Ghana",
-    "lat": 5.083333333,
-    "lon": -1.35,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b66c9948bd55365e",
-    "alternatives": [
-      {
-        "file": "elmina.svg",
-        "commons": "elmina.svg"
       }
     ]
   },
@@ -2485,27 +2422,6 @@
     ]
   },
   {
-    "name": "Mango",
-    "region": "Ghana",
-    "lat": 10.06309,
-    "lon": -2.52663,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
-    "alternatives": [
-      {
-        "file": "mango.svg",
-        "commons": "mango.svg"
-      }
-    ]
-  },
-  {
     "name": "Naha",
     "region": "Ghana",
     "lat": 9.86666679,
@@ -2523,27 +2439,6 @@
       {
         "file": "naha.svg",
         "commons": "naha.svg"
-      }
-    ]
-  },
-  {
-    "name": "Soba",
-    "region": "Ghana",
-    "lat": 10.05964,
-    "lon": -0.88997,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:024f333fd1f20a0c",
-    "alternatives": [
-      {
-        "file": "soba.svg",
-        "commons": "soba.svg"
       }
     ]
   },

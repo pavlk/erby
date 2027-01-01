@@ -491,27 +491,6 @@
     ]
   },
   {
-    "name": "Bury",
-    "region": "Greater Manchester",
-    "lat": 53.592777777,
-    "lon": -2.298055555,
-    "file": "Coat of arms of Bury Metropolitan Borough Council.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "bury.alt1.svg",
-        "commons": "bury.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Camberley",
     "region": "Surrey Heath",
     "lat": 51.335,
@@ -519,7 +498,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/camberley.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -834,7 +813,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/crewe.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -855,7 +834,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/dagenham.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -939,8 +918,8 @@
     "file": "Coat of arms of Dover District Council.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/dover.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -1128,7 +1107,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/erdington.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -1296,7 +1275,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/fulham.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -1380,8 +1359,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/glossop.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -1401,8 +1380,8 @@
     "file": "CoA of City of Gloucester (minor).svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/gloucester.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -1422,8 +1401,8 @@
     "file": "Blason ville uk Grantham (Lincolnshire).svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/grantham.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -1548,8 +1527,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/halstead.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -1611,8 +1590,8 @@
     "file": "Coat of Arms of the Borough Council of Harrogate.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/harrogate.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -1737,7 +1716,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/high-wycombe.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -1758,7 +1737,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/higham-ferrers.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -1779,7 +1758,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/highbury.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -2094,8 +2073,8 @@
     "file": "Coat of Arms of Kingston upon Hull.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/kingston-upon-hull.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -2115,7 +2094,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/kirkcaldy.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -2199,7 +2178,7 @@
     "file": "Coat of Arms of Leicester City Council.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/leicester.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -2220,7 +2199,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/leith.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -2514,7 +2493,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/new-malden.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -2577,8 +2556,8 @@
     "file": "Arms of Newport City Council.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/newport.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -2766,7 +2745,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/plymouth.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -2808,7 +2787,7 @@
     "file": "Coat of Arms of Portsmouth.svg",
     "flagFile": "City Flag of Portsmouth.svg",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/portsmouth.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -2829,7 +2808,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/potters-bar.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -2850,8 +2829,8 @@
     "file": "Coat of Arms of Bradford City Council.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/q22905.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -3228,7 +3207,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/southall.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -3711,7 +3690,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/welling.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -4194,7 +4173,7 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/birmingham.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -4215,8 +4194,8 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/blackburn-with-darwen.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -4383,7 +4362,7 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/city-of-leicester.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -4425,7 +4404,7 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/city-of-plymouth.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -4446,7 +4425,7 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/city-of-portsmouth.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -4950,8 +4929,8 @@
     "file": "Coat of Arms of the Highland Area Council.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/highland.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -5076,7 +5055,7 @@
     "file": "Coat of arms of the London Borough of Barking and Dagenham.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/london-borough-of-barking-and-dagenham.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -5118,7 +5097,7 @@
     "file": "Coat of arms of the Ldn Borough of Bexley.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/london-borough-of-bexley.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -5223,7 +5202,7 @@
     "file": "Ealing coat of arms.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/london-borough-of-ealing.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -5286,7 +5265,7 @@
     "file": "Coat of arms of the London Borough of Hammersmith and Fulham.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/london-borough-of-hammersmith-and-fulham.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -5328,8 +5307,8 @@
     "file": "Coat of arms of the London Borough of Harrow.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/london-borough-of-harrow.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -5412,7 +5391,7 @@
     "file": "Coat of Arms of the London Borough of Islington.svg",
     "flagFile": "Flag of the London Borough of Islington.svg",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/london-borough-of-islington.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -5475,8 +5454,8 @@
     "file": "Coat of arms of the London Borough of Merton.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/london-borough-of-merton.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -5517,7 +5496,7 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/london-borough-of-redbridge.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -5790,7 +5769,7 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/newcastle-under-lyme.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -5832,8 +5811,8 @@
     "file": "North Hertfordshire District Council shield.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/north-hertfordshire.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -5874,8 +5853,8 @@
     "file": "Coat of arms of North Lanarkshire Council.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/north-lanarkshire.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -6063,7 +6042,7 @@
     "file": "Coat of Arms of the Royal Borough of Kingston upon Thames.svg",
     "flagFile": "Flag of the London Borough of Kingston-upon-Thames.svg",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/royal-borough-of-kingston-upon-thames.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -6420,7 +6399,7 @@
     "file": "Crest of High Wycombe, UK.svg",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/wycombe.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -6467,7 +6446,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:472x520:47c7d4ef3e2d4ce5",
+    "contentHash": "jpg:472x520:ac227328b9149533",
     "alternatives": [
       {
         "file": "alsager.alt1.jpg",
@@ -6509,7 +6488,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:493x520:819d1fc70894a886",
+    "contentHash": "jpg:493x520:9311c8ce2c5177a2",
     "alternatives": [
       {
         "file": "armagh.alt1.svg",
@@ -6534,7 +6513,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:402x520:4df0d63ff48d2dde",
+    "contentHash": "jpg:402x520:2a45688e3edf853d",
     "alternatives": [
       {
         "file": "audenshaw.jpg",
@@ -6555,7 +6534,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:398x520:f993190e64f58f1d",
+    "contentHash": "jpg:398x520:7f28b1ba481f5ec7",
     "alternatives": [
       {
         "file": "axminster.alt1.jpg",
@@ -6576,7 +6555,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:349x520:5445d4da27a0e27c",
+    "contentHash": "jpg:349x520:22e850310f65ce5d",
     "alternatives": [
       {
         "file": "bacup.jpg",
@@ -6597,7 +6576,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x520:5c034d7da11c62bd",
+    "contentHash": "jpg:461x520:95587a78e8dc4cd6",
     "alternatives": [
       {
         "file": "ballymoney.jpg",
@@ -6618,7 +6597,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x471:bc5faca8d6f7a416",
+    "contentHash": "jpg:520x471:8ecf39654561b3d5",
     "alternatives": [
       {
         "file": "banbridge.jpg",
@@ -6639,15 +6618,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:245x520:ffde0e7d59d01b67",
+    "contentHash": "jpg:245x520:8cb582f1865f7185",
     "alternatives": [
       {
         "file": "banff.alt1.jpg",
         "commons": "banff.alt1.jpg"
-      },
-      {
-        "file": "banff.jpg",
-        "commons": "banff.jpg"
       }
     ]
   },
@@ -6664,7 +6639,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:346x520:230889ee5e89c837",
+    "contentHash": "jpg:346x520:a1f3840c3410852e",
     "alternatives": [
       {
         "file": "bangor.jpg",
@@ -6685,7 +6660,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:411x520:b7940971b8038391",
+    "contentHash": "jpg:411x520:365c485d9ac93b0b",
     "alternatives": [
       {
         "file": "barrow-in-furness.jpg",
@@ -6777,7 +6752,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:378x520:c7b07ad854e9f050",
+    "contentHash": "jpg:378x520:8d819cb3fa2ad395",
     "alternatives": [
       {
         "file": "bideford.alt1.jpg",
@@ -6798,7 +6773,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:386x520:e153e14437f868d6",
+    "contentHash": "jpg:386x520:2a28a3e32e03169f",
     "alternatives": [
       {
         "file": "bishop-s-stortford.jpg",
@@ -6865,7 +6840,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x511:7ff3d6162c19a9a5",
+    "contentHash": "jpg:520x511:59f509d6c7cf03f0",
     "alternatives": [
       {
         "file": "bolton.alt2.svg",
@@ -6911,7 +6886,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x346:1e97ddc5b58ea882",
+    "contentHash": "jpg:520x346:1245052ff140e909",
     "alternatives": [
       {
         "file": "boston.alt6.svg",
@@ -6936,7 +6911,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:452x520:0d7f9d64ea45d7e7",
+    "contentHash": "jpg:452x520:85c441d35e2845a0",
     "alternatives": [
       {
         "file": "bridgnorth.alt1.jpg",
@@ -6961,7 +6936,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:21cf82e2e7302509",
+    "contentHash": "jpg:520x520:b65fcaad46fdaa9a",
     "alternatives": [
       {
         "file": "bridgwater.alt1.svg",
@@ -6986,7 +6961,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:429x520:1580192a789c46a3",
+    "contentHash": "jpg:429x520:5f146587dc29c11f",
     "alternatives": [
       {
         "file": "bridlington.alt1.svg",
@@ -7031,12 +7006,12 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/buxton.jpg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:403x520:471a2ac94e9d4944",
+    "contentHash": "jpg:403x520:55b516437b001c2f",
     "alternatives": [
       {
         "file": "buxton.jpg",
@@ -7057,7 +7032,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x471:bc5faca8d6f7a416",
+    "contentHash": "jpg:520x471:8ecf39654561b3d5",
     "alternatives": [
       {
         "file": "carryduff.jpg",
@@ -7078,7 +7053,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:350x520:07782ce4b55f0ebf",
+    "contentHash": "jpg:350x520:e25e28b3ef316b15",
     "alternatives": [
       {
         "file": "chadderton.jpg",
@@ -7099,7 +7074,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:499b5fc09c7d9fa4",
+    "contentHash": "jpg:520x520:6b239c83efad3208",
     "alternatives": [
       {
         "file": "chelmsford.jpg",
@@ -7120,7 +7095,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:419x520:49877d190bdd75b0",
+    "contentHash": "jpg:419x520:6b2bea89df66bf08",
     "alternatives": [
       {
         "file": "cheltenham.alt1.svg",
@@ -7145,7 +7120,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:378x520:e0fe254f367f6cfb",
+    "contentHash": "jpg:378x520:831ab6423cd39f98",
     "alternatives": [
       {
         "file": "cheshunt.jpg",
@@ -7166,7 +7141,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:456x520:0d18f68ad3be846b",
+    "contentHash": "jpg:456x520:4a7abf7eea99522a",
     "alternatives": [
       {
         "file": "chester.jpg",
@@ -7208,7 +7183,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:5ccb8a2be014fb94",
+    "contentHash": "jpg:520x520:0437be966d9f5726",
     "alternatives": [
       {
         "file": "chichester.jpg",
@@ -7250,7 +7225,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x373:c1aae12ca5474805",
+    "contentHash": "jpg:520x373:4a7a9c25038d9927",
     "alternatives": [
       {
         "file": "city-of-westminster.jpg",
@@ -7271,7 +7246,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:341x520:58037869c337ed58",
+    "contentHash": "jpg:341x520:47edd61069498653",
     "alternatives": [
       {
         "file": "clydebank.jpg",
@@ -7292,7 +7267,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:437x520:513e91beafaf4347",
+    "contentHash": "jpg:437x520:adfd7b1732d80051",
     "alternatives": [
       {
         "file": "colchester.jpg",
@@ -7308,12 +7283,12 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/coleraine.jpg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:eaf6511e4c90d201",
+    "contentHash": "jpg:520x520:23b11368674a28f3",
     "alternatives": [
       {
         "file": "coleraine.jpg",
@@ -7334,7 +7309,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x471:bc5faca8d6f7a416",
+    "contentHash": "jpg:520x471:8ecf39654561b3d5",
     "alternatives": [
       {
         "file": "comber.jpg",
@@ -7355,7 +7330,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:bd7e1119032fed18",
+    "contentHash": "jpg:520x520:666c3670efeaad11",
     "alternatives": [
       {
         "file": "cookstown.jpg",
@@ -7392,12 +7367,12 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/craigavon.jpg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:368x520:f747c362d1f6f367",
+    "contentHash": "jpg:368x520:4752db3b0eaf64c2",
     "alternatives": [
       {
         "file": "craigavon.jpg",
@@ -7418,7 +7393,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:463x520:7166efcfa6f221a1",
+    "contentHash": "jpg:463x520:f941a8b6bf84dd6c",
     "alternatives": [
       {
         "file": "crawley.jpg",
@@ -7464,7 +7439,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:ddeb0df0c5799a76",
+    "contentHash": "jpg:520x520:73f0a86660bb41b7",
     "alternatives": [
       {
         "file": "cupar.jpg",
@@ -7485,7 +7460,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:8ce6179ed47d6b98",
+    "contentHash": "jpg:520x520:692e3dcf5ff101c5",
     "alternatives": [
       {
         "file": "darwen.jpg",
@@ -7506,7 +7481,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x290:b162f62fb899f1c9",
+    "contentHash": "jpg:520x290:3d4ca97cea164dca",
     "alternatives": [
       {
         "file": "derby.jpg",
@@ -7527,7 +7502,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x471:bc5faca8d6f7a416",
+    "contentHash": "jpg:520x471:8ecf39654561b3d5",
     "alternatives": [
       {
         "file": "downpatrick.jpg",
@@ -7548,7 +7523,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:430x520:7f24fb75854061f3",
+    "contentHash": "jpg:430x520:9345733987ca606f",
     "alternatives": [
       {
         "file": "dukinfield.jpg",
@@ -7569,7 +7544,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x511:20320200fe3062cb",
+    "contentHash": "jpg:520x511:ec1446337a99c5ca",
     "alternatives": [
       {
         "file": "dunbar.jpg",
@@ -7594,7 +7569,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:322x520:e2c43a8bb3999ea3",
+    "contentHash": "jpg:322x520:de96ff8185cf8b76",
     "alternatives": [
       {
         "file": "dungannon.jpg",
@@ -7615,7 +7590,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:440x520:b3de2d2b31738ac5",
+    "contentHash": "jpg:440x520:aa9d8fdaaf0455ed",
     "alternatives": [
       {
         "file": "eastwood.jpg",
@@ -7636,7 +7611,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:404x520:332f99a969878053",
+    "contentHash": "jpg:404x520:4f5180ae3264eda6",
     "alternatives": [
       {
         "file": "ellesmere-port.jpg",
@@ -7654,18 +7629,18 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b6b09edf37214164",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x483:4a39fcd5af728107",
     "alternatives": [
       {
         "file": "eston.alt2.svg",
-        "commons": "Coat_of_arms_of_Estonia.svg"
+        "commons": "eston.alt2.svg"
       },
       {
         "file": "eston.jpg",
-        "commons": "Coat_of_arms_of_Estonia.png"
+        "commons": "eston.jpg"
       }
     ]
   },
@@ -7682,7 +7657,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:357x520:22b1e09af383c204",
+    "contentHash": "jpg:357x520:35356a1ed4ca2144",
     "alternatives": [
       {
         "file": "failsworth.jpg",
@@ -7703,7 +7678,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:40765c854953c07d",
+    "contentHash": "jpg:390x520:3215ef4d283ac467",
     "alternatives": [
       {
         "file": "farnham.jpg",
@@ -7724,7 +7699,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:dc6645883fca3163",
+    "contentHash": "jpg:391x520:dcd883d82d615af5",
     "alternatives": [
       {
         "file": "frodsham.jpg",
@@ -7766,7 +7741,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:445x520:0079394f38a82a57",
+    "contentHash": "jpg:445x520:3f53d2fb53cecf3e",
     "alternatives": [
       {
         "file": "glenrothes.jpg",
@@ -7787,7 +7762,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:385x520:28658141bbbb3bf9",
+    "contentHash": "jpg:385x520:d36cc40999784d11",
     "alternatives": [
       {
         "file": "haddington.jpg",
@@ -7808,7 +7783,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:b140f8567d922e1b",
+    "contentHash": "jpg:390x520:bf97136ed7e9207a",
     "alternatives": [
       {
         "file": "harpenden.jpg",
@@ -7829,7 +7804,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:329x520:283e77bb3ac038f7",
+    "contentHash": "jpg:329x520:a1ace2095185fcc7",
     "alternatives": [
       {
         "file": "hartlepool.jpg",
@@ -7850,7 +7825,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:398x520:632b2610f003fbfb",
+    "contentHash": "jpg:398x520:4d9813a08308cc37",
     "alternatives": [
       {
         "file": "haxby.jpg",
@@ -7866,16 +7841,16 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/hemel-hempstead.jpg",
+    "coatQuality": "medium",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:6fb9a91a8523f31b",
+    "contentHash": "jpg:520x390:cb23323dce62bf68",
     "alternatives": [
       {
         "file": "hemel-hempstead.jpg",
-        "commons": "Hemel_Hempstead_%2C_Jarman_Park_-_geograph.org.uk_-_6135954.jpg"
+        "commons": "hemel-hempstead.jpg"
       }
     ]
   },
@@ -7913,7 +7888,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:419x520:c1a1726b46e70808",
+    "contentHash": "jpg:419x520:532a85e7ecc07ea6",
     "alternatives": [
       {
         "file": "horwich.jpg",
@@ -7934,7 +7909,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:346x520:9ad09b201bc09045",
+    "contentHash": "jpg:346x520:474ae0c2ca6c793f",
     "alternatives": [
       {
         "file": "hove.jpg",
@@ -7955,7 +7930,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:385x520:6c7a76a1fae27842",
+    "contentHash": "jpg:385x520:84cb78a85878dbc6",
     "alternatives": [
       {
         "file": "ilfracombe.jpg",
@@ -7976,7 +7951,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:f3b58823a570246f",
+    "contentHash": "jpg:520x520:e5f64e513801a4c1",
     "alternatives": [
       {
         "file": "ingleby-barwick.jpg",
@@ -8022,7 +7997,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x471:bc5faca8d6f7a416",
+    "contentHash": "jpg:520x471:8ecf39654561b3d5",
     "alternatives": [
       {
         "file": "kilkeel.jpg",
@@ -8043,7 +8018,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x466:25574ef53d019a04",
+    "contentHash": "jpg:520x466:19a054877a9dedd8",
     "alternatives": [
       {
         "file": "kingston-upon-thames.alt1.svg",
@@ -8068,7 +8043,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:383x520:d7e6b89e20b7f09e",
+    "contentHash": "jpg:383x520:a444d666dee49fa3",
     "alternatives": [
       {
         "file": "lanark.jpg",
@@ -8131,7 +8106,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:337x520:a5b8bcfee023a2ff",
+    "contentHash": "jpg:337x520:33c8f68d7d6501b0",
     "alternatives": [
       {
         "file": "lauder.jpg",
@@ -8194,11 +8169,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x480:3d0ce738d4ce7b7f",
+    "contentHash": "jpg:520x416:d22cb57ab1bd5a15",
     "alternatives": [
       {
         "file": "london.jpg",
-        "commons": "City_coat_of_arms%2C_Holborn_Viaduct_%28cropped%29.jpg"
+        "commons": "london.jpg"
       }
     ]
   },
@@ -8215,7 +8190,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:445x520:54c64ec81cc7bd15",
+    "contentHash": "jpg:445x520:f4994c98ae94944b",
     "alternatives": [
       {
         "file": "ludlow.jpg",
@@ -8257,7 +8232,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:476x520:be1a6262e8e7caaf",
+    "contentHash": "jpg:476x520:7008e3c641e9448a",
     "alternatives": [
       {
         "file": "montgomery.alt1.svg",
@@ -8282,7 +8257,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:518x520:ee701f2f78c3c63c",
+    "contentHash": "jpg:518x520:39ea7e17e6185b44",
     "alternatives": [
       {
         "file": "nairn.jpg",
@@ -8303,7 +8278,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:483x520:4a8b2dd597ae5ab6",
+    "contentHash": "jpg:483x520:78ecf76938baaa24",
     "alternatives": [
       {
         "file": "newcastle.alt1.svg",
@@ -8328,7 +8303,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:437x520:bb8e7fd39be0f719",
+    "contentHash": "jpg:437x520:e8f3bff5b015f1a0",
     "alternatives": [
       {
         "file": "newry.alt1.jpg",
@@ -8353,7 +8328,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x471:bc5faca8d6f7a416",
+    "contentHash": "jpg:520x471:8ecf39654561b3d5",
     "alternatives": [
       {
         "file": "newtownards.jpg",
@@ -8374,7 +8349,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:513x520:1a9239e6380f624b",
+    "contentHash": "jpg:513x520:9e1a7b90c6f46da9",
     "alternatives": [
       {
         "file": "north-berwick.jpg",
@@ -8390,20 +8365,20 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/northam.jpg",
     "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6d64b38a42de27b3",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x489:f4c289ea09528da2",
     "alternatives": [
       {
         "file": "northam.alt1.svg",
-        "commons": "Coat_of_arms_of_Northam,_Western_Australia_(shield_only).svg"
+        "commons": "northam.alt1.svg"
       },
       {
         "file": "northam.jpg",
-        "commons": "Coat_of_arms_of_Northamptonshire_County_Council.png"
+        "commons": "northam.jpg"
       }
     ]
   },
@@ -8420,7 +8395,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x390:79541296fc13ba78",
+    "contentHash": "jpg:520x390:90612c150d9b3bed",
     "alternatives": [
       {
         "file": "northolt.alt1.svg",
@@ -8445,7 +8420,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x517:2584c1d221025b6d",
+    "contentHash": "jpg:520x517:cffb8d5ed64f112b",
     "alternatives": [
       {
         "file": "oldham.jpg",
@@ -8491,7 +8466,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:485x520:e292d6aadc8ba6c2",
+    "contentHash": "jpg:485x520:b5768f380224510a",
     "alternatives": [
       {
         "file": "ossett.jpg",
@@ -8512,7 +8487,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:345x520:bd57cfb314b319b9",
+    "contentHash": "jpg:345x520:ac23a0455b70c0c6",
     "alternatives": [
       {
         "file": "peebles.jpg",
@@ -8554,7 +8529,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:385x520:71dcbfad5b6cb0a6",
+    "contentHash": "jpg:385x520:473d978bce9059ba",
     "alternatives": [
       {
         "file": "pocklington.jpg",
@@ -8575,7 +8550,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x471:bc5faca8d6f7a416",
+    "contentHash": "jpg:520x471:8ecf39654561b3d5",
     "alternatives": [
       {
         "file": "portaferry.jpg",
@@ -8596,7 +8571,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:432x520:e11905799ce6d9a3",
+    "contentHash": "jpg:432x520:015bda62a417d197",
     "alternatives": [
       {
         "file": "preston.jpg",
@@ -8617,7 +8592,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:430x520:fb56313b23bba00c",
+    "contentHash": "jpg:430x520:9c885b8223ea14f6",
     "alternatives": [
       {
         "file": "rawtenstall.jpg",
@@ -8638,7 +8613,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:405x520:1036d36a306a2e26",
+    "contentHash": "jpg:405x520:55f72342ca524ebc",
     "alternatives": [
       {
         "file": "renfrew.jpg",
@@ -8684,7 +8659,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:400x520:7afb42c5fae40c48",
+    "contentHash": "jpg:400x520:bdfc9a55b23525dd",
     "alternatives": [
       {
         "file": "rochester.jpg",
@@ -8700,16 +8675,16 @@
     "file": "Coat of arms of Rotherham Metropolitan Borough Council.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/rotherham.jpg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x562:ea32835bdc95f175",
+    "contentHash": "jpg:520x487:025ce7613f37775d",
     "alternatives": [
       {
         "file": "rotherham.jpg",
-        "commons": "Coat of arms of Rotherham Metropolitan Borough Council.png"
+        "commons": "rotherham.jpg"
       }
     ]
   },
@@ -8726,7 +8701,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:448x520:4363baf233617984",
+    "contentHash": "jpg:448x520:156dc486070231e8",
     "alternatives": [
       {
         "file": "rowley-regis.alt1.svg",
@@ -8751,7 +8726,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:346x520:c6c2fc753d6ecf8e",
+    "contentHash": "jpg:346x520:bc71917c81516d5f",
     "alternatives": [
       {
         "file": "royton.jpg",
@@ -8797,7 +8772,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:463x520:550550c5d71b3352",
+    "contentHash": "jpg:463x520:153bf38ba781eff2",
     "alternatives": [
       {
         "file": "sawbridgeworth.jpg",
@@ -8818,7 +8793,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:4f1913519189094d",
+    "contentHash": "jpg:390x520:68966666115a34b8",
     "alternatives": [
       {
         "file": "saxmundham.jpg",
@@ -8839,7 +8814,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:476x520:a6321c8653079b0c",
+    "contentHash": "jpg:476x520:165e2da592160ea3",
     "alternatives": [
       {
         "file": "selby.jpg",
@@ -8860,7 +8835,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:456x520:78772ed7a5c46b4d",
+    "contentHash": "jpg:456x520:718e4bec79fb9baf",
     "alternatives": [
       {
         "file": "sheffield.jpg",
@@ -8902,7 +8877,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:398x520:ab5fb63029eb3c7d",
+    "contentHash": "jpg:398x520:9da7d42d1e76f2ad",
     "alternatives": [
       {
         "file": "skelmersdale.jpg",
@@ -8923,7 +8898,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:743d4d71c89821f6",
+    "contentHash": "jpg:391x520:91ef7b7db2a6489b",
     "alternatives": [
       {
         "file": "solihull.alt1.svg",
@@ -8948,7 +8923,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:441x520:0a2bfb39fa2ea00b",
+    "contentHash": "jpg:441x520:5880b14244cda2e9",
     "alternatives": [
       {
         "file": "southend-on-sea.jpg",
@@ -8973,7 +8948,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:517x520:e54cc894f71f1e54",
+    "contentHash": "jpg:517x520:aa9d0cdea78f60a7",
     "alternatives": [
       {
         "file": "southport.jpg",
@@ -8994,7 +8969,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:c57d8f9a3d0ae5a2",
+    "contentHash": "jpg:520x520:3c3465c4747bd52e",
     "alternatives": [
       {
         "file": "spennymoor.jpg",
@@ -9015,11 +8990,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x582:dada2981d24b418a",
+    "contentHash": "jpg:520x504:deb1c25584f86f7c",
     "alternatives": [
       {
         "file": "st-helens.jpg",
-        "commons": "Coat_of_arms_of_St_Helens_Metropolitan_Borough_Council.png"
+        "commons": "st-helens.jpg"
       }
     ]
   },
@@ -9036,7 +9011,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:473x520:9a02982b552c30fc",
+    "contentHash": "jpg:473x520:b1d3aa6cbd0bb016",
     "alternatives": [
       {
         "file": "stirling.jpg",
@@ -9078,7 +9053,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:761b1a165e41b705",
+    "contentHash": "jpg:391x520:bdc6319a9b177c85",
     "alternatives": [
       {
         "file": "stourbridge.jpg",
@@ -9099,11 +9074,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x570:6560dd195413c4b6",
+    "contentHash": "jpg:520x494:bd4e00fd46895151",
     "alternatives": [
       {
         "file": "sunderland.jpg",
-        "commons": "Coat of arms of Sunderland City Council.png"
+        "commons": "sunderland.jpg"
       }
     ]
   },
@@ -9120,7 +9095,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x390:b2ded8e4aa8b05ea",
+    "contentHash": "jpg:520x390:2a61af87dc9706d3",
     "alternatives": [
       {
         "file": "sutton-coldfield.alt1.svg",
@@ -9140,12 +9115,12 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/tandragee.jpg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:368x520:f747c362d1f6f367",
+    "contentHash": "jpg:368x520:4752db3b0eaf64c2",
     "alternatives": [
       {
         "file": "tandragee.jpg",
@@ -9166,7 +9141,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:433x520:b3cd399afce967ae",
+    "contentHash": "jpg:433x520:9e5addf509f7b95a",
     "alternatives": [
       {
         "file": "tavistock.jpg",
@@ -9187,7 +9162,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:467x520:44d2517e3fe4c818",
+    "contentHash": "jpg:467x520:ef4e419de716b0c0",
     "alternatives": [
       {
         "file": "teignmouth.jpg",
@@ -9208,7 +9183,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:418x520:09cd8daf95c45bc0",
+    "contentHash": "jpg:418x520:2cd3e34a3430a477",
     "alternatives": [
       {
         "file": "tenterden.jpg",
@@ -9229,7 +9204,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:503x520:34722421af910ff9",
+    "contentHash": "jpg:503x520:f730556bf48b29d2",
     "alternatives": [
       {
         "file": "thaxted.jpg",
@@ -9250,7 +9225,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:458x520:0fdca8c0558f834d",
+    "contentHash": "jpg:458x520:b73f588ffca28f1a",
     "alternatives": [
       {
         "file": "thurso.jpg",
@@ -9271,7 +9246,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:332x520:5b56cf99ad3a05e5",
+    "contentHash": "jpg:332x520:5cd3bc311e6a46c7",
     "alternatives": [
       {
         "file": "todmorden.jpg",
@@ -9292,7 +9267,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:369x520:86e894f69ef2123f",
+    "contentHash": "jpg:369x520:6746ff8aff764476",
     "alternatives": [
       {
         "file": "urmston.jpg",
@@ -9334,7 +9309,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x471:bc5faca8d6f7a416",
+    "contentHash": "jpg:520x471:8ecf39654561b3d5",
     "alternatives": [
       {
         "file": "warrenpoint.jpg",
@@ -9380,7 +9355,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:365x520:ffb953b93b18a100",
+    "contentHash": "jpg:365x520:ebcc550bf8f61498",
     "alternatives": [
       {
         "file": "welwyn-garden-city.jpg",
@@ -9426,7 +9401,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x519:96db46d408a248c5",
+    "contentHash": "jpg:520x519:64f69011e208e8f8",
     "alternatives": [
       {
         "file": "whithorn.jpg",
@@ -9468,7 +9443,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:510x520:65b26105534399e3",
+    "contentHash": "jpg:510x520:26a10295b46fe47f",
     "alternatives": [
       {
         "file": "wigan.jpg",
@@ -9488,20 +9463,20 @@
     "file": "WindsorCOA20040214.png",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/gb/media/coats/windsor.jpg",
+    "coatQuality": "medium",
     "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:46d56da9f1079dba",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x504:acba3b04bfe71277",
     "alternatives": [
       {
         "file": "windsor.alt1.svg",
-        "commons": "Coat_of_arms_of_Windsor,_Canada.svg"
+        "commons": "windsor.alt1.svg"
       },
       {
         "file": "windsor.jpg",
-        "commons": "WindsorCOA20040214.png"
+        "commons": "windsor.jpg"
       }
     ]
   },
@@ -9518,7 +9493,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:379x520:2e41f408db058221",
+    "contentHash": "jpg:379x520:86e801f16b1a023d",
     "alternatives": [
       {
         "file": "wokingham.jpg",
@@ -9539,7 +9514,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:488x520:1daf8bc0279dc7a0",
+    "contentHash": "jpg:488x520:65b42f63afe147a8",
     "alternatives": [
       {
         "file": "yate.jpg",
@@ -9585,7 +9560,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:33045574b3ce0293",
+    "contentHash": "jpg:520x520:b7d950bff64883f4",
     "alternatives": [
       {
         "file": "brighton.alt1.svg",
@@ -9631,7 +9606,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:510x520:170438df97201bf2",
+    "contentHash": "jpg:510x520:4da23798d51dba4a",
     "alternatives": [
       {
         "file": "calderdale.jpg",
@@ -9715,7 +9690,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:5400aae25b529c00",
+    "contentHash": "jpg:520x520:3d09acd3a85e69cd",
     "alternatives": [
       {
         "file": "hyndburn.jpg",
@@ -9757,7 +9732,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x512:a047cb0767b5ad69",
+    "contentHash": "jpg:520x512:16080c0aa55c2356",
     "alternatives": [
       {
         "file": "knowsley.jpg",
@@ -9828,7 +9803,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:429x520:aafcdd3d8b58fbef",
+    "contentHash": "jpg:429x520:f1792d2b9d9d6f44",
     "alternatives": [
       {
         "file": "merthyr-tydfil-county-borough.jpg",
@@ -9866,11 +9841,11 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/gb/media/coats/northampton.jpg",
-    "coatQuality": "medium",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x489:bd19c3434384d4f8",
+    "contentHash": "jpg:520x489:f4c289ea09528da2",
     "alternatives": [
       {
         "file": "northampton.alt1.svg",
@@ -9895,7 +9870,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:497x520:6825da11bb9a86ff",
+    "contentHash": "jpg:497x520:39c6423f463fe712",
     "alternatives": [
       {
         "file": "oadby-and-wigston.jpg",
@@ -9916,7 +9891,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:445x520:7aff0d30bf54f403",
+    "contentHash": "jpg:445x520:5466a203c9855c61",
     "alternatives": [
       {
         "file": "oswestry.jpg",
@@ -9937,7 +9912,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:475x520:f681c4cbbfd58df0",
+    "contentHash": "jpg:475x520:67fe6c56af257179",
     "alternatives": [
       {
         "file": "penwith.jpg",
@@ -9958,7 +9933,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:332x520:3f381099c24ada52",
+    "contentHash": "jpg:332x520:5f35c2204811e985",
     "alternatives": [
       {
         "file": "restormel.jpg",
@@ -9974,16 +9949,16 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
+    "localPath": "data/gb/media/coats/rother.jpg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x562:ea32835bdc95f175",
+    "contentHash": "jpg:520x487:025ce7613f37775d",
     "alternatives": [
       {
         "file": "rother.jpg",
-        "commons": "Coat_of_arms_of_Rotherham_Metropolitan_Borough_Council.png"
+        "commons": "rother.jpg"
       }
     ]
   },
@@ -10000,7 +9975,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:3d4775d93403d7c4",
+    "contentHash": "jpg:391x520:65577712096b9836",
     "alternatives": [
       {
         "file": "sandwell.jpg",
@@ -10063,7 +10038,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:490x520:98757ddb553ef73f",
+    "contentHash": "jpg:490x520:7914c38fd6d0cd83",
     "alternatives": [
       {
         "file": "south-oxfordshire.jpg",
@@ -10105,7 +10080,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:7ffa1c0aa96256c9",
+    "contentHash": "jpg:391x520:1cb2e223ad48476d",
     "alternatives": [
       {
         "file": "south-tyneside.jpg",
@@ -10126,7 +10101,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:487x520:1ffe3224f8f64f2c",
+    "contentHash": "jpg:487x520:6abd728ab9a580b7",
     "alternatives": [
       {
         "file": "thurrock.jpg",
@@ -10147,7 +10122,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:510x520:5259ca5ca30ac1c8",
+    "contentHash": "jpg:510x520:694d38c931224be1",
     "alternatives": [
       {
         "file": "trafford.jpg",
@@ -10189,7 +10164,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x513:99a9c98d43e4a467",
+    "contentHash": "jpg:520x513:73aa3508948f2fcc",
     "alternatives": [
       {
         "file": "west-somerset.jpg",
@@ -13419,6 +13394,27 @@
     "alternatives": []
   },
   {
+    "name": "Bury",
+    "region": "Greater Manchester",
+    "lat": 53.592777777,
+    "lon": -2.298055555,
+    "file": "Coat of arms of Bury Metropolitan Borough Council.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "bury.alt1.svg",
+        "commons": "bury.alt1.svg"
+      }
+    ]
+  },
+  {
     "name": "Bushey",
     "region": "Hertsmere",
     "lat": 51.6429,
@@ -14435,19 +14431,19 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
+    "coatQuality": "missing",
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:34d6f607c17e9705",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": [
       {
         "file": "coatbridge.alt3.jpg",
-        "commons": "CoatbridgeMunicipalBuilding.JPG"
+        "commons": "coatbridge.alt3.jpg"
       },
       {
         "file": "coatbridge.alt2.jpg",
-        "commons": "Coatbridge_from_the_air_%28geograph_2519022%29.jpg"
+        "commons": "coatbridge.alt2.jpg"
       }
     ]
   },
@@ -33109,27 +33105,6 @@
     ]
   },
   {
-    "name": "Brondesbury Park",
-    "region": "London Borough of Brent",
-    "lat": 51.556,
-    "lon": -0.3042,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x564:43c92fac316aa5e3",
-    "alternatives": [
-      {
-        "file": "brondesbury-park.jpg",
-        "commons": "brondesbury-park.jpg"
-      }
-    ]
-  },
-  {
     "name": "Coalisland",
     "region": "Mid Ulster",
     "lat": 54.541944444,
@@ -33168,27 +33143,6 @@
       {
         "file": "cultra.jpg",
         "commons": "cultra.jpg"
-      }
-    ]
-  },
-  {
-    "name": "North Wembley",
-    "region": "London Borough of Brent",
-    "lat": 51.556,
-    "lon": -0.3042,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x564:43c92fac316aa5e3",
-    "alternatives": [
-      {
-        "file": "north-wembley.jpg",
-        "commons": "north-wembley.jpg"
       }
     ]
   }

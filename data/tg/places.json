@@ -288,27 +288,6 @@
     ]
   },
   {
-    "name": "Totsigan",
-    "region": "Lomé",
-    "lat": 6.206666666,
-    "lon": 1.183055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/tg/media/coats/totsigan.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
-    "alternatives": [
-      {
-        "file": "totsigan.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
-      }
-    ]
-  },
-  {
     "name": "Tététou",
     "region": "Haho",
     "lat": 7.013888888,
@@ -367,7 +346,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x346:8fd4acaf90c9c39e",
+    "contentHash": "jpg:520x346:056fbfadd34e9f17",
     "alternatives": [
       {
         "file": "kpalime.jpg",
@@ -757,6 +736,22 @@
     "region": "Bassar",
     "lat": 9.8,
     "lon": 0.75,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Totsigan",
+    "region": "Lomé",
+    "lat": 6.206666666,
+    "lon": 1.183055555,
     "file": "",
     "flagFile": "",
     "tier": "town",

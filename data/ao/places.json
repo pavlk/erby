@@ -49,7 +49,7 @@
     "file": "",
     "flagFile": "Bandeira da Cazenga.gif",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/ao/media/coats/cazenga.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -70,7 +70,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/ao/media/coats/malanje.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -121,7 +121,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:496x520:439af9710af0b39b",
+    "contentHash": "jpg:496x520:032a5a3693b6988f",
     "alternatives": [
       {
         "file": "benguela.alt1.jpg",
@@ -146,7 +146,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:505x520:37d7bf2d62009fbc",
+    "contentHash": "jpg:505x520:2592e0cccd9254ce",
     "alternatives": [
       {
         "file": "cabinda.alt1.svg",
@@ -196,7 +196,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:405x520:101037f242222639",
+    "contentHash": "jpg:405x520:23c46506e2ddc2da",
     "alternatives": [
       {
         "file": "lobito.jpg",
@@ -217,7 +217,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:502x520:9f74aa4f2a2884cf",
+    "contentHash": "jpg:502x520:0b9199ab00c105ab",
     "alternatives": [
       {
         "file": "lubango.jpg",
@@ -238,7 +238,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:508x520:ce3639b1db42d8c0",
+    "contentHash": "jpg:508x520:fcbc728cef9f22bf",
     "alternatives": [
       {
         "file": "m-banza-kongo.jpg",
@@ -259,7 +259,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:485x520:ba50e48bafb4c978",
+    "contentHash": "jpg:485x520:46a7224805a8c8a2",
     "alternatives": [
       {
         "file": "sumbe.jpg",
@@ -280,7 +280,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:416x520:aaa391ed6f947e66",
+    "contentHash": "jpg:416x520:171aeac1f4ecd7ac",
     "alternatives": [
       {
         "file": "zala.jpg",
@@ -1039,48 +1039,6 @@
     "alternatives": []
   },
   {
-    "name": "Baía",
-    "region": "Angola",
-    "lat": -8.96666667,
-    "lon": 13.65,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "baia.svg",
-        "commons": "baia.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cavaco",
-    "region": "Angola",
-    "lat": -12.56444444,
-    "lon": 13.4425,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:496470cc9990ef8e",
-    "alternatives": [
-      {
-        "file": "cavaco.svg",
-        "commons": "cavaco.svg"
-      }
-    ]
-  },
-  {
     "name": "Cuto",
     "region": "Angola",
     "lat": -14.9,
@@ -1123,27 +1081,6 @@
       {
         "file": "mabanza-sosso.svg",
         "commons": "mabanza-sosso.svg"
-      }
-    ]
-  },
-  {
-    "name": "Musseques",
-    "region": "Angola",
-    "lat": -8.81666667,
-    "lon": 13.28333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5044291639a30a2b",
-    "alternatives": [
-      {
-        "file": "musseques.svg",
-        "commons": "musseques.svg"
       }
     ]
   }

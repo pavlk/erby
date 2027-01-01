@@ -41,7 +41,7 @@
     "alternatives": [
       {
         "file": "bekobod.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "bekobod.svg"
       }
     ]
   },
@@ -62,7 +62,7 @@
     "alternatives": [
       {
         "file": "chirchiq.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "chirchiq.svg"
       }
     ]
   },
@@ -104,7 +104,7 @@
     "alternatives": [
       {
         "file": "nurafshon.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "nurafshon.svg"
       }
     ]
   },
@@ -125,7 +125,7 @@
     "alternatives": [
       {
         "file": "olmaliq.svg",
-        "commons": "Emblem_of_Tashkent.svg"
+        "commons": "olmaliq.svg"
       }
     ]
   },
@@ -146,7 +146,7 @@
     "alternatives": [
       {
         "file": "rishton.svg",
-        "commons": "Emblem of Uzbekistan.svg"
+        "commons": "rishton.svg"
       }
     ]
   },
@@ -188,28 +188,7 @@
     "alternatives": [
       {
         "file": "yangiyo‘l.svg",
-        "commons": "Emblem_of_Tashkent.svg"
-      }
-    ]
-  },
-  {
-    "name": "Jizzakh",
-    "region": "Jizzakh Region",
-    "lat": 40.116666666,
-    "lon": 67.85,
-    "file": "Jizzax gerb.png",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/uz/media/coats/jizzakh.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:c8687dae95c16065",
-    "alternatives": [
-      {
-        "file": "jizzakh.jpg",
-        "commons": "Jizzax gerb.png"
+        "commons": "yangiyo‘l.svg"
       }
     ]
   },
@@ -226,11 +205,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:453x600:11384f13996fe8c7",
+    "contentHash": "jpg:392x520:18c4e79f578250bf",
     "alternatives": [
       {
         "file": "fergana.jpg",
-        "commons": "Coat of arms of Fergana.gif"
+        "commons": "fergana.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Jizzakh",
+    "region": "Jizzakh Region",
+    "lat": 40.116666666,
+    "lon": 67.85,
+    "file": "Jizzax gerb.png",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/uz/media/coats/jizzakh.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x520:6c9e8ca99a2c5bb8",
+    "alternatives": [
+      {
+        "file": "jizzakh.jpg",
+        "commons": "jizzakh.jpg"
       }
     ]
   },
@@ -247,11 +247,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:429x600:c4565340fb9442e2",
+    "contentHash": "jpg:372x520:de47bd457e7f97b7",
     "alternatives": [
       {
         "file": "navoiy.jpg",
-        "commons": "Navoiy Gerbi.png"
+        "commons": "navoiy.jpg"
       }
     ]
   },

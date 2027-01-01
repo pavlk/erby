@@ -147,27 +147,6 @@
     ]
   },
   {
-    "name": "Iwa",
-    "region": "Yaese",
-    "lat": 26.159444444,
-    "lon": 127.721388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "iwa.alt1.svg",
-        "commons": "iwa.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Kitahiroshima",
     "region": "Hokkaido Prefecture",
     "lat": 42.9855,
@@ -175,8 +154,8 @@
     "file": "Emblem of Kitahiroshima, Hokkaido.svg",
     "flagFile": "Flag of Kitahiroshima, Hokkaido.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/jp/media/coats/kitahiroshima.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -217,8 +196,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/jp/media/coats/kōchi.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -322,8 +301,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/jp/media/coats/ogawa.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -448,8 +427,8 @@
     "file": "山梨県都留市市章.svg",
     "flagFile": "Flag of Tsuru, Yamanashi.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/jp/media/coats/tsuru.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -574,8 +553,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/jp/media/coats/ōsaka.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -595,7 +574,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/jp/media/coats/ōya.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -616,7 +595,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/jp/media/coats/ōyama.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -663,7 +642,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:423x520:3d3d91d7305ba9b5",
+    "contentHash": "jpg:423x520:4333420868b17fb1",
     "alternatives": [
       {
         "file": "kuba.alt1.jpg",
@@ -882,6 +861,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Iwa",
+    "region": "Yaese",
+    "lat": 26.159444444,
+    "lon": 127.721388888,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "iwa.alt1.svg",
+        "commons": "iwa.alt1.svg"
+      }
+    ]
   },
   {
     "name": "Izumichō",

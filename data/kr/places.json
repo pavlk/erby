@@ -7,8 +7,8 @@
     "file": "Anyang logo.svg",
     "flagFile": "Flag of Anyang.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/kr/media/coats/anyang.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -49,8 +49,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/kr/media/coats/jeongdongjin.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -138,7 +138,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:e9cb2f99240c41f8",
+    "contentHash": "jpg:520x520:75d00287262b1bbd",
     "alternatives": [
       {
         "file": "ansan.jpg",
@@ -159,7 +159,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x333:82d6a6f6720cc3a1",
+    "contentHash": "jpg:520x333:1a75f3ffa91038d8",
     "alternatives": [
       {
         "file": "cheonan-si.jpg",
@@ -180,7 +180,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x381:68a68d03aeef43dc",
+    "contentHash": "jpg:520x381:8eaaeb1ef3a2844e",
     "alternatives": [
       {
         "file": "jeju-city.jpg",
@@ -203,68 +203,5 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Hayang",
-    "region": "South Korea",
-    "lat": 35.913333333,
-    "lon": 128.82,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:71cb043eb6fea5c7",
-    "alternatives": [
-      {
-        "file": "hayang.svg",
-        "commons": "hayang.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kyosai",
-    "region": "South Korea",
-    "lat": 34.85028,
-    "lon": 128.58861,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b120f86e7676ff8a",
-    "alternatives": [
-      {
-        "file": "kyosai.svg",
-        "commons": "kyosai.svg"
-      }
-    ]
-  },
-  {
-    "name": "Munsan",
-    "region": "South Korea",
-    "lat": 37.859444444,
-    "lon": 126.785,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:53d857f828305df4",
-    "alternatives": [
-      {
-        "file": "munsan.svg",
-        "commons": "munsan.svg"
-      }
-    ]
   }
 ]

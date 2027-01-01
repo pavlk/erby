@@ -1,12 +1,9 @@
 name	region	lat	lon	tier	coa_file	coa_url	coa_dim	flag_file	flag_url	flag_dim
 Bargny	Rufisque Department	14.694444444	-17.230555555	town		data/sn/media/coats/bargny.svg	SVG		data/sn/media/flags/bargny.svg	SVG
-Bignona	Bignona Department	12.809722222	-16.230027777	town		data/sn/media/coats/bignona.svg	SVG		data/sn/media/flags/bignona.svg	SVG
 Diamniadio	Diamniadio Arrondissement	14.719861111	-17.184166666	town		data/sn/media/coats/diamniadio.svg	SVG		data/sn/media/flags/diamniadio.svg	SVG
-Fatick	Fatick Department	14.339277777	-16.410416666	town		data/sn/media/coats/fatick.svg	SVG		data/sn/media/flags/fatick.svg	SVG
 Foundiougne	Foundiougne Department	14.12775	-16.466583333	town		data/sn/media/coats/foundiougne.svg	SVG		data/sn/media/flags/foundiougne.svg	SVG
 Kanel	Matam	15.488430552	-13.175488012	town		data/sn/media/coats/kanel.svg	SVG		data/sn/media/flags/kanel.svg	SVG
 Keur Massar Nord	Keur Massar Department	14.784416666	-17.309472222	town		data/sn/media/coats/keur-massar-nord.svg	SVG		data/sn/media/flags/keur-massar-nord.svg	SVG
-Khombole	Thiès Department	14.762861111	-16.690916666	town		data/sn/media/coats/khombole.svg	SVG		data/sn/media/flags/khombole.svg	SVG
 M'Bour	M'bour Department	14.410444444	-16.964944444	town		data/sn/media/coats/m-bour.svg	SVG		data/sn/media/flags/m-bour.svg	SVG
 Malika	Niayes Arrondissement	14.798944444	-17.337027777	town		data/sn/media/coats/malika.svg	SVG			0x0
 Matam	Matam	15.61666667	-13.33333333	town		data/sn/media/coats/matam.svg	SVG			0x0
@@ -16,15 +13,17 @@ Oussouye	Oussouye Department	12.488583333	-16.544861111	town		data/sn/media/coat
 Pout	Thiès Department	14.772638888	-17.061722222	town		data/sn/media/coats/pout.svg	SVG			0x0
 Rufisque	Rufisque arrondissement	14.714027777	-17.272305555	town		data/sn/media/coats/rufisque.svg	SVG		data/sn/media/flags/rufisque.svg	SVG
 Sangalkam	Sangalkam Arrondissement	14.776805555	-17.225555555	town		data/sn/media/coats/sangalkam.svg	SVG		data/sn/media/flags/sangalkam.svg	SVG
-Ziguinchor	Ziguinchor Department	12.586111111	-16.27075	town		data/sn/media/coats/ziguinchor.jpg	600x600		data/sn/media/flags/ziguinchor.svg	SVG
-Tambacounda	Tambacounda	13.768889	-13.667222	town		data/sn/media/coats/tambacounda.jpg	437x600		data/sn/media/flags/tambacounda.svg	SVG
+Tambacounda	Tambacounda	13.768889	-13.667222	town		data/sn/media/coats/tambacounda.jpg	378x520		data/sn/media/flags/tambacounda.svg	SVG
+Ziguinchor	Ziguinchor Department	12.586111111	-16.27075	town		data/sn/media/coats/ziguinchor.jpg	520x520		data/sn/media/flags/ziguinchor.svg	SVG
 Bakel	Tambacounda Region	14.904166666	-12.458333333	town			0x0			0x0
 Bambey	Diourbel Region	14.696538546	-16.458347621	town			0x0		data/sn/media/flags/bambey.svg	SVG
+Bignona	Bignona Department	12.809722222	-16.230027777	town			0x0		data/sn/media/flags/bignona.svg	SVG
 Dagana	Saint-Louis	16.510553422	-15.503460926	town			0x0			0x0
 Dahra	Linguère	15.350833333	-15.478333333	town			0x0		data/sn/media/flags/dahra.svg	SVG
 Diaobé-Kabendou	Vélingara Department	12.9134	-14.1609	town			0x0		data/sn/media/flags/diaobe-kabendou.svg	SVG
 Diofior	Fatick Department	14.185305555	-16.661055555	town			0x0		data/sn/media/flags/diofior.svg	SVG
 Diourbel	Diourbel Department	14.655	-16.231388888	town			0x0		data/sn/media/flags/diourbel.svg	SVG
+Fatick	Fatick Department	14.339277777	-16.410416666	town			0x0		data/sn/media/flags/fatick.svg	SVG
 Gandiaye	Kaolack	14.244546292	-16.272780953	town			0x0		data/sn/media/flags/gandiaye.svg	SVG
 Gossas	Fatick	14.4915	-16.0675	town			0x0		data/sn/media/flags/gossas.svg	SVG
 Goudiry	Goudiry Department	14.185270731	-12.7167393	town			0x0		data/sn/media/flags/goudiry.svg	SVG
@@ -42,6 +41,7 @@ Karang Poste	Toubacouta Arrondissement	13.608638888	-16.425638888	town			0x0		da
 Kayar	Keur Moussa Arrondissement	14.908861111	-17.124138888	town			0x0			0x0
 Keur Madiabel	Nioro du Rip Department	13.847972222	-16.056972222	town			0x0		data/sn/media/flags/keur-madiabel.svg	SVG
 Keur Massar Sud	Keur Massar Department	14.771583333	-17.300833333	town			0x0			0x0
+Khombole	Thiès Department	14.762861111	-16.690916666	town			0x0		data/sn/media/flags/khombole.svg	SVG
 Kidira	Bakel	14.457444444	-12.210638888	town			0x0		data/sn/media/flags/kidira.svg	SVG
 Kolda	Kolda Department	12.895833333	-14.940833333	town			0x0		data/sn/media/flags/kolda.svg	SVG
 Koumpentoum	Koumpentoum Department	13.98042842	-14.563439295	town			0x0		data/sn/media/flags/koumpentoum.svg	SVG

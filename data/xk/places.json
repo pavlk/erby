@@ -70,8 +70,8 @@
     "file": "Stema e Komunës Gjilan.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/xk/media/coats/gjilan.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -301,8 +301,8 @@
     "file": "Prishtina-seal.svg",
     "flagFile": "Prishtina-flag.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/xk/media/coats/pristina.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -343,8 +343,8 @@
     "file": "Stema e Komunës Rahovec.svg",
     "flagFile": "Flag of Rahovec.png",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/xk/media/coats/rahovec.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -495,7 +495,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:378x520:bbad06033d77b4e2",
+    "contentHash": "jpg:378x520:68c4ab84e9d78af7",
     "alternatives": [
       {
         "file": "deçan.alt1.svg",
@@ -520,7 +520,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:413x520:1d6ce61ee7e18035",
+    "contentHash": "jpg:413x520:259b95648570d572",
     "alternatives": [
       {
         "file": "gjakova.jpg",
@@ -566,7 +566,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:430x520:c27abcf64ba1bcac",
+    "contentHash": "jpg:430x520:8d2c018871735a91",
     "alternatives": [
       {
         "file": "strpce.alt1.svg",
@@ -609,90 +609,6 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Gjilani",
-    "region": "Kosovo",
-    "lat": 42.466666666,
-    "lon": 21.466666666,
-    "file": "Stema e Komunës Gjilan.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:33e07aba548eaf77",
-    "alternatives": [
-      {
-        "file": "gjilani.svg",
-        "commons": "gjilani.svg"
-      }
-    ]
-  },
-  {
-    "name": "Han i Elezit",
-    "region": "Kosovo",
-    "lat": 42.1475,
-    "lon": 21.299166666,
-    "file": "Stema e Komunës Hani i Elezit.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2da3f9a66edfe0a4",
-    "alternatives": [
-      {
-        "file": "han-i-elezit.svg",
-        "commons": "han-i-elezit.svg"
-      }
-    ]
-  },
-  {
-    "name": "Prishtina",
-    "region": "Kosovo",
-    "lat": 42.666666666,
-    "lon": 21.166666666,
-    "file": "Prishtina-seal.svg",
-    "flagFile": "Prishtina-flag.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e7c2234f723b89c8",
-    "alternatives": [
-      {
-        "file": "prishtina.svg",
-        "commons": "prishtina.svg"
-      }
-    ]
-  },
-  {
-    "name": "Rahoveci",
-    "region": "Kosovo",
-    "lat": 42.39944,
-    "lon": 20.65472,
-    "file": "Stema e Komunës Rahovec.svg",
-    "flagFile": "Flag of Rahovec.png",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:843aea8d5ae63de8",
-    "alternatives": [
-      {
-        "file": "rahoveci.svg",
-        "commons": "rahoveci.svg"
-      }
-    ]
   },
   {
     "name": "Zubin Potoku",

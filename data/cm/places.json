@@ -91,8 +91,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/cm/media/coats/edea.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -390,7 +390,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:492x520:8609ea25cfede269",
+    "contentHash": "jpg:492x520:4071a33871e22e2c",
     "alternatives": [
       {
         "file": "bafang.jpg",
@@ -411,7 +411,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:6c7ebcbadb145db3",
+    "contentHash": "jpg:390x520:6620d078dda8e6af",
     "alternatives": [
       {
         "file": "bafoussam.jpg",
@@ -453,7 +453,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x517:eec94d66f09c0458",
+    "contentHash": "jpg:520x517:af9de30000babb18",
     "alternatives": [
       {
         "file": "tiko.jpg",
@@ -495,7 +495,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x512:6b03b0a0e57270be",
+    "contentHash": "jpg:520x512:562c71db969f86ce",
     "alternatives": [
       {
         "file": "yaounde.jpg",
@@ -1608,69 +1608,6 @@
     "alternatives": []
   },
   {
-    "name": "Guéré",
-    "region": "Cameroon",
-    "lat": 10.0654,
-    "lon": 15.2891,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a89711afdf512fe4",
-    "alternatives": [
-      {
-        "file": "guere.svg",
-        "commons": "guere.svg"
-      }
-    ]
-  },
-  {
-    "name": "Édéa",
-    "region": "Cameroon",
-    "lat": 3.8,
-    "lon": 10.133333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7b9b2d3fbd4971e",
-    "alternatives": [
-      {
-        "file": "edea.svg",
-        "commons": "edea.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bangang",
-    "region": "Cameroon",
-    "lat": 5.56889,
-    "lon": 10.1628,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4ea50d241a365718",
-    "alternatives": [
-      {
-        "file": "bangang.svg",
-        "commons": "bangang.svg"
-      }
-    ]
-  },
-  {
     "name": "Bee",
     "region": "Cameroon",
     "lat": 4.51,
@@ -1688,27 +1625,6 @@
       {
         "file": "bee.svg",
         "commons": "bee.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bonjo",
-    "region": "Cameroon",
-    "lat": 4.246386,
-    "lon": 9.797187,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a89711afdf512fe4",
-    "alternatives": [
-      {
-        "file": "bonjo.svg",
-        "commons": "bonjo.svg"
       }
     ]
   },
@@ -1772,69 +1688,6 @@
       {
         "file": "ina.svg",
         "commons": "ina.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kakou",
-    "region": "Cameroon",
-    "lat": 9.6269,
-    "lon": 13.96,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:644fa32247f62f5b",
-    "alternatives": [
-      {
-        "file": "kakou.svg",
-        "commons": "kakou.svg"
-      }
-    ]
-  },
-  {
-    "name": "Koki",
-    "region": "Cameroon",
-    "lat": 4.2713,
-    "lon": 9.72,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dfea7f1400001eab",
-    "alternatives": [
-      {
-        "file": "koki.svg",
-        "commons": "koki.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ksa",
-    "region": "Cameroon",
-    "lat": 10.73532,
-    "lon": 13.82015,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7ebe0cc61d9aab78",
-    "alternatives": [
-      {
-        "file": "ksa.svg",
-        "commons": "ksa.svg"
       }
     ]
   },

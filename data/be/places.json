@@ -7,8 +7,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/be/media/coats/aalst.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -112,8 +112,8 @@
     "file": "Bastogne wapen.svg",
     "flagFile": "Flag of Bastogne.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/be/media/coats/bastogne.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -217,8 +217,8 @@
     "file": "BEL COA Bruges.svg",
     "flagFile": "Flag of Bruges.svg",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/be/media/coats/bruges.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -805,7 +805,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/be/media/coats/le-roeulx.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -826,8 +826,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/be/media/coats/lessines.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -1309,7 +1309,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/be/media/coats/soignies.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -1650,7 +1650,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:466x520:13e070971125c401",
+    "contentHash": "jpg:466x520:1a60466fc9c9101a",
     "alternatives": [
       {
         "file": "arlon.alt1.svg",
@@ -1675,7 +1675,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x322:2c3af501097cea4b",
+    "contentHash": "jpg:520x322:e38f6ab68041c942",
     "alternatives": [
       {
         "file": "deinze.jpg",
@@ -1696,7 +1696,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:70c79f524d14ae86",
+    "contentHash": "jpg:520x520:a975780f654444de",
     "alternatives": [
       {
         "file": "enghien.jpg",
@@ -1721,7 +1721,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:242x520:45bf6eb1bbcfdd5e",
+    "contentHash": "jpg:242x520:b702b01daa1aeea0",
     "alternatives": [
       {
         "file": "leuven.jpg",
@@ -1742,7 +1742,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:469x520:c13c7f12f5e8b9b4",
+    "contentHash": "jpg:469x520:2b6a9446a4b7d037",
     "alternatives": [
       {
         "file": "neufchâteau.jpg",
@@ -1953,17 +1953,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b3bbf85b75e1fdc5",
-    "alternatives": [
-      {
-        "file": "ciney.svg",
-        "commons": "Blason_Ciney_%28Namur%29.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Couvin",
@@ -1995,17 +1990,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d66b995bdcff09ad",
-    "alternatives": [
-      {
-        "file": "diest.svg",
-        "commons": "Coat_of_arms_of_Flemish_Brabant.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Durbuy",
@@ -2079,17 +2069,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:10b1145dcd9ab1c6",
-    "alternatives": [
-      {
-        "file": "fosses-la-ville.svg",
-        "commons": "Blason_Fosses-la-Ville.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Geraardsbergen",
@@ -2216,17 +2201,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0ac338f176be99e6",
-    "alternatives": [
-      {
-        "file": "houffalize.svg",
-        "commons": "Blason_ville_be_Houffalize.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Izegem",
@@ -2269,17 +2249,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:fb5e5d544d6af249",
-    "alternatives": [
-      {
-        "file": "la-roche-en-ardenne.svg",
-        "commons": "Blason_de_La_Roche-en-Ardenne.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Mechelen",
@@ -2407,17 +2382,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:367c0d5f79d5592b",
-    "alternatives": [
-      {
-        "file": "peer.svg",
-        "commons": "Blason_ville_be_Peer.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Philippeville",
@@ -2597,17 +2567,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5791c5aaf6e5186f",
-    "alternatives": [
-      {
-        "file": "tienen.svg",
-        "commons": "Blason_Tirlemont.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Torhout",
@@ -2676,17 +2641,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d974e28e023c1a1e",
-    "alternatives": [
-      {
-        "file": "walcourt.svg",
-        "commons": "Blason_namur_prov.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Waregem",
@@ -2734,38 +2694,12 @@
     "flagFile": "",
     "tier": "town",
     "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d66b995bdcff09ad",
-    "alternatives": [
-      {
-        "file": "zoutleeuw.svg",
-        "commons": "Coat_of_arms_of_Flemish_Brabant.svg"
-      }
-    ]
-  },
-  {
-    "name": "Bastenaken",
-    "region": "Belgium",
-    "lat": 50.004166666,
-    "lon": 5.72,
-    "file": "Bastogne wapen.svg",
-    "flagFile": "Flag of Bastogne.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:44767b969783b4e7",
-    "alternatives": [
-      {
-        "file": "bastenaken.svg",
-        "commons": "bastenaken.svg"
-      }
-    ]
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Bergen",
@@ -2789,27 +2723,6 @@
     ]
   },
   {
-    "name": "Brugge",
-    "region": "Belgium",
-    "lat": 51.208888888,
-    "lon": 3.224166666,
-    "file": "BEL COA Bruges.svg",
-    "flagFile": "Flag of Bruges.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:937f92366239bd83",
-    "alternatives": [
-      {
-        "file": "brugge.svg",
-        "commons": "brugge.svg"
-      }
-    ]
-  },
-  {
     "name": "Doornik",
     "region": "Belgium",
     "lat": 50.605555555,
@@ -2827,27 +2740,6 @@
       {
         "file": "doornik.svg",
         "commons": "doornik.svg"
-      }
-    ]
-  },
-  {
-    "name": "Edingen",
-    "region": "Belgium",
-    "lat": 50.695555555,
-    "lon": 4.041111111,
-    "file": "Edingen wapen.svg",
-    "flagFile": "Edingen vlag.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dfcbb0836f931c7a",
-    "alternatives": [
-      {
-        "file": "edingen.svg",
-        "commons": "edingen.svg"
       }
     ]
   },
@@ -2978,27 +2870,6 @@
     ]
   },
   {
-    "name": "'t Hasselt",
-    "region": "Belgium",
-    "lat": 51.1425,
-    "lon": 5.6592,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7eaf4ba5d2fa78cf",
-    "alternatives": [
-      {
-        "file": "t-hasselt.svg",
-        "commons": "t-hasselt.svg"
-      }
-    ]
-  },
-  {
     "name": "'t Lo",
     "region": "Belgium",
     "lat": 51.233333,
@@ -3062,69 +2933,6 @@
     ]
   },
   {
-    "name": "Acren-Saint-Géréon",
-    "region": "Belgium",
-    "lat": 50.730556,
-    "lon": 3.851667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:70588ae319823ac2",
-    "alternatives": [
-      {
-        "file": "acren-saint-gereon.svg",
-        "commons": "acren-saint-gereon.svg"
-      }
-    ]
-  },
-  {
-    "name": "Al-Hez",
-    "region": "Belgium",
-    "lat": 50.0333,
-    "lon": 5.8219,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3fda71714065619d",
-    "alternatives": [
-      {
-        "file": "al-hez.svg",
-        "commons": "al-hez.svg"
-      }
-    ]
-  },
-  {
-    "name": "Baarle-Heide",
-    "region": "Belgium",
-    "lat": 51.3836,
-    "lon": 4.935,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:79bee1c728ae7566",
-    "alternatives": [
-      {
-        "file": "baarle-heide.svg",
-        "commons": "baarle-heide.svg"
-      }
-    ]
-  },
-  {
     "name": "Bachte",
     "region": "Belgium",
     "lat": 50.9981,
@@ -3163,90 +2971,6 @@
       {
         "file": "berterath.svg",
         "commons": "berterath.svg"
-      }
-    ]
-  },
-  {
-    "name": "Betgné",
-    "region": "Belgium",
-    "lat": 50.527,
-    "lon": 5.60772,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:54a8ada9278b80fc",
-    "alternatives": [
-      {
-        "file": "betgne.svg",
-        "commons": "betgne.svg"
-      }
-    ]
-  },
-  {
-    "name": "Blanchefontaine",
-    "region": "Belgium",
-    "lat": 50.305075,
-    "lon": 5.981197,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a5a8f0e7e0d170e7",
-    "alternatives": [
-      {
-        "file": "blanchefontaine.svg",
-        "commons": "blanchefontaine.svg"
-      }
-    ]
-  },
-  {
-    "name": "Blekkenberg",
-    "region": "Belgium",
-    "lat": 50.906111,
-    "lon": 5.273056,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7cd21db70384fecf",
-    "alternatives": [
-      {
-        "file": "blekkenberg.svg",
-        "commons": "blekkenberg.svg"
-      }
-    ]
-  },
-  {
-    "name": "Blier",
-    "region": "Belgium",
-    "lat": 50.2797,
-    "lon": 5.5464,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:84481271f9d7316e",
-    "alternatives": [
-      {
-        "file": "blier.svg",
-        "commons": "blier.svg"
       }
     ]
   },
@@ -3335,48 +3059,6 @@
     ]
   },
   {
-    "name": "Bothey",
-    "region": "Belgium",
-    "lat": 50.5222,
-    "lon": 4.6531,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dbfe5defc5c4d1e1",
-    "alternatives": [
-      {
-        "file": "bothey.svg",
-        "commons": "bothey.svg"
-      }
-    ]
-  },
-  {
-    "name": "Brivioulle",
-    "region": "Belgium",
-    "lat": 50.618772,
-    "lon": 5.137802,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:54a8ada9278b80fc",
-    "alternatives": [
-      {
-        "file": "brivioulle.svg",
-        "commons": "brivioulle.svg"
-      }
-    ]
-  },
-  {
     "name": "Cambron-Mairie",
     "region": "Belgium",
     "lat": 50.5856,
@@ -3419,48 +3101,6 @@
     ]
   },
   {
-    "name": "Chastre-Villeroux",
-    "region": "Belgium",
-    "lat": 50.6083,
-    "lon": 4.6378,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dcc703ee723a884d",
-    "alternatives": [
-      {
-        "file": "chastre-villeroux.svg",
-        "commons": "chastre-villeroux.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cielle",
-    "region": "Belgium",
-    "lat": 50.1944,
-    "lon": 5.5603,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:fb5e5d544d6af249",
-    "alternatives": [
-      {
-        "file": "cielle.svg",
-        "commons": "cielle.svg"
-      }
-    ]
-  },
-  {
     "name": "Conques",
     "region": "Belgium",
     "lat": 49.76666667,
@@ -3499,27 +3139,6 @@
       {
         "file": "cornimont.svg",
         "commons": "cornimont.svg"
-      }
-    ]
-  },
-  {
-    "name": "Couture-Saint-Germain",
-    "region": "Belgium",
-    "lat": 50.6744,
-    "lon": 4.4775,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1ab8d3dad6a9b7c1",
-    "alternatives": [
-      {
-        "file": "couture-saint-germain.svg",
-        "commons": "couture-saint-germain.svg"
       }
     ]
   },
@@ -3692,27 +3311,6 @@
     ]
   },
   {
-    "name": "Embourg",
-    "region": "Belgium",
-    "lat": 50.5908,
-    "lon": 5.6067,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8049fd9e4f136699",
-    "alternatives": [
-      {
-        "file": "embourg.svg",
-        "commons": "embourg.svg"
-      }
-    ]
-  },
-  {
     "name": "Eneilles",
     "region": "Belgium",
     "lat": 50.3197,
@@ -3881,27 +3479,6 @@
     ]
   },
   {
-    "name": "Ghislage",
-    "region": "Belgium",
-    "lat": 50.4755639,
-    "lon": 4.0514014,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:71ae61fdb71c8470",
-    "alternatives": [
-      {
-        "file": "ghislage.svg",
-        "commons": "ghislage.svg"
-      }
-    ]
-  },
-  {
     "name": "Goffontaine",
     "region": "Belgium",
     "lat": 50.567077777,
@@ -3919,48 +3496,6 @@
       {
         "file": "goffontaine.svg",
         "commons": "goffontaine.svg"
-      }
-    ]
-  },
-  {
-    "name": "Gomery",
-    "region": "Belgium",
-    "lat": 49.5633,
-    "lon": 5.5933,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:022ce77a3cb45082",
-    "alternatives": [
-      {
-        "file": "gomery.svg",
-        "commons": "gomery.svg"
-      }
-    ]
-  },
-  {
-    "name": "Gribomont",
-    "region": "Belgium",
-    "lat": 49.8139,
-    "lon": 5.32806,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aca1fdf5af6f4fbf",
-    "alternatives": [
-      {
-        "file": "gribomont.svg",
-        "commons": "gribomont.svg"
       }
     ]
   },
@@ -4045,27 +3580,6 @@
       {
         "file": "hamaide.svg",
         "commons": "hamaide.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hanzinne",
-    "region": "Belgium",
-    "lat": 50.31,
-    "lon": 4.5436,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:96bf8676fc1b72d9",
-    "alternatives": [
-      {
-        "file": "hanzinne.svg",
-        "commons": "hanzinne.svg"
       }
     ]
   },
@@ -4217,27 +3731,6 @@
     ]
   },
   {
-    "name": "Heultje",
-    "region": "Belgium",
-    "lat": 51.0875,
-    "lon": 4.8378,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:363da47a66ead7db",
-    "alternatives": [
-      {
-        "file": "heultje.svg",
-        "commons": "heultje.svg"
-      }
-    ]
-  },
-  {
     "name": "Hijfte",
     "region": "Belgium",
     "lat": 51.113056,
@@ -4276,48 +3769,6 @@
       {
         "file": "hille.svg",
         "commons": "hille.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hollogne-aux-Pierres",
-    "region": "Belgium",
-    "lat": 50.6389,
-    "lon": 5.4744,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c4fac80a694fba34",
-    "alternatives": [
-      {
-        "file": "hollogne-aux-pierres.svg",
-        "commons": "hollogne-aux-pierres.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hostie",
-    "region": "Belgium",
-    "lat": 51.2042,
-    "lon": 5.5,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:bd265f4669d1c6d6",
-    "alternatives": [
-      {
-        "file": "hostie.svg",
-        "commons": "hostie.svg"
       }
     ]
   },
@@ -4406,27 +3857,6 @@
     ]
   },
   {
-    "name": "Huombois",
-    "region": "Belgium",
-    "lat": 49.633333055,
-    "lon": 5.55,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b682c7d5bc4b97d0",
-    "alternatives": [
-      {
-        "file": "huombois.svg",
-        "commons": "huombois.svg"
-      }
-    ]
-  },
-  {
     "name": "Hérisson",
     "region": "Belgium",
     "lat": 49.8917,
@@ -4469,27 +3899,6 @@
     ]
   },
   {
-    "name": "Isnes",
-    "region": "Belgium",
-    "lat": 50.5061,
-    "lon": 4.7294,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2449c10baadd1d21",
-    "alternatives": [
-      {
-        "file": "isnes.svg",
-        "commons": "isnes.svg"
-      }
-    ]
-  },
-  {
     "name": "Jandrain",
     "region": "Belgium",
     "lat": 50.6742,
@@ -4507,27 +3916,6 @@
       {
         "file": "jandrain.svg",
         "commons": "jandrain.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kappaert",
-    "region": "Belgium",
-    "lat": 50.8183,
-    "lon": 3.3542,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:82cef6f8c040b6e1",
-    "alternatives": [
-      {
-        "file": "kappaert.svg",
-        "commons": "kappaert.svg"
       }
     ]
   },
@@ -4616,27 +4004,6 @@
     ]
   },
   {
-    "name": "La Vallée",
-    "region": "Belgium",
-    "lat": 50.59166,
-    "lon": 4.953676,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8d9e015e807ddd61",
-    "alternatives": [
-      {
-        "file": "la-vallee.svg",
-        "commons": "la-vallee.svg"
-      }
-    ]
-  },
-  {
     "name": "Lafelt",
     "region": "Belgium",
     "lat": 50.8286,
@@ -4658,27 +4025,6 @@
     ]
   },
   {
-    "name": "Lamorménil",
-    "region": "Belgium",
-    "lat": 50.23333333,
-    "lon": 5.63333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:af83f27dc9954b7b",
-    "alternatives": [
-      {
-        "file": "lamormenil.svg",
-        "commons": "lamormenil.svg"
-      }
-    ]
-  },
-  {
     "name": "Le Touquet",
     "region": "Belgium",
     "lat": 50.7147,
@@ -4696,27 +4042,6 @@
       {
         "file": "le-touquet.svg",
         "commons": "le-touquet.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lebeke",
-    "region": "Belgium",
-    "lat": 50.85,
-    "lon": 3.96666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ed30504407c142be",
-    "alternatives": [
-      {
-        "file": "lebeke.svg",
-        "commons": "lebeke.svg"
       }
     ]
   },
@@ -4784,48 +4109,6 @@
     ]
   },
   {
-    "name": "Linchet",
-    "region": "Belgium",
-    "lat": 50.4508,
-    "lon": 5.3228,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2733506889a6fe69",
-    "alternatives": [
-      {
-        "file": "linchet.svg",
-        "commons": "linchet.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lives-sur-Meuse",
-    "region": "Belgium",
-    "lat": 50.476189,
-    "lon": 4.948726,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d123aedcc719f6d7",
-    "alternatives": [
-      {
-        "file": "lives-sur-meuse.svg",
-        "commons": "lives-sur-meuse.svg"
-      }
-    ]
-  },
-  {
     "name": "Logne",
     "region": "Belgium",
     "lat": 50.393237,
@@ -4843,48 +4126,6 @@
       {
         "file": "logne.svg",
         "commons": "logne.svg"
-      }
-    ]
-  },
-  {
-    "name": "Louwel",
-    "region": "Belgium",
-    "lat": 51.050833,
-    "lon": 5.6075,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e7eeb1f16c0b19be",
-    "alternatives": [
-      {
-        "file": "louwel.svg",
-        "commons": "louwel.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lustin",
-    "region": "Belgium",
-    "lat": 50.36666667,
-    "lon": 4.88333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:631e359ecac27854",
-    "alternatives": [
-      {
-        "file": "lustin.svg",
-        "commons": "lustin.svg"
       }
     ]
   },
@@ -5036,69 +4277,6 @@
     ]
   },
   {
-    "name": "Melveren",
-    "region": "Belgium",
-    "lat": 50.8311,
-    "lon": 5.1994,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7eaf4ba5d2fa78cf",
-    "alternatives": [
-      {
-        "file": "melveren.svg",
-        "commons": "melveren.svg"
-      }
-    ]
-  },
-  {
-    "name": "Mesnil-Église",
-    "region": "Belgium",
-    "lat": 50.1642,
-    "lon": 4.9622,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f634214059deb7ca",
-    "alternatives": [
-      {
-        "file": "mesnil-eglise.svg",
-        "commons": "mesnil-eglise.svg"
-      }
-    ]
-  },
-  {
-    "name": "Minnestraat",
-    "region": "Belgium",
-    "lat": 50.9842,
-    "lon": 4.1442,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ffcc555bab55e02a",
-    "alternatives": [
-      {
-        "file": "minnestraat.svg",
-        "commons": "minnestraat.svg"
-      }
-    ]
-  },
-  {
     "name": "Moerdijk",
     "region": "Belgium",
     "lat": 51.1314,
@@ -5158,27 +4336,6 @@
       {
         "file": "menonry.svg",
         "commons": "menonry.svg"
-      }
-    ]
-  },
-  {
-    "name": "Méry",
-    "region": "Belgium",
-    "lat": 50.5475,
-    "lon": 5.59083,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:2db4c84a9ea7e2eb",
-    "alternatives": [
-      {
-        "file": "mery.svg",
-        "commons": "mery.svg"
       }
     ]
   },
@@ -5351,27 +4508,6 @@
     ]
   },
   {
-    "name": "Oosterweel",
-    "region": "Belgium",
-    "lat": 51.243611,
-    "lon": 4.385278,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c1916149f9f8b363",
-    "alternatives": [
-      {
-        "file": "oosterweel.svg",
-        "commons": "oosterweel.svg"
-      }
-    ]
-  },
-  {
     "name": "Opeinde",
     "region": "Belgium",
     "lat": 50.8561,
@@ -5477,48 +4613,6 @@
     ]
   },
   {
-    "name": "Perwez",
-    "region": "Belgium",
-    "lat": 50.45,
-    "lon": 5.17,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e57cebb8dd8bf1c8",
-    "alternatives": [
-      {
-        "file": "perwez.svg",
-        "commons": "perwez.svg"
-      }
-    ]
-  },
-  {
-    "name": "Puurs",
-    "region": "Belgium",
-    "lat": 51.074166666,
-    "lon": 4.288333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5106fdcb4aad4e66",
-    "alternatives": [
-      {
-        "file": "puurs.svg",
-        "commons": "puurs.svg"
-      }
-    ]
-  },
-  {
     "name": "Ransbeek",
     "region": "Belgium",
     "lat": 50.7097,
@@ -5557,27 +4651,6 @@
       {
         "file": "reux.svg",
         "commons": "reux.svg"
-      }
-    ]
-  },
-  {
-    "name": "Rhisnes",
-    "region": "Belgium",
-    "lat": 50.5053,
-    "lon": 4.8036,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:dbfe5defc5c4d1e1",
-    "alternatives": [
-      {
-        "file": "rhisnes.svg",
-        "commons": "rhisnes.svg"
       }
     ]
   },
@@ -5624,27 +4697,6 @@
     ]
   },
   {
-    "name": "Rooierheide",
-    "region": "Belgium",
-    "lat": 50.9361,
-    "lon": 5.4189,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b5bd07d3a8af0114",
-    "alternatives": [
-      {
-        "file": "rooierheide.svg",
-        "commons": "rooierheide.svg"
-      }
-    ]
-  },
-  {
     "name": "Roost",
     "region": "Belgium",
     "lat": 50.7081,
@@ -5662,48 +4714,6 @@
       {
         "file": "roost.svg",
         "commons": "roost.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ruddershove",
-    "region": "Belgium",
-    "lat": 50.8789,
-    "lon": 3.7653,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:cb86592e5a56dda9",
-    "alternatives": [
-      {
-        "file": "ruddershove.svg",
-        "commons": "ruddershove.svg"
-      }
-    ]
-  },
-  {
-    "name": "Rullingen",
-    "region": "Belgium",
-    "lat": 50.8146,
-    "lon": 5.31563,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7a82234491c7a66",
-    "alternatives": [
-      {
-        "file": "rullingen.svg",
-        "commons": "rullingen.svg"
       }
     ]
   },
@@ -5767,69 +4777,6 @@
       {
         "file": "sainte-marie-geest.svg",
         "commons": "sainte-marie-geest.svg"
-      }
-    ]
-  },
-  {
-    "name": "Schockville",
-    "region": "Belgium",
-    "lat": 49.7625,
-    "lon": 5.762777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c6c7baa540e0c07c",
-    "alternatives": [
-      {
-        "file": "schockville.svg",
-        "commons": "schockville.svg"
-      }
-    ]
-  },
-  {
-    "name": "Schoorheide",
-    "region": "Belgium",
-    "lat": 51.1466,
-    "lon": 5.2144,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f9bdcd7131671549",
-    "alternatives": [
-      {
-        "file": "schoorheide.svg",
-        "commons": "schoorheide.svg"
-      }
-    ]
-  },
-  {
-    "name": "Seilles",
-    "region": "Belgium",
-    "lat": 50.5,
-    "lon": 5.0778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8c67cac2049fa158",
-    "alternatives": [
-      {
-        "file": "seilles.svg",
-        "commons": "seilles.svg"
       }
     ]
   },
@@ -5918,27 +4865,6 @@
     ]
   },
   {
-    "name": "Sorinnes",
-    "region": "Belgium",
-    "lat": 50.2603,
-    "lon": 4.9828,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:662fdf50593d7422",
-    "alternatives": [
-      {
-        "file": "sorinnes.svg",
-        "commons": "sorinnes.svg"
-      }
-    ]
-  },
-  {
     "name": "Sourbrodt",
     "region": "Belgium",
     "lat": 50.4764,
@@ -5998,27 +4924,6 @@
       {
         "file": "stave.svg",
         "commons": "stave.svg"
-      }
-    ]
-  },
-  {
-    "name": "Sterbos",
-    "region": "Belgium",
-    "lat": 51.3928,
-    "lon": 4.5653,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e165ccfcd42eafd",
-    "alternatives": [
-      {
-        "file": "sterbos.svg",
-        "commons": "sterbos.svg"
       }
     ]
   },
@@ -6086,174 +4991,6 @@
     ]
   },
   {
-    "name": "Terkoest",
-    "region": "Belgium",
-    "lat": 50.8981,
-    "lon": 5.2761,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7cd21db70384fecf",
-    "alternatives": [
-      {
-        "file": "terkoest.svg",
-        "commons": "terkoest.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tervate",
-    "region": "Belgium",
-    "lat": 51.0811,
-    "lon": 2.8408,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:63cd3dd7834522c1",
-    "alternatives": [
-      {
-        "file": "tervate.svg",
-        "commons": "tervate.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vaudignies",
-    "region": "Belgium",
-    "lat": 50.5522,
-    "lon": 3.80417,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b0b2b6e626051c12",
-    "alternatives": [
-      {
-        "file": "vaudignies.svg",
-        "commons": "vaudignies.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vaux-Chavanne",
-    "region": "Belgium",
-    "lat": 50.3042,
-    "lon": 5.6969,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:af83f27dc9954b7b",
-    "alternatives": [
-      {
-        "file": "vaux-chavanne.svg",
-        "commons": "vaux-chavanne.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vecmont",
-    "region": "Belgium",
-    "lat": 50.1497,
-    "lon": 5.5214,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:fb5e5d544d6af249",
-    "alternatives": [
-      {
-        "file": "vecmont.svg",
-        "commons": "vecmont.svg"
-      }
-    ]
-  },
-  {
-    "name": "Velaine",
-    "region": "Belgium",
-    "lat": 50.4694,
-    "lon": 4.6167,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e8fd0b6a2ebcbc7d",
-    "alternatives": [
-      {
-        "file": "velaine.svg",
-        "commons": "velaine.svg"
-      }
-    ]
-  },
-  {
-    "name": "Veldhoven",
-    "region": "Belgium",
-    "lat": 51.1889,
-    "lon": 5.5901,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1da322c7bdd51042",
-    "alternatives": [
-      {
-        "file": "veldhoven.svg",
-        "commons": "veldhoven.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vellereux",
-    "region": "Belgium",
-    "lat": 50.0958,
-    "lon": 5.7225,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0ac338f176be99e6",
-    "alternatives": [
-      {
-        "file": "vellereux.svg",
-        "commons": "vellereux.svg"
-      }
-    ]
-  },
-  {
     "name": "Vinalmont",
     "region": "Belgium",
     "lat": 50.5664,
@@ -6271,48 +5008,6 @@
       {
         "file": "vinalmont.svg",
         "commons": "vinalmont.svg"
-      }
-    ]
-  },
-  {
-    "name": "Voortkapel",
-    "region": "Belgium",
-    "lat": 51.1161,
-    "lon": 4.8608,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:aedc044547b81b87",
-    "alternatives": [
-      {
-        "file": "voortkapel.svg",
-        "commons": "voortkapel.svg"
-      }
-    ]
-  },
-  {
-    "name": "Vosseslag",
-    "region": "Belgium",
-    "lat": 51.2594,
-    "lon": 3.0083,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:00759bfd2b12d504",
-    "alternatives": [
-      {
-        "file": "vosseslag.svg",
-        "commons": "vosseslag.svg"
       }
     ]
   },
@@ -6401,27 +5096,6 @@
     ]
   },
   {
-    "name": "Wieltje",
-    "region": "Belgium",
-    "lat": 50.8714,
-    "lon": 2.9194,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4f002e48b9535321",
-    "alternatives": [
-      {
-        "file": "wieltje.svg",
-        "commons": "wieltje.svg"
-      }
-    ]
-  },
-  {
     "name": "Wiemesmeer",
     "region": "Belgium",
     "lat": 50.95234,
@@ -6464,27 +5138,6 @@
     ]
   },
   {
-    "name": "Wijlegem",
-    "region": "Belgium",
-    "lat": 50.8617,
-    "lon": 3.7297,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:99701cc7cbca284d",
-    "alternatives": [
-      {
-        "file": "wijlegem.svg",
-        "commons": "wijlegem.svg"
-      }
-    ]
-  },
-  {
     "name": "Wippelgem",
     "region": "Belgium",
     "lat": 51.1361,
@@ -6502,27 +5155,6 @@
       {
         "file": "wippelgem.svg",
         "commons": "wippelgem.svg"
-      }
-    ]
-  },
-  {
-    "name": "Wouberg",
-    "region": "Belgium",
-    "lat": 51.0836,
-    "lon": 5.4655,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:367c0d5f79d5592b",
-    "alternatives": [
-      {
-        "file": "wouberg.svg",
-        "commons": "wouberg.svg"
       }
     ]
   },
@@ -6565,69 +5197,6 @@
       {
         "file": "zogge.svg",
         "commons": "zogge.svg"
-      }
-    ]
-  },
-  {
-    "name": "Zomergem",
-    "region": "Belgium",
-    "lat": 51.12,
-    "lon": 3.565,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5d8eb97b49b91d25",
-    "alternatives": [
-      {
-        "file": "zomergem.svg",
-        "commons": "zomergem.svg"
-      }
-    ]
-  },
-  {
-    "name": "Zuun",
-    "region": "Belgium",
-    "lat": 50.7917,
-    "lon": 4.2769,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9492b8067efb9d3e",
-    "alternatives": [
-      {
-        "file": "zuun.svg",
-        "commons": "zuun.svg"
-      }
-    ]
-  },
-  {
-    "name": "Zuurbemde",
-    "region": "Belgium",
-    "lat": 50.87388889,
-    "lon": 4.97305556,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:129a07f59e37b88c",
-    "alternatives": [
-      {
-        "file": "zuurbemde.svg",
-        "commons": "zuurbemde.svg"
       }
     ]
   },

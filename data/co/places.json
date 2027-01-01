@@ -7,7 +7,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/co/media/coats/baranoa.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -49,7 +49,7 @@
     "file": "Escudo de Cali (alcaldía).svg",
     "flagFile": "Flag of Santiago de Cali.svg",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/co/media/coats/cali.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -154,7 +154,7 @@
     "file": "Escudo La Unión Valle.gif",
     "flagFile": "Flag of La Unión (Valle del Cauca).svg",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/co/media/coats/la-union.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
@@ -280,7 +280,7 @@
     "file": "Escudo de El Socorro.svg",
     "flagFile": "Flag of El Socorro (Santander).svg",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/co/media/coats/socorro.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -369,7 +369,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:454x520:798b0953d8aa870a",
+    "contentHash": "jpg:454x520:72578b12ad3683c2",
     "alternatives": [
       {
         "file": "hunza.alt1.jpg",
@@ -415,7 +415,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x514:7123194a99e15143",
+    "contentHash": "jpg:520x514:4ea32e0aff4138b2",
     "alternatives": [
       {
         "file": "san-jacinto.alt1.jpg",
@@ -440,7 +440,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:399x520:34e83ff236242d13",
+    "contentHash": "jpg:399x520:2a1f3eaef6c8928c",
     "alternatives": [
       {
         "file": "santa-maria-la-antigua-del-darien.alt1.jpg",
@@ -608,27 +608,6 @@
     ]
   },
   {
-    "name": "Bogotá",
-    "region": "Colombia",
-    "lat": 4.60971,
-    "lon": -74.08175,
-    "file": "Escudo de Armas de Bogota.svg",
-    "flagFile": "Flag of Bogotá.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b370408bb5109886",
-    "alternatives": [
-      {
-        "file": "bogota.svg",
-        "commons": "bogota.svg"
-      }
-    ]
-  },
-  {
     "name": "Florencia",
     "region": "Colombia",
     "lat": 1.614166666,
@@ -671,69 +650,6 @@
     ]
   },
   {
-    "name": "Manizales",
-    "region": "Colombia",
-    "lat": 5.0675,
-    "lon": -75.51,
-    "file": "Coat of Arms of Manizales.svg",
-    "flagFile": "Flag of Manizales.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ef14a3739cbcac11",
-    "alternatives": [
-      {
-        "file": "manizales.svg",
-        "commons": "manizales.svg"
-      }
-    ]
-  },
-  {
-    "name": "Montería",
-    "region": "Colombia",
-    "lat": 8.76,
-    "lon": -75.885555555,
-    "file": "ESCUDO MONTERIA.svg",
-    "flagFile": "Flag of Montería (Córdoba).svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
-    "alternatives": [
-      {
-        "file": "monteria.svg",
-        "commons": "monteria.svg"
-      }
-    ]
-  },
-  {
-    "name": "Quibdó",
-    "region": "Colombia",
-    "lat": 5.692277,
-    "lon": -76.658192,
-    "file": "Escudo de quibdo.jpg",
-    "flagFile": "Flag of Quibdó.svg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a5b511136965f4b3",
-    "alternatives": [
-      {
-        "file": "quibdo.svg",
-        "commons": "quibdo.svg"
-      }
-    ]
-  },
-  {
     "name": "Aipe",
     "region": "Colombia",
     "lat": 3.22222,
@@ -751,69 +667,6 @@
       {
         "file": "aipe.svg",
         "commons": "aipe.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ataco",
-    "region": "Colombia",
-    "lat": 3.59147,
-    "lon": -75.38178,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06a124754e37252e",
-    "alternatives": [
-      {
-        "file": "ataco.svg",
-        "commons": "ataco.svg"
-      }
-    ]
-  },
-  {
-    "name": "Belalcazar",
-    "region": "Colombia",
-    "lat": 2.64644,
-    "lon": -75.97269,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d013cb46e950c89b",
-    "alternatives": [
-      {
-        "file": "belalcazar.svg",
-        "commons": "belalcazar.svg"
-      }
-    ]
-  },
-  {
-    "name": "Belalcázar",
-    "region": "Colombia",
-    "lat": 2.645833333,
-    "lon": -75.971944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d013cb46e950c89b",
-    "alternatives": [
-      {
-        "file": "belalcazar.svg",
-        "commons": "belalcazar.svg"
       }
     ]
   },
@@ -965,27 +818,6 @@
     ]
   },
   {
-    "name": "Francisco Pizarro",
-    "region": "Colombia",
-    "lat": 2.0406,
-    "lon": -78.65877,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6ca5f7affba65225",
-    "alternatives": [
-      {
-        "file": "francisco-pizarro.svg",
-        "commons": "francisco-pizarro.svg"
-      }
-    ]
-  },
-  {
     "name": "Gachala",
     "region": "Colombia",
     "lat": 4.69244,
@@ -1091,27 +923,6 @@
     ]
   },
   {
-    "name": "La Belleza",
-    "region": "Colombia",
-    "lat": 5.89014,
-    "lon": -74.03839,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c35bae016d730c4b",
-    "alternatives": [
-      {
-        "file": "la-belleza.svg",
-        "commons": "la-belleza.svg"
-      }
-    ]
-  },
-  {
     "name": "La Tebaida",
     "region": "Colombia",
     "lat": 4.45265,
@@ -1150,48 +961,6 @@
       {
         "file": "labranzagrande.svg",
         "commons": "labranzagrande.svg"
-      }
-    ]
-  },
-  {
-    "name": "Palmas del Socorro",
-    "region": "Colombia",
-    "lat": 6.40756,
-    "lon": -73.28824,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c35bae016d730c4b",
-    "alternatives": [
-      {
-        "file": "palmas-del-socorro.svg",
-        "commons": "palmas-del-socorro.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pensilvania",
-    "region": "Colombia",
-    "lat": 5.38346,
-    "lon": -75.16122,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ef14a3739cbcac11",
-    "alternatives": [
-      {
-        "file": "pensilvania.svg",
-        "commons": "pensilvania.svg"
       }
     ]
   },
@@ -1616,27 +1385,6 @@
     ]
   },
   {
-    "name": "Fusagasugá",
-    "region": "Colombia",
-    "lat": 4.33646,
-    "lon": -74.36378,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:401x520:3f44076fafd22735",
-    "alternatives": [
-      {
-        "file": "fusagasuga.jpg",
-        "commons": "fusagasuga.jpg"
-      }
-    ]
-  },
-  {
     "name": "Guataquí",
     "region": "Colombia",
     "lat": 4.51573,
@@ -1654,27 +1402,6 @@
       {
         "file": "guataqui.jpg",
         "commons": "guataqui.jpg"
-      }
-    ]
-  },
-  {
-    "name": "La Paz",
-    "region": "Colombia",
-    "lat": 10.384444444,
-    "lon": -73.173333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:373x520:97a2318da7649949",
-    "alternatives": [
-      {
-        "file": "la-paz.jpg",
-        "commons": "la-paz.jpg"
       }
     ]
   },

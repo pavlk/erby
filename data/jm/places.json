@@ -1,30 +1,5 @@
 [
   {
-    "name": "Anchovy",
-    "region": "Saint James Parish",
-    "lat": 18.40972222,
-    "lon": -77.93388889,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:bb680ce9e60d30e6",
-    "alternatives": [
-      {
-        "file": "anchovy.alt5.svg",
-        "commons": "anchovy.alt5.svg"
-      },
-      {
-        "file": "anchovy.alt3.svg",
-        "commons": "anchovy.alt3.svg"
-      }
-    ]
-  },
-  {
     "name": "Christiana",
     "region": "Manchester Parish",
     "lat": 18.172,
@@ -171,7 +146,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:f98ac7a02d40339d",
+    "contentHash": "jpg:520x520:bc20d85699893d8e",
     "alternatives": [
       {
         "file": "annotto-bay.jpg",
@@ -217,7 +192,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:f98ac7a02d40339d",
+    "contentHash": "jpg:520x520:bc20d85699893d8e",
     "alternatives": [
       {
         "file": "ewarton.jpg",
@@ -238,7 +213,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x519:40ebe988182321d9",
+    "contentHash": "jpg:520x519:91b388d625931c35",
     "alternatives": [
       {
         "file": "falmouth.alt1.jpg",
@@ -259,7 +234,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:f98ac7a02d40339d",
+    "contentHash": "jpg:520x520:bc20d85699893d8e",
     "alternatives": [
       {
         "file": "linstead.jpg",
@@ -280,7 +255,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:f98ac7a02d40339d",
+    "contentHash": "jpg:520x520:bc20d85699893d8e",
     "alternatives": [
       {
         "file": "lionel-town.jpg",
@@ -301,7 +276,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:f98ac7a02d40339d",
+    "contentHash": "jpg:520x520:bc20d85699893d8e",
     "alternatives": [
       {
         "file": "oracabessa.jpg",
@@ -322,7 +297,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:514x520:ce4bc5018e36f9fe",
+    "contentHash": "jpg:514x520:99ddc6bafc344ab2",
     "alternatives": [
       {
         "file": "porus.jpg",
@@ -345,6 +320,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Anchovy",
+    "region": "Saint James Parish",
+    "lat": 18.40972222,
+    "lon": -77.93388889,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "anchovy.alt5.svg",
+        "commons": "anchovy.alt5.svg"
+      },
+      {
+        "file": "anchovy.alt3.svg",
+        "commons": "anchovy.alt3.svg"
+      }
+    ]
   },
   {
     "name": "Bethel Town",
@@ -825,80 +825,5 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Alexandria",
-    "region": "Jamaica",
-    "lat": 18.307777777,
-    "lon": -77.353333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:654aa1655d96f7f5",
-    "alternatives": [
-      {
-        "file": "alexandria.alt1.svg",
-        "commons": "alexandria.alt1.svg"
-      },
-      {
-        "file": "alexandria.svg",
-        "commons": "alexandria.svg"
-      }
-    ]
-  },
-  {
-    "name": "Islington",
-    "region": "Jamaica",
-    "lat": 18.309166666,
-    "lon": -76.854722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
-    "alternatives": [
-      {
-        "file": "islington.svg",
-        "commons": "islington.svg"
-      },
-      {
-        "file": "islington.alt2.svg",
-        "commons": "islington.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Stonehenge",
-    "region": "Jamaica",
-    "lat": 18.233333333,
-    "lon": -77.866666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6519c6d9bc4d5c9c",
-    "alternatives": [
-      {
-        "file": "stonehenge.alt1.svg",
-        "commons": "stonehenge.alt1.svg"
-      },
-      {
-        "file": "stonehenge.svg",
-        "commons": "stonehenge.svg"
-      }
-    ]
   }
 ]

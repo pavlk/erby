@@ -75,7 +75,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x518:f04702c4c439b330",
+    "contentHash": "jpg:520x518:12cf752f327621be",
     "alternatives": [
       {
         "file": "new-amsterdam.jpg",
@@ -244,27 +244,6 @@
     "alternatives": []
   },
   {
-    "name": "Adventure",
-    "region": "Guyana",
-    "lat": 7.25,
-    "lon": -58.48333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
-    "alternatives": [
-      {
-        "file": "adventure.svg",
-        "commons": "adventure.svg"
-      }
-    ]
-  },
-  {
     "name": "Cane Grove",
     "region": "Guyana",
     "lat": 6.616666666,
@@ -307,48 +286,6 @@
     ]
   },
   {
-    "name": "Jonestown",
-    "region": "Guyana",
-    "lat": 7.704961,
-    "lon": -59.90614,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:79d58d9cc3558cd6",
-    "alternatives": [
-      {
-        "file": "jonestown.svg",
-        "commons": "jonestown.svg"
-      }
-    ]
-  },
-  {
-    "name": "Paramakatoi",
-    "region": "Guyana",
-    "lat": 4.71666667,
-    "lon": -59.7,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ea6372205d4a81ae",
-    "alternatives": [
-      {
-        "file": "paramakatoi.svg",
-        "commons": "paramakatoi.svg"
-      }
-    ]
-  },
-  {
     "name": "Burma",
     "region": "Guyana",
     "lat": 6.463888888,
@@ -366,27 +303,6 @@
       {
         "file": "burma.jpg",
         "commons": "burma.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Windsor Forest",
-    "region": "Guyana",
-    "lat": 6.848888888,
-    "lon": -58.235277777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:2a0ba2ba79231db8",
-    "alternatives": [
-      {
-        "file": "windsor-forest.jpg",
-        "commons": "windsor-forest.jpg"
       }
     ]
   }

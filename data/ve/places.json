@@ -63,48 +63,6 @@
     ]
   },
   {
-    "name": "Cabimas",
-    "region": "Municipio Cabimas",
-    "lat": 10.4,
-    "lon": -71.433333333,
-    "file": "ESC-V-Cabimas.svg",
-    "flagFile": "Bandera de Cabimas.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/cabimas.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c3d09da05932406e",
-    "alternatives": [
-      {
-        "file": "cabimas.svg",
-        "commons": "ESC-V-Cabimas.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cagua",
-    "region": "Aragua",
-    "lat": 10.1875,
-    "lon": -67.461111111,
-    "file": "Escudo de el Municipio Sucre del estado Aragua.svg",
-    "flagFile": "Bandera del Municipio Sucre de el estado Aragua.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/cagua.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3a69cf75bed8627a",
-    "alternatives": [
-      {
-        "file": "cagua.svg",
-        "commons": "Escudo de el Municipio Sucre del estado Aragua.svg"
-      }
-    ]
-  },
-  {
     "name": "Caigua",
     "region": "Municipio Simón Bolívar",
     "lat": 9.9508005,
@@ -126,52 +84,6 @@
     ]
   },
   {
-    "name": "Caracas",
-    "region": "Libertador Municipality",
-    "lat": 10.506111111,
-    "lon": -66.914444444,
-    "file": "Coat of arms of Caracas (2022).png",
-    "flagFile": "Flag of Caracas (2022).svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/caracas.alt1.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9c5ceb3d8f844aee",
-    "alternatives": [
-      {
-        "file": "caracas.alt1.svg",
-        "commons": "Escudo_de_Caracas.svg"
-      },
-      {
-        "file": "caracas.jpg",
-        "commons": "Coat of arms of Caracas (2022).png"
-      }
-    ]
-  },
-  {
-    "name": "Carúpano",
-    "region": "Bermúdez",
-    "lat": 10.672222222,
-    "lon": -63.240277777,
-    "file": "ESC-R-Bermudez.svg",
-    "flagFile": "Flag of Municipio Bermudez.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/carupano.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:77cffb0ea6c47eb5",
-    "alternatives": [
-      {
-        "file": "carupano.svg",
-        "commons": "ESC-R-Bermudez.svg"
-      }
-    ]
-  },
-  {
     "name": "Choroní",
     "region": "Aragua",
     "lat": 10.4868,
@@ -180,7 +92,7 @@
     "flagFile": "Bandera de Maracay.svg",
     "tier": "town",
     "localPath": "data/ve/media/coats/choroni.svg",
-    "coatQuality": "noisy",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -189,27 +101,6 @@
       {
         "file": "choroni.svg",
         "commons": "choroni.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ciudad Guayana",
-    "region": "Municipio Caroní",
-    "lat": 8.3223763,
-    "lon": -62.6896622,
-    "file": "Escudo del Municipio Caroní.svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/ciudad-guayana.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:797a57bc4cc666e1",
-    "alternatives": [
-      {
-        "file": "ciudad-guayana.svg",
-        "commons": "Escudo del Municipio Caroní.svg"
       }
     ]
   },
@@ -277,27 +168,6 @@
       {
         "file": "ejido.svg",
         "commons": "ejido.svg"
-      }
-    ]
-  },
-  {
-    "name": "El Callao",
-    "region": "Parroquia El Callao",
-    "lat": 7.3473611,
-    "lon": -61.8331903,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/el-callao.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:96b19cd92f5457e9",
-    "alternatives": [
-      {
-        "file": "el-callao.svg",
-        "commons": "Escudo_Callao.svg"
       }
     ]
   },
@@ -390,52 +260,6 @@
     ]
   },
   {
-    "name": "Guasdualito",
-    "region": "Municipio Páez",
-    "lat": 7.246666666,
-    "lon": -70.729166666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c35bae016d730c4b",
-    "alternatives": [
-      {
-        "file": "guasdualito.svg",
-        "commons": "Commons-emblem-issue.svg"
-      }
-    ]
-  },
-  {
-    "name": "Higuerote",
-    "region": "Municipio Brión",
-    "lat": 10.483333333,
-    "lon": -66.1,
-    "file": "Escudo Brion.jpg",
-    "flagFile": "Bandera Municipal de Brión.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6ca5f7affba65225",
-    "alternatives": [
-      {
-        "file": "higuerote.alt1.svg",
-        "commons": "Commons-emblem-scales.svg"
-      },
-      {
-        "file": "higuerote.jpg",
-        "commons": "Escudo Brion.jpg"
-      }
-    ]
-  },
-  {
     "name": "La Ciénaga",
     "region": "Venezuela",
     "lat": 11.4562449,
@@ -494,7 +318,7 @@
     "alternatives": [
       {
         "file": "la-pastora.svg",
-        "commons": "Escudo_de_La_Pastora_(Paraguay).svg"
+        "commons": "la-pastora.svg"
       }
     ]
   },
@@ -516,27 +340,6 @@
       {
         "file": "la-soledad.svg",
         "commons": "la-soledad.svg"
-      }
-    ]
-  },
-  {
-    "name": "La Vela de Coro",
-    "region": "Parroquia La Vela",
-    "lat": 11.4592,
-    "lon": -69.5678,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/la-vela-de-coro.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:387bd48dd75e8219",
-    "alternatives": [
-      {
-        "file": "la-vela-de-coro.svg",
-        "commons": "UNESCO_logo.svg"
       }
     ]
   },
@@ -583,48 +386,6 @@
     ]
   },
   {
-    "name": "Maracaibo",
-    "region": "Municipio Maracaibo",
-    "lat": 10.633333333,
-    "lon": -71.633333333,
-    "file": "Escudo de Maracaibo.svg",
-    "flagFile": "Bandera de Maracaibo.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/maracaibo.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d95fcaef209781fb",
-    "alternatives": [
-      {
-        "file": "maracaibo.svg",
-        "commons": "Escudo de Maracaibo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Maracay",
-    "region": "Municipio Girardot",
-    "lat": 10.246944444,
-    "lon": -67.595833333,
-    "file": "Escudo de Maracay.svg",
-    "flagFile": "Bandera de Maracay.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/maracay.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:97a8852798caf9b9",
-    "alternatives": [
-      {
-        "file": "maracay.svg",
-        "commons": "Escudo de Maracay.svg"
-      }
-    ]
-  },
-  {
     "name": "Morón",
     "region": "Municipio Mora",
     "lat": 10.484166666,
@@ -642,31 +403,6 @@
       {
         "file": "moron.svg",
         "commons": "moron.svg"
-      }
-    ]
-  },
-  {
-    "name": "Naguanagua",
-    "region": "Municipio Naguanagua",
-    "lat": 10.254027777,
-    "lon": -68.010855555,
-    "file": "Escudo Naguanagua Carabobo.PNG",
-    "flagFile": "Flag of Naguanagua, Venezuela.jpg",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7f6e40479550af2f",
-    "alternatives": [
-      {
-        "file": "naguanagua.alt1.svg",
-        "commons": "Small-city-symbol.svg"
-      },
-      {
-        "file": "naguanagua.jpg",
-        "commons": "Escudo Naguanagua Carabobo.PNG"
       }
     ]
   },
@@ -709,27 +445,6 @@
       {
         "file": "pueblo-nuevo.svg",
         "commons": "pueblo-nuevo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Puerto La Cruz",
-    "region": "Municipio Sotillo",
-    "lat": 10.216666666,
-    "lon": -64.616666666,
-    "file": "Escudo del Municipio Sotillo (Anzoátegui).svg",
-    "flagFile": "Bandera del municipio Sotillo, Anzoátegui.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/puerto-la-cruz.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:99c10d0df9b3bdef",
-    "alternatives": [
-      {
-        "file": "puerto-la-cruz.svg",
-        "commons": "Escudo del Municipio Sotillo (Anzoátegui).svg"
       }
     ]
   },
@@ -817,7 +532,7 @@
     "alternatives": [
       {
         "file": "sabaneta.svg",
-        "commons": "Escudo_de_Sabaneta_(Antioquia).svg"
+        "commons": "sabaneta.svg"
       }
     ]
   },
@@ -880,32 +595,7 @@
     "alternatives": [
       {
         "file": "san-juan-bautista.svg",
-        "commons": "Escudo_de_San_Juan_Bautista_(Islas_Baleares).svg"
-      }
-    ]
-  },
-  {
-    "name": "San Sebastián",
-    "region": "Municipio San Sebastián",
-    "lat": 9.940555555,
-    "lon": -67.169166666,
-    "file": "Escudo San Sebastian Aragua.PNG",
-    "flagFile": "Bandera de San Sebastián de los Reyes (Aragua-Venezuela).png",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/san-sebastian.alt1.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a1e9c529bbc4c4fe",
-    "alternatives": [
-      {
-        "file": "san-sebastian.alt1.svg",
-        "commons": "Escudo_de_San_Sebastián_-_Cauca.svg"
-      },
-      {
-        "file": "san-sebastian.jpg",
-        "commons": "Escudo San Sebastian Aragua.PNG"
+        "commons": "san-juan-bautista.svg"
       }
     ]
   },
@@ -977,31 +667,6 @@
     ]
   },
   {
-    "name": "Tinaquillo",
-    "region": "Municipio Tinaquillo",
-    "lat": 9.91666667,
-    "lon": -68.3,
-    "file": "Imge014.jpg",
-    "flagFile": "BAND-H-Tinaquillo.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/tinaquillo.alt1.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:387bd48dd75e8219",
-    "alternatives": [
-      {
-        "file": "tinaquillo.alt1.svg",
-        "commons": "UNESCO_logo.svg"
-      },
-      {
-        "file": "tinaquillo.jpg",
-        "commons": "Imge014.jpg"
-      }
-    ]
-  },
-  {
     "name": "Tovar",
     "region": "Tovar",
     "lat": 8.330031,
@@ -1052,27 +717,6 @@
     ]
   },
   {
-    "name": "Táriba",
-    "region": "Municipio Cárdenas",
-    "lat": 7.816666666,
-    "lon": -72.216666666,
-    "file": "ESC-S-Cardenas.svg",
-    "flagFile": "BAND-S-Cardenas.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/tariba.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9eb9876d489106e0",
-    "alternatives": [
-      {
-        "file": "tariba.svg",
-        "commons": "ESC-S-Cardenas.svg"
-      }
-    ]
-  },
-  {
     "name": "Ureña",
     "region": "Municipio Ureña",
     "lat": 7.918333333,
@@ -1089,32 +733,7 @@
     "alternatives": [
       {
         "file": "ureña.svg",
-        "commons": "ESC-S-Pedro Maria Ureña.svg"
-      }
-    ]
-  },
-  {
-    "name": "Valencia",
-    "region": "Carabobo",
-    "lat": 10.166666666,
-    "lon": -68,
-    "file": "Escudo valencia venezuela.png",
-    "flagFile": "Bandera de Valencia (Venezuela).jpg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/valencia.alt3.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:eea2fe6833ab21c4",
-    "alternatives": [
-      {
-        "file": "valencia.alt7.svg",
-        "commons": "valencia.alt7.svg"
-      },
-      {
-        "file": "valencia.alt2.svg",
-        "commons": "valencia.alt2.svg"
+        "commons": "ureña.svg"
       }
     ]
   },
@@ -1140,98 +759,6 @@
     ]
   },
   {
-    "name": "Dabajuro",
-    "region": "Parroquia Dabajuro",
-    "lat": 11.01805556,
-    "lon": -70.67722222,
-    "file": "Escudo Dabajuro.PNG",
-    "flagFile": "Bandera de dabajuro.PNG",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/dabajuro.alt1.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:600x600:eb4d57b6caae74ca",
-    "alternatives": [
-      {
-        "file": "dabajuro.alt1.jpg",
-        "commons": "Escudo_Municipio_Dabajuro_%28Falc%C3%B3n%29.jpg"
-      },
-      {
-        "file": "dabajuro.jpg",
-        "commons": "Escudo Dabajuro.PNG"
-      }
-    ]
-  },
-  {
-    "name": "El Dorado",
-    "region": "Parroquia Dalla Costa",
-    "lat": 6.715049,
-    "lon": -61.6372457,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/el-dorado.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:d1bf7e5f0e6b018c",
-    "alternatives": [
-      {
-        "file": "el-dorado.jpg",
-        "commons": "Seal_of_El_Dorado_County,_California.png"
-      }
-    ]
-  },
-  {
-    "name": "Maturín",
-    "region": "Monagas",
-    "lat": 9.7422774,
-    "lon": -63.1888854,
-    "file": "",
-    "flagFile": "Bandera de la Ciudad de Maturin.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/maturin.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:c0b3a4d970c5dbf0",
-    "alternatives": [
-      {
-        "file": "maturin.jpg",
-        "commons": "Escudo_municipio_Maturín.png"
-      },
-      {
-        "file": "maturin.alt1.jpg",
-        "commons": "PlazaBolivarMaturin.JPG"
-      }
-    ]
-  },
-  {
-    "name": "Paso Real de Macaira",
-    "region": "Parroquia Paso Real",
-    "lat": 9.8086834,
-    "lon": -66.1735015,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/paso-real-de-macaira.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:e1f8b3a8690689b5",
-    "alternatives": [
-      {
-        "file": "paso-real-de-macaira.jpg",
-        "commons": "Escudo_de_Paso_Real_de_Macaira.png"
-      }
-    ]
-  },
-  {
     "name": "Acarigua",
     "region": "Páez",
     "lat": 9.559722222,
@@ -1244,11 +771,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:466x600:6051d5680f64e4cc",
+    "contentHash": "jpg:404x520:cdf772a946e1a5c7",
     "alternatives": [
       {
         "file": "acarigua.jpg",
-        "commons": "Escudo-del-municipio-paez.jpg"
+        "commons": "acarigua.jpg"
       }
     ]
   },
@@ -1265,7 +792,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x427:34811404f0d07360",
+    "contentHash": "jpg:520x427:ee8aad1292c399b5",
     "alternatives": [
       {
         "file": "aguasay.alt1.svg",
@@ -1290,7 +817,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:480x520:830b3fe9d1395975",
+    "contentHash": "jpg:480x520:aacfa633d3107a55",
     "alternatives": [
       {
         "file": "aragua-de-maturin.jpg",
@@ -1311,7 +838,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:b390c6a8acaa13e0",
+    "contentHash": "jpg:450x520:8cb8e2d67d3b19d0",
     "alternatives": [
       {
         "file": "araira.jpg",
@@ -1332,32 +859,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:534x600:5b889e3ffc7f11a2",
+    "contentHash": "jpg:463x520:2a5bb4c853c623a9",
     "alternatives": [
       {
         "file": "araure.jpg",
-        "commons": "Escudo Araure Portuguesa.PNG"
-      }
-    ]
-  },
-  {
-    "name": "Barquisimeto",
-    "region": "Municipio Iribarren",
-    "lat": 10.067777777,
-    "lon": -69.346694444,
-    "file": "Barquisimeto Coat of Arms.svg",
-    "flagFile": "Barquisimeto Flag.svg",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/barquisimeto.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:574x600:a6e3490d21c5b7ce",
-    "alternatives": [
-      {
-        "file": "barquisimeto.jpg",
-        "commons": "Nueva_Segovia_de_Barquisimeto_Coat_of_Arms.png"
+        "commons": "araure.jpg"
       }
     ]
   },
@@ -1374,11 +880,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:542x600:ff58114d8b2b7d0b",
+    "contentHash": "jpg:469x520:9b151b79132119ab",
     "alternatives": [
       {
         "file": "bocono.jpg",
-        "commons": "EscudoBocono.jpg"
+        "commons": "bocono.jpg"
       }
     ]
   },
@@ -1395,7 +901,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:365x520:3ddc84ab3e68407e",
+    "contentHash": "jpg:365x520:3eb3d057d2615dd4",
     "alternatives": [
       {
         "file": "calabozo.jpg",
@@ -1416,7 +922,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:384x520:98084c37b6eab1e9",
+    "contentHash": "jpg:384x520:8c5d9fdd13cb41e1",
     "alternatives": [
       {
         "file": "cantaura.jpg",
@@ -1437,11 +943,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:522x600:8722f72926859152",
+    "contentHash": "jpg:452x520:863f611a4476bdf4",
     "alternatives": [
       {
         "file": "capacho-viejo.jpg",
-        "commons": "ESC-S-Libertad.png"
+        "commons": "capacho-viejo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Caracas",
+    "region": "Libertador Municipality",
+    "lat": 10.506111111,
+    "lon": -66.914444444,
+    "file": "Coat of arms of Caracas (2022).png",
+    "flagFile": "Flag of Caracas (2022).svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/caracas.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x476:4368dd87bb492de8",
+    "alternatives": [
+      {
+        "file": "caracas.alt1.svg",
+        "commons": "caracas.alt1.svg"
+      },
+      {
+        "file": "caracas.jpg",
+        "commons": "caracas.jpg"
       }
     ]
   },
@@ -1458,11 +989,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x520:d5cd6388d3fe3579",
+    "contentHash": "jpg:520x450:4ab95a408d8abd35",
     "alternatives": [
       {
         "file": "caripito.jpg",
-        "commons": "Escudo_Bolivar_Monagas.PNG"
+        "commons": "caripito.jpg"
       }
     ]
   },
@@ -1479,7 +1010,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:423x520:45e63b39bc338246",
+    "contentHash": "jpg:423x520:4a9377cb1a8fbb5b",
     "alternatives": [
       {
         "file": "carora.jpg",
@@ -1500,7 +1031,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:374x520:7e91301933a33b09",
+    "contentHash": "jpg:374x520:a5e97b0f5804ea0e",
     "alternatives": [
       {
         "file": "charallave.jpg",
@@ -1542,7 +1073,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:8280dbab79e99ae5",
+    "contentHash": "jpg:520x520:5a18a4f3ddc8dcea",
     "alternatives": [
       {
         "file": "chivacoa.jpg",
@@ -1563,7 +1094,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:e2b0ac4193a86523",
+    "contentHash": "jpg:520x520:ccabc69b30831aeb",
     "alternatives": [
       {
         "file": "ciudad-bolivar.jpg",
@@ -1584,7 +1115,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:482x520:c6a8f1b67b0d29a5",
+    "contentHash": "jpg:482x520:6994e638f5afd449",
     "alternatives": [
       {
         "file": "ciudad-piar.jpg",
@@ -1605,11 +1136,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:444x600:8c355e938d944868",
+    "contentHash": "jpg:385x520:d88a9d3b7cdd9b1e",
     "alternatives": [
       {
         "file": "clarines.jpg",
-        "commons": "Escudo del municipio Bruzual (Anzoátegui).png"
+        "commons": "clarines.jpg"
       }
     ]
   },
@@ -1647,7 +1178,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:c9f90d613bc4df1e",
+    "contentHash": "jpg:520x520:568396331df69273",
     "alternatives": [
       {
         "file": "coro.jpg",
@@ -1668,11 +1199,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:82f89b9bd5ee730f",
+    "contentHash": "jpg:390x520:8e10a93b391a270c",
     "alternatives": [
       {
         "file": "cua.jpg",
         "commons": "cua.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Dabajuro",
+    "region": "Parroquia Dabajuro",
+    "lat": 11.01805556,
+    "lon": -70.67722222,
+    "file": "Escudo Dabajuro.PNG",
+    "flagFile": "Bandera de dabajuro.PNG",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/dabajuro.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "wide",
+    "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
+    "contentHash": "jpg:520x442:d4c5df522228e6d9",
+    "alternatives": [
+      {
+        "file": "dabajuro.alt1.jpg",
+        "commons": "dabajuro.alt1.jpg"
+      },
+      {
+        "file": "dabajuro.jpg",
+        "commons": "dabajuro.jpg"
       }
     ]
   },
@@ -1689,7 +1245,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:456x520:e9647608b043156f",
+    "contentHash": "jpg:456x520:e3622b0e14916cc2",
     "alternatives": [
       {
         "file": "el-chaparro.jpg",
@@ -1710,11 +1266,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:456x520:297f6031f7e05316",
+    "contentHash": "jpg:456x520:6baf24cc9a27134d",
     "alternatives": [
       {
         "file": "el-consejo.jpg",
         "commons": "el-consejo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "El Dorado",
+    "region": "Parroquia Dalla Costa",
+    "lat": 6.715049,
+    "lon": -61.6372457,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/el-dorado.jpg",
+    "coatQuality": "noisy",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:f3161220013162e9",
+    "alternatives": [
+      {
+        "file": "el-dorado.jpg",
+        "commons": "el-dorado.jpg"
       }
     ]
   },
@@ -1773,11 +1350,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:531x600:744318d6847bdf76",
+    "contentHash": "jpg:460x520:e434583e1953b0a0",
     "alternatives": [
       {
         "file": "el-tocuyo.jpg",
-        "commons": "Moran(Lara-Venezuela)Municipio-ESCUDO.jpg"
+        "commons": "el-tocuyo.jpg"
       }
     ]
   },
@@ -1815,11 +1392,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:500x600:2f4922dff95fa5b3",
+    "contentHash": "jpg:433x520:dacaee83848fe0b7",
     "alternatives": [
       {
         "file": "guacara.jpg",
-        "commons": "Escudo_Guacara.PNG"
+        "commons": "guacara.jpg"
       }
     ]
   },
@@ -1836,7 +1413,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:414x520:9cb9191a79bff154",
+    "contentHash": "jpg:414x520:3d14e1d107c55cc5",
     "alternatives": [
       {
         "file": "guama.jpg",
@@ -1857,7 +1434,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:480x520:830b3fe9d1395975",
+    "contentHash": "jpg:480x520:aacfa633d3107a55",
     "alternatives": [
       {
         "file": "guanaguana.jpg",
@@ -1878,7 +1455,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:463x520:4e030153dcfbc446",
+    "contentHash": "jpg:463x520:715ced8679958357",
     "alternatives": [
       {
         "file": "guanape.alt1.jpg",
@@ -1903,7 +1480,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x465:c4369ee3157836c2",
+    "contentHash": "jpg:520x465:bf6f945a754df380",
     "alternatives": [
       {
         "file": "guarenas.jpg",
@@ -1924,7 +1501,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:9b04df44a472a7fd",
+    "contentHash": "jpg:450x520:677199b781435f07",
     "alternatives": [
       {
         "file": "guasipati.jpg",
@@ -1945,7 +1522,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:b390c6a8acaa13e0",
+    "contentHash": "jpg:450x520:8cb8e2d67d3b19d0",
     "alternatives": [
       {
         "file": "guatire.jpg",
@@ -1954,27 +1531,27 @@
     ]
   },
   {
-    "name": "Guri",
-    "region": "Bolívar",
-    "lat": 7.7755538,
-    "lon": -62.9982555,
-    "file": "",
-    "flagFile": "",
+    "name": "Higuerote",
+    "region": "Municipio Brión",
+    "lat": 10.483333333,
+    "lon": -66.1,
+    "file": "Escudo Brion.jpg",
+    "flagFile": "Bandera Municipal de Brión.jpg",
     "tier": "town",
-    "localPath": "data/ve/media/coats/guri.alt3.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:494x600:b996b4a6d8de9f86",
+    "localPath": "data/ve/media/coats/higuerote.jpg",
+    "coatQuality": "medium",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
+    "contentHash": "jpg:520x503:3014957211f108eb",
     "alternatives": [
       {
-        "file": "guri.alt3.jpg",
-        "commons": "Coat_of_Arms_of_Gurievsk_rayon_(Kemerovo_oblast).png"
+        "file": "higuerote.alt1.svg",
+        "commons": "higuerote.alt1.svg"
       },
       {
-        "file": "guri.alt2.jpg",
-        "commons": "Coat_of_Arms_of_Gurievsk_(Kemerovo_oblast).png"
+        "file": "higuerote.jpg",
+        "commons": "higuerote.jpg"
       }
     ]
   },
@@ -1991,7 +1568,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:412x520:c4f3cebd709642a1",
+    "contentHash": "jpg:412x520:21ba0cd2405813e0",
     "alternatives": [
       {
         "file": "independencia.alt1.svg",
@@ -2016,7 +1593,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x514:e0dbefc4206c0ae4",
+    "contentHash": "jpg:520x514:121adc4d63e42642",
     "alternatives": [
       {
         "file": "juan-griego.jpg",
@@ -2037,11 +1614,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:410x600:b1dc2e0a8c7193d0",
+    "contentHash": "jpg:355x520:368e02a27bf01ca2",
     "alternatives": [
       {
         "file": "la-asuncion.jpg",
-        "commons": "Escudo Arismendi Nueva Esparta.PNG"
+        "commons": "la-asuncion.jpg"
       }
     ]
   },
@@ -2058,11 +1635,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:486x600:0924c70707e9377b",
+    "contentHash": "jpg:421x520:4808d5a389630f0a",
     "alternatives": [
       {
         "file": "la-encrucijada-transport-hub.jpg",
-        "commons": "Escudo Mariño Aragua.PNG"
+        "commons": "la-encrucijada-transport-hub.jpg"
       }
     ]
   },
@@ -2079,7 +1656,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x449:61f9d59ee7364507",
+    "contentHash": "jpg:520x449:6b402ac310c2c194",
     "alternatives": [
       {
         "file": "la-guaira.jpg",
@@ -2100,7 +1677,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:9029b57fa8d2a251",
+    "contentHash": "jpg:520x520:88612b6befa8affc",
     "alternatives": [
       {
         "file": "la-paragua.jpg",
@@ -2142,7 +1719,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:465x520:cc2d28ae98efc47b",
+    "contentHash": "jpg:465x520:c7f890bca5a38aa7",
     "alternatives": [
       {
         "file": "la-victoria.alt1.svg",
@@ -2167,7 +1744,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:b6327fc08dfdb653",
+    "contentHash": "jpg:391x520:b9085869bcea7f23",
     "alternatives": [
       {
         "file": "lagunillas.jpg",
@@ -2188,11 +1765,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:565x600:d220acede16e52fd",
+    "contentHash": "jpg:489x520:f5adae5bd946bf49",
     "alternatives": [
       {
         "file": "los-guayos.jpg",
-        "commons": "Escudo_Los_Guayos_Carabobo.PNG"
+        "commons": "los-guayos.jpg"
       }
     ]
   },
@@ -2209,11 +1786,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:563x600:10d811d90de6a310",
+    "contentHash": "jpg:488x520:d04c2cc4eac8580e",
     "alternatives": [
       {
         "file": "los-teques.jpg",
-        "commons": "Escudo Municipio Guaicaipuro (Miranda, Venezuela).jpg"
+        "commons": "los-teques.jpg"
       }
     ]
   },
@@ -2230,11 +1807,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:404x520:01c2e51ff2d34a70",
+    "contentHash": "jpg:404x520:5c3cbd6166f5e19a",
     "alternatives": [
       {
         "file": "machiques.jpg",
         "commons": "machiques.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Maturín",
+    "region": "Monagas",
+    "lat": 9.7422774,
+    "lon": -63.1888854,
+    "file": "",
+    "flagFile": "Bandera de la Ciudad de Maturin.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/maturin.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:37aa80e8b98a0b6d",
+    "alternatives": [
+      {
+        "file": "maturin.jpg",
+        "commons": "maturin.jpg"
+      },
+      {
+        "file": "maturin.alt1.jpg",
+        "commons": "maturin.alt1.jpg"
       }
     ]
   },
@@ -2251,7 +1853,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x402:0efb11faf48b4352",
+    "contentHash": "jpg:520x402:355cf85affc6f3ac",
     "alternatives": [
       {
         "file": "michelena.jpg",
@@ -2272,7 +1874,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:454x520:392a59491cc48f03",
+    "contentHash": "jpg:454x520:fe34822d47ed5439",
     "alternatives": [
       {
         "file": "merida.alt2.svg",
@@ -2281,6 +1883,31 @@
       {
         "file": "merida.alt1.svg",
         "commons": "merida.alt1.svg"
+      }
+    ]
+  },
+  {
+    "name": "Naguanagua",
+    "region": "Municipio Naguanagua",
+    "lat": 10.254027777,
+    "lon": -68.010855555,
+    "file": "Escudo Naguanagua Carabobo.PNG",
+    "flagFile": "Flag of Naguanagua, Venezuela.jpg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/naguanagua.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:489x520:0590a183004bb1ce",
+    "alternatives": [
+      {
+        "file": "naguanagua.alt1.svg",
+        "commons": "naguanagua.alt1.svg"
+      },
+      {
+        "file": "naguanagua.jpg",
+        "commons": "naguanagua.jpg"
       }
     ]
   },
@@ -2297,7 +1924,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:410x520:ca05ed474b735d89",
+    "contentHash": "jpg:410x520:cab4ce6cef077c90",
     "alternatives": [
       {
         "file": "onoto.alt2.svg",
@@ -2322,7 +1949,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:502x520:a840e778e56aa289",
+    "contentHash": "jpg:502x520:bf703c407bc59ab3",
     "alternatives": [
       {
         "file": "ospino.jpg",
@@ -2343,7 +1970,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:412x520:ee12ed82bedb66e9",
+    "contentHash": "jpg:412x520:d5f0f359f5c8c7cf",
     "alternatives": [
       {
         "file": "palo-negro.jpg",
@@ -2364,11 +1991,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:433x600:f396193d5b8d9603",
+    "contentHash": "jpg:375x520:23ea15b1efd112ec",
     "alternatives": [
       {
         "file": "pampatar.jpg",
-        "commons": "Escudo Maneiro Nueva Esparta.PNG"
+        "commons": "pampatar.jpg"
       }
     ]
   },
@@ -2385,11 +2012,32 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:434x520:5be2ad160f5cbf07",
+    "contentHash": "jpg:434x520:5b31a3cc0bfce7a5",
     "alternatives": [
       {
         "file": "pariaguan.jpg",
         "commons": "pariaguan.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Paso Real de Macaira",
+    "region": "Parroquia Paso Real",
+    "lat": 9.8086834,
+    "lon": -66.1735015,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/paso-real-de-macaira.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:194403a6035811bd",
+    "alternatives": [
+      {
+        "file": "paso-real-de-macaira.jpg",
+        "commons": "paso-real-de-macaira.jpg"
       }
     ]
   },
@@ -2406,7 +2054,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x409:03cfc567281f7711",
+    "contentHash": "jpg:520x409:d761e5596921df6a",
     "alternatives": [
       {
         "file": "pedernales.jpg",
@@ -2469,15 +2117,15 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:498x600:e81affdfb39a4c2f",
+    "contentHash": "jpg:431x520:959a576e0693e86a",
     "alternatives": [
       {
         "file": "puerto-cabello.jpg",
-        "commons": "Escudo_de_Puerto_Cabello.png"
+        "commons": "puerto-cabello.jpg"
       },
       {
         "file": "puerto-cabello.alt1.jpg",
-        "commons": "Escudo_Puerto_Cabello.jpg"
+        "commons": "puerto-cabello.alt1.jpg"
       }
     ]
   },
@@ -2494,7 +2142,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:bb34211fcef73e37",
+    "contentHash": "jpg:520x520:206068cfc9dc1565",
     "alternatives": [
       {
         "file": "q391221.jpg",
@@ -2515,7 +2163,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x476:44c190725ad1bb6a",
+    "contentHash": "jpg:520x476:fe39679140326abc",
     "alternatives": [
       {
         "file": "rubio.alt1.svg",
@@ -2540,7 +2188,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:b2d01e29dfcf1571",
+    "contentHash": "jpg:520x520:3283935f3b6fa0be",
     "alternatives": [
       {
         "file": "rio-chico.jpg",
@@ -2561,7 +2209,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:3d4cb4dbd311e34e",
+    "contentHash": "jpg:390x520:22a2f5abe69fcc1c",
     "alternatives": [
       {
         "file": "san-antonio-de-capayacuar.jpg",
@@ -2582,7 +2230,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:395x520:224576c6aef700f7",
+    "contentHash": "jpg:395x520:44ffb5269cc0c444",
     "alternatives": [
       {
         "file": "san-antonio-de-los-altos.jpg",
@@ -2603,7 +2251,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:424x520:3c048211b40934a4",
+    "contentHash": "jpg:424x520:3751e9db126f3344",
     "alternatives": [
       {
         "file": "san-antonio-del-tachira.jpg",
@@ -2624,7 +2272,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:442x520:09a321c315dc1487",
+    "contentHash": "jpg:442x520:4d8f7cc3fb97762f",
     "alternatives": [
       {
         "file": "san-carlos.jpg",
@@ -2645,36 +2293,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:365x520:e900e60f7bb7c41b",
+    "contentHash": "jpg:365x520:ed92674e66340215",
     "alternatives": [
       {
         "file": "san-cristobal.jpg",
         "commons": "san-cristobal.jpg"
-      }
-    ]
-  },
-  {
-    "name": "San Diego",
-    "region": "Municipio San Diego",
-    "lat": 10.255833333,
-    "lon": -67.953888888,
-    "file": "Coats-sandiegocarabobo.png",
-    "flagFile": "Bandera Municipio San Diego Carabobo.png",
-    "tier": "town",
-    "localPath": "data/ve/media/coats/san-diego.alt2.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:576x600:60e385da96aa8763",
-    "alternatives": [
-      {
-        "file": "san-diego.alt6.svg",
-        "commons": "san-diego.alt6.svg"
-      },
-      {
-        "file": "san-diego.alt5.svg",
-        "commons": "san-diego.alt5.svg"
       }
     ]
   },
@@ -2691,11 +2314,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:539x600:9d067daf49461aa6",
+    "contentHash": "jpg:467x520:d90a60bfb37e655f",
     "alternatives": [
       {
         "file": "san-fernando-de-apure.jpg",
-        "commons": "Escudo san fernando apure.jpg"
+        "commons": "san-fernando-de-apure.jpg"
       }
     ]
   },
@@ -2712,7 +2335,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:509x520:6ae1cda0a2e45eac",
+    "contentHash": "jpg:509x520:54f0e0b67c3b172b",
     "alternatives": [
       {
         "file": "san-francisco.alt4.svg",
@@ -2737,7 +2360,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:460x520:15f242617d795f75",
+    "contentHash": "jpg:460x520:2e8719ce4e55b9e8",
     "alternatives": [
       {
         "file": "san-jose-de-barlovento.jpg",
@@ -2758,7 +2381,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x457:334f83df05dccd13",
+    "contentHash": "jpg:520x457:7363e6b8e902f4f7",
     "alternatives": [
       {
         "file": "san-jose-de-guaribe.jpg",
@@ -2779,7 +2402,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:324x520:e9fa731e0672021e",
+    "contentHash": "jpg:324x520:91fd4f1ae0ac94b5",
     "alternatives": [
       {
         "file": "san-lorenzo.alt2.svg",
@@ -2809,6 +2432,31 @@
       {
         "file": "san-mateo.jpg",
         "commons": "san-mateo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "San Sebastián",
+    "region": "Municipio San Sebastián",
+    "lat": 9.940555555,
+    "lon": -67.169166666,
+    "file": "Escudo San Sebastian Aragua.PNG",
+    "flagFile": "Bandera de San Sebastián de los Reyes (Aragua-Venezuela).png",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/san-sebastian.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
+    "contentHash": "jpg:352x520:a6c92ef7a02b2770",
+    "alternatives": [
+      {
+        "file": "san-sebastian.alt1.svg",
+        "commons": "san-sebastian.alt1.svg"
+      },
+      {
+        "file": "san-sebastian.jpg",
+        "commons": "san-sebastian.jpg"
       }
     ]
   },
@@ -2846,7 +2494,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:452x520:c4b2689f407a95d8",
+    "contentHash": "jpg:452x520:c21c512f66f751f2",
     "alternatives": [
       {
         "file": "santa-barbara-del-zulia.jpg",
@@ -2867,7 +2515,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:802d13b0ee6d19e7",
+    "contentHash": "jpg:450x520:346bc5f84f2a776b",
     "alternatives": [
       {
         "file": "santa-rita.jpg",
@@ -2892,7 +2540,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:449x520:150e36da92189cb3",
+    "contentHash": "jpg:449x520:39baddb4fcdf443c",
     "alternatives": [
       {
         "file": "santa-teresa-del-tuy.jpg",
@@ -2913,11 +2561,36 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:530x600:08d99bd55093ca8f",
+    "contentHash": "jpg:459x520:25c648ec413bf0b5",
     "alternatives": [
       {
         "file": "socopo.jpg",
-        "commons": "Escudo Antonio José de Sucre Barinas.PNG"
+        "commons": "socopo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Tinaquillo",
+    "region": "Municipio Tinaquillo",
+    "lat": 9.91666667,
+    "lon": -68.3,
+    "file": "Imge014.jpg",
+    "flagFile": "BAND-H-Tinaquillo.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/tinaquillo.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:467x520:a1c736953936102e",
+    "alternatives": [
+      {
+        "file": "tinaquillo.alt1.svg",
+        "commons": "tinaquillo.alt1.svg"
+      },
+      {
+        "file": "tinaquillo.jpg",
+        "commons": "tinaquillo.jpg"
       }
     ]
   },
@@ -2934,11 +2607,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:528x600:c7dbc12b636f6426",
+    "contentHash": "jpg:457x520:5daca42d9fbb5948",
     "alternatives": [
       {
         "file": "tocuyito.jpg",
-        "commons": "Escudo del Municipio Libertador - Edo. Carabobo.png"
+        "commons": "tocuyito.jpg"
       }
     ]
   },
@@ -2955,11 +2628,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:468x600:22bad819c881f372",
+    "contentHash": "jpg:405x520:7ebe45d7ba46300c",
     "alternatives": [
       {
         "file": "tucacas.jpg",
-        "commons": "Escudo del Municipio José Laurencio Silva.JPG"
+        "commons": "tucacas.jpg"
       }
     ]
   },
@@ -2976,11 +2649,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:507x600:66f785abb9d2f217",
+    "contentHash": "jpg:439x520:efd11ec2ef7f7342",
     "alternatives": [
       {
         "file": "tucupita.jpg",
-        "commons": "Escudo_del_Municipio_Tucupita.jpg"
+        "commons": "tucupita.jpg"
       }
     ]
   },
@@ -2997,7 +2670,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x483:3a89cfe63e6c11e9",
+    "contentHash": "jpg:520x483:0fdf63fa27260c90",
     "alternatives": [
       {
         "file": "tumeremo.jpg",
@@ -3018,7 +2691,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:421x520:b0c6cc28f2c86e4a",
+    "contentHash": "jpg:421x520:0a45012cc33274a4",
     "alternatives": [
       {
         "file": "turmero.alt1.svg",
@@ -3043,11 +2716,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:513x600:3d3641779f08d1d9",
+    "contentHash": "jpg:444x520:da80b354d0aa392e",
     "alternatives": [
       {
         "file": "upata.jpg",
-        "commons": "Municipio_Piar_escudo_%28Estado_Barinas%29.jpg"
+        "commons": "upata.jpg"
       }
     ]
   },
@@ -3064,7 +2737,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:452x520:7a85c1119ae9b8db",
+    "contentHash": "jpg:452x520:089ff91918d43415",
     "alternatives": [
       {
         "file": "valera.jpg",
@@ -3089,7 +2762,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x345:4570f98e81d4b06e",
+    "contentHash": "jpg:520x345:486da7e64fb9952f",
     "alternatives": [
       {
         "file": "valle-de-la-pascua.alt1.svg",
@@ -3114,11 +2787,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:508x600:921c39ab95e63b48",
+    "contentHash": "jpg:440x520:fb61baf5cf7c9c10",
     "alternatives": [
       {
         "file": "villa-del-rosario.jpg",
-        "commons": "Escudo_de_Villa_del_Rosario,_Entre_Ríos.png"
+        "commons": "villa-del-rosario.jpg"
       }
     ]
   },
@@ -3135,7 +2808,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:451x520:158d3b79010caa7e",
+    "contentHash": "jpg:451x520:e33efe810188faa5",
     "alternatives": [
       {
         "file": "yaritagua.jpg",
@@ -3156,7 +2829,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:395x520:4da1f3e3e52932e4",
+    "contentHash": "jpg:395x520:a69a11b7793ba2ff",
     "alternatives": [
       {
         "file": "zaraza.alt1.svg",
@@ -3181,7 +2854,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x482:887f63b6be5ce5ae",
+    "contentHash": "jpg:520x482:f4e9b0d1842849d0",
     "alternatives": [
       {
         "file": "cocorote.alt1.jpg",
@@ -3320,6 +2993,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Barquisimeto",
+    "region": "Municipio Iribarren",
+    "lat": 10.067777777,
+    "lon": -69.346694444,
+    "file": "Barquisimeto Coat of Arms.svg",
+    "flagFile": "Barquisimeto Flag.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/barquisimeto.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:574x600:a6e3490d21c5b7ce",
+    "alternatives": [
+      {
+        "file": "barquisimeto.jpg",
+        "commons": "Nueva_Segovia_de_Barquisimeto_Coat_of_Arms.png"
+      }
+    ]
   },
   {
     "name": "Barrancas del Orinoco",
@@ -3466,6 +3160,22 @@
     "alternatives": []
   },
   {
+    "name": "Cabimas",
+    "region": "Municipio Cabimas",
+    "lat": 10.4,
+    "lon": -71.433333333,
+    "file": "ESC-V-Cabimas.svg",
+    "flagFile": "Bandera de Cabimas.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Cabudare",
     "region": "Parroquia Cabudare",
     "lat": 10.033055555,
@@ -3480,6 +3190,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Cagua",
+    "region": "Aragua",
+    "lat": 10.1875,
+    "lon": -67.461111111,
+    "file": "Escudo de el Municipio Sucre del estado Aragua.svg",
+    "flagFile": "Bandera del Municipio Sucre de el estado Aragua.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/cagua.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:3a69cf75bed8627a",
+    "alternatives": [
+      {
+        "file": "cagua.svg",
+        "commons": "Escudo de el Municipio Sucre del estado Aragua.svg"
+      }
+    ]
   },
   {
     "name": "Caicara de Maturín",
@@ -3594,6 +3325,27 @@
     "alternatives": []
   },
   {
+    "name": "Carúpano",
+    "region": "Bermúdez",
+    "lat": 10.672222222,
+    "lon": -63.240277777,
+    "file": "ESC-R-Bermudez.svg",
+    "flagFile": "Flag of Municipio Bermudez.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/carupano.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:77cffb0ea6c47eb5",
+    "alternatives": [
+      {
+        "file": "carupano.svg",
+        "commons": "ESC-R-Bermudez.svg"
+      }
+    ]
+  },
+  {
     "name": "Casigua",
     "region": "Parroquia Casigua",
     "lat": 11.0209,
@@ -3656,6 +3408,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Ciudad Guayana",
+    "region": "Municipio Caroní",
+    "lat": 8.3223763,
+    "lon": -62.6896622,
+    "file": "Escudo del Municipio Caroní.svg",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/ciudad-guayana.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:797a57bc4cc666e1",
+    "alternatives": [
+      {
+        "file": "ciudad-guayana.svg",
+        "commons": "Escudo del Municipio Caroní.svg"
+      }
+    ]
   },
   {
     "name": "Ciudad Ojeda",
@@ -3752,6 +3525,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "El Callao",
+    "region": "Parroquia El Callao",
+    "lat": 7.3473611,
+    "lon": -61.8331903,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/el-callao.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:96b19cd92f5457e9",
+    "alternatives": [
+      {
+        "file": "el-callao.svg",
+        "commons": "Escudo_Callao.svg"
+      }
+    ]
   },
   {
     "name": "El Cambur",
@@ -4026,6 +3820,22 @@
     "alternatives": []
   },
   {
+    "name": "Guasdualito",
+    "region": "Municipio Páez",
+    "lat": 7.246666666,
+    "lon": -70.729166666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
     "name": "Guayacancito",
     "region": "Parroquia Boca del Río",
     "lat": 10.9406885,
@@ -4040,6 +3850,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Guri",
+    "region": "Bolívar",
+    "lat": 7.7755538,
+    "lon": -62.9982555,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/guri.alt3.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:hi",
+    "contentHash": "jpg:494x600:b996b4a6d8de9f86",
+    "alternatives": [
+      {
+        "file": "guri.alt3.jpg",
+        "commons": "Coat_of_Arms_of_Gurievsk_rayon_(Kemerovo_oblast).png"
+      },
+      {
+        "file": "guri.alt2.jpg",
+        "commons": "Coat_of_Arms_of_Gurievsk_(Kemerovo_oblast).png"
+      }
+    ]
   },
   {
     "name": "Güigüe",
@@ -4163,6 +3998,22 @@
     "tier": "town",
     "localPath": null,
     "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "La Vela de Coro",
+    "region": "Parroquia La Vela",
+    "lat": 11.4592,
+    "lon": -69.5678,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "noisy",
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
@@ -4310,6 +4161,43 @@
     "rule": "src:none|pref:none|ext:none",
     "shape": "tall",
     "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Maracaibo",
+    "region": "Municipio Maracaibo",
+    "lat": 10.633333333,
+    "lon": -71.633333333,
+    "file": "Escudo de Maracaibo.svg",
+    "flagFile": "Bandera de Maracaibo.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/maracaibo.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:d95fcaef209781fb",
+    "alternatives": [
+      {
+        "file": "maracaibo.svg",
+        "commons": "Escudo de Maracaibo.svg"
+      }
+    ]
+  },
+  {
+    "name": "Maracay",
+    "region": "Municipio Girardot",
+    "lat": 10.246944444,
+    "lon": -67.595833333,
+    "file": "Escudo de Maracay.svg",
+    "flagFile": "Bandera de Maracay.svg",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
   },
@@ -4504,6 +4392,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Puerto La Cruz",
+    "region": "Municipio Sotillo",
+    "lat": 10.216666666,
+    "lon": -64.616666666,
+    "file": "Escudo del Municipio Sotillo (Anzoátegui).svg",
+    "flagFile": "Bandera del municipio Sotillo, Anzoátegui.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/puerto-la-cruz.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:99c10d0df9b3bdef",
+    "alternatives": [
+      {
+        "file": "puerto-la-cruz.svg",
+        "commons": "Escudo del Municipio Sotillo (Anzoátegui).svg"
+      }
+    ]
   },
   {
     "name": "Punta de Mata",
@@ -4776,6 +4685,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "San Diego",
+    "region": "Municipio San Diego",
+    "lat": 10.255833333,
+    "lon": -67.953888888,
+    "file": "Coats-sandiegocarabobo.png",
+    "flagFile": "Bandera Municipio San Diego Carabobo.png",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/san-diego.alt2.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:576x600:60e385da96aa8763",
+    "alternatives": [
+      {
+        "file": "san-diego.alt6.svg",
+        "commons": "san-diego.alt6.svg"
+      },
+      {
+        "file": "san-diego.alt5.svg",
+        "commons": "san-diego.alt5.svg"
+      }
+    ]
   },
   {
     "name": "San Francisco de Macanao",
@@ -5066,6 +5000,27 @@
     "alternatives": []
   },
   {
+    "name": "Táriba",
+    "region": "Municipio Cárdenas",
+    "lat": 7.816666666,
+    "lon": -72.216666666,
+    "file": "ESC-S-Cardenas.svg",
+    "flagFile": "BAND-S-Cardenas.svg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/tariba.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:9eb9876d489106e0",
+    "alternatives": [
+      {
+        "file": "tariba.svg",
+        "commons": "ESC-S-Cardenas.svg"
+      }
+    ]
+  },
+  {
     "name": "Uracoa",
     "region": "Monagas",
     "lat": 8.9946921,
@@ -5080,6 +5035,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Valencia",
+    "region": "Carabobo",
+    "lat": 10.166666666,
+    "lon": -68,
+    "file": "Escudo valencia venezuela.png",
+    "flagFile": "Bandera de Valencia (Venezuela).jpg",
+    "tier": "town",
+    "localPath": "data/ve/media/coats/valencia.alt3.svg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
+    "contentHash": "svg:SVG:eea2fe6833ab21c4",
+    "alternatives": [
+      {
+        "file": "valencia.alt7.svg",
+        "commons": "valencia.alt7.svg"
+      },
+      {
+        "file": "valencia.alt2.svg",
+        "commons": "valencia.alt2.svg"
+      }
+    ]
   },
   {
     "name": "Victorino",

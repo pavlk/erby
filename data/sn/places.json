@@ -21,27 +21,6 @@
     ]
   },
   {
-    "name": "Bignona",
-    "region": "Bignona Department",
-    "lat": 12.809722222,
-    "lon": -16.230027777,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/sn/media/coats/bignona.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
-    "alternatives": [
-      {
-        "file": "bignona.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
-      }
-    ]
-  },
-  {
     "name": "Diamniadio",
     "region": "Diamniadio Arrondissement",
     "lat": 14.719861111,
@@ -59,27 +38,6 @@
       {
         "file": "diamniadio.svg",
         "commons": "diamniadio.svg"
-      }
-    ]
-  },
-  {
-    "name": "Fatick",
-    "region": "Fatick Department",
-    "lat": 14.339277777,
-    "lon": -16.410416666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/sn/media/coats/fatick.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:755cbe8f49a1f812",
-    "alternatives": [
-      {
-        "file": "fatick.svg",
-        "commons": "Religious_symbols.svg"
       }
     ]
   },
@@ -143,27 +101,6 @@
       {
         "file": "keur-massar-nord.svg",
         "commons": "keur-massar-nord.svg"
-      }
-    ]
-  },
-  {
-    "name": "Khombole",
-    "region": "Thiès Department",
-    "lat": 14.762861111,
-    "lon": -16.690916666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/sn/media/coats/khombole.svg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
-    "alternatives": [
-      {
-        "file": "khombole.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
       }
     ]
   },
@@ -357,27 +294,6 @@
     ]
   },
   {
-    "name": "Ziguinchor",
-    "region": "Ziguinchor Department",
-    "lat": 12.586111111,
-    "lon": -16.27075,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/sn/media/coats/ziguinchor.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:600x600:553cae3cf2241b2b",
-    "alternatives": [
-      {
-        "file": "ziguinchor.jpg",
-        "commons": "Emblem_of_Ziguinchor.png"
-      }
-    ]
-  },
-  {
     "name": "Tambacounda",
     "region": "Tambacounda",
     "lat": 13.768889,
@@ -390,11 +306,32 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:437x600:990e6a0daa0e4391",
+    "contentHash": "jpg:378x520:7a86a9455e44a63d",
     "alternatives": [
       {
         "file": "tambacounda.jpg",
-        "commons": "Tambaakundaa_logo_%28Diiwaanu_Tambaakundaa%29.png"
+        "commons": "tambacounda.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ziguinchor",
+    "region": "Ziguinchor Department",
+    "lat": 12.586111111,
+    "lon": -16.27075,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/sn/media/coats/ziguinchor.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "square",
+    "shapeRule": "src:wiki|shape:square|res:hi",
+    "contentHash": "jpg:520x520:f297bf3b3dae1425",
+    "alternatives": [
+      {
+        "file": "ziguinchor.jpg",
+        "commons": "ziguinchor.jpg"
       }
     ]
   },
@@ -419,6 +356,22 @@
     "region": "Diourbel Region",
     "lat": 14.696538546,
     "lon": -16.458347621,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Bignona",
+    "region": "Bignona Department",
+    "lat": 12.809722222,
+    "lon": -16.230027777,
     "file": "",
     "flagFile": "",
     "tier": "town",
@@ -509,6 +462,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Fatick",
+    "region": "Fatick Department",
+    "lat": 14.339277777,
+    "lon": -16.410416666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": "data/sn/media/coats/fatick.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:755cbe8f49a1f812",
+    "alternatives": [
+      {
+        "file": "fatick.svg",
+        "commons": "Religious_symbols.svg"
+      }
+    ]
   },
   {
     "name": "Gandiaye",
@@ -771,6 +745,22 @@
     "region": "Keur Massar Department",
     "lat": 14.771583333,
     "lon": -17.300833333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "Khombole",
+    "region": "Thiès Department",
+    "lat": 14.762861111,
+    "lon": -16.690916666,
     "file": "",
     "flagFile": "",
     "tier": "town",

@@ -154,7 +154,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/no/media/coats/drammen.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -511,8 +511,8 @@
     "file": "Coat of arms of NO 2100 Longyearbyen.svg",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/no/media/coats/longyearbyen.svg",
+    "coatQuality": "good",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -637,7 +637,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/no/media/coats/odda.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -658,7 +658,7 @@
     "file": "Odda komm.svg",
     "flagFile": "Flag of Odda.gif",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/no/media/coats/odda-municipality.svg",
     "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
@@ -784,7 +784,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/no/media/coats/sandnes.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -1083,7 +1083,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:326x520:43eb984c9ab53551",
+    "contentHash": "jpg:326x520:beae90a9b0cac9c7",
     "alternatives": [
       {
         "file": "horten.jpg",
@@ -1104,7 +1104,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x342:306ff3f7d6330011",
+    "contentHash": "jpg:520x342:8318379ae191c32b",
     "alternatives": [
       {
         "file": "orkanger.jpg",
@@ -1680,48 +1680,6 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Odda kommune",
-    "region": "Norway",
-    "lat": 60.025833,
-    "lon": 6.667222,
-    "file": "Odda komm.svg",
-    "flagFile": "Flag of Odda.gif",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b4a32b657c63b0dc",
-    "alternatives": [
-      {
-        "file": "odda-kommune.svg",
-        "commons": "odda-kommune.svg"
-      }
-    ]
-  },
-  {
-    "name": "Aker Brygge",
-    "region": "Norway",
-    "lat": 59.909722222,
-    "lon": 10.726666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:47af891e063db48e",
-    "alternatives": [
-      {
-        "file": "aker-brygge.svg",
-        "commons": "aker-brygge.svg"
-      }
-    ]
   },
   {
     "name": "Ski i Akershus",

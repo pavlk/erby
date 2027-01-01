@@ -7,7 +7,7 @@
     "file": "",
     "flagFile": "Flag of Amman.svg",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/jo/media/coats/amman.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -70,7 +70,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/jo/media/coats/irbid.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -91,8 +91,8 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
+    "localPath": "data/jo/media/coats/salt.svg",
+    "coatQuality": "good",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -133,7 +133,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/jo/media/coats/zarqa.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -154,7 +154,7 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": null,
+    "localPath": "data/jo/media/coats/المزار-الجنوبي.svg",
     "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
@@ -180,7 +180,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:486x520:c24d71cec3fd26e0",
+    "contentHash": "jpg:486x520:b994faca699a572a",
     "alternatives": [
       {
         "file": "madaba.alt2.svg",
@@ -205,7 +205,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:512x520:2d5156ae0195d627",
+    "contentHash": "jpg:512x520:c847903f307e045e",
     "alternatives": [
       {
         "file": "petra.alt1.svg",
@@ -230,7 +230,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:472x520:909efb961391e33b",
+    "contentHash": "jpg:472x520:52916d5f6d3b8908",
     "alternatives": [
       {
         "file": "russeifa.jpg",
@@ -893,48 +893,6 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Tyre",
-    "region": "Jordan",
-    "lat": 31.916666666,
-    "lon": 35.75,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "tyre.svg",
-        "commons": "tyre.svg"
-      }
-    ]
-  },
-  {
-    "name": "Zoara",
-    "region": "Jordan",
-    "lat": 31.046944444,
-    "lon": 35.5025,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": null,
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:53f3f60ccc09b9fd",
-    "alternatives": [
-      {
-        "file": "zoara.svg",
-        "commons": "zoara.svg"
-      }
-    ]
   },
   {
     "name": "Jabesh-Gilead",
