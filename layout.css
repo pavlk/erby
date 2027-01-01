@@ -10,7 +10,9 @@ html, body, #elm-app {
 }
 
 .layout {
-  height: 100%;
+  height: calc(100% + var(--page-trim-top, 0px));
+  width: calc(100% + (var(--page-trim-x, 0px) * 2));
+  margin: calc(var(--page-trim-top, 0px) * -1) calc(var(--page-trim-x, 0px) * -1) 0;
   zoom: 1.03;
   padding: var(--layout-padding, 14px);
   display: grid;

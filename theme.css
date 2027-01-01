@@ -18,7 +18,10 @@
   --bg-brightness: 1.05;
   --search-top: 11.5vh;
 
-  --layout-padding: 0px; /* Removes global outer margin in BOTH old and new themes */
+  --layout-padding: 0px;
+  --page-trim-top: 48px;
+  --page-trim-x: 72px;
+  --page-trim: 24px; /* Controls top, left & right outer trim */ /* Removes global outer margin in BOTH old and new themes */
 
   --lower-rows-y: 0vh;
   --details-offset-x: 4%;
