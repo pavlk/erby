@@ -92,7 +92,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/malinga.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -155,7 +155,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ga/media/coats/pana.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -201,7 +201,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:350e4662ac2d9440",
+    "contentHash": "jpg:520x520:a6a3d1f8e0dcd9f7",
     "alternatives": [
       {
         "file": "mitzic.jpg",
@@ -222,7 +222,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:513x520:60b14817175c82a2",
+    "contentHash": "jpg:513x520:4c27feacfcd9b0ab",
     "alternatives": [
       {
         "file": "ovan.jpg",
@@ -539,27 +539,6 @@
     ]
   },
   {
-    "name": "Doume",
-    "region": "Mulundu",
-    "lat": -0.8464212,
-    "lon": 12.963,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ga/media/coats/doume.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:107dc81ca401c670",
-    "alternatives": [
-      {
-        "file": "doume.svg",
-        "commons": "doume.svg"
-      }
-    ]
-  },
-  {
     "name": "Estuaire",
     "region": "Gabon",
     "lat": -0.394444,
@@ -656,27 +635,6 @@
     ]
   },
   {
-    "name": "Kougouleu",
-    "region": "Komo",
-    "lat": 0.366666666,
-    "lon": 9.916666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ga/media/coats/kougouleu.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
-    "alternatives": [
-      {
-        "file": "kougouleu.svg",
-        "commons": "kougouleu.svg"
-      }
-    ]
-  },
-  {
     "name": "Lambaréné",
     "region": "Moyen-Ogooué",
     "lat": -0.688333333,
@@ -694,27 +652,6 @@
       {
         "file": "lambarene.svg",
         "commons": "lambarene.svg"
-      }
-    ]
-  },
-  {
-    "name": "Liste des maires de Libreville",
-    "region": "Gabon",
-    "lat": 0.410632,
-    "lon": 9.444429,
-    "file": "Flag of Libreville (version 2).svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ga/media/coats/liste-des-maires-de-libreville.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7cac21248ce58d97",
-    "alternatives": [
-      {
-        "file": "liste-des-maires-de-libreville.svg",
-        "commons": "liste-des-maires-de-libreville.svg"
       }
     ]
   },
@@ -828,27 +765,6 @@
     ]
   },
   {
-    "name": "Nkok",
-    "region": "Komo-Mondah",
-    "lat": 0.39361111,
-    "lon": 9.61194444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ga/media/coats/nkok.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:107dc81ca401c670",
-    "alternatives": [
-      {
-        "file": "nkok.svg",
-        "commons": "nkok.svg"
-      }
-    ]
-  },
-  {
     "name": "Nyanga",
     "region": "Gabon",
     "lat": -3,
@@ -933,27 +849,6 @@
     ]
   },
   {
-    "name": "Okandja",
-    "region": "Sébé-Brikolo",
-    "lat": -0.683333333,
-    "lon": 13.783333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ga/media/coats/okandja.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
-    "alternatives": [
-      {
-        "file": "okandja.svg",
-        "commons": "okandja.svg"
-      }
-    ]
-  },
-  {
     "name": "Omboué",
     "region": "Etimboué",
     "lat": -1.572222222,
@@ -971,27 +866,6 @@
       {
         "file": "omboue.svg",
         "commons": "omboue.svg"
-      }
-    ]
-  },
-  {
-    "name": "Oyabe",
-    "region": "Ogooué-Ivindo",
-    "lat": 0.73333333,
-    "lon": 13.91666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ga/media/coats/oyabe.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:594f0f039be64c0f",
-    "alternatives": [
-      {
-        "file": "oyabe.svg",
-        "commons": "oyabe.svg"
       }
     ]
   },
@@ -1055,27 +929,6 @@
       {
         "file": "woleu-ntem.svg",
         "commons": "woleu-ntem.svg"
-      }
-    ]
-  },
-  {
-    "name": "maire de Libreville",
-    "region": "Gabon",
-    "lat": 0.410631944,
-    "lon": 9.444428888,
-    "file": "Flag of Libreville (version 2).svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ga/media/coats/maire-de-libreville.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7cac21248ce58d97",
-    "alternatives": [
-      {
-        "file": "maire-de-libreville.svg",
-        "commons": "maire-de-libreville.svg"
       }
     ]
   },

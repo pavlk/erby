@@ -1,5 +1,26 @@
 [
   {
+    "name": "San Marino",
+    "region": "San Marino",
+    "lat": 43.932011111,
+    "lon": 12.44845,
+    "file": "Coat of arms of the city of San Marino.svg",
+    "flagFile": "San Marino (RSM)-Bandiera.svg",
+    "tier": "town",
+    "localPath": "data/sm/media/coats/san-marino.jpg",
+    "coatQuality": "good",
+    "rule": "src:wikidata-P94|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
+    "contentHash": "jpg:384x520:f1c70f9a4c74f30b",
+    "alternatives": [
+      {
+        "file": "san-marino.jpg",
+        "commons": "san-marino.jpg"
+      }
+    ]
+  },
+  {
     "name": "Borgo Maggiore",
     "region": "San Marino",
     "lat": 43.947222,
@@ -21,27 +42,6 @@
       {
         "file": "borgo-maggiore.svg",
         "commons": "borgo-maggiore.svg"
-      }
-    ]
-  },
-  {
-    "name": "Capanne",
-    "region": "Fiorentino",
-    "lat": 43.91167,
-    "lon": 12.45667,
-    "file": "Fiorentino (RSM)-Stemma.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sm/media/coats/capanne.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9dc1a47d6966deb6",
-    "alternatives": [
-      {
-        "file": "capanne.svg",
-        "commons": "capanne.svg"
       }
     ]
   },
@@ -117,31 +117,6 @@
     ]
   },
   {
-    "name": "Fiorentino",
-    "region": "San Marino",
-    "lat": 43.910556,
-    "lon": 12.455556,
-    "file": "Fiorentino (RSM)-Stemma.svg",
-    "flagFile": "Fiorentino (RSM)-Bandiera.svg",
-    "tier": "village",
-    "localPath": "data/sm/media/coats/fiorentino.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9dc1a47d6966deb6",
-    "alternatives": [
-      {
-        "file": "fiorentino.alt1.svg",
-        "commons": "fiorentino.alt1.svg"
-      },
-      {
-        "file": "fiorentino.svg",
-        "commons": "fiorentino.svg"
-      }
-    ]
-  },
-  {
     "name": "Montegiardino",
     "region": "San Marino",
     "lat": 43.908889,
@@ -163,60 +138,6 @@
       {
         "file": "montegiardino.svg",
         "commons": "montegiardino.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ordine dei frati minori",
-    "region": "San Marino",
-    "lat": 41.898046132,
-    "lon": 12.445600596,
-    "file": "Coat of Arms of the Order of Friars Minor.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sm/media/coats/ordine-dei-frati-minori.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:438467b7563d8030",
-    "alternatives": [
-      {
-        "file": "ordine-dei-frati-minori.svg",
-        "commons": "ordine-dei-frati-minori.svg"
-      },
-      {
-        "file": "ordine-dei-frati-minori.alt1.svg",
-        "commons": "ordine-dei-frati-minori.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Romagna",
-    "region": "Toscana",
-    "lat": 44.1774,
-    "lon": 12.12479,
-    "file": "Caveja.svg",
-    "flagFile": "Flag of Romagna.svg",
-    "tier": "village",
-    "localPath": "data/sm/media/coats/romagna.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2c0f52a2b3e06ad",
-    "alternatives": [
-      {
-        "file": "romagna.alt7.svg",
-        "commons": "romagna.alt7.svg"
-      },
-      {
-        "file": "romagna.alt3.svg",
-        "commons": "romagna.alt3.svg"
-      },
-      {
-        "file": "romagna.svg",
-        "commons": "romagna.svg"
       }
     ]
   },
@@ -246,27 +167,6 @@
     ]
   },
   {
-    "name": "San Marino",
-    "region": "San Marino",
-    "lat": 43.933333333,
-    "lon": 12.466666666,
-    "file": "Coat of arms of San Marino.svg",
-    "flagFile": "Flag of San Marino.svg",
-    "tier": "town",
-    "localPath": "data/sm/media/coats/san-marino.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:384x520:af18fddb18f0cec7",
-    "alternatives": [
-      {
-        "file": "san-marino.jpg",
-        "commons": "san-marino.jpg"
-      }
-    ]
-  },
-  {
     "name": "Acquaviva",
     "region": "San Marino",
     "lat": 43.95,
@@ -290,37 +190,5 @@
         "commons": "acquaviva.jpg"
       }
     ]
-  },
-  {
-    "name": "Canepa",
-    "region": "San Marino",
-    "lat": 43.93222,
-    "lon": 12.44861,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Q28712541",
-    "region": "San Marino",
-    "lat": 43.90446667,
-    "lon": 12.42085,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
   }
 ]

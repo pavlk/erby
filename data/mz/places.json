@@ -8,7 +8,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/caia.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -29,11 +29,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/inhambane.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
     "alternatives": [
       {
         "file": "inhambane.svg",
@@ -92,11 +92,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/nampula.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4254065d9f886a95",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
     "alternatives": [
       {
         "file": "nampula.svg",
@@ -113,7 +113,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/palma.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -155,11 +155,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mz/media/coats/pemba.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4254065d9f886a95",
+    "contentHash": "svg:SVG:f9bd3e2777944328",
     "alternatives": [
       {
         "file": "pemba.svg",
@@ -189,35 +189,6 @@
     ]
   },
   {
-    "name": "Ancuabe",
-    "region": "Ancuabe District",
-    "lat": -12.98333333,
-    "lon": 39.85,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/ancuabe.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:5ee811eafe76bc3c",
-    "alternatives": [
-      {
-        "file": "ancuabe.alt1.svg",
-        "commons": "ancuabe.alt1.svg"
-      },
-      {
-        "file": "ancuabe.alt2.svg",
-        "commons": "ancuabe.alt2.svg"
-      },
-      {
-        "file": "ancuabe.jpg",
-        "commons": "ancuabe.jpg"
-      }
-    ]
-  },
-  {
     "name": "Angoche",
     "region": "Angoche District",
     "lat": -16.230829,
@@ -230,7 +201,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:346x520:0be1735f838f22eb",
+    "contentHash": "jpg:346x520:042d3d966d046ab4",
     "alternatives": [
       {
         "file": "angoche.alt2.jpg",
@@ -259,7 +230,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:495x520:9b45dae05cf81e41",
+    "contentHash": "jpg:495x520:1cf9c6a318d81047",
     "alternatives": [
       {
         "file": "catandica.jpg",
@@ -284,40 +255,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x346:d2118e65dffb264a",
+    "contentHash": "jpg:520x346:01e76f6bf62acf2f",
     "alternatives": [
       {
         "file": "chibuto.jpg",
         "commons": "chibuto.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Chicualacuala",
-    "region": "Chicualacuala District",
-    "lat": -22.08333,
-    "lon": 31.68333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/chicualacuala.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:5ee811eafe76bc3c",
-    "alternatives": [
-      {
-        "file": "chicualacuala.alt1.svg",
-        "commons": "chicualacuala.alt1.svg"
-      },
-      {
-        "file": "chicualacuala.alt2.svg",
-        "commons": "chicualacuala.alt2.svg"
-      },
-      {
-        "file": "chicualacuala.jpg",
-        "commons": "chicualacuala.jpg"
       }
     ]
   },
@@ -334,7 +276,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x312:2221373a61ca3941",
+    "contentHash": "jpg:520x312:0f00741102432c46",
     "alternatives": [
       {
         "file": "chimoio.alt1.jpg",
@@ -405,7 +347,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x519:3035af362e60f010",
+    "contentHash": "jpg:520x519:242ecb3fcc252129",
     "alternatives": [
       {
         "file": "gondola.alt1.jpg",
@@ -426,7 +368,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:96e0c251de12bb2d",
+    "contentHash": "jpg:520x520:797385c539d46357",
     "alternatives": [
       {
         "file": "gorongosa.alt1.jpg",
@@ -489,7 +431,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:e8b1b5f86d0ce874",
+    "contentHash": "jpg:520x520:66c8e45d5b14be9d",
     "alternatives": [
       {
         "file": "malema.alt1.jpg",
@@ -573,7 +515,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:72d0622c10aace08",
+    "contentHash": "jpg:520x520:96d123035011ef6b",
     "alternatives": [
       {
         "file": "metangula.alt1.jpg",
@@ -594,7 +536,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x514:5b13900ad3582286",
+    "contentHash": "jpg:520x514:f6fd2f27f37ccefe",
     "alternatives": [
       {
         "file": "mocuba.alt1.jpg",
@@ -615,7 +557,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:dd1bbedd874b16b2",
+    "contentHash": "jpg:520x520:9cb6bc2fa71838e3",
     "alternatives": [
       {
         "file": "montepuez.alt1.jpg",
@@ -636,7 +578,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x518:92a333eb9151b57e",
+    "contentHash": "jpg:520x518:1880584fd6e424a7",
     "alternatives": [
       {
         "file": "mueda.alt1.jpg",
@@ -657,7 +599,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x516:03908dfbcf6bb9d8",
+    "contentHash": "jpg:520x516:b27e7ef509b3dcd3",
     "alternatives": [
       {
         "file": "nhamatanda.alt1.jpg",
@@ -699,7 +641,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:435x520:9ede86c7ce8d1577",
+    "contentHash": "jpg:435x520:fd789216e41efe2a",
     "alternatives": [
       {
         "file": "sena.alt1.jpg",
@@ -720,7 +662,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:b842511dbd7b1cbb",
+    "contentHash": "jpg:520x520:a9ab72ba452cdece",
     "alternatives": [
       {
         "file": "tete.jpg",
@@ -762,11 +704,36 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:740f24bb6c46b800",
+    "contentHash": "jpg:520x520:1257f73f667154d0",
     "alternatives": [
       {
         "file": "vilankulo.alt1.jpg",
         "commons": "vilankulo.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Ancuabe",
+    "region": "Ancuabe District",
+    "lat": -12.98333333,
+    "lon": 39.85,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "ancuabe.alt1.svg",
+        "commons": "ancuabe.alt1.svg"
+      },
+      {
+        "file": "ancuabe.alt2.svg",
+        "commons": "ancuabe.alt2.svg"
       }
     ]
   },
@@ -849,6 +816,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Chicualacuala",
+    "region": "Chicualacuala District",
+    "lat": -22.08333,
+    "lon": 31.68333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "chicualacuala.alt1.svg",
+        "commons": "chicualacuala.alt1.svg"
+      },
+      {
+        "file": "chicualacuala.alt2.svg",
+        "commons": "chicualacuala.alt2.svg"
+      }
+    ]
   },
   {
     "name": "Chiure",
@@ -1416,27 +1408,6 @@
     "alternatives": []
   },
   {
-    "name": "Quelimane",
-    "region": "Mozambique",
-    "lat": -17.876388888,
-    "lon": 36.887222222,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mz/media/coats/quelimane.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
-    "alternatives": [
-      {
-        "file": "quelimane.svg",
-        "commons": "quelimane.svg"
-      }
-    ]
-  },
-  {
     "name": "Muxia",
     "region": "Mozambique",
     "lat": -25.49194444,
@@ -1454,27 +1425,6 @@
       {
         "file": "muxia.svg",
         "commons": "muxia.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nero",
-    "region": "Mozambique",
-    "lat": -12.936666666,
-    "lon": 39.853888888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mz/media/coats/nero.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
-    "alternatives": [
-      {
-        "file": "nero.svg",
-        "commons": "nero.svg"
       }
     ]
   },

@@ -8,7 +8,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/cf/media/coats/bimbo.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -50,7 +50,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/cf/media/coats/carnot.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -75,7 +75,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:050131b55a16f253",
+    "contentHash": "jpg:520x520:2a07ea1b6d88db82",
     "alternatives": [
       {
         "file": "bangui.alt1.jpg",
@@ -100,7 +100,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:783121456e0456cb",
+    "contentHash": "jpg:520x520:2b5edf892a4b3da8",
     "alternatives": [
       {
         "file": "nola.jpg",
@@ -427,68 +427,5 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Bobangui",
-    "region": "Central African Republic",
-    "lat": 4.05,
-    "lon": 18.116666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cf/media/coats/bobangui.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ea6372205d4a81ae",
-    "alternatives": [
-      {
-        "file": "bobangui.svg",
-        "commons": "bobangui.svg"
-      }
-    ]
-  },
-  {
-    "name": "Djemah",
-    "region": "Central African Republic",
-    "lat": 6.05,
-    "lon": 25.316666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cf/media/coats/djemah.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:658ff18f2e9d945e",
-    "alternatives": [
-      {
-        "file": "djemah.svg",
-        "commons": "djemah.svg"
-      }
-    ]
-  },
-  {
-    "name": "Zemio",
-    "region": "Central African Republic",
-    "lat": 5.033333333,
-    "lon": 25.133333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cf/media/coats/zemio.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:658ff18f2e9d945e",
-    "alternatives": [
-      {
-        "file": "zemio.svg",
-        "commons": "zemio.svg"
-      }
-    ]
   }
 ]

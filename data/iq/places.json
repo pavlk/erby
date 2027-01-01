@@ -50,7 +50,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/iq/media/coats/balad.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -113,7 +113,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/iq/media/coats/salah-al-din.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -201,7 +201,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:8cb3be2f77ceba0d",
+    "contentHash": "jpg:520x520:a39b966055671db7",
     "alternatives": [
       {
         "file": "karbala.alt1.jpg",
@@ -222,7 +222,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:514x520:e4f8f0f06cd0d73a",
+    "contentHash": "jpg:514x520:3dd4b684df529496",
     "alternatives": [
       {
         "file": "merki.alt1.jpg",
@@ -272,7 +272,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x518:c483061103c3b841",
+    "contentHash": "jpg:520x518:cd5e7ca5212d55ad",
     "alternatives": [
       {
         "file": "ur-tourist-city.jpg",
@@ -2279,27 +2279,6 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Anah",
-    "region": "Iraq",
-    "lat": 34.368611111,
-    "lon": 41.981944444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/iq/media/coats/anah.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:53f3f60ccc09b9fd",
-    "alternatives": [
-      {
-        "file": "anah.svg",
-        "commons": "anah.svg"
-      }
-    ]
   },
   {
     "name": "Kerbela",

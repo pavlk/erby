@@ -1,30 +1,5 @@
 [
   {
-    "name": "Pontificio Collegio Americano del Nord",
-    "region": "Roma Capitale",
-    "lat": 41.89688,
-    "lon": 12.45934,
-    "file": "Pnac.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/va/media/coats/pontificio-collegio-americano-del-nord.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b08ae0e42552a9c8",
-    "alternatives": [
-      {
-        "file": "pontificio-collegio-americano-del-nord.svg",
-        "commons": "pontificio-collegio-americano-del-nord.svg"
-      },
-      {
-        "file": "pontificio-collegio-americano-del-nord.alt3.svg",
-        "commons": "pontificio-collegio-americano-del-nord.alt3.svg"
-      }
-    ]
-  },
-  {
     "name": "diocesi di Roma",
     "region": "Vatican City",
     "lat": 41.885906,
@@ -48,21 +23,5 @@
         "commons": "diocesi-di-roma.svg"
       }
     ]
-  },
-  {
-    "name": "Città del Vaticano",
-    "region": "Vatican City",
-    "lat": 41.904,
-    "lon": 12.453,
-    "file": "Coat of arms of Vatican City (2023–present).svg",
-    "flagFile": "Flag of Vatican City (2023–present).svg",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "tall",
-    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
   }
 ]

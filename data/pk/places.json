@@ -218,7 +218,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/pk/media/coats/ghoriwala.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -911,7 +911,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/pk/media/coats/shabqadar.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -1146,7 +1146,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:388x520:bd8750c2824278c9",
+    "contentHash": "jpg:388x520:241a852649cf65da",
     "alternatives": [
       {
         "file": "dina.jpg",
@@ -1167,7 +1167,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x346:593c5d7680061cdf",
+    "contentHash": "jpg:520x346:278024e649e19daa",
     "alternatives": [
       {
         "file": "eminabad.jpg",
@@ -1188,7 +1188,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:464x520:0a0b4d9627ef9364",
+    "contentHash": "jpg:464x520:87aa348fc69b6b92",
     "alternatives": [
       {
         "file": "gilgit.jpg",
@@ -1209,7 +1209,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x267:0c5d4e28ab96aa38",
+    "contentHash": "jpg:520x267:426d35435347dd00",
     "alternatives": [
       {
         "file": "khushab.jpg",
@@ -1230,7 +1230,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x346:593c5d7680061cdf",
+    "contentHash": "jpg:520x346:278024e649e19daa",
     "alternatives": [
       {
         "file": "kot-addu.jpg",
@@ -1247,11 +1247,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/pk/media/coats/maripur.jpg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:2e5a0581df6d22f2",
+    "contentHash": "jpg:450x520:06f48de979828500",
     "alternatives": [
       {
         "file": "maripur.jpg",
@@ -1272,7 +1272,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:f9586a85f3174c97",
+    "contentHash": "jpg:520x520:4614dfb80e42286b",
     "alternatives": [
       {
         "file": "mithi.jpg",
@@ -1289,11 +1289,11 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/pk/media/coats/qayyumabad.jpg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:2e5a0581df6d22f2",
+    "contentHash": "jpg:450x520:06f48de979828500",
     "alternatives": [
       {
         "file": "qayyumabad.jpg",
@@ -9355,48 +9355,6 @@
     "alternatives": []
   },
   {
-    "name": "Agra",
-    "region": "Pakistan",
-    "lat": 27.24,
-    "lon": 68.23,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pk/media/coats/agra.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3fe0653baf1768e6",
-    "alternatives": [
-      {
-        "file": "agra.svg",
-        "commons": "agra.svg"
-      }
-    ]
-  },
-  {
-    "name": "Aligarh",
-    "region": "Pakistan",
-    "lat": 30.46,
-    "lon": 72.18,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pk/media/coats/aligarh.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
-    "alternatives": [
-      {
-        "file": "aligarh.svg",
-        "commons": "aligarh.svg"
-      }
-    ]
-  },
-  {
     "name": "Daulat Pura",
     "region": "Pakistan",
     "lat": 34.175555555,
@@ -9414,69 +9372,6 @@
       {
         "file": "daulat-pura.svg",
         "commons": "daulat-pura.svg"
-      }
-    ]
-  },
-  {
-    "name": "Masti Gate",
-    "region": "Pakistan",
-    "lat": 31.5877,
-    "lon": 74.3182,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pk/media/coats/masti-gate.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d6574c14d23ff9de",
-    "alternatives": [
-      {
-        "file": "masti-gate.svg",
-        "commons": "masti-gate.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nala",
-    "region": "Pakistan",
-    "lat": 34.11,
-    "lon": 73.26,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pk/media/coats/nala.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f9bd3e2777944328",
-    "alternatives": [
-      {
-        "file": "nala.svg",
-        "commons": "nala.svg"
-      }
-    ]
-  },
-  {
-    "name": "Raipur",
-    "region": "Pakistan",
-    "lat": 30.85305556,
-    "lon": 73.35027778,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pk/media/coats/raipur.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:70525dd5b5ee70a1",
-    "alternatives": [
-      {
-        "file": "raipur.svg",
-        "commons": "raipur.svg"
       }
     ]
   },

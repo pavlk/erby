@@ -1,131 +1,5 @@
 [
   {
-    "name": "Cul de Sac",
-    "region": "Sint Maarten",
-    "lat": 18.04852,
-    "lon": -63.06513,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sx/media/coats/cul-de-sac.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "cul-de-sac.svg",
-        "commons": "cul-de-sac.svg"
-      }
-    ]
-  },
-  {
-    "name": "Defiance",
-    "region": "Sint Maarten",
-    "lat": 18.03333,
-    "lon": -63.03333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sx/media/coats/defiance.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "defiance.svg",
-        "commons": "defiance.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lower Prince's Quarter",
-    "region": "Sint Maarten",
-    "lat": 18.05,
-    "lon": -63.05,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sx/media/coats/lower-prince-s-quarter.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:5e7d5ff4b576965f",
-    "alternatives": [
-      {
-        "file": "lower-prince-s-quarter.svg",
-        "commons": "lower-prince-s-quarter.svg"
-      }
-    ]
-  },
-  {
-    "name": "Cole Bay",
-    "region": "Sint Maarten",
-    "lat": 18.0327,
-    "lon": -63.08154,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sx/media/coats/cole-bay.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:513x520:60b14817175c82a2",
-    "alternatives": [
-      {
-        "file": "cole-bay.jpg",
-        "commons": "cole-bay.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Little Bay",
-    "region": "Sint Maarten",
-    "lat": 18.018944444,
-    "lon": -63.062305555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sx/media/coats/little-bay.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:600x450:dd3984e6eb04a155",
-    "alternatives": [
-      {
-        "file": "little-bay.jpg",
-        "commons": "little-bay.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Saint James",
-    "region": "Sint Maarten",
-    "lat": 18.04626,
-    "lon": -63.03829,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/sx/media/coats/saint-james.jpg",
-    "coatQuality": "noisy",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "wide",
-    "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x319:d026e158eadbb068",
-    "alternatives": [
-      {
-        "file": "saint-james.jpg",
-        "commons": "saint-james.jpg"
-      }
-    ]
-  },
-  {
     "name": "Philipsburg",
     "region": "Sint Maarten",
     "lat": 18.024166666,
@@ -158,67 +32,45 @@
     "alternatives": []
   },
   {
-    "name": "Cupecoy",
+    "name": "Lower Prince's Quarter",
     "region": "Sint Maarten",
-    "lat": 18.04988,
-    "lon": -63.13511,
+    "lat": 18.05,
+    "lon": -63.05,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/sx/media/coats/lower-prince-s-quarter.svg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:svg",
+    "shape": "shield",
+    "shapeRule": "src:wiki|shape:shield|res:svg",
+    "contentHash": "svg:SVG:5e7d5ff4b576965f",
+    "alternatives": [
+      {
+        "file": "lower-prince-s-quarter.svg",
+        "commons": "lower-prince-s-quarter.svg"
+      }
+    ]
   },
   {
-    "name": "Lowlands, Sint Maarten",
+    "name": "Little Bay",
     "region": "Sint Maarten",
-    "lat": 8.046944,
-    "lon": -63.125,
+    "lat": 18.018944444,
+    "lon": -63.062305555,
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Simson Bay Village",
-    "region": "Sint Maarten",
-    "lat": 18.03783,
-    "lon": -63.11852,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
-  },
-  {
-    "name": "Upper Prince's Quarter",
-    "region": "Sint Maarten",
-    "lat": 18.03275,
-    "lon": -63.029777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": null,
-    "coatQuality": "missing",
-    "rule": "src:none|pref:none|ext:none",
-    "shape": "tall",
-    "shapeRule": "src:none|shape:tall|res:lo",
-    "contentHash": "",
-    "alternatives": []
+    "localPath": "data/sx/media/coats/little-bay.jpg",
+    "coatQuality": "good",
+    "rule": "src:wiki|pref:none|ext:jpg",
+    "shape": "wide",
+    "shapeRule": "src:wiki|shape:wide|res:hi",
+    "contentHash": "jpg:600x450:dd3984e6eb04a155",
+    "alternatives": [
+      {
+        "file": "little-bay.jpg",
+        "commons": "little-bay.jpg"
+      }
+    ]
   }
 ]

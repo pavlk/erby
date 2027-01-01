@@ -125,35 +125,6 @@
     ]
   },
   {
-    "name": "Tsiroanomandidy",
-    "region": "Tsiroanomandidy",
-    "lat": -18.7698,
-    "lon": 46.05,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/mg/media/coats/tsiroanomandidy.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:64e0e7b50b3d96b0",
-    "alternatives": [
-      {
-        "file": "tsiroanomandidy.alt2.svg",
-        "commons": "tsiroanomandidy.alt2.svg"
-      },
-      {
-        "file": "tsiroanomandidy.alt1.svg",
-        "commons": "tsiroanomandidy.alt1.svg"
-      },
-      {
-        "file": "tsiroanomandidy.svg",
-        "commons": "tsiroanomandidy.svg"
-      }
-    ]
-  },
-  {
     "name": "Tôlanaro",
     "region": "Tôlanaro",
     "lat": -25.0325,
@@ -241,7 +212,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:367x520:0c76d18f26b9737b",
+    "contentHash": "jpg:367x520:7480d32b7f3b5810",
     "alternatives": [
       {
         "file": "antsiranana.alt2.jpg",
@@ -270,7 +241,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:367x520:2a616e2f969218f5",
+    "contentHash": "jpg:367x520:e4ed91119f8508b2",
     "alternatives": [
       {
         "file": "toamasina.alt1.jpg",
@@ -291,7 +262,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:335x520:9abe3c9bb5eebbe2",
+    "contentHash": "jpg:335x520:9435b2cc336cb466",
     "alternatives": [
       {
         "file": "vohemar.alt2.svg",
@@ -411,12 +382,12 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/mg/media/coats/miarinarivo.alt2.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": [
       {
         "file": "miarinarivo.alt3.svg",
@@ -443,6 +414,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Tsiroanomandidy",
+    "region": "Tsiroanomandidy",
+    "lat": -18.7698,
+    "lon": 46.05,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "tsiroanomandidy.alt2.svg",
+        "commons": "tsiroanomandidy.alt2.svg"
+      },
+      {
+        "file": "tsiroanomandidy.alt1.svg",
+        "commons": "tsiroanomandidy.alt1.svg"
+      }
+    ]
   },
   {
     "name": "Ambatondrazaka",
@@ -638,27 +634,6 @@
       {
         "file": "antalaha.jpg",
         "commons": "antalaha.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Antananarivo",
-    "region": "district d'Antananarivo Renivohitra",
-    "lat": -18.91,
-    "lon": 47.525,
-    "file": "Coat of arms of Antananarivo.svg",
-    "flagFile": "Flag of Antananarivo, Madagascar.svg",
-    "tier": "village",
-    "localPath": "data/mg/media/coats/antananarivo.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "square",
-    "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:fea032e26fad1e89",
-    "alternatives": [
-      {
-        "file": "antananarivo.jpg",
-        "commons": "antananarivo.jpg"
       }
     ]
   },

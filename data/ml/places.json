@@ -50,7 +50,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ml/media/coats/segou.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -71,7 +71,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ml/media/coats/timbuktu.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -258,90 +258,6 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Gallé",
-    "region": "Mali",
-    "lat": 12.584722222,
-    "lon": -9.503333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ml/media/coats/galle.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
-    "alternatives": [
-      {
-        "file": "galle.svg",
-        "commons": "galle.svg"
-      }
-    ]
-  },
-  {
-    "name": "Macina",
-    "region": "Mali",
-    "lat": 13.964166666,
-    "lon": -5.357777777,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ml/media/coats/macina.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "macina.svg",
-        "commons": "macina.svg"
-      }
-    ]
-  },
-  {
-    "name": "Sangha",
-    "region": "Mali",
-    "lat": 14.465,
-    "lon": -3.306111111,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ml/media/coats/sangha.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a6e5a1abc847674f",
-    "alternatives": [
-      {
-        "file": "sangha.svg",
-        "commons": "sangha.svg"
-      }
-    ]
-  },
-  {
-    "name": "Taoudenni",
-    "region": "Mali",
-    "lat": 22.631597222,
-    "lon": -3.953566666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ml/media/coats/taoudenni.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:024f333fd1f20a0c",
-    "alternatives": [
-      {
-        "file": "taoudenni.svg",
-        "commons": "taoudenni.svg"
-      }
-    ]
   },
   {
     "name": "Wola",

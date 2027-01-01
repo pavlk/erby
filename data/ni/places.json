@@ -999,7 +999,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ni/media/coats/ticuantepe.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -1041,7 +1041,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ni/media/coats/villa-el-carmen.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -1108,7 +1108,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x465:420fa58b30a3ab9e",
+    "contentHash": "jpg:520x465:10454438c71ab168",
     "alternatives": [
       {
         "file": "esteli.jpg",
@@ -1129,7 +1129,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:467x520:47f2d0a80d90f7c0",
+    "contentHash": "jpg:467x520:ef46f5f769d4ad46",
     "alternatives": [
       {
         "file": "san-isidro.alt1.jpg",
@@ -1154,7 +1154,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:381x520:72d7e89725dddba6",
+    "contentHash": "jpg:381x520:0a01723130d23a1f",
     "alternatives": [
       {
         "file": "san-juan-del-sur.alt1.jpg",
@@ -1175,7 +1175,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:403x520:f3cf847dcd0f1ec6",
+    "contentHash": "jpg:403x520:0061561496a7e315",
     "alternatives": [
       {
         "file": "santa-maria.jpg",
@@ -1200,7 +1200,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:469x520:7fcbe05f5642465f",
+    "contentHash": "jpg:469x520:1530c20c54db584e",
     "alternatives": [
       {
         "file": "sebaco.alt2.jpg",
@@ -1225,7 +1225,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:3a6d0cafcaab0fdc",
+    "contentHash": "jpg:520x520:143728f7e27fc954",
     "alternatives": [
       {
         "file": "waslala.jpg",
@@ -2738,27 +2738,6 @@
     "alternatives": []
   },
   {
-    "name": "León",
-    "region": "Nicaragua",
-    "lat": 12.434825,
-    "lon": -86.878833333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ni/media/coats/leon.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:828c1bb6c23fa0ce",
-    "alternatives": [
-      {
-        "file": "leon.svg",
-        "commons": "leon.svg"
-      }
-    ]
-  },
-  {
     "name": "Managua",
     "region": "Nicaragua",
     "lat": 12.154680555,
@@ -2801,48 +2780,6 @@
     ]
   },
   {
-    "name": "10 de Junio",
-    "region": "Nicaragua",
-    "lat": 12.1345737,
-    "lon": -86.243744,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/10-de-junio.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ba3f9292bbaae6a6",
-    "alternatives": [
-      {
-        "file": "10-de-junio.svg",
-        "commons": "10-de-junio.svg"
-      }
-    ]
-  },
-  {
-    "name": "12 de Octubre",
-    "region": "Nicaragua",
-    "lat": 12.10737,
-    "lon": -86.23721,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/12-de-octubre.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:73969378eff96244",
-    "alternatives": [
-      {
-        "file": "12-de-octubre.svg",
-        "commons": "12-de-octubre.svg"
-      }
-    ]
-  },
-  {
     "name": "13 de Julio",
     "region": "Nicaragua",
     "lat": 12.56547,
@@ -2860,27 +2797,6 @@
       {
         "file": "13-de-julio.svg",
         "commons": "13-de-julio.svg"
-      }
-    ]
-  },
-  {
-    "name": "Alemania Democrática",
-    "region": "Nicaragua",
-    "lat": 12.1604093,
-    "lon": -86.2980586,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/alemania-democratica.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8b6fff93b1f66a53",
-    "alternatives": [
-      {
-        "file": "alemania-democratica.svg",
-        "commons": "alemania-democratica.svg"
       }
     ]
   },
@@ -2969,27 +2885,6 @@
     ]
   },
   {
-    "name": "Cristo Jesús",
-    "region": "Nicaragua",
-    "lat": 12.13109,
-    "lon": -86.19725,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/cristo-jesus.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b6f0906049fbd0e7",
-    "alternatives": [
-      {
-        "file": "cristo-jesus.svg",
-        "commons": "cristo-jesus.svg"
-      }
-    ]
-  },
-  {
     "name": "El Perú",
     "region": "Nicaragua",
     "lat": 11.4640111,
@@ -3007,132 +2902,6 @@
       {
         "file": "el-peru.svg",
         "commons": "el-peru.svg"
-      }
-    ]
-  },
-  {
-    "name": "El Progreso",
-    "region": "Nicaragua",
-    "lat": 11.5498859,
-    "lon": -85.9438514,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/el-progreso.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6bbb363b44221eae",
-    "alternatives": [
-      {
-        "file": "el-progreso.svg",
-        "commons": "el-progreso.svg"
-      }
-    ]
-  },
-  {
-    "name": "Grenada",
-    "region": "Nicaragua",
-    "lat": 12.1182495,
-    "lon": -86.2439884,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/grenada.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:58881a38278b610d",
-    "alternatives": [
-      {
-        "file": "grenada.svg",
-        "commons": "grenada.svg"
-      }
-    ]
-  },
-  {
-    "name": "Guardabarranco",
-    "region": "Nicaragua",
-    "lat": 12.56116,
-    "lon": -87.02671,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/guardabarranco.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06a124754e37252e",
-    "alternatives": [
-      {
-        "file": "guardabarranco.svg",
-        "commons": "guardabarranco.svg"
-      }
-    ]
-  },
-  {
-    "name": "Holanda",
-    "region": "Nicaragua",
-    "lat": 12.11151,
-    "lon": -86.30276,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/holanda.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ef14a3739cbcac11",
-    "alternatives": [
-      {
-        "file": "holanda.svg",
-        "commons": "holanda.svg"
-      }
-    ]
-  },
-  {
-    "name": "Juan XXIII",
-    "region": "Nicaragua",
-    "lat": 12.54977,
-    "lon": -86.98099,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/juan-xxiii.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b6f0906049fbd0e7",
-    "alternatives": [
-      {
-        "file": "juan-xxiii.svg",
-        "commons": "juan-xxiii.svg"
-      }
-    ]
-  },
-  {
-    "name": "La Candelaria",
-    "region": "Nicaragua",
-    "lat": 12.7945986,
-    "lon": -86.0748157,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/la-candelaria.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c7adb29063dfa378",
-    "alternatives": [
-      {
-        "file": "la-candelaria.svg",
-        "commons": "la-candelaria.svg"
       }
     ]
   },
@@ -3179,27 +2948,6 @@
     ]
   },
   {
-    "name": "Los Arcos",
-    "region": "Nicaragua",
-    "lat": 12.6256188,
-    "lon": -87.1212924,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/los-arcos.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a8291254de53f8e8",
-    "alternatives": [
-      {
-        "file": "los-arcos.svg",
-        "commons": "los-arcos.svg"
-      }
-    ]
-  },
-  {
     "name": "México",
     "region": "Nicaragua",
     "lat": 12.1266375,
@@ -3217,48 +2965,6 @@
       {
         "file": "mexico.svg",
         "commons": "mexico.svg"
-      }
-    ]
-  },
-  {
-    "name": "Palermo",
-    "region": "Nicaragua",
-    "lat": 12.779326,
-    "lon": -87.2988676,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/palermo.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f5c65c83037b89e7",
-    "alternatives": [
-      {
-        "file": "palermo.svg",
-        "commons": "palermo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Palo Alto",
-    "region": "Nicaragua",
-    "lat": 12.9225,
-    "lon": -85.91624,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/palo-alto.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e2d1047bc5021350",
-    "alternatives": [
-      {
-        "file": "palo-alto.svg",
-        "commons": "palo-alto.svg"
       }
     ]
   },
@@ -3305,27 +3011,6 @@
     ]
   },
   {
-    "name": "Samarkan",
-    "region": "Nicaragua",
-    "lat": 12.0762746,
-    "lon": -86.3214956,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/samarkan.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:32e529b50dc65c97",
-    "alternatives": [
-      {
-        "file": "samarkan.svg",
-        "commons": "samarkan.svg"
-      }
-    ]
-  },
-  {
     "name": "San Sebastián",
     "region": "Nicaragua",
     "lat": 12.08802,
@@ -3368,48 +3053,6 @@
     ]
   },
   {
-    "name": "Santa María del Lago",
-    "region": "Nicaragua",
-    "lat": 12.0800299,
-    "lon": -86.2220975,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/santa-maria-del-lago.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b370408bb5109886",
-    "alternatives": [
-      {
-        "file": "santa-maria-del-lago.svg",
-        "commons": "santa-maria-del-lago.svg"
-      }
-    ]
-  },
-  {
-    "name": "Sector 1",
-    "region": "Nicaragua",
-    "lat": 12.96788,
-    "lon": -86.80821,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/sector-1.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:17a2e2cff896696e",
-    "alternatives": [
-      {
-        "file": "sector-1.svg",
-        "commons": "sector-1.svg"
-      }
-    ]
-  },
-  {
     "name": "Sector 2",
     "region": "Nicaragua",
     "lat": 12.96434,
@@ -3427,27 +3070,6 @@
       {
         "file": "sector-2.svg",
         "commons": "sector-2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Sector 5",
-    "region": "Nicaragua",
-    "lat": 12.9625,
-    "lon": -86.81377,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/sector-5.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:17a2e2cff896696e",
-    "alternatives": [
-      {
-        "file": "sector-5.svg",
-        "commons": "sector-5.svg"
       }
     ]
   },
@@ -3473,48 +3095,6 @@
     ]
   },
   {
-    "name": "Tangara",
-    "region": "Nicaragua",
-    "lat": 12.15324,
-    "lon": -86.197,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/tangara.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:06a124754e37252e",
-    "alternatives": [
-      {
-        "file": "tangara.svg",
-        "commons": "tangara.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tel Aviv",
-    "region": "Nicaragua",
-    "lat": 11.4797028,
-    "lon": -85.6661002,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/tel-aviv.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4ace879acc2a027c",
-    "alternatives": [
-      {
-        "file": "tel-aviv.svg",
-        "commons": "tel-aviv.svg"
-      }
-    ]
-  },
-  {
     "name": "Tuscania",
     "region": "Nicaragua",
     "lat": 12.4422726,
@@ -3532,27 +3112,6 @@
       {
         "file": "tuscania.svg",
         "commons": "tuscania.svg"
-      }
-    ]
-  },
-  {
-    "name": "Valparaíso",
-    "region": "Nicaragua",
-    "lat": 12.09009,
-    "lon": -86.2493,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/valparaiso.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:3f139a3db680ea93",
-    "alternatives": [
-      {
-        "file": "valparaiso.svg",
-        "commons": "valparaiso.svg"
       }
     ]
   },
@@ -3595,27 +3154,6 @@
       {
         "file": "canada.jpg",
         "commons": "canada.jpg"
-      }
-    ]
-  },
-  {
-    "name": "El Alto",
-    "region": "Nicaragua",
-    "lat": 12.2608953,
-    "lon": -85.7211739,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/el-alto.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:373x520:97a2318da7649949",
-    "alternatives": [
-      {
-        "file": "el-alto.jpg",
-        "commons": "el-alto.jpg"
       }
     ]
   },
@@ -3763,48 +3301,6 @@
       {
         "file": "liburia.jpg",
         "commons": "liburia.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Palma Real",
-    "region": "Nicaragua",
-    "lat": 12.4167187,
-    "lon": -86.8643645,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/palma-real.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:462x520:5246cdaf6e2c3e56",
-    "alternatives": [
-      {
-        "file": "palma-real.jpg",
-        "commons": "palma-real.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Venezuela",
-    "region": "Nicaragua",
-    "lat": 12.1366483,
-    "lon": -86.236089,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ni/media/coats/venezuela.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:476x520:d3b31136611e837e",
-    "alternatives": [
-      {
-        "file": "venezuela.jpg",
-        "commons": "venezuela.jpg"
       }
     ]
   },

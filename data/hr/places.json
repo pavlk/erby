@@ -117,7 +117,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:372x520:ca619516e7623fae",
+    "contentHash": "jpg:372x520:9e3c1869b2448381",
     "alternatives": [
       {
         "file": "gospić.alt1.svg",
@@ -142,7 +142,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:406x520:daee5c0ef9ae3f8f",
+    "contentHash": "jpg:406x520:e9ffc2ca1705546a",
     "alternatives": [
       {
         "file": "orebić.jpg",
@@ -163,7 +163,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:464x520:09037f5c7ab4b38d",
+    "contentHash": "jpg:464x520:b81c92e1a30a7893",
     "alternatives": [
       {
         "file": "senj.jpg",
@@ -184,7 +184,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:413x520:c264208e343b0f8e",
+    "contentHash": "jpg:413x520:142e819727d9c0bb",
     "alternatives": [
       {
         "file": "slunj.alt1.svg",
@@ -209,7 +209,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:433x520:4fa68690149010f6",
+    "contentHash": "jpg:433x520:46084cc5fe3d7347",
     "alternatives": [
       {
         "file": "susak.jpg",
@@ -230,7 +230,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:416x520:3bf6b6065e9fd36d",
+    "contentHash": "jpg:416x520:7c2195b6fef61857",
     "alternatives": [
       {
         "file": "vrbovec.alt1.svg",
@@ -255,7 +255,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:416x520:e0cdb8940458bb53",
+    "contentHash": "jpg:416x520:e329744264b89e7e",
     "alternatives": [
       {
         "file": "zadar.jpg",
@@ -460,27 +460,6 @@
     ]
   },
   {
-    "name": "Jasenovac",
-    "region": "Croatia",
-    "lat": 45.266666666,
-    "lon": 16.916666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/hr/media/coats/jasenovac.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6feb4f2c7f3e6ec6",
-    "alternatives": [
-      {
-        "file": "jasenovac.svg",
-        "commons": "jasenovac.svg"
-      }
-    ]
-  },
-  {
     "name": "Pazin",
     "region": "Croatia",
     "lat": 45.239166666,
@@ -519,27 +498,6 @@
       {
         "file": "pula.svg",
         "commons": "pula.svg"
-      }
-    ]
-  },
-  {
-    "name": "Rijeka",
-    "region": "Croatia",
-    "lat": 45.333333333,
-    "lon": 14.433333333,
-    "file": "Rijeka COA.svg",
-    "flagFile": "Flag of Rijeka.svg",
-    "tier": "town",
-    "localPath": "data/hr/media/coats/rijeka.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6feb4f2c7f3e6ec6",
-    "alternatives": [
-      {
-        "file": "rijeka.svg",
-        "commons": "rijeka.svg"
       }
     ]
   },
@@ -607,27 +565,6 @@
     ]
   },
   {
-    "name": "Slavonski Šamac",
-    "region": "Croatia",
-    "lat": 45.066666666,
-    "lon": 18.483333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/hr/media/coats/slavonski-samac.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:176bd3fcaef6366d",
-    "alternatives": [
-      {
-        "file": "slavonski-samac.svg",
-        "commons": "slavonski-samac.svg"
-      }
-    ]
-  },
-  {
     "name": "Stari Grad",
     "region": "Croatia",
     "lat": 43.1909331,
@@ -670,27 +607,6 @@
     ]
   },
   {
-    "name": "Zagreb",
-    "region": "Croatia",
-    "lat": 45.813055555,
-    "lon": 15.977222222,
-    "file": "Coat of arms of Zagreb.svg",
-    "flagFile": "Flag of Zagreb.svg",
-    "tier": "town",
-    "localPath": "data/hr/media/coats/zagreb.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ea03ff7736a1f95a",
-    "alternatives": [
-      {
-        "file": "zagreb.svg",
-        "commons": "zagreb.svg"
-      }
-    ]
-  },
-  {
     "name": "Čakovec",
     "region": "Croatia",
     "lat": 46.383333333,
@@ -712,48 +628,6 @@
     ]
   },
   {
-    "name": "Civljane",
-    "region": "Croatia",
-    "lat": 43.9556008,
-    "lon": 16.4050607,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/hr/media/coats/civljane.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:176bd3fcaef6366d",
-    "alternatives": [
-      {
-        "file": "civljane.svg",
-        "commons": "civljane.svg"
-      }
-    ]
-  },
-  {
-    "name": "Kravlje",
-    "region": "Croatia",
-    "lat": 45.583333333,
-    "lon": 18.2,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/hr/media/coats/kravlje.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:536cd03699aaeb34",
-    "alternatives": [
-      {
-        "file": "kravlje.svg",
-        "commons": "kravlje.svg"
-      }
-    ]
-  },
-  {
     "name": "Karlovac",
     "region": "Croatia",
     "lat": 45.493055555,
@@ -771,27 +645,6 @@
       {
         "file": "karlovac.jpg",
         "commons": "karlovac.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Argyruntum",
-    "region": "Croatia",
-    "lat": 44.295,
-    "lon": 15.44,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/hr/media/coats/argyruntum.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:477x600:0efb2f2447eab67d",
-    "alternatives": [
-      {
-        "file": "argyruntum.jpg",
-        "commons": "argyruntum.jpg"
       }
     ]
   },
@@ -876,48 +729,6 @@
       {
         "file": "knin.jpg",
         "commons": "knin.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Kutina",
-    "region": "Croatia",
-    "lat": 45.47915,
-    "lon": 16.776808333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/hr/media/coats/kutina.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:386x600:00b131298d862638",
-    "alternatives": [
-      {
-        "file": "kutina.jpg",
-        "commons": "kutina.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Novska",
-    "region": "Croatia",
-    "lat": 45.333333333,
-    "lon": 16.983333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/hr/media/coats/novska.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:386x600:00b131298d862638",
-    "alternatives": [
-      {
-        "file": "novska.jpg",
-        "commons": "novska.jpg"
       }
     ]
   },
@@ -1107,27 +918,6 @@
       {
         "file": "q115166991.jpg",
         "commons": "q115166991.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Sveti Filip i Jakov",
-    "region": "Croatia",
-    "lat": 43.961389,
-    "lon": 15.424722,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/hr/media/coats/sveti-filip-i-jakov.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:477x600:0efb2f2447eab67d",
-    "alternatives": [
-      {
-        "file": "sveti-filip-i-jakov.jpg",
-        "commons": "sveti-filip-i-jakov.jpg"
       }
     ]
   }

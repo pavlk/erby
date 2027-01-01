@@ -12,7 +12,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:409x520:2418d91c42a723e9",
+    "contentHash": "jpg:409x520:89727f7a1e9c0c3e",
     "alternatives": [
       {
         "file": "nike.jpg",
@@ -83,47 +83,5 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Aiadava",
-    "region": "Bulgaria",
-    "lat": 43.218,
-    "lon": 22.3074,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/bg/media/coats/aiadava.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:536cd03699aaeb34",
-    "alternatives": [
-      {
-        "file": "aiadava.svg",
-        "commons": "aiadava.svg"
-      }
-    ]
-  },
-  {
-    "name": "Durostorum",
-    "region": "Bulgaria",
-    "lat": 44.120881,
-    "lon": 27.259046,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/bg/media/coats/durostorum.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6feb4f2c7f3e6ec6",
-    "alternatives": [
-      {
-        "file": "durostorum.svg",
-        "commons": "durostorum.svg"
-      }
-    ]
   }
 ]

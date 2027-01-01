@@ -37,7 +37,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:b4a87dbb643b214d",
+    "contentHash": "jpg:520x520:4ba1b03775d51009",
     "alternatives": [
       {
         "file": "ali-sabieh.alt1.svg",
@@ -87,7 +87,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:427x520:732c795d44e4dbad",
+    "contentHash": "jpg:427x520:f13ca5475cc0073e",
     "alternatives": [
       {
         "file": "djibouti.jpg",
@@ -108,7 +108,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x138:ddb85e63f8026722",
+    "contentHash": "jpg:520x138:11f73c7c33842330",
     "alternatives": [
       {
         "file": "bondara.jpg",
@@ -140,18 +140,13 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/dj/media/coats/obock.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
-    "alternatives": [
-      {
-        "file": "obock.svg",
-        "commons": "Logo_travaux_orange-simple.svg"
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Tadjourah",
@@ -184,52 +179,6 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Anaba",
-    "region": "Ali Sabieh",
-    "lat": 11.36666667,
-    "lon": 42.96666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/anaba.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f080e4d4ca837afd",
-    "alternatives": [
-      {
-        "file": "anaba.alt2.svg",
-        "commons": "anaba.alt2.svg"
-      },
-      {
-        "file": "anaba.svg",
-        "commons": "anaba.svg"
-      }
-    ]
-  },
-  {
-    "name": "Dorra",
-    "region": "Tadjourah",
-    "lat": 12.15,
-    "lon": 42.483333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dj/media/coats/dorra.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:271e715ebda05592",
-    "alternatives": [
-      {
-        "file": "dorra.svg",
-        "commons": "dorra.svg"
-      }
-    ]
   },
   {
     "name": "Sagallou",

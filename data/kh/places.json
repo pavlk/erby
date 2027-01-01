@@ -100,53 +100,11 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:1fa393a7f3524a75",
+    "contentHash": "jpg:520x520:e8ea1209f242858a",
     "alternatives": [
       {
         "file": "takeo.jpg",
         "commons": "takeo.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Arey Ksat",
-    "region": "Kandal Province",
-    "lat": 11.570555555,
-    "lon": 104.959722222,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/kh/media/coats/arey-ksat.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:2741bd8e0ebe8f83",
-    "alternatives": [
-      {
-        "file": "arey-ksat.alt1.jpg",
-        "commons": "arey-ksat.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Arey Ksat Municipality",
-    "region": "Cambodia",
-    "lat": 11.570194444,
-    "lon": 104.959416666,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/kh/media/coats/arey-ksat-municipality.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:2741bd8e0ebe8f83",
-    "alternatives": [
-      {
-        "file": "arey-ksat-municipality.alt1.jpg",
-        "commons": "arey-ksat-municipality.alt1.jpg"
       }
     ]
   },
@@ -535,6 +493,48 @@
     "alternatives": []
   },
   {
+    "name": "Arey Ksat",
+    "region": "Kandal Province",
+    "lat": 11.570555555,
+    "lon": 104.959722222,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "arey-ksat.alt1.jpg",
+        "commons": "arey-ksat.alt1.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Arey Ksat Municipality",
+    "region": "Cambodia",
+    "lat": 11.570194444,
+    "lon": 104.959416666,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "arey-ksat-municipality.alt1.jpg",
+        "commons": "arey-ksat-municipality.alt1.jpg"
+      }
+    ]
+  },
+  {
     "name": "Sompov Poun Municipality",
     "region": "Cambodia",
     "lat": 10.962943,
@@ -549,26 +549,5 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Sala",
-    "region": "Cambodia",
-    "lat": 10.9,
-    "lon": 104.78333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/kh/media/coats/sala.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "sala.svg",
-        "commons": "sala.svg"
-      }
-    ]
   }
 ]

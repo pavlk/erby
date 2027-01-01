@@ -71,7 +71,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/cn/media/coats/harbin.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -134,7 +134,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/cn/media/coats/nanjing.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -176,7 +176,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/cn/media/coats/tin-shui-wai-new-town.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -197,7 +197,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/cn/media/coats/ye.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -239,7 +239,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/cn/media/coats/yuen-long-new-town.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -260,7 +260,7 @@
     "flagFile": "",
     "tier": "village",
     "localPath": "data/cn/media/coats/beijing-shi.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -1105,27 +1105,6 @@
     "alternatives": []
   },
   {
-    "name": "Shuhe",
-    "region": "People's Republic of China",
-    "lat": 26.92294,
-    "lon": 100.20357,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/cn/media/coats/shuhe.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d6574c14d23ff9de",
-    "alternatives": [
-      {
-        "file": "shuhe.svg",
-        "commons": "shuhe.svg"
-      }
-    ]
-  },
-  {
     "name": "Changping",
     "region": "People's Republic of China",
     "lat": 40.216111111,
@@ -1147,27 +1126,6 @@
     ]
   },
   {
-    "name": "Garyarsa",
-    "region": "People's Republic of China",
-    "lat": 31.75,
-    "lon": 80.36666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cn/media/coats/garyarsa.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b120f86e7676ff8a",
-    "alternatives": [
-      {
-        "file": "garyarsa.svg",
-        "commons": "garyarsa.svg"
-      }
-    ]
-  },
-  {
     "name": "Lintian",
     "region": "People's Republic of China",
     "lat": 24.888755404,
@@ -1185,48 +1143,6 @@
       {
         "file": "lintian.svg",
         "commons": "lintian.svg"
-      }
-    ]
-  },
-  {
-    "name": "Nanshe",
-    "region": "People's Republic of China",
-    "lat": 38.045632562,
-    "lon": 112.923632859,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cn/media/coats/nanshe.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:9710b9dd742fb75a",
-    "alternatives": [
-      {
-        "file": "nanshe.svg",
-        "commons": "nanshe.svg"
-      }
-    ]
-  },
-  {
-    "name": "Yingkou",
-    "region": "People's Republic of China",
-    "lat": 40.66667,
-    "lon": 122.23333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/cn/media/coats/yingkou.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b120f86e7676ff8a",
-    "alternatives": [
-      {
-        "file": "yingkou.svg",
-        "commons": "yingkou.svg"
       }
     ]
   },

@@ -29,7 +29,7 @@
     "flagFile": "Flag of Birgu.svg",
     "tier": "town",
     "localPath": "data/mt/media/coats/birgu.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -478,7 +478,7 @@
     "flagFile": "Flag of San Ġiljan.svg",
     "tier": "town",
     "localPath": "data/mt/media/coats/st-julian-s.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -520,7 +520,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/mt/media/coats/ta-ġiorni.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -562,7 +562,7 @@
     "flagFile": "Flag of Valletta, Malta.svg",
     "tier": "town",
     "localPath": "data/mt/media/coats/valletta.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -734,7 +734,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:348x520:d4e4bd250b625e7c",
+    "contentHash": "jpg:348x520:76ca146a839f49c2",
     "alternatives": [
       {
         "file": "cospicua.jpg",
@@ -755,7 +755,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:01cecd671c5f8d6b",
+    "contentHash": "jpg:450x520:4c522612e93e2bf5",
     "alternatives": [
       {
         "file": "mġarr.jpg",
@@ -776,7 +776,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:594b8bd3470bf6d4",
+    "contentHash": "jpg:520x520:3717465d742efcd1",
     "alternatives": [
       {
         "file": "san-ġwann.alt1.jpg",
@@ -897,94 +897,6 @@
     "alternatives": []
   },
   {
-    "name": "Furjana",
-    "region": "Reġjun tal-Port, Malta",
-    "lat": 35.893333333,
-    "lon": 14.505833333,
-    "file": "Coat of arms of Floriana.svg",
-    "flagFile": "Flag of Floriana.svg",
-    "tier": "town",
-    "localPath": "data/mt/media/coats/furjana.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0fe8d9d41a8ade24",
-    "alternatives": [
-      {
-        "file": "furjana.svg",
-        "commons": "furjana.svg"
-      },
-      {
-        "file": "furjana.alt1.svg",
-        "commons": "furjana.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "L-Imsida",
-    "region": "Reġjun tal-Lvant",
-    "lat": 35.897777777,
-    "lon": 14.489444444,
-    "file": "Msida-coa.svg",
-    "flagFile": "Flag of Msida.svg",
-    "tier": "town",
-    "localPath": "data/mt/media/coats/l-imsida.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:098921935fd31ebb",
-    "alternatives": [
-      {
-        "file": "l-imsida.svg",
-        "commons": "l-imsida.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ta' Sannat",
-    "region": "Għawdex",
-    "lat": 36.024444444,
-    "lon": 14.245833333,
-    "file": "Sannat coa.svg",
-    "flagFile": "Flag of Sannat.svg",
-    "tier": "town",
-    "localPath": "data/mt/media/coats/ta-sannat.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e3b2edf5720e61b3",
-    "alternatives": [
-      {
-        "file": "ta-sannat.svg",
-        "commons": "ta-sannat.svg"
-      }
-    ]
-  },
-  {
-    "name": "Tas-Sliema",
-    "region": "Distrett tat-Tramuntana tal-Port",
-    "lat": 35.912222222,
-    "lon": 14.504166666,
-    "file": "Sliema coa.svg",
-    "flagFile": "Flag of Sliema.svg",
-    "tier": "town",
-    "localPath": "data/mt/media/coats/tas-sliema.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7b24db79f495f01f",
-    "alternatives": [
-      {
-        "file": "tas-sliema.svg",
-        "commons": "tas-sliema.svg"
-      }
-    ]
-  },
-  {
     "name": "Dingli",
     "region": "Reġjun tal-Punent, Malta",
     "lat": 35.860277777,
@@ -1094,31 +1006,6 @@
     ]
   },
   {
-    "name": "Malta",
-    "region": "Malta",
-    "lat": 35.9,
-    "lon": 14.4,
-    "file": "Coat of arms of Malta.svg",
-    "flagFile": "Flag of Malta.svg",
-    "tier": "village",
-    "localPath": "data/mt/media/coats/malta.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:09c8b844cb90c23a",
-    "alternatives": [
-      {
-        "file": "malta.svg",
-        "commons": "malta.svg"
-      },
-      {
-        "file": "malta.alt1.svg",
-        "commons": "malta.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Marsaxlokk",
     "region": "Reġjun tan-Nofsinnhar",
     "lat": 35.841666666,
@@ -1186,31 +1073,6 @@
     ]
   },
   {
-    "name": "Order of Friars Minor",
-    "region": "Malta",
-    "lat": 41.898046132,
-    "lon": 12.445600596,
-    "file": "Coat of Arms of the Order of Friars Minor.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mt/media/coats/order-of-friars-minor.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:14135f517d8cb1a0",
-    "alternatives": [
-      {
-        "file": "order-of-friars-minor.svg",
-        "commons": "order-of-friars-minor.svg"
-      },
-      {
-        "file": "order-of-friars-minor.alt2.svg",
-        "commons": "order-of-friars-minor.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "Pembroke",
     "region": "Reġjun tal-Lvant",
     "lat": 35.926388888,
@@ -1253,27 +1115,6 @@
       {
         "file": "qrendi.svg",
         "commons": "qrendi.svg"
-      }
-    ]
-  },
-  {
-    "name": "Salina",
-    "region": "Naxxar",
-    "lat": 35.94555556,
-    "lon": 14.42444444,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/mt/media/coats/salina.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "salina.svg",
-        "commons": "salina.svg"
       }
     ]
   },

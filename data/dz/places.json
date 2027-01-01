@@ -92,7 +92,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/dz/media/coats/khenchela.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -176,7 +176,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/dz/media/coats/ouargla.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -243,7 +243,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:412x520:bcfd97fa535581ec",
+    "contentHash": "jpg:412x520:19d522461a79591f",
     "alternatives": [
       {
         "file": "arzew.alt1.svg",
@@ -268,7 +268,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:416x520:88f581db3593cb7e",
+    "contentHash": "jpg:416x520:e4903473b9c456fa",
     "alternatives": [
       {
         "file": "el-taref.jpg",
@@ -289,7 +289,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:499x520:71953a1ab82a3640",
+    "contentHash": "jpg:499x520:3c40608cc62e717d",
     "alternatives": [
       {
         "file": "tiaret.alt1.svg",
@@ -314,7 +314,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:404x520:7a76cb1bdf83a720",
+    "contentHash": "jpg:404x520:f2f184c9924218f9",
     "alternatives": [
       {
         "file": "tighennif.jpg",
@@ -1093,31 +1093,6 @@
     "alternatives": []
   },
   {
-    "name": "المدية",
-    "region": "Algeria",
-    "lat": 36.2675,
-    "lon": 2.75,
-    "file": "Médéa CoA (French Algeria).svg",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dz/media/coats/المدية.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ede6f4f192807a99",
-    "alternatives": [
-      {
-        "file": "المدية.alt3.svg",
-        "commons": "المدية.alt3.svg"
-      },
-      {
-        "file": "المدية.alt2.svg",
-        "commons": "المدية.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "باتنة",
     "region": "Algeria",
     "lat": 35.55,
@@ -1218,27 +1193,6 @@
     ]
   },
   {
-    "name": "تنس",
-    "region": "Algeria",
-    "lat": 36.508055555,
-    "lon": 1.306388888,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/dz/media/coats/تنس.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ef14a3739cbcac11",
-    "alternatives": [
-      {
-        "file": "تنس.svg",
-        "commons": "تنس.svg"
-      }
-    ]
-  },
-  {
     "name": "البليدة",
     "region": "Algeria",
     "lat": 36.472222222,
@@ -1260,56 +1214,6 @@
       {
         "file": "البليدة.alt1.svg",
         "commons": "البليدة.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "بسكرة",
-    "region": "Algeria",
-    "lat": 34.85,
-    "lon": 5.733333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dz/media/coats/بسكرة.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:592x600:de59e3e31afb04d6",
-    "alternatives": [
-      {
-        "file": "بسكرة.alt2.svg",
-        "commons": "بسكرة.alt2.svg"
-      },
-      {
-        "file": "بسكرة.alt1.svg",
-        "commons": "بسكرة.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "تلمسان",
-    "region": "Algeria",
-    "lat": 34.882777777,
-    "lon": -1.316666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/dz/media/coats/تلمسان.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "square",
-    "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:592x600:de59e3e31afb04d6",
-    "alternatives": [
-      {
-        "file": "تلمسان.alt3.svg",
-        "commons": "تلمسان.alt3.svg"
-      },
-      {
-        "file": "تلمسان.alt2.svg",
-        "commons": "تلمسان.alt2.svg"
       }
     ]
   },

@@ -71,7 +71,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/ar/media/coats/arturo-segui.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -105,27 +105,6 @@
     ]
   },
   {
-    "name": "Billinghurst",
-    "region": "San Martín Partido",
-    "lat": -34.56666667,
-    "lon": -58.53333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/billinghurst.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a2bb54edbbb0b75a",
-    "alternatives": [
-      {
-        "file": "billinghurst.alt1.svg",
-        "commons": "billinghurst.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Brandsen",
     "region": "Brandsen Partido",
     "lat": -35.166666666,
@@ -143,27 +122,6 @@
       {
         "file": "brandsen.alt1.svg",
         "commons": "brandsen.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Ciudad Jardín El Libertador",
-    "region": "San Martín Partido",
-    "lat": -34.5492826,
-    "lon": -58.5919608,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/ciudad-jardin-el-libertador.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a2bb54edbbb0b75a",
-    "alternatives": [
-      {
-        "file": "ciudad-jardin-el-libertador.alt1.svg",
-        "commons": "ciudad-jardin-el-libertador.alt1.svg"
       }
     ]
   },
@@ -331,35 +289,6 @@
       {
         "file": "general-güemes.alt3.svg",
         "commons": "general-güemes.alt3.svg"
-      }
-    ]
-  },
-  {
-    "name": "Juan Bautista Alberdi",
-    "region": "Leandro N. Alem Partido",
-    "lat": -34.4333,
-    "lon": -61.8,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/juan-bautista-alberdi.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b08ae0e42552a9c8",
-    "alternatives": [
-      {
-        "file": "juan-bautista-alberdi.alt1.svg",
-        "commons": "juan-bautista-alberdi.alt1.svg"
-      },
-      {
-        "file": "juan-bautista-alberdi.alt2.svg",
-        "commons": "juan-bautista-alberdi.alt2.svg"
-      },
-      {
-        "file": "juan-bautista-alberdi.svg",
-        "commons": "juan-bautista-alberdi.svg"
       }
     ]
   },
@@ -561,35 +490,6 @@
     ]
   },
   {
-    "name": "Salto",
-    "region": "Salto Partido",
-    "lat": -34.283333333,
-    "lon": -60.233333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/salto.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:adcb86fce4e9d485",
-    "alternatives": [
-      {
-        "file": "salto.alt1.svg",
-        "commons": "salto.alt1.svg"
-      },
-      {
-        "file": "salto.alt2.svg",
-        "commons": "salto.alt2.svg"
-      },
-      {
-        "file": "salto.svg",
-        "commons": "salto.svg"
-      }
-    ]
-  },
-  {
     "name": "San Carlos",
     "region": "San Carlos Department",
     "lat": -25.9,
@@ -649,31 +549,6 @@
       {
         "file": "san-martin-de-los-andes.svg",
         "commons": "san-martin-de-los-andes.svg"
-      }
-    ]
-  },
-  {
-    "name": "San Nicolás de los Arroyos",
-    "region": "San Nicolás Partido",
-    "lat": -33.333333333,
-    "lon": -60.216666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/san-nicolas-de-los-arroyos.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:88230d5ffeae92b4",
-    "alternatives": [
-      {
-        "file": "san-nicolas-de-los-arroyos.alt1.svg",
-        "commons": "san-nicolas-de-los-arroyos.alt1.svg"
-      },
-      {
-        "file": "san-nicolas-de-los-arroyos.alt1.jpg",
-        "commons": "san-nicolas-de-los-arroyos.alt1.jpg"
       }
     ]
   },
@@ -846,35 +721,6 @@
       {
         "file": "aranguren.alt1.svg",
         "commons": "aranguren.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Arizona",
-    "region": "Gobernador Dupuy Department",
-    "lat": -35.71666667,
-    "lon": -65.3,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/arizona.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:f8739fcf860556ad",
-    "alternatives": [
-      {
-        "file": "arizona.alt1.svg",
-        "commons": "arizona.alt1.svg"
-      },
-      {
-        "file": "arizona.alt3.svg",
-        "commons": "arizona.alt3.svg"
-      },
-      {
-        "file": "arizona.svg",
-        "commons": "arizona.svg"
       }
     ]
   },
@@ -1663,27 +1509,6 @@
     ]
   },
   {
-    "name": "Corral de Bustos",
-    "region": "Marcos Juárez Department",
-    "lat": -33.28333333,
-    "lon": -62.2,
-    "file": "",
-    "flagFile": "Bandera de Corral de Bustos.png",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/corral-de-bustos.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ef4180f63aa8ca03",
-    "alternatives": [
-      {
-        "file": "corral-de-bustos.alt1.svg",
-        "commons": "corral-de-bustos.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Corrientes",
     "region": "Capital Department",
     "lat": -27.483333333,
@@ -2425,27 +2250,6 @@
     ]
   },
   {
-    "name": "Gualeguay",
-    "region": "Gualeguay Department",
-    "lat": -33.15,
-    "lon": -59.31666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/gualeguay.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b08ae0e42552a9c8",
-    "alternatives": [
-      {
-        "file": "gualeguay.alt1.svg",
-        "commons": "gualeguay.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Guaraní",
     "region": "Misiones Province",
     "lat": -27.5233035,
@@ -2530,35 +2334,6 @@
       {
         "file": "herradura.alt1.svg",
         "commons": "herradura.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Hipólito Yrigoyen",
-    "region": "San Ignacio",
-    "lat": -27.0911185,
-    "lon": -55.2858959,
-    "file": "Escudo de Hipólito Yrigoyen (San Ignacio, Misiones, Argentina).jpg",
-    "flagFile": "Bandera Hipólito Yrigoyen, Misiones.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/hipolito-yrigoyen.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c46bc3c7fb6b2f61",
-    "alternatives": [
-      {
-        "file": "hipolito-yrigoyen.alt5.svg",
-        "commons": "hipolito-yrigoyen.alt5.svg"
-      },
-      {
-        "file": "hipolito-yrigoyen.alt2.svg",
-        "commons": "hipolito-yrigoyen.alt2.svg"
-      },
-      {
-        "file": "hipolito-yrigoyen.svg",
-        "commons": "hipolito-yrigoyen.svg"
       }
     ]
   },
@@ -2760,27 +2535,6 @@
     ]
   },
   {
-    "name": "Justiniano Posse",
-    "region": "Unión Department",
-    "lat": -32.88333333,
-    "lon": -62.66666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/justiniano-posse.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ef4180f63aa8ca03",
-    "alternatives": [
-      {
-        "file": "justiniano-posse.alt1.svg",
-        "commons": "justiniano-posse.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Justo Daract",
     "region": "General Pedernera Department",
     "lat": -33.86666667,
@@ -2978,27 +2732,6 @@
     ]
   },
   {
-    "name": "La Para",
-    "region": "Río Primero Department",
-    "lat": -30.8931,
-    "lon": -63,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/la-para.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:93d861823cfbfd4b",
-    "alternatives": [
-      {
-        "file": "la-para.alt1.svg",
-        "commons": "la-para.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "La Plata Partido",
     "region": "Buenos Aires Province",
     "lat": -34.916666666,
@@ -3007,7 +2740,7 @@
     "flagFile": "Bandera de La Plata.svg",
     "tier": "village",
     "localPath": "data/ar/media/coats/la-plata-partido.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
@@ -4215,7 +3948,7 @@
     "alternatives": [
       {
         "file": "san-martin-partido.svg",
-        "commons": "Escudo del Partido de General San Martín.svg"
+        "commons": "san-martin-partido.svg"
       }
     ]
   },
@@ -4710,35 +4443,6 @@
     ]
   },
   {
-    "name": "Toba",
-    "region": "Vera Department",
-    "lat": -29.2658,
-    "lon": -60.1711,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/toba.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:af11bb394e9a5431",
-    "alternatives": [
-      {
-        "file": "toba.alt1.svg",
-        "commons": "toba.alt1.svg"
-      },
-      {
-        "file": "toba.alt2.svg",
-        "commons": "toba.alt2.svg"
-      },
-      {
-        "file": "toba.svg",
-        "commons": "toba.svg"
-      }
-    ]
-  },
-  {
     "name": "Tolhuin",
     "region": "Tolhuin Department",
     "lat": -54.53333,
@@ -5032,7 +4736,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:461x520:d5e35c1860b03be0",
+    "contentHash": "jpg:461x520:5710bc89e89e16d5",
     "alternatives": [
       {
         "file": "25-de-mayo.alt1.jpg",
@@ -5053,7 +4757,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:385x520:7a01b492f4b6e677",
+    "contentHash": "jpg:385x520:5103c829cddb08b7",
     "alternatives": [
       {
         "file": "avellaneda.alt1.svg",
@@ -5078,7 +4782,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:84ba6762075059ee",
+    "contentHash": "jpg:520x520:a0c6250ba4a28059",
     "alternatives": [
       {
         "file": "añatuya.jpg",
@@ -5099,7 +4803,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:484x520:c33b6b76a89320ff",
+    "contentHash": "jpg:484x520:e3140fa83db834b0",
     "alternatives": [
       {
         "file": "bell-ville.alt1.jpg",
@@ -5120,7 +4824,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:d93bfd2012b025ac",
+    "contentHash": "jpg:390x520:03b1ba1abd49e3e7",
     "alternatives": [
       {
         "file": "berisso.jpg",
@@ -5141,7 +4845,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:c4f9bbf09af0daa5",
+    "contentHash": "jpg:520x520:342ae4c0766bbbcd",
     "alternatives": [
       {
         "file": "bernal.jpg",
@@ -5162,7 +4866,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:407x520:4653bdc8e93501ba",
+    "contentHash": "jpg:407x520:7efdd1e68fed7567",
     "alternatives": [
       {
         "file": "bragado.alt3.svg",
@@ -5191,7 +4895,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:324x520:e573d88779fd4e0e",
+    "contentHash": "jpg:324x520:a6b06f4b254a2b83",
     "alternatives": [
       {
         "file": "brinkmann.alt1.jpg",
@@ -5212,7 +4916,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:408x520:8015c8002b15c2dc",
+    "contentHash": "jpg:408x520:df6b171650b4c02b",
     "alternatives": [
       {
         "file": "campana.alt3.svg",
@@ -5237,7 +4941,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:489x520:40b5d0c847cd95c3",
+    "contentHash": "jpg:489x520:6d2ad4c16601edf2",
     "alternatives": [
       {
         "file": "capilla-del-señor.jpg",
@@ -5258,7 +4962,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:323x520:35305404f0b55b9a",
+    "contentHash": "jpg:323x520:27d653d029fe963d",
     "alternatives": [
       {
         "file": "carlos-paz.alt1.jpg",
@@ -5279,7 +4983,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:393x520:c9deca419eecb5e9",
+    "contentHash": "jpg:393x520:633217f745f7ebe6",
     "alternatives": [
       {
         "file": "chilecito.jpg",
@@ -5300,7 +5004,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:7251af133b2d0f17",
+    "contentHash": "jpg:520x520:e5ed2cfac611229d",
     "alternatives": [
       {
         "file": "colon.alt2.svg",
@@ -5329,7 +5033,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:499x520:4faa8b7fef8e868f",
+    "contentHash": "jpg:499x520:ea96be59de67f0ca",
     "alternatives": [
       {
         "file": "comandante-andresito.alt1.jpg",
@@ -5350,7 +5054,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:511ac731bb4f0cf2",
+    "contentHash": "jpg:520x520:ae87d734552bf09c",
     "alternatives": [
       {
         "file": "concepcion-del-uruguay.jpg",
@@ -5375,7 +5079,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:425x520:451f88af6185529a",
+    "contentHash": "jpg:425x520:9f747749a04db3cf",
     "alternatives": [
       {
         "file": "concordia.alt1.svg",
@@ -5404,7 +5108,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:312x520:9cdaa00590d606fd",
+    "contentHash": "jpg:312x520:999d53df3f430b9d",
     "alternatives": [
       {
         "file": "cruz-del-eje.alt1.jpg",
@@ -5425,7 +5129,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:296x520:48cf39f2c675fd78",
+    "contentHash": "jpg:296x520:963987b8245ea575",
     "alternatives": [
       {
         "file": "dean-funes.alt1.jpg",
@@ -5446,15 +5150,15 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:337x520:5397909a6db2a0f9",
+    "contentHash": "jpg:337x520:48a1a9c958cfbf57",
     "alternatives": [
-      {
-        "file": "el-calafate.jpg",
-        "commons": "el-calafate.jpg"
-      },
       {
         "file": "el-calafate.alt1.jpg",
         "commons": "el-calafate.alt1.jpg"
+      },
+      {
+        "file": "el-calafate.jpg",
+        "commons": "el-calafate.jpg"
       }
     ]
   },
@@ -5471,7 +5175,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:414x520:8f7d406aaf625214",
+    "contentHash": "jpg:414x520:64a6699a6666039b",
     "alternatives": [
       {
         "file": "esperanza.alt4.svg",
@@ -5488,27 +5192,6 @@
     ]
   },
   {
-    "name": "Ezeiza",
-    "region": "Ezeiza Partido",
-    "lat": -34.833333333,
-    "lon": -58.516666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/ar/media/coats/ezeiza.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:480x520:1476d3cda11299a9",
-    "alternatives": [
-      {
-        "file": "ezeiza.alt1.jpg",
-        "commons": "ezeiza.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Fracrán",
     "region": "Guaraní Department",
     "lat": -26.742995,
@@ -5521,7 +5204,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:365x520:b35e932059121fe5",
+    "contentHash": "jpg:365x520:8efd9f55dff6ecd4",
     "alternatives": [
       {
         "file": "fracran.alt1.jpg",
@@ -5542,7 +5225,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:388x520:127d385ed0241075",
+    "contentHash": "jpg:388x520:de68a7b5cf0a1b8f",
     "alternatives": [
       {
         "file": "general-san-martin.alt1.svg",
@@ -5571,7 +5254,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:507x520:3b20f718f08506bc",
+    "contentHash": "jpg:507x520:61846d3543d87307",
     "alternatives": [
       {
         "file": "guernica.jpg",
@@ -5592,7 +5275,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:c833d02588e23a89",
+    "contentHash": "jpg:390x520:00809a0aef3265f9",
     "alternatives": [
       {
         "file": "ireneo-portela.alt1.jpg",
@@ -5613,7 +5296,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:fdea472d950cd562",
+    "contentHash": "jpg:520x520:9846b74437689d1e",
     "alternatives": [
       {
         "file": "jardin-america.alt1.jpg",
@@ -5634,7 +5317,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:494x520:0b93d4aa19087ffd",
+    "contentHash": "jpg:494x520:d4aec07d4d6c878f",
     "alternatives": [
       {
         "file": "la-banda.alt1.jpg",
@@ -5655,7 +5338,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:323x520:bf9520324168f83f",
+    "contentHash": "jpg:323x520:c75c8c9e318903b8",
     "alternatives": [
       {
         "file": "la-calera.jpg",
@@ -5676,7 +5359,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:468x520:255432a9a6bfee06",
+    "contentHash": "jpg:468x520:85461712e7056ca1",
     "alternatives": [
       {
         "file": "libertador-general-san-martin.jpg",
@@ -5697,7 +5380,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:501x520:63e845f358257f53",
+    "contentHash": "jpg:501x520:cc4a3a114d6c74f1",
     "alternatives": [
       {
         "file": "maipu.alt1.jpg",
@@ -5718,7 +5401,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:322x520:34e3b95ec7171c42",
+    "contentHash": "jpg:322x520:a6bc8aef197a7a6b",
     "alternatives": [
       {
         "file": "marcos-juarez.alt1.jpg",
@@ -5739,7 +5422,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:372x520:d2c64cd6c60d5cf5",
+    "contentHash": "jpg:372x520:687b2db3c2278072",
     "alternatives": [
       {
         "file": "mercedes.alt3.svg",
@@ -5768,7 +5451,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:496x520:904ee9677daec7f8",
+    "contentHash": "jpg:496x520:75057f6f714bb224",
     "alternatives": [
       {
         "file": "monte-grande.alt1.jpg",
@@ -5810,7 +5493,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:417x520:bf059d463ae2b419",
+    "contentHash": "jpg:417x520:5b07e1b142c85d9f",
     "alternatives": [
       {
         "file": "parana.jpg",
@@ -5831,7 +5514,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:436x520:5493ea69c714d69a",
+    "contentHash": "jpg:436x520:beb33d728dbcf42d",
     "alternatives": [
       {
         "file": "puerto-iguazu.jpg",
@@ -5852,7 +5535,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:493x520:542495aa4e5deb2c",
+    "contentHash": "jpg:493x520:f465d8d6546f3bd9",
     "alternatives": [
       {
         "file": "puerto-piray.alt1.jpg",
@@ -5873,7 +5556,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:452x520:1a253388b7774875",
+    "contentHash": "jpg:452x520:a58cc6fc88fac8c1",
     "alternatives": [
       {
         "file": "punta-alta.alt1.jpg",
@@ -5894,7 +5577,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:372x520:d7a019e79b8c4bab",
+    "contentHash": "jpg:372x520:b30d5e2e18191024",
     "alternatives": [
       {
         "file": "rosario-de-la-frontera.alt1.jpg",
@@ -5915,7 +5598,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:360x520:e28ce8d4140a556b",
+    "contentHash": "jpg:360x520:ee1375b1fb077c77",
     "alternatives": [
       {
         "file": "san-antonio-de-areco.jpg",
@@ -5936,7 +5619,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:509x520:57cc53e58c1e5fb7",
+    "contentHash": "jpg:509x520:bcb6710ed6056d10",
     "alternatives": [
       {
         "file": "san-francisco.alt2.svg",
@@ -5965,7 +5648,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:467x520:0f7ea738ff0d25e9",
+    "contentHash": "jpg:467x520:71ce5754b8d4507e",
     "alternatives": [
       {
         "file": "san-isidro.alt1.jpg",
@@ -5990,7 +5673,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:webp",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x510:9e05e4d701179074",
+    "contentHash": "jpg:520x510:6948c749934a2b72",
     "alternatives": [
       {
         "file": "san-javier.jpg",
@@ -6011,7 +5694,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:392x520:6075dc6bcfef5aab",
+    "contentHash": "jpg:392x520:f7020f00691e8ced",
     "alternatives": [
       {
         "file": "san-jose-de-metan.alt1.jpg",
@@ -6032,7 +5715,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:442x520:3a6779fb5a75bda9",
+    "contentHash": "jpg:442x520:3eb3602cc24e8f3f",
     "alternatives": [
       {
         "file": "san-luis.alt1.jpg",
@@ -6053,7 +5736,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:40c44c254cd445df",
+    "contentHash": "jpg:520x520:384a1b7c3221a4a3",
     "alternatives": [
       {
         "file": "san-pedro.alt1.svg",
@@ -6082,7 +5765,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:427x520:29bf2ad969dd993e",
+    "contentHash": "jpg:427x520:1a95354b8f2acc81",
     "alternatives": [
       {
         "file": "san-rafael.alt1.jpg",
@@ -6103,7 +5786,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:44b637cf2cd09458",
+    "contentHash": "jpg:520x520:a373e47eec521b47",
     "alternatives": [
       {
         "file": "santa-ana.alt1.jpg",
@@ -6124,7 +5807,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:389x520:0015f83b0bdf9d55",
+    "contentHash": "jpg:389x520:22f05f2035de4657",
     "alternatives": [
       {
         "file": "tartagal.alt2.svg",
@@ -6153,7 +5836,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:443x520:7f9a11e1f7a1dc80",
+    "contentHash": "jpg:443x520:2b7a3b624807044b",
     "alternatives": [
       {
         "file": "trelew.jpg",
@@ -6174,7 +5857,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:27fa440340669402",
+    "contentHash": "jpg:520x520:51dd4d4a4b9526fc",
     "alternatives": [
       {
         "file": "ushuaia.jpg",
@@ -6195,7 +5878,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:447x520:b04265b0f20cc742",
+    "contentHash": "jpg:447x520:a15409b66513ee53",
     "alternatives": [
       {
         "file": "veinte-de-junio.alt1.jpg",
@@ -6216,7 +5899,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:400x520:c1680a59b0bb2f0f",
+    "contentHash": "jpg:400x520:4011113bd1ef3f38",
     "alternatives": [
       {
         "file": "villa-dolores.alt1.jpg",
@@ -6237,7 +5920,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:500x520:dfd22f69f228ae7c",
+    "contentHash": "jpg:500x520:23fd1b3037499eec",
     "alternatives": [
       {
         "file": "villa-de-mayo.alt1.jpg",
@@ -6258,7 +5941,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:416x520:e879ef8311e4dfa0",
+    "contentHash": "jpg:416x520:0fe421a0b341265f",
     "alternatives": [
       {
         "file": "adelia-maria.alt1.jpg",
@@ -6279,7 +5962,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:323x520:22a3aceb8cdc46b6",
+    "contentHash": "jpg:323x520:e3333b332ae8ec2a",
     "alternatives": [
       {
         "file": "agua-de-oro.alt1.jpg",
@@ -6300,8 +5983,12 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x174:3d55b012cc1e56c2",
+    "contentHash": "jpg:520x174:12968849257efd51",
     "alternatives": [
+      {
+        "file": "aguaray.jpg",
+        "commons": "aguaray.jpg"
+      },
       {
         "file": "aguaray.alt1.jpg",
         "commons": "aguaray.alt1.jpg"
@@ -6321,7 +6008,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:356x520:afb31ec34e210b14",
+    "contentHash": "jpg:356x520:83fe4115579b997a",
     "alternatives": [
       {
         "file": "alba-posse.alt1.jpg",
@@ -6342,7 +6029,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x346:eb239a7684c880b2",
+    "contentHash": "jpg:520x346:8f7eae3b20a1416d",
     "alternatives": [
       {
         "file": "alderetes.alt1.svg",
@@ -6367,7 +6054,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:397x520:a075b6bff431318c",
+    "contentHash": "jpg:397x520:9e7177de423bfb76",
     "alternatives": [
       {
         "file": "almafuerte.alt1.jpg",
@@ -6388,7 +6075,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:404x520:643101ff33647ed8",
+    "contentHash": "jpg:404x520:9b9b260d48de5bfe",
     "alternatives": [
       {
         "file": "almirante-brown-partido.alt1.jpg",
@@ -6409,7 +6096,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x512:dd357dbaba4c5a41",
+    "contentHash": "jpg:520x512:5dfc149e78059be3",
     "alternatives": [
       {
         "file": "alvear.alt1.jpg",
@@ -6430,7 +6117,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:332x520:b2f882cf5f393d32",
+    "contentHash": "jpg:332x520:5840e35f396a7871",
     "alternatives": [
       {
         "file": "andacollo.alt1.jpg",
@@ -6451,7 +6138,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:393x520:30389eb22af49bf4",
+    "contentHash": "jpg:393x520:5018c3d97cacf25d",
     "alternatives": [
       {
         "file": "apolinario-saravia.alt1.jpg",
@@ -6472,7 +6159,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:509x520:344650c7a444352e",
+    "contentHash": "jpg:509x520:1113eb7ff4122c80",
     "alternatives": [
       {
         "file": "arata.alt1.jpg",
@@ -6493,7 +6180,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:323x520:0d5085db8e1cf7d7",
+    "contentHash": "jpg:323x520:03bfc5aa7056d61c",
     "alternatives": [
       {
         "file": "arias.alt1.svg",
@@ -6522,7 +6209,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:415x520:0340648e65fcc023",
+    "contentHash": "jpg:415x520:8ee8fca62d05c49a",
     "alternatives": [
       {
         "file": "aristobulo-del-valle.alt1.svg",
@@ -6547,7 +6234,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:441x520:243beda2e4f05652",
+    "contentHash": "jpg:441x520:1b8157d72f91f920",
     "alternatives": [
       {
         "file": "arroyo-del-medio.alt1.jpg",
@@ -6568,7 +6255,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:442x520:29e30b950ca7e000",
+    "contentHash": "jpg:442x520:18a2bd4f4dd32618",
     "alternatives": [
       {
         "file": "ataliva-roca.alt1.svg",
@@ -6593,7 +6280,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:413x520:624ba71390db766e",
+    "contentHash": "jpg:413x520:9ca41b0323e14cfc",
     "alternatives": [
       {
         "file": "azara.alt1.svg",
@@ -6618,7 +6305,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:421x520:edf67201b8d3f106",
+    "contentHash": "jpg:421x520:30c26513786a1000",
     "alternatives": [
       {
         "file": "azul-partido.alt1.jpg",
@@ -6639,7 +6326,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:342x520:d16f29d6c9bf2a69",
+    "contentHash": "jpg:342x520:83b74bef01b510e2",
     "alternatives": [
       {
         "file": "balde.alt1.svg",
@@ -6668,7 +6355,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:327x520:253171f8fb937566",
+    "contentHash": "jpg:327x520:8c59451a1da3e538",
     "alternatives": [
       {
         "file": "baradero-partido.alt1.jpg",
@@ -6689,7 +6376,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:424x520:b56a9891d1cac17a",
+    "contentHash": "jpg:424x520:45c61c6e8b0f176f",
     "alternatives": [
       {
         "file": "bariloche.alt1.jpg",
@@ -6714,7 +6401,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:514x520:32b308d8b724c360",
+    "contentHash": "jpg:514x520:928e16f8fdf6b8b2",
     "alternatives": [
       {
         "file": "barrancas.alt1.jpg",
@@ -6735,7 +6422,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x335:5fbae3b8ef585f51",
+    "contentHash": "jpg:520x335:178fc9b5948cf8e8",
     "alternatives": [
       {
         "file": "batavia.alt3.svg",
@@ -6764,7 +6451,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x305:6cd481c34aaf6172",
+    "contentHash": "jpg:520x305:f2c879d23a34f64a",
     "alternatives": [
       {
         "file": "bella-italia.alt1.jpg",
@@ -6785,7 +6472,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:465x520:97e321fe1e7a80e1",
+    "contentHash": "jpg:465x520:7fda4e3fe62b4917",
     "alternatives": [
       {
         "file": "beltran.jpg",
@@ -6810,7 +6497,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:abeee8844232ed42",
+    "contentHash": "jpg:390x520:3ac8fa83bf423586",
     "alternatives": [
       {
         "file": "berisso-partido.alt1.jpg",
@@ -6831,7 +6518,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:417x520:d73477fe8faa80c7",
+    "contentHash": "jpg:417x520:b384baacc2011bd0",
     "alternatives": [
       {
         "file": "bernardo-de-irigoyen.alt1.svg",
@@ -6860,7 +6547,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:409x520:8d8929fc8e40c6d1",
+    "contentHash": "jpg:409x520:afcb9dc4e998388e",
     "alternatives": [
       {
         "file": "bonpland.jpg",
@@ -6881,7 +6568,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:470x520:4d88414c1779a6da",
+    "contentHash": "jpg:470x520:204b8a61431cbe1d",
     "alternatives": [
       {
         "file": "bovril.alt1.svg",
@@ -6906,7 +6593,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:407x520:68f157d6ca4889d2",
+    "contentHash": "jpg:407x520:ef9c205b7c67dfda",
     "alternatives": [
       {
         "file": "bragado-partido.jpg",
@@ -6931,7 +6618,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:402x520:42e51ba2ba6f2ebe",
+    "contentHash": "jpg:402x520:b2137c0c9eca05bc",
     "alternatives": [
       {
         "file": "buta-ranquil.alt1.jpg",
@@ -6952,7 +6639,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:699bbb083c8d2912",
+    "contentHash": "jpg:390x520:a0783eac6dedb846",
     "alternatives": [
       {
         "file": "campo-grande.alt1.svg",
@@ -6977,7 +6664,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:444x520:ba2973f6397b7006",
+    "contentHash": "jpg:444x520:0868c0a82f0a2400",
     "alternatives": [
       {
         "file": "campo-ramon.alt1.jpg",
@@ -7023,7 +6710,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:501x520:613024c7fa1e52b6",
+    "contentHash": "jpg:501x520:c5cccdba187dcb25",
     "alternatives": [
       {
         "file": "campo-viera.alt1.jpg",
@@ -7044,7 +6731,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:webp",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:352x520:581a1df6a1e319ee",
+    "contentHash": "jpg:352x520:30e3288d40ae666b",
     "alternatives": [
       {
         "file": "candelaria.alt1.jpg",
@@ -7065,7 +6752,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:432x520:32526036199cadf5",
+    "contentHash": "jpg:432x520:02d781b9f1119759",
     "alternatives": [
       {
         "file": "capiovi.alt1.jpg",
@@ -7086,7 +6773,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:417x520:07b38e7ccd161f44",
+    "contentHash": "jpg:417x520:d4ac44269cc96465",
     "alternatives": [
       {
         "file": "capitan-bermudez.alt1.jpg",
@@ -7107,7 +6794,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:426x520:d73d1c40a5dbfdd8",
+    "contentHash": "jpg:426x520:b09412dbcfff41fb",
     "alternatives": [
       {
         "file": "carmen-del-sauce.alt1.jpg",
@@ -7128,7 +6815,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:399x520:f9b7d2f449eff690",
+    "contentHash": "jpg:399x520:feadaf54ecd66947",
     "alternatives": [
       {
         "file": "carrilobo.alt1.jpg",
@@ -7149,7 +6836,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x327:8fd6a5745d229f5f",
+    "contentHash": "jpg:520x327:0d8d4e83c3d25426",
     "alternatives": [
       {
         "file": "caseros.alt1.jpg",
@@ -7170,7 +6857,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:e491f41bcad8d159",
+    "contentHash": "jpg:391x520:1da0f66becd6767f",
     "alternatives": [
       {
         "file": "casilda.alt1.jpg",
@@ -7191,7 +6878,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:380x520:d236dec74fa747ca",
+    "contentHash": "jpg:380x520:c30755db1f805ba2",
     "alternatives": [
       {
         "file": "cavanagh.alt1.jpg",
@@ -7212,7 +6899,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:413x520:cd8f6596f1196542",
+    "contentHash": "jpg:413x520:700b0e6ad77e3fbe",
     "alternatives": [
       {
         "file": "caa-yari.alt1.jpg",
@@ -7233,7 +6920,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:400x520:46ef0f3f2accd63c",
+    "contentHash": "jpg:400x520:3d1b4850af8a111d",
     "alternatives": [
       {
         "file": "cañadon-seco.jpg",
@@ -7254,7 +6941,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:329x520:d92fbb99500958a2",
+    "contentHash": "jpg:329x520:8509fef03b284c17",
     "alternatives": [
       {
         "file": "cañuelas-partido.alt1.jpg",
@@ -7275,7 +6962,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:404x520:f5325b73f1ec9896",
+    "contentHash": "jpg:404x520:ef8b1f0291283dd8",
     "alternatives": [
       {
         "file": "cerrillos.alt1.jpg",
@@ -7296,7 +6983,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:468x520:e15e7692162be933",
+    "contentHash": "jpg:468x520:6ddfffc2ede25d4a",
     "alternatives": [
       {
         "file": "cerro-azul.alt1.jpg",
@@ -7317,7 +7004,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:468x520:251db76540c83868",
+    "contentHash": "jpg:468x520:04a6deb8784e1745",
     "alternatives": [
       {
         "file": "cerro-cora.alt1.jpg",
@@ -7338,7 +7025,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:323x520:6910e5f421db4b84",
+    "contentHash": "jpg:323x520:6ca6d6ae0152e2e3",
     "alternatives": [
       {
         "file": "chazon.alt1.jpg",
@@ -7359,7 +7046,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:462x520:64e85a4ff56d9caa",
+    "contentHash": "jpg:462x520:c8848fee27d3dca7",
     "alternatives": [
       {
         "file": "chañar-ladeado.jpg",
@@ -7380,7 +7067,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:433x520:209d61a35919316d",
+    "contentHash": "jpg:433x520:4ebe7266ed7a6207",
     "alternatives": [
       {
         "file": "chivilcoy-partido.alt1.jpg",
@@ -7401,7 +7088,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:514x520:7e53c14d140a242c",
+    "contentHash": "jpg:514x520:a3fdd6a2d04f8138",
     "alternatives": [
       {
         "file": "chos-malal.alt1.jpg",
@@ -7422,7 +7109,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:501x520:2da37616bec29a92",
+    "contentHash": "jpg:501x520:5218f82db9dc7095",
     "alternatives": [
       {
         "file": "clorinda.alt1.svg",
@@ -7468,7 +7155,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:396x520:fa5ff1d9c3cd83d1",
+    "contentHash": "jpg:396x520:c020fd025d41d112",
     "alternatives": [
       {
         "file": "colonia-aurora.alt1.jpg",
@@ -7489,7 +7176,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:483x520:e42baf8ec57fc399",
+    "contentHash": "jpg:483x520:5a31b8c4335f8183",
     "alternatives": [
       {
         "file": "colonia-caroya.alt1.jpg",
@@ -7510,7 +7197,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:451x520:e74ab4d73da3e36d",
+    "contentHash": "jpg:451x520:ae9922b10b63e84f",
     "alternatives": [
       {
         "file": "colonia-delicia.alt1.jpg",
@@ -7531,7 +7218,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:9038a89251f1da49",
+    "contentHash": "jpg:520x520:981e1f6066c364ae",
     "alternatives": [
       {
         "file": "colonia-polana.alt1.jpg",
@@ -7552,7 +7239,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:411x520:8104bd8fcc149b7e",
+    "contentHash": "jpg:411x520:af07b83f297230f2",
     "alternatives": [
       {
         "file": "colonia-victoria.alt1.jpg",
@@ -7573,7 +7260,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:288x520:bdd2042ddda63255",
+    "contentHash": "jpg:288x520:e006033f7d0f5242",
     "alternatives": [
       {
         "file": "concepcion.alt1.svg",
@@ -7602,7 +7289,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:450x520:f6e269c291e59747",
+    "contentHash": "jpg:450x520:0508a93a8d5fe921",
     "alternatives": [
       {
         "file": "concepcion-de-la-sierra.alt1.jpg",
@@ -7623,7 +7310,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:400x520:57d4c764e0eb6c8c",
+    "contentHash": "jpg:400x520:22f434a8f04f9db9",
     "alternatives": [
       {
         "file": "coronel-rosales-partido.alt1.jpg",
@@ -7644,7 +7331,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:494x520:0a0786e4a84758bd",
+    "contentHash": "jpg:494x520:77fb88af5273bf86",
     "alternatives": [
       {
         "file": "corpus-christi.alt2.svg",
@@ -7673,7 +7360,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:323x520:a76b4edca151caa5",
+    "contentHash": "jpg:323x520:0281e7f032eb0f67",
     "alternatives": [
       {
         "file": "cosquin.alt2.jpg",
@@ -7702,7 +7389,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:322x520:29abe250a491a5b9",
+    "contentHash": "jpg:322x520:f316c2e5d4b95a30",
     "alternatives": [
       {
         "file": "cruz-alta.alt1.svg",
@@ -7727,7 +7414,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:390x520:c59fcb84fd481e12",
+    "contentHash": "jpg:390x520:562170e1b8800cf1",
     "alternatives": [
       {
         "file": "dolores-partido.alt1.jpg",
@@ -7769,32 +7456,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:432x520:1959b2282b7d8676",
+    "contentHash": "jpg:432x520:5408767103350b80",
     "alternatives": [
       {
         "file": "el-alcazar.alt1.jpg",
         "commons": "el-alcazar.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "El Alto",
-    "region": "Catamarca Province",
-    "lat": -28.3,
-    "lon": -65.36666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/el-alto.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "tall",
-    "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:373x520:05653662d21319a0",
-    "alternatives": [
-      {
-        "file": "el-alto.alt1.jpg",
-        "commons": "el-alto.alt1.jpg"
       }
     ]
   },
@@ -7811,7 +7477,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:478x520:cb2dd1120e2881d8",
+    "contentHash": "jpg:478x520:5b9cf9e748f1a10f",
     "alternatives": [
       {
         "file": "el-charco.alt1.jpg",
@@ -7832,7 +7498,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:401x520:290672c3d6e55ed0",
+    "contentHash": "jpg:401x520:ee820846575cc10f",
     "alternatives": [
       {
         "file": "el-soberbio.alt1.jpg",
@@ -7853,7 +7519,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:2b0d34ee6362a043",
+    "contentHash": "jpg:391x520:d01afd36abb97be5",
     "alternatives": [
       {
         "file": "eldorado.alt1.svg",
@@ -7882,7 +7548,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:378x520:e6cd3e7f328495b4",
+    "contentHash": "jpg:378x520:8a6dee9c43c6a1db",
     "alternatives": [
       {
         "file": "ensenada-partido.alt1.jpg",
@@ -7903,7 +7569,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:392x520:079a7fe109c029f9",
+    "contentHash": "jpg:392x520:6ea3bc931629ddc1",
     "alternatives": [
       {
         "file": "estacion-clucellas.alt1.jpg",
@@ -7924,7 +7590,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:400x520:80a52f3d2263233c",
+    "contentHash": "jpg:400x520:318760ef42650834",
     "alternatives": [
       {
         "file": "estacion-juarez-celman.alt1.jpg",
@@ -7945,7 +7611,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:476x520:1a8298bd21ac3a08",
+    "contentHash": "jpg:476x520:86790ac7723eea24",
     "alternatives": [
       {
         "file": "etruria.alt1.svg",
@@ -7974,32 +7640,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:gif",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:489x520:cfe24224f5d19840",
+    "contentHash": "jpg:489x520:3ffaba8bff4eb631",
     "alternatives": [
       {
         "file": "exaltacion-de-la-cruz-partido.alt1.jpg",
         "commons": "exaltacion-de-la-cruz-partido.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Ezeiza Partido",
-    "region": "Buenos Aires Province",
-    "lat": -34.833333333,
-    "lon": -58.55,
-    "file": "Escudo de Ezeiza.png",
-    "flagFile": "Bandera del Partido de Ezeiza.png",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/ezeiza-partido.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:480x520:1476d3cda11299a9",
-    "alternatives": [
-      {
-        "file": "ezeiza-partido.alt1.jpg",
-        "commons": "ezeiza-partido.alt1.jpg"
       }
     ]
   },
@@ -8016,7 +7661,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:283x520:3879a8abd963bd8e",
+    "contentHash": "jpg:283x520:faf535ca47b6549b",
     "alternatives": [
       {
         "file": "fraga.alt2.svg",
@@ -8045,7 +7690,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:267x520:fc40365e1c5f3580",
+    "contentHash": "jpg:267x520:9dc98a390395aa7a",
     "alternatives": [
       {
         "file": "garibaldi.alt4.svg",
@@ -8074,7 +7719,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:e78a2765d1fdba92",
+    "contentHash": "jpg:520x520:24591b7089f267e0",
     "alternatives": [
       {
         "file": "garuhape.alt1.jpg",
@@ -8095,7 +7740,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:447x520:ffa6f72c4687e4d9",
+    "contentHash": "jpg:447x520:cefbb02a9c5b50f5",
     "alternatives": [
       {
         "file": "garupa.alt1.jpg",
@@ -8116,7 +7761,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x312:b73517deb133ef83",
+    "contentHash": "jpg:520x312:34465a8c9e923519",
     "alternatives": [
       {
         "file": "general-cabrera.alt1.jpg",
@@ -8137,7 +7782,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:2f1368b585d9399b",
+    "contentHash": "jpg:520x520:86a06e305f02997f",
     "alternatives": [
       {
         "file": "general-galarza.jpg",
@@ -8162,7 +7807,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:452x520:970b6bc4d0bffc78",
+    "contentHash": "jpg:452x520:e8496b243736ea10",
     "alternatives": [
       {
         "file": "general-las-heras-partido.alt1.jpg",
@@ -8183,7 +7828,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:378x520:29157b0140909aea",
+    "contentHash": "jpg:378x520:d9eecd8bea968e9b",
     "alternatives": [
       {
         "file": "general-lavalle-partido.jpg",
@@ -8204,7 +7849,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:420x520:39de3541181dcffc",
+    "contentHash": "jpg:420x520:336f2183b8e77f21",
     "alternatives": [
       {
         "file": "general-pico.alt1.svg",
@@ -8229,7 +7874,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:440x520:139ebf2640c01f71",
+    "contentHash": "jpg:440x520:f398a0759e25f9fc",
     "alternatives": [
       {
         "file": "gobernador-lopez.alt1.jpg",
@@ -8250,7 +7895,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:417x520:f1dd97df77e50722",
+    "contentHash": "jpg:417x520:53c658adeeaa04ba",
     "alternatives": [
       {
         "file": "guaymallen-department.alt1.jpg",
@@ -8271,7 +7916,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:400x520:75febcaa14b5148b",
+    "contentHash": "jpg:400x520:dc6ff5c5470d1166",
     "alternatives": [
       {
         "file": "hasenkamp.alt1.jpg",
@@ -8292,7 +7937,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:394x520:55a0eb360fd851a6",
+    "contentHash": "jpg:394x520:e8bcb93bd0aed677",
     "alternatives": [
       {
         "file": "herrera.alt1.svg",
@@ -8338,7 +7983,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:323x520:63f7c8487c201ad7",
+    "contentHash": "jpg:323x520:ae7b0894caeab18e",
     "alternatives": [
       {
         "file": "idiazabal.jpg",
@@ -8359,7 +8004,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:476x520:9f20927361c47521",
+    "contentHash": "jpg:476x520:f7080fe40b49520c",
     "alternatives": [
       {
         "file": "itacaruare.alt1.jpg",
@@ -8380,7 +8025,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:324x520:d84755ecaac18cc9",
+    "contentHash": "jpg:324x520:d65e798d55eac41b",
     "alternatives": [
       {
         "file": "jesus-maria.alt1.jpg",
@@ -8401,7 +8046,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:e55fc7b21e246399",
+    "contentHash": "jpg:520x520:74ff12c4a60b8cc2",
     "alternatives": [
       {
         "file": "juan-pujol.alt1.jpg",
@@ -8422,7 +8067,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:378x520:78c6212635e90faa",
+    "contentHash": "jpg:378x520:747dc22165512072",
     "alternatives": [
       {
         "file": "la-caldera.alt1.svg",
@@ -8447,7 +8092,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:322x520:d6463dfdc30cd7b9",
+    "contentHash": "jpg:322x520:cfc2acf51af82fb0",
     "alternatives": [
       {
         "file": "la-carlota.alt1.jpg",
@@ -8468,7 +8113,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:426x520:18c16daac09da9f4",
+    "contentHash": "jpg:426x520:3f99a4fe0721e260",
     "alternatives": [
       {
         "file": "la-falda.jpg",
@@ -8489,7 +8134,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:365x520:8ff7773bd4d8b049",
+    "contentHash": "jpg:365x520:9edb0df1091e91ef",
     "alternatives": [
       {
         "file": "la-laguna.alt1.svg",
@@ -8518,7 +8163,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:463x520:fcd337f3b26ac642",
+    "contentHash": "jpg:463x520:3736a7f0652b07ac",
     "alternatives": [
       {
         "file": "la-paz.alt3.svg",
@@ -8547,7 +8192,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:437x520:6d3210012112fc5c",
+    "contentHash": "jpg:437x520:0f41f84d903b094a",
     "alternatives": [
       {
         "file": "laboulaye.alt1.svg",
@@ -8572,7 +8217,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:381x520:fc341b183848cb5a",
+    "contentHash": "jpg:381x520:0d295f069d37ad77",
     "alternatives": [
       {
         "file": "laguna-paiva.alt1.jpg",
@@ -8593,7 +8238,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:468x520:066bb4f7dd9369ea",
+    "contentHash": "jpg:468x520:77fe5f8785dc721d",
     "alternatives": [
       {
         "file": "laprida-partido.alt1.jpg",
@@ -8635,7 +8280,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:481x520:01342b802de389fb",
+    "contentHash": "jpg:481x520:4a6b46d5e61cd4cb",
     "alternatives": [
       {
         "file": "las-palmas.alt4.svg",
@@ -8664,7 +8309,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:439x520:ab03251e7a8e077e",
+    "contentHash": "jpg:439x520:154c12406db880d4",
     "alternatives": [
       {
         "file": "las-toscas.jpg",
@@ -8685,7 +8330,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x514:a4263307c51c2f6e",
+    "contentHash": "jpg:520x514:ed79a11b6ed36169",
     "alternatives": [
       {
         "file": "lavalle-department.alt1.jpg",
@@ -8731,7 +8376,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:9e7b5e808aeb09cf",
+    "contentHash": "jpg:520x520:0b42da6d6ed05961",
     "alternatives": [
       {
         "file": "lujan.alt1.jpg",
@@ -8752,7 +8397,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:420x520:3b3dd11050e2b8d0",
+    "contentHash": "jpg:420x520:47463d47b869ddc4",
     "alternatives": [
       {
         "file": "lujan-partido.alt1.jpg",
@@ -8773,7 +8418,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:322x520:b556f734996cea41",
+    "contentHash": "jpg:322x520:8599bc2a4e77b3aa",
     "alternatives": [
       {
         "file": "luque.alt1.svg",
@@ -8798,7 +8443,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:398x520:5ddf41610777c21f",
+    "contentHash": "jpg:398x520:bf66a2eba7417956",
     "alternatives": [
       {
         "file": "macachin.alt1.jpg",
@@ -8819,7 +8464,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:501x520:0a56eb707b5d2684",
+    "contentHash": "jpg:501x520:c02ddf0e2f5fe621",
     "alternatives": [
       {
         "file": "maipu-partido.alt1.jpg",
@@ -8840,7 +8485,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wiki|shape:wide|res:hi",
-    "contentHash": "jpg:520x292:8c5871a9d0d8cbd7",
+    "contentHash": "jpg:520x292:a1c0171d921776e7",
     "alternatives": [
       {
         "file": "malabrigo.jpg",
@@ -8861,7 +8506,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:489x520:acc559e4e38cfdd4",
+    "contentHash": "jpg:489x520:e2b1fa73af5e5a60",
     "alternatives": [
       {
         "file": "malvinas-argentinas-partido.jpg",
@@ -8886,7 +8531,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:354x520:f95e6db1d5800fcf",
+    "contentHash": "jpg:354x520:f704c82af9be93c3",
     "alternatives": [
       {
         "file": "margarita.alt2.svg",
@@ -8915,7 +8560,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:323x520:7a792644800092f1",
+    "contentHash": "jpg:323x520:ee960365de2b4066",
     "alternatives": [
       {
         "file": "marull.alt1.jpg",
@@ -8936,7 +8581,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:421x520:5f99590364ac2de3",
+    "contentHash": "jpg:421x520:2f3330a6ba87366b",
     "alternatives": [
       {
         "file": "maria-teresa.alt4.svg",
@@ -8965,7 +8610,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x512:b9727b4ed4bcff46",
+    "contentHash": "jpg:520x512:2b66432da752aebd",
     "alternatives": [
       {
         "file": "mendoza.alt1.svg",
@@ -8990,7 +8635,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:440x520:88dd2105abada741",
+    "contentHash": "jpg:440x520:2d2a08ce0421b54e",
     "alternatives": [
       {
         "file": "miguel-cane.alt1.svg",
@@ -9015,7 +8660,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:471x520:575d303d8362a104",
+    "contentHash": "jpg:471x520:198d9fbbc08d16a6",
     "alternatives": [
       {
         "file": "mojon-grande.alt1.jpg",
@@ -9036,7 +8681,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:484x520:a7fd3dc1e98dbe11",
+    "contentHash": "jpg:484x520:6dbd8120a53afd5e",
     "alternatives": [
       {
         "file": "monte-partido.alt1.jpg",
@@ -9057,7 +8702,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:324x520:984de61d05cb9e4c",
+    "contentHash": "jpg:324x520:f49e978b15814383",
     "alternatives": [
       {
         "file": "monte-ralo.alt1.jpg",
@@ -9078,7 +8723,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:417x520:056dac293aaa167a",
+    "contentHash": "jpg:417x520:bb3b48d34180aad9",
     "alternatives": [
       {
         "file": "necochea-partido.alt1.jpg",
@@ -9099,7 +8744,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:349x520:50934020ee80c65f",
+    "contentHash": "jpg:349x520:5b52b21e61830b08",
     "alternatives": [
       {
         "file": "nelson.alt1.svg",
@@ -9128,7 +8773,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:517x520:5ee6261c241f67d6",
+    "contentHash": "jpg:517x520:a820a2eea2eb5fef",
     "alternatives": [
       {
         "file": "obera.alt1.jpg",
@@ -9149,7 +8794,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:443x520:fc0346fee0f5255d",
+    "contentHash": "jpg:443x520:7a29e09bb9c0b3b2",
     "alternatives": [
       {
         "file": "panambi.alt1.jpg",
@@ -9170,7 +8815,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:465x520:6f97905d0ecfb7a1",
+    "contentHash": "jpg:465x520:270b7b638fc68514",
     "alternatives": [
       {
         "file": "parera.alt1.jpg",
@@ -9191,7 +8836,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:504x520:aea24c6a2da856c1",
+    "contentHash": "jpg:504x520:1cc2007bb60873a2",
     "alternatives": [
       {
         "file": "paso-de-la-patria.alt1.jpg",
@@ -9212,7 +8857,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:412x520:73c013db2554771d",
+    "contentHash": "jpg:412x520:56c0f9abad85d1b2",
     "alternatives": [
       {
         "file": "pellegrini-partido.alt1.jpg",
@@ -9233,7 +8878,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:475x520:64b27cc205f5e5ce",
+    "contentHash": "jpg:475x520:16c448528d4bfe8e",
     "alternatives": [
       {
         "file": "pilar-santa-fe.alt1.jpg",
@@ -9275,7 +8920,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:395x520:7cd405f01ea29e67",
+    "contentHash": "jpg:395x520:0619f5e63ee30fae",
     "alternatives": [
       {
         "file": "plaza-huincul.alt1.jpg",
@@ -9296,7 +8941,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:473x520:66296fe112afc2bb",
+    "contentHash": "jpg:473x520:c0dfef3d3558f63a",
     "alternatives": [
       {
         "file": "posadas.alt1.svg",
@@ -9325,7 +8970,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:352x520:9752d1280b0bc842",
+    "contentHash": "jpg:352x520:5e370c5ed975bb8d",
     "alternatives": [
       {
         "file": "presidencia-roque-saenz-peña.jpg",
@@ -9346,7 +8991,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:391x520:e37b26d5e7be7935",
+    "contentHash": "jpg:391x520:9fb53a99375f89c0",
     "alternatives": [
       {
         "file": "primero-de-mayo.alt1.jpg",
@@ -9367,7 +9012,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:57ddd58b25c3ab54",
+    "contentHash": "jpg:520x520:b62f3cb17b7185ec",
     "alternatives": [
       {
         "file": "profundidad.alt1.svg",
@@ -9396,7 +9041,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:454x520:c0e509527f4f8ac8",
+    "contentHash": "jpg:454x520:57353fa925be151c",
     "alternatives": [
       {
         "file": "progreso.alt1.jpg",
@@ -9417,7 +9062,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:394x520:2afaa6d9c3b1ce17",
+    "contentHash": "jpg:394x520:bf626dd611199467",
     "alternatives": [
       {
         "file": "pronunciamiento.alt1.jpg",
@@ -9438,7 +9083,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:2f1368b585d9399b",
+    "contentHash": "jpg:520x520:86a06e305f02997f",
     "alternatives": [
       {
         "file": "puerto-deseado.alt1.jpg",
@@ -9459,7 +9104,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:475x520:fa3810af5075e9e4",
+    "contentHash": "jpg:475x520:7d699fa1f570b5ab",
     "alternatives": [
       {
         "file": "puerto-esperanza-zarza.alt1.jpg",
@@ -9480,7 +9125,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:429x520:77802d9b71683ec4",
+    "contentHash": "jpg:429x520:0bf72c91a88057b6",
     "alternatives": [
       {
         "file": "puerto-leoni.alt1.jpg",
@@ -9501,7 +9146,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:457x520:7545e7c3812e6474",
+    "contentHash": "jpg:457x520:f62ed8240abe3497",
     "alternatives": [
       {
         "file": "puerto-libertad.alt1.jpg",
@@ -9522,7 +9167,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:385x520:56253a2170a5e3f6",
+    "contentHash": "jpg:385x520:1cec7508ca9ee181",
     "alternatives": [
       {
         "file": "puerto-rico.alt6.svg",
@@ -9551,7 +9196,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:f4b4baa7db15c1dd",
+    "contentHash": "jpg:520x520:1211376f937fe59f",
     "alternatives": [
       {
         "file": "puerto-san-julian.alt1.jpg",
@@ -9572,7 +9217,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:a2db88ffe4ff4a70",
+    "contentHash": "jpg:520x520:710d6c4601f9fa3e",
     "alternatives": [
       {
         "file": "quilmes-partido.jpg",
@@ -9618,7 +9263,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:2f1368b585d9399b",
+    "contentHash": "jpg:520x520:86a06e305f02997f",
     "alternatives": [
       {
         "file": "rosario-del-tala.alt1.jpg",
@@ -9643,7 +9288,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:283x520:0a5aafbc289f5a09",
+    "contentHash": "jpg:283x520:71bd18efc1eabcd0",
     "alternatives": [
       {
         "file": "rueda.alt1.svg",
@@ -9672,7 +9317,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:322x520:ae8f79d764048e1a",
+    "contentHash": "jpg:322x520:4913fd301f048967",
     "alternatives": [
       {
         "file": "rio-ceballos.alt1.jpg",
@@ -9693,7 +9338,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:468x520:2451617402875b44",
+    "contentHash": "jpg:468x520:416033b8779bbd61",
     "alternatives": [
       {
         "file": "rio-cuarto.alt1.jpg",
@@ -9714,7 +9359,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:398x520:b5e79f46197861e3",
+    "contentHash": "jpg:398x520:8eb746f9c8799dcd",
     "alternatives": [
       {
         "file": "rio-primero.alt1.jpg",
@@ -9735,7 +9380,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:375x520:d405622c103bb9c9",
+    "contentHash": "jpg:375x520:b72537ec87e3419e",
     "alternatives": [
       {
         "file": "saavedra-partido.alt1.jpg",
@@ -9756,7 +9401,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:323x520:c87063ea2b935d73",
+    "contentHash": "jpg:323x520:ef77b57540a6a673",
     "alternatives": [
       {
         "file": "saldan.alt1.jpg",
@@ -9777,7 +9422,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:324x520:5b48c5f037d0a48d",
+    "contentHash": "jpg:324x520:5177d049c87b6be7",
     "alternatives": [
       {
         "file": "salsipuedes.alt1.jpg",
@@ -9798,7 +9443,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:516x520:65f317340de5753b",
+    "contentHash": "jpg:516x520:89d5393b7b4f0e98",
     "alternatives": [
       {
         "file": "san-agustin.alt3.svg",
@@ -9827,7 +9472,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:420x520:ce08baf294260cf8",
+    "contentHash": "jpg:420x520:7f7ed05987f00b15",
     "alternatives": [
       {
         "file": "san-andres-de-giles-partido.alt1.jpg",
@@ -9848,7 +9493,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:404x520:74a941b55c7884d1",
+    "contentHash": "jpg:404x520:eb8b1a0d5d162323",
     "alternatives": [
       {
         "file": "san-antonio-de-litin.alt1.jpg",
@@ -9869,7 +9514,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:364x520:1380786fb4cf8fd0",
+    "contentHash": "jpg:364x520:32227b43e85624c6",
     "alternatives": [
       {
         "file": "san-cristobal.alt1.jpg",
@@ -9894,7 +9539,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:449x520:3ab127e90ac2a1f5",
+    "contentHash": "jpg:449x520:10c308edb7d28d03",
     "alternatives": [
       {
         "file": "san-fernando.alt2.svg",
@@ -9919,7 +9564,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:411x520:7b1241853b57c04c",
+    "contentHash": "jpg:411x520:ce9aa317e603984d",
     "alternatives": [
       {
         "file": "san-fernando-partido.alt1.jpg",
@@ -9940,7 +9585,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:382x520:53cb0456714e32c6",
+    "contentHash": "jpg:382x520:fe68fc52d0249e21",
     "alternatives": [
       {
         "file": "san-fernando-del-valle-de-catamarca.alt1.jpg",
@@ -9961,7 +9606,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:339x520:274aa09e8c60b4fe",
+    "contentHash": "jpg:339x520:abada14c955045c9",
     "alternatives": [
       {
         "file": "san-francisco-del-chañar.jpg",
@@ -9982,7 +9627,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:384x520:33ef141b45bbf1da",
+    "contentHash": "jpg:384x520:a914d969f16ebfef",
     "alternatives": [
       {
         "file": "san-ignacio.alt1.jpg",
@@ -10003,7 +9648,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:419x520:f51577a83b39360c",
+    "contentHash": "jpg:419x520:d9376df0c600e9e7",
     "alternatives": [
       {
         "file": "san-isidro-partido.alt1.jpg",
@@ -10028,7 +9673,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:324x520:d87784e40beab7c9",
+    "contentHash": "jpg:324x520:9814687e16f7dcd1",
     "alternatives": [
       {
         "file": "san-lorenzo.alt2.svg",
@@ -10057,7 +9702,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:350x520:59e2eca046abe505",
+    "contentHash": "jpg:350x520:8d15abea63459f03",
     "alternatives": [
       {
         "file": "san-martin.alt1.svg",
@@ -10086,7 +9731,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:410x520:2587d59426f029a2",
+    "contentHash": "jpg:410x520:c7ead208b28bbcd2",
     "alternatives": [
       {
         "file": "san-martin-department.alt1.jpg",
@@ -10107,7 +9752,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:427x520:c0b3e341ba4df2ce",
+    "contentHash": "jpg:427x520:9dbe5cfb4480d05e",
     "alternatives": [
       {
         "file": "san-miguel-partido.jpg",
@@ -10128,7 +9773,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:419x520:7f00716c9a9e57bd",
+    "contentHash": "jpg:419x520:2fe6298df54a5e80",
     "alternatives": [
       {
         "file": "san-pedro-partido.alt1.jpg",
@@ -10149,7 +9794,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:441x520:be7d2848ccaeeca7",
+    "contentHash": "jpg:441x520:78b92d61291ecee1",
     "alternatives": [
       {
         "file": "san-vicente.alt2.svg",
@@ -10203,7 +9848,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:358x520:9f7445c576647f5b",
+    "contentHash": "jpg:358x520:a563f7bcbb5a2631",
     "alternatives": [
       {
         "file": "santa-rosa.alt1.svg",
@@ -10228,7 +9873,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x245:7b335df2cf7b1a82",
+    "contentHash": "jpg:520x245:8ec40a2f98b43e4f",
     "alternatives": [
       {
         "file": "santa-rosa-de-calchines.alt1.jpg",
@@ -10249,7 +9894,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:12b96a0a400585b2",
+    "contentHash": "jpg:520x520:135c003a6d09010c",
     "alternatives": [
       {
         "file": "santiago-de-liniers.alt3.svg",
@@ -10274,7 +9919,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:410x520:d45e3b93b096698b",
+    "contentHash": "jpg:410x520:7656c0d789e18de2",
     "alternatives": [
       {
         "file": "santo-pipo.alt1.jpg",
@@ -10295,7 +9940,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:472x520:64160645f816fbd0",
+    "contentHash": "jpg:472x520:dcde2482e780b0be",
     "alternatives": [
       {
         "file": "segui.alt1.jpg",
@@ -10316,7 +9961,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:376x520:d782fc73f80f1375",
+    "contentHash": "jpg:376x520:4bcd325d7b37be72",
     "alternatives": [
       {
         "file": "soledad.alt1.svg",
@@ -10345,15 +9990,11 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "wide",
     "shapeRule": "src:wikidata-P94|shape:wide|res:hi",
-    "contentHash": "jpg:520x289:7aa0530ab49de7ff",
+    "contentHash": "jpg:520x289:9832ba5d5b735c6b",
     "alternatives": [
       {
         "file": "sunchales.alt1.jpg",
         "commons": "sunchales.alt1.jpg"
-      },
-      {
-        "file": "sunchales.jpg",
-        "commons": "sunchales.jpg"
       }
     ]
   },
@@ -10370,7 +10011,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:398x520:2e6c95cd1a319413",
+    "contentHash": "jpg:398x520:4d7110c33f62747f",
     "alternatives": [
       {
         "file": "suncho-corral.alt1.svg",
@@ -10395,7 +10036,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:svg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:371x520:e8f48cdc6bd8f61b",
+    "contentHash": "jpg:371x520:f47c63485ba334ea",
     "alternatives": [
       {
         "file": "tancacha.alt1.jpg",
@@ -10416,7 +10057,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:cfbe2a5bd05fd166",
+    "contentHash": "jpg:520x520:1c81478cb2622bf1",
     "alternatives": [
       {
         "file": "tapso-santiago-del-estero.alt1.jpg",
@@ -10437,7 +10078,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:459x520:0f0a164933ed6d11",
+    "contentHash": "jpg:459x520:1052f39f78e6180b",
     "alternatives": [
       {
         "file": "teodelina.alt1.jpg",
@@ -10458,7 +10099,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:411x520:42f4dad0df645a5e",
+    "contentHash": "jpg:411x520:71011c01a5c3d5e5",
     "alternatives": [
       {
         "file": "ticino.alt1.svg",
@@ -10483,7 +10124,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:438x520:fe7286788dee257c",
+    "contentHash": "jpg:438x520:c77f15830c73c8ba",
     "alternatives": [
       {
         "file": "tigre-partido.alt1.jpg",
@@ -10529,7 +10170,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:350x520:a5d7f4042e8b9d35",
+    "contentHash": "jpg:350x520:df9f4a46cbb2fd28",
     "alternatives": [
       {
         "file": "tomas-manuel-de-anchorena.alt1.svg",
@@ -10554,7 +10195,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:441x520:c82a20d7825d0f50",
+    "contentHash": "jpg:441x520:2b0478900902a68c",
     "alternatives": [
       {
         "file": "tres-capones.alt1.jpg",
@@ -10596,7 +10237,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:b2ccb2a7978b41dd",
+    "contentHash": "jpg:520x520:cd155b66304f0358",
     "alternatives": [
       {
         "file": "union.jpg",
@@ -10621,7 +10262,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:403x520:9bc4bd2228198dff",
+    "contentHash": "jpg:403x520:a3424fdfbf9e7cd7",
     "alternatives": [
       {
         "file": "veinticinco-de-mayo-partido.alt1.jpg",
@@ -10642,7 +10283,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wiki|shape:tall|res:hi",
-    "contentHash": "jpg:352x520:817782de8e8f9e4a",
+    "contentHash": "jpg:352x520:03fb00e800ea1cd9",
     "alternatives": [
       {
         "file": "vera.alt2.svg",
@@ -10671,7 +10312,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:3faf8dd32d7b74ea",
+    "contentHash": "jpg:520x520:b9f57defcf187215",
     "alternatives": [
       {
         "file": "victoria.alt6.svg",
@@ -10717,7 +10358,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:322x520:ac4a523094b64655",
+    "contentHash": "jpg:322x520:0516102a67a4a28d",
     "alternatives": [
       {
         "file": "villa-allende.alt1.jpg",
@@ -10759,7 +10400,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:460x520:0586c7053f2ae926",
+    "contentHash": "jpg:460x520:9a11015b900fbc6b",
     "alternatives": [
       {
         "file": "villa-cura-brochero.alt1.jpg",
@@ -10801,7 +10442,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:396x520:0f309b563fe9116d",
+    "contentHash": "jpg:396x520:c28d3278e88f400b",
     "alternatives": [
       {
         "file": "villa-fontana.alt1.jpg",
@@ -10822,7 +10463,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:438x520:cd336394c28c02e1",
+    "contentHash": "jpg:438x520:982566664aac7bc8",
     "alternatives": [
       {
         "file": "villa-maria.alt1.jpg",
@@ -10843,7 +10484,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:363x520:c8016703c0d5b5a2",
+    "contentHash": "jpg:363x520:1424ad6b10896547",
     "alternatives": [
       {
         "file": "villa-mercedes.alt1.jpg",
@@ -10864,7 +10505,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:434x520:4525bff4e08643cf",
+    "contentHash": "jpg:434x520:620e17a54de9e668",
     "alternatives": [
       {
         "file": "villa-nueva.alt1.jpg",
@@ -10906,7 +10547,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:430x520:7e8cd8fa65f57b65",
+    "contentHash": "jpg:430x520:d90cc5f18d64959c",
     "alternatives": [
       {
         "file": "villa-regina.alt1.jpg",
@@ -10927,7 +10568,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:png",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:373x520:f3263abd2b818a25",
+    "contentHash": "jpg:373x520:1a7e3538532a0659",
     "alternatives": [
       {
         "file": "villa-de-merlo.alt1.jpg",
@@ -10948,7 +10589,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "tall",
     "shapeRule": "src:wikidata-P94|shape:tall|res:hi",
-    "contentHash": "jpg:373x520:581e7902bce6bc22",
+    "contentHash": "jpg:373x520:04b974263dc20d44",
     "alternatives": [
       {
         "file": "villa-del-rosario.alt1.jpg",
@@ -10969,7 +10610,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:465x520:d50fc7c32c86d5d3",
+    "contentHash": "jpg:465x520:f312c6925e17336b",
     "alternatives": [
       {
         "file": "wanda.alt1.jpg",
@@ -10990,7 +10631,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:377x520:cce16a8732df904b",
+    "contentHash": "jpg:377x520:1fa411d81aabd08a",
     "alternatives": [
       {
         "file": "wheelwright.alt1.jpg",
@@ -11011,7 +10652,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:404x520:bbbb6a969be1f33a",
+    "contentHash": "jpg:404x520:00072039cf6c6147",
     "alternatives": [
       {
         "file": "yapeyu.alt1.jpg",
@@ -11036,7 +10677,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wiki|shape:square|res:hi",
-    "contentHash": "jpg:520x520:2f1368b585d9399b",
+    "contentHash": "jpg:520x520:86a06e305f02997f",
     "alternatives": [
       {
         "file": "zapala.alt1.jpg",
@@ -11057,7 +10698,7 @@
     "rule": "src:wikidata-P94|pref:none|ext:jpg",
     "shape": "square",
     "shapeRule": "src:wikidata-P94|shape:square|res:hi",
-    "contentHash": "jpg:520x520:df7fc79e78f21812",
+    "contentHash": "jpg:520x520:eeb6acc8662f6223",
     "alternatives": [
       {
         "file": "zavalla.alt1.jpg",
@@ -11204,6 +10845,27 @@
     "alternatives": []
   },
   {
+    "name": "Billinghurst",
+    "region": "San Martín Partido",
+    "lat": -34.56666667,
+    "lon": -58.53333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "billinghurst.alt1.svg",
+        "commons": "billinghurst.alt1.svg"
+      }
+    ]
+  },
+  {
     "name": "Bosques",
     "region": "Florencio Varela",
     "lat": -34.8167,
@@ -11280,18 +10942,13 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ar/media/coats/canning.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:024f333fd1f20a0c",
-    "alternatives": [
-      {
-        "file": "canning.svg",
-        "commons": "canning.svg"
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Caucete",
@@ -11390,6 +11047,27 @@
     "alternatives": []
   },
   {
+    "name": "Ciudad Jardín El Libertador",
+    "region": "San Martín Partido",
+    "lat": -34.5492826,
+    "lon": -58.5919608,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "ciudad-jardin-el-libertador.alt1.svg",
+        "commons": "ciudad-jardin-el-libertador.alt1.svg"
+      }
+    ]
+  },
+  {
     "name": "Claypole, Buenos Aires",
     "region": "Almirante Brown Partido",
     "lat": -34.8,
@@ -11486,6 +11164,27 @@
     "alternatives": []
   },
   {
+    "name": "Ezeiza",
+    "region": "Ezeiza Partido",
+    "lat": -34.833333333,
+    "lon": -58.516666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "ezeiza.alt1.jpg",
+        "commons": "ezeiza.alt1.jpg"
+      }
+    ]
+  },
+  {
     "name": "Famaillá",
     "region": "Famaillá Department",
     "lat": -27.054259875,
@@ -11557,22 +11256,13 @@
     "file": "Escudo de Curuzú Cuatiá.svg",
     "flagFile": "Bandera del Municipio de Curuzú Cuatiá.svg",
     "tier": "town",
-    "localPath": "data/ar/media/coats/goya.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "missing",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
-    "alternatives": [
-      {
-        "file": "goya.svg",
-        "commons": "goya.svg"
-      },
-      {
-        "file": "goya.alt1.svg",
-        "commons": "goya.alt1.svg"
-      }
-    ]
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Granadero Baigorria",
@@ -11733,6 +11423,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Juan Bautista Alberdi",
+    "region": "Leandro N. Alem Partido",
+    "lat": -34.4333,
+    "lon": -61.8,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "juan-bautista-alberdi.alt1.svg",
+        "commons": "juan-bautista-alberdi.alt1.svg"
+      },
+      {
+        "file": "juan-bautista-alberdi.alt2.svg",
+        "commons": "juan-bautista-alberdi.alt2.svg"
+      }
+    ]
   },
   {
     "name": "La Paloma, Argentina",
@@ -12188,6 +11903,31 @@
     ]
   },
   {
+    "name": "Salto",
+    "region": "Salto Partido",
+    "lat": -34.283333333,
+    "lon": -60.233333333,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "salto.alt1.svg",
+        "commons": "salto.alt1.svg"
+      },
+      {
+        "file": "salto.alt2.svg",
+        "commons": "salto.alt2.svg"
+      }
+    ]
+  },
+  {
     "name": "San Jorge",
     "region": "San Martín Department",
     "lat": -31.896111111,
@@ -12195,16 +11935,36 @@
     "file": "",
     "flagFile": "",
     "tier": "town",
-    "localPath": "data/ar/media/coats/san-jorge.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:1ae9832d09eb2f9c",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
+  },
+  {
+    "name": "San Nicolás de los Arroyos",
+    "region": "San Nicolás Partido",
+    "lat": -33.333333333,
+    "lon": -60.216666666,
+    "file": "",
+    "flagFile": "",
+    "tier": "town",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": [
       {
-        "file": "san-jorge.svg",
-        "commons": "san-jorge.svg"
+        "file": "san-nicolas-de-los-arroyos.alt1.svg",
+        "commons": "san-nicolas-de-los-arroyos.alt1.svg"
+      },
+      {
+        "file": "san-nicolas-de-los-arroyos.alt1.jpg",
+        "commons": "san-nicolas-de-los-arroyos.alt1.jpg"
       }
     ]
   },
@@ -12216,16 +11976,16 @@
     "file": "Escudo de San Ramón de la Nueva Orán.svg",
     "flagFile": "BANDERA DE SAN RAMÓN DE LA NUEVA ORAN.png",
     "tier": "town",
-    "localPath": "data/ar/media/coats/san-ramon-de-la-nueva-oran.alt1.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "missing",
     "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:fbab5fc825df88e5",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": [
       {
         "file": "san-ramon-de-la-nueva-oran.alt1.svg",
-        "commons": "Escudo de San Ramón de la Nueva Orán.svg"
+        "commons": "san-ramon-de-la-nueva-oran.alt1.svg"
       },
       {
         "file": "san-ramon-de-la-nueva-oran.alt1.jpg",
@@ -13181,6 +12941,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Arizona",
+    "region": "Gobernador Dupuy Department",
+    "lat": -35.71666667,
+    "lon": -65.3,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "arizona.alt1.svg",
+        "commons": "arizona.alt1.svg"
+      },
+      {
+        "file": "arizona.alt3.svg",
+        "commons": "arizona.alt3.svg"
+      }
+    ]
   },
   {
     "name": "Arminda",
@@ -16152,6 +15937,27 @@
     "alternatives": []
   },
   {
+    "name": "Corral de Bustos",
+    "region": "Marcos Juárez Department",
+    "lat": -33.28333333,
+    "lon": -62.2,
+    "file": "",
+    "flagFile": "Bandera de Corral de Bustos.png",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "corral-de-bustos.alt1.svg",
+        "commons": "corral-de-bustos.alt1.svg"
+      }
+    ]
+  },
+  {
     "name": "Corralito",
     "region": "Primero Abajo departament",
     "lat": -32.025,
@@ -16523,6 +16329,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "El Alto",
+    "region": "Catamarca Province",
+    "lat": -28.3,
+    "lon": -65.36666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "el-alto.alt1.jpg",
+        "commons": "el-alto.alt1.jpg"
+      }
+    ]
   },
   {
     "name": "El Arazá",
@@ -17344,6 +17171,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Ezeiza Partido",
+    "region": "Buenos Aires Province",
+    "lat": -34.833333333,
+    "lon": -58.55,
+    "file": "Escudo de Ezeiza.png",
+    "flagFile": "Bandera del Partido de Ezeiza.png",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:png",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "ezeiza-partido.alt1.jpg",
+        "commons": "ezeiza-partido.alt1.jpg"
+      }
+    ]
   },
   {
     "name": "Fachinal",
@@ -18578,6 +18426,27 @@
     "alternatives": []
   },
   {
+    "name": "Gualeguay",
+    "region": "Gualeguay Department",
+    "lat": -33.15,
+    "lon": -59.31666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "gualeguay.alt1.svg",
+        "commons": "gualeguay.alt1.svg"
+      }
+    ]
+  },
+  {
     "name": "Guaminí Partido",
     "region": "Buenos Aires Province",
     "lat": -37,
@@ -18752,6 +18621,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Hipólito Yrigoyen",
+    "region": "San Ignacio",
+    "lat": -27.0911185,
+    "lon": -55.2858959,
+    "file": "Escudo de Hipólito Yrigoyen (San Ignacio, Misiones, Argentina).jpg",
+    "flagFile": "Bandera Hipólito Yrigoyen, Misiones.svg",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:wikidata-P94|pref:none|ext:jpg",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "hipolito-yrigoyen.alt5.svg",
+        "commons": "hipolito-yrigoyen.alt5.svg"
+      },
+      {
+        "file": "hipolito-yrigoyen.alt2.svg",
+        "commons": "hipolito-yrigoyen.alt2.svg"
+      }
+    ]
   },
   {
     "name": "Hualfín",
@@ -19426,6 +19320,27 @@
     "alternatives": []
   },
   {
+    "name": "Justiniano Posse",
+    "region": "Unión Department",
+    "lat": -32.88333333,
+    "lon": -62.66666667,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "justiniano-posse.alt1.svg",
+        "commons": "justiniano-posse.alt1.svg"
+      }
+    ]
+  },
+  {
     "name": "Jáchal Department",
     "region": "San Juan Province",
     "lat": -30.21666667,
@@ -19824,6 +19739,27 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "La Para",
+    "region": "Río Primero Department",
+    "lat": -30.8931,
+    "lon": -63,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "la-para.alt1.svg",
+        "commons": "la-para.alt1.svg"
+      }
+    ]
   },
   {
     "name": "La Paz Departament",
@@ -23843,16 +23779,16 @@
     "file": "Puerto santacruz logo.png",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ar/media/coats/puerto-santa-cruz.alt2.svg",
-    "coatQuality": "good",
+    "localPath": null,
+    "coatQuality": "missing",
     "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0f863371516fd8d1",
+    "shape": "tall",
+    "shapeRule": "src:wikidata-P94|shape:tall|res:lo",
+    "contentHash": "",
     "alternatives": [
       {
         "file": "puerto-santa-cruz.alt2.svg",
-        "commons": "Argentine_Army_emblem.svg"
+        "commons": "puerto-santa-cruz.alt2.svg"
       },
       {
         "file": "puerto-santa-cruz.alt2.jpg",
@@ -25740,22 +25676,13 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ar/media/coats/sauce.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ac1399a4176f79b2",
-    "alternatives": [
-      {
-        "file": "sauce.alt3.svg",
-        "commons": "sauce.alt3.svg"
-      },
-      {
-        "file": "sauce.alt1.svg",
-        "commons": "sauce.alt1.svg"
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Sauce Viejo",
@@ -26389,18 +26316,13 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ar/media/coats/timbues.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4e7612a9ed9d7a73",
-    "alternatives": [
-      {
-        "file": "timbues.alt1.svg",
-        "commons": "timbues.alt1.svg"
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Tinogasta",
@@ -26433,6 +26355,31 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
+  },
+  {
+    "name": "Toba",
+    "region": "Vera Department",
+    "lat": -29.2658,
+    "lon": -60.1711,
+    "file": "",
+    "flagFile": "",
+    "tier": "village",
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": [
+      {
+        "file": "toba.alt1.svg",
+        "commons": "toba.alt1.svg"
+      },
+      {
+        "file": "toba.alt2.svg",
+        "commons": "toba.alt2.svg"
+      }
+    ]
   },
   {
     "name": "Tolar Grande",
@@ -28218,18 +28165,13 @@
     "file": "",
     "flagFile": "",
     "tier": "village",
-    "localPath": "data/ar/media/coats/yuto.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6540a88adcf774c7",
-    "alternatives": [
-      {
-        "file": "yuto.alt1.svg",
-        "commons": "yuto.alt1.svg"
-      }
-    ]
+    "localPath": null,
+    "coatQuality": "missing",
+    "rule": "src:none|pref:none|ext:none",
+    "shape": "tall",
+    "shapeRule": "src:none|shape:tall|res:lo",
+    "contentHash": "",
+    "alternatives": []
   },
   {
     "name": "Zanjitas",
@@ -28376,27 +28318,6 @@
     "alternatives": []
   },
   {
-    "name": "Acceso Norte",
-    "region": "Comodoro Rivadavia",
-    "lat": -45.7825,
-    "lon": -67.4931,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/acceso-norte.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4f038deb77e303bc",
-    "alternatives": [
-      {
-        "file": "acceso-norte.alt1.svg",
-        "commons": "acceso-norte.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Antártida Argentina",
     "region": "Región del Tratado Antártico",
     "lat": -75,
@@ -28493,31 +28414,6 @@
     ]
   },
   {
-    "name": "Ciudad de Santiago del Estero",
-    "region": "Departamento Capital",
-    "lat": -27.784444444,
-    "lon": -64.266944444,
-    "file": "Escudo de la Ciudad de Santiago del Estero.svg",
-    "flagFile": "Bandera de la Ciudad de Santiago del Estero.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/ciudad-de-santiago-del-estero.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d011b4918f445fe0",
-    "alternatives": [
-      {
-        "file": "ciudad-de-santiago-del-estero.alt1.svg",
-        "commons": "ciudad-de-santiago-del-estero.alt1.svg"
-      },
-      {
-        "file": "ciudad-de-santiago-del-estero.alt2.svg",
-        "commons": "ciudad-de-santiago-del-estero.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "Colegio Militar de la Nación",
     "region": "Ciudad Jardín Lomas del Palomar",
     "lat": -34.60083333,
@@ -28593,48 +28489,6 @@
     ]
   },
   {
-    "name": "Daireaux",
-    "region": "Daireaux",
-    "lat": -36.6,
-    "lon": -61.75,
-    "file": "Escudo del Partido de Daireaux.svg",
-    "flagFile": "Bandera de Daireaux.png",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/daireaux.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:35e6ea8494e07204",
-    "alternatives": [
-      {
-        "file": "daireaux.svg",
-        "commons": "daireaux.svg"
-      }
-    ]
-  },
-  {
-    "name": "Del Viso",
-    "region": "Partido de José C. Paz",
-    "lat": -34.45,
-    "lon": -58.8019,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/del-viso.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:26051685f2d0f69c",
-    "alternatives": [
-      {
-        "file": "del-viso.alt1.svg",
-        "commons": "del-viso.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Departamento Maipú",
     "region": "Provincia de Mendoza",
     "lat": -32.966666666,
@@ -28673,69 +28527,6 @@
       {
         "file": "el-barco.alt1.svg",
         "commons": "el-barco.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "El Ceibal",
-    "region": "Provincia de Jujuy",
-    "lat": -24.2981,
-    "lon": -65.2731,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/el-ceibal.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:25c406d4ffb54a7e",
-    "alternatives": [
-      {
-        "file": "el-ceibal.svg",
-        "commons": "el-ceibal.svg"
-      }
-    ]
-  },
-  {
-    "name": "El Plumerillo",
-    "region": "Departamento Las Heras",
-    "lat": -32.8319,
-    "lon": -68.8083,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/el-plumerillo.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7ced5bf25381275d",
-    "alternatives": [
-      {
-        "file": "el-plumerillo.alt1.svg",
-        "commons": "el-plumerillo.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Estación Camet",
-    "region": "Partido de General Pueyrredon",
-    "lat": -37.8869,
-    "lon": -57.6069,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/estacion-camet.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4f038deb77e303bc",
-    "alternatives": [
-      {
-        "file": "estacion-camet.alt1.svg",
-        "commons": "estacion-camet.alt1.svg"
       }
     ]
   },
@@ -28782,48 +28573,6 @@
       {
         "file": "general-belgrano.svg",
         "commons": "general-belgrano.svg"
-      }
-    ]
-  },
-  {
-    "name": "General Pinto",
-    "region": "Partido de General Pinto",
-    "lat": -34.766666666,
-    "lon": -61.866666666,
-    "file": "Escudo del partido de General Pinto.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/general-pinto.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c8dd4eb90c3dd438",
-    "alternatives": [
-      {
-        "file": "general-pinto.svg",
-        "commons": "general-pinto.svg"
-      }
-    ]
-  },
-  {
-    "name": "Henderson",
-    "region": "Hipólito Yrigoyen",
-    "lat": -36.283333333,
-    "lon": -61.716666666,
-    "file": "Escudo del Partido de Hipólito Yrigoyen.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/henderson.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c46bc3c7fb6b2f61",
-    "alternatives": [
-      {
-        "file": "henderson.svg",
-        "commons": "henderson.svg"
       }
     ]
   },
@@ -28987,73 +28736,6 @@
     ]
   },
   {
-    "name": "Lincoln",
-    "region": "Provincia de Buenos Aires",
-    "lat": -34.866666666,
-    "lon": -61.533333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/lincoln.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:39014838f5b586d4",
-    "alternatives": [
-      {
-        "file": "lincoln.alt1.svg",
-        "commons": "lincoln.alt1.svg"
-      },
-      {
-        "file": "lincoln.svg",
-        "commons": "lincoln.svg"
-      }
-    ]
-  },
-  {
-    "name": "Los Nogales",
-    "region": "Departamento Caseros",
-    "lat": -33.1417,
-    "lon": -61.6072,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/los-nogales.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:349c7d053388664c",
-    "alternatives": [
-      {
-        "file": "los-nogales.alt1.svg",
-        "commons": "los-nogales.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Orden de Frailes Menores",
-    "region": "Argentina",
-    "lat": 41.898046132,
-    "lon": 12.445600596,
-    "file": "Coat of Arms of the Order of Friars Minor.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/orden-de-frailes-menores.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:14135f517d8cb1a0",
-    "alternatives": [
-      {
-        "file": "orden-de-frailes-menores.alt1.svg",
-        "commons": "orden-de-frailes-menores.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Orense",
     "region": "Partido de Tres Arroyos",
     "lat": -38.6667,
@@ -29075,48 +28757,6 @@
     ]
   },
   {
-    "name": "Partido de Balcarce",
-    "region": "Provincia de Buenos Aires",
-    "lat": -37.866666666,
-    "lon": -58.25,
-    "file": "Escudo del Partido de Balcarce.svg",
-    "flagFile": "Bandera del Partido de Balcarce.png",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-balcarce.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:28cf4b76993c8c39",
-    "alternatives": [
-      {
-        "file": "partido-de-balcarce.alt1.svg",
-        "commons": "partido-de-balcarce.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de Chacabuco",
-    "region": "Provincia de Buenos Aires",
-    "lat": -34.61862,
-    "lon": -60.35417,
-    "file": "Escudo del Partido de Chacabuco.svg",
-    "flagFile": "BANDERACHACABUCO.jpg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-chacabuco.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:4b9d812e85ee1e88",
-    "alternatives": [
-      {
-        "file": "partido-de-chacabuco.alt1.svg",
-        "commons": "partido-de-chacabuco.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Partido de General Madariaga",
     "region": "Provincia de Buenos Aires",
     "lat": -37.001944444,
@@ -29134,73 +28774,6 @@
       {
         "file": "partido-de-general-madariaga.alt1.svg",
         "commons": "partido-de-general-madariaga.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de General Pinto",
-    "region": "Provincia de Buenos Aires",
-    "lat": -34.66931,
-    "lon": -62.04045,
-    "file": "Escudo del partido de General Pinto.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-general-pinto.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:c8dd4eb90c3dd438",
-    "alternatives": [
-      {
-        "file": "partido-de-general-pinto.alt1.svg",
-        "commons": "partido-de-general-pinto.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de General Pueyrredon",
-    "region": "Provincia de Buenos Aires",
-    "lat": -38.003333333,
-    "lon": -57.552777777,
-    "file": "Escudo de General Pueyrredón (color).svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-general-pueyrredon.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:95d74bc8c200258c",
-    "alternatives": [
-      {
-        "file": "partido-de-general-pueyrredon.alt1.svg",
-        "commons": "partido-de-general-pueyrredon.alt1.svg"
-      },
-      {
-        "file": "partido-de-general-pueyrredon.svg",
-        "commons": "partido-de-general-pueyrredon.svg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de Lobería",
-    "region": "Provincia de Buenos Aires",
-    "lat": -38.161666666,
-    "lon": -58.772777777,
-    "file": "Escudo del Partido de Lobería.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-loberia.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:e5ab1738d76bf16f",
-    "alternatives": [
-      {
-        "file": "partido-de-loberia.alt1.svg",
-        "commons": "partido-de-loberia.alt1.svg"
       }
     ]
   },
@@ -29243,144 +28816,6 @@
       {
         "file": "partido-de-navarro.alt1.svg",
         "commons": "partido-de-navarro.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de Rauch",
-    "region": "Provincia de Buenos Aires",
-    "lat": -36.766666666,
-    "lon": -59.1,
-    "file": "Escudo del Partido de Rauch.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-rauch.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ca2a8f20bebbeb39",
-    "alternatives": [
-      {
-        "file": "partido-de-rauch.alt1.svg",
-        "commons": "partido-de-rauch.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de San Nicolás",
-    "region": "Provincia de Buenos Aires",
-    "lat": -33.329833333,
-    "lon": -60.229833333,
-    "file": "Escudo del Partido de San Nicolás.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-san-nicolas.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:88230d5ffeae92b4",
-    "alternatives": [
-      {
-        "file": "partido-de-san-nicolas.alt1.svg",
-        "commons": "partido-de-san-nicolas.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de Tandil",
-    "region": "Provincia de Buenos Aires",
-    "lat": -37.066666666,
-    "lon": -59.133333333,
-    "file": "Símbolo del Partido de Tandil en el sitio web del gobierno provincial.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-tandil.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:05aaf2df8be77ff4",
-    "alternatives": [
-      {
-        "file": "partido-de-tandil.alt1.svg",
-        "commons": "partido-de-tandil.alt1.svg"
-      },
-      {
-        "file": "partido-de-tandil.alt1.jpg",
-        "commons": "partido-de-tandil.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de Vicente López",
-    "region": "Provincia de Buenos Aires",
-    "lat": -34.516666666,
-    "lon": -58.483333333,
-    "file": "Coat of arms of Vicente López.svg",
-    "flagFile": "Flag of Vicente López.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-vicente-lopez.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:46b590f651aa01a0",
-    "alternatives": [
-      {
-        "file": "partido-de-vicente-lopez.svg",
-        "commons": "partido-de-vicente-lopez.svg"
-      },
-      {
-        "file": "partido-de-vicente-lopez.alt1.svg",
-        "commons": "partido-de-vicente-lopez.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Paso de la Arena",
-    "region": "Departamento Paraná",
-    "lat": -31.75,
-    "lon": -60.16666667,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/paso-de-la-arena.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ae0cdc28dfb6454c",
-    "alternatives": [
-      {
-        "file": "paso-de-la-arena.alt1.svg",
-        "commons": "paso-de-la-arena.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Provincia de Buenos Aires",
-    "region": "Argentina",
-    "lat": -37,
-    "lon": -60,
-    "file": "Coat of arms of the Buenos Aires Province.svg",
-    "flagFile": "Bandera de la Provincia de Buenos Aires.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/provincia-de-buenos-aires.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:394e60f3cb32bbab",
-    "alternatives": [
-      {
-        "file": "provincia-de-buenos-aires.svg",
-        "commons": "provincia-de-buenos-aires.svg"
-      },
-      {
-        "file": "provincia-de-buenos-aires.alt2.svg",
-        "commons": "provincia-de-buenos-aires.alt2.svg"
       }
     ]
   },
@@ -29631,31 +29066,6 @@
     ]
   },
   {
-    "name": "Provincia de Neuquén",
-    "region": "Argentina",
-    "lat": -38.951666666,
-    "lon": -68.074444444,
-    "file": "Escudo de la Provincia de Neuquén.svg",
-    "flagFile": "Bandera de la Provincia del Neuquen.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/provincia-de-neuquen.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:d52fe4bfd96a3731",
-    "alternatives": [
-      {
-        "file": "provincia-de-neuquen.alt1.svg",
-        "commons": "provincia-de-neuquen.alt1.svg"
-      },
-      {
-        "file": "provincia-de-neuquen.alt2.svg",
-        "commons": "provincia-de-neuquen.alt2.svg"
-      }
-    ]
-  },
-  {
     "name": "Provincia de Río Negro",
     "region": "Argentina",
     "lat": -40.8,
@@ -29702,31 +29112,6 @@
       {
         "file": "provincia-de-salta.alt2.svg",
         "commons": "provincia-de-salta.alt2.svg"
-      }
-    ]
-  },
-  {
-    "name": "Provincia de San Juan",
-    "region": "Argentina",
-    "lat": -30.87,
-    "lon": -68.98,
-    "file": "Escudo de la Provincia de San Juan.svg",
-    "flagFile": "Flag of the San Juan Province.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/provincia-de-san-juan.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:0c38a8a8f8c97aa8",
-    "alternatives": [
-      {
-        "file": "provincia-de-san-juan.svg",
-        "commons": "provincia-de-san-juan.svg"
-      },
-      {
-        "file": "provincia-de-san-juan.alt1.svg",
-        "commons": "provincia-de-san-juan.alt1.svg"
       }
     ]
   },
@@ -29781,31 +29166,6 @@
     ]
   },
   {
-    "name": "Provincia de Santa Fe",
-    "region": "Argentina",
-    "lat": -33.722777777,
-    "lon": -62.246111111,
-    "file": "Escudo de la Provincia de Santa Fe.svg",
-    "flagFile": "Bandera de la Provincia de Santa Fe.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/provincia-de-santa-fe.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a3b8cc19136705e6",
-    "alternatives": [
-      {
-        "file": "provincia-de-santa-fe.alt2.svg",
-        "commons": "provincia-de-santa-fe.alt2.svg"
-      },
-      {
-        "file": "provincia-de-santa-fe.svg",
-        "commons": "provincia-de-santa-fe.svg"
-      }
-    ]
-  },
-  {
     "name": "Provincia de Santiago del Estero",
     "region": "Argentina",
     "lat": -27.783333333,
@@ -29823,31 +29183,6 @@
       {
         "file": "provincia-de-santiago-del-estero.alt1.svg",
         "commons": "provincia-de-santiago-del-estero.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
-    "region": "Argentina",
-    "lat": -54.362,
-    "lon": -67.638,
-    "file": "Escudo de la Provincia de Tierra del Fuego.svg",
-    "flagFile": "Bandera de la Provincia de Tierra del Fuego.svg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/provincia-de-tierra-del-fuego-antartida-e-islas-del-atlantico-sur.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:50d8f4d437acc478",
-    "alternatives": [
-      {
-        "file": "provincia-de-tierra-del-fuego-antartida-e-islas-del-atlantico-sur.alt2.svg",
-        "commons": "provincia-de-tierra-del-fuego-antartida-e-islas-del-atlantico-sur.alt2.svg"
-      },
-      {
-        "file": "provincia-de-tierra-del-fuego-antartida-e-islas-del-atlantico-sur.svg",
-        "commons": "provincia-de-tierra-del-fuego-antartida-e-islas-del-atlantico-sur.svg"
       }
     ]
   },
@@ -29902,31 +29237,6 @@
     ]
   },
   {
-    "name": "Rauch",
-    "region": "Partido de Rauch",
-    "lat": -36.774388648,
-    "lon": -59.088201643,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/rauch.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ca2a8f20bebbeb39",
-    "alternatives": [
-      {
-        "file": "rauch.alt1.svg",
-        "commons": "rauch.alt1.svg"
-      },
-      {
-        "file": "rauch.svg",
-        "commons": "rauch.svg"
-      }
-    ]
-  },
-  {
     "name": "Rosario",
     "region": "Departamento Rosario",
     "lat": -32.9575,
@@ -29948,27 +29258,6 @@
       {
         "file": "rosario.alt3.svg",
         "commons": "rosario.alt3.svg"
-      }
-    ]
-  },
-  {
-    "name": "Salliqueló",
-    "region": "Salliqueló",
-    "lat": -36.75,
-    "lon": -62.916666666,
-    "file": "Escudo del Partido de Salliqueló.svg",
-    "flagFile": "Bandera Salliqueló.jpg",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/salliquelo.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:185f148beb21b456",
-    "alternatives": [
-      {
-        "file": "salliquelo.svg",
-        "commons": "salliquelo.svg"
       }
     ]
   },
@@ -30023,69 +29312,6 @@
     ]
   },
   {
-    "name": "Tres Cruces",
-    "region": "Departamento de Humahuaca",
-    "lat": -22.91666667,
-    "lon": -65.58055556,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/tres-cruces.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:ae0cdc28dfb6454c",
-    "alternatives": [
-      {
-        "file": "tres-cruces.svg",
-        "commons": "tres-cruces.svg"
-      }
-    ]
-  },
-  {
-    "name": "Villa Independencia",
-    "region": "Departamento Caucete",
-    "lat": -31.6242,
-    "lon": -68.3144,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/villa-independencia.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6519c6d9bc4d5c9c",
-    "alternatives": [
-      {
-        "file": "villa-independencia.alt1.svg",
-        "commons": "villa-independencia.alt1.svg"
-      }
-    ]
-  },
-  {
-    "name": "Villa Reynolds",
-    "region": "Departamento General Pedernera",
-    "lat": -33.733333333,
-    "lon": -65.383333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/villa-reynolds.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7ced5bf25381275d",
-    "alternatives": [
-      {
-        "file": "villa-reynolds.alt1.svg",
-        "commons": "villa-reynolds.alt1.svg"
-      }
-    ]
-  },
-  {
     "name": "Zapallar",
     "region": "Departamento de Iruya",
     "lat": -22.721389,
@@ -30103,27 +29329,6 @@
       {
         "file": "zapallar.svg",
         "commons": "zapallar.svg"
-      }
-    ]
-  },
-  {
-    "name": "Zárate",
-    "region": "Zárate",
-    "lat": -34.083333333,
-    "lon": -59.033333333,
-    "file": "Escudo del Partido de Zárate.svg",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/zarate.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:8bd56d0f0f2a743d",
-    "alternatives": [
-      {
-        "file": "zarate.alt1.svg",
-        "commons": "zarate.alt1.svg"
       }
     ]
   },
@@ -30949,31 +30154,6 @@
     ]
   },
   {
-    "name": "Malvinas Argentinas",
-    "region": "Departamento Colón",
-    "lat": -31.369722222,
-    "lon": -64.053055555,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/malvinas-argentinas.jpg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:jpg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:563x600:1cc026a2a2de30ad",
-    "alternatives": [
-      {
-        "file": "malvinas-argentinas.jpg",
-        "commons": "malvinas-argentinas.jpg"
-      },
-      {
-        "file": "malvinas-argentinas.alt1.jpg",
-        "commons": "malvinas-argentinas.alt1.jpg"
-      }
-    ]
-  },
-  {
     "name": "Mataderos",
     "region": "Comuna 9",
     "lat": -34.666666666,
@@ -31405,27 +30585,6 @@
       {
         "file": "partido-de-lujan.alt1.jpg",
         "commons": "partido-de-lujan.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Partido de Malvinas Argentinas",
-    "region": "Provincia de Buenos Aires",
-    "lat": -34.45,
-    "lon": -58.63,
-    "file": "Malvinas Argentinas Partido COA.png",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/ar/media/coats/partido-de-malvinas-argentinas.jpg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:png",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:hi",
-    "contentHash": "jpg:563x600:1cc026a2a2de30ad",
-    "alternatives": [
-      {
-        "file": "partido-de-malvinas-argentinas.alt1.jpg",
-        "commons": "partido-de-malvinas-argentinas.alt1.jpg"
       }
     ]
   },

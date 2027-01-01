@@ -150,7 +150,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:483x520:5d0b6accb87ff6d2",
+    "contentHash": "jpg:483x520:0e502e8a3e7d81d8",
     "alternatives": [
       {
         "file": "buin.jpg",
@@ -175,7 +175,7 @@
     "rule": "src:wiki|pref:none|ext:jpg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:hi",
-    "contentHash": "jpg:420x520:f268dfceb4b5ddef",
+    "contentHash": "jpg:420x520:5aaccd469bd5ba0b",
     "alternatives": [
       {
         "file": "buka.jpg",
@@ -603,26 +603,5 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Amto",
-    "region": "Papua New Guinea",
-    "lat": -4.05,
-    "lon": 141.333333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pg/media/coats/amto.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6d706c537df56e99",
-    "alternatives": [
-      {
-        "file": "amto.svg",
-        "commons": "amto.svg"
-      }
-    ]
   }
 ]

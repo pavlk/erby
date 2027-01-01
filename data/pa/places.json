@@ -29,7 +29,7 @@
     "flagFile": "Bandera de Chitré.svg",
     "tier": "town",
     "localPath": "data/pa/media/coats/chitre.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -75,7 +75,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/pa/media/coats/david.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -327,90 +327,6 @@
     "alternatives": []
   },
   {
-    "name": "Portobelo",
-    "region": "Panama",
-    "lat": 9.554444444,
-    "lon": -79.655,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/pa/media/coats/portobelo.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:b28f01f0e88340a8",
-    "alternatives": [
-      {
-        "file": "portobelo.svg",
-        "commons": "portobelo.svg"
-      }
-    ]
-  },
-  {
-    "name": "Buenos Aires",
-    "region": "Panama",
-    "lat": 8.4138,
-    "lon": -81.4844,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pa/media/coats/buenos-aires.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:688f8b4d6e72c1b4",
-    "alternatives": [
-      {
-        "file": "buenos-aires.svg",
-        "commons": "buenos-aires.svg"
-      }
-    ]
-  },
-  {
-    "name": "El Coco",
-    "region": "Panama",
-    "lat": 8.4,
-    "lon": -80.35,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pa/media/coats/el-coco.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6b216c5139fa5430",
-    "alternatives": [
-      {
-        "file": "el-coco.svg",
-        "commons": "el-coco.svg"
-      }
-    ]
-  },
-  {
-    "name": "Guna Yala",
-    "region": "Panama",
-    "lat": 9.296111111,
-    "lon": -78.344166666,
-    "file": "",
-    "flagFile": "Bandera de la Comarca Guna Yala.svg",
-    "tier": "village",
-    "localPath": "data/pa/media/coats/guna-yala.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:40384835aeee027d",
-    "alternatives": [
-      {
-        "file": "guna-yala.svg",
-        "commons": "guna-yala.svg"
-      }
-    ]
-  },
-  {
     "name": "La Villa de Los Santos",
     "region": "Panama",
     "lat": 7.9348,
@@ -428,27 +344,6 @@
       {
         "file": "la-villa-de-los-santos.svg",
         "commons": "la-villa-de-los-santos.svg"
-      }
-    ]
-  },
-  {
-    "name": "Lídice",
-    "region": "Panama",
-    "lat": 8.75,
-    "lon": -79.9,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/pa/media/coats/lidice.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:6b216c5139fa5430",
-    "alternatives": [
-      {
-        "file": "lidice.svg",
-        "commons": "lidice.svg"
       }
     ]
   },

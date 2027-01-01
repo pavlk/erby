@@ -200,7 +200,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/gl/media/coats/sisimiut.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -267,7 +267,7 @@
     "flagFile": "",
     "tier": "town",
     "localPath": "data/gl/media/coats/uummannaq.svg",
-    "coatQuality": "good",
+    "coatQuality": "noisy",
     "rule": "src:wiki|pref:none|ext:svg",
     "shape": "shield",
     "shapeRule": "src:wiki|shape:shield|res:svg",
@@ -362,52 +362,6 @@
     "shapeRule": "src:none|shape:tall|res:lo",
     "contentHash": "",
     "alternatives": []
-  },
-  {
-    "name": "Qaqortoq",
-    "region": "Greenland",
-    "lat": 60.716666666,
-    "lon": -46.033333333,
-    "file": "Coat of arms of Qaqortoq.svg",
-    "flagFile": "Flag of Qaqortoq.svg",
-    "tier": "village",
-    "localPath": "data/gl/media/coats/qaqortoq.svg",
-    "coatQuality": "good",
-    "rule": "src:wikidata-P94|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wikidata-P94|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7020a2e4571feeeb",
-    "alternatives": [
-      {
-        "file": "qaqortoq.svg",
-        "commons": "qaqortoq.svg"
-      },
-      {
-        "file": "qaqortoq.alt1.jpg",
-        "commons": "qaqortoq.alt1.jpg"
-      }
-    ]
-  },
-  {
-    "name": "Qaqortoq Municipality",
-    "region": "Greenland",
-    "lat": 60.71666667,
-    "lon": -46.03333333,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/gl/media/coats/qaqortoq-municipality.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:7020a2e4571feeeb",
-    "alternatives": [
-      {
-        "file": "qaqortoq-municipality.svg",
-        "commons": "qaqortoq-municipality.svg"
-      }
-    ]
   },
   {
     "name": "Eastern Settlement",

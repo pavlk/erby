@@ -90,27 +90,6 @@
     "alternatives": []
   },
   {
-    "name": "Anju",
-    "region": "North Korea",
-    "lat": 39.616666666,
-    "lon": 125.666666666,
-    "file": "",
-    "flagFile": "",
-    "tier": "town",
-    "localPath": "data/kp/media/coats/anju.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a7f1cdc3ae57a2cb",
-    "alternatives": [
-      {
-        "file": "anju.svg",
-        "commons": "anju.svg"
-      }
-    ]
-  },
-  {
     "name": "Chongjin",
     "region": "North Korea",
     "lat": 41.783333333,
@@ -128,27 +107,6 @@
       {
         "file": "chongjin.svg",
         "commons": "chongjin.svg"
-      }
-    ]
-  },
-  {
-    "name": "Pyonghattan",
-    "region": "North Korea",
-    "lat": 39.02443,
-    "lon": 125.75493,
-    "file": "",
-    "flagFile": "",
-    "tier": "village",
-    "localPath": "data/kp/media/coats/pyonghattan.svg",
-    "coatQuality": "good",
-    "rule": "src:wiki|pref:none|ext:svg",
-    "shape": "shield",
-    "shapeRule": "src:wiki|shape:shield|res:svg",
-    "contentHash": "svg:SVG:a9ac24760a29f496",
-    "alternatives": [
-      {
-        "file": "pyonghattan.svg",
-        "commons": "pyonghattan.svg"
       }
     ]
   }
