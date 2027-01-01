@@ -152,10 +152,12 @@ for line in md.splitlines():
         out.append(f"<h3>{s[4:]}</h3>")
     elif re.match(r"^(\s*- \[[x ]\] |\s*- |\s*\d+\. )", s):
         if not in_ul: out.append("<ul>"); in_ul = True
+        indent = len(line) - len(line.lstrip(" "))
+        sub = " style=\"margin-left:28px;color:#334155;font-size:.95em\"" if indent >= 2 else ""
         done = " class=\"done\"" if "- [x]" in s else ""
         item = re.sub(r"^(\s*- \[[x ]\] |\s*- |\s*\d+\. )", "", s)
         chk = "☑ " if "- [x]" in s else ("☐ " if "- [ ]" in s else "")
-        out.append(f"<li{done}>{chk}{item}</li>")
+        out.append(f"<li{done}{sub}>{chk}{item}</li>")
     elif s.strip():
         if in_ul: out.append("</ul>"); in_ul = False
         out.append(f"<p>{s}</p>")

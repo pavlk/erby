@@ -69,5 +69,7 @@
 - [ ] **Step 10 — Add Short Global Stats Summary Table to the Info View (`📖` Book Icon)**
   - Render a concise global statistics summary table (countries covered, total places, good coats count & percentage, SVG vs. raster counts, and top countries) inside the Info modal/view opened via the book icon (`📖`).
 
-### Coat Quality Evaluation Model (Supervised Learning)
-- [ ] **Train coat quality scorer on manual `1–7` ratings**: Use manually selected quality ratings (`1` to `7` from `quality_overrides.tsv` / manual selections) as labeled training data to learn a coat quality evaluation model (e.g., combining visual features such as aspect ratio, resolution, transparency/background uniformity, color palette, edge/shield contour symmetry, and filename/metadata signals) to automatically score and rank candidate coats of arms.
+- [ ] **Step 11 — Coat Quality Evaluation Model (Supervised Learning on `1–7` Manual Ratings)**
+  - Extract a labeled dataset from manually selected quality ratings (`1` to `7` in `data/<iso>/quality_overrides.tsv` and manual selections) paired with their corresponding coat image files and discovery metadata.
+  - Compute domain-specific visual and structural features (aspect ratio, pixel resolution, alpha/background uniformity, dominant color palette, shield contour symmetry, edge density, and filename/Commons signals) and train a supervised quality scoring model.
+  - Integrate the trained scorer into `scripts/discover/` (`runner.mjs`) to automatically rank candidate coats and assign calibrated `coatQuality` tiers while preserving Manual Law overrides.
