@@ -68,3 +68,6 @@
 
 - [ ] **Step 10 — Add Short Global Stats Summary Table to the Info View (`📖` Book Icon)**
   - Render a concise global statistics summary table (countries covered, total places, good coats count & percentage, SVG vs. raster counts, and top countries) inside the Info modal/view opened via the book icon (`📖`).
+
+### Coat Quality Evaluation Model (Supervised Learning)
+- [ ] **Train coat quality scorer on manual `1–7` ratings**: Use manually selected quality ratings (`1` to `7` from `quality_overrides.tsv` / manual selections) as labeled training data to learn a coat quality evaluation model (e.g., combining visual features such as aspect ratio, resolution, transparency/background uniformity, color palette, edge/shield contour symmetry, and filename/metadata signals) to automatically score and rank candidate coats of arms.
